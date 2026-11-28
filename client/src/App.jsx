@@ -104,7 +104,7 @@ export default function App() {
     default: pageEl = <Home />; title = 'Projects';
   }
   const area = AREAS.find((a) => a.pages.includes(route.page));
-  const sub = area?.id === 'characters' ? LIBRARY_TABS : area?.id === 'channel' ? SETTINGS_TABS : null;
+  const sub = area?.id === 'world' ? LIBRARY_TABS : area?.id === 'channel' ? SETTINGS_TABS : null;
   const last = episodes.find((e) => e.id === Number(episodeId || store('studio:lastProject'))) || episodes.at(-1);
   useEffect(() => { if (episodeId) store('studio:lastProject', String(episodeId)); }, [episodeId]);
   const claude = health?.providers?.find((p) => p.id === 'claude');
