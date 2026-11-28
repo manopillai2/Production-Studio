@@ -2,14 +2,20 @@
 
 Status: **Awaiting User Review.** Not approved, not published.
 
-## Videos
-| File (in `storage/media/exports/episode-18/final/`) | Size | Length |
-|---|---|---|
-| `My-Little-Home-4K.mp4` (3840×2160, 30 fps) | 149 MB | 2:44.6 |
-| `My-Little-Home-1080p.mp4` (downscaled from the 4K) | 50 MB | 2:44.6 |
-| `captions.srt` | | |
+## Video (round 6, after the user's review) — 4K only
+`storage/media/exports/episode-18/final/My-Little-Home-4K.mp4` — 3840×2160, 30 fps, 2:44.6, 176 MB, −16.3 LUFS, 4,939 frames, decodes without errors; `captions.srt` beside it. The earlier 1080p files and older renders were removed at the user's request.
 
-Checked: both files have 4,939 frames, loudness −16.3 LUFS (the song measured −16.3 on the earlier 1080p comparison). Frames from the 4K file were reviewed every 4 s plus selected full frames.
+## Round 6: the user's findings and the fixes
+| Finding | Fix |
+|---|---|
+| Mouth movement broken | New lips-only singing mouth sized to the painted lips; no skin patch |
+| No reaction from the other character | Mommy in Leo's shots; heads turn, nods, delighted smile; Leo hops as objects are named |
+| Mommy walking fast to a wall and stopping | Slow walks lasting the whole shot, ending mid-room |
+| Legs through the sofa | Seat points from measured sofa geometry; checked from two close angles |
+| House not homely | Bookcases, sideboards, glowing lamps, photos, clocks, bunting, toys, dining table, jar shelves |
+| Found in self-review | Cup into hair; recap characters hiding named objects; quilt hem over the chin; plant into toy blocks |
+
+Overlap check this round (all 32 shots): 24 clear before fixes; the plant, hand and foot contacts were then fixed. Remaining reports are people resting on the sofa and the head on the pillow (sofa checked from the side; not all 32 shots were re-run after the last small moves).
 
 ## Delivered
 - Project 7 (database id 18), approved lyrics (25 lines), the user's song "What Is This?" with word-level timing and an 89.1 bpm beat grid.
@@ -40,9 +46,7 @@ Kids-first rules (one action, one object per shot) · calm tempo and clean cuts,
 Room builder; TV, fan, fridge, cup, nightstand, blanket, seat points; held props with reach-to-mouth; 13 home moves with kneel/sit/lie postures; `camera.include`; sleeping eyes; 4K export; fixed Meshy prompt fitting.
 
 ## Known limitations
-- In the sleeping shot, the white fold of the bedding stands up in front of Leo's chin.
-- A faint skin-tone patch around the mouths shows in extreme close-ups (not noticeable at normal shot size).
-- Faces blink, sing and sleep; no other expressions. Lip shapes come from spelling, not recorded phonemes.
+- Faces blink, sing, smile while listening and sleep; no other expressions. Lip shapes come from spelling.
 - Singer roles follow the lyric labels; the voices were not separated by ear.
 - Mommy has only thumb and middle finger bones.
-- Judged from frames: motion and rhythm have not been watched in real time. Please watch the video once.
+- Reviewed from sampled frames: sound and rhythm have not been heard or watched in real time.

@@ -478,6 +478,8 @@ General lessons from this round:
 6. Say plainly what cannot be judged from frames (sound, rhythm feel) and ask the user to watch for it.
 7. Deliver 4K only unless asked otherwise (user, Project 07).
 
+**4K renders on this 8 GB laptop:** one run stalled at frame 3,066 (the headless browser reached ~5.7 GB). 4K now uploads frames in batches of 6; watch for a log that stops advancing for 4 minutes; to clear a stuck job, stop the export processes and restart the server. After a restart, `export.mjs` can print the OLD job's error although the new job succeeded: check the jobs table and ffprobe the newest folder.
+
 ## 14. Known limitations and ideas for later
 
 - Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).

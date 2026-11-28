@@ -77,3 +77,6 @@ All 7 assets checked on the Meshy thumbnails (contact sheet), approved and saved
 
 ## Delivery (28 Nov 2026)
 1080p preview reviewed, five rounds of fixes, final 4K render (26 min) and 1080p copy. See `FINAL-REPORT.md`. Status: Awaiting User Review.
+
+## Round 6 (28 Nov 2026): user review fixes, 4K only
+See FINAL-REPORT.md and LEARNINGS "Project 07 round 6". Meshy calls this round: 0. One 4K render stalled (memory) and was re-run.

@@ -3,7 +3,7 @@
 Last updated: 2026-11-28 ~00:00, during Stage 4/5 test renders.
 
 ## NOW (read this first)
-**DELIVERED 28 Nov 2026 — waiting for the user's review.** Nothing to continue. See `FINAL-REPORT.md`; videos in `storage/media/exports/episode-18/final/`. For changes: edit `direction.mjs`, run it, rebuild, check, export.
+**Round 6 DELIVERED (4K only) 28 Nov 2026 — waiting for the user's review.** Video: `storage/media/exports/episode-18/final/My-Little-Home-4K.mp4`. For changes: edit `direction.mjs`, run it, `npx vite build`, review per the LEARNINGS protocol, export 4K. No Meshy calls for this project.
 
 ## Fixed facts
 - Episode id **18**, project number 7, approved lyrics id **28**. Server: `http://localhost:5175`. Restart it with `Start-Process node src/index.js` in `server/`.
