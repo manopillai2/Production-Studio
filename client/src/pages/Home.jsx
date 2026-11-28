@@ -97,6 +97,7 @@ export default function Home() {
         </div>
         <div className="card">
           <h3>Library</h3>
+          <p><a href="#/world">World style description →</a></p>
           <div className="home-stats">
             <a href="#/characters"><b>{data.counts.character || 0}</b>Characters</a>
             <a href="#/props"><b>{(data.counts.location || 0) + (data.counts.prop || 0)}</b>Scenery & props</a>

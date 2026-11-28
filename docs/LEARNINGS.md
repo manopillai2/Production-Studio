@@ -540,3 +540,4 @@ Rules: `docs/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/t
 | Disabled buttons for tools that were never built | Remove them; list unbuilt tools in one folded section |
 | Deleting old CSS by pattern also removed shared classes (status dots) | After removing styles, search the code for each removed class |
 | Screenshots taken before data loaded said "Nothing open" | Show "Checking…" until loaded; never show an all-clear early |
+| The World Style description could not be found after the redesign | Keep the most important page first and one click away; a hidden-scrollbar tab row can hide the last tab |

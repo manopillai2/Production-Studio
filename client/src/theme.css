@@ -54,7 +54,7 @@ kbd { font-family: var(--font-mono); font-size: 10.5px; border: 1px solid var(--
 .topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px; height: var(--top); padding: 0 20px; background: var(--card); border-bottom: 1px solid var(--border); }
 .topbar h1 { margin: 0; font-size: 16px; white-space: nowrap; }
 .content { padding: 18px 22px 56px; width: 100%; max-width: 1920px; }
-.subnav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.subnav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: thin; min-width: 0; }
 .subnav a { padding: 6px 11px; border-radius: 99px; color: var(--muted); font-size: 13px; white-space: nowrap; text-decoration: none; }
 .subnav a:hover { background: var(--inset); color: var(--text); }
 .subnav a.active { background: var(--teal-soft); color: var(--teal); font-weight: 600; }

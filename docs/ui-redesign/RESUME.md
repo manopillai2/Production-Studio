@@ -30,3 +30,4 @@ Claude token usage · library search · hide unbuilt placeholder tools · wrong 
 - Visual system `client/src/theme.css` with light and dark; 85 old shell, stepper and home rules removed from styles.css; `pages/Projects.jsx` replaced by `pages/Home.jsx`.
 - Fixed/added: duplicate project (`server/src/duplicate.js`); cancel a stuck export; stop and leave-warning during export; 4K default; library search; Standards tab addresses; Claude token counts; unbuilt tools folded away and their disabled buttons removed; wrong key-storage text; stale "Series Planning" text; the "5/4 stages" counter is gone.
 - Checked in the browser on a copy: all 15 screens, palette, shortcuts, help, duplicate, bell, dark mode, phone width, export warning/stop/cancel. Tests 77 passed.
+- World style moved back to the first My World tab (the rail's My World opens it), with a link on Home: the user could not find it as the last tab.
