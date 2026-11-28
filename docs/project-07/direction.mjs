@@ -176,7 +176,7 @@ const M_F = [2.0, 0, -2.4], K_F = [1.1, 0, -1.9];
     ...bedProps(),
     mommy([1.6, 0, -1.6], { motion: { type: 'path', to: [-3.0, 0, -1.6], start: 0.3 } }),
     leo([2.2, 0, -1.0], { motion: { type: 'path', to: [-2.4, 0, -1.0], start: 0 }, actions: [A('skip', 0.2, { seconds: 0.7, repeats: 8 })] }),
-  ], { preset: 'follow', size: 'full', target: 3, yaw: 0, height: -0.3 }, evening); }
+  ], { preset: 'group', size: 'full', yaw: 0, height: -0.3, include: [[-3.0, 1.7, -1.6], [2.4, 0, -1.0]] }, evening); }
 { const s0 = 77.5; // the bright kitchen: they come in through the door
   shot('Instrumental · into the sunny kitchen (establishing)', 13, 13, s0, 85.0, [ROOM('kitchen'), FRIDGE(), CUP()], [
     ...kitchenProps(),
@@ -208,7 +208,7 @@ const DOOR = (at, close) => ({ at, dur: 0.9, ...(close != null ? { close } : {})
   const close = rel(st(17), s0) - 1.0;
   shot('Cold, cold, cold inside! (brrr!)', 16, 16, s0, st(17), [ROOM('kitchen'), FRIDGE(DOOR(-10, close)), CUP()], [
     mommy(M_R, { rot: [0, 0.5, 0], look_at: 1, actions: [A('nod', rel(wt(16, 2), s0), { nods: 2, amount: 10, seconds: 1.2 }), A('shiver', rel(wt(16, 0), s0) + 0.3, { seconds: 1.8, shakes: 3 })] }),
-    leo(K_R, { rot: [0, 0.2, 0], actions: [A('shiver', rel(wt(16, 0), s0) - 0.15, { seconds: Math.max(2.4, wt(16, 3) - wt(16, 0) + 0.6), shakes: 4 }), A('cheer', rel(wt(16, 3), s0) + 0.7, { height: 0.04, seconds: 1.1, repeats: 1 })] }),
+    leo(K_R, { rot: [0, 0.2, 0], actions: [A('shiver', rel(wt(16, 0), s0) - 0.15, { seconds: Math.max(2.4, wt(16, 3) - wt(16, 0) + 0.6), shakes: 4 }), A('yay', rel(wt(16, 3), s0) + 0.7, { height: 0.04, seconds: 1.2 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: -0.1, height: -0.3, include: FRIDGE_BOX }, day); }
 
 // ---- Learning 6: CUP ----
@@ -228,7 +228,7 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
   const sips = [0, 1, 2, 3, 4].map((n) => wt(19, n));
   shot('Sip, sip, sip, sip, sip! (a sip on every "sip")', 19, 19, s0, st(20), [ROOM('kitchen'), FRIDGE(), CUP([{ actor: 1, hand: 'right', from: 0, to: 99, sip_at: sips.map((t) => rel(t, s0) + 0.05) }])], [
     mommy([0.75, 0, -1.7], { rot: [0, 0.6, 0], look_at: 1, actions: [A('clap', rel(sips[0], s0), { claps: 5, seconds: sips[4] - sips[0] + 0.5 })] }),
-    leo([1.6, 0, -1.0], { rot: [0, -0.35, 0], actions: [A('holdCup', 0, { hand: 'right', seconds: 30, hold: true }), ...sips.map((t, k) => A('sip', rel(t, s0) - 0.3, { hand: 'right', sips: 1, seconds: Math.max(0.55, Math.min(0.85, (sips[k + 1] ?? t + 0.85) - t)) })), A('cheer', rel(en(19), s0) + 0.2, { height: 0.05, seconds: 1.1 })] }),
+    leo([1.6, 0, -1.0], { rot: [0, -0.35, 0], actions: [A('holdCup', 0, { hand: 'right', seconds: 30, hold: true }), ...sips.map((t, k) => A('sip', rel(t, s0) - 0.3, { hand: 'right', sips: 1, seconds: Math.max(0.55, Math.min(0.85, (sips[k + 1] ?? t + 0.85) - t)) })), A('yay', rel(en(19), s0) + 0.2, { height: 0.05, seconds: 1.2 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: -0.1, height: -0.3 }, day); }
 
 // ======================= ENDING CHORUS =======================
@@ -262,7 +262,7 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
   shot('Hip, hip, hip, hooray! (hops, then the big cheer)', 24, 24, s0, 143.6, [ROOM('living'), TV(-10)], [
     ...livingProps(false),
     mommy([0.55, 0, -1.35], { rot: [0, -0.25, 0], actions: [...hips.map((t) => A('hop', rel(t, s0) - 0.15, { height: 0.05, seconds: 0.5 })), A('cheer', rel(wt(24, 3), s0) - 0.2, { height: 0.08, seconds: 1.3, repeats: 2 })] }),
-    leo([-0.35, 0, -0.85], { rot: [0, 0.2, 0], actions: [...hips.map((t) => A('hop', rel(t, s0) - 0.15, { height: 0.08, seconds: 0.5 })), A('jump', rel(wt(24, 3), s0) - 0.3, { height: 0.22, seconds: 1.2 }), A('cheer', rel(wt(24, 3), s0) + 1.0, { height: 0.06, seconds: 1.2 })] }),
+    leo([-0.35, 0, -0.85], { rot: [0, 0.2, 0], actions: [...hips.map((t) => A('hop', rel(t, s0) - 0.15, { height: 0.08, seconds: 0.5 })), A('jump', rel(wt(24, 3), s0) - 0.3, { height: 0.22, seconds: 1.2 }), A('yay', rel(wt(24, 3), s0) + 1.0, { height: 0.06, seconds: 1.4 })] }),
   ], { preset: 'tilt-up', size: 'full', height: -1.0, yaw: 0.1 }, evening); }
 
 // ======================= OUTRO (143.6 → 164.6) =======================

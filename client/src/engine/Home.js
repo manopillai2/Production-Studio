@@ -77,7 +77,7 @@ const ROOMS = {
   bedroom: { wall: '#FFE0EC', accent: '#FFFFFF', pattern: 'stars', dado: '#FFF8F0', curtain: '#9C8BFF', floor: 'wood', rug: ['#8CCBFF', '#B9E0FF', '#FFFFFF'], rugAt: [0.4, 0.1], rugR: 1.5, art: ['moon', 'rainbow'], windowX: 0.6, door: { side: 'left', z: 0.8, color: '#FFB84D' }, shelf: { side: 'right', z: 0.2 } },
   kitchen: { wall: '#FFF1B8', accent: '#FFF6CF', pattern: 'dots', dado: null, curtain: '#7FD6B8', floor: 'checker', rug: null, art: ['apple', 'heart'], windowX: -1.3, counter: true, door: { side: 'left', z: 1.0, color: '#FF8FA3' } },
 };
-export const ROOM_SIZE = { w: 8.4, d: 7.6, h: 4.4 }; // tall walls: a child-height camera never sees over them
+export const ROOM_SIZE = { w: 8.4, d: 7.6, h: 6.4 }; // tall walls: no shot, even a pulled-back one, sees over them
 /** The floor, side walls and ceiling run on past the open front, so a camera pulled back never sees the floor's edge. */
 const EXT = 7;
 

@@ -7,7 +7,7 @@ import { LOOK_DEFAULTS } from '../engine/Landscape.js';
 import { SceneEngine, shotTimes, timelineEnd } from '../engine/SceneEngine.js';
 import { captionFontReady, drawOverlay } from '../engine/captions.js';
 
-const RES = { '720p': [1280, 720], '1080p': [1920, 1080] };
+const RES = { '720p': [1280, 720], '1080p': [1920, 1080], '4k': [3840, 2160] };
 
 export default function StageExport() {
   const { episode, refreshEpisode, openProject, toast } = useStudio();

@@ -28,6 +28,7 @@ export const MOVE_CATALOG = [
   { id: 'shiver', rig: 'biped', label: 'Shiver (brr, cold)', seconds: 2.4, desc: 'hugs itself with a little side-to-side shake' },
   { id: 'pat', rig: 'biped', label: 'Pat it', seconds: 2, desc: 'leans and pats the bed or sofa (pats: one per word, reach: how low)' },
   { id: 'hug', rig: 'biped', label: 'Hug', seconds: 3, desc: 'both arms forward around the other character (stand them close, facing)' },
+  { id: 'yay', rig: 'biped', label: 'Yay! (arms wide)', seconds: 1.4, desc: 'a happy bounce with arms out to the sides, clear of the head (use for small children with big hair)' },
   { id: 'tuck', rig: 'biped', label: 'Tuck in the blanket', seconds: 2.4, desc: 'leans over a bed and pulls a blanket up' },
   { id: 'sway', rig: 'biped', label: 'Sway to the music', seconds: 2.7, desc: 'a gentle side-to-side on every beat (beats, arms: low|up)' },
   { id: 'climb', rig: 'biped', label: 'Climb', seconds: 0.6, desc: 'climbing step, hand over hand (slide ladder)' },

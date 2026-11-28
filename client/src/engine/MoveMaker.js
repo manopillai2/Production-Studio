@@ -597,6 +597,19 @@ export const MOVES = {
       return { seconds, keys: [{ t: 0, pose: {} }, { t: 0.25, pose: wrap(0) }, { t: 0.5, pose: wrap(1) }, { t: 0.75, pose: wrap(-1) }, { t: 1, pose: {} }] };
     },
   },
+  yay: {
+    label: 'Yay! (arms wide, clear of the head)', icon: '🎉', group: 'Home', words: ['yay', 'hooray', 'cheer'], biped: true,
+    params: { height: { label: 'Bounce', min: 0, max: 0.2, step: 0.01, value: 0.05 }, seconds: { label: 'Length (s)', min: 0.8, max: 3, step: 0.1, value: 1.4 }, repeats: { label: 'Repeat', min: 1, max: 4, step: 1, value: 1 } },
+    // arms out to the sides, a little above shoulder height: a toddler's short arms and big curly head leave no room for
+    // hands overhead (they went through the hair, Project 07)
+    make: ({ height, seconds }) => ({ seconds, keys: [
+      { t: 0, pose: {} },
+      { t: 0.18, pose: { up: -0.03, legs: [-16, 28], armUp: -10, fores: [-28], head: [4] } },
+      { t: 0.45, pose: { up: height, armUp: 14, arms: [-18], fores: [-18], head: [-10], spine: [-4] } },
+      { t: 0.72, pose: { up: 0, armUp: 10, arms: [-16], fores: [-24], head: [-8], legs: [-6, 12] } },
+      { t: 1, pose: {} },
+    ] }),
+  },
   tuck: {
     label: 'Tuck in the blanket', icon: '🛏️', group: 'Home', words: ['tuck', 'blanket', 'goodnight'], biped: true,
     params: { seconds: { label: 'Length (s)', min: 1, max: 6, step: 0.1, value: 2.4 }, repeats: { label: 'Repeat', min: 1, max: 1, step: 1, value: 1 } },
