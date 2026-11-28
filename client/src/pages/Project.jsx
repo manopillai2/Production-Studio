@@ -22,10 +22,13 @@ export function ProjectBar() {
   const current = route.stage ? tabFor(route.stage).key : null;
   return (
     <>
-      <select className="project-switch" aria-label="Switch project" value={route.projectId} onChange={(e) => openProject(Number(e.target.value), current)}>
-        {!episodes.some((e) => e.id === route.projectId) && <option value={route.projectId}>Loading…</option>}
-        {episodes.map((e) => <option key={e.id} value={e.id}>#{e.number} {e.title}</option>)}
-      </select>
+      <label className="project-pick" title="Switch to another project (you stay on the same stage)">
+        <span>Switch project</span>
+        <select className="project-switch" aria-label="Switch project" value={route.projectId} onChange={(e) => openProject(Number(e.target.value), current)}>
+          {!episodes.some((e) => e.id === route.projectId) && <option value={route.projectId}>Loading…</option>}
+          {episodes.map((e) => <option key={e.id} value={e.id}>#{e.number} {e.title}</option>)}
+        </select>
+      </label>
       <nav className="stage-tabs" aria-label="Project stages">
         {PROJECT_TABS.map((t) => {
           const s = episode?.progress.stages.find((x) => x.key === t.key);
