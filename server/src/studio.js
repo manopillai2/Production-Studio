@@ -1371,7 +1371,7 @@ export function registerStudio(app, ctx) {
     if (!FFMPEG) throw new HttpError(400, 'FFmpeg is not installed (winget install Gyan.FFmpeg).');
     if (!ep.master_audio_id) throw new HttpError(400, 'Approve the final audio in Stage 3 first.');
     if (one(`SELECT id FROM jobs WHERE episode_id=? AND type='render' AND status IN ('queued','running')`, epId)) throw new HttpError(409, 'An export is already running for this project.');
-    const width = Math.min(1920, Number(req.body.width) || 1280), height = Math.min(1080, Number(req.body.height) || 720);
+    const width = Math.min(3840, Number(req.body.width) || 1280), height = Math.min(2160, Number(req.body.height) || 720); // up to 4K (was clamped to 1080p, which mislabelled 4K renders)
     const fps = [24, 25, 30].includes(Number(req.body.fps)) ? Number(req.body.fps) : 30;
     const duration = Number(req.body.duration);
     if (!(duration > 0 && duration < 1200)) throw new HttpError(400, 'Invalid duration.');
