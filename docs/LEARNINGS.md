@@ -499,6 +499,8 @@ Traps found while building it:
 - **Sparkles must be big** (about 0.2 m at 6 m distance); 10 px stars are invisible to a toddler.
 - A "different direction" keeps the original: copy the project (`docs/project-07/cinematic/duplicate.mjs`); every new engine feature is opt-in per shot, so older projects render unchanged.
 
+- **A session hung while blocking on a render** (a 10-minute process wait never returned; the render itself finished). Start long renders detached and use a background watcher, never one long blocking wait.
+
 ## 14. Known limitations and ideas for later
 
 - Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).

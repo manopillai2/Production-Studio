@@ -77,7 +77,7 @@ const M_S = [-1.95, 0, -1.85], K_S = [0.8, 0, -1.55];
     sofa: prop('sofa', SOFA, 1.9, 0, { pop: p.map((t) => r2(rel(t, s0))) }),
     leo: leo(K_S, { rot: [0, -0.55, 0], gaze: look([SOFA_AT, 0], ['front', rel(p[0], s0) - 0.2], ['mom', rel(p[2], s0) + 0.35]), actions: [A('hop', rel(wt(3, 0), s0) - 0.12, { height: 0.09, seconds: 0.55 }), A('point', rel(p[0], s0) - 0.2, { points: 3, height: 'low', hand: 'right', seconds: Math.max(1.4, p[2] - p[0] + 0.7) })] }),
     mom: mom(M_S, { rot: [0, 1.0, 0], gaze: look(['leo', 0]), actions: [A('nod', 0.35, { nods: 1, amount: 10, seconds: 0.9 }), A('clap', Math.max(1.1, s1 - s0 - 1.35), { claps: 2, seconds: 1.3 })] }),
-  }, cam([K(0, [...full('leo'), ...SOFA_BOX], { yaw: 0.44, elev: -0.03 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...SOFA_BOX], { yaw: 0.2, elev: 0.0 })]), NIGHTL); }
+  }, cam([K(0, [...full('leo'), ...full('mom'), ...SOFA_BOX], { yaw: 0.4, elev: -0.03 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...SOFA_BOX], { yaw: 0.2, elev: 0.0 })]), NIGHTL); }
 { const s0 = st(4), s1 = st(5); const sits = [0, 1, 2].map((n) => wt(4, n));
   shot('B · Sit, sit, sit by my side!', 4, s0, s1, LIV(TV(), DARK, [SEATS_SOFA, spot([-0.6, 0.7, -2.9], { radius: 1.15, intensity: 10, cone: 0.13 }), twinkle([-0.6, 1.5, -2.7], { radius: 1.5 }), stars([-0.6, 1.0, -2.6], sits.map((t) => rel(t, s0)), { radius: 1.1, n: 16 })]), {
     ...livingProps(),
@@ -119,7 +119,7 @@ const bedSpot = (o = {}) => spot(BED_AT, { radius: 1.0, intensity: 11, cone: 0.1
     bed: prop('bed', BED, 1.64, Math.PI / 2, { pop: p.map((t) => r2(rel(t, s0))) }), teddy: prop('teddy', [-2.55, 0, -2.2], 0.39, 0.5),
     leo: leo([-0.55, 0, -1.9], { rot: [0, -1.85, 0], gaze: look([BED_AT, 0], ['front', rel(p[0], s0) - 0.2], ['mom', rel(p[2], s0) + 0.35]), actions: [A('hop', rel(wt(9, 0), s0) - 0.12, { height: 0.08, seconds: 0.5 }), A('pat', rel(p[0], s0) - 0.25, { hand: 'right', pats: 3, reach: 0.55, seconds: Math.max(1.4, p[2] - p[0] + 0.7) })] }),
     mom: mom([0.75, 0, -2.25], { rot: [0, -1.0, 0], gaze: look(['leo', 0]), actions: [A('nod', 0.35, { nods: 1, amount: 10, seconds: 0.9 }), A('clap', Math.max(1.1, s1 - s0 - 1.35), { claps: 2, seconds: 1.3 })] }),
-  }, cam([K(0, [...full('leo'), ...BED_BOX], { yaw: -0.2, elev: 0.04 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...BED_BOX], { yaw: -0.42, elev: 0.1 })]), NIGHTL); }
+  }, cam([K(0, [...full('leo'), ...full('mom'), ...BED_BOX], { yaw: -0.2, elev: 0.04 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...BED_BOX], { yaw: -0.42, elev: 0.1 })]), NIGHTL); }
 { const s0 = st(10), s1 = st(11); // low, beside the pillow: the stars come out as his eyes close
   shot('B · Rest your head and go to sleep!', 10, s0, s1, BEDR(FAN(), [LIE, BLANKET, spot([-1.5, 0.6, -2.55], { radius: 0.8, intensity: 5, cone: 0.1, color: '#c8d4ff' }), twinkle([-1.4, 1.7, -2.8], { radius: 1.5, n: 44, rate: 0.22, color: '#fff0a0' }), stars([-1.85, 1.2, -2.6], [rel(wt(10, 5), s0) + 0.2], { radius: 0.5, n: 18 })]), {
     ...bedProps(),
