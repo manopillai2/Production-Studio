@@ -157,6 +157,9 @@ function room(p) {
   noCollide(g); // the room itself is not an obstacle: the floor, walls and rug are what characters stand by and on
   if (R.counter) g.add(kitchenCounter(W, D, win)); // the worktop and cabinets ARE solid
   g.add(homely(p.style || 'living', D)); // the things that make it a home (round 6): along the walls, low and still
+  // time of day for a film-style shot: {ceil: glow, ceilColor, lamps: ×, dome: glow}
+  const M = p.mood;
+  if (M) { ceil.material.emissiveIntensity = M.ceil ?? 0.55; if (M.ceilColor) { ceil.material.emissive.set(M.ceilColor); ceil.material.color.set(M.ceilColor); } lamp.material.emissiveIntensity = M.dome ?? 0.6; g.traverse((o) => { if (o.isPointLight) o.intensity *= M.lamps ?? 1; }); }
   return { group: g, seats: {}, height: 0, pose() {}, onCamera, size: { w: W, d: D, h: H } };
 }
 

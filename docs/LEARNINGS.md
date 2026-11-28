@@ -480,6 +480,25 @@ General lessons from this round:
 
 **4K renders on this 8 GB laptop:** one run stalled at frame 3,066 (the headless browser reached ~5.7 GB). 4K now uploads frames in batches of 6; watch for a log that stops advancing for 4 minutes; to clear a stuck job, stop the export processes and restart the server. After a restart, `export.mjs` can print the OLD job's error although the new job succeeded: check the jobs table and ffprobe the newest folder.
 
+### Project 07 cinematic versions (28 Nov 2026): "mechanical and cold" → two film-style directions
+The user liked the 4K video's correctness but found it **mechanical and cold**, and flagged the cup (it hid the hand or the hand went through it).
+
+| What felt wrong | Cause | What fixed it |
+|---|---|---|
+| Cold, flat picture | One flat light, white glowing ceiling, no grade; every room looked the same | Per-shot key / fill / rim light (`lighting.cine`), room mood (ceiling, lamps), grade + bloom + vignette (`lighting.grade`), window light shafts and dust (`Cine.js`) |
+| Mechanical camera | Preset moves around everything in frame | Keyed camera (`camera.keys`): list what must be seen, the distance is solved exactly; eased moves, a slight float, rack focus (`camera.focus`) |
+| Statue-like characters | Heads fixed forward; no eye contact; perfectly still stance | Keyed gaze (`actor.gaze`: each other → the object → the viewer), slow weight shift (`actor.warm`) — `Perform.js` |
+| Cup hides the hand / goes through it | A fixed arm pose with the cup glued to the palm point | **Place the cup first, then bring the hands to its SIDES** (two-bone reach), measure the hand's skin vertices inside the cup and push out until none (`cup.cradle`; measured ≤1 mm). A child holds it in both hands; handover = new hands arrive before the old let go |
+| The thing being sung doesn't stand out | Same light on everything | Starlight style: a spotlight + stars + a small bounce exactly on the name |
+
+Traps found while building it:
+- **Captions cover bodies in close framing:** keep the bottom 30% of the half-frame free.
+- **A light from above-behind leaves faces black.** A character's light must come from the front; coloured spots on faces turn skin blue or purple — colour only the background.
+- **A held posture after a cut replays its entry** (she popped up and knelt again): give the action `offset` so it starts already down.
+- **A hand on a toddler's shoulder goes into the big head** while walking (measured 5 cm): use eye contact.
+- **Sparkles must be big** (about 0.2 m at 6 m distance); 10 px stars are invisible to a toddler.
+- A "different direction" keeps the original: copy the project (`docs/project-07/cinematic/duplicate.mjs`); every new engine feature is opt-in per shot, so older projects render unchanged.
+
 ## 14. Known limitations and ideas for later
 
 - Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).

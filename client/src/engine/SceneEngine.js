@@ -9,6 +9,8 @@ import { addFace, vocalEnvelope, mouthOpen, mouthShape } from './FaceRig.js';
 import { buildLandscape, blobShadowTexture, lookOf, SKY } from './Landscape.js';
 import { buildEquipment, beachBall } from './Playground.js';
 import { buildHome } from './Home.js';
+import { buildCine, cineCamera, CinePost, refPoint, span } from './Cine.js';
+import { perform } from './Perform.js';
 
 /** Shot start/end times from lyric timestamps (Stage 3). Gaps (instrumental breaks) belong to the shot before. */
 export function shotTimes(shots, timing, duration) {
@@ -345,7 +347,7 @@ export class SceneEngine {
     if (this.dof) this.dof.mat.uniforms.texel.value.set(1 / (w * pr), 1 / (h * pr));
     if (this.overlay) this.overlay.mat.uniforms.aspect.value = w / h;
   }
-  dispose() { this.rt?.dispose(); this.dofRT?.dispose(); this.pmrem?.dispose(); for (const e of this.envCache.values()) e.dispose?.(); this.renderer.dispose(); this.renderer.forceContextLoss?.(); }
+  dispose() { this.post?.dispose(); this.rt?.dispose(); this.dofRT?.dispose(); this.pmrem?.dispose(); for (const e of this.envCache.values()) e.dispose?.(); this.renderer.dispose(); this.renderer.forceContextLoss?.(); }
 
   /** Image-based light from this shot's sky and ground, so models get soft colour from their surroundings. */
   _envFor(land, preset) {
@@ -396,7 +398,7 @@ export class SceneEngine {
       // Playground equipment with moving parts (seesaw, swings, slide, merry-go-round), standing on the scenery.
       const equip = [];
       for (const e of Array.isArray(s.setting?.equipment) ? s.setting.equipment : []) {
-        const eq = buildEquipment(e) || buildHome(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
+        const eq = buildEquipment(e) || buildHome(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
         const p = e.pos || [0, 0, 0]; eq.group.position.y = surface(p[0], p[2]) + Number(p[1] || 0);
         eq.group.traverse((m) => { if (m.isMesh) { m.castShadow = !m.userData.noCast; m.receiveShadow = true; } }); // room walls and ceiling cast no shadow (the sun would darken the whole room)
         group.add(eq.group); equip.push(eq);
@@ -706,7 +708,7 @@ export class SceneEngine {
   /** Clearance check at song time t: which body parts go inside equipment, props, scenery, the other character or the ground. */
   clearanceAt(t, opts = {}) {
     const k = this.shotIndexAt(t); const g = this.groups[k]; if (!g) return { shot: k, hits: [] };
-    const { start, length: D } = this.times[k]; this._poseActors(g, Math.max(0, t - start), D);
+    const { start, length: D } = this.times[k]; this._poseActors(g, Math.max(0, t - start), D); perform(g, Math.max(0, t - start));
     const names = g.actors.map((a, i) => `${this._names?.[a.actor.card_id] || 'actor'}#${i}`);
     return { shot: k, hits: checkClearance(g, { ...opts, names }) };
   }
@@ -752,13 +754,17 @@ export class SceneEngine {
     this._poseActors(g, u, D);
     this._poseFaces(g, t);
     this._alive(g, t);
+    perform(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
     this._camera(g, u, D, g.camAdjust);
     this._skyInFrame(g);
     for (const eq of g.equip || []) eq.onCamera?.(this.camera); // rooms hide wall decorations seen from behind (Project 07)
     this._light(g);
     g.land?.update(t);
     const ap = this._aperture(g);
-    if (ap > 0 && this.dofRT) { // scene → colour + depth, then the blur pass to the screen / transition target
+    // A graded shot is drawn into a linear HDR picture first; bloom, colour and vignette are applied on the way out.
+    const grade = g.shot.lighting?.grade; let out = target;
+    if (grade) { this.post ||= new CinePost(); this.post.targets(this.dofRT.width, this.dofRT.height); out = this.post.hdr; }
+    if ((ap > 0 || grade) && this.dofRT) { // scene → colour + depth, then the blur pass to the screen / transition target
       this.renderer.setRenderTarget(this.dofRT); this.renderer.render(this.scene, this.camera);
       const U = this.dof.mat.uniforms; const H = this.dofRT.height;
       Object.assign(U.tColor, { value: this.dofRT.texture }); Object.assign(U.tDepth, { value: this.dofRT.depthTexture });
@@ -767,9 +773,12 @@ export class SceneEngine {
       // EVERY character is sharp (Mango was blurred when he stood a little behind or in front of Mira).
       const cam = this.camera.position; const fd = cam.distanceTo(this._lookAt || new THREE.Vector3()); let fn = fd, ff = fd; const wp = new THREE.Vector3();
       for (const a of g.actors) { if (a.sky || !a.holder.visible) continue; a.holder.getWorldPosition(wp); wp.y += a.h0 * a.holder.scale.y * 0.5; const d = cam.distanceTo(wp); if (d > fd * 2.5) continue; const r = Math.max(0.25, a.w0 * a.holder.scale.x * 0.6); fn = Math.min(fn, d - r); ff = Math.max(ff, d + r); }
+      const focus = g.shot.camera?.focus; // rack focus: [{t, at: point or {a, h}, depth}]
+      if (focus?.length) { const [A, B, w] = span(focus, u); const dist = (k) => cam.distanceTo(refPoint(g, k.at)); const mid = dist(A) + (dist(B) - dist(A)) * w; const half = ((A.depth ?? 0.7) + ((B.depth ?? 0.7) - (A.depth ?? 0.7)) * w) / 2; fn = mid - half; ff = mid + half; }
       U.focus.value = Math.max(0.05, fn); U.focusFar.value = ff;
       U.aperture.value = ap; U.maxR.value = H * 0.0095; // at most ~10 px of blur at 1080p
-      this.renderer.setRenderTarget(target); this.renderer.render(this.dof.scene, this.dof.camera);
+      this.renderer.setRenderTarget(out); this.renderer.render(this.dof.scene, this.dof.camera);
+      if (grade) this.post.render(this.renderer, this.post.hdr.texture, target, grade);
     } else {
       this.renderer.setRenderTarget(target);
       this.renderer.render(this.scene, this.camera);
@@ -999,7 +1008,7 @@ export class SceneEngine {
       a.holder.updateMatrixWorld(true);
       const hp = head.getWorldPosition(new THREE.Vector3()); const sp = singers[0].holder.position.clone().applyMatrix4(g.group.matrixWorld);
       let yaw = Math.atan2(sp.x - hp.x, sp.z - hp.z) - a.holder.rotation.y; yaw = Math.atan2(Math.sin(yaw), Math.cos(yaw));
-      yaw = Number.isInteger(a.actor.look_at) ? 0 : Math.max(-0.65, Math.min(0.65, yaw * 0.8));
+      yaw = Number.isInteger(a.actor.look_at) || a.actor.gaze ? 0 : Math.max(-0.65, Math.min(0.65, yaw * 0.8));
       const beat = Number(a.actor.listen) || 0.673; const nod = Math.max(0, Math.sin((Math.PI * (t - 0.455)) / beat)) ** 2 * 0.13;
       const fy = a.holder.rotation.y + yaw * w; const right = new THREE.Vector3(Math.cos(fy), 0, -Math.sin(fy)); const front = new THREE.Vector3(Math.sin(fy), 0, Math.cos(fy));
       const q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), yaw * w)
@@ -1145,7 +1154,9 @@ export class SceneEngine {
    * travels during the shot. Ground stays in the lower part of the picture, so the sky never swallows the frame.
    */
   _camera(g, u, D, adj = { dy: 0, toward: 0, yaw: 0 }) {
-    const c = g.shot.camera || {}; const preset = CAMERAS.includes(c.preset) ? c.preset : 'wide';
+    const c = g.shot.camera || {};
+    if (c.keys?.length) { g.group.updateMatrixWorld(true); const r = cineCamera(this.camera, g, c, u); this._lookAt = r.look; this._frameV = r.d * 0.7; this._shotSize = c.size || 'medium'; return; }
+    const preset = CAMERAS.includes(c.preset) ? c.preset : 'wide';
     const k = ease(u / D); const lin = Math.min(1, Math.max(0, u / D)); const cam = this.camera;
     cam.fov = Number(c.fov || 40); cam.updateProjectionMatrix();
     const vT = Math.tan((cam.fov * Math.PI) / 360); const aspect = cam.aspect || 16 / 9;
@@ -1229,8 +1240,9 @@ export class SceneEngine {
     // Rim light: from behind the subject, opposite the camera, a little above.
     const back = at.clone().sub(this.camera.position).setY(0).normalize();
     this.rim.position.copy(at).addScaledVector(back, 12).add(new THREE.Vector3(0, 7, 0)); this.rim.target.position.copy(at); this.rim.target.updateMatrixWorld();
-    const key = `${g.preset}|${sky.top}|${sky.haze}|${g.land?.groundColor}`;
-    if (this._lightKey === key) return;
+    const cine = g.shot.lighting?.cine;
+    const key = cine ? null : `${g.preset}|${sky.top}|${sky.haze}|${g.land?.groundColor}`;
+    if (key && this._lightKey === key) return;
     this._lightKey = key;
     const night = g.preset === 'night';
     this.scene.background = new THREE.Color(sky.horizon);
@@ -1239,6 +1251,13 @@ export class SceneEngine {
     this.sun.color.set(L.sun); this.sun.intensity = L.sunI * 1.05;
     this.rim.color.set(night ? '#AFC2FF' : '#FFF4E0'); this.rim.intensity = night ? 0.7 : 1.1;
     if (g.land) { this.scene.environment = this._envFor(g.land, g.preset); this.scene.environmentIntensity = night ? 0.3 : 0.55; }
+    if (!cine) return;
+    // the shot's own light plan: soft fill (sky / floor bounce), a key from one side, a rim from behind
+    if (cine.hemi) { this.hemi.color.set(cine.hemi.sky || '#ffffff'); this.hemi.groundColor.set(cine.hemi.ground || '#886655'); this.hemi.intensity = cine.hemi.i ?? 0.8; }
+    if (cine.sun) { this.sun.color.set(cine.sun.color || '#ffffff'); this.sun.intensity = cine.sun.i ?? 2; if (cine.sun.pos) this.sun.position.copy(at).addScaledVector(new THREE.Vector3(...cine.sun.pos).normalize(), 40); }
+    if (cine.rim) { this.rim.color.set(cine.rim.color || '#ffffff'); this.rim.intensity = cine.rim.i ?? 1; }
+    if (cine.env != null) this.scene.environmentIntensity = cine.env;
+    if (cine.bg) { this.scene.background = new THREE.Color(cine.bg); this.scene.fog.color.set(cine.bg); }
   }
 
   /**

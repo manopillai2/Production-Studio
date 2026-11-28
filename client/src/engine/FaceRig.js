@@ -737,6 +737,7 @@ export function addFace(obj, head, key, seed = 1, { quad = false, style = null }
   const rnd = (k) => { const x = Math.sin(seed * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
   const blinks = []; for (let t = 0.6 + rnd(0) * 2, k = 1; t < 600; k++) { blinks.push(t); if (rnd(k * 3) < 0.15) blinks.push(t + 0.32); t += 2.4 + rnd(k) * 2.6; }
   return {
+    mouth: () => head.localToWorld(L.mouth.pos.clone()), // where the lips are now (world), for a cup brought to them
     found: L.found, debug: { ...L.debug, mouth_layer: !!decalMesh, eyelid_layers: useEyeLayers, paint: painter ? painter.region : false },
     canvas,
     /** t = song time (s); open = mouth shape {open, wide, round, teeth} or a number 0..1; forceClose (tests) sets the eyelids directly. */
