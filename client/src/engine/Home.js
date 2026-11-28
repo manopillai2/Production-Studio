@@ -212,7 +212,7 @@ function homely(style, D) {
     bookcase(-3.3, 1.15, 1.45, C.white);
     sideboard(1.95, 1.25, C.wood, '#F7C795'); tableLamp(1.6, 0.68, z + 0.26, '#FFE3B0');
     add(cyl(0.07, 0.09, 0.2, C.sky), 2.25, 0.78, z + 0.26); [C.pink, C.yellow, C.coral].forEach((c2, i) => { add(cyl(0.006, 0.006, 0.18, C.green, 6), 2.18 + i * 0.07, 0.95, z + 0.26); add(ball(0.05, c2), 2.18 + i * 0.07, 1.05, z + 0.26); });
-    floorLamp(0.72, z + 0.34, '#FFD9A8'); basket(3.25, z + 0.42); blocks(-2.62, z + 0.55);
+    floorLamp(0.72, z + 0.34, '#FFD9A8'); basket(3.25, z + 0.42); blocks(-3.75, z + 0.85);
     photo(-3.55, 2.2, 0.34, 0.34, 'heart', C.wood); photo(-3.02, 2.38, 0.3, 0.3, 'sun', C.coral); photo(-2.5, 2.16, 0.36, 0.36, 'house', C.teal);
     clock(-0.6, 2.78); bunting(0.7, 3.9, 2.9);
   } else if (style === 'bedroom') {
@@ -394,7 +394,7 @@ function blanket(p) {
   const t2 = tex.clone(); t2.needsUpdate = true; t2.repeat.set(W / 0.5, L / 0.5);
   const geo = new THREE.PlaneGeometry(W, L, 16, 24); const base = geo.attributes.position.array.slice();
   const m = mesh(geo, new THREE.MeshStandardMaterial({ map: t2, roughness: 0.9, side: THREE.DoubleSide })); m.rotation.x = -Math.PI / 2; g.add(m);
-  const hem = mesh(new THREE.CylinderGeometry(0.035, 0.035, W, 12), '#FFF6E8'); hem.rotation.z = Math.PI / 2; g.add(hem);
+  const hem = mesh(new THREE.CylinderGeometry(p.hem ?? 0.035, p.hem ?? 0.035, W, 12), '#FFF6E8'); hem.rotation.z = Math.PI / 2; g.add(hem);
   noCollide(g); const bump = p.bump ?? 0.16; // how much the quilt rises over the body
   const cover = p.cover || { at: 0, dur: 1.5 };
   return {

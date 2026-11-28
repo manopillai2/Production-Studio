@@ -39,7 +39,7 @@ const SOFA = [-0.6, 0, -3.25], SEAT_Y = 0.42;
 const TV = (on) => ({ type: 'tv', pos: [3.55, 0, -0.55], rot_y: -1.27, ...(on != null ? { on: { at: on } } : {}) });
 const TV_SCREEN = [3.5, 0.95, -0.53];
 const TV_BOX = [[3.75, 1.35, -1.3], [3.3, 0, 0.2]]; // the whole TV in frame
-const SEATS_SOFA = { type: 'seats', pos: SOFA, seats: { a: { pos: [-0.4, SEAT_Y, 0.31] }, b: { pos: [0.38, SEAT_Y, 0.41] } } }; // a: Mommy, knees just past the front edge; b: the toddler perched at the front, legs dangling
+const SEATS_SOFA = { type: 'seats', pos: SOFA, seats: { a: { pos: [-0.4, SEAT_Y, 0.31] }, b: { pos: [0.46, SEAT_Y, 0.42] } } }; // a: Mommy, knees just past the front edge; b: the toddler perched at the front, legs dangling
 const livingProps = (plant = true) => [prop(CARD.sofa, SOFA, 1.9), ...(plant ? [prop(CARD.plant, [-2.25, 0, -3.35], 0.89, 0.3)] : [])];
 // bedroom: bed head against the back wall, a bedside table, the fan on the right facing the room
 const BED = [-1.4, 0, -2.6], MATTRESS_Y = 0.42; // side-on: the footboard never hides the child
@@ -106,8 +106,8 @@ const M_S = [0.75, 0, -1.9], K_S = [-1.65, 0, -1.55];
   const sits = [0, 1, 2].map((n) => wt(4, n));
   shot('Sit, sit, sit by my side! (together on the sofa)', 4, 4, s0, st(5), [ROOM('living'), TV(), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
-    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' }), A('pat', rel(sits[0], s0) - 0.15, { base: 'sitShort', hand: 'left', pats: 3, reach: 0.15, seconds: Math.max(1.4, sits[2] - sits[0] + 0.6) }), A('sway', rel(wt(4, 3), s0), { base: 'sitShort', beats: 4, seconds: 4 * BEAT })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
+    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.06 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' }), A('pat', rel(sits[0], s0) - 0.15, { base: 'sitShort', hand: 'left', pats: 3, reach: 0.15, seconds: Math.max(1.4, sits[2] - sits[0] + 0.6) }), A('sway', rel(wt(4, 3), s0), { base: 'sitShort', beats: 4, seconds: 4 * BEAT })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.1, height: -0.2 }, morning); }
 
 // ---- Learning 2: TV ----
@@ -146,9 +146,9 @@ const M_B = [0.15, 0, -2.0], K_B = [-0.65, 0, -1.4];
   ], { preset: 'group', size: 'full', yaw: -0.4, height: -0.1, include: BED_BOX }, evening); }
 { const s0 = st(10); // "Rest your head and go to sleep!" — Leo lies down, Mommy tucks the quilt up to his chin
   shot('Rest your head and go to sleep! (tucked in)', 10, 10, s0, st(11), [ROOM('bedroom'), FAN(), NIGHT, LIE,
-    { type: 'blanket', pos: [BED[0] + 0.3, MATTRESS_Y + 0.02, BED[2]], rot_y: Math.PI / 2, w: 0.85, l: 0.85, color: '#B79CFF', bump: 0.25, cover: { at: 0.6, dur: 2.0 } }], [
+    { type: 'blanket', pos: [BED[0] + 0.42, MATTRESS_Y + 0.02, BED[2]], rot_y: Math.PI / 2, w: 0.85, l: 0.72, hem: 0.018, color: '#B79CFF', bump: 0.25, cover: { at: 0.6, dur: 2.0 } }], [
     ...bedProps(),
-    leo([BED[0], 0, BED[2]], { sleep_from: +wt(10, 5).toFixed(2), ride: { equip: 3, seat: 'lie', lift: 0.08 }, actions: [hold('lie', 30)] }),
+    leo([BED[0], 0, BED[2]], { sleep_from: +wt(10, 5).toFixed(2), ride: { equip: 3, seat: 'lie', lift: 0.11 }, actions: [hold('lie', 30)] }),
     mommy([-1.35, 0, -3.4], { rot: [0, 0, 0], look_at: 2, actions: [A('tuck', 0.4, { seconds: 2.6 }), A('nod', 3.4, { nods: 1, amount: 10, seconds: 1.2 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.05, height: 1.2, include: BED_BOX }, evening); }
 
@@ -269,14 +269,14 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
 { const s0 = 143.6; // cuddled up on the sofa, they wave goodbye to the viewer
   shot('Outro · cosy on the sofa, waving goodbye', 24, 24, s0, 153.5, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
-    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, actions: [hold('sitRelax', 30, { short: 'yes' }), A('wave', 2.6, { base: 'sitShort', hand: 'left', waves: 4, seconds: 2.8 }), A('wave', 6.4, { base: 'sitShort', hand: 'left', waves: 3, seconds: 2.4 })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
+    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.06 }, actions: [hold('sitRelax', 30, { short: 'yes' }), A('wave', 2.6, { base: 'sitShort', hand: 'left', waves: 4, seconds: 2.8 }), A('wave', 6.4, { base: 'sitShort', hand: 'left', waves: 3, seconds: 2.4 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.05, height: -0.2 }, evening); }
 { const s0 = 153.5; // the whole warm living room: the camera rises slowly; the end card
   shot('Outro · the warm living room (end card)', 24, 24, s0, 164.64, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
-    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
+    leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.06 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' })] }),
   ], { preset: 'group', size: 'full', distance: 1.4, height: 0.0, transition: 'dissolve', dof: 'off', include: [[-2.3, 0.9, -3.4], ...TV_BOX] }, evening); }
 
 // ---------- the other one is always there: listening, then delighted (user review, round 6) ----------
