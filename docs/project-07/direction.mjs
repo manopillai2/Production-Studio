@@ -291,8 +291,8 @@ mommyListens('Oh, a fan!', [0.0, 0, -2.35], 0.75);
 mommyListens('Oh, a fridge!', [0.55, 0, -2.55], -1.0, 'nod');
 mommyListens('Oh, a cup!', [0.45, 0, -1.55], 1.0, 'clap');
 find('Oh, a cup!').camera = { transition: 'cut', preset: 'group', size: 'full', yaw: 0.1, height: -0.35 };
-mommyListens('Recap · Sofa', [-0.15, 0, -1.7], 0.5, 'nod');
-mommyListens('Recap · …bed', [-0.45, 0, -1.55], 0.6, 'nod');
+mommyListens('Recap · Sofa', [-2.3, 0, -1.35], 1.0, 'nod'); // beside, never in front of the named object
+mommyListens('Recap · …bed', [1.35, 0, -2.0], -0.5, 'nod');
 mommyListens('Recap · Fridge', [-0.7, 0, -1.9], 0.8, 'clap');
 // Leo's delight as each object is named
 for (const [title, line, word] of [['This is a sofa', 2, 3], ['This is a TV', 5, 3], ['This is a bed', 8, 3], ['This is a fan', 11, 3], ['This is a fridge', 14, 3]]) {
