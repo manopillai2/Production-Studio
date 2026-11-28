@@ -7,6 +7,7 @@ import { getSetting, setSetting } from './db.js';
 import { STORAGE_DIR } from './paths.js';
 import { langName, isEnglish } from './langs.js';
 import { MOVE_CATALOG } from '../../client/src/engine/moveCatalog.js';
+import { standardsPrompt } from './standards/libraries.js';
 
 export const TOOLS = [
   { id: 'claude', stage: 'assistant', label: 'Claude', key: 'ANTHROPIC_API_KEY', implemented: true, signup: 'https://console.anthropic.com/settings/keys',
@@ -140,6 +141,7 @@ Write simple, singable, joyful lyrics with rhyme, repetition and a catchy chorus
 Song language: ${en ? 'English only.' : `${L} only. Use natural, simple, spoken-style ${L} that small children understand, written in ${L} script, rhyming in ${L}. For every line also give its English meaning so the producer can follow along (the English is never sung).`}
 Target video length: about ${secs} seconds (≈ ${Math.max(4, Math.round(secs / 4))} sung lines at ~4 seconds per line, including repeated choruses).
 Every line gets a short action cue in English describing what happens on screen (this drives the animation).
+${standardsPrompt('lyrics', episode.id)}
 Recurring characters/places the channel already owns (prefer them when they fit): ${library || 'none yet'}.
 Reply with ONLY a JSON object: {"reply": short friendly message in English saying what you did or answering the question, "lyrics": {"title": string, "sections": [{"type": "intro"|"verse"|"chorus"|"bridge"|"outro", "label": string, "lines": [${lineShape}]}]} or null}.
 When you change or create lyrics, return the COMPLETE song. Use null only when the user just asks a question.${world ? `\n\n${worldText(world)}\nKeep the words, places, characters and mood consistent with this world.` : ''}`;
@@ -200,7 +202,8 @@ Library the channel already owns: ${library || 'none'}.
 If a library item fits, REUSE it: set "reuse" to its exact library name and leave "spec" null.
 Otherwise create a first design that follows the world style guide and is unique in this world.
 Reply with ONLY JSON: {"items": [{"kind": "character"|"location"|"prop", "name": short name, "appears_in": quoted lyric line, "reuse": string|null, "spec": {${specFields('character')}} for characters, {${specFields('location')}} for locations/props, or null}]}.
-Max 5 characters, 3 locations, 4 props.`;
+Max 5 characters, 3 locations, 4 props.
+${standardsPrompt('art')}`;
   return claudeJSON(system, [], `Lyrics:\n${lyricsText}`);
 }
 
@@ -219,7 +222,8 @@ If the user describes or names a character or place, include it (even if the lyr
 My World library (reuse candidates): ${library || 'none'}. If a library item fits, set "reuse_name" to its exact name.
 For every asset give: "usages" = the line numbers (0-based) where it appears or should be visible; "signature_features" for recurring characters (1-2 unmistakable features, e.g. one crescent-shaped ear and one golden front paw); and a first Meshy prompt.
 ${MESHY_RULES}
-Reply with ONLY JSON: {"items": [{"kind": "character"|"location"|"prop", "name": string, "description": one sentence, "usages": [int], "signature_features": string, "reuse_name": string|null, "meshy_prompt": string, "texture_prompt": string}]}. Max 6 characters, 3 locations, 5 props.`;
+Reply with ONLY JSON: {"items": [{"kind": "character"|"location"|"prop", "name": string, "description": one sentence, "usages": [int], "signature_features": string, "reuse_name": string|null, "meshy_prompt": string, "texture_prompt": string}]}. Max 6 characters, 3 locations, 5 props.
+${standardsPrompt('art')}`;
   return claudeJSON(system, [], lines.map((l, i) => `${i}: ${l}`).join('\n'));
 }
 
@@ -256,6 +260,7 @@ export async function designAssistant({ item, spec, history, message, channel, w
   const system = `You are the ${isChar ? 'character' : 'set'} designer for "${channel.name}", a children's animated nursery-rhyme channel with ONE consistent, recognizable visual world.
 ${worldText(world)}
 You develop "${item.name}" (${item.kind}) with the user. When several reference images of ${item.name} are given, combine them into ONE coherent design (take the best features of each). Keep everything the user did not ask to change.
+${standardsPrompt('art')}
 Reply with ONLY JSON: {"reply": short message explaining the design or change, "spec": {${specFields(isChar ? 'character' : 'location')}}}. Always return the full spec.`;
   const text = `Current design spec:\n${JSON.stringify(spec || {})}\nItem description: ${item.description || '-'}
 Attached images: ${refImages.length ? `the first ${refImages.length} are the user's reference images for ${item.name}` : 'no reference images for this item yet'}${styleImages.length ? `; the last ${styleImages.length} are locked designs from the world, for STYLE only (do not copy their characters)` : ''}.
@@ -267,6 +272,7 @@ My request: ${message}`;
 export async function musicAssistant({ channel, episode, lyricsText, brief, history, message, world }) {
   const system = `You are the music director for "${channel.name}", a channel of original nursery rhymes for ages 1–5. This song is in ${langName(episode.language)}.
 Recommend music directions that fit the lyrics and a ${episode.target_duration || 60}-second video. Mix Indian (Carnatic/folk) and Western kids-pop ideas where they suit.
+${standardsPrompt('music', episode.id)}
 Reply with ONLY JSON: {"reply": short message, "options": [{"title", "style", "tempo_bpm": number, "key", "time_signature", "mood", "instruments": [string], "vocal" (who sings and how), "structure" (e.g. "intro 4 bars, verse, chorus x2, outro"), "music_ai_prompt" (a ready-to-paste prompt for an AI song generator, without the lyrics)}]}. Give 3 options unless asked otherwise.${world ? `\n\n${worldText(world)}\nKeep the words, places, characters and mood consistent with this world.` : ''}`;
   const ctx = `Lyrics:\n${lyricsText}\n\nCurrent options: ${JSON.stringify(brief?.options || [])}`;
   return claudeJSON(system, history, `${ctx}\n\nMy request: ${message || 'Recommend music for this song.'}`);
@@ -285,6 +291,8 @@ KIDS-FIRST DIRECTION (learned from our reviews; follow strictly):
 - Keep characters an arm's length apart; nobody blocks another character from the camera.
 - Nothing may go through anything: riders sit ON seats, characters stand ON the floor.
 - Bright day or golden light; the same action for the same chorus words every time, from new camera angles.
+- When the subject spins, the camera stays still. Clean cuts; a dissolve only for slow calm moments.
+${standardsPrompt('direction', episode.id)}
 Every shot MUST have a setting: it is the landscape the characters live in. The setting model is scaled to a landscape ${16} m across (setting_scale multiplies that, 0.5–2.5), centred on the origin; optional setting_rot_y (radians) turns it and setting_offset [x,y,z] shifts it (negative y sinks it). Keep the same setting across consecutive shots unless the lyrics move to a new place, and keep lighting consistent with the song (a night song stays night).
 Scene: units are metres. The camera sits on the +z side looking toward -z, and frames the characters automatically by their real size (see SHOT SIZE). Characters are 1.5 m tall at scale 1, props about 0.9 m, sky objects about 1.4 m. Ground actors stand ON the landscape surface automatically: give pos [x, 0, z] with x between -4 and 4 and z between -3 and 2 (y = height above the ground, normally 0). Sky actors (sun, moon, stars, clouds, birds…) use y 2.5–5 (height above the landscape) and z -3 to -6. Put characters where the landscape gives them something to do (on the hilltop, by the bridge, in the bedroom), group them so they read clearly, and turn them (rot_y) toward each other or the camera. Only stars and lights twinkle; characters sway, bounce, spin or stand.
 Only cast assets that fit the line being sung — but if the director's note asks for a character in a shot (for example "dogs visible in the background"), follow the note: it overrides the lyric usage list.

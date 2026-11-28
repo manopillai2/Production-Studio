@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 import { askReference } from '../reference.jsx';
 import { useStudio, useAction, Assistant, Placeholder, useCopy, ReviewBanner, mmss } from '../ui.jsx';
@@ -9,6 +10,8 @@ export default function StageMusic() {
   const { episode, setEpisode, health, go } = useStudio();
   const [act, busy] = useAction();
   const copy = useCopy();
+  const [suffix, setSuffix] = useState(''); // studio standards for music prompts (age group, gentle delivery)
+  useEffect(() => { api.get(`/api/standards/projects/${episode.id}`).then((r) => setSuffix(r.musicSuffix)).catch(() => {}); }, [episode.id]);
   const brief = episode.music_brief || {};
   const options = brief.options || [];
   const chosen = Number.isInteger(brief.chosen) ? options[brief.chosen] : null;
@@ -60,8 +63,8 @@ export default function StageMusic() {
                   <div className="small muted"><b>Structure:</b> {o.structure}</div>
                   <div className="row wrap">
                     {brief.chosen !== i && <button className="btn small approve" onClick={() => act(async () => setEpisode(await api.put(`/api/episodes/${episode.id}/music/choose`, { index: i })), `“${o.title}” chosen`)}>Choose this</button>}
-                    <button className="btn small" onClick={() => copy(o.music_ai_prompt, 'Music prompt copied')}>📋 Copy prompt</button>
-                    <button className="btn small" onClick={() => copy(`${o.music_ai_prompt}\n\nLyrics:\n${lyricsText}`, 'Prompt + lyrics copied')}>📋 Prompt + lyrics</button>
+                    <button className="btn small" onClick={() => copy(`${o.music_ai_prompt}. ${suffix}`, 'Music prompt copied')}>📋 Copy prompt</button>
+                    <button className="btn small" onClick={() => copy(`${o.music_ai_prompt}. ${suffix}\n\nLyrics:\n${lyricsText}`, 'Prompt + lyrics copied')}>📋 Prompt + lyrics</button>
                   </div>
                 </div>
               ))}

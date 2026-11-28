@@ -748,3 +748,17 @@ details.director-result > summary { cursor: pointer; padding: 2px 0; }
 .place-preview canvas { width: 100%; height: 100%; display: block; }
 .place-overlay { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 12px; text-align: center; padding: 10px; background: rgba(15, 26, 36, 0.55); }
 .place-why { margin: 0; }
+
+/* ---------- studio standards ---------- */
+.std-status { display: inline-block; font-size: 10.5px; font-weight: 600; padding: 1px 8px; border-radius: 99px; background: var(--orange-soft); color: var(--orange-text); }
+.std-status.good { background: var(--green-soft); color: var(--green); }
+.std-status.bad { background: var(--red-soft); color: var(--red); }
+.std-scroll { overflow: auto; max-height: 70vh; }
+.std-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.std-table th, .std-table td { text-align: left; vertical-align: top; padding: 5px 8px; border-bottom: 1px solid var(--divider); }
+.std-styles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-bottom: 8px; }
+.std-style { border: 1px solid var(--border); border-radius: var(--radius-md); padding: 8px; display: flex; flex-direction: column; gap: 4px; }
+.std-style.primary { border-color: var(--teal); background: var(--teal-soft); }
+.std-style.secondary { border-color: var(--teal-border); background: var(--accent-bg); }
+.std-block { border-top: 1px solid var(--divider); padding: 8px 0; }
+.std-pre { background: var(--inset); padding: 8px; border-radius: var(--radius-sm); font-size: 11px; overflow: auto; max-height: 40vh; white-space: pre-wrap; }

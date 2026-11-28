@@ -18,6 +18,7 @@ Contents
 12. Checklist for the next project
 13. Round 3: making movement and singing feel real
 14. Known limitations and ideas for later
+15. Studio standards: approval, archive, evidence and screening
 
 ---
 
@@ -513,3 +514,18 @@ Traps found while building it:
 - No "duplicate project" button yet (Project 06 used a script).
 - 4K export is missing from the UI.
 - Claude token usage isn't tracked.
+
+## 15. Studio standards: approval, archive, evidence and screening (28 November 2026)
+Rules: `docs/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/testing/standards.mjs` (copy of storage, never the real data).
+
+| What happened | Why | What to do |
+|---|---|---|
+| `studio.sqlite` is committed to git | Anything stored there is pushed | Billing and licensing records go in `governance.sqlite` and `storage/evidence/` (git-ignored, so **only a backup protects them**) |
+| A download route could reach other files in `storage` through a `..` folder name | `path.basename('..')` is still `..` | Validate IDs against their exact shape (64 hex) AND check the resolved path stays inside the folder; test with `%2e%2e` |
+| The server was reachable from the network, with no login | `app.listen(port)` uses every interface | Listen on `127.0.0.1` and `::1`. With only IPv4, `localhost` calls waited about 2 s |
+| Calling read-only files "immutable" would be false | Windows attributes can be removed | Say "tamper-evident"; true immutability needs WORM storage |
+| A manual "passed" could carry to a re-exported video | Results were about a particular video | Tie manual results and reviews to the export job id |
+| Several new screens looked unstyled | A chained shell command stopped at a failed patch, so the CSS was never appended | After chained edits, check each step happened; look at screenshots |
+| A panel opened below a long list and seemed not to work | It was off-screen | Put detail panels above long tables |
+| Automatic checks cannot judge learning, comfort, contact or similarity | They measure only files and numbers | Leave them "manual review required"; never auto-pass |
+| Long work was interruptible | VS Code or a session can stop | Named task folder with `RESUME.md` and a copy-paste prompt, written before coding |

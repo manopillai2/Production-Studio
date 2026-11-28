@@ -18,6 +18,7 @@ import { registerStudio } from './studio.js';
 import { seedSkySample } from './samples.js';
 import { flagStages } from './model.js';
 import { currentProfile, saveProfile } from './style.js';
+import { registerStandards } from './standards/routes.js';
 
 const PORT = Number(process.env.PORT || 5175);
 const app = express();
@@ -230,6 +231,7 @@ app.put('/api/items/:id', h((req) => {
 app.delete('/api/items/:id', h((req) => {
   const used = all('SELECT episode_id FROM episode_cast WHERE item_id=?', +req.params.id);
   if (used.length) throw new HttpError(409, `This is used in ${used.length} project(s). Remove it from those projects first.`);
+  if (one(`SELECT id FROM item_versions WHERE item_id=? AND status='approved'`, +req.params.id)) throw new HttpError(409, 'This item has an approved version. Un-approve it first; approved masters are never removed by accident.');
   run(`DELETE FROM assets WHERE owner_type='version' AND owner_id IN (SELECT id FROM item_versions WHERE item_id=?)`, +req.params.id);
   run('DELETE FROM chat_messages WHERE scope=?', `item:${+req.params.id}`);
   run('DELETE FROM items WHERE id=?', +req.params.id);
@@ -906,6 +908,9 @@ app.post('/api/generate/video', h(async (req) => providers.generateVideo(req.bod
 // ---------- Stages 2–5 (asset cards, Build Locally, Local AI, Meshy, timing, 3D shots, export) ----------
 registerStudio(app, { h, need, HttpError, upload, touchEpisode, findMatch, libraryText, worldContext, worldContextFull, worldFor, cleanupTmp });
 
+// ---------- studio standards: direction, evidence, screening, quality checks, approval, archive, backups ----------
+registerStandards(app, { h, upload });
+
 // ---------- static ----------
 app.use('/media', express.static(MEDIA_DIR, { fallthrough: false }));
 if (fs.existsSync(CLIENT_DIST)) {
@@ -934,7 +939,10 @@ meshy.resumeJobs();      // polls already-submitted Meshy tasks only — never s
 localai.stopStaleJobs();
 if (process.env.SKIP_SAMPLE !== '1') try { const s = seedSkySample(); if (s) console.log('  Added the sample project “Look Up at the Sky” (built locally, no paid calls).'); }
 catch (e) { console.error('  Could not create the sample project:', e.message); }
-app.listen(PORT, () => {
+// This computer only: the studio has no login and now holds licensing and billing evidence. Set HOST to change it.
+// Both loopback addresses: with only 127.0.0.1, programs that try "localhost" as ::1 first wait about 2 s.
+if (!process.env.HOST) app.listen(PORT, '::1').on('error', () => { /* no IPv6 on this computer */ });
+app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
   console.log(`\n  Rhymes Automation API on http://localhost:${PORT}`);
   if (fs.existsSync(CLIENT_DIST)) console.log(`  Open the studio:  http://localhost:${PORT}\n`);
   console.log(`  FFmpeg: ${FFMPEG ? 'found' : 'NOT FOUND (export disabled)'}   Paid generation: ${providers.providerStatus().paidGenerationEnabled ? 'ON' : 'off'}`);

@@ -1,6 +1,9 @@
 # Work in progress — read this first after any interruption
 
-Last updated: 2026-11-28, round 6 video delivered (Claude, Project 06)
+## "production studio enhancement": DONE (28 Nov 2026), awaiting the user's decisions
+Summary, limits, tests and backlog: `docs/production-studio-enhancement/SUMMARY.md`. Standards: `docs/STUDIO-STANDARDS.md`.
+Open for the user: backup folder (none yet), licensing evidence, approving the signature direction, WORM storage and screening services.
+Nothing was approved, published or archived. The sections below are finished projects awaiting the user's review.
 
 ## Current task
 **Project 06 (episode id 17) — round 5 fixes from the user's screenshots** (`screenshots/`), then a final 1080p render and a review of the finished video.

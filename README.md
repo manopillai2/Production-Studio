@@ -60,6 +60,14 @@ The **Meshy calls logged** counter at the top of Stage 2 stays at **0** for all 
 Every saved asset keeps its **recipe and revision history**. Use **My World → item → Open for revision** to reopen it in a project; saving adds a new version to the same asset.
 Exported `.glb` files include their materials and any embedded textures (the hill, meadow and moon use procedural PNG textures).
 
+## Studio standards, approval and archive
+Rules for every rhyme: `docs/STUDIO-STANDARDS.md`.
+- **Project → Release & Archive:** plan (age group, objective, direction, camera), quality checks, copyright risk screening, final approval and archive, YouTube check and monitoring records.
+- **Studio Standards** (sidebar): direction and camera libraries, assets and licensing evidence, character bible, snapshots, backups, copyright incidents, settings.
+- Snapshots are read-only and tamper-evident, **not** immutable. Set a backup folder on another drive: private records, evidence and archives are not in git.
+- The server listens on this computer only (`HOST` changes that).
+- Test on a copy: `node tools/testing/standards.mjs . <empty-folder>`.
+
 ## World Style (My World → World Style)
 
 This is the single place for your world's visual rules: characters, faces, fur, scenery, colour, light and 3D quality. Each save keeps the previous version (the last 30), and you can restore any of them.

@@ -75,6 +75,7 @@ export function probe(file) {
       width: v?.width ?? null,
       height: v?.height ?? null,
       duration: Number.isFinite(dur) && dur > 0.05 ? dur : null,
+      tags: j.format?.tags || {},
     };
   } catch { return {}; }
 }

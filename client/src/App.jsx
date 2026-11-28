@@ -9,6 +9,7 @@ import Connections from './pages/Connections.jsx';
 import MotionLibrary from './pages/MotionLibrary.jsx';
 import AnimationStudio from './pages/AnimationStudio.jsx';
 import WorldStyle from './pages/WorldStyle.jsx';
+import Standards from './pages/Standards.jsx';
 import Icon, { AppMark } from './icons.jsx';
 import { ReferenceHost } from './reference.jsx';
 
@@ -69,6 +70,7 @@ export default function App() {
     case 'world': pageEl = <WorldStyle />; title = 'My World · World Style'; break;
     case 'channel': pageEl = <Channel />; title = 'Channel Identity'; break;
     case 'connections': pageEl = <Connections />; title = 'AI Connections'; break;
+    case 'standards': pageEl = <Standards />; title = 'Studio Standards'; break;
     default: pageEl = <Projects />; title = 'Projects';
   }
   const navLink = (id, icon, label) => <a href={`#/${id}`} className={route.page === id ? 'active' : ''}><Icon name={icon} />{label}</a>;
@@ -87,6 +89,7 @@ export default function App() {
             {route.page === 'project' && episode && (
               <div className="nav-project">
                 <div className="nav-project-title">#{episode.number} {episode.title}</div>
+                <a href={`#/project/${episode.id}/release`} className={route.stage === 'release' ? 'active' : ''} style={{ order: 1 }}><span className="stage-dot">6</span>Release & Archive</a>
                 {STAGES.map((s) => {
                   const st = episode.progress.stages.find((x) => x.key === s.key);
                   return (
@@ -109,6 +112,7 @@ export default function App() {
             <div className="nav-group">Settings</div>
             {navLink('channel', 'palette', 'Channel Identity')}
             {navLink('connections', 'plug', 'AI Connections')}
+            {navLink('standards', 'check', 'Studio Standards')}
           </nav>
           <div className="sidebar-foot">
             {health && (

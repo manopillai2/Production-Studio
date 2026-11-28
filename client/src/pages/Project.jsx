@@ -8,6 +8,7 @@ import StageMusic from '../stages/StageMusic.jsx';
 import StageAnimate from '../stages/StageAnimate.jsx';
 import StageExport from '../stages/StageExport.jsx';
 import StageGuide from '../stages/StageGuide.jsx';
+import StageRelease from '../stages/StageRelease.jsx';
 import Icon from '../icons.jsx';
 
 export const STAGES = [
@@ -25,7 +26,8 @@ export default function Project() {
   const key = route.stage === 'assemble' ? 'animate' : route.stage; // old links
   const idx = Math.max(0, STAGES.findIndex((s) => s.key === key));
   const stage = STAGES[idx];
-  const Stage = { lyrics: StageLyrics, cast: StageCast, music: StageMusic, animate: StageAnimate, export: StageExport }[stage.key];
+  const release = key === 'release'; // standards: plan, checks, approval and archive
+  const Stage = release ? StageRelease : { lyrics: StageLyrics, cast: StageCast, music: StageMusic, animate: StageAnimate, export: StageExport }[stage.key];
 
   return (
     <div className="stack">
@@ -33,25 +35,27 @@ export default function Project() {
         {STAGES.map((s, i) => {
           const st = episode.progress.stages.find((x) => x.key === s.key);
           return (
-            <button key={s.key} className={`step ${i === idx ? 'current' : ''} ${st?.done ? 'done' : ''} ${st?.review ? 'review' : ''}`} onClick={() => openProject(episode.id, s.key)} title={st?.review ? `Needs review: ${st.review}` : ''}>
+            <button key={s.key} className={`step ${!release && i === idx ? 'current' : ''} ${st?.done ? 'done' : ''} ${st?.review ? 'review' : ''}`} onClick={() => openProject(episode.id, s.key)} title={st?.review ? `Needs review: ${st.review}` : ''}>
               <span className="step-no">{st?.review ? '!' : st?.done ? <Icon name="check" size={13} /> : s.n}</span>
               <span className="step-text"><b><Icon name={s.icon} size={13} /> {s.label}</b><small>{st?.review ? 'Needs review' : st?.detail}</small></span>
               <span className={`step-bar ${st?.done ? 'done' : i === idx ? 'current' : ''}`} />
             </button>
           );
         })}
+        <button className={`btn small ${release ? 'on' : ''}`} onClick={() => openProject(episode.id, 'release')}>Release & Archive</button>
         <button className={`btn small settings-toggle ${showSettings ? 'on' : ''}`} onClick={() => setShowSettings(!showSettings)}><Icon name="settings" size={13} /> Settings</button>
       </div>
       {showSettings && <ProjectSettings />}
 
-      <StageGuide stage={stage.key} />
-      <Stage key={`${episode.id}-${stage.key}`} />
+      {!release && <StageGuide stage={stage.key} />}
+      <Stage key={`${episode.id}-${release ? 'release' : stage.key}`} />
 
-      <div className="row stage-nav">
+      {!release && <div className="row stage-nav">
         {idx > 0 && <button className="btn" onClick={() => openProject(episode.id, STAGES[idx - 1].key)}>← {STAGES[idx - 1].n}. {STAGES[idx - 1].label}</button>}
         <span className="grow" />
         {idx < STAGES.length - 1 && <button className="btn primary" onClick={() => openProject(episode.id, STAGES[idx + 1].key)}>Next: {STAGES[idx + 1].n}. {STAGES[idx + 1].label} →</button>}
-      </div>
+        {idx === STAGES.length - 1 && <button className="btn primary" onClick={() => openProject(episode.id, 'release')}>Next: Release & Archive →</button>}
+      </div>}
     </div>
   );
 }

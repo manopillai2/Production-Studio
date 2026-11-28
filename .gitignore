@@ -26,3 +26,11 @@ storage/media/exports/episode-17/*/*.mp4
 storage/media/exports/episode-18/2026-*/*.mp4
 storage/media/exports/episode-18/*.mp4
 storage/media/exports/episode-18/final/*4K.mp4
+
+# Studio standards: private records and large copies (back these up with the studio's backup, not git)
+storage/governance.sqlite*
+storage/evidence/
+storage/archive/
+storage/screening/
+storage/incidents/
+storage/secrets*.json
