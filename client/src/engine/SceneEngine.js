@@ -434,7 +434,7 @@ export class SceneEngine {
           const seed = Number(a.card_id || 0) * 7 + shots.indexOf(s) * 3 + actors.length;
           const body = await this._body(a, asset, rigAsset, this.times[shots.indexOf(s)]?.length || 4, seed, s.title).catch((e) => { this.warnings.push(`Shot “${s.title}”: ${asset.name}'s rig could not be animated (${e.message}).`); return null; });
           if (body) {
-            const face = a.face !== false ? addFace(body.obj, body.head, `${asset.card_id}:${body.key}`, seed, { quad: body.rig.quad }) : null; // before posing: needs the rest pose
+            const face = a.face !== false ? addFace(body.obj, body.head, `${asset.card_id}:${body.key}`, seed, { quad: body.rig.quad, style: a.mouth_style }) : null; // before posing: needs the rest pose
             const w = this._wrap(group, body.obj, a, body.mixer, 1, asset.kind);
             w.usages = asset.usages || []; if (face) w.face = face;
             w.body = body; w.autoLabel = body.label;
@@ -916,7 +916,10 @@ export class SceneEngine {
     const own = line ? withFace.filter((a) => a.usages?.includes(line.i)) : [];
     const singers = new Set(own.length ? own : withFace);
     withFace.forEach((a) => { const sf = a.actor.sleep_from; const shut = sf != null && t >= sf ? Math.min(1, (t - sf) / 0.5) : null; // falling asleep: eyes close and stay closed, mouth rests
-      a.face.pose(t, shut == null && line && singers.has(a) ? mouthShape(this.env, t, line) : 0, shut, this.renderer); });
+      let shape = shut == null && line && singers.has(a) ? mouthShape(this.env, t, line) : 0;
+      // listening (a.actor.listen): while the other one sings, an excited little open smile as the word lands
+      if (shape === 0 && shut == null && line && a.actor.listen && !singers.has(a)) { const k = (t - line.start) / Math.max(0.5, line.end - line.start); const s = ease((k - 0.45) / 0.15) * ease((1 - k) / 0.12); if (s > 0.05) shape = { open: 0.1 + 0.28 * s, wide: 1.1, round: 0, teeth: 0.9 }; }
+      a.face.pose(t, shape, shut, this.renderer); });
   }
   _poseActors(g, u, D, withClips = true) {
     const travelling = (x) => TRAVEL_MOTIONS.includes(x.motionActor.motion?.type);
@@ -981,7 +984,31 @@ export class SceneEngine {
       if (!rec.turned) rec.base.copy(head.quaternion); rec.turned = true;
       head.quaternion.premultiply(pq.clone().invert().multiply(r).multiply(pq));
     });
+    this._listen(g, u);
     this._holdProps(g, u);
+  }
+  /** Listening (actor.listen, Project 07 round 6): while another character sings, turn the head to them, tilt it, and
+   *  nod gently on every second beat (actor.listen = beat length in seconds). Undone before the next frame. */
+  _listen(g, u) {
+    const start = this.times[this.groups.indexOf(g)]?.start ?? 0; const t = start + u;
+    const line = this.lines.find((l) => t >= l.start - 0.15 && t < l.end + 0.2); if (!line) return;
+    const singers = g.actors.filter((x) => x.face && x.usages?.includes(line.i)); if (!singers.length) return;
+    for (const a of g.actors) {
+      const head = a.body?.head; if (!head || !a.actor.listen || singers.includes(a) || a.actor.sleep_from != null) continue;
+      const w = ease((t - line.start + 0.15) / 0.5) * ease((line.end + 0.2 - t) / 0.4); if (w <= 0) continue;
+      a.holder.updateMatrixWorld(true);
+      const hp = head.getWorldPosition(new THREE.Vector3()); const sp = singers[0].holder.position.clone().applyMatrix4(g.group.matrixWorld);
+      let yaw = Math.atan2(sp.x - hp.x, sp.z - hp.z) - a.holder.rotation.y; yaw = Math.atan2(Math.sin(yaw), Math.cos(yaw));
+      yaw = Number.isInteger(a.actor.look_at) ? 0 : Math.max(-0.65, Math.min(0.65, yaw * 0.8));
+      const beat = Number(a.actor.listen) || 0.673; const nod = Math.max(0, Math.sin((Math.PI * (t - 0.455)) / beat)) ** 2 * 0.13;
+      const fy = a.holder.rotation.y + yaw * w; const right = new THREE.Vector3(Math.cos(fy), 0, -Math.sin(fy)); const front = new THREE.Vector3(Math.sin(fy), 0, Math.cos(fy));
+      const q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), yaw * w)
+        .premultiply(new THREE.Quaternion().setFromAxisAngle(right, nod * w)).premultiply(new THREE.Quaternion().setFromAxisAngle(front, 0.12 * w));
+      const pq = head.parent.getWorldQuaternion(new THREE.Quaternion());
+      const B = a.body; let rec = B.life.get(head); if (!rec) { rec = { base: new THREE.Quaternion() }; B.life.set(head, rec); }
+      if (!rec.turned) rec.base.copy(head.quaternion); rec.turned = true;
+      head.quaternion.premultiply(pq.clone().invert().multiply(q).multiply(pq));
+    }
   }
   /** Held props (Project 07, a cup): an equipment item with hold: [{actor, hand: 'right'|'left', from, to, place?}] follows
    *  that character's palm while from <= u < to, upright, tilting toward the mouth as the hand comes up to it (a sip).

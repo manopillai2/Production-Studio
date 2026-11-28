@@ -305,6 +305,29 @@ function findFace(obj, head) {
     const src = ok.length >= 6 ? ok : out; return [0, 1, 2].map((k) => median(src.map((c) => c[k])));
   })();
   const faceMat = (() => { const h = cast(mo.p.x, mo.p.y + 0.6 * mouth.w); const mats = h ? [].concat(h.object.material) : []; return mats[h?.face?.materialIndex ?? 0] || mats[0] || null; })();
+  // The real painted lips (Project 07): reddish skin or the dark lip line, in a narrow window around the middle of the
+  // face. The general mouth finder over-measured the width on these models (cheek blush), which made a huge patch.
+  const lips = (() => {
+    const cx = (le.x + re.x) / 2; const sx = Math.abs(le.x - re.x); const skinC0 = mouthSkin || skin; const red = (c) => c[0] / Math.max(0.01, c[1]);
+    const pts = []; const NX = 49, NY = 41;
+    for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) {
+      const x = cx + (i / (NX - 1) - 0.5) * sx * 0.9, y = mouth.y + (j / (NY - 1) - 0.45) * sx * 0.62;
+      const hit = cast(x, y); if (!hit) continue; const c = colourAt(hit);
+      if (red(c) > red(skinC0) * 1.22 || lum(c) < lum(skinC0) * 0.55) pts.push({ x, y, c });
+    }
+    if (pts.length < 8) return null;
+    // keep the horizontal band with the most lip pixels (drops nostrils above and shadow below)
+    const bin = sx * 0.05; const rows = new Map(); for (const p of pts) { const k = Math.round(p.y / bin); rows.set(k, (rows.get(k) || 0) + 1); }
+    const best = [...rows].sort((a, b) => b[1] - a[1])[0][0];
+    const band = pts.filter((p) => Math.abs(p.y / bin - best) <= 2.2);
+    const q = (arr, f) => arr[Math.min(arr.length - 1, Math.max(0, Math.round(f * (arr.length - 1))))];
+    const xs = band.map((p) => p.x).sort((a, b) => a - b), ys = band.map((p) => p.y).sort((a, b) => a - b);
+    const w = Math.min(sx * 0.62, Math.max(sx * 0.3, q(xs, 0.96) - q(xs, 0.04))); const hgt = Math.max(sx * 0.05, q(ys, 0.95) - q(ys, 0.05));
+    const y = (q(ys, 0.95) + q(ys, 0.05)) / 2; const reds = band.filter((p) => lum(p.c) > lum(skinC0) * 0.45);
+    const src = reds.length >= 5 ? reds : band; const colour = [0, 1, 2].map((k) => median(src.map((p) => p.c[k])));
+    return { x: cx, y, w, h: hgt, colour, n: band.length };
+  })();
+  const lipPlace = lips ? place(lips.x, lips.y, lift * 0.8) : null;
   // Express in head-bone space.
   // three.js's attach() converts a world transform into the bone's local one, whatever the bone's scale or
   // rotation (Meshy rigs are often in centimetres with rotated bones). Depth scales with the width.
@@ -322,7 +345,7 @@ function findFace(obj, head) {
   return {
     found, skin, debug: { yaw: +THREE.MathUtils.radToDeg(yaw).toFixed(1), L, h, cell, skinLum, whites: best ? [best.l.white, best.r.white].map((x) => +x.toFixed(2)) : null, marks: marks.length, eyes: [le, re].map((e) => [+(e.x - cx).toFixed(3), +(e.y - H.y).toFixed(3), +e.r.toFixed(3)]), mouth: [+(mouth.x - cx).toFixed(3), +(mouth.y - H.y).toFixed(3), +mouth.w.toFixed(3)] },
     lids: lids.map((s) => toHead(s, eyeR * 2.15, eyeR * 2.2)),
-    mouth: { ...toHead(mo, mouth.w, mouth.w * 0.7), bend }, paint, mouthSkin, eyeSkin, faceMat: faceMat ? { roughness: faceMat.roughness ?? 0.75, metalness: faceMat.metalness ?? 0 } : null,
+    mouth: { ...toHead(mo, mouth.w, mouth.w * 0.7), bend }, lips: lipPlace ? { ...toHead(lipPlace, lips.w, lips.w), colour: lips.colour, ratio: lips.h / lips.w, n: lips.n } : null, paint, mouthSkin, eyeSkin, faceMat: faceMat ? { roughness: faceMat.roughness ?? 0.75, metalness: faceMat.metalness ?? 0 } : null,
   };
 }
 
@@ -500,6 +523,27 @@ function drawMouth(ctx, { open, wide, round, teeth }, C, size = 1) {
   ctx.restore();
 }
 
+/** Parting lips (units: x in lip widths, y in lip widths): a lip-coloured ring that covers the painted lips, the dark
+ *  opening inside it, a soft tooth band and a tongue. Nothing outside the ring, so no patch can show on the face. */
+function drawLips(ctx, { open, wide, round, teeth }, C, ratio = 0.3) {
+  const W = MP.px, H = Math.round(W * (MP.y1 - MP.y0) / (MP.x1 - MP.x0)); ctx.clearRect(0, 0, W, H);
+  const X = (x) => ((x - MP.x0) / (MP.x1 - MP.x0)) * W, Y = (y) => ((MP.y1 - y) / (MP.y1 - MP.y0)) * H;
+  const o = Math.max(0, Math.min(1, (open - 0.1) / 0.9));
+  const hh = Math.min(0.24, Math.max(0.13, ratio / 2));       // half height of the painted lips
+  const r = 0.56 * (0.9 + 0.1 * wide) * (1 - 0.22 * round);   // half width: just over the painted lips
+  const up = hh * 1.15, down = -(hh * 1.15 + 0.4 * o);        // the jaw drops: only the lower edge travels far
+  const shape = (rx, top, bot) => { ctx.beginPath(); ctx.moveTo(X(-rx), Y(0));
+    ctx.bezierCurveTo(X(-rx * 0.55), Y(top * 1.33), X(rx * 0.55), Y(top * 1.33), X(rx), Y(0));
+    ctx.bezierCurveTo(X(rx * 0.78), Y(bot * 1.33), X(-rx * 0.78), Y(bot * 1.33), X(-rx), Y(0)); ctx.closePath(); };
+  shape(r, up, down); ctx.fillStyle = C.lip; ctx.fill();
+  const lipT = hh * 0.62;                                      // lip thickness
+  ctx.save(); shape(r * 0.8, up - lipT, down + lipT); ctx.fillStyle = C.inside; ctx.fill(); ctx.clip();
+  ctx.fillStyle = C.tongue; ctx.beginPath(); ctx.ellipse(X(0), Y(down + lipT), (X(r * 0.45) - X(0)), (Y(0) - Y(0.05 + 0.14 * o)), 0, 0, Math.PI * 2); ctx.fill();
+  if (teeth > 0.05) { ctx.fillStyle = '#FFFBF4'; const th = 0.03 + 0.06 * teeth; ctx.beginPath(); ctx.moveTo(X(-r), Y(up));
+    ctx.lineTo(X(r), Y(up)); ctx.lineTo(X(r), Y(up - lipT - th * 0.4)); ctx.quadraticCurveTo(X(0), Y(up - lipT - th), X(-r), Y(up - lipT - th * 0.4)); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+}
+
 /** The eyelid on its layer (lid frame: x across the eye, y = 0 at the top of the eye, -1 at the bottom). */
 const EB = { x0: -0.85, x1: 0.85, y0: -1.35, y1: 0.35 }; const EPX = 256;
 function drawLid(ctx, close, C) {
@@ -527,7 +571,7 @@ function drawLid(ctx, close, C) {
  * the skin. The mouth picture (canvas) is blended into its colour (and glow, for Meshy's emissive skin) through a
  * second set of uvs laid flat across the mouth. Sharp at any size; no seams, no floating, no tearing.
  */
-function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0.45 } = {}) {
+function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0.45, alphaCut = false } = {}) {
   obj.updateMatrixWorld(true); head.updateMatrixWorld(true);
   const toMouth = new THREE.Matrix4().multiplyMatrices(head.matrixWorld, new THREE.Matrix4().compose(m.pos, m.quat, m.scale)).invert();
   const all = []; obj.traverse((o) => { if (o.isSkinnedMesh && o.visible && !o.userData.mouthLayer) all.push(o); });
@@ -618,10 +662,10 @@ function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0
       .replace('#include <project_vertex>', '#include <project_vertex>\nmvPosition.xyz -= normalize(mvPosition.xyz) * mouthPush * length(modelViewMatrix[0].xyz);\ngl_Position = projectionMatrix * mvPosition;');
     sh.fragmentShader = sh.fragmentShader
       .replace('#include <common>', '#include <common>\nuniform sampler2D mouthMap;\nvarying vec2 vMouthUv;\nvec4 mouthC;')
-      .replace('#include <map_fragment>', '#include <map_fragment>\nmouthC = texture2D(mouthMap, vMouthUv);\ndiffuseColor.rgb = mix(diffuseColor.rgb, mouthC.rgb, mouthC.a);')
+      .replace('#include <map_fragment>', '#include <map_fragment>\nmouthC = texture2D(mouthMap, vMouthUv);\ndiffuseColor.rgb = mix(diffuseColor.rgb, mouthC.rgb, mouthC.a);' + (alphaCut ? '\nif (mouthC.a < 0.5) discard;' : ''))
       .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n#ifdef USE_EMISSIVEMAP\ntotalEmissiveRadiance = mix(totalEmissiveRadiance, emissive * mouthC.rgb, mouthC.a);\n#endif');
   };
-  mat.customProgramCacheKey = () => 'mouthLayer';
+  mat.customProgramCacheKey = () => (alphaCut ? 'mouthLayerCut' : 'mouthLayer');
   const layer = new THREE.SkinnedMesh(sub, mat);
   layer.bind(best.skeleton, best.bindMatrix);
   layer.position.copy(best.position); layer.quaternion.copy(best.quaternion); layer.scale.copy(best.scale);
@@ -635,7 +679,7 @@ function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0
  * Add a face to one rigged character. Returns a controller, or null when the model has no head bone or no
  * readable face. `key` identifies the model, so the face search runs once per model.
  */
-export function addFace(obj, head, key, seed = 1, { quad = false } = {}) {
+export function addFace(obj, head, key, seed = 1, { quad = false, style = null } = {}) {
   // Four-legged characters have their eyes on the sides of a snout: the front-facing placement isn't reliable there,
   // and a lid in the wrong place looks worse than no blink, so they keep their painted face.
   if (!head || quad) return null;
@@ -679,10 +723,15 @@ export function addFace(obj, head, key, seed = 1, { quad = false } = {}) {
   // Preferred: the mouth layer that lies on the face (decal), lit like the skin. Fallbacks: painting into the texture,
   // then a bent plane.
   let decalMesh = null;
-  try { decalMesh = mouthLayer(obj, head, m, tex); if (decalMesh) decalMesh.visible = false; } catch (e) { console.warn('Face: mouth layer failed:', e.message); decalMesh = null; }
+  // style 'lips': only the parting lips are drawn, sized to the painted lips; everything else of the layer is cut away
+  // (no skin cover, no flattened groove), so nothing can show on the cheeks or chin.
+  const lipsMode = style === 'lips' && !!L.lips;
+  try { decalMesh = lipsMode ? mouthLayer(obj, head, L.lips, tex, { smooth: false, alphaCut: true }) : mouthLayer(obj, head, m, tex); if (decalMesh) decalMesh.visible = false; } catch (e) { console.warn('Face: mouth layer failed:', e.message); decalMesh = null; }
   let painter = null; if (!decalMesh) { try { painter = texturePainter(L.paint, canvas, () => drawCover(mctx, colors)); } catch (e) { console.warn('Face: mouth painting off:', e.message); painter = null; } }
   const skinC = new THREE.Color().setRGB(...(L.mouthSkin || L.skin)); // linear → shown as sRGB hex for the canvas
   const colors = { skin: '#' + skinC.getHexString(), inside: '#5A1626', tongue: '#F27C8C', lip: '#' + skinC.clone().lerp(new THREE.Color('#E0384F'), 0.8).getHexString() };
+  const lipC = L.lips ? new THREE.Color().setRGB(...L.lips.colour) : null;
+  const lipColors = lipC ? { lip: '#' + lipC.getHexString(), inside: '#4E1220', tongue: '#E86F80' } : null;
   let last = '';
   // Blink schedule: every 2.4–5 s, a little different per character; sometimes a double blink.
   const rnd = (k) => { const x = Math.sin(seed * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
@@ -701,11 +750,11 @@ export function addFace(obj, head, key, seed = 1, { quad = false } = {}) {
         for (const l of lids) l.g.visible = false;
       } else for (const l of lids) { l.g.visible = close > 0.02; l.lid.scale.y = Math.max(0.001, close); l.lash.visible = close > 0.8; }
       const sh = typeof open === 'number' ? { open: clamp01(open), wide: 0.85 + 0.15 * clamp01(open), round: 0, teeth: 0.5 } : open;
-      const singing = typeof open === 'number' ? sh.open > 0.04 : true; // an object = singing: the drawn mouth replaces the painted one
+      const singing = lipsMode ? sh.open > 0.1 : typeof open === 'number' ? sh.open > 0.04 : true; // an object = singing: the drawn mouth replaces the painted one (lips style: only while parted)
       const key = [sh.open, sh.wide, sh.round, sh.teeth].map((x) => x.toFixed(2)).join();
       if (decalMesh) {
         mouthG.visible = false; decalMesh.visible = singing;
-        if (singing && key !== last) { drawMouth(mctx, sh, colors); tex.needsUpdate = true; last = key; }
+        if (singing && key !== last) { if (lipsMode) drawLips(mctx, sh, lipColors, L.lips.ratio); else drawMouth(mctx, sh, colors); tex.needsUpdate = true; last = key; }
       } else if (painter && renderer) {
         mouthG.visible = false;
         if (singing) { if (key !== last || !painter.painted) { painter.prepare(); drawMouth(mctx, sh, colors); painter.draw(renderer); last = key; } }

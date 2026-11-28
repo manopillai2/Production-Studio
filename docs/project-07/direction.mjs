@@ -26,8 +26,8 @@ const wt = (i, n) => L[i].words[n]?.start ?? st(i) + ((en(i) - st(i)) * n) / L[i
 const CARD = { mommy: 68, leo: 69, sofa: 70, bed: 71, teddy: 72, plant: 73, fruit: 74 };
 const MOMMY = 1.08, LEO = 0.633; // engine normalises characters to 1.5 m: Mommy 1.62 m, Leo 0.95 m
 const yawTo = (from, to) => +Math.atan2(to[0] - from[0], to[2] - from[2]).toFixed(3);
-const mommy = (pos, more = {}) => ({ card_id: CARD.mommy, pos, scale: MOMMY, ...more });
-const leo = (pos, more = {}) => ({ card_id: CARD.leo, pos, scale: LEO, ...more });
+const mommy = (pos, more = {}) => ({ card_id: CARD.mommy, pos, scale: MOMMY, mouth_style: 'lips', listen: BEAT, ...more });
+const leo = (pos, more = {}) => ({ card_id: CARD.leo, pos, scale: LEO, mouth_style: 'lips', listen: BEAT, ...more });
 const prop = (card, pos, scale, ry = 0) => ({ card_id: card, pos, scale, rot: [0, ry, 0] });
 const A = (move, at, extra = {}) => ({ move, at: +Math.max(0, at).toFixed(2), ...extra });
 const hold = (move, seconds, extra = {}) => ({ move, at: 0, seconds, hold: true, ...extra });
