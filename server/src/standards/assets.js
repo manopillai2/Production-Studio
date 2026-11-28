@@ -4,6 +4,7 @@ import path from 'node:path';
 import { one, all } from '../db.js';
 import { MEDIA_DIR } from '../paths.js';
 import { probe } from '../media.js';
+import { projectFiles } from './project.js';
 import { EVIDENCE_DIR, gall, gone, grun, now, sha256File, walk, posix, doc, docs, putDoc, audit, StdError } from './store.js';
 
 const parse = (s, d) => { try { return JSON.parse(s); } catch { return d; } };
@@ -163,6 +164,19 @@ function assetUsage() {
   for (const r of all(`SELECT a.file_path p, e.title FROM assets a JOIN item_versions v ON a.owner_type='version' AND v.id=a.owner_id JOIN episode_cast ec ON ec.item_id=v.item_id JOIN episodes e ON e.id=ec.episode_id`)) add(r.p, r.title);
   for (const r of all(`SELECT a.file_path p, e.title FROM assets a JOIN episodes e ON a.owner_type='episode' AND a.owner_id=e.id`)) add(r.p, r.title);
   return map;
+}
+
+/** Which of a project's files still lack complete, reviewed licensing evidence. New files are registered first. */
+export async function projectLicensing(projectId) {
+  const { files } = projectFiles(projectId);
+  const mine = files.filter((f) => f.exists && !f.rel.startsWith('exports/'));
+  // before there are shots, nothing is "used" yet: then every file of the project counts
+  const used = mine.filter((f) => f.required);
+  const list = used.some((f) => f.rel.endsWith('.glb')) ? used : mine;
+  const find = (rel) => gone(`SELECT sha256, name FROM g_assets WHERE rel_path=? AND state='current'`, rel);
+  if (list.some((f) => !find(f.rel))) await scanAssets();
+  const missing = list.map((f) => { const a = find(f.rel); return { path: f.rel, name: a?.name || f.rel, status: a ? evidenceFor(a.sha256).status : 'incomplete' }; }).filter((x) => x.status !== 'approved');
+  return { total: list.length, missing: missing.length, names: missing.slice(0, 4).map((x) => x.name), files: missing };
 }
 
 // ---------- Character Bible and Master World notes ----------

@@ -529,3 +529,4 @@ Rules: `docs/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/t
 | A panel opened below a long list and seemed not to work | It was off-screen | Put detail panels above long tables |
 | Automatic checks cannot judge learning, comfort, contact or similarity | They measure only files and numbers | Leave them "manual review required"; never auto-pass |
 | Long work was interruptible | VS Code or a session can stop | Named task folder with `RESUME.md` and a copy-paste prompt, written before coding |
+| Warnings the user asked to see until fixed | A one-time notice is easy to miss | Show it on every stage and on the project list; make its link list exactly what it counts |

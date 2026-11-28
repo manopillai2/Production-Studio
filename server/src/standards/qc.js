@@ -124,7 +124,7 @@ export async function runQc(projectId, { videoJobId = null } = {}) {
     }
   }
   const dir = projectDirection(projectId);
-  r.direction = dir?.status === 'approved' ? hint(`Approved direction: ${[dir.primary, ...dir.secondary].join(' + ')}. Compare the video with it.`) : hint('No approved creative direction is recorded for this project.');
+  r.direction = dir?.status === 'approved' ? hint(`Approved direction: ${[dir.primary, ...dir.secondary].join(' + ')}. Compare the video with it.`) : hint('No direction was chosen for this project, so the default (Cinematic) applies. Choose one on the Plan tab.');
 
   if (video) {
     const m = await measureVideo(path.join(MEDIA_DIR, video.rel));

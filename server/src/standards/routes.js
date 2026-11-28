@@ -9,7 +9,7 @@ import * as screening from './screening.js';
 import * as qc from './qc.js';
 import * as release from './release.js';
 import * as archive from './archive.js';
-import { projectFiles, lyricLines, finishedVideos } from './project.js';
+import { lyricLines, finishedVideos } from './project.js';
 
 export function registerStandards(app, { h, upload }) {
   const pid = (req) => { const id = +req.params.id; if (!one('SELECT id FROM episodes WHERE id=?', id)) throw new StdError(404, 'Project not found.'); return id; };
@@ -47,7 +47,8 @@ export function registerStandards(app, { h, upload }) {
 
   // ---- asset library, evidence, bible ----
   route('post', '/assets/scan', () => assets.scanAssets());
-  route('get', '/assets', (req) => assets.listAssets({ ...req.query, project_files: req.query.project_id ? projectFiles(+req.query.project_id).files.map((f) => f.rel) : null }));
+  // for one project: exactly the files its warning counts
+  route('get', '/assets', async (req) => assets.listAssets({ ...req.query, project_files: req.query.project_id ? (await assets.projectLicensing(+req.query.project_id)).files.map((f) => f.path) : null }));
   route('get', '/assets/:uid/history', (req) => assets.assetHistory(req.params.uid));
   route('get', '/evidence-fields', () => assets.EVIDENCE_FIELDS);
   route('get', '/evidence/:sha', (req) => assets.evidenceFor(req.params.sha));
@@ -70,6 +71,15 @@ export function registerStandards(app, { h, upload }) {
     return { brief: doc('brief', id), direction: lib.projectDirection(id), directionHistory: docs('direction-history', id), musicSuffix: lib.musicSuffix(id),
       shots: all('SELECT id, position, title, camera FROM scene_shots WHERE episode_id=? ORDER BY position, id', id).map((s) => ({ ...s, camera: JSON.parse(s.camera || '{}') })),
       videos: finishedVideos(id), qc: doc('qc-run', id), screening: screening.screeningState(id), youtube: doc('youtube-check', id), publications: docs('publication', id), matches: docs('match', id), approvals: archive.projectApprovals(id) };
+  });
+  route('get', '/projects/:id/notices', async (req) => {
+    const id = pid(req); const d = lib.projectDirection(id);
+    return { licensing: await assets.projectLicensing(id), direction: { chosen: d?.status === 'approved', fallback: lib.FALLBACK_DIRECTION.primary } };
+  });
+  route('get', '/licensing', async () => {
+    const out = {};
+    for (const e of all('SELECT id FROM episodes')) { const l = await assets.projectLicensing(e.id); out[e.id] = { total: l.total, missing: l.missing }; }
+    return out;
   });
   route('put', '/projects/:id/brief', (req) => release.saveBrief(pid(req), req.body));
   route('post', '/projects/:id/direction/recommend', (req) => {

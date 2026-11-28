@@ -10,7 +10,8 @@ A child's well-being comes before watch time, clicks or revenue.
 
 ## Before animating (project → Release & Archive → Plan)
 - Age group, one objective, the takeaway, lyric and music plan, tone, participation, an off-screen activity, stimulation level, contact risks, ending, licensing, costs.
-- Choose and approve the creative direction (1 primary + optional others). Check costs before any paid generation.
+- **Ask the user for the creative direction on every project** (1 primary + optional others). If none is given, use **Cinematic**. Check costs before any paid generation.
+- While a project's licensing data is missing, the app keeps warning about it. Say so when reporting on that project.
 - Age-group numbers are configurable studio choices, not scientific limits. One parent's experience is not proof of an effect.
 
 ## Lyrics

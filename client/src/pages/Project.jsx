@@ -9,6 +9,7 @@ import StageAnimate from '../stages/StageAnimate.jsx';
 import StageExport from '../stages/StageExport.jsx';
 import StageGuide from '../stages/StageGuide.jsx';
 import StageRelease from '../stages/StageRelease.jsx';
+import ProjectNotices from '../stages/ProjectNotices.jsx';
 import Icon from '../icons.jsx';
 
 export const STAGES = [
@@ -46,6 +47,7 @@ export default function Project() {
         <button className={`btn small settings-toggle ${showSettings ? 'on' : ''}`} onClick={() => setShowSettings(!showSettings)}><Icon name="settings" size={13} /> Settings</button>
       </div>
       {showSettings && <ProjectSettings />}
+      <ProjectNotices key={episode.id} projectId={episode.id} stage={route.stage} />
 
       {!release && <StageGuide stage={stage.key} />}
       <Stage key={`${episode.id}-${release ? 'release' : stage.key}`} />

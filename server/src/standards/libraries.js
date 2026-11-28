@@ -67,6 +67,8 @@ export const CAMERA_PARAMS = {
 
 const SIGNATURE_DEFAULT = { primary: 'cinematic', secondary: ['character', 'interactive', 'minimalist'], notes: '', status: 'proposed' };
 export const signature = () => doc('signature') || SIGNATURE_DEFAULT;
+/** The user's rule: ask on every project; until a direction is chosen, Cinematic is used. */
+export const FALLBACK_DIRECTION = { primary: 'cinematic', secondary: [], notes: '' };
 
 const known = (ids) => ids.filter((x) => DIRECTION_STYLES.some((d) => d.id === x));
 function checkDirection(b) {
@@ -122,12 +124,12 @@ export function standardsPrompt(kind, projectId = 0) {
   const a = ageProfile(projectId);
   const brief = projectId ? doc('brief', projectId) : null;
   const dir = projectId ? projectDirection(projectId) : null;
-  const use = dir || (kind === 'direction' ? signature() : null);
+  const use = dir?.status === 'approved' ? dir : projectId ? FALLBACK_DIRECTION : null;
   const styles = use ? [use.primary, ...(use.secondary || [])].map((id) => DIRECTION_STYLES.find((d) => d.id === id)).filter(Boolean) : [];
   return [`STUDIO STANDARDS (permanent, v${STANDARDS_VERSION}). Audience: ${a.label}. ${CORE}`,
     TEXT[kind]?.(a) || '',
     brief?.objective ? `This project's objective: ${brief.objective}${brief.takeaway ? ` Takeaway: ${brief.takeaway}` : ''}` : '',
-    styles.length && ['direction', 'music'].includes(kind) ? `${dir?.status === 'approved' ? 'APPROVED' : 'Proposed'} creative direction (first is primary): ${styles.map((s) => `${s.name}: ${s.prompt}`).join(' ')}${use.notes ? ` Notes: ${use.notes}` : ''}` : '',
+    styles.length && ['direction', 'music'].includes(kind) ? `${dir?.status === 'approved' ? 'APPROVED' : 'Default (not yet chosen)'} creative direction (first is primary): ${styles.map((s) => `${s.name}: ${s.prompt}`).join(' ')}${use.notes ? ` Notes: ${use.notes}` : ''}` : '',
   ].filter(Boolean).join('\n');
 }
 /** Text to add to a Suno (or other) music prompt that is copied by hand. */

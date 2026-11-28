@@ -43,7 +43,7 @@ function Plan({ data, lib, base, go, busy }) {
   const copy = useCopy();
   const [act] = useAction();
   const [brief, setBrief] = useState(data.brief || {});
-  const [dir, setDir] = useState(data.direction || { primary: lib.signature.primary, secondary: lib.signature.secondary, notes: '' });
+  const [dir, setDir] = useState(data.direction || { primary: 'cinematic', secondary: [], notes: '' });
   const [rec, setRec] = useState(null);
   const ages = Object.entries(lib.ageGroups).map(([k, v]) => [k, v.label]);
   const fields = Object.entries(lib.briefFields).map(([k, l]) => [k, l, k === 'ageGroup' ? ages : 'area']);

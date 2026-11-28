@@ -71,6 +71,15 @@ try {
   check('assets have ids and are incomplete by default', list.length > 0 && list.every((a) => a.uid) && list.some((a) => a.evidence === 'incomplete'), `${list.length} project files`);
   const meshy = list.find((a) => a.provider === 'Meshy');
   check('Meshy provenance picked up', !!meshy);
+  const notices = await get(`${P}/notices`);
+  check('project warns about missing licensing data', notices.licensing.missing > 0 && notices.licensing.names.length > 0, `${notices.licensing.missing}/${notices.licensing.total}`);
+  check('chosen direction stops the question', notices.direction.chosen === true);
+  check('the warning’s link lists exactly the counted files', (await get(`${S}/assets?project_id=${PROJECT}`)).length === notices.licensing.missing);
+  const other = (await get('/api/episodes')).find((e) => e.id !== PROJECT).id;
+  const o = await get(`${S}/projects/${other}/notices`);
+  check('another project is asked, with Cinematic as the default', o.direction.chosen === false && o.direction.fallback === 'cinematic');
+  const all = await get(`${S}/licensing`);
+  check('projects list gets licensing status for every project', Object.keys(all).length === (await get('/api/episodes')).length);
   const ev = (await put(`${S}/evidence/${meshy.sha256}`, { fields: { plan: 'Pro', terms: 't', commercial_use: 'yes', rights: 'non-exclusive' }, review: 'approved' })).data;
   check('missing proof stays incomplete', ev.status === 'incomplete', ev.missing.join(', '));
   const fd = new FormData(); fd.append('files', new Blob(['invoice']), '../../evil name.txt'); fd.append('label', 'invoice');

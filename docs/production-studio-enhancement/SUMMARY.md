@@ -17,7 +17,7 @@ No change to `client/src/engine/*`, the studio database schema, approved charact
 ## 6–8. Libraries
 - **Direction:** 12 styles; offline recommendation with reasons; primary plus optional styles, notes, approval, history; sent with AI prompts.
 - **Camera:** 21 techniques with parameters, age suitability and engine support; apply per shot; suggestions follow the direction. Manual setup only: rotate pan, dolly-out, over-the-shoulder, point of view, focus transition. Tilt is upward only.
-- **Signature:** Cinematic + Character-centric + Interactive + Minimalist, **proposed** until you approve it.
+- **Per project (your decision, 28 Nov):** every project asks for its direction until you choose one; **Cinematic** is used meanwhile. The signature combination stays an unapproved library suggestion.
 
 ## 9. Licensing evidence
 Per file content (SHA-256): provider, IDs, URL, dates, prompts, lyrics, human work, plan, proof, terms, commercial use, rights, restrictions, uploaded files, review state. Meshy task data and Suno file tags are suggested automatically where present. Bulk entry per provider. Records are git-ignored. All current files start as **incomplete**: no evidence has been entered.
@@ -44,15 +44,17 @@ Configured folders; incremental; copies verified; earlier copies of changed file
 35 release checks plus the YouTube check. **Automatic:** shot overlap, pace, resolution/frame rate/black gaps, loudness and peaks, screening coverage, licensing completeness; obvious failures for line length, ending, flashing, spinning-orbit, timing approval, audio length. **Manual:** creative, educational, musical, animation, contact, visual-match, metadata and policy checks. The delivery standard is 4K, so 1080p videos fail the resolution check.
 
 ## 20. Gaps (see backlog) · 21. What you need to provide
-- Backup folder(s) on another drive or off-site (**none configured: one copy only**).
-- Evidence: Meshy and Suno plan, invoices, terms.
-- Decisions: signature direction; WORM storage; any screening service; font files in `storage/fonts`.
+Your decisions of 28 November 2026:
+- Backups: **offline for now**; none configured, so there is one copy (the app keeps warning).
+- Evidence (Meshy and Suno plan, invoices, terms): **you will add it later**; each project and the project list show a warning until it is complete and marked reviewed.
+- Archive stays in OneDrive; local storage only; no paid WORM storage or screening service.
+- Still open when you wish: a backup folder, font files in `storage/fonts`.
 
 ## 22–23. Cost
 No paid API or machine calls were made. Running the new features costs nothing. A test snapshot of project 6 (1080p) was 225 files, 350 MB; identical files are stored once. The first backup copies all media (several GB). The archive sits in `storage/archive`, inside OneDrive, so OneDrive may upload it.
 
 ## 24. Tests
-`tools/testing/standards.mjs` on a copy of storage: **66 passed, 0 failed** (covers libraries, evidence, path safety, screening with a planted match, quality checks, blocked approval, archive, tamper and damage detection, archive failure and retry, restore and reopening, backups, incidents). New screens were checked in a headless browser. **Not tested:** AI prompt effect (no Claude call made), automatic backup timer over time, a 4K production end to end, an external backup drive, every form's save button in the browser.
+`tools/testing/standards.mjs` on a copy of storage: **71 passed, 0 failed** (covers libraries, evidence, path safety, screening with a planted match, quality checks, blocked approval, archive, tamper and damage detection, archive failure and retry, restore and reopening, backups, incidents). New screens were checked in a headless browser. **Not tested:** AI prompt effect (no Claude call made), automatic backup timer over time, a 4K production end to end, an external backup drive, every form's save button in the browser.
 
 ## 25. Backlog
 | Item | Why not yet / needs |

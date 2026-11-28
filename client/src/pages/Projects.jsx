@@ -8,6 +8,8 @@ export default function Projects() {
   const { openProject, toast, refreshEpisodes } = useStudio();
   const [data, setData] = useState(null);
   const [creating, setCreating] = useState(false);
+  const [licensing, setLicensing] = useState(null); // projects with missing licensing data stay highlighted
+  useEffect(() => { api.get('/api/standards/licensing').then(setLicensing).catch(() => setLicensing({ error: true })); }, []);
   const [act] = useAction();
 
   const load = useCallback(() => api.get('/api/dashboard').then(setData).catch((e) => toast(e.message, 'error')), [toast]);
@@ -39,6 +41,8 @@ export default function Projects() {
               <div className="card-body">
                 <h4>#{e.number} {e.title}</h4>
                 <div className="muted small"><span className="tag">{langName(e.language)}</span>{e.cast.join(' · ') || 'No characters yet'}</div>
+                {licensing?.[e.id]?.missing > 0 && <a className="alert std-missing small" href={`#/standards?project=${e.id}`}>Licensing data missing: {licensing[e.id].missing} of {licensing[e.id].total} file(s)</a>}
+                {licensing?.error && <div className="alert small">Licensing data could not be checked.</div>}
                 <div className="stage-strip">
                   {e.progress.stages.map((s) => (
                     <button key={s.key} className={`stage-pill ${s.done ? 'done' : ''}`} title={s.detail} onClick={() => openProject(e.id, s.key)}>

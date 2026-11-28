@@ -762,3 +762,7 @@ details.director-result > summary { cursor: pointer; padding: 2px 0; }
 .std-style.secondary { border-color: var(--teal-border); background: var(--accent-bg); }
 .std-block { border-top: 1px solid var(--divider); padding: 8px 0; }
 .std-pre { background: var(--inset); padding: 8px; border-radius: var(--radius-sm); font-size: 11px; overflow: auto; max-height: 40vh; white-space: pre-wrap; }
+
+.std-missing { text-decoration: none; display: flex; margin: 0; }
+a.std-missing { display: block; margin: 6px 0; }
+.alert.std-missing { border-width: 2px; }

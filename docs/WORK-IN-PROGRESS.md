@@ -2,7 +2,7 @@
 
 ## "production studio enhancement": DONE (28 Nov 2026), awaiting the user's decisions
 Summary, limits, tests and backlog: `docs/production-studio-enhancement/SUMMARY.md`. Standards: `docs/STUDIO-STANDARDS.md`.
-Open for the user: backup folder (none yet), licensing evidence, approving the signature direction, WORM storage and screening services.
+User decisions (28 Nov): offline/local storage for now, archive stays in OneDrive, no paid extras; licensing evidence later (app warns per project); ask the direction per project, default Cinematic.
 Nothing was approved, published or archived. The sections below are finished projects awaiting the user's review.
 
 ## Current task

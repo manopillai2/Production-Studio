@@ -16,3 +16,8 @@ Newest entries at the bottom. Every change is logged here.
 - Tests on a storage copy: 66 passed, 0 failed. Test kept as `tools/testing/standards.mjs`.
 - Added `docs/STUDIO-STANDARDS.md`, `CLAUDE.md`, `SUMMARY.md`; updated README and LEARNINGS section 15.
 - Committed on branch studio-v0.5-faces-and-ideas and pushed to origin (user's request); includes the 3 earlier unpushed Project 07 commits.
+- User decisions: offline/local storage for now; licensing evidence later; ask the direction every project, default Cinematic; archive stays in OneDrive.
+- Added `stages/ProjectNotices.jsx`: on every project stage, a licensing-data warning and the direction question (Use Cinematic / choose another) until dealt with.
+- Project list shows each project's missing licensing count; "Add the data" opens exactly those files.
+- Routes `/projects/:id/notices` and `/licensing`; unchosen direction now means Cinematic in prompts, checks and the Plan tab (signature is no longer the fallback).
+- Tests: 71 passed, 0 failed. Rebuilt the app and restarted the server.

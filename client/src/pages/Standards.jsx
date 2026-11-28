@@ -7,12 +7,13 @@ import { S, useLoad, Status, Form, DirectionPicker } from './StandardsParts.jsx'
 const TABS = [['overview', 'Overview'], ['libraries', 'Direction & camera'], ['assets', 'Assets & evidence'], ['bible', 'Character & world bible'], ['archive', 'Archive & backups'], ['incidents', 'Copyright incidents'], ['settings', 'Settings']];
 
 export default function Standards() {
-  const [tab, setTab] = useState('overview');
+  const project = new URLSearchParams(window.location.hash.split('?')[1] || '').get('project'); // from a project's warning
+  const [tab, setTab] = useState(project ? 'assets' : 'overview');
   const Body = { overview: Overview, libraries: Libraries, assets: Assets, bible: Bible, archive: Archive, incidents: Incidents, settings: Settings }[tab];
   return (
     <div className="stack">
       <div className="row wrap">{TABS.map(([k, l]) => <button key={k} className={`btn ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}</div>
-      <Body />
+      <Body project={project} />
     </div>
   );
 }
@@ -71,10 +72,10 @@ function LibrariesBody({ lib, reload }) {
   );
 }
 
-function Assets() {
+function Assets({ project }) {
   const [q, setQ] = useState('');
   const [status, setStatus] = useState('');
-  const [list, reload] = useLoad(`${S}/assets?q=${encodeURIComponent(q)}&status=${encodeURIComponent(status)}`);
+  const [list, reload] = useLoad(`${S}/assets?q=${encodeURIComponent(q)}&status=${encodeURIComponent(status)}${project ? `&project_id=${project}` : ''}`);
   const [open, setOpen] = useState(null);
   const [bulk, setBulk] = useState({ provider: 'Meshy' });
   const [act, busy] = useAction();
@@ -83,7 +84,7 @@ function Assets() {
       {open && <Evidence key={open.sha256} asset={open} close={() => { setOpen(null); reload(); }} />}
       <div className="card">
         <div className="section-head">
-          <div><h3>Digital asset library</h3><p className="muted small">Every media file with an ID, version and SHA-256. Missing evidence is shown, never assumed.</p></div>
+          <div><h3>Digital asset library{project ? ' · files of this project that still need data' : ''}</h3><p className="muted small">Every media file with an ID, version and SHA-256. Missing evidence is shown, never assumed.</p></div>
           <button className="btn primary" disabled={busy} onClick={() => act(async () => { await api.post(`${S}/assets/scan`); reload(); }, 'Library scanned')}>{busy ? 'Scanning…' : 'Scan files'}</button>
         </div>
         <div className="row wrap">
