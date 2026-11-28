@@ -39,7 +39,7 @@ const SOFA = [-0.6, 0, -3.25], SEAT_Y = 0.42;
 const TV = (on) => ({ type: 'tv', pos: [3.55, 0, -0.55], rot_y: -1.27, ...(on != null ? { on: { at: on } } : {}) });
 const TV_SCREEN = [3.5, 0.95, -0.53];
 const TV_BOX = [[3.75, 1.35, -1.3], [3.3, 0, 0.2]]; // the whole TV in frame
-const SEATS_SOFA = { type: 'seats', pos: SOFA, seats: { a: { pos: [-0.42, SEAT_Y, 0.02] }, b: { pos: [0.4, SEAT_Y, 0.06] } } };
+const SEATS_SOFA = { type: 'seats', pos: SOFA, seats: { a: { pos: [-0.4, SEAT_Y, 0.31] }, b: { pos: [0.38, SEAT_Y, 0.41] } } }; // a: Mommy, knees just past the front edge; b: the toddler perched at the front, legs dangling
 const livingProps = (plant = true) => [prop(CARD.sofa, SOFA, 1.9), ...(plant ? [prop(CARD.plant, [-2.25, 0, -3.35], 0.89, 0.3)] : [])];
 // bedroom: bed head against the back wall, a bedside table, the fan on the right facing the room
 const BED = [-1.4, 0, -2.6], MATTRESS_Y = 0.42; // side-on: the footboard never hides the child
@@ -106,7 +106,7 @@ const M_S = [0.75, 0, -1.9], K_S = [-1.65, 0, -1.55];
   const sits = [0, 1, 2].map((n) => wt(4, n));
   shot('Sit, sit, sit by my side! (together on the sofa)', 4, 4, s0, st(5), [ROOM('living'), TV(), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' }), A('pat', rel(sits[0], s0) - 0.15, { base: 'sitShort', hand: 'left', pats: 3, reach: 0.15, seconds: Math.max(1.4, sits[2] - sits[0] + 0.6) }), A('sway', rel(wt(4, 3), s0), { base: 'sitShort', beats: 4, seconds: 4 * BEAT })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.1, height: -0.2 }, morning); }
 
@@ -174,20 +174,20 @@ const M_F = [2.0, 0, -2.4], K_F = [1.1, 0, -1.9];
 { const s0 = 70.5; // they walk out together, in profile (never their backs to us)
   shot('Instrumental · off to the kitchen (walk past the bed)', 13, 13, s0, 77.5, [ROOM('bedroom'), FAN(-10), NIGHT], [
     ...bedProps(),
-    mommy([1.6, 0, -1.6], { motion: { type: 'path', to: [-3.0, 0, -1.6], start: 0.3 } }),
-    leo([2.2, 0, -1.0], { motion: { type: 'path', to: [-2.4, 0, -1.0], start: 0 }, actions: [A('skip', 0.2, { seconds: 0.7, repeats: 8 })] }),
+    mommy([1.5, 0, -1.55], { motion: { type: 'path', to: [-0.9, 0, -1.4], start: 0, end: 7.0 } }),
+    leo([2.1, 0, -0.85], { motion: { type: 'path', to: [-0.2, 0, -0.7], start: 0, end: 7.0 }, actions: [A('skip', 0.2, { seconds: 0.7, repeats: 8 })] }),
   ], { preset: 'group', size: 'full', yaw: 0, height: -0.3, include: [[-3.0, 1.7, -1.6], [2.4, 0, -1.0]] }, evening); }
 { const s0 = 77.5; // the bright kitchen: they come in through the door
   shot('Instrumental · into the sunny kitchen (establishing)', 13, 13, s0, 85.0, [ROOM('kitchen'), FRIDGE(), CUP()], [
     ...kitchenProps(),
-    mommy([-3.5, 0, -1.0], { motion: { type: 'path', to: [-0.6, 0, -1.6], start: 0.4 } }),
-    leo([-3.9, 0, -0.4], { motion: { type: 'path', to: [-1.2, 0, -0.9], start: 0.9 } }),
+    mommy([-2.9, 0, -1.2], { motion: { type: 'path', to: [-0.9, 0, -1.8], start: 0, end: 7.5 } }),
+    leo([-3.1, 0, -0.45], { motion: { type: 'path', to: [-1.4, 0, -1.0], start: 0, end: 7.5 } }),
   ], { preset: 'dolly-in', size: 'full', distance: 1.15, height: -0.1, transition: 'iris', dof: 'off', include: [[-2.9, 0.9, -3.5], [2.1, 1.85, -3.1]] }, day); }
 { const s0 = 85.0; // Leo looks up at the big fridge, happy hops on the beat; Mommy steps up beside it
   const b0 = Math.ceil((s0 + 0.6 - 0.455) / BEAT) * BEAT + 0.455;
   shot('Instrumental · Leo looks up at the big fridge', 13, 13, s0, st(14), [ROOM('kitchen'), FRIDGE(), CUP()], [
-    mommy([-0.6, 0, -1.6], { motion: { type: 'path', to: M_R, start: 0.2 }, turn_to: 1 }),
-    leo([-1.2, 0, -0.9], { motion: { type: 'path', to: K_R, start: 0.4, end: 2.4 }, rot: [0, 1.3, 0], actions: [A('lookUp', 0.3, { seconds: 2.0 }), A('hop', rel(b0, s0) + 2 * BEAT, { height: 0.06, seconds: BEAT, repeats: 3 })] }),
+    mommy([-0.9, 0, -1.8], { motion: { type: 'path', to: M_R, start: 0, end: 4.2 }, turn_to: 1 }),
+    leo([-1.4, 0, -1.0], { motion: { type: 'path', to: K_R, start: 0, end: 3.6 }, rot: [0, 1.0, 0], actions: [A('lookUp', 0.3, { seconds: 2.0 }), A('hop', rel(b0, s0) + 2 * BEAT, { height: 0.06, seconds: BEAT, repeats: 3 })] }),
   ], { preset: 'tilt-up', size: 'full', yaw: -0.25, height: -1.0, include: FRIDGE_BOX }, day); }
 
 // ======================= KITCHEN =======================
@@ -249,7 +249,7 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
   ], { preset: 'group', size: 'full', distance: 1.08, yaw: 0.1, height: -0.1, include: [...BED_BOX, ...FAN_BOX], transition: 'cut' }, evening); }
 { const s0 = st(22); // "Fridge and cup — yes, I can!" — in the kitchen with his cup; a proud cheer on "yes, I can"
   shot('Recap · Fridge and cup — yes, I can! (kitchen, a proud cheer)', 22, 22, s0, st(23), [ROOM('kitchen'), FRIDGE(), CUP([{ actor: 0, hand: 'right', from: 0, to: 99 }])], [
-    leo([0.4, 0, -2.0], { rot: [0, 0.5, 0], actions: [A('holdCup', 0, { hand: 'right', seconds: 30, hold: true }), A('holdCup', rel(wt(22, 2), s0) - 0.2, { hand: 'right', lift: 'yes', seconds: 1.0 }), A('jump', rel(wt(22, 3), s0) - 0.2, { height: 0.12, seconds: 1.1 })] }),
+    leo([0.4, 0, -2.0], { rot: [0, 0.5, 0], actions: [A('holdCup', 0, { hand: 'right', seconds: 30, hold: true }), A('hop', rel(wt(22, 3), s0) - 0.15, { height: 0.07, seconds: 0.6, repeats: 2 }), A('nod', rel(wt(22, 2), s0), { nods: 1, amount: 10, seconds: 0.8 })] }),
   ], { preset: 'group', size: 'full', yaw: -0.2, height: -0.5, include: FRIDGE_BOX, transition: 'cut' }, day); }
 { const s0 = st(23); // "Learn and play, every day" — home in the golden living room, dancing together on the beat
   shot('Learn and play, every day (dance together, golden light)', 23, 23, s0, st(24), [ROOM('living'), TV(-10)], [
@@ -269,15 +269,36 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
 { const s0 = 143.6; // cuddled up on the sofa, they wave goodbye to the viewer
   shot('Outro · cosy on the sofa, waving goodbye', 24, 24, s0, 153.5, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, actions: [hold('sitRelax', 30, { short: 'yes' }), A('wave', 2.6, { base: 'sitShort', hand: 'left', waves: 4, seconds: 2.8 }), A('wave', 6.4, { base: 'sitShort', hand: 'left', waves: 3, seconds: 2.4 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.05, height: -0.2 }, evening); }
 { const s0 = 153.5; // the whole warm living room: the camera rises slowly; the end card
   shot('Outro · the warm living room (end card)', 24, 24, s0, 164.64, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.07 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' })] }),
   ], { preset: 'group', size: 'full', distance: 1.4, height: 0.0, transition: 'dissolve', dof: 'off', include: [[-2.3, 0.9, -3.4], ...TV_BOX] }, evening); }
+
+// ---------- the other one is always there: listening, then delighted (user review, round 6) ----------
+const find = (title) => { const x = shots.find((q) => q.title.startsWith(title)); if (!x) throw new Error('no shot ' + title); return x; };
+/** Mommy listens to Leo: claps softly on the last repeat, or nods. */
+const mommyListens = (title, pos, faceTo, react = 'clap', more = {}) => { const x = find(title); const D = x.end_override - x.start_override;
+  x.actors.push(mommy(pos, { rot: [0, faceTo, 0], actions: react === 'clap' ? [A('nod', 0.35, { nods: 1, amount: 10, seconds: 0.9 }), A('clap', Math.max(1.1, D - 1.35), { claps: 2, seconds: 1.3 })] : [A('nod', 0.5, { nods: 2, amount: 10, seconds: Math.min(1.8, D - 0.6) })], ...more })); Object.assign(x.camera, x.camera.include ? {} : {}); };
+mommyListens('Oh, a sofa!', [0.75, 0, -1.95], -1.15);
+mommyListens('Oh, a TV!', [2.35, 0, -2.45], -0.55);
+mommyListens('Oh, a bed!', [0.75, 0, -2.25], -1.2);
+mommyListens('Oh, a fan!', [0.0, 0, -2.35], 0.75);
+mommyListens('Oh, a fridge!', [0.55, 0, -2.55], -1.0, 'nod');
+mommyListens('Oh, a cup!', [0.45, 0, -1.55], 1.0, 'clap');
+find('Oh, a cup!').camera = { transition: 'cut', preset: 'group', size: 'full', yaw: 0.1, height: -0.35 };
+mommyListens('Recap · Sofa', [-0.15, 0, -1.7], 0.5, 'nod');
+mommyListens('Recap · …bed', [-0.45, 0, -1.55], 0.6, 'nod');
+mommyListens('Recap · Fridge', [-0.7, 0, -1.9], 0.8, 'clap');
+// Leo's delight as each object is named
+for (const [title, line, word] of [['This is a sofa', 2, 3], ['This is a TV', 5, 3], ['This is a bed', 8, 3], ['This is a fan', 11, 3], ['This is a fridge', 14, 3]]) {
+  const x = find(title); const k = x.actors.find((q) => q.card_id === CARD.leo); const at = +(wt(line, word) - x.start_override + 0.25).toFixed(2);
+  (k.actions ||= []).push(A('hop', at, { height: 0.05, seconds: 0.6 }));
+}
 
 // ---------- write the shots (replace all) ----------
 if (process.argv[2] === '--dry') { console.log(JSON.stringify(shots.map((s) => [s.title, s.start_override, s.end_override]), null, 0)); process.exit(0); }

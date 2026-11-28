@@ -156,6 +156,7 @@ function room(p) {
   const onCamera = (cam) => { for (const wg of wallList) { wg.updateMatrixWorld(); cl.copy(cam.position); wg.worldToLocal(cl); const inside = cl.z > 0.02; wg.children.forEach((c, i) => { if (i > 0) c.visible = inside; }); } };
   noCollide(g); // the room itself is not an obstacle: the floor, walls and rug are what characters stand by and on
   if (R.counter) g.add(kitchenCounter(W, D, win)); // the worktop and cabinets ARE solid
+  g.add(homely(p.style || 'living', D)); // the things that make it a home (round 6): along the walls, low and still
   return { group: g, seats: {}, height: 0, pose() {}, onCamera, size: { w: W, d: D, h: H } };
 }
 
@@ -178,6 +179,59 @@ function kitchenCounter(W, D, win) {
   // upper cabinets either side of the window
   for (const [a, b] of [[x0, win.x - win.w / 2 - 0.35], [win.x + win.w / 2 + 0.35, x1]]) { if (b - a < 0.3) continue; const w = b - a; g.add(noCast(at(box(w, 0.7, 0.36, C.mint, 0.03), (a + b) / 2, 2.05, z0 + 0.18)));
     const n = Math.max(1, Math.round(w / 0.55)); for (let i = 0; i < n; i++) { const x = a + (i + 0.5) * (w / n); g.add(noCast(at(box(w / n - 0.05, 0.6, 0.02, '#B2ECD6', 0.02), x, 2.05, z0 + 0.37))); g.add(noCast(at(ball(0.028, C.coral), x, 1.8, z0 + 0.39))); } }
+  return g;
+}
+
+// ---------- what makes it feel like home: furniture along the back wall, lamps with a warm glow, family photos, a clock,
+// baskets of toys, a table. All still, all against the walls: the floor where the characters act stays open. ----------
+function homely(style, D) {
+  const g = new THREE.Group(); const z = -D / 2;
+  const add = (o, x, y, zz) => { o.position.set(x, y, zz); g.add(o); return o; };
+  const glow = (x, y, zz, power = 1.4, colour = '#FFC98A') => { const l = new THREE.PointLight(colour, power, 3.2, 1.6); l.position.set(x, y, zz); g.add(l); };
+  const photo = (x, y, w, h, kind, col) => { const f = frame(kind, w, h, col); add(f, x, y, z + 0.035); };
+  const clock = (x, y) => { const c = new THREE.Group(); const rim = cyl(0.24, 0.24, 0.05, C.teal, 40); rim.rotation.x = Math.PI / 2; c.add(rim); const face = cyl(0.2, 0.2, 0.02, '#FFFDF6', 40); face.rotation.x = Math.PI / 2; face.position.z = 0.025; c.add(face);
+    for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; c.add(at(ball(0.012, C.coral), Math.sin(a) * 0.16, Math.cos(a) * 0.16, 0.042)); }
+    const h1 = at(box(0.022, 0.11, 0.012, '#3B2A4A', 0.006), 0.03, 0.04, 0.048); h1.rotation.z = -0.65; c.add(h1); const h2 = at(box(0.016, 0.15, 0.012, '#3B2A4A', 0.006), -0.05, 0.03, 0.052); h2.rotation.z = 1.05; c.add(h2); add(noCast(c), x, y, z + 0.04); };
+  const bunting = (x0, x1, y) => { const cols = [C.red, C.yellow, C.teal, C.pink, C.green, C.purple]; const n = Math.round((x1 - x0) / 0.26);
+    for (let i = 0; i <= n; i++) { const t = i / n; const x = x0 + (x1 - x0) * t; const yy = y - 0.16 * Math.sin(Math.PI * t); const sh = new THREE.Shape(); sh.moveTo(-0.09, 0); sh.lineTo(0.09, 0); sh.lineTo(0, -0.17); sh.closePath(); add(noCast(new THREE.Mesh(new THREE.ShapeGeometry(sh), mat(cols[i % cols.length], { side: THREE.DoubleSide }))), x, yy, z + 0.03); }
+    const pts = []; for (let i = 0; i <= 24; i++) { const t = i / 24; pts.push(new THREE.Vector3(x0 + (x1 - x0) * t, y - 0.16 * Math.sin(Math.PI * t), z + 0.025)); } g.add(noCast(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.006, 5), mat(C.woodDark)))); };
+  const bookcase = (x, w, h, col) => { const c = new THREE.Group(); c.add(at(box(w, h, 0.05, col, 0.02), 0, h / 2, -0.17)); for (const sx of [-1, 1]) c.add(at(box(0.06, h, 0.4, col, 0.02), sx * (w / 2 - 0.03), h / 2, 0));
+    const books = [C.red, C.blue, C.yellow, C.green, C.purple, C.orange, C.teal, C.pink];
+    for (let k = 0; k < 4; k++) { const y = 0.08 + (k * (h - 0.1)) / 3; c.add(at(box(w - 0.04, 0.045, 0.4, col, 0.015), 0, y, 0)); if (k === 3) continue;
+      let px = -w / 2 + 0.1; let i = k * 3; if (k === 0) { for (const sx of [-0.22, 0.22]) c.add(at(box(0.34, 0.24, 0.3, books[(i += 2) % 8], 0.06), sx * (w / 1.1), y + 0.14, 0.02)); continue; }
+      while (px < w / 2 - (k === 1 ? 0.45 : 0.18)) { const bw = 0.05 + (i % 3) * 0.018, bh = 0.2 + (i % 4) * 0.035; c.add(at(box(bw, bh, 0.24, books[i % 8], 0.008), px + bw / 2, y + 0.022 + bh / 2, 0.02)); px += bw + 0.008; i++; }
+      if (k === 1) { c.add(at(ball(0.1, C.yellow), w / 2 - 0.24, y + 0.12, 0.04)); } }
+    c.add(at(cyl(0.09, 0.07, 0.14, C.coral), -w / 4, h + 0.09, 0)); for (const [dx, dy] of [[0, 0.2], [-0.08, 0.14], [0.08, 0.15]]) c.add(at(ball(0.09, C.green), -w / 4 + dx, h + dy + 0.02, 0)); c.add(at(box(0.3, 0.22, 0.04, C.wood, 0.015), w / 5, h + 0.13, -0.02)); c.add(at(box(0.24, 0.16, 0.01, C.sky, 0.004), w / 5, h + 0.13, 0.006)); add(c, x, 0, z + 0.22); };
+  const sideboard = (x, w, col, door) => { const c = new THREE.Group(); c.add(at(box(w, 0.6, 0.46, col, 0.05), 0, 0.38, 0)); for (const sx of [-1, 1]) { c.add(at(box(w / 2 - 0.09, 0.4, 0.02, door, 0.03), sx * (w / 4 - 0.005), 0.38, 0.24)); c.add(at(ball(0.026, C.yellow), sx * 0.07, 0.4, 0.26)); }
+    for (const sx of [-1, 1]) for (const sz of [-0.16, 0.16]) c.add(at(cyl(0.035, 0.025, 0.1, C.woodDark, 10), sx * (w / 2 - 0.1), 0.05, sz)); add(c, x, 0, z + 0.26); };
+  const tableLamp = (x, y, zz, shade) => { add(cyl(0.07, 0.09, 0.05, C.teal, 20), x, y + 0.025, zz); add(cyl(0.016, 0.016, 0.24, C.white, 10), x, y + 0.17, zz); add(noCast(cyl(0.11, 0.18, 0.2, mat(shade, { emissive: '#FFD39A', emissiveIntensity: 0.75, roughness: 0.9 }), 28)), x, y + 0.36, zz); glow(x, y + 0.36, zz + 0.2); };
+  const floorLamp = (x, zz, shade) => { add(cyl(0.18, 0.2, 0.04, C.woodDark, 24), x, 0.02, zz); add(cyl(0.022, 0.022, 1.35, C.woodDark, 12), x, 0.7, zz); add(noCast(cyl(0.18, 0.3, 0.34, mat(shade, { emissive: '#FFCF8F', emissiveIntensity: 0.7, roughness: 0.9 }), 32)), x, 1.5, zz); glow(x, 1.45, zz + 0.25, 1.8); };
+  const basket = (x, zz) => { add(cyl(0.24, 0.19, 0.3, C.wood, 24), x, 0.15, zz); add(noCast(mesh(new THREE.TorusGeometry(0.24, 0.025, 10, 32), C.woodDark)), x, 0.3, zz).rotation.x = Math.PI / 2; for (const [dx, dz, c2, r] of [[-0.09, 0.02, C.red, 0.1], [0.08, 0.05, C.blue, 0.09], [0.0, -0.07, C.yellow, 0.11]]) add(ball(r, c2), x + dx, 0.33, zz + dz); };
+  const blocks = (x, zz) => { [[0, 0.07, C.red], [0.15, 0.07, C.blue], [0.07, 0.21, C.yellow]].forEach(([dx, y, c2], i) => { const b2 = add(box(0.13, 0.13, 0.13, c2, 0.02), x + dx, y, zz); b2.rotation.y = i * 0.3; }); };
+  if (style === 'living') {
+    bookcase(-3.3, 1.15, 1.45, C.white);
+    sideboard(1.95, 1.25, C.wood, '#F7C795'); tableLamp(1.6, 0.68, z + 0.26, '#FFE3B0');
+    add(cyl(0.07, 0.09, 0.2, C.sky), 2.25, 0.78, z + 0.26); [C.pink, C.yellow, C.coral].forEach((c2, i) => { add(cyl(0.006, 0.006, 0.18, C.green, 6), 2.18 + i * 0.07, 0.95, z + 0.26); add(ball(0.05, c2), 2.18 + i * 0.07, 1.05, z + 0.26); });
+    floorLamp(0.72, z + 0.34, '#FFD9A8'); basket(3.25, z + 0.42); blocks(-2.62, z + 0.55);
+    photo(-3.55, 2.2, 0.34, 0.34, 'heart', C.wood); photo(-3.02, 2.38, 0.3, 0.3, 'sun', C.coral); photo(-2.5, 2.16, 0.36, 0.36, 'house', C.teal);
+    clock(-0.6, 2.78); bunting(0.7, 3.9, 2.9);
+  } else if (style === 'bedroom') {
+    sideboard(2.35, 1.3, '#BFE0FF', C.white); tableLamp(2.75, 0.68, z + 0.26, '#FFD6E8'); basket(3.5, z + 0.45);
+    add(box(0.36, 0.28, 0.2, C.red, 0.05), 1.95, 0.82, z + 0.26); add(ball(0.09, C.yellow), 2.2, 0.77, z + 0.3);
+    bookcase(-3.55, 0.85, 1.1, C.white); blocks(-3.1, z + 0.75);
+    bunting(-3.9, -0.5, 2.75); photo(2.35, 1.5, 0.44, 0.44, 'heart', C.purple); photo(3.1, 1.85, 0.34, 0.34, 'sun', C.teal); clock(-3.3, 1.95);
+  } else {
+    // a family table with chairs and a vase, shelves with jars, a clock: a kitchen somebody cooks in
+    const tx = 3.2, tz = z + 0.95;
+    add(cyl(0.55, 0.55, 0.06, C.wood, 40), tx, 0.66, tz); add(cyl(0.05, 0.08, 0.62, C.white, 14), tx, 0.33, tz); add(cyl(0.3, 0.34, 0.04, C.white, 28), tx, 0.02, tz);
+    for (const [dx, c2] of [[-0.72, C.coral], [0.7, C.teal]]) { const ch = new THREE.Group(); ch.add(at(box(0.4, 0.06, 0.4, c2, 0.03), 0, 0.42, 0)); ch.add(at(box(0.06, 0.46, 0.4, c2, 0.03), Math.sign(dx) * 0.18, 0.68, 0)); for (const sx of [-0.15, 0.15]) for (const sz of [-0.15, 0.15]) ch.add(at(cyl(0.025, 0.025, 0.4, C.woodDark, 10), sx, 0.2, sz)); add(ch, tx + dx, 0, tz); }
+    add(cyl(0.07, 0.05, 0.16, C.sky), tx - 0.1, 0.77, tz); [C.pink, C.yellow].forEach((c2, i) => { add(ball(0.06, c2), tx - 0.14 + i * 0.09, 0.93, tz); });
+    for (const y of [1.55, 2.0]) { add(noCast(box(1.1, 0.045, 0.24, C.wood, 0.012)), 3.25, y, z + 0.14); [[-0.4, C.red], [-0.15, C.yellow], [0.12, C.green], [0.38, C.orange]].forEach(([dx, c2], i) => { const hh = 0.2 + (i % 2) * 0.06; add(noCast(cyl(0.08, 0.08, hh, c2, 18)), 3.25 + dx, y + 0.022 + hh / 2, z + 0.14); add(noCast(cyl(0.085, 0.085, 0.03, C.white, 18)), 3.25 + dx, y + 0.037 + hh, z + 0.14); }); }
+    clock(0.9, 2.55); bunting(-3.9, -2.3, 2.9);
+    add(cyl(0.12, 0.14, 0.18, C.teal, 24), -2.1, 1.03, z + 0.3); add(ball(0.03, C.white), -2.1, 1.15, z + 0.3); // a kettle on the worktop
+    [[-0.35, C.coral], [0.0, C.yellow]].forEach(([x, c2]) => { add(cyl(0.07, 0.055, 0.12, c2), x - 0.2, 1.33, z + 0.12); add(ball(0.09, C.green), x - 0.2, 1.45, z + 0.12); });
+    glow(-1.3, 2.2, z + 1.0, 0.9, '#FFE2B8'); glow(3.2, 1.9, z + 1.2, 0.9, '#FFE2B8');
+  }
   return g;
 }
 
