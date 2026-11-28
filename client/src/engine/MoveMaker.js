@@ -129,7 +129,7 @@ const SLIDE = () => ({ legs: [-94, 4], lFoot: [-12], rFoot: [-12], up: -0.2, spi
  *  kneeling, or the child points while sitting. Lower body + trunk only, so the gesture's arms stay its own. */
 export const BASES = {
   kneel: { up: -0.2, lThigh: [-88, 0, 4], lShin: [92], rThigh: [8, 0, -3], rShin: [100], spine: [8] }, // left knee up, right knee on the floor
-  sit: { legs: [-84, 84], up: -0.2, spine: [-4] },             // on a sofa, feet on the floor (an adult)
+  sit: { legs: [-86, 52], up: -0.2, spine: [-4] },             // on a sofa, feet on the floor (an adult)
   sitShort: { legs: [-86, 28], up: -0.2, spine: [-6] },        // a toddler on a sofa: short legs stick out over the edge
   lie: { legs: [-4, 8], spine: [-2], head: [14], neck: [4] },  // on the back (the seat is turned flat); the pillow lifts the head
 };
@@ -793,7 +793,7 @@ export function buildClip(rig, moveId, params, name) {
   const one = mv.make(p); const reps = Math.max(1, Math.round(p.repeats || 1));
   // A base posture under the whole move (kneeling, sitting, lying): every key — the rest keys too — starts from it, so the
   // gesture blends from and back to the posture, never to standing.
-  if (p.base && BASES[p.base]) one.keys = one.keys.map((k) => ({ ...k, pose: { ...BASES[p.base], ...k.pose } }));
+  if (p.base && BASES[p.base]) one.keys = one.keys.map((k) => { const own = { ...k.pose }; for (const x of ['legs', 'up', 'fwd', 'side', 'lThigh', 'rThigh', 'lShin', 'rShin', 'lFoot', 'rFoot']) delete own[x]; return { ...k, pose: { ...BASES[p.base], ...own } }; }); // the posture owns the lower body (a sway used to straighten seated legs through the floor)
   const total = one.seconds * reps, fps = 30, n = Math.max(2, Math.round(total * fps) + 1);
   const times = new Float32Array(n);
   const used = new Set(['hips']);

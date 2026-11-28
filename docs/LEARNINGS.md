@@ -447,6 +447,18 @@ General lessons from this round:
 - Fix every instance of a problem in one round, and verify in the preview before the ~17 min full render.
 - Read this file and `docs/WORK-IN-PROGRESS.md` first on a new project. What cost the most so far was repeated fix-and-render rounds: root causes found late (timing units, the leg solver) and fixes checked on only some shots.
 
+### Project 07 rounds 2–4: gestures, contact and indoor staging
+| What we saw | Cause (measured) | Lesson / fix | Status |
+|---|---|---|---|
+| Sips, sofa pats, waves and the kneeling hug never played | The engine gave all the blend weight to the first action listed; a held posture (sit, kneel, hold cup) came first. | Blend gestures BEFORE held postures. **After adding a move, render the exact frame where it should be visible.** | Fixed, seen |
+| Seated legs went 28 cm through the floor during a sway | A gesture's own leg keys overrode the sitting posture. | On a base posture, the posture owns the lower body; gestures only move arms, head and spine. | Fixed, clearance |
+| A seated adult's feet 8 cm into the floor | Adult leg longer than the sofa height; toes pointed down. | Angle the shins forward and set the adult's seat lift (0.09 m) separately from the child's. | Fixed, clearance |
+| The cup stopped at the chest on "sip" | A fixed arm pose can't know a toddler's arm length. | A small two-bone reach toward the mouth on each sip time (`hold.sip_at`, `_reachMouth`). | Fixed, seen |
+| Eyes open while "going to sleep" | Faces only blinked and sang. | `actor.sleep_from` (song time) closes the eyes and rests the mouth. | Fixed, seen |
+| The camera saw over the walls and past the floor's edge | Rooms were only as deep as their layout. | Walls 4.4 m tall; floor, side walls and ceiling extend 7 m past the open front. | Fixed, seen |
+| A footboard hid the child on the bed | The bed's long axis pointed at the camera. | Turn a bed side-on; the adult stands behind it, facing the camera. | Fixed, seen |
+| A recap shot left the fan out of frame | A `distance` below 1 zooms past the `include` box. | Keep distance ≥ 1 on shots that must show named objects. | Fixed, seen |
+
 ## 14. Known limitations and ideas for later
 
 - Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).

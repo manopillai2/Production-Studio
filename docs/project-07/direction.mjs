@@ -106,7 +106,7 @@ const M_S = [0.75, 0, -1.9], K_S = [-1.65, 0, -1.55];
   const sits = [0, 1, 2].map((n) => wt(4, n));
   shot('Sit, sit, sit by my side! (together on the sofa)', 4, 4, s0, st(5), [ROOM('living'), TV(), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.02 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30), A('sway', rel(wt(4, 3), s0), { base: 'sit', beats: 4, seconds: 4 * BEAT })] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' }), A('pat', rel(sits[0], s0) - 0.15, { base: 'sitShort', hand: 'left', pats: 3, reach: 0.15, seconds: Math.max(1.4, sits[2] - sits[0] + 0.6) }), A('sway', rel(wt(4, 3), s0), { base: 'sitShort', beats: 4, seconds: 4 * BEAT })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.1, height: -0.2 }, morning); }
 
@@ -242,11 +242,11 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
   shot('Recap · Sofa, TV… (living room)', 21, 21, s0, cut, [ROOM('living'), TV(-10)], [
     ...livingProps(),
     leo([1.0, 0, -1.2], { rot: [0, -0.6, 0], actions: [A('point', rel(wt(21, 0), s0) - 0.15, { points: 1, height: 'low', hand: 'right', seconds: 0.8 }), A('point', rel(wt(21, 1), s0) - 0.1, { points: 1, height: 'level', hand: 'left', seconds: 0.8 })] }),
-  ], { preset: 'group', size: 'full', yaw: 0.1, height: -0.2, include: [[-1.45, 0.9, -3.7], ...TV_BOX], transition: 'cut' }, day);
+  ], { preset: 'group', size: 'full', distance: 1.15, yaw: 0.1, height: -0.2, include: [[-1.45, 0.9, -3.7], ...TV_BOX], transition: 'cut' }, day);
   shot('Recap · …bed and fan (bedroom)', 21, 21, cut, st(22), [ROOM('bedroom'), FAN(-10), NIGHT], [
     ...bedProps(),
     leo([0.6, 0, -1.6], { rot: [0, 0.2, 0], actions: [A('point', rel(wt(21, 2), cut) - 0.1, { points: 1, height: 'low', hand: 'right', seconds: 0.8 }), A('point', rel(wt(21, 4), cut) - 0.1, { points: 1, height: 'high', hand: 'left', seconds: 0.9 })] }),
-  ], { preset: 'group', size: 'full', distance: 0.82, yaw: 0.1, height: -0.2, include: [...BED_BOX, ...FAN_BOX], transition: 'cut' }, evening); }
+  ], { preset: 'group', size: 'full', distance: 1.08, yaw: 0.1, height: -0.1, include: [...BED_BOX, ...FAN_BOX], transition: 'cut' }, evening); }
 { const s0 = st(22); // "Fridge and cup — yes, I can!" — in the kitchen with his cup; a proud cheer on "yes, I can"
   shot('Recap · Fridge and cup — yes, I can! (kitchen, a proud cheer)', 22, 22, s0, st(23), [ROOM('kitchen'), FRIDGE(), CUP([{ actor: 0, hand: 'right', from: 0, to: 99 }])], [
     leo([0.4, 0, -2.0], { rot: [0, 0.5, 0], actions: [A('holdCup', 0, { hand: 'right', seconds: 30, hold: true }), A('holdCup', rel(wt(22, 2), s0) - 0.2, { hand: 'right', lift: 'yes', seconds: 1.0 }), A('jump', rel(wt(22, 3), s0) - 0.2, { height: 0.12, seconds: 1.1 })] }),
@@ -269,13 +269,13 @@ const M_C = [1.05, 0, -1.6], K_C = [1.68, 0, -1.38]; // close enough to pass the
 { const s0 = 143.6; // cuddled up on the sofa, they wave goodbye to the viewer
   shot('Outro · cosy on the sofa, waving goodbye', 24, 24, s0, 153.5, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.02 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, actions: [hold('sitRelax', 30), A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, actions: [hold('sitRelax', 30, { short: 'yes' }), A('wave', 2.6, { base: 'sitShort', hand: 'left', waves: 4, seconds: 2.8 }), A('wave', 6.4, { base: 'sitShort', hand: 'left', waves: 3, seconds: 2.4 })] }),
   ], { preset: 'dolly-in', size: 'full', yaw: 0.05, height: -0.2 }, evening); }
 { const s0 = 153.5; // the whole warm living room: the camera rises slowly; the end card
   shot('Outro · the warm living room (end card)', 24, 24, s0, 164.64, [ROOM('living'), TV(-10), SEATS_SOFA], [
     ...livingProps(),
-    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.02 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
+    mommy([SOFA[0] - 0.42, 0, SOFA[2]], { ride: { equip: 2, seat: 'a', lift: 0.09 }, look_at: 3, actions: [hold('sitRelax', 30)] }),
     leo([SOFA[0] + 0.4, 0, SOFA[2]], { ride: { equip: 2, seat: 'b', lift: 0.02 }, look_at: 2, actions: [hold('sitRelax', 30, { short: 'yes' })] }),
   ], { preset: 'group', size: 'full', distance: 1.4, height: 0.0, transition: 'dissolve', dof: 'off', include: [[-2.3, 0.9, -3.4], ...TV_BOX] }, evening); }
 
