@@ -40,6 +40,6 @@ Another Claude session (`production-studio-6a`, Project 07 "My Little Home") wor
 
 ---
 # Project 07 "My Little Home" (episode id 18): a separate session's work
-**Resume from `docs/project-07/RESUME.md`** (fixed facts, done, ordered next steps). Log: `docs/project-07/EXECUTION-LOG.md`.
+**Delivered 28 Nov 2026, awaiting user review** (docs/project-07/FINAL-REPORT.md).
 - Meshy is finished: 18 calls / 247 credits used of the approved 25 / 324. No more Meshy calls without asking the user.
 - Shared machine: the Project 06 session uses the same server (port 5175) and `client/dist`. Don't restart the server, rebuild dist or kill node/chrome during the other project's export; message that session first.

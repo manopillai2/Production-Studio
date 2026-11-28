@@ -21,3 +21,8 @@ storage/media/exports/episode-17/*/*.mp4
 
 # Claude Code session lock files
 **/.claude/scheduled_tasks.lock
+
+# Project 07: only the final 1080p video is committed (4K is over GitHub's 100 MB limit)
+storage/media/exports/episode-18/2026-*/*.mp4
+storage/media/exports/episode-18/*.mp4
+storage/media/exports/episode-18/final/*4K.mp4

@@ -74,3 +74,6 @@ All 7 assets checked on the Meshy thumbnails (contact sheet), approved and saved
   - hug, a recap of all six objects (three shots), dance, hooray;
   - a sofa goodbye and a crane-out end card.
 - The Project 06 session shares the server and `client/dist`. The build and render wait for its export to finish.
+
+## Delivery (28 Nov 2026)
+1080p preview reviewed, five rounds of fixes, final 4K render (26 min) and 1080p copy. See `FINAL-REPORT.md`. Status: Awaiting User Review.
