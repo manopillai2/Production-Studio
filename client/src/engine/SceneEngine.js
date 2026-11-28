@@ -302,6 +302,7 @@ export class SceneEngine {
           if (mode > 0.5 && mode < 1.5) { vec2 d = vUv - 0.5; d.x *= aspect; a = smoothstep(p - 0.01, p + 0.01, length(d)); }
           if (mode > 1.5 && mode < 2.5) { a = 1.0 - smoothstep(p - 0.01, p + 0.01, vUv.x); }
           if (mode > 2.5) { a = smoothstep(p - 0.01, p + 0.01, vUv.x); }
+          if (useTex > 0.5) c.rgb = mix(1.055 * pow(c.rgb, vec3(1.0 / 2.4)) - 0.055, c.rgb * 12.92, step(c.rgb, vec3(0.0031308)));
           gl_FragColor = vec4(c.rgb, a); }`,
     });
     this.overlay.scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.overlay.mat));

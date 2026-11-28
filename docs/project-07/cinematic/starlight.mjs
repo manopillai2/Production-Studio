@@ -4,7 +4,13 @@
 // Staging differs from version A: mirrored sides in the living room and kitchen, a walk toward the camera, the bed
 // seen from low beside the pillow, the whole recap told by light.
 import { BEAT, st, en, wt, END, r2, project, A, hold, look, yawTo, full, waist, bust, K, ROOM, SOFA, SOFA_BOX, SEATS_SOFA, TV, TV_SCREEN, TV_BOX, BED, BED_BOX, NIGHT, LIE, BLANKET, FAN, FAN_HEAD, FAN_BOX, FRIDGE, DOOR, FRIDGE_BOX, CUP } from './common.mjs';
-const { shot, write, mom, leo, prop } = project('starlight');
+const { shot: baseShot, write, mom, leo, prop } = project('starlight');
+/** Every character light follows the character it starts on. */
+const shot = (title, line, t0, t1, equipment, cast, camera, lighting) => {
+  const names = Object.keys(cast);
+  const eq = equipment.map((e) => { if (!e.person) return e; const near = names.map((n, i) => ({ n, i, d: cast[n].scale && cast[n].mouth_style ? Math.hypot(cast[n].pos[0] - e.to[0], cast[n].pos[2] - e.to[2]) : 1e9 })).sort((p, q) => p.d - q.d)[0]; return near.d < 1.0 ? { ...e, follow: near.i } : e; });
+  baseShot(title, line, t0, t1, eq, cast, camera, lighting);
+};
 const rel = (t, s0) => r2(t - s0);
 
 // ---------- light: moonlight, and spotlights that point ----------
@@ -16,7 +22,7 @@ const DARK = { ceil: 0.05, ceilColor: '#4a539a', lamps: 0.6, dome: 0.08 }, WARM 
 /** A spotlight from above and a little in front, onto a point. on = [[from, to]] seconds in the shot. */
 const spot = (to, o = {}) => ({ type: 'spotlight', from: o.from || [to[0] * 0.55, 3.9, to[2] + 2.1], to, radius: 0.8, intensity: 8, cone: 0.1, pool: 0.28, color: '#ffe0a8', ...o });
 /** The soft light that stays with a character. */
-const follow = (x, z, h = 0.8, o = {}) => spot([x, h, z], { from: [x * 0.7, 2.7, z + 3.1], radius: 0.7, cone: 0.035, pool: 0.18, color: '#ffe9cc', ...o, intensity: (o.intensity ?? 5.5) * 1.8 });
+const follow = (x, z, h = 0.8, o = {}) => spot([x, h, z], { from: [x * 0.7, 2.7, z + 3.1], radius: 0.7, cone: 0.035, pool: 0.18, color: '#ffe9cc', person: true, ...o, intensity: (o.intensity ?? 5.5) * 1.8 });
 const stars = (at, times, o = {}) => ({ type: 'sparkles', at, times: times.map(r2), radius: 0.7, n: 26, size: 0.11, color: '#ffe27a', color2: '#9fe8ff', ...o });
 const twinkle = (at, o = {}) => ({ type: 'sparkles', at, radius: 2.4, n: 34, size: 0.06, rate: 0.28, opacity: 0.75, ...o });
 const moon = (from, to, o = {}) => ({ type: 'sunbeam', from, to, r0: 0.45, r1: 1.05, color: '#a8c0ff', opacity: 0.12, ...o });
@@ -33,7 +39,7 @@ const SOFA_AT = [-0.6, 0.55, -3.0], BED_AT = [-1.4, 0.55, -2.5], FAN_AT = [2.8, 
 // ======================= LIVING ROOM, MOONLIGHT =======================
 const M_L = [-0.95, 0, -1.3], K_L = [0.05, 0, -1.05]; // mirrored: Mommy on the left
 { const s0 = 0, s1 = 5.2; // darkness, twinkles… a light finds Leo, then Mommy
-  shot('B · The home wakes under the stars', 0, s0, s1, LIV(TV(), DARK, [twinkle([0, 1.8, -2.4]), follow(K_L[0], K_L[2], 0.6, { on: [[1.0, 99]] }), follow(M_L[0], M_L[2], 1.0, { on: [[2.6, 99]] }), stars([0.05, 0.9, -1.0], [1.1]), stars([-0.95, 1.5, -1.3], [2.7])]), {
+  shot('B · The home wakes under the stars', 0, s0, s1, LIV(TV(), DARK, [twinkle([0, 1.8, -2.4]), follow(K_L[0], K_L[2], 0.6, { on: [[1.0, 99]] }), follow(M_L[0], M_L[2], 1.0, { on: [[1.7, 99]] }), stars([0.05, 0.9, -1.0], [1.1]), stars([-0.95, 1.5, -1.3], [1.8])]), {
     ...livingProps(),
     leo: leo(K_L, { rot: [0, -0.15, 0], gaze: look([[-0.9, 2.2, -3.6], 0], ['front', 1.2], ['mom', 3.1]), actions: [A('lookUp', 0.1, { seconds: 1.1 }), A('hop', 1.35, { height: 0.07, seconds: 0.6 }), A('wave', 3.7, { seconds: 1.4 })] }),
     mom: mom(M_L, { rot: [0, 0.4, 0], gaze: look(['leo', 0], ['front', 3.4]), actions: [A('wave', 3.4, { seconds: 1.7 })] }),
@@ -123,12 +129,12 @@ const bedSpot = (o = {}) => spot(BED_AT, { radius: 1.0, intensity: 11, cone: 0.1
 
 // ---- FAN ----
 const M_F = [1.1, 0, -1.9], K_F = [2.0, 0, -2.4]; // swapped: he stands deeper, she is nearer the fan
-const fanSpot = (o = {}) => spot(FAN_AT, { from: [1.6, 3.9, 0.9], radius: 0.75, intensity: 10, cone: 0.07, color: '#d4f4ff', ...o });
+const fanSpot = (o = {}) => spot(FAN_AT, { from: [3.1, 4.1, 0.1], radius: 0.65, intensity: 10, cone: 0.04, color: '#d4f4ff', ...o });
 { const s0 = st(11), s1 = st(12); const nm = rel(wt(11, 3), s0);
-  shot('B · This is a fan, round and round!', 11, s0, s1, BEDR(FAN(nm - 0.2), [follow(0.0, -2.0, 1.0), follow(1.0, -1.7, 0.6), fanSpot({ on: [[nm - 0.15, 99]] }), stars([2.75, 1.2, -0.55], [nm, nm + 1.5], { radius: 0.75, n: 30 })]), {
+  shot('B · This is a fan, round and round!', 11, s0, s1, BEDR(FAN(nm - 0.2), [follow(2.0, -2.4, 1.0), follow(1.1, -1.9, 0.6), fanSpot({ on: [[nm - 0.15, 99]] }), stars([2.75, 1.2, -0.55], [nm, nm + 1.5], { radius: 0.75, n: 30 })]), {
     mom: mom([2.0, 0, -2.4], { rot: [0, yawTo([2.0, 0, -2.4], FAN_HEAD), 0], gaze: look(['leo', 0], [FAN_HEAD, nm - 0.35], ['leo', rel(wt(11, 4), s0) + 0.8]), actions: [A('point', rel(wt(11, 2), s0) - 0.6, { points: 1, height: 'low', hand: 'left', seconds: 1.4 }), A('present', rel(wt(11, 4), s0), { hand: 'left', seconds: 2.4 })] }),
     leo: leo([1.1, 0, -1.9], { rot: [0, yawTo([1.1, 0, -1.9], FAN_HEAD), 0], gaze: look(['mom', 0], [FAN_HEAD, nm]), actions: [A('hop', nm + 0.2, { height: 0.07, seconds: 0.6 })] }),
-  }, cam([K(0, [...full('mom'), ...full('leo'), ...FAN_BOX], { yaw: 0.04, elev: 0.0 }), K(s1 - s0, [...full('leo'), { a: 'mom', h: 1.02 }, ...FAN_BOX], { yaw: 0.3, elev: -0.02 })], { dof: 0.8 }), NIGHTL); }
+  }, cam([K(0, [...full('mom'), ...full('leo'), ...FAN_BOX], { yaw: 0.04, elev: 0.0 }), K(s1 - s0, [...full('leo'), { a: 'mom', h: 1.02 }, ...FAN_BOX], { yaw: 0.08, elev: -0.02 })], { dof: 0.8 }), NIGHTL); }
 { const s0 = st(12), s1 = st(13); const p = [2, 3, 4].map((n) => wt(12, n));
   shot('B · Oh, a fan! Fan, fan!', 12, s0, s1, BEDR(FAN(-10), [follow(1.1, -1.9, 0.6), follow(0.0, -2.35, 1.0), fanSpot(), stars([2.75, 1.2, -0.55], p.map((t) => rel(t, s0)), { radius: 0.65 })]), {
     leo: leo([1.1, 0, -1.9], { rot: [0, yawTo([1.1, 0, -1.9], FAN_HEAD), 0], gaze: look([FAN_HEAD, 0], ['mom', rel(p[2], s0) + 0.35]), actions: [A('hop', rel(wt(12, 0), s0) - 0.12, { height: 0.09, seconds: 0.55 }), A('point', rel(p[0], s0) - 0.2, { points: 3, height: 'high', hand: 'right', seconds: Math.max(1.4, p[2] - p[0] + 0.7) })] }),
@@ -142,20 +148,20 @@ const fanSpot = (o = {}) => spot(FAN_AT, { from: [1.6, 3.9, 0.9], radius: 0.75, 
 
 // ======================= INSTRUMENTAL: through the starlight to the kitchen =======================
 { const s0 = 70.5, s1 = 77.5; // toward us, fireflies all around
-  shot('B · A starlight walk', 13, s0, s1, BEDR(FAN(-10), [fireflies([0.5, 1.0, -1.2], { n: 90, box: [3.4, 1.8, 2.6], size: 0.05 }), spot([0.5, 0.8, -1.7], { radius: 1.2, intensity: 7, cone: 0.08, color: '#ffe9cc' })]), {
+  shot('B · A starlight walk', 13, s0, s1, BEDR(FAN(-10), [fireflies([0.5, 1.0, -1.2], { n: 90, box: [3.4, 1.8, 2.6], size: 0.05 }), follow(1.45, -2.7, 1.0), follow(0.72, -2.5, 0.6)]), {
     ...bedProps(),
     mom: mom([1.45, 0, -2.7], { motion: { type: 'path', to: [0.65, 0, -0.75], start: 0, end: 7.0 }, gaze: look(['front', 0], ['leo', 2.7], ['front', 5.2]) }),
     leo: leo([0.72, 0, -2.5], { motion: { type: 'path', to: [-0.08, 0, -0.55], start: 0, end: 7.0 }, gaze: look(['front', 0], ['mom', 3.0], ['front', 4.8]) }),
   }, cam([K(0, [...full('leo'), ...full('mom'), ...BED_BOX], { yaw: -0.12, elev: 0.06 }), K(s1 - s0, [...full('leo'), ...full('mom')], { yaw: -0.2, elev: 0.0 })], { dof: 1.1 }), NIGHTL); }
 { const s0 = 77.5, s1 = 85.0;
-  shot('B · The sleeping kitchen', 13, s0, s1, KIT(FRIDGE(), CUP(), [follow(-1.4, -1.8, 0.8, { radius: 1.1, intensity: 7 }), spot(FRIDGE_AT, { radius: 0.9, intensity: 6, color: '#cfe4ff', on: [[4.6, 99]] }), stars([1.65, 1.2, -3.0], [4.8], { radius: 0.75 })]), {
+  shot('B · The sleeping kitchen', 13, s0, s1, KIT(FRIDGE(), CUP(), [follow(-2.9, -1.2, 1.0), follow(-3.1, -0.45, 0.6), spot(FRIDGE_AT, { radius: 0.9, intensity: 6, color: '#cfe4ff', on: [[4.6, 99]] }), stars([1.65, 1.2, -3.0], [4.8], { radius: 0.75 })]), {
     fruit: prop('fruit', [-2.6, 0.9, -3.5], 0.4), pot: prop('plant', [-3.5, 0.9, -3.52], 0.5, 0.4),
     mom: mom([-2.9, 0, -1.2], { motion: { type: 'path', to: [-0.9, 0, -1.8], start: 0, end: 7.5 } }),
     leo: leo([-3.1, 0, -0.45], { motion: { type: 'path', to: [-1.4, 0, -1.0], start: 0, end: 7.5 }, gaze: look(['front', 0], [[1.65, 1.2, -3.2], 4.6]) }),
   }, cam([K(0, [...full('leo'), ...full('mom')], { yaw: 0.42, elev: 0.0 }), K(4.6, [...full('leo'), ...full('mom'), [-1.0, 1.8, -3.2]], { yaw: 0.2, elev: 0.04 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...FRIDGE_BOX], { yaw: -0.05, elev: 0.08 })], { dof: 0.8, transition: 'iris' }), NIGHTL); }
 const M_R = [0.55, 0, -2.55], K_R = [-0.3, 0, -2.15];
 { const s0 = 85.0, s1 = st(14); const b0 = Math.ceil((s0 + 0.6 - 0.455) / BEAT) * BEAT + 0.455;
-  shot('B · The tall blue fridge', 13, s0, s1, KIT(FRIDGE(), CUP(), [follow(-0.6, -1.9, 0.8, { radius: 1.1, intensity: 7 }), spot(FRIDGE_AT, { radius: 0.9, intensity: 9, color: '#cfe4ff' }), twinkle([1.65, 1.6, -2.9], { radius: 0.9, n: 22 })]), {
+  shot('B · The tall blue fridge', 13, s0, s1, KIT(FRIDGE(), CUP(), [follow(-0.9, -1.8, 1.0), follow(-1.4, -1.0, 0.6), spot(FRIDGE_AT, { radius: 0.9, intensity: 9, color: '#cfe4ff' }), twinkle([1.65, 1.6, -2.9], { radius: 0.9, n: 22 })]), {
     mom: mom([-0.9, 0, -1.8], { motion: { type: 'path', to: M_R, start: 0, end: 4.2 }, turn_to: 'leo' }),
     leo: leo([-1.4, 0, -1.0], { motion: { type: 'path', to: K_R, start: 0, end: 3.6 }, rot: [0, 1.0, 0], gaze: look([[1.65, 1.75, -3.1], 0], ['mom', 4.6]), actions: [A('lookUp', 0.3, { seconds: 2.0 }), A('hop', rel(b0, s0) + 2 * BEAT, { height: 0.07, seconds: BEAT, repeats: 3 })] }),
   }, cam([K(0, [...full('leo'), ...FRIDGE_BOX], { yaw: -0.2, elev: -0.12 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...FRIDGE_BOX], { yaw: -0.44, elev: -0.06 })], { dof: 0.8 }), NIGHTL); }
@@ -201,7 +207,7 @@ const KC2 = [1.15, 0, -1.05], MC2 = [2.1, 0, -1.6];
 
 // ======================= THE GRAND RECAP: everything he knows, told by light =======================
 { const s0 = st(20), s1 = st(21); const know = rel(wt(20, 3), s0);
-  shot('B · Mommy, Mommy, now I know!', 20, s0, s1, KIT(FRIDGE(), CUP(), [spot([1.45, 0.6, -1.45], { radius: 1.0, intensity: 9, cone: 0.13, color: '#ffd0b0' }), stars([1.45, 1.15, -1.4], [know, know + 1.1], { radius: 0.85, n: 30, color: '#ff9fc4', color2: '#ffe27a' })]), {
+  shot('B · Mommy, Mommy, now I know!', 20, s0, s1, KIT(FRIDGE(), CUP(), [follow(1.2, -1.6, 0.8), follow(2.6, -0.6, 0.6), spot([1.45, 0.6, -1.45], { radius: 1.0, intensity: 9, cone: 0.13, color: '#ffd0b0' }), stars([1.45, 1.15, -1.4], [know, know + 1.1], { radius: 0.85, n: 30, color: '#ff9fc4', color2: '#ffe27a' })]), {
     mom: mom([1.2, 0, -1.6], { rot: [0, 0.9, 0], gaze: look(['leo', 0]), actions: [A('kneel', 0, { down: 0.9, seconds: 30, hold: true }), A('hug', know - 0.3, { base: 'kneel', seconds: 2.6 })] }),
     leo: leo([2.6, 0, -0.6], { motion: { type: 'path', to: [1.75, 0, -1.25], start: 0.2, end: 1.6 }, turn_to: 'mom', gaze: look(['mom', 0]), actions: [A('hug', know - 0.2, { seconds: 2.4 })] }),
   }, cam([K(0, [...full('mom'), ...full('leo')], { yaw: 0.1, elev: 0.0 }), K(s1 - s0, [{ a: 'mom', h: 0.35 }, { a: 'mom', h: 0.98 }, { a: 'leo', h: 0.3 }, { a: 'leo', h: 1.08 }], { yaw: 0.36, elev: 0.02 })], { dof: 1.4 }), NIGHTL); }
@@ -211,7 +217,7 @@ const KC2 = [1.15, 0, -1.05], MC2 = [2.1, 0, -1.6];
     leo: leo([1.0, 0, -1.2], { rot: [0, -0.6, 0], gaze: look([SOFA_AT, 0], [TV_SCREEN, b - 0.2]), actions: [A('point', a - 0.15, { points: 1, height: 'low', hand: 'right', seconds: 0.8 }), A('point', b - 0.1, { points: 1, height: 'level', hand: 'left', seconds: 0.8 })] }),
     mom: mom([-2.3, 0, -1.35], { rot: [0, 1.0, 0], gaze: look(['leo', 0]) }),
   }, cam([K(0, [...full('leo'), { a: 'mom', h: 1.02 }, ...SOFA_BOX, ...TV_BOX], { yaw: -0.04, elev: 0.08 }), K(cut - s0, [...full('leo'), { a: 'mom', h: 1.02 }, ...SOFA_BOX, ...TV_BOX], { yaw: 0.08, elev: 0.06, zoom: 0.95 })], { dof: 0.4 }), NIGHTL);
-  shot('B · Recap · bed and fan', 21, cut, st(22), BEDR(FAN(d - 0.2), [follow(0.6, -1.6, 0.6), follow(1.35, -2.0, 1.0), bedSpot({ intensity: 15, cone: 0.17, on: [[c - 0.15, d - 0.2]] }), fanSpot({ intensity: 14, cone: 0.1, on: [[d - 0.15, 99]] }), stars([-1.4, 0.9, -2.45], [c], { radius: 0.95 }), stars([2.75, 1.2, -0.55], [d], { radius: 0.75 })]), {
+  shot('B · Recap · bed and fan', 21, cut, st(22), BEDR(FAN(d - 0.2), [follow(0.6, -1.6, 0.6), follow(1.35, -2.0, 1.0), bedSpot({ intensity: 15, cone: 0.17, on: [[c - 0.15, d - 0.2]] }), fanSpot({ intensity: 14, cone: 0.07, on: [[d - 0.15, 99]] }), stars([-1.4, 0.9, -2.45], [c], { radius: 0.95 }), stars([2.75, 1.2, -0.55], [d], { radius: 0.75 })]), {
     bed: prop('bed', BED, 1.64, Math.PI / 2, { pop: [r2(c)] }), teddy: prop('teddy', [-2.55, 0, -2.2], 0.39, 0.5),
     leo: leo([0.6, 0, -1.6], { rot: [0, 0.2, 0], gaze: look([BED_AT, 0], [FAN_HEAD, d - 0.2]), actions: [A('point', c - 0.1, { points: 1, height: 'low', hand: 'right', seconds: 0.8 }), A('point', d - 0.1, { points: 1, height: 'high', hand: 'left', seconds: 0.9 })] }),
     mom: mom([1.35, 0, -2.0], { rot: [0, -0.5, 0], gaze: look(['leo', 0]) }),

@@ -47,13 +47,13 @@ const KNEEL = (more = {}) => mom(M_L, { rot: [0, -1.1, 0], actions: [A('kneel', 
     ...livingProps(false),
     mom: KNEEL({ gaze: look(['leo', 0], [[-0.9, 0.6, -3.2], rel(wt(0, 3), s0)]) }),
     leo: leo(K_L, { rot: [0, 0.85, 0], gaze: look(['mom', 0], [[-0.9, 0.6, -3.2], rel(wt(0, 3), s0) - 0.15], ['mom', rel(en(0), s0)]), actions: [A('point', rel(wt(0, 3), s0) - 0.25, { points: 1, seconds: 1.5, height: 'low', hand: 'right' })] }),
-  }, cam([K(0, [...waist('leo'), ...waist('mom')], { yaw: -0.22, elev: 0.1 }), K(s1 - s0, [...waist('leo'), ...waist('mom'), ...SOFA_BOX], { yaw: 0.05, elev: 0.13 })], { dof: 1.2, focus: [F(0, { a: 'leo', h: 0.75 }), F(rel(wt(0, 3), s0), { a: 'leo', h: 0.75 }), F(rel(wt(0, 3), s0) + 0.9, [-0.7, 0.7, -2.6], 1.8)] }), LIGHT.morning); }
+  }, cam([K(0, [...full('leo'), ...waist('mom')], { yaw: -0.22, elev: 0.1, bottom: 0.22 }), K(s1 - s0, [...full('leo'), ...waist('mom'), ...SOFA_BOX], { yaw: 0.05, elev: 0.13, bottom: 0.22 })], { dof: 1.2, focus: [F(0, { a: 'leo', h: 0.75 }), F(rel(wt(0, 3), s0), { a: 'leo', h: 0.75 }), F(rel(wt(0, 3), s0) + 0.9, [-0.7, 0.7, -2.6], 1.8)] }), LIGHT.morning); }
 { const s0 = st(1), s1 = st(2); // "Tell me, tell me" — close on his hopeful face
   shot('A · Tell me, tell me, what is this?', 1, s0, s1, LIV(), {
     ...livingProps(false),
     mom: KNEEL({ gaze: look(['leo', 0]), actions: [A('nod', rel(wt(1, 4), s0), { nods: 2, amount: 11, seconds: 1.4 })] }),
     leo: leo(K_L, { rot: [0, 0.55, 0], gaze: look(['mom', 0], ['front', rel(wt(1, 2), s0)], ['mom', rel(wt(1, 4), s0)]), actions: [A('hop', rel(wt(1, 0), s0) - 0.1, { height: 0.05, seconds: 0.55 }), A('hop', rel(wt(1, 2), s0) - 0.1, { height: 0.05, seconds: 0.55 })] }),
-  }, cam([K(0, [...bust('leo', 0.5), { a: 'mom', h: 0.75 }, { a: 'mom', h: 1.04 }], { yaw: -0.38, elev: 0.06 }), K(s1 - s0, [...bust('leo', 0.55), { a: 'mom', h: 0.8 }, { a: 'mom', h: 1.02 }], { yaw: -0.2, elev: 0.04 })], { dof: 1.5 }), LIGHT.morning); }
+  }, cam([K(0, [...bust('leo', 0.2), { a: 'mom', h: 0.75 }, { a: 'mom', h: 1.04 }], { yaw: -0.38, elev: 0.06 }), K(s1 - s0, [...bust('leo', 0.3), { a: 'mom', h: 0.8 }, { a: 'mom', h: 1.02 }], { yaw: -0.2, elev: 0.04 })], { dof: 1.5 }), LIGHT.morning); }
 
 // ---- SOFA ----
 const M_S = [0.75, 0, -1.9], K_S = [-1.65, 0, -1.55];
@@ -103,7 +103,7 @@ const M_B = [0.15, 0, -2.0], K_B = [-0.65, 0, -1.4];
     bed: prop('bed', BED, 1.64, Math.PI / 2, { pop: [r2(nm)] }), teddy: prop('teddy', [-2.55, 0, -2.2], 0.39, 0.5),
     mom: mom(M_B, { rot: [0, -0.7, 0], gaze: look(['leo', 0], [[-1.4, 0.55, -2.5], nm - 0.3], ['leo', rel(wt(8, 5), s0) + 0.3]), actions: [A('present', rel(wt(8, 0), s0), { hand: 'right', seconds: Math.max(2.5, en(8) - s0) })] }),
     leo: leo(K_B, { rot: [0, -0.9, 0], gaze: look(['mom', 0], [[-1.4, 0.55, -2.5], nm - 0.1]), actions: [A('hop', nm + 0.25, { height: 0.05, seconds: 0.6 })] }),
-  }, cam([K(0, [...waist('mom'), ...waist('leo')], { yaw: 0.38, elev: 0.1 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...BED_BOX], { yaw: 0.1, elev: 0.16 })], { dof: 1.0, transition: 'dissolve', focus: [F(0, { a: 'mom', h: 0.8 }), F(nm - 0.4, { a: 'mom', h: 0.8 }), F(nm + 0.5, [-1.0, 0.5, -2.2], 2.0)] }), LIGHT.nap); }
+  }, cam([K(0, [...waist('mom'), ...waist('leo')], { yaw: 0.38, elev: 0.1 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...BED_BOX], { yaw: 0.1, elev: 0.16 })], { dof: 1.0, transition: 'dip-white', focus: [F(0, { a: 'mom', h: 0.8 }), F(nm - 0.4, { a: 'mom', h: 0.8 }), F(nm + 0.5, [-1.0, 0.5, -2.2], 2.0)] }), LIGHT.nap); }
 { const s0 = st(9), s1 = st(10); const p = [2, 3, 4].map((n) => wt(9, n));
   shot('A · Oh, a bed! Bed, bed!', 9, s0, s1, BEDR(), {
     ...bedProps(),
@@ -123,7 +123,7 @@ const M_F = [2.0, 0, -2.4], K_F = [1.1, 0, -1.9];
   shot('A · This is a fan, round and round!', 11, s0, s1, BEDR(FAN(nm - 0.2), M_NAP), {
     mom: mom(M_F, { rot: [0, yawTo(M_F, FAN_HEAD), 0], gaze: look(['leo', 0], [FAN_HEAD, nm - 0.35], ['leo', rel(wt(11, 4), s0) + 0.8]), actions: [A('point', rel(wt(11, 2), s0) - 0.6, { points: 1, height: 'low', hand: 'left', seconds: 1.4 }), A('present', rel(wt(11, 4), s0), { hand: 'left', seconds: 2.4 })] }),
     leo: leo(K_F, { rot: [0, yawTo(K_F, FAN_HEAD), 0], gaze: look(['mom', 0], [FAN_HEAD, nm]), actions: [A('hop', nm + 0.25, { height: 0.05, seconds: 0.6 })] }),
-  }, cam([K(0, [...waist('mom'), ...waist('leo')], { yaw: -0.08, elev: 0.08 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...FAN_BOX], { yaw: 0.28, elev: 0.08 })], { dof: 0.9 }), LIGHT.nap); }
+  }, cam([K(0, [...waist('mom'), ...waist('leo')], { yaw: -0.08, elev: 0.08 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...FAN_BOX], { yaw: 0.08, elev: 0.08 })], { dof: 0.9 }), LIGHT.nap); }
 { const s0 = st(12), s1 = st(13); const p = [2, 3, 4].map((n) => wt(12, n));
   shot('A · Oh, a fan! Fan, fan!', 12, s0, s1, BEDR(FAN(-10)), {
     leo: leo(K_F, { rot: [0, yawTo(K_F, FAN_HEAD), 0], gaze: look([FAN_HEAD, 0], ['mom', rel(p[2], s0) + 0.35]), actions: [A('hop', rel(wt(12, 0), s0) - 0.12, { height: 0.07, seconds: 0.5 }), A('point', rel(p[0], s0) - 0.2, { points: 3, height: 'high', hand: 'right', seconds: Math.max(1.4, p[2] - p[0] + 0.7) })] }),
@@ -147,7 +147,7 @@ const M_F = [2.0, 0, -2.4], K_F = [1.1, 0, -1.9];
     ...kitchenProps(),
     mom: mom([-2.9, 0, -1.2], { motion: { type: 'path', to: [-0.9, 0, -1.8], start: 0, end: 7.5 } }),
     leo: leo([-3.1, 0, -0.45], { motion: { type: 'path', to: [-1.4, 0, -1.0], start: 0, end: 7.5 }, gaze: look([[-2.6, 0.9, -3.5], 0], [[1.65, 1.2, -3.2], 3.6]) }),
-  }, cam([K(0, [[-3.6, 0.1, -3.4], [-1.4, 2.5, -3.4], { a: 'leo', h: 0 }, { a: 'mom', h: 1.05 }], { yaw: 0.35, elev: 0.14 }), K(s1 - s0, [[-3.0, 0.1, -3.4], [2.1, 1.9, -3.2], { a: 'leo', h: 0 }, { a: 'mom', h: 1.05 }], { yaw: -0.02, elev: 0.1 })], { dof: 0.6, transition: 'dissolve' }), LIGHT.gold); }
+  }, cam([K(0, [[-3.6, 0.1, -3.4], [-1.4, 2.5, -3.4], { a: 'leo', h: 0 }, { a: 'mom', h: 1.05 }], { yaw: 0.35, elev: 0.14 }), K(s1 - s0, [[-3.0, 0.1, -3.4], [2.1, 1.9, -3.2], { a: 'leo', h: 0 }, { a: 'mom', h: 1.05 }], { yaw: -0.02, elev: 0.1 })], { dof: 0.6, transition: 'dip-white' }), LIGHT.gold); }
 const M_R = [0.55, 0, -2.55], K_R = [-0.3, 0, -2.15];
 { const s0 = 85.0, s1 = st(14); const b0 = Math.ceil((s0 + 0.6 - 0.455) / BEAT) * BEAT + 0.455; // from his knees: how BIG the fridge is
   shot('A · The big blue fridge', 13, s0, s1, KIT(), {
@@ -220,7 +220,7 @@ const M_C = [1.0, 0, -1.55], K_C = [1.66, 0, -1.34];
     ...livingProps(),
     mom: mom([0.55, 0, -1.35], { rot: [0, -0.35, 0], gaze: look(['leo', 0], ['front', 4 * BEAT], ['leo', 6 * BEAT]), actions: [A('sway', 0.1, { beats: 4, seconds: 4 * BEAT, arms: 'low' }), A('dance', 0.1 + 4 * BEAT, { seconds: 4 * BEAT })] }),
     leo: leo([-0.35, 0, -0.85], { rot: [0, 0.35, 0], gaze: look(['mom', 0], ['front', 4 * BEAT]), actions: [A('sway', 0.1, { beats: 4, seconds: 4 * BEAT, arms: 'up' }), A('dance', 0.1 + 4 * BEAT, { seconds: 4 * BEAT })] }),
-  }, cam([K(0, [...waist('leo'), ...waist('mom')], { yaw: -0.3, elev: 0.04 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...SOFA_BOX], { yaw: 0.2, elev: 0.1 })], { dof: 1.0, transition: 'dissolve' }), LIGHT.sunset); }
+  }, cam([K(0, [...full('leo'), ...waist('mom')], { yaw: -0.3, elev: 0.04, bottom: 0.22 }), K(s1 - s0, [...full('leo'), ...full('mom'), ...SOFA_BOX], { yaw: 0.2, elev: 0.1 })], { dof: 1.0, transition: 'dip-white' }), LIGHT.sunset); }
 { const s0 = st(24), s1 = 143.6; const hips = [0, 1, 2].map((n) => wt(24, n)); const hooray = rel(wt(24, 3), s0);
   shot('A · Hip, hip, hip, hooray!', 24, s0, s1, LIV(TV(-10), M_EVE, [{ type: 'sparkles', at: [0.1, 1.5, -1.2], radius: 1.3, n: 40, times: [r2(hooray), r2(hooray + 0.9)], color: '#ffd76a', color2: '#ff9fc0', size: 0.1 }]), {
     ...livingProps(false),
@@ -237,7 +237,7 @@ const cuddle = (extraL = [], extraM = [], gm, gl) => ({
   shot('A · Goodnight from the sofa', 24, s0, s1, LIV(TV(-10), M_NIGHT, [SEATS_SOFA]), {
     ...livingProps(),
     ...cuddle([A('wave', 2.6, { base: 'sitShort', hand: 'left', waves: 4, seconds: 2.8 }), A('wave', 6.4, { base: 'sitShort', hand: 'left', waves: 3, seconds: 2.4 })], [A('wave', 3.0, { base: 'sit', hand: 'right', waves: 3, seconds: 2.6 })], look(['leo', 0], ['front', 2.4], ['leo', 6.6]), look(['mom', 0], ['front', 2.2], ['mom', 9.2])),
-  }, cam([K(0, [{ a: 'mom', h: 0.25 }, { a: 'mom', h: 1.0 }, { a: 'leo', h: 0.1 }, { a: 'leo', h: 1.08 }], { yaw: -0.18, elev: 0.08 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...SOFA_BOX], { yaw: 0.1, elev: 0.12 })], { dof: 1.2, transition: 'dissolve' }), LIGHT.night); }
+  }, cam([K(0, [{ a: 'mom', h: 0.25 }, { a: 'mom', h: 1.12 }, { a: 'leo', h: 0.1 }, { a: 'leo', h: 1.08 }], { yaw: -0.18, elev: 0.08, top: 0.42, bottom: 0.14 }), K(s1 - s0, [...full('mom'), ...full('leo'), ...SOFA_BOX], { yaw: 0.1, elev: 0.12, top: 0.42, bottom: 0.14 })], { dof: 1.2, transition: 'dip-white' }), LIGHT.night); }
 { const s0 = 153.5, s1 = END; // the whole warm room under the stars of the window; the camera drifts slowly away
   shot('A · The end of a golden day', 24, s0, s1, LIV(TV(-10), M_NIGHT, [SEATS_SOFA]), {
     ...livingProps(),

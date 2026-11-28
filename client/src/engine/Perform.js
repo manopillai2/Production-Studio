@@ -176,4 +176,5 @@ export function perform(g, u) {
   g.actors.forEach((a, i) => { if (a.body?.life) { warm(a, u, i); gaze(g, a, u); } });
   g.actors.forEach((a) => { if (a.body?.life) touch(g, a, u); });
   for (const eq of g.equip || []) if (eq.spec?.cradle?.length) cradle(g, eq)(u);
+  for (const eq of g.equip || []) { const o = Number.isInteger(eq.spec?.follow) ? g.actors[eq.spec.follow] : null; if (o) { const p = o.holder.position; eq.group.position.set(p.x - eq.spec.to[0], 0, p.z - eq.spec.to[2]); eq.group.updateMatrixWorld(true); } }
 }

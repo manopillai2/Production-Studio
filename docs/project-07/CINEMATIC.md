@@ -24,6 +24,7 @@ Both: performance layer (eye contact, looking at the object then each other, wei
 
 ## NOW
 **RESUMED 28 Nov (user: "kill any unnecessary process, no more questions, complete the project to 100%").** Run heavy jobs one at a time, as detached processes.
+Reviews done (overlap + 1 frame per second), all fixes in. NOW RENDERING 4K one at a time: export.mjs 19 then 20; logs in the session scratchpad cine/x19.log, x20.log; verify the newest folder in storage/media/exports/episode-NN/ with ffprobe, then copy to final/.
 Starlight check finished all 33 shots first: only resting contacts (sofa, pillow) plus shot 17 walk (head touched Mommy once at 2.47 s; paths widened 0.18 m, shots rewritten, recheck pending). Golden walk recheck (ONLY=16) not run.
 Engine features built; episodes 19 (Golden Day) and 20 (Starlight) created; both directions written (cinematic/golden.mjs, starlight.mjs; run to rewrite shots). Now: overlap checks and 1 fps preview review, then commit, then two 4K renders (export.mjs 19 <dir> 4k, detached, GPU=1), copy to storage/media/exports/episode-19|20/final/.
 
