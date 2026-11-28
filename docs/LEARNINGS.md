@@ -459,6 +459,25 @@ General lessons from this round:
 | A footboard hid the child on the bed | The bed's long axis pointed at the camera. | Turn a bed side-on; the adult stands behind it, facing the camera. | Fixed, seen |
 | A recap shot left the fan out of frame | A `distance` below 1 zooms past the `include` box. | Keep distance ≥ 1 on shots that must show named objects. | Fixed, seen |
 
+### Project 07 round 6: the user's review of the 4K video (28 Nov 2026)
+| What the user saw | Real cause (measured) | Why I missed it | Fix | Status |
+|---|---|---|---|---|
+| Mouths broken in most shots (like Project 06's Mira) | The singing mouth painted a skin cover about 3× the lips' width, over a flattened patch of face: an olive "beard", off-centre, with red lip showing beside the opening. The mouth width was over-measured (cheek blush counted). | I judged extreme close-ups lit one way and called it "a faint patch". I never cropped the faces **as they appear in the video**. | Lips-only mouth (`mouth_style: 'lips'`): the real painted lips are measured; only a parting-lips shape is drawn and everything else is discarded. Closed = the untouched painted face. | Fixed, seen in close-ups |
+| One talks, the other is a statue or absent | Solo shots for the child's lines; no listening behaviour. | I followed "one action per shot" too literally. | Both characters in the dialogue shots; `actor.listen`: head turns to the singer, nods on the beat, an excited smile as the word lands; Leo hops as Mommy names each object. | Built |
+| Both sitting characters' legs through the sofa | Seat points were guessed. Measured: seat top 0.35 m (not 0.42), usable 0.12–0.48 m in front of centre; hips were 0.25–0.4 m too far back. | **I dismissed the clearance tool's "5 cm sofa contact" as resting contact and never looked from the side.** | Seat points from measured geometry; knees beyond the front edge. **Measure furniture surfaces (raycast/vertices) before placing seats; look from the side; never wave a contact report away.** | Fixed, side view seen |
+| Mommy walked fast to the wall and stopped before the shot ended | A 4.6 m path with no end time. | Contact sheets show one moment per shot. | Short paths (≈0.35 m/s), `motion.end` = shot length, ending mid-room. **Check walks as frame sequences.** | Fixed, sequence seen |
+| The house didn't feel like home | Bare walls and floor: "few props" applied to the whole room instead of to the action area. | I treated clutter rules as emptiness rules. | Bookcases with books and toys, sideboards, glowing lamps, family photos, clocks, bunting, toy baskets, a dining table, shelves with jars — **along the walls, low and still**; the acting floor stays open. | Built, seen |
+| (Found by me) the cup went into Leo's hair on "yes I can" | A jump raises the arms beside a toddler's big head. | — | Hop (arms low) instead of jump while holding things. | Fixed |
+
+#### How to play the video yourself before saying it is ready (do ALL of these)
+1. Faces: crop **each character's head from the final video** at 15+ singing moments (project the head bone to screen) and tile them. Look for patches, double lips, off-centre mouths.
+2. Motion: sample every walk, gesture and sit at 2 frames per second, not one frame per shot.
+3. Dialogue: in every line, is the other character visible and reacting?
+4. Contact: side view of every sit / lie / hold; read every clearance line and view it.
+5. Place: does each room read as a lived-in home at normal shot size?
+6. Say plainly what cannot be judged from frames (sound, rhythm feel) and ask the user to watch for it.
+7. Deliver 4K only unless asked otherwise (user, Project 07).
+
 ## 14. Known limitations and ideas for later
 
 - Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).
