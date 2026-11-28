@@ -61,7 +61,7 @@ export default function StageExport() {
         drawOverlay(ctx, w, h, f / fps, { lines: lyricLines, look: scene.look, title: scene.title, channel: scene.channel, duration });
         const blob = await new Promise((r) => comp.toBlob(r, 'image/jpeg', 0.92));
         batch.append('frames', blob, `f${String(f).padStart(6, '0')}.jpg`); n++;
-        if (n >= 30) await flush();
+        if (n >= (w > 2000 ? 6 : 30)) await flush(); // 4K frames are large: send them often so the browser never holds many (a 4K render ran out of memory)
         if (f % 5 === 0) setRun({ phase: 'Rendering frames', done: f + 1, total, jobId });
       }
       await flush();
