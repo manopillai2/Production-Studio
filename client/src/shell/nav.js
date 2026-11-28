@@ -1,0 +1,22 @@
+// The areas of the app and the pages inside each.
+export const LIBRARY_TABS = [
+  { id: 'characters', label: 'Characters', icon: 'cast' },
+  { id: 'rigged', label: 'Rigged', icon: 'assemble' },
+  { id: 'props', label: 'Scenery & props', icon: 'sparkle' },
+  { id: 'landscapes', label: 'Landscapes', icon: 'scenery' },
+  { id: 'motion', label: 'Rigs & clips', icon: 'film' },
+  { id: 'animstudio', label: 'Animation studio', icon: 'sparkle' },
+  { id: 'world', label: 'World style', icon: 'palette' },
+];
+export const SETTINGS_TABS = [
+  { id: 'channel', label: 'Channel identity', icon: 'palette' },
+  { id: 'connections', label: 'AI connections', icon: 'plug' },
+];
+export const STANDARDS_TABS = [['overview', 'Overview'], ['libraries', 'Direction & camera'], ['assets', 'Assets & evidence'], ['bible', 'Character & world bible'], ['archive', 'Archive & backups'], ['incidents', 'Copyright incidents'], ['settings', 'Standards settings']];
+
+export const AREAS = [
+  { id: 'projects', label: 'Home', icon: 'home', pages: ['projects'] },
+  { id: 'characters', label: 'My World', icon: 'globe', pages: [...LIBRARY_TABS.map((t) => t.id), 'locations'] },
+  { id: 'standards', label: 'Standards', icon: 'shield', pages: ['standards'] },
+  { id: 'channel', label: 'Settings', icon: 'settings', pages: SETTINGS_TABS.map((t) => t.id) },
+];

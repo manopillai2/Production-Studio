@@ -26,7 +26,7 @@ export default function Connections() {
       <div className="card paid-switch">
         <div className="grow">
           <h3>Paid generation</h3>
-          <p className="muted small">Master switch. While it's off, nothing is ever sent to a paid AI service, even when keys are saved. Keys are stored only on this PC (in <code>storage/studio.sqlite</code>) and never sent to the browser.</p>
+          <p className="muted small">Master switch. While it's off, nothing is ever sent to a paid AI service, even when keys are saved. Keys are stored only on this PC (in <code>storage/secrets.json</code>, which is not in git) and never sent to the browser.</p>
         </div>
         <label className="switch">
           <input type="checkbox" checked={health.paidGenerationEnabled} disabled={busy} onChange={(e) => save({ paidEnabled: e.target.checked }, e.target.checked ? 'Paid generation ON' : 'Paid generation off')} />
@@ -34,14 +34,35 @@ export default function Connections() {
         </label>
       </div>
 
-      {GROUPS.map(([stage, label]) => (
+      <Usage usage={health.claudeUsage || {}} />
+
+      {GROUPS.filter(([stage]) => health.providers.some((p) => p.stage === stage && p.implemented)).map(([stage, label]) => (
         <div key={stage}>
           <h3>{label}</h3>
           <div className="conn-grid">
-            {health.providers.filter((p) => p.stage === stage).map((p) => <ToolCard key={p.id} p={p} save={save} busy={busy} />)}
+            {health.providers.filter((p) => p.stage === stage && p.implemented).map((p) => <ToolCard key={p.id} p={p} save={save} busy={busy} />)}
           </div>
         </div>
       ))}
+
+      <details className="card">
+        <summary>Tools that are not built into the studio yet ({health.providers.filter((p) => !p.implemented).length})</summary>
+        <p className="small muted">Use them on their own websites and import the results. A saved key would do nothing.</p>
+        <ul className="small">{health.providers.filter((p) => !p.implemented).map((p) => <li key={p.id}><a href={p.signup} target="_blank" rel="noreferrer">{p.label}</a>: {p.purpose}</li>)}</ul>
+      </details>
+    </div>
+  );
+}
+
+function Usage({ usage }) {
+  const months = Object.entries(usage).sort().reverse();
+  return (
+    <div className="card">
+      <h3>Claude use</h3>
+      {!months.length ? <p className="muted small">Counting starts with the next assistant call.</p>
+        : <table className="std-table"><thead><tr><th>Month</th><th>Calls</th><th>Input tokens</th><th>Output tokens</th></tr></thead>
+          <tbody>{months.map(([m, u]) => <tr key={m}><td>{m}</td><td>{u.calls}</td><td>{u.input.toLocaleString()}</td><td>{u.output.toLocaleString()}</td></tr>)}</tbody></table>}
+      <p className="muted small">For the price of these tokens, check your Anthropic account.</p>
     </div>
   );
 }

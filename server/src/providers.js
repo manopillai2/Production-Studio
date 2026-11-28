@@ -54,6 +54,7 @@ export function providerStatus() {
   const c = conn();
   return {
     paidGenerationEnabled: paidEnabled(),
+    claudeUsage: getSetting('claude_usage', {}),
     providers: TOOLS.map((t) => {
       const v = keyValue(t.key);
       const configured = Boolean(v);
@@ -95,6 +96,14 @@ function assertActive(id) {
 }
 
 // ---------------- Claude ----------------
+/** Token counts per month, so the cost of the assistant can be seen on the Connections page. */
+function recordUsage(res) {
+  const u = res.usage || {}; const month = new Date().toISOString().slice(0, 7);
+  const all = getSetting('claude_usage', {});
+  const m = all[month] || { calls: 0, input: 0, output: 0 };
+  all[month] = { calls: m.calls + 1, input: m.input + (u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0), output: m.output + (u.output_tokens || 0), model: res.model };
+  setSetting('claude_usage', all);
+}
 async function claudeJSON(system, history, userContent) {
   assertActive('claude');
   const client = new Anthropic({ apiKey: keyValue('ANTHROPIC_API_KEY') });
@@ -117,6 +126,7 @@ async function claudeJSON(system, history, userContent) {
     if (e?.status === 429) throw new ProviderError('Claude is rate-limiting requests right now. Wait a moment and try again.', 429);
     throw new ProviderError(`Claude request failed: ${e?.message || e}`, 502);
   }
+  recordUsage(res);
   if (res.stop_reason === 'refusal') throw new ProviderError('Claude declined this request. Try rephrasing it.', 422);
   if (res.stop_reason === 'max_tokens') throw new ProviderError('Claude’s answer was too long and was cut off. Ask for less at once (for example fewer shots or shorter notes).', 502);
   const text = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n');

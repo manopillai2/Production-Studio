@@ -6,13 +6,16 @@ import { ShotDoctor } from './StageAnimate.jsx';
 import { LOOK_DEFAULTS } from '../engine/Landscape.js';
 import { SceneEngine, shotTimes, timelineEnd } from '../engine/SceneEngine.js';
 import { captionFontReady, drawOverlay } from '../engine/captions.js';
+import { setLeaveGuard } from '../shell/leaveGuard.js';
 
 const RES = { '720p': [1280, 720], '1080p': [1920, 1080], '4k': [3840, 2160] };
 
 export default function StageExport() {
   const { episode, refreshEpisode, openProject, toast } = useStudio();
   const [scene, setScene] = useState(null);
-  const [res, setRes] = useState('720p');
+  const [res, setRes] = useState('4k'); // the delivery standard
+  const stop = useRef(false);
+  useEffect(() => () => setLeaveGuard(null), []);
   const [run, setRun] = useState(null); // {phase, done, total, jobId, message}
   const [jobs, setJobs] = useState(episode.renders || []);
   const player = useRef();
@@ -40,6 +43,8 @@ export default function StageExport() {
   const exportMp4 = async () => {
     const [w, h] = RES[res]; const fps = 30;
     let jobId = null;
+    stop.current = false;
+    setLeaveGuard('A video is rendering in this tab. Leaving this screen stops the export. Leave anyway?');
     try {
       setRun({ phase: 'Loading models…', done: 0, total: 1 });
       const job = await api.post(`/api/episodes/${episode.id}/render/start`, { width: w, height: h, fps, duration });
@@ -56,6 +61,7 @@ export default function StageExport() {
       let batch = new FormData(); let n = 0;
       const flush = async () => { if (!n) return; const r = await fetch(`/api/render/${jobId}/frames`, { method: 'POST', body: batch }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || `Upload failed (${r.status})`); batch = new FormData(); n = 0; };
       for (let f = 0; f < total; f++) {
+        if (stop.current) { engine.dispose(); throw new Error('Cancelled'); }
         engine.renderAt(f / fps);
         ctx.drawImage(canvas, 0, 0, w, h);
         drawOverlay(ctx, w, h, f / fps, { lines: lyricLines, look: scene.look, title: scene.title, channel: scene.channel, duration });
@@ -79,7 +85,7 @@ export default function StageExport() {
       if (jobId) await api.post(`/api/render/${jobId}/fail`, { message: e.message }).catch(() => {});
       toast(`Export failed: ${e.message}`, 'error');
       refreshEpisode();
-    } finally { setRun(null); }
+    } finally { setLeaveGuard(null); setRun(null); }
   };
 
   return (
@@ -111,11 +117,12 @@ export default function StageExport() {
             <div className="export-progress">
               <div className="small">{run.phase}{run.total > 1 ? ` · ${run.done}/${run.total} frames` : ''}</div>
               <progress value={run.done} max={run.total} />
-              <small className="muted">Keep this tab open while frames render.</small>
+              <small className="muted">Keep this tab open and visible while frames render.</small>
+              {run.phase === 'Rendering frames' && <button className="btn small" onClick={() => { stop.current = true; }}>Stop export</button>}
             </div>
           )}
           <h4>Exports</h4>
-          <JobList jobs={jobs} />
+          <JobList jobs={jobs} onChange={refreshEpisode} />
           <Checklist scene={scene} episode={episode} doctor={doctor} times={times} duration={duration} openStage={(k) => openProject(episode.id, k)} />
         </div>
       </div>

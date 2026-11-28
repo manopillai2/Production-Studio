@@ -26,7 +26,7 @@ try {
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: 1, mobile: false });
   for (const r of routes) {
     const [route, clickText] = r.split('@');
-    await send('Page.navigate', { url: `http://localhost:5175/#/${route}` });
+    await send('Page.navigate', { url: `${process.env.BASE || 'http://localhost:5175'}/#/${route}` });
     await sleep(Number(process.env.WAIT || 3500));
     if (clickText) { await evalJs(`(()=>{const b=[...document.querySelectorAll('button'),...document.querySelectorAll('a,summary')].find(b=>b.textContent.includes(${JSON.stringify(clickText)})); b&&b.click(); return !!b})()`); for (let i=0;i<150;i++){ await sleep(500); if (await evalJs(`!document.querySelector('.scene-overlay') && !!document.querySelector('.doctor')`)) break; } await sleep(2500); }
     const h = await evalJs(`Math.min(6000, Math.max(document.documentElement.scrollHeight, ...[...document.querySelectorAll('main,.main,.content')].map(e=>e.scrollHeight)))`);

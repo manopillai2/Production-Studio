@@ -23,7 +23,7 @@ try {
   ws.addEventListener('message', (e) => { const m = JSON.parse(e.data); if (m.method === 'Runtime.exceptionThrown') logs.push(m.params.exceptionDetails?.exception?.description?.slice(0, 400)); if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') logs.push(m.params.args.map((a) => a.value || a.description).join(' ').slice(0, 400)); if (m.id && pending.has(m.id)) { const p = pending.get(m.id); pending.delete(m.id); m.error ? p.rej(new Error(m.error.message)) : p.res(m.result); } });
   await send('Page.enable'); await send('Runtime.enable');
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: 1, mobile: false });
-  await send('Page.navigate', { url: `http://localhost:5175/#/${route}` });
+  await send('Page.navigate', { url: `${process.env.BASE || 'http://localhost:5175'}/#/${route}` });
   await sleep(3500);
   for (const st of steps) {
     const [kind, ...rest] = st.split(':'); const arg = rest.join(':');

@@ -60,6 +60,11 @@ The **Meshy calls logged** counter at the top of Stage 2 stays at **0** for all 
 Every saved asset keeps its **recipe and revision history**. Use **My World → item → Open for revision** to reopen it in a project; saving adds a new version to the same asset.
 Exported `.glb` files include their materials and any embedded textures (the hill, meadow and moon use procedural PNG textures).
 
+## Finding your way around
+- **Rail:** Home, Project (the one last opened), My World, Standards, Settings, light/dark switch.
+- **Top bar in a project:** project switcher and six stage tabs (`Alt+1`…`Alt+6`). **Ctrl+K** (or `/`) jumps anywhere. The bell lists what needs attention.
+- **Home:** continue where you left off, each project's stages and next step, duplicate or delete.
+
 ## Studio standards, approval and archive
 Rules for every rhyme: `docs/STUDIO-STANDARDS.md`.
 - **Project → Release & Archive:** plan (age group, objective, direction, camera), quality checks, copyright risk screening, final approval and archive, YouTube check and monitoring records.

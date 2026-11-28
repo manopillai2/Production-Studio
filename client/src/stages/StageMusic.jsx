@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 import { askReference } from '../reference.jsx';
-import { useStudio, useAction, Assistant, Placeholder, useCopy, ReviewBanner, mmss } from '../ui.jsx';
+import { useStudio, useAction, Assistant, useCopy, ReviewBanner, mmss } from '../ui.jsx';
 import { fmtTime } from '../api.js';
 import { MusicInner } from '../pages/Music.jsx';
 import TimingEditor, { MixPanel } from './TimingEditor.jsx';
@@ -73,16 +73,10 @@ export default function StageMusic() {
           </div>
 
           <div className="card">
-            <h3>Create the song with a music AI</h3>
-            <p className="muted small">Send the final lyrics + {chosen ? <>“{chosen.title}”</> : 'the chosen direction'} to a connected tool, or copy the prompt into any tool you like and import the result below.</p>
+            <h3>Create the song</h3>
+            <p className="muted small">Copy {chosen ? <>the “{chosen.title}” prompt</> : 'a direction’s prompt'} with the lyrics into a music tool, then import the finished song below.</p>
             <div className="row wrap">
-              {musicTools.map((t) => (
-                <span key={t.id} className="row">
-                  <button className="btn" disabled={t.state !== 'active' || !chosen} onClick={() => act(() => api.post('/api/generate/music', { provider: t.id, episode_id: episode.id }))}>🎤 Sing with {t.label}</button>
-                  {t.state !== 'active' && <Placeholder>{t.state === 'placeholder' ? 'placeholder' : 'not connected'}</Placeholder>}
-                </span>
-              ))}
-              <button className="btn ghost small" onClick={() => go('connections')}>Manage connections</button>
+              {musicTools.map((t) => <a key={t.id} className="btn" href={t.signup} target="_blank" rel="noreferrer">Open {t.label} ↗</a>)}
             </div>
           </div>
         </div>

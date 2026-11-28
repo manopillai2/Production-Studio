@@ -219,7 +219,7 @@ export function Field({ label, children, hint }) {
 
 export function NeedEpisode({ children }) {
   const { episode } = useStudio();
-  if (!episode) return <div className="empty">Pick or create an episode first (Series Planning).</div>;
+  if (!episode) return <div className="empty">Open a project first.</div>;
   return children;
 }
 
@@ -232,7 +232,10 @@ export function Confirm({ text, onYes, children, className = 'btn ghost small', 
   );
 }
 
-export function JobList({ jobs }) {
+export function JobList({ jobs, onChange }) {
+  const { toast } = useStudio();
+  // a render whose browser tab was closed stays "running" and blocks the next export until cancelled
+  const cancel = (j) => api.post(`/api/render/${j.id}/fail`, { message: 'Cancelled' }).then(() => onChange?.(), (e) => toast(e.message, 'error'));
   if (!jobs?.length) return <p className="muted">No render jobs yet.</p>;
   return (
     <ul className="jobs">
@@ -244,6 +247,7 @@ export function JobList({ jobs }) {
             {j.params?.resolution && <span className="muted">{j.params.resolution}{j.params.burn_captions ? ' · burned captions' : ''}</span>}
           </div>
           {(j.status === 'running' || j.status === 'queued') && <progress value={j.progress} max="1" />}
+          {j.type === 'render' && j.status === 'running' && <Confirm className="btn tiny" text="Stop this export?" onYes={() => cancel(j)}>Cancel export</Confirm>}
           <div className={j.status === 'error' ? 'error-text' : 'muted'}>{j.message}</div>
           {j.output?.mp4 && (
             <div className="row">

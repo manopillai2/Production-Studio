@@ -18,6 +18,7 @@ export default function Library({ kind }) {
   const [verId, setVerId] = useState(null);
   const [compare, setCompare] = useState(null); // [idA, idB]
   const [newName, setNewName] = useState('');
+  const [find, setFind] = useState('');
   const [act, busy] = useAction();
   const cats = CATS[kind] || CATS.location;
   const imageActive = health?.providers?.find((p) => p.id === 'gptImage')?.state === 'active';
@@ -41,7 +42,7 @@ export default function Library({ kind }) {
     setNewName(''); await loadList(); setSelId(it.id); setVerId(it.versions[0].id);
   }, 'Created with an empty Draft 1 — import reference files next');
 
-  const shown = items.filter((i) => filter === 'all' || i.kind === filter);
+  const shown = items.filter((i) => (filter === 'all' || i.kind === filter) && i.name.toLowerCase().includes(find.trim().toLowerCase()));
 
   return (
     <div className="split">
@@ -56,6 +57,7 @@ export default function Library({ kind }) {
           <input value={newName} onChange={(e) => setNewName(e.target.value)} placeholder={kind === 'character' ? 'New character name' : `New ${filter === 'prop' ? 'prop' : 'location'} name`} onKeyDown={(e) => e.key === 'Enter' && newName.trim() && create()} />
           <button className="btn primary" disabled={!newName.trim() || busy} onClick={create}>+</button>
         </div>
+        <input type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder={`Search ${items.length} item${items.length === 1 ? '' : 's'}`} aria-label="Search the library" />
         <ul className="list thumbs">
           {shown.map((i) => (
             <li key={i.id} className={i.id === selId ? 'active' : ''} onClick={() => { setSelId(i.id); setCompare(null); }}>
@@ -177,7 +179,7 @@ function VersionPanel({ version, cats, act, busy, apply, imageActive, usage }) {
           <ImportButton label={`Import ${cats.find(([k]) => k === cat)[1].toLowerCase()}`} accept={ACCEPT[cat] || 'image/*,video/*,audio/*'} disabled={busy}
             onFiles={(files) => act(async () => { await api.upload(`/api/versions/${version.id}/assets`, files, { category: cat, source: cat === 'blender' || cat === 'render' ? 'blender' : 'import' }); apply(await api.get(`/api/items/${version.item_id}`)); }, `Imported into ${version.label} (Draft)`)} />
           <button className="btn" disabled={!imageActive} title="GPT Image integration point" onClick={() => act(async () => apply(await api.post(`/api/items/${version.item_id}/generate-image`, {})), 'Image generated (draft)')}>✨ Generate image</button>
-          {!imageActive && <Placeholder>GPT Image: placeholder</Placeholder>}
+          {!imageActive && <Placeholder>Connect GPT Image in Settings to generate pictures</Placeholder>}
           <span className="grow" />
           <button className="btn approve" disabled={busy} onClick={() => act(async () => apply(await api.post(`/api/versions/${version.id}/approve`)), `${version.label} locked`)}>🔒 Lock version</button>
           <Confirm text="Delete this draft and its files?" onYes={() => act(async () => { await api.del(`/api/versions/${version.id}`); apply(await api.get(`/api/items/${version.item_id}`)); }, 'Draft deleted')}>Delete draft</Confirm>

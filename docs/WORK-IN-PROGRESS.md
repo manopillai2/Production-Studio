@@ -1,5 +1,7 @@
 # Work in progress — read this first after any interruption
 
+## UI redesign: DONE on branch `ui-redesign` (28 Nov), awaiting review. Notes: `docs/ui-redesign/RESUME.md`
+
 ## "production studio enhancement": DONE (28 Nov 2026), awaiting the user's decisions
 Summary, limits, tests and backlog: `docs/production-studio-enhancement/SUMMARY.md`. Standards: `docs/STUDIO-STANDARDS.md`.
 User decisions (28 Nov): offline/local storage for now, archive stays in OneDrive, no paid extras; licensing evidence later (app warns per project); ask the direction per project, default Cinematic.

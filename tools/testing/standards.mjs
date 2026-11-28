@@ -208,6 +208,21 @@ try {
   const pack = (await post(`${S}/incidents/${inc.id}/package`)).data;
   check('evidence package built', pack.included.includes('README.md') && pack.included.includes('licensing-evidence.json'), `${pack.included.length} files`);
   check('overview raises the incident', (await get(`${S}/overview`)).alerts.some((x) => /strike/i.test(x)));
+  // duplicating a project copies its work and points every shot at the copy's own cards
+  const dupRes = await post(`/api/episodes/${PROJECT}/duplicate`);
+  const dup = dupRes.data;
+  check('project can be duplicated', dupRes.status === 200 && dup.id !== PROJECT && /[(]copy/.test(dup.title), dup.title || dup.error);
+  const a1 = await get(`/api/episodes/${PROJECT}/scene`); const a2 = await get(`/api/episodes/${dup.id}/scene`);
+  const ids2 = new Set(a2.assets.map((x) => x.card_id)); const ids1 = new Set(a1.assets.map((x) => x.card_id));
+  const refs = a2.shots.flatMap((x) => [x.setting?.card_id, ...(x.actors || []).map((q) => q.card_id)]).filter(Boolean);
+  check('copy has the same shots, song and timing', a2.shots.length === a1.shots.length && !!a2.audio && a2.timing.lines?.length === a1.timing.lines?.length && dup.progress.stages.find((x) => x.key === 'music').done);
+  check('copy uses only its own cards', refs.length > 0 && refs.every((id) => ids2.has(id) && !ids1.has(id)));
+  check('copy asks for its own direction', (await get(`${S}/projects/${dup.id}/notices`)).direction.chosen === false);
+  await call('DELETE', `/api/episodes/${dup.id}`);
+  const a3 = await get(`/api/episodes/${PROJECT}/scene`);
+  check('deleting the copy leaves the original whole', a3.shots.length === a1.shots.length && !!a3.audio && (await fetch(base + a3.audio.url)).status === 200);
+  const dash = await get('/api/dashboard');
+  check('dashboard gives a picture and a shot count', dash.episodes.some((e) => e.thumbnail_url) && dash.episodes.some((e) => e.shots > 0));
   check('approved library item cannot be deleted', await (async () => {
     const items = await get('/api/items'); const it = (Array.isArray(items) ? items : items.items || []).find((x) => x.locked || x.approved || true);
     const db = new DatabaseSync(path.join(store, 'studio.sqlite'), { readOnly: true });

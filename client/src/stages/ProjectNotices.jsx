@@ -13,21 +13,22 @@ export default function ProjectNotices({ projectId, stage }) {
   if (n.error) return <div className="alert">Could not check the licensing data and creative direction. Treat them as missing and reload the page.</div>;
   const { licensing: l, direction: d } = n;
   const choose = () => act(async () => { await api.put(`${S}/projects/${projectId}/direction`, { primary: 'cinematic', secondary: [], approve: true }); await load(); }, 'Cinematic direction chosen');
+  if (d.chosen && !l.missing) return null;
   return (
-    <>
+    <div className="notices">
       {!d.chosen && (
-        <div className="alert row wrap">
-          <span className="grow"><b>Which creative direction for this project?</b> Not chosen yet, so <b>Cinematic</b> is used.</span>
-          <button className="btn small approve" disabled={busy} onClick={choose}>Use Cinematic</button>
-          <a className="btn small" href={`#/project/${projectId}/release`}>Choose another style</a>
+        <div className="notice">
+          <span><b>Creative direction not chosen</b> · Cinematic is used</span>
+          <button className="btn tiny approve" disabled={busy} onClick={choose}>Use Cinematic</button>
+          <a className="btn tiny" href={`#/project/${projectId}/release`}>Choose another</a>
         </div>
       )}
       {l.missing > 0 && (
-        <div className="alert std-missing row wrap">
-          <span className="grow"><b>Licensing data is missing</b> for {l.missing} of {l.total} file(s) in this project (plan, invoice, terms or rights). {l.names.join(', ')}{l.missing > l.names.length ? '…' : ''}</span>
-          <a className="btn small" href={`#/standards?project=${projectId}`}>Add the data</a>
+        <div className="notice strong" title={`Plan, invoice, terms or rights are missing for: ${l.names.join(', ')}${l.missing > l.names.length ? '…' : ''}`}>
+          <span><b>Licensing data missing</b> · {l.missing} of {l.total} files</span>
+          <a className="btn tiny" href={`#/standards?project=${projectId}`}>Add the data</a>
         </div>
       )}
-    </>
+    </div>
   );
 }

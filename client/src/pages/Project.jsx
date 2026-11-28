@@ -1,78 +1,103 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { api } from '../api.js';
-import { useStudio, useAction, EditField, Field } from '../ui.jsx';
+import { useStudio, useAction, EditField, Field, Confirm } from '../ui.jsx';
 import { LanguageSelect } from '../langs.jsx';
 import StageLyrics from '../stages/StageLyrics.jsx';
 import StageCast from '../stages/StageCast.jsx';
 import StageMusic from '../stages/StageMusic.jsx';
 import StageAnimate from '../stages/StageAnimate.jsx';
 import StageExport from '../stages/StageExport.jsx';
-import StageGuide from '../stages/StageGuide.jsx';
 import StageRelease from '../stages/StageRelease.jsx';
+import StageGuide, { useGuide } from '../stages/StageGuide.jsx';
 import ProjectNotices from '../stages/ProjectNotices.jsx';
 import Icon from '../icons.jsx';
+import { PROJECT_TABS, nextStage, tabFor } from '../shell/stages.js';
 
-export const STAGES = [
-  { key: 'lyrics', n: 1, label: 'Lyrics', icon: 'lyrics' },
-  { key: 'cast', n: 2, label: 'Characters & Scenery', icon: 'cast' },
-  { key: 'music', n: 3, label: 'Music & Vocals', icon: 'music' },
-  { key: 'animate', n: 4, label: 'Animate & Assemble', icon: 'assemble' },
-  { key: 'export', n: 5, label: 'Preview & Export', icon: 'projects' },
-];
+export const STAGES = PROJECT_TABS;
+const BODY = { lyrics: StageLyrics, cast: StageCast, music: StageMusic, animate: StageAnimate, export: StageExport, release: StageRelease };
+
+/** The project's part of the top bar: which project, and its six stages with their state. */
+export function ProjectBar() {
+  const { episode, episodes, route, openProject } = useStudio();
+  const current = route.stage ? tabFor(route.stage).key : null;
+  return (
+    <>
+      <select className="project-switch" aria-label="Switch project" value={route.projectId} onChange={(e) => openProject(Number(e.target.value), current)}>
+        {!episodes.some((e) => e.id === route.projectId) && <option value={route.projectId}>Loading…</option>}
+        {episodes.map((e) => <option key={e.id} value={e.id}>#{e.number} {e.title}</option>)}
+      </select>
+      <nav className="stage-tabs" aria-label="Project stages">
+        {PROJECT_TABS.map((t) => {
+          const s = episode?.progress.stages.find((x) => x.key === t.key);
+          return (
+            <button key={t.key} className={`stage-tab ${current === t.key ? 'current' : ''} ${s?.done ? 'done' : ''} ${s?.review ? 'review' : ''}`} onClick={() => openProject(route.projectId, t.key)}
+              title={`${t.full}${s ? ` · ${s.review ? `Needs review: ${s.review}` : s.detail}` : ''} (Alt+${t.n})`} aria-current={current === t.key ? 'page' : undefined}>
+              <i>{s?.review ? '!' : s?.done ? <Icon name="check" size={11} /> : t.n}</i><span>{t.label}</span>
+            </button>
+          );
+        })}
+      </nav>
+    </>
+  );
+}
 
 export default function Project() {
   const { episode, route, openProject } = useStudio();
   const [showSettings, setShowSettings] = useState(false);
-  if (!episode) return <div className="muted">Loading project…</div>;
-  const key = route.stage === 'assemble' ? 'animate' : route.stage; // old links
-  const idx = Math.max(0, STAGES.findIndex((s) => s.key === key));
-  const stage = STAGES[idx];
-  const release = key === 'release'; // standards: plan, checks, approval and archive
-  const Stage = release ? StageRelease : { lyrics: StageLyrics, cast: StageCast, music: StageMusic, animate: StageAnimate, export: StageExport }[stage.key];
+  const stage = tabFor(route.stage);
+  const guide = useGuide(stage.key);
+  const ready = episode?.id === route.projectId;
+  // a link to a project without a stage goes to where the work is
+  useEffect(() => { if (ready && !route.stage) window.location.replace(`#/project/${episode.id}/${nextStage(episode.progress)}`); }, [ready, route.stage, episode]);
+  useEffect(() => { window.scrollTo(0, 0); }, [stage.key, route.projectId]);
+  if (!ready || !route.stage) return <div className="muted">Loading project…</div>;
+  const Body = BODY[stage.key];
+  const next = PROJECT_TABS[stage.n];
+  const prev = PROJECT_TABS[stage.n - 2];
+  const state = episode.progress.stages.find((x) => x.key === stage.key);
 
   return (
     <div className="stack">
-      <div className="stepper">
-        {STAGES.map((s, i) => {
-          const st = episode.progress.stages.find((x) => x.key === s.key);
-          return (
-            <button key={s.key} className={`step ${!release && i === idx ? 'current' : ''} ${st?.done ? 'done' : ''} ${st?.review ? 'review' : ''}`} onClick={() => openProject(episode.id, s.key)} title={st?.review ? `Needs review: ${st.review}` : ''}>
-              <span className="step-no">{st?.review ? '!' : st?.done ? <Icon name="check" size={13} /> : s.n}</span>
-              <span className="step-text"><b><Icon name={s.icon} size={13} /> {s.label}</b><small>{st?.review ? 'Needs review' : st?.detail}</small></span>
-              <span className={`step-bar ${st?.done ? 'done' : i === idx ? 'current' : ''}`} />
-            </button>
-          );
-        })}
-        <button className={`btn small ${release ? 'on' : ''}`} onClick={() => openProject(episode.id, 'release')}>Release & Archive</button>
-        <button className={`btn small settings-toggle ${showSettings ? 'on' : ''}`} onClick={() => setShowSettings(!showSettings)}><Icon name="settings" size={13} /> Settings</button>
+      <div className="stage-head">
+        <div className="stage-title">
+          <h2>{stage.full}</h2>
+          {state && <span className={`pill ${state.review ? 'warn' : state.done ? 'done' : ''}`}>{state.review ? 'Needs review' : state.detail}</span>}
+        </div>
+        <div className="row">
+          {guide.available && <button className={`btn small ${guide.open ? 'on' : ''}`} aria-expanded={guide.open} onClick={guide.toggle}><Icon name="help" />How this works</button>}
+          <button className={`btn small ${showSettings ? 'on' : ''}`} aria-expanded={showSettings} onClick={() => setShowSettings(!showSettings)}><Icon name="settings" />Project settings</button>
+          {next && <button className="btn primary small" onClick={() => openProject(episode.id, next.key)}>Next: {next.label} →</button>}
+        </div>
       </div>
-      {showSettings && <ProjectSettings />}
       <ProjectNotices key={episode.id} projectId={episode.id} stage={route.stage} />
-
-      {!release && <StageGuide stage={stage.key} />}
-      <Stage key={`${episode.id}-${release ? 'release' : stage.key}`} />
-
-      {!release && <div className="row stage-nav">
-        {idx > 0 && <button className="btn" onClick={() => openProject(episode.id, STAGES[idx - 1].key)}>← {STAGES[idx - 1].n}. {STAGES[idx - 1].label}</button>}
+      {showSettings && <ProjectSettings />}
+      {guide.open && <StageGuide stage={stage.key} />}
+      <Body key={`${episode.id}-${stage.key}`} />
+      <div className="row stage-nav">
+        {prev && <button className="btn" onClick={() => openProject(episode.id, prev.key)}>← {prev.full}</button>}
         <span className="grow" />
-        {idx < STAGES.length - 1 && <button className="btn primary" onClick={() => openProject(episode.id, STAGES[idx + 1].key)}>Next: {STAGES[idx + 1].n}. {STAGES[idx + 1].label} →</button>}
-        {idx === STAGES.length - 1 && <button className="btn primary" onClick={() => openProject(episode.id, 'release')}>Next: Release & Archive →</button>}
-      </div>}
+        {next && <button className="btn primary" onClick={() => openProject(episode.id, next.key)}>Next: {next.full} →</button>}
+      </div>
     </div>
   );
 }
 
 function ProjectSettings() {
-  const { episode, setEpisode, refreshEpisodes } = useStudio();
-  const [act] = useAction();
+  const { episode, setEpisode, refreshEpisodes, openProject, go } = useStudio();
+  const [act, busy] = useAction();
   const save = (patch) => act(async () => { setEpisode(await api.put(`/api/episodes/${episode.id}`, patch)); refreshEpisodes(); }, 'Saved');
   return (
     <div className="card">
       <div className="grid2">
         <Field label="Project name"><EditField value={episode.title} onSave={(title) => save({ title })} /></Field>
-        <Field label="Language" hint={episode.lyrics.length ? 'Changing the language does not translate existing lyrics — ask the lyrics assistant to rewrite them.' : null}>
+        <Field label="Language" hint={episode.lyrics.length ? 'Changing the language does not translate existing lyrics: ask the lyrics assistant to rewrite them.' : null}>
           <LanguageSelect value={episode.language} onChange={(language) => save({ language })} />
         </Field>
+      </div>
+      <div className="row wrap">
+        <button className="btn small" disabled={busy} onClick={() => act(async () => { const copy = await api.post(`/api/episodes/${episode.id}/duplicate`); await refreshEpisodes(); openProject(copy.id); }, 'Project duplicated')}><Icon name="copy" />Duplicate project</button>
+        <span className="grow" />
+        <Confirm className="btn ghost small" text="Delete this project? Library items and archived snapshots are kept." onYes={() => act(async () => { await api.del(`/api/episodes/${episode.id}`); await refreshEpisodes(); go('projects'); }, 'Project deleted')}>Delete project…</Confirm>
       </div>
     </div>
   );

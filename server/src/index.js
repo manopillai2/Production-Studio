@@ -19,6 +19,7 @@ import { seedSkySample } from './samples.js';
 import { flagStages } from './model.js';
 import { currentProfile, saveProfile } from './style.js';
 import { registerStandards } from './standards/routes.js';
+import { duplicateEpisode } from './duplicate.js';
 
 const PORT = Number(process.env.PORT || 5175);
 const app = express();
@@ -70,11 +71,17 @@ const cleanupTmp = (files = []) => files.forEach((f) => fs.existsSync(f.path) &&
 app.get('/api/health', h(() => ({ ok: true, ffmpeg: !!FFMPEG, ffprobe: !!FFPROBE, ...providers.providerStatus() })));
 app.get('/api/providers', h(() => providers.providerStatus()));
 
+/** A picture for a project without a thumbnail: its first character, else its first scenery. */
+const cover = (id) => {
+  const c = one(`SELECT thumb_path FROM asset_cards WHERE episode_id=? AND thumb_path IS NOT NULL ORDER BY kind<>'character', id LIMIT 1`, id)
+    || one(`SELECT a.file_path thumb_path FROM episode_cast ec JOIN assets a ON a.owner_type='version' AND a.owner_id=ec.version_id WHERE ec.episode_id=? AND a.mime LIKE 'image/%' LIMIT 1`, id);
+  return c ? `/media/${c.thumb_path.replace(/\\/g, '/')}` : null;
+};
 app.get('/api/dashboard', h(() => {
   const episodes = all('SELECT id FROM episodes ORDER BY number, id').map((e) => {
     const f = episodeFull(e.id);
     return { id: f.id, number: f.number, title: f.title, language: f.language, theme: f.theme, progress: f.progress, updated_at: f.updated_at,
-      cast: f.cast.map((c) => c.name), shots: f.shots.length, thumbnail_url: f.thumbnail_url };
+      cast: f.cast.map((c) => c.name), shots: f.scene_shots?.length || 0, thumbnail_url: f.thumbnail_url || cover(f.id) };
   });
   const counts = Object.fromEntries(all('SELECT kind, COUNT(*) n FROM items GROUP BY kind').map((r) => [r.kind, r.n]));
   const jobs = all(`SELECT j.*, e.title AS episode_title FROM jobs j LEFT JOIN episodes e ON e.id=j.episode_id ORDER BY j.id DESC LIMIT 8`).map(jobOut);
@@ -346,6 +353,7 @@ app.post('/api/episodes', h((req) => {
   return episodeFull(id);
 }));
 app.get('/api/episodes/:id', h((req) => need(episodeFull(+req.params.id), 'Episode')));
+app.post('/api/episodes/:id/duplicate', h((req) => episodeFull(need(duplicateEpisode(+req.params.id), 'Project'))));
 app.put('/api/episodes/:id', h((req) => {
   need(one('SELECT id FROM episodes WHERE id=?', +req.params.id), 'Episode');
   updateRow('episodes', +req.params.id, req.body,

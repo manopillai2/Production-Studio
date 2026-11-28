@@ -59,22 +59,23 @@ const GUIDES = {
 const read = (k) => { try { return localStorage.getItem(`guide:${k}`); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(`guide:${k}`, v); } catch { /* private window */ } };
 
+/** Closed until asked for (the "How this works" button); the choice is remembered per stage. */
+export function useGuide(stage) {
+  const [, redraw] = useState(0);
+  const open = !!GUIDES[stage] && read(stage) === 'open';
+  return { available: !!GUIDES[stage], open, toggle: () => { write(stage, open ? 'closed' : 'open'); redraw((n) => n + 1); } };
+}
+
 export default function StageGuide({ stage }) {
   const g = GUIDES[stage];
-  const [open, setOpen] = useState(() => read(stage) !== 'closed');
   if (!g) return null;
-  const toggle = () => { setOpen(!open); write(stage, open ? 'closed' : 'open'); };
   return (
-    <div className={`stage-guide ${open ? 'open' : ''}`}>
-      <button className="stage-guide-head" onClick={toggle} aria-expanded={open}>
-        <span>💡 <b>How this stage works</b> · {g.title}</span><span className="muted small">{open ? 'Hide' : 'Show'}</span>
-      </button>
-      {open && (
-        <div className="stage-guide-body">
-          <ol>{g.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
-          <p className="small"><b>Tip:</b> {g.tip}</p>
-        </div>
-      )}
+    <div className="stage-guide open">
+      <div className="stage-guide-body">
+        <b>{g.title}</b>
+        <ol>{g.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+        <p className="small"><b>Tip:</b> {g.tip}</p>
+      </div>
     </div>
   );
 }

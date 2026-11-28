@@ -7,9 +7,11 @@ import { S, useLoad, Status, Form, DirectionPicker } from './StandardsParts.jsx'
 const TABS = [['overview', 'Overview'], ['libraries', 'Direction & camera'], ['assets', 'Assets & evidence'], ['bible', 'Character & world bible'], ['archive', 'Archive & backups'], ['incidents', 'Copyright incidents'], ['settings', 'Settings']];
 
 export default function Standards() {
-  const project = new URLSearchParams(window.location.hash.split('?')[1] || '').get('project'); // from a project's warning
-  const [tab, setTab] = useState(project ? 'assets' : 'overview');
-  const Body = { overview: Overview, libraries: Libraries, assets: Assets, bible: Bible, archive: Archive, incidents: Incidents, settings: Settings }[tab];
+  const query = new URLSearchParams(window.location.hash.split('?')[1] || '');
+  const project = query.get('project'); // from a project's warning
+  const tab = project ? 'assets' : query.get('tab') || 'overview';
+  const setTab = (k) => { window.location.hash = `/standards?tab=${k}`; };
+  const Body = { overview: Overview, libraries: Libraries, assets: Assets, bible: Bible, archive: Archive, incidents: Incidents, settings: Settings }[tab] || Overview;
   return (
     <div className="stack">
       <div className="row wrap">{TABS.map(([k, l]) => <button key={k} className={`btn ${tab === k ? 'on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}</div>

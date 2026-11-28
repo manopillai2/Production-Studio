@@ -530,3 +530,13 @@ Rules: `docs/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/t
 | Automatic checks cannot judge learning, comfort, contact or similarity | They measure only files and numbers | Leave them "manual review required"; never auto-pass |
 | Long work was interruptible | VS Code or a session can stop | Named task folder with `RESUME.md` and a copy-paste prompt, written before coding |
 | Warnings the user asked to see until fixed | A one-time notice is easy to miss | Show it on every stage and on the project list; make its link list exactly what it counts |
+
+### Interface redesign (28 November 2026)
+| What was wrong or happened | Lesson |
+|---|---|
+| ~300 px of stepper, banners and guide sat above every stage | One top bar for stages; required warnings as one compact line; help on demand |
+| A stuck export blocked the next one until a server restart | The cancel route already existed: give it a button |
+| Leaving the Export screen silently killed a long render | Ask before leaving, and offer Stop; tested by really starting a render |
+| Disabled buttons for tools that were never built | Remove them; list unbuilt tools in one folded section |
+| Deleting old CSS by pattern also removed shared classes (status dots) | After removing styles, search the code for each removed class |
+| Screenshots taken before data loaded said "Nothing open" | Show "Checking…" until loaded; never show an all-clear early |
