@@ -876,6 +876,7 @@ export function registerStudio(app, ctx) {
     for (const k of ['ground', 'hill_tint']) if (k in b) { if (/^#[0-9a-f]{6}$/i.test(b[k] || '')) o[k] = b[k]; else delete o[k]; }
     for (const k of ['title_card', 'end_card', 'karaoke', 'fade_in_out']) if (k in b) o[k] = !!b[k];
     for (const k of ['title_text', 'end_text']) if (k in b) o[k] = String(b[k] || '').slice(0, 120);
+    if ('title_seconds' in b) { const n = Number(b.title_seconds); if (n >= 1.2 && n <= 5) o.title_seconds = n; else delete o.title_seconds; }
     return o;
   };
   app.put('/api/episodes/:id/look', h((req) => {

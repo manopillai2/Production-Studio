@@ -161,7 +161,7 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   const first = timed[0]?.start ?? 0; const last = timed.at(-1)?.end ?? duration;
   // Title card over the instrumental intro (or a short banner if the singing starts right away).
   if (look.title_card !== false && (look.title_text || title)) {
-    const T = Math.min(5, first);
+    const T = Math.min(Number(look.title_seconds) || 5, first); // a concise title when the project asks for it
     if (T >= 1.2 && t < T) card(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors });
   }
   // End card over the instrumental outro.

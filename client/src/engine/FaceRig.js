@@ -546,7 +546,7 @@ function drawLips(ctx, { open, wide, round, teeth }, C, ratio = 0.3) {
 
 /** The eyelid on its layer (lid frame: x across the eye, y = 0 at the top of the eye, -1 at the bottom). */
 const EB = { x0: -0.85, x1: 0.85, y0: -1.35, y1: 0.35 }; const EPX = 256;
-function drawLid(ctx, close, C) {
+function drawLid(ctx, close, C, happy = false) {
   const W = EPX; ctx.clearRect(0, 0, W, W); if (close < 0.02) return;
   const X = (x) => ((x - EB.x0) / (EB.x1 - EB.x0)) * W, Y = (y) => ((EB.y1 - y) / (EB.y1 - EB.y0)) * W, S = (d) => (d / (EB.x1 - EB.x0)) * W;
   const cx = 0, cy = -0.5, R = 0.66; // the eye, a little generously
@@ -560,7 +560,8 @@ function drawLid(ctx, close, C) {
   ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X(cx), Y(cy), S(R), 0, Math.PI * 2); ctx.fill();
   ctx.restore();
   if (close > 0.78) { // closed: a soft curved lash line, like a sleeping smile
-    ctx.beginPath(); ctx.moveTo(X(-0.46), Y(-0.5)); ctx.quadraticCurveTo(X(0), Y(-0.5 - 0.26), X(0.46), Y(-0.5));
+    const lift = happy ? 0.3 : -0.26; const base = happy ? -0.58 : -0.5; // happy eyes arch up, sleeping eyes curve down
+    ctx.beginPath(); ctx.moveTo(X(-0.46), Y(base)); ctx.quadraticCurveTo(X(0), Y(base + lift), X(0.46), Y(base));
     ctx.strokeStyle = C.lash; ctx.lineWidth = S(0.075); ctx.lineCap = 'round'; ctx.globalAlpha = Math.min(1, (close - 0.78) / 0.15); ctx.stroke(); ctx.globalAlpha = 1;
   }
 }
@@ -741,13 +742,16 @@ export function addFace(obj, head, key, seed = 1, { quad = false, style = null }
     found: L.found, debug: { ...L.debug, mouth_layer: !!decalMesh, eyelid_layers: useEyeLayers, paint: painter ? painter.region : false },
     canvas,
     /** t = song time (s); open = mouth shape {open, wide, round, teeth} or a number 0..1; forceClose (tests) sets the eyelids directly. */
-    pose(t, open, forceClose = null, renderer = null) {
+    pose(t, open, forceClose = null, renderer = null, mood = null) {
       let close = 0; const B = 0.2; // blink length (s)
       for (const b of blinks) { if (b > t) break; const k = (t - b) / B; if (k < 1) close = Math.max(close, k < 0.4 ? k / 0.4 : 1 - (k - 0.4) / 0.6); }
       if (forceClose != null) close = forceClose; else if (globalThis.__forceBlink != null) close = globalThis.__forceBlink; // tests
+      // moods (actor.mood): wide-open eyes for wonder, half-lowered for calm, happy arches for joy
+      let happy = false;
+      if (mood && forceClose == null) { if (mood.wide) close *= 1 - mood.w; if (mood.lids) { close = Math.max(close, mood.lids * mood.w); happy = !!mood.happy && mood.w > 0.5; } }
       if (useEyeLayers) {
-        const q = Math.round(close * 20) / 20;
-        for (const e of eyeLayers) { e.layer.visible = q > 0.02; if (q > 0.02 && q !== e.last) { drawLid(e.ctx, q, lidColors); e.t.needsUpdate = true; e.last = q; } }
+        const q = Math.round(close * 20) / 20; const key2 = q + (happy ? 10 : 0);
+        for (const e of eyeLayers) { e.layer.visible = q > 0.02; if (q > 0.02 && key2 !== e.last) { drawLid(e.ctx, q, lidColors, happy); e.t.needsUpdate = true; e.last = key2; } }
         for (const l of lids) l.g.visible = false;
       } else for (const l of lids) { l.g.visible = close > 0.02; l.lid.scale.y = Math.max(0.001, close); l.lash.visible = close > 0.8; }
       const sh = typeof open === 'number' ? { open: clamp01(open), wide: 0.85 + 0.15 * clamp01(open), round: 0, teeth: 0.5 } : open;

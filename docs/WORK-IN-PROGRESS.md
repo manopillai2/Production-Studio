@@ -1,5 +1,12 @@
 # Work in progress — read this first after any interruption
 
+## Christmas rhyme VERSION 3 (episode 23): 4K delivered 29 Nov, AWAITING USER REVIEW
+Video: `storage/media/exports/episode-23/final/`. Report: `docs/christmas-tree/v3/QA-REPORT.md`; comparison in `v3/compare/`. No Meshy calls. Code not committed. The server needs a restart to pick up the new director rules.
+
+## Christmas rhyme: version 2 (episode 22) 4K delivered 28 Nov, awaiting user review; version 1 (episode 21) also delivered
+Version 2: `storage/media/exports/episode-22/final/`. Open flaw: a shoe shows under the toy train (~69 s).
+Video: `storage/media/exports/episode-21/final/`. Notes: `docs/christmas-tree/EXECUTION-LOG.md`. 147 of 200 credits used. Code not committed.
+
 ## UI redesign: DONE on branch `ui-redesign` (28 Nov), awaiting review. Notes: `docs/ui-redesign/RESUME.md`
 
 ## "production studio enhancement": DONE (28 Nov 2026), awaiting the user's decisions
@@ -49,3 +56,8 @@ Another Claude session (`production-studio-6a`, Project 07 "My Little Home") wor
 **Delivered 28 Nov 2026, awaiting user review** (docs/project-07/FINAL-REPORT.md).
 - Meshy is finished: 18 calls / 247 credits used of the approved 25 / 324. No more Meshy calls without asking the user.
 - Shared machine: the Project 06 session uses the same server (port 5175) and `client/dist`. Don't restart the server, rebuild dist or kill node/chrome during the other project's export; message that session first.
+
+---
+# Hardware purchase audit: DELIVERED in chat (28 Nov 2026), awaiting the user's decision
+Read-only audit. Verdict: buy a workstation (Windows, NVIDIA 24 GB, 64 GB RAM) if local 3D generation is the goal; it won't pay for itself from Meshy savings alone.
+Next step before buying: acceptance test of local 3D output against Meshy on the user's own character images. Nothing bought or installed.

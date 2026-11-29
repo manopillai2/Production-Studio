@@ -28,6 +28,30 @@ Gentle, memorable, comfortable tempo, clear vocal above the backing, predictable
 ## Pictures and camera
 One clear focus, few props, vibrant but not over-saturated, no flashing. Camera gentle and purposeful; still when the subject spins; clean cuts; hands and feet in frame. The thing being sung about is shown exactly (three means three).
 
+## Cinematic storytelling (added 28 November 2026 on the user's instruction; applies to every rhyme)
+The aim is premium cinematic children's animation, not only higher resolution. These add to the other rules here.
+1. **Direction:** no performers on a fixed stage. Every shot has a storytelling purpose; use establishing, medium, emotional close-up, object-reveal, reaction, point-of-view and gentle tracking shots.
+2. **Emotion:** curiosity, anticipation, surprise, excitement, happiness, affection and calm are each distinct, shown by face, eyes, hands and posture, and by eyebrows where the character's rig can. Say plainly what a rig cannot show.
+3. **Interaction:** hands grip correctly, feet keep contact with the ground, nothing goes through anything.
+4. **Environment:** three-dimensional with layered depth, material texture, rounded shapes, contact shadows and subtle secondary movement (for example snow or fire); no clutter and no distracting movement behind the action.
+5. **Lighting:** motivated sources, soft shadows, ambient and soft bounce-style light, rim light where it helps; it follows the emotion and place of each scene. Faces stay clearly lit.
+6. **Repeated lyrics:** the same words keep the same copyable action; angle, reaction and detail change.
+7. **Toddlers:** slow, readable gestures with time to imitate them; no rapid camera changes or competing activity.
+8. **Reveals:** anticipation, a character's reaction and a shot of the object.
+9. **Composition:** no accidental cropping of faces or key features; headroom, clear silhouettes, one focus.
+10. **Transitions:** clean, intentional cuts; no ghosted overlaps or needless crossfades.
+11. **Opening:** the main character, activity or mystery within the first three seconds where appropriate; short title and branding.
+12. **Quality check before approval:** expressions, animation, collisions, prop contact, composition, lighting, environment, subtitle timing, continuity and toddler engagement. Run `tools/testing/quality.mjs` and `clearance.mjs`, review the video, and list what only the user can judge (sound, rhythm, engagement).
+13. **Cost:** existing assets, local animation, materials, lighting and camera work first (Blender only once installed); paid calls only with approval.
+
+## Character quality (added 29 November 2026, version 3 of the Christmas rhyme)
+1. **Faces:** separate eyes with lids and glints, movable eyebrows and a shaped mouth. A face painted into one texture is not enough for a lead character.
+2. **Materials:** smooth skin; never ask a generator for fibres or grain on faces.
+3. **Expressions:** each character has its own timed expressions (`actor.mood`); both do the same only when the story needs it.
+4. **Studio-built characters:** `toon: 'leo' | 'mira'` on an actor with a rigged two-legged model (`client/src/engine/Toon.js`). Eyebrows: inner ends up reads soft, inner ends down reads cross.
+5. **Animals:** breathing, blinking, ear and tail movement (`actor.alive`).
+6. **Gates:** no head partly cut by the frame (`tools/testing/shots.mjs` reports it); a look-at target must be an actor number or a point; ride shots checked from each side.
+
 ## Engagement, emotion, stories
 Calm moments, a real beginning and a natural goodbye. No cliffhangers, endless loops, surprise bait, pressure to keep watching or buy. No fear, bullying, humiliation or unsafe imitation; tantrums never earn rewards. Screens never replace real play or family time.
 

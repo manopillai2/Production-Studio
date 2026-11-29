@@ -9,8 +9,10 @@ import { addFace, vocalEnvelope, mouthOpen, mouthShape } from './FaceRig.js';
 import { buildLandscape, blobShadowTexture, lookOf, SKY } from './Landscape.js';
 import { buildEquipment, beachBall } from './Playground.js';
 import { buildHome } from './Home.js';
+import { buildXmas } from './Xmas.js';
 import { buildCine, cineCamera, CinePost, refPoint, span } from './Cine.js';
-import { perform } from './Perform.js';
+import { perform, eyeTarget } from './Perform.js';
+import { dressToon } from './Toon.js';
 
 /** Shot start/end times from lyric timestamps (Stage 3). Gaps (instrumental breaks) belong to the shot before. */
 export function shotTimes(shots, timing, duration) {
@@ -65,6 +67,18 @@ const lerp = (a, b, k) => a + (b - a) * k;
 export const SET_SIZE = 16;
 /** Normal sizes (metres): character height, prop / sky-object largest side. Actor "scale" multiplies these. */
 export const ACTOR_SIZE = { character: 1.5, prop: 0.9, sky: 1.4 };
+/** Facial moods (opt-in, actor.mood: [{t, m, dur}] in shot seconds): eyes and resting mouth, eased in and out. */
+const MOODS = {
+  wonder: { wide: true, mouth: { open: 0.55, wide: 0.7, round: 0.85, teeth: 0.2 } },
+  delight: { wide: true, mouth: { open: 0.5, wide: 1.2, round: 0, teeth: 0.9 } },
+  joy: { lids: 1, happy: true, mouth: { open: 0.46, wide: 1.2, round: 0, teeth: 0.9 } },
+  curious: { wide: true, mouth: { open: 0.2, wide: 0.75, round: 0.6, teeth: 0.2 } },
+  calm: { lids: 0.3, mouth: { open: 0.14, wide: 1.15, round: 0, teeth: 0.7 } },
+};
+export function moodAt(list, u) {
+  for (const k of list || []) { const w = Math.min((u - k.t) / 0.25, (k.t + (k.dur ?? 60) - u) / 0.25, 1); if (w > 0 && MOODS[k.m]) return { ...MOODS[k.m], w }; }
+  return null;
+}
 /** Actors placed 2 m or more above the ground are sky objects (sun, moon, stars, clouds…): they float, the rest stand on the landscape. */
 export const isSky = (a) => Number(a?.pos?.[1] ?? 0) >= 2;
 
@@ -399,8 +413,8 @@ export class SceneEngine {
       // Playground equipment with moving parts (seesaw, swings, slide, merry-go-round), standing on the scenery.
       const equip = [];
       for (const e of Array.isArray(s.setting?.equipment) ? s.setting.equipment : []) {
-        const eq = buildEquipment(e) || buildHome(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
-        const p = e.pos || [0, 0, 0]; eq.group.position.y = surface(p[0], p[2]) + Number(p[1] || 0);
+        const eq = buildEquipment(e) || buildHome(e) || buildXmas(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
+        const p = e.pos || [0, 0, 0]; if (!e.move) eq.group.position.y = surface(p[0], p[2]) + Number(p[1] || 0);
         eq.group.traverse((m) => { if (m.isMesh) { m.castShadow = !m.userData.noCast; m.receiveShadow = true; } }); // room walls and ceiling cast no shadow (the sun would darken the whole room)
         group.add(eq.group); equip.push(eq);
       }
@@ -437,7 +451,7 @@ export class SceneEngine {
           const seed = Number(a.card_id || 0) * 7 + shots.indexOf(s) * 3 + actors.length;
           const body = await this._body(a, asset, rigAsset, this.times[shots.indexOf(s)]?.length || 4, seed, s.title).catch((e) => { this.warnings.push(`Shot “${s.title}”: ${asset.name}'s rig could not be animated (${e.message}).`); return null; });
           if (body) {
-            const face = a.face !== false ? addFace(body.obj, body.head, `${asset.card_id}:${body.key}`, seed, { quad: body.rig.quad, style: a.mouth_style }) : null; // before posing: needs the rest pose
+            const face = body.toonFace || (a.face !== false ? addFace(body.obj, body.head, `${asset.card_id}:${body.key}`, seed, { quad: body.rig.quad && a.face !== 'eyes', style: a.mouth_style }) : null); // before posing: needs the rest pose
             const w = this._wrap(group, body.obj, a, body.mixer, 1, asset.kind);
             w.usages = asset.usages || []; if (face) w.face = face;
             w.body = body; w.autoLabel = body.label;
@@ -507,8 +521,9 @@ export class SceneEngine {
     let rig = this._rigs.get(key);
     if (!rig) { rig = analyseRig(skeletonClone(src.scene)); this._rigs.set(key, rig); }
     if (!rig.biped && !rig.quad && !walkClip) return null; // unknown skeleton: keep the static model
-    const obj = skeletonClone(src.scene); const mixer = new THREE.AnimationMixer(obj);
-    const body = { key, obj, mixer, rig, start, travel: null, walk: null, idle: null, actions: [], phase: rnd(1) * 10, head: rig.map.head ? obj.getObjectByName(rig.map.head.name) : null, motionType: m.type, life: new Map() };
+    const obj = skeletonClone(src.scene); const toonFace = a.toon ? dressToon(obj, a.toon, seed) : null; // opt-in studio-built character on the same skeleton
+    const mixer = new THREE.AnimationMixer(obj);
+    const body = { key, toonFace, obj, mixer, rig, start, travel: null, walk: null, idle: null, actions: [], phase: rnd(1) * 10, head: rig.map.head ? obj.getObjectByName(rig.map.head.name) : null, motionType: m.type, life: new Map() };
     // Ground contact: how high the ankles sit above the soles in the rest pose (to keep the standing foot on the floor).
     if (rig.biped || rig.quad) {
       const feet = ['lFoot', 'rFoot'].map((k) => rig.map[k] && obj.getObjectByName(rig.map[k].name)).filter(Boolean);
@@ -753,10 +768,10 @@ export class SceneEngine {
     this.groups.forEach((x, i) => { x.group.visible = i === k; });
     const { start, length: D } = this.times[k]; const u = Math.max(0, t - start);
     this._poseActors(g, u, D);
-    this._poseFaces(g, t);
     this._alive(g, t);
     perform(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
     this._camera(g, u, D, g.camAdjust);
+    this._poseFaces(g, t); // after the camera: studio-built characters look at it
     this._skyInFrame(g);
     for (const eq of g.equip || []) eq.onCamera?.(this.camera); // rooms hide wall decorations seen from behind (Project 07)
     this._light(g);
@@ -925,11 +940,14 @@ export class SceneEngine {
     const line = this.lines.find((l) => t >= l.start && t < l.end) || null;
     const own = line ? withFace.filter((a) => a.usages?.includes(line.i)) : [];
     const singers = new Set(own.length ? own : withFace);
-    withFace.forEach((a) => { const sf = a.actor.sleep_from; const shut = sf != null && t >= sf ? Math.min(1, (t - sf) / 0.5) : null; // falling asleep: eyes close and stay closed, mouth rests
+    const at = this.times?.find((x) => t >= x.start && t < x.end); const u = at ? t - at.start : 0;
+    withFace.forEach((a) => { const mood = moodAt(a.actor.mood, u); const sf = a.actor.sleep_from; const shut = sf != null && t >= sf ? Math.min(1, (t - sf) / 0.5) : null; // falling asleep: eyes close and stay closed, mouth rests
       let shape = shut == null && line && singers.has(a) ? mouthShape(this.env, t, line) : 0;
       // listening (a.actor.listen): while the other one sings, an excited little open smile as the word lands
       if (shape === 0 && shut == null && line && a.actor.listen && !singers.has(a)) { const k = (t - line.start) / Math.max(0.5, line.end - line.start); const s = ease((k - 0.45) / 0.15) * ease((1 - k) / 0.12); if (s > 0.05) shape = { open: 0.1 + 0.28 * s, wide: 1.1, round: 0, teeth: 0.9 }; }
-      a.face.pose(t, shape, shut, this.renderer); });
+      // a mood shapes the resting mouth; singing keeps its own lip shapes
+      if (mood?.mouth && !a.face.toon && shut == null && (shape === 0 || shape.open < mood.mouth.open * mood.w)) shape = { ...mood.mouth, open: mood.mouth.open * mood.w };
+      a.face.pose(t, shape, shut, this.renderer, mood, u, a.actor, a.face.toon ? eyeTarget(g, a, u, this.camera) : null); });
   }
   _poseActors(g, u, D, withClips = true) {
     const travelling = (x) => TRAVEL_MOTIONS.includes(x.motionActor.motion?.type);

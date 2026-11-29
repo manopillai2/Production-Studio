@@ -30,7 +30,7 @@ const height = (a) => a.h0 * a.holder.scale.y;
 function gazeAngles(g, a, head, to) {
   const hp = at(head); const { yaw } = facing(a);
   let p;
-  if (to === 'front' || to == null) p = hp.clone().add(V(0, 0, 8));
+  if (to === 'front' || to == null || typeof to === 'string' || (typeof to === 'number' && !g.actors[to])) p = hp.clone().add(V(0, 0, 8)); // an unknown target must never break the pose
   else if (typeof to === 'number') { const o = g.actors[to]; const h = bone(o, 'head'); p = h ? at(h) : o.holder.getWorldPosition(V()).add(V(0, height(o) * 0.5, 0)); }
   else p = V(...to).applyMatrix4(g.group.matrixWorld);
   const d = p.sub(hp); let y = Math.atan2(d.x, d.z) - yaw; y = Math.atan2(Math.sin(y), Math.cos(y));
@@ -51,6 +51,14 @@ function gaze(g, a, u) {
     const q = new THREE.Quaternion().setFromAxisAngle(Y, yaw * ys).premultiply(new THREE.Quaternion().setFromAxisAngle(right, pitch * ps));
     turnWorld(a.body, b, q);
   }
+}
+/** World point the eyes aim at (studio-built characters): the gaze key's target, else the camera; eased between keys. */
+export function eyeTarget(g, a, u, camera) {
+  const keys = a.actor.gaze; if (!keys?.length) return camera.position.clone();
+  const point = (to) => { if (to === 'front' || to == null || typeof to === 'string' || (typeof to === 'number' && !g.actors[to])) return camera.position.clone(); if (typeof to === 'number') { const o = g.actors[to]; const h = bone(o, 'head'); return h ? at(h) : o.holder.getWorldPosition(V()).add(V(0, height(o) * 0.5, 0)); } return V(...to).applyMatrix4(g.group.matrixWorld); };
+  let i = 0; while (i < keys.length - 1 && u >= keys[i + 1].t) i++;
+  const w = i === 0 ? 1 : smooth((u - keys[i].t) / 0.22); const cur = point(keys[i].to);
+  return w >= 1 ? cur : point(keys[i - 1].to).lerp(cur, w);
 }
 // ---------- weight shift ----------
 function warm(a, u, k) {
@@ -157,11 +165,157 @@ function cradle(g, eq) {
 function touch(g, a, u) {
   for (const t of a.actor.touch || []) {
     const w = smooth((u - t.from) / 0.7) * smooth(((t.to ?? 1e9) - u) / 0.6 + 0); if (w <= 0) continue;
-    const s = (t.hand || 'right')[0]; const o = g.actors[t.a]; const b = bone(o, t.bone || 'rShoulder'); if (!b) continue;
-    const { f, left } = facing(o); const d = t.d || [0, 0, 0];
-    const p = at(b).addScaledVector(left, d[0]).add(V(0, d[1], 0)).addScaledVector(f, d[2]);
-    const R = armOf(a, s); if (!R) continue; const dir = p.clone().sub(at(R.arm)).normalize(); const Lh = handLength(a, s);
-    reach(a, s, p.clone().addScaledVector(dir, -Lh), w);
+    const s = (t.hand || 'right')[0]; const R = armOf(a, s); if (!R) continue; const Lh = handLength(a, s);
+    let p;
+    if (t.self) { // [out to the hand's side, height share, forward] of this character
+      const { f, left } = facing(a); const base = a.holder.getWorldPosition(V()); const H = height(a);
+      p = base.addScaledVector(left, (s === 'l' ? 1 : -1) * t.self[0] * H).add(V(0, t.self[1] * H, 0)).addScaledVector(f, t.self[2] * H);
+    } else if (t.p) p = V(...t.p).applyMatrix4(g.group.matrixWorld);
+    else {
+      const o = g.actors[t.a]; const b = bone(o, t.bone || 'rShoulder'); if (!b) continue;
+      const { f, left } = facing(o); const d = t.d || [0, 0, 0];
+      p = at(b).addScaledVector(left, d[0]).add(V(0, d[1], 0)).addScaledVector(f, d[2]);
+    }
+    if (t.wob) p.add(V(...t.wob.axis).multiplyScalar(Math.sin((u - t.from) * Math.PI * 2 * (t.wob.hz ?? 1))));
+    const dir = p.clone().sub(at(R.arm)).normalize();
+    reach(a, s, p.clone().addScaledVector(dir, -Lh * (t.short ?? 1)), w);
+  }
+}
+
+// ---------- lean to a side on the word (Christmas rhyme): actor.lean [{t, a}] ----------
+// a > 0 leans toward the VIEWER's right (+x), a < 0 toward the viewer's left, like a teacher facing children.
+function lean(a, u) {
+  const k = a.actor.lean; if (!k?.length) return;
+  let i = 0; while (i < k.length - 1 && u >= k[i + 1].t) i++;
+  if (u < k[0].t) return;
+  const prev = i ? k[i - 1].a : 0; const v = prev + (k[i].a - prev) * smooth((u - k[i].t) / (k[i].ease ?? 0.6));
+  for (const [key, share] of [['spine', 0.5], ['spine1', 0.35], ['spine2', 0.2], ['head', 0.3]]) {
+    const b = bone(a, key); if (b) turnWorld(a.body, b, new THREE.Quaternion().setFromAxisAngle(V(0, 0, 1), -v * 0.24 * share));
+  }
+}
+
+// ---------- carrying a box or the bell (Christmas rhyme): eq.carry [{from, to, who, hands, y, f, x, blend}] ----------
+// The thing is placed first (height share y, forward f, out to the side x), then the hands are brought to it.
+function carry(g, eq, u) {
+  const list = eq.spec.carry; const sc = eq.group.scale.x;
+  // always start from where it stands (not from last frame), so any moment renders the same
+  eq.restP ||= eq.group.position.clone(); if (!eq.spec.move) eq.group.position.copy(eq.restP);
+  for (const c of list) {
+    const blend = c.blend ?? 0.6; const w = smooth((u - c.from) / blend) * smooth(((c.to ?? 1e9) - u) / blend);
+    if (w <= 0) continue;
+    const a = g.actors[c.who]; if (!a?.body) continue;
+    const { f, left } = facing(a); const H = height(a); const side = c.x ?? 0;
+    const p = a.holder.getWorldPosition(V()).addScaledVector(f, (c.f ?? 0.3) * H).add(V(0, (c.y ?? 0.45) * H, 0)).addScaledVector(left, side * H);
+    if (c.bob) p.y += c.bob * Math.sin((u - c.from) * Math.PI * 2 * 1.1);
+    const inv = new THREE.Matrix4().copy(g.group.matrixWorld).invert();
+    const bell = eq.type === 'bell'; // held by the loop on top; a box is held by its two sides, around its middle
+    const base = p.clone().applyMatrix4(inv); base.y -= (eq.height || 0.2) * sc * (bell ? 1 : 0.5);
+    eq.group.position.lerp(base, w); eq.group.updateMatrixWorld(true);
+    const now = eq.group.getWorldPosition(V()); now.y += (eq.height || 0.2) * sc * (bell ? 1 : 0.5);
+    let shake = 0; for (const [s0, s1] of eq.spec.shake || []) shake = Math.max(shake, smooth((u - s0) / 0.25) * smooth((s1 - u) / 0.25));
+    now.x += shake * 0.018 * Math.sin(u * 15 + 1.2); now.y += shake * 0.012 * Math.abs(Math.sin(u * 15));
+    for (const s of bell ? [(c.hands || 'right')[0]] : ['l', 'r']) {
+      const R = armOf(a, s); if (!R) continue; const Lh = handLength(a, s);
+      const target = bell ? now.clone() : now.clone().addScaledVector(left, (s === 'l' ? 1 : -1) * ((eq.half || 0.15) * sc + Lh * 0.2));
+      const dir = target.clone().sub(at(R.arm)).normalize();
+      reach(a, s, target.addScaledVector(dir, -Lh * (bell ? 0.7 : 0.75)), w);
+    }
+    // the bell follows the real hand, so it never floats off it when the arm is too short
+    if (bell && w > 0.97) { const hand = bone(a, (c.hands || 'right')[0] + 'Hand'); const palm = knuckle(hand) ? at(hand).lerp(knuckle(hand), 0.9) : at(hand);
+      const q = palm.applyMatrix4(inv); q.y -= (eq.height || 0.2) * sc * 0.96; eq.group.position.copy(q); eq.group.updateMatrixWorld(true); }
+  }
+}
+
+// ---------- closed eyes for a four-legged character with big front eyes (Christmas kitten): actor.eyes_closed ----------
+// The face painter can't place lids on animals, so the blue irises are found in the model's texture and a furry lid
+// with a curved "sleeping smile" line is laid over each eye, on the head bone. Shown from actor.sleep_from on.
+function findEyes(a) {
+  const head = bone(a, 'head') || a.holder; // a still model: the lids ride on the whole character
+  const root = a.body?.obj || a.holder; const low = a.holder.getWorldPosition(V()).y + height(a) * 0.4;
+  const { f, left } = facing(a); const centre = a.holder.getWorldPosition(V()); const found = [[], []]; const fur = []; const v = V();
+  root.traverse((m) => {
+    const img = m.isMesh && m.material?.map?.image; const uv = m.geometry?.attributes.uv; if (!img || !uv) return;
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
+    const px = g.getImageData(0, 0, c.width, c.height).data; const flip = m.material.map.flipY;
+    for (let i = 0; i < uv.count; i++) {
+      const x = Math.min(c.width - 1, Math.max(0, Math.floor((uv.getX(i) % 1) * c.width))), y = Math.min(c.height - 1, Math.max(0, Math.floor((flip ? 1 - uv.getY(i) : uv.getY(i)) * c.height)));
+      const o = (y * c.width + x) * 4; const r = px[o], gg = px[o + 1], b = px[o + 2];
+      const blue = b > r * 1.25 && b > 70 && gg > r * 1.05;
+      m.getVertexPosition(i, v); v.applyMatrix4(m.matrixWorld);
+      if (v.y < low) continue; if (blue) found[v.clone().sub(centre).dot(left) > 0 ? 0 : 1].push(v.clone()); else if (r > 120) fur.push([v.clone(), r, gg, b]);
+    }
+  });
+  if (found.some((e) => e.length < 6)) return null;
+  return found.map((pts) => {
+    const mid = pts.reduce((t, p) => t.add(p), V()).multiplyScalar(1 / pts.length);
+    const d = pts.map((p) => { const q = p.clone().sub(mid); q.addScaledVector(f, -q.dot(f)); return q.length(); }).sort((x, y) => x - y);
+    const R = d[Math.floor(d.length * 0.92)] * 1.18; const front = Math.max(...pts.map((p) => p.clone().sub(mid).dot(f)));
+    const near = fur.filter(([p]) => { const k = p.distanceTo(mid); return k > R * 1.05 && k < R * 1.7 && p.clone().sub(mid).dot(f) > -R * 0.4; });
+    const med = (j) => near.map((n) => n[j]).sort((x, y) => x - y)[Math.floor(near.length * 0.6)] ?? [0, 225, 180, 140][j];
+    const colour = new THREE.Color().setRGB(med(1) / 255, med(2) / 255, med(3) / 255, THREE.SRGBColorSpace);
+    const lid = new THREE.Group();
+    const skin = new THREE.Mesh(new THREE.SphereGeometry(R, 32, 20), new THREE.MeshStandardMaterial({ color: colour, roughness: 0.9 })); skin.scale.set(1, 1, 0.34); lid.add(skin);
+    const lash = new THREE.Mesh(new THREE.TorusGeometry(R * 0.62, R * 0.075, 8, 32, Math.PI * 0.72), new THREE.MeshStandardMaterial({ color: '#4A2A22', roughness: 0.8 }));
+    lash.rotation.z = Math.PI * 1.14; lash.position.set(0, R * 0.28, R * 0.36); lid.add(lash);
+    // placed in the world, then handed to the head bone so it moves with the head
+    lid.position.copy(mid).addScaledVector(f, front * 0.55);
+    lid.quaternion.setFromAxisAngle(Y, Math.atan2(f.x, f.z));
+    lid.traverse((m) => { m.userData.noCast = true; m.userData.noCollide = true; });
+    a.holder.parent.add(lid); lid.updateMatrixWorld(true); head.attach(lid);
+    return lid;
+  });
+}
+function sleepyEyes(a, u) {
+  const c = a.actor.eyes_closed; if (!c && !a.actor.alive) return;
+  if (a.lids === undefined) a.lids = findEyes(a);
+  // a living animal also blinks (about every 3.4 s; every third one is a slow, contented blink)
+  const n = Math.floor((u + 1.1) / 3.4), k = u + 1.1 - n * 3.4; const blink = !!a.actor.alive && k > 2.9 && k < (n % 3 === 2 ? 3.36 : 3.08);
+  const shut = blink || (!!c && u >= Number(c.from ?? 0));
+  for (const l of a.lids || []) l.visible = shut;
+}
+
+// ---------- head tilt for a STILL model (Christmas kitten): actor.tilt [{t, roll, pitch}] (radians) ----------
+// The vertices above the neck turn about the neck, blended smoothly; always computed from the untouched shape.
+function stillTilt(a, u) {
+  const k = a.actor.tilt || []; const alive = a.actor.alive; if ((!k.length && !alive) || a.body) return;
+  let i = 0; while (i < k.length - 1 && u >= k[i + 1].t) i++;
+  const prev = i ? k[i - 1] : {}; const w = k.length ? smooth((u - k[i].t) / (k[i].ease ?? 0.7)) : 0;
+  const mix = (n) => (!k.length || u < k[0].t ? 0 : (prev[n] || 0) + ((k[i][n] || 0) - (prev[n] || 0)) * w);
+  const roll = mix('roll'), pitch = mix('pitch');
+  a.holder.updateMatrixWorld(true); const { f } = facing(a); const right = Y.clone().cross(f); const H = height(a);
+  const base = a.holder.getWorldPosition(V()); const pivot = base.clone().add(V(0, H * 0.46, 0)).addScaledVector(f, H * 0.08);
+  const qr = new THREE.Quaternion().setFromAxisAngle(f, 0), qp = new THREE.Quaternion(); const v = V(), rel = V();
+  a.holder.traverse((m) => {
+    if (!m.isMesh || !m.geometry.attributes.position || m.userData.noCollide) return;
+    if (!m.userData.tiltBase) { m.geometry = m.geometry.clone(); m.userData.tiltBase = m.geometry.attributes.position.array.slice(); }
+    const P = m.geometry.attributes.position; const B = m.userData.tiltBase; const inv = m.matrixWorld.clone().invert();
+    const L = Y.clone().cross(f); const breath = alive ? Math.sin(u * 2.5) : 0; const purr = alive === 'purr' ? 0.0016 * H * Math.sin(u * 38) : 0;
+    // ears flick now and then, one after the other; the tail sways slowly
+    const flick = (ph) => (alive ? 0.3 * Math.max(0, Math.sin(u * 1.25 + ph)) ** 14 * Math.sin(u * 22) : 0); const earL = flick(0.4), earR = flick(2.9);
+    for (let j = 0; j < P.count; j++) {
+      v.set(B[j * 3], B[j * 3 + 1], B[j * 3 + 2]).applyMatrix4(m.matrixWorld);
+      const up = smooth((v.y - base.y - H * 0.42) / (H * 0.16)); const front = smooth((rel.copy(v).sub(base).dot(f) + H * 0.06) / (H * 0.16)); const s = up * front; // the tail stays still
+      if (alive) {
+        rel.copy(v).sub(base); const hy = rel.y / H, fw = rel.dot(f) / H, side = rel.dot(L) / H;
+        const chest = smooth((hy - 0.08) / 0.2) * (1 - smooth((hy - 0.42) / 0.14)) * smooth((fw + 0.25) / 0.2);
+        v.addScaledVector(L, side * 0.045 * H * breath * chest).addScaledVector(f, H * 0.008 * breath * chest); v.y += purr * chest;
+        const ear = smooth((hy - 0.82) / 0.09) * smooth((Math.abs(side) - 0.07) / 0.07);
+        if (ear > 0) { const root = base.clone().addScaledVector(L, Math.sign(side) * 0.14 * H).addScaledVector(f, fw * H); root.y += 0.82 * H; v.sub(root).applyAxisAngle(f, (side > 0 ? earL : -earR) * ear).add(root); }
+        const tail = smooth((-fw - 0.24) / 0.2) * smooth((hy - 0.1) / 0.3);
+        if (tail > 0) v.addScaledVector(L, H * 0.07 * tail * Math.sin(u * 1.7 + hy * 3));
+      }
+      if (s > 0) { qr.setFromAxisAngle(f, roll * s); qp.setFromAxisAngle(right, pitch * s); v.sub(pivot).applyQuaternion(qr).applyQuaternion(qp).add(pivot); }
+      v.applyMatrix4(inv); P.setXYZ(j, v.x, v.y, v.z);
+    }
+    P.needsUpdate = true;
+  });
+  // the closed-eye lids ride along with the head
+  for (const l of a.lids || []) {
+    l.userData.home ||= { p: l.position.clone(), q: l.quaternion.clone() };
+    l.parent.updateWorldMatrix(true, false); const pm = l.parent.matrixWorld; const pq = l.parent.getWorldQuaternion(new THREE.Quaternion());
+    const q = new THREE.Quaternion().setFromAxisAngle(f, roll).multiply(new THREE.Quaternion().setFromAxisAngle(right, pitch));
+    const wp = l.userData.home.p.clone().applyMatrix4(pm).sub(pivot).applyQuaternion(q).add(pivot);
+    l.position.copy(wp.applyMatrix4(pm.clone().invert())); l.quaternion.copy(pq.clone().invert().multiply(q).multiply(pq).multiply(l.userData.home.q));
   }
 }
 
@@ -174,7 +328,12 @@ export function perform(g, u) {
   for (const eq of g.equip || []) if (eq.spec?.pop) { eq.base ||= eq.group.scale.clone(); const [x, y] = popScale(eq.spec.pop, u); eq.group.scale.set(eq.base.x * x, eq.base.y * y, eq.base.z * x); }
   g.group.updateMatrixWorld(true);
   g.actors.forEach((a, i) => { if (a.body?.life) { warm(a, u, i); gaze(g, a, u); } });
+  g.actors.forEach((a) => { if (a.body?.life) lean(a, u); });
+  g.group.updateMatrixWorld(true);
   g.actors.forEach((a) => { if (a.body?.life) touch(g, a, u); });
+  for (const eq of g.equip || []) if (eq.spec?.carry?.length) carry(g, eq, u);
+  g.actors.forEach((a) => sleepyEyes(a, u));
+  g.actors.forEach((a) => stillTilt(a, u));
   for (const eq of g.equip || []) if (eq.spec?.cradle?.length) cradle(g, eq)(u);
   for (const eq of g.equip || []) { const o = Number.isInteger(eq.spec?.follow) ? g.actors[eq.spec.follow] : null; if (o) { const p = o.holder.position; eq.group.position.set(p.x - eq.spec.to[0], 0, p.z - eq.spec.to[2]); eq.group.updateMatrixWorld(true); } }
 }

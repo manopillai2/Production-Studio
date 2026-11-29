@@ -541,3 +541,62 @@ Rules: `docs/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/t
 | Deleting old CSS by pattern also removed shared classes (status dots) | After removing styles, search the code for each removed class |
 | Screenshots taken before data loaded said "Nothing open" | Show "Checking…" until loaded; never show an all-clear early |
 | The World Style description could not be found after the redesign | Keep the most important page first and one click away; a hidden-scrollbar tab row can hide the last tab |
+
+## 16. Christmas rhyme (project 10): a new style, a still kitten, an engine-built set (29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| A new visual style would have been diluted by the global World Style | Its summary is appended to short card prompts | Write card prompts long enough that the summary doesn't fit (check with the free `meshy-plan`); leave the global style alone |
+| Needle-felt prompt gave a very distinct, well-built set of models | — | "Handmade needle-felted wool doll, stop-motion look, visible stitches" works; the lips mouth works on felt faces |
+| The kitten never sat or tilted | The engine didn't recognise its four-legged skeleton (46 unnamed joints): it loads as a still model and moves are silently skipped | Check `actor.body` after the first preview; give still animals whole-body motion; hide legs in a basket |
+| A still animal couldn't sleep | Faces aren't built for animals | `actor.eyes_closed {from}`: finds blue irises in the texture and lays lids with a sleep curve over them (blue eyes only) |
+| Kneeling Mommy stood up during a nod | A gesture takes all the blend weight from a held posture | On a kneel, use gaze or `touch`, not gesture moves |
+| Faces dim in a night room | Lit for mood | Exposure ≈ 1.14, front key ≈ 2.7: night is the window and lamps, not dark faces |
+| Boxes hid the toddler's face | Carried too high | Box at 0.36 of height; kneel the adult so both faces share the frame |
+| A script with a greedy regex wrecked several lines | No commit and no exact-match edit | Edit direction files with exact strings only |
+
+## 17. Christmas version 2: the user's cinematic review (28 November 2026)
+Standards added to `STUDIO-STANDARDS.md` ("Cinematic storytelling"); director prompt updated. Code: `docs/christmas-tree/direction-v2.mjs` (episode 22).
+| What was criticised | What worked |
+|---|---|
+| Performers on a fixed stage | Point-of-view shot, over-object angles, face close-ups, a following camera in interludes; split one lyric line into build-up and reveal shots |
+| No emotion | `actor.mood [{t, m, dur}]`: wonder (open eyes, round mouth), delight, joy (arched closed eyes, big smile), curious, calm. Eyes and mouth only: no eyebrows |
+| Weak reveals | Shake, lid, spotlight, the child's face, then the object |
+| Same verses | One light per act (lamp, moonlight, firelight), different side and framing; the same lyric keeps the same action |
+| Crossfades ghost | Clean cuts only |
+| Late opening | Character in frame at 0 s; `look.title_seconds` for a short title (server restart needed) |
+| Still kitten | `actor.tilt [{t, roll, pitch}]` bends a still model's head; lids ride along |
+| Rug foot dips | Walk 0.025 m above the floor on a rug |
+Check measurable rules with `tools/testing/quality.mjs` (v1: 10 flagged shots and a character at 3.5 s; v2 before render: 0–1). Don't write script bodies with backticks inside `node -e "…"` in Git Bash: use a file.
+
+### Christmas version 2 delivery (28 November 2026): interrupted render and final review
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| VS Code closed during the 4K render | The export runs detached | It keeps going: look for a running `export.mjs` and its log (in the old session's scratchpad) before starting another; watch it, don't restart |
+| 4K took 2,617 s (version 1: 1,534 s) for the same 3,527 frames | Not investigated | Allow about 45 minutes; encoding after the last frame takes several more |
+| A shoe shows under the toy train (~69 s, side view) | Likely the seated rider's foot passing through the car floor; not confirmed or fixed. The pre-render checks did not report it | View every ride shot from each camera side at full size before rendering; zoom under and between the vehicle's parts |
+| `/api/episodes/22/captions.srt` returned an empty file although captions show in the video | Episode 22 has no saved caption rows | Check the .srt is not empty before delivery. Version 1's file was reused (same song and lines) |
+| The Chrome profile folder path in `export.mjs` and the check tools contains `%20` | It is taken from a file URL without decoding | Use `fileURLToPath` when next editing these tools |
+
+## 18. Christmas version 3: audit and code-built characters (28 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Grainy faces in versions 1-2 | The prompt asked for felt fibres; baked into the one colour map | For smooth skin, ask for smooth materials; grain in a raster render is texture, not noise |
+| No eyebrows or real expressions | Generated models have no shapes or face bones | Expressive faces need separate eyes, lids, brows and mouth (built in code or modelled) |
+| Code-built characters looked usable in a few passes | Head from a deformed sphere, features placed by ray cast | `v3/character-preview.html`; check lids against eye glints, and texture seams at the front of lathe shapes |
+| A scalp cap made by shrinking vertices had a jagged hairline | Step between neighbouring vertices | Build the cap row by row down to a smooth hairline function |
+
+### Version 3: studio-built characters in the engine (29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| New characters worked with every existing move at once | They are skinned onto the existing model's skeleton (`Toon.js`, `actor.toon`) | Replace the surface, keep the bones: no retargeting |
+| Fingers stretched into sticks | Stray finger bones on one rig | Use finger bones only when the hand has four or more chains |
+| Upper bodies vanished in some shots | A name ('leo') in a gaze list added after names were converted to numbers gave NaN bone turns | Override scripts use actor numbers; the engine now ignores invalid targets; look at every shot after any direction change |
+| Soft faces looked cross | Eyebrow rotation sign inverted | Check one close-up of each soft expression |
+| Preview loading took far longer with new characters | Ray casting the head and re-modelling hair per shot | Solve the surface mathematically and cache geometry; preview load is still about 2 minutes (shader compiling) |
+| Hair poked through hats; steam covered a face; feet under the train | Geometry not checked from the camera side | `shots.mjs` now reports heads cut by the frame; check head-on and side views of rides |
+| 4K render took 2,112 s | Measured | About 35 minutes for this length with the new characters |
+| A file edit script run inside a shell heredoc failed to parse | Long mixed quoting | Write edit scripts as files |
+| An approval gate before the big build avoided rework | Characters were previewed as stills first (`v3/character-preview.html`) | Preview new character designs, get approval, then connect them to the engine |
+| First render estimate (60-90 min) was far too high, then too low mid-render | Estimated before measuring | Give an estimate from the first progress reading of the actual render |
+| Memory was tight (about 2 GB free of 8) during captures and renders | Browser and note apps open | Close unneeded apps before long captures and renders |
+| 4K videos cannot be pushed to GitHub | About 280-300 MB each; the limit is 100 MB | They are ignored by git: back them up separately |

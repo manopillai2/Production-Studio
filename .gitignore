@@ -34,3 +34,7 @@ storage/archive/
 storage/screening/
 storage/incidents/
 storage/secrets*.json
+
+# 4K videos are over GitHub's 100 MB per-file limit: kept locally (back them up separately)
+storage/media/exports/**/*-2160p.mp4
+storage/media/exports/**/*4K.mp4

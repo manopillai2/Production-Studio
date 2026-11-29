@@ -35,17 +35,25 @@ try {
   const rect = await evalJs(`(()=>{const r=document.querySelector('.scene-canvas').getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height}})()`);
   const extra = process.env.TIMES ? process.env.TIMES.split(',').map(Number) : [];
   for (const t of extra) { await evalJs(`(()=>{ window.__scenePlayer.seek(${t}); return 1})()`); await sleep(150); const sh = await send('Page.captureScreenshot', { format: 'jpeg', quality: 85, clip: { ...rect, scale: 1 } }); fs.writeFileSync(path.join(out, `t${String(t).replace('.','_')}.jpg`), Buffer.from(sh.data, 'base64')); }
-  const only = process.env.ONLY ? process.env.ONLY.split(',').map(Number) : null;
+  // Head-in-frame gate: no character's head (with hat) may be partly cut by the picture edge. A head fully outside is allowed.
+  const crops = []; const only = process.env.ONLY ? process.env.ONLY.split(',').map(Number) : null;
   for (let k = 0; k < times.length; k++) {
     if (only && !only.includes(k)) continue;
-    for (const f of fracs) {
+    for (const f of [0.03, ...fracs, 0.97]) {
       const t = times[k].start + (times[k].end - times[k].start) * f;
-      await evalJs(`(()=>{ if (window.__scenePlayer) window.__scenePlayer.seek(${t}); else window.__sceneEngine.renderAt(${t}); return 1})()`); await sleep(120);
-      // set caption by seeking the player slider? the overlay caption follows React state; render twice to be safe
+      const bad = await evalJs(`(()=>{ const E = window.__sceneEngine; window.__scenePlayer ? window.__scenePlayer.seek(${t}) : E.renderAt(${t}); E.renderAt(${t}); const g = E.groups[${k}]; const out = [];
+        for (const a of g.actors) { const hd = a.body?.head; if (!hd || !a.actor.toon || !a.holder.visible) continue; const H = a.h0 * a.holder.scale.y; const p = hd.getWorldPosition(E.camera.position.clone()); const V = (x, y) => { const q = p.clone(); const r = p.clone().set(1, 0, 0).applyQuaternion(E.camera.quaternion); q.addScaledVector(r, x * H); q.y += y * H; return q.project(E.camera); };
+          const pts = [V(0, 0.40), V(0, 0.04), V(-0.17, 0.2), V(0.17, 0.2)]; const inside = pts.filter((q) => Math.abs(q.x) <= 1.0 && Math.abs(q.y) <= 1.0).length; if (inside > 0 && inside < pts.length) out.push((a.name || a.actor.toon) + ' ' + pts.map((q) => q.x.toFixed(2) + '/' + q.y.toFixed(2)).join(' ')); }
+        return out; })()`);
+      if (bad.length) crops.push({ shot: k, title: times[k].title, t: +t.toFixed(2), bad });
+      if (!fracs.includes(f)) continue;
+      await sleep(120);
       const shot = await send('Page.captureScreenshot', { format: 'jpeg', quality: 85, clip: { ...rect, scale: 1 } });
       fs.writeFileSync(path.join(out, `s${String(k + 1).padStart(2, '0')}-${Math.round(f * 100)}.jpg`), Buffer.from(shot.data, 'base64'));
     }
   }
+  fs.writeFileSync(path.join(out, 'framing.json'), JSON.stringify(crops, null, 1));
+  console.log('Heads cut by the frame:', crops.length ? '' : 'none'); for (const c of crops) console.log(` shot ${c.shot} @${c.t}s ${c.title}: ${c.bad.map((x) => x.slice(0, 60)).join(' | ')}`);
   console.log(JSON.stringify({ shots: times.length, rect, warnings })); if (globalThis.__errs.length) console.log('ERRORS:\n' + [...new Set(globalThis.__errs)].join('\n'));
 } catch (e) { console.error('FAILED', e.message); process.exitCode = 1; }
 finally { try { ws?.close(); } catch {} proc.kill(); await sleep(500); try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }
