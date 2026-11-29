@@ -600,3 +600,18 @@ Check measurable rules with `tools/testing/quality.mjs` (v1: 10 flagged shots an
 | First render estimate (60-90 min) was far too high, then too low mid-render | Estimated before measuring | Give an estimate from the first progress reading of the actual render |
 | Memory was tight (about 2 GB free of 8) during captures and renders | Browser and note apps open | Close unneeded apps before long captures and renders |
 | 4K videos cannot be pushed to GitHub | About 280-300 MB each; the limit is 100 MB | They are ignored by git: back them up separately |
+
+### The user's review of Christmas version 3 (29 November 2026): no version 4; apply in future productions
+| Character | Score (before) | Worked | Still to improve |
+|---|---:|---|---|
+| Older girl | 8.0 (6.7) | Facial geometry, eyes, smooth skin, hairstyle | More natural, detailed hair; softer facial shading; more distinctive facial personality; more expressive mouth and cheeks |
+| Younger child | 8.4 (7.3) | The biggest improvement: proportions, larger eyes, softer cheeks, cleaner look | More naturally sculpted curls; less uniform, artificial-looking skin; greater emotional variation; more distinctive clothing and personality for non-seasonal videos |
+| Kitten | 8.5 | Appealing: retain the model | Fur quality, natural movement, interaction with the people |
+
+| Gap against premium animation | What it asks for next time |
+|---|---|
+| Character sophistication: faces look simple and constructed | More harmonious facial anatomy, richer hair geometry, subtle facial shading |
+| Environment: fireplace much better; tree, furniture, walls and window still basic | More realistic materials, depth and architectural detail |
+| Emotional storytelling | Characters connect with each other and the kitten; the viewer feels curiosity, excitement and affection through faces and body language |
+
+What to take from it: the code-built, smooth-skinned route scored clearly higher than the felt Meshy dolls, so keep it as the base (`Toon.js`) and refine it. Start the next production from these gaps, not from camera or colour changes.

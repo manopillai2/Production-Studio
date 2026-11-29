@@ -1,6 +1,6 @@
 # Work in progress — read this first after any interruption
 
-## Christmas rhyme VERSION 3 (episode 23): 4K delivered 29 Nov, AWAITING USER REVIEW
+## Christmas rhyme VERSION 3 (episode 23): 4K delivered and REVIEWED by the user 29 Nov (no version 4; gaps in LEARNINGS.md; not final-approved)
 Video: `storage/media/exports/episode-23/final/`. Report: `docs/christmas-tree/v3/QA-REPORT.md`; comparison in `v3/compare/`. No Meshy calls. Code not committed. The server needs a restart to pick up the new director rules.
 
 ## Christmas rhyme: version 2 (episode 22) 4K delivered 28 Nov, awaiting user review; version 1 (episode 21) also delivered
