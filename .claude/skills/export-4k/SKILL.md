@@ -9,4 +9,5 @@ description: Run checks and render the final 4K video as a detached process with
    `GPU=1 node tools/render/export.mjs <ep> <outDir> 4k`
    Ask the user to close heavy apps. Report about every 20%, not more often. Keep the driving browser open.
 5. Verify with the jobs table and `ffprobe` on the newest folder in `storage/media/exports/episode-<ep>/`: 3840x2160, 30 fps, audio and video durations equal. The log may show an old cancelled job's error.
-6. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Next: `deliver`.
+6. Channel package (every new video and rework): look `watermark: true, lettering: 'brand'`; then `node tools/render/add-intro.mjs <render.mp4> <final.mp4> <captions.srt>` (intro + end card). Verify length = render + 10 s and look at one frame of each part. See `docs/learnings/export.md` "Channel package".
+7. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Next: `deliver`.

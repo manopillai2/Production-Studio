@@ -150,3 +150,10 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 - "Fixed" needs a measurement against a real rule (anatomy, collision, loudness) plus close-ups from the rendered file; normal-size contact sheets passed broken hands twice.
 - Measure on the posed mesh, not only on bones, for penetration and clothing.
 - Still open after Version 2: armpit stretch (worst on Daddy at 2:13), brief fast head turns, slight brushing between characters and the small table, sharp needles close up, no cloth motion, cheek or jaw shapes, bounced light or new textures.
+
+## Hands: the regression in "Little by Little" and the rule (29 November 2026, Version 4)
+| What the user saw | Measured cause | Fix |
+|---|---|---|
+| Wrists backward or twisted, claps not meeting, only in this rhyme | `Glow.js` set each hand's rotation from a "palm should face" wish, up to 85° from an assumed thumb-up neutral, and left half of it on the wrist: wrist roll up to 90°, the girl over limit about 85% of the time. Projects 6-24 (`Perform.js`) never rolled the hand: wrist roll under 26°, forearm under 43° | Keep the model's own bind pose carried by the arm; a gesture may only turn the forearm (35°, 75° for hold/touch, 89° for clap); wrist has no roll and bends 34° (49° in clap) |
+
+**Rules for every new animation code:** never assume a neutral hand; measure against the bind pose. Run `tools/checks/anatomy.js` (every character, whole film) and compare with an earlier delivered episode before any delivery; also photograph claps from the front and measure palm facing (adults within 20°).

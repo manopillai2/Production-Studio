@@ -91,3 +91,6 @@ No new paid service, significant charge or irreversible storage setting without 
 
 ## Reference material to re-check periodically
 American Academy of Pediatrics and HealthyChildren.org media guidance; YouTube kids-and-family best practices, Kids content policies, copyright, Content ID, Copyright Match Tool, strike and counter-notification help; each AI provider's current commercial terms; U.S. Copyright Office guidance on AI-generated work; preservation and immutable-storage documentation. (These were not fetched or verified while writing this file.)
+
+## Channel package (29 November 2026)
+Every new video and rework carries the channel package (intro, brand lettering, two watermarks, end card). Details: `docs/learnings/export.md`.

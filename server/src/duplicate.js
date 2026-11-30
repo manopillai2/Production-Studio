@@ -1,3 +1,4 @@
+import { BRAND_LOOK } from './brand.js';
 // Copy a project: song, lyrics, timing, asset cards (with their revisions) and shots. Media files are shared, never
 // changed. Renders, approvals, evidence records and the creative direction belong to the original and are not copied.
 import { one, all, run, tx } from './db.js';
@@ -47,6 +48,8 @@ export function duplicateEpisode(id) {
     const director = parse(ep.director, {});
     run('UPDATE episodes SET master_audio_id=?, approved_lyrics_id=?, timing=?, director=? WHERE id=?',
       audio.get(ep.master_audio_id) || null, lyrics.get(ep.approved_lyrics_id) || null, JSON.stringify(timing), JSON.stringify(director.message ? { message: director.message } : {}), copy);
+    // a rework is a new video: it gets the channel's current look (the delivered original is untouched)
+    run('UPDATE episodes SET look=? WHERE id=?', JSON.stringify({ ...parse(ep.look, {}), ...BRAND_LOOK }), copy);
     return copy;
   });
 }

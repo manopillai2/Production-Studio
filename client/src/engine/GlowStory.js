@@ -24,10 +24,11 @@ export function story(DATA) {
   const rise = (a, b) => (t) => { const k = ramp(t, a, b); return { sh: [-0.14 + 0.42 * k * k, -0.7 + 1.05 * k, 0.58 + 0.08 * k], palm: [0, 0.1, 1], curl: 0.08 }; };
   /** Claps that meet palm to palm exactly on each time in `at`: hands open comfortably, swing in, touch (fingers give
    *  a little), and part. The baby's is smaller, softer and not quite square. */
+  const CA = [0, 0.55, 0.83, 0.4]; // clap: finger direction (x, up, forward) and how far the elbows go out
   const clap = (at, z = 0.19, soft = false) => (t, side) => { let best = 9, k = 0; at.forEach((x, i) => { const d = t - x - (soft ? 0.07 * (i % 2 ? 1 : -0.4) : 0); if (abs(d) < abs(best)) { best = d; k = i; } });
     const o = best < 0 ? ease(-best / 0.34) : ease(best / 0.26); const touch = max(0, 1 - abs(best) / 0.07);
     const gap = soft ? 0.014 + 0.085 * o : 0.0115 + 0.15 * o; const skew = soft ? side * 0.012 * (k % 2 ? 1 : -1) : 0;
-    return { local: [gap, (soft ? 0.455 : 0.53) + skew + 0.008 * o, z - 0.012 * o], palm: [-1, 0, 0.12], aim: [-0.12, 0.66, 0.74], curl: 0.02 + 0.06 * touch, pole: [0.75, -0.65, -0.1] }; };
+    return { clap: true, local: [gap, (soft ? 0.455 : 0.53) + skew + 0.008 * o, z - 0.012 * o], palm: [-1, 0, 0], aim: [CA[0], CA[1], CA[2]], curl: 0.02 + 0.06 * touch, pole: soft ? [0.6, -0.75, -0.1] : [CA[3], -0.75, -0.1], ...(soft ? { aim: [0.05, 0.55, 0.83] } : {}) }; };
   const beatClap = (a, b, soft = false) => { const at = []; for (let x = a; x <= b; x += 0.627 * (soft ? 1.15 : 1)) at.push(x); return clap(at, soft ? 0.2 : 0.215, soft); };
   const pointAt = (spec, reach = 0.93) => ({ toward: spec, reach, curl: 0.35 });
   const wave = (t) => ({ sh: [0.2 + 0.09 * sin(t * 4.2), 0.3, 0.66], palm: [0, 0.1, 1], curl: 0.05 });

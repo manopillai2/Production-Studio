@@ -75,7 +75,30 @@ Rules: `docs/standards/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test
 ### Engine notes
 - The committed `Toon.js` did not compile: a `//` note added mid-line after the version 3 render swallowed a closing brace, and the old built client hid it. After ANY engine edit, even a comment, run `node --check` and build the client before committing.
 
-## Channel watermark (user, 29 November 2026; required from now on)
-- Every new video: `look.watermark: true` (`drawWatermark` in `captions.js`; new projects get it automatically; direction scripts must not drop it).
-- Place: top-left, about 3.2% of frame height. Bottom-right is YouTube's own channel badge, top-right its info button, bottom the captions and player controls. Web guidance is from blogs, not official YouTube advice; check on a phone.
-- Check before delivery: no overlap with the title card, faces or the named object.
+## Channel package and delivery: what was decided and learned (29 November 2026, Little by Little V4)
+Approved by the user:
+- Intro: `assets/brand/v2/07-intro/bunny-meadow-intro-4k.mp4` (pink "Bunny", yellow "Meadow", "Welcome to", bigger eyes with lashes). Build: `BM_VERSION=v2 node projects/brand-logo/v1/build.mjs intro`.
+- End card: `assets/brand/endcard-test/endcard-B-mascot-closeup-4k.mp4` (5 s, "Enjoyed the song? Subscribe").
+- Watermarks: bottom-right bright + middle-left faint (sizes above). Not yet in the engine or `add-intro.mjs`.
+- Waiting: choice of lettering/placement for the rhyme name and "Merry Christmas" (`.../title-ideas/`, `projects/ep25-27-little-by-little/title-ideas.js`). Do not re-cut the full video until chosen.
+
+Final assembly order (do once, from the raw render without burned watermarks): intro -> song video with chosen title/greeting and both watermarks -> end card; captions shifted by the intro. Title and greeting are burned into the engine render, so changing them needs a new render with `title_card`/`end_card` handled for the new lettering.
+
+Lessons:
+- "Add X" usually means a standard for every future video: wire it into the tools and learnings the same day.
+- Brand assets in `assets/brand/` and its guide: look there before drawing a logo.
+- Show a 5 s test clip for any overlay (watermark, intro, title) before touching the full video; the user decides quickly from clips.
+- Letter outlines: draw all edges, then all faces, or a neighbour's edge changes a letter's shape ("o" read as "a").
+- The 3D canvas empties after any await: render and copy in the same step.
+- Close-up check tools: `tools/checks/anatomy.js`; thumbnails `thumbnails5.js`.
+- Time estimates here were repeatedly short: 4K render 25-47 min (low memory), intro re-encode 10-14 min. Quote the longer figure.
+- Memory is the limit on this machine: one heavy job at a time, long jobs detached.
+
+## Channel package: THE CURRENT STANDARD (finalised by the user, 29 November 2026; replaces earlier watermark/title notes)
+For every new video and every rework:
+1. Look settings `watermark: true, lettering: 'brand'` (automatic for new projects and duplicates: `server/src/brand.js`). Direction scripts must keep them.
+2. Rhyme name and greeting: `brandCard` in `captions.js` (two stacked lines at the top, pink then yellow). Set `title_text` and `end_text` (a comma or the middle splits the lines).
+3. Watermarks: `drawWatermark` (bottom-right bright, middle-left faint). Do not also set a YouTube Studio branding watermark: it sits bottom-right.
+4. After the 4K render: `node tools/render/add-intro.mjs <render.mp4> <final.mp4> <captions.srt>` adds intro v2 in front and end card B after (length = render + 10 s).
+5. Restart the server after any `server/src` change and read the saved setting back before rendering.
+6. Preview overlays before rendering with `window.__drawOverlay` on preview frames.

@@ -114,7 +114,8 @@ function shownRy(M) {
   return M.ry + turnBy * 0.5 * ease(turnW) * clamp01((M.D - 0.45) / 0.5) * (1 - ease((abs(turnBy) - 1.3) / 0.8));
 }
 
-const WRIST = 0.7; // 40 degrees
+const WRIST = 0.6; // 34 degrees of wrist bend
+const ROLL = 1.3; // the most a forearm turns from the model's own pose: 75 degrees
 
 class Performer {
   constructor(name, gltf, height, seed) {
@@ -203,42 +204,31 @@ class Performer {
     if (roots.length) { const k = roots.reduce((t, o) => t.add(o.getWorldPosition(V())), V()).multiplyScalar(1 / roots.length); return w.lerp(k, 0.8); }
     return w.add(w.clone().sub(this.b[`${s}Fore`].getWorldPosition(V())).setLength(this.m[s].palm));
   }
-  /** Turn the hand so the fingers carry on from the forearm and the palm faces `palm` (world) as far as a real wrist
-   *  can: measured from the neutral hand (thumb up, palm to the middle), it turns at most 85° either way. The forearm
-   *  takes half of the twist. */
-  orient(s, palm, aim = null) {
-    const hand = this.b[`${s}Hand`], fore = this.b[`${s}Fore`]; const F = this.m[s].frame; const side = s === 'l' ? 1 : -1;
+  /** The hand keeps the model's own relaxed pose, carried along by the arm (what Projects 6-24 did). A gesture that needs
+   *  a palm to face `palm` may turn the forearm from there, never more than `roll`; a wish that is nearly the opposite way
+   *  fades to no turn. `aim` bends the wrist a little toward a direction. */
+  orient(s, palm, aim = null, roll = 0.35, bend = WRIST) {
+    const hand = this.b[`${s}Hand`], fore = this.b[`${s}Fore`]; const F = this.m[s].frame;
     const f = hand.getWorldPosition(V()).sub(fore.getWorldPosition(V())).normalize();
-    if (aim) { const a = f.angleTo(aim); if (a > 1e-3) f.lerp(aim.clone().normalize(), min(1, 0.75 / a)).normalize(); } // a wrist bends about 40°
     const flat = (v) => v.addScaledVector(f, -v.dot(f));
-    // neutral: thumb up and a little forward (forward and up-ish when the arm hangs)
-    const up = V(0, 1, 0), fwd = V(0, 0, 1).applyQuaternion(this.q);
-    const thumb = flat(up.clone().multiplyScalar(1 - 0.75 * abs(f.y)).addScaledVector(fwd, 0.45 + 0.9 * abs(f.y))).normalize();
-    const n0 = (side > 0 ? f.clone().cross(thumb) : thumb.clone().cross(f)).normalize();
-    const want0 = flat(palm.clone()); const len = want0.length(); let a = 0;
-    if (len > 1e-4) { want0.divideScalar(len); a = atan2(n0.clone().cross(want0).dot(f), n0.dot(want0)); }
-    const sure = ease((len - 0.2) / 0.45) * (1 - ease((abs(a) - 2.1) / 0.8)); // a vague or impossible wish fades to neutral
-    a = max(-1.48, min(1.48, a)) * sure;
-    const n = n0.applyQuaternion(Q().setFromAxisAngle(f, a));
-    const basis = (x, y) => new THREE.Matrix4().makeBasis(x, y, x.clone().cross(y));
-    const from = basis(F.f, F.n.clone().addScaledVector(F.f, -F.n.dot(F.f)).normalize()); const want = Q().setFromRotationMatrix(basis(f, n).multiply(from.transpose()));
-    const delta = want.clone().multiply(hand.getWorldQuaternion(Q()).invert());
-    const p = f.dot(V(delta.x, delta.y, delta.z)); let twist = 2 * atan2(p, delta.w); twist = atan2(sin(twist), cos(twist));
-    this.worldTurn(fore, Q().setFromAxisAngle(f, twist));
-    hand.quaternion.copy(hand.parent.getWorldQuaternion(Q()).invert().multiply(want)); hand.updateMatrixWorld(true);
+    const now = flat(F.n.clone().applyQuaternion(hand.getWorldQuaternion(Q()))).normalize(); const want = flat(palm.clone()); const len = want.length(); let a = 0;
+    if (len > 1e-4) a = atan2(now.clone().cross(want.divideScalar(len)).dot(f), now.dot(want));
+    a = max(-roll, min(roll, a)) * ease((len - 0.2) / 0.45) * (1 - ease((abs(a) - 2.5) / 0.55));
+    this.worldTurn(fore, Q().setFromAxisAngle(f, a));
+    if (aim) { const from = F.f.clone().applyQuaternion(hand.getWorldQuaternion(Q())); const to = aim.clone().normalize(); const w = from.angleTo(to); if (w > 1e-3) this.worldTurn(hand, Q().slerp(Q().setFromUnitVectors(from, to), min(1, bend / w))); }
   }
   /** A real wrist bends but cannot roll: any roll left between hand and forearm (against the model's own bind pose, which
    *  every earlier production kept) goes to the forearm, and the bend stays within WRIST. */
-  wrist(s) {
+  wrist(s, bend = WRIST) {
     const hand = this.b[`${s}Hand`], fore = this.b[`${s}Fore`]; const bind = this.m[s].handRest; const along = hand.position.clone().normalize();
     const axis = along.clone().applyQuaternion(bind.clone().invert()); // the forearm's line, seen from the hand
     const rel = bind.clone().invert().multiply(hand.quaternion); const d = axis.dot(V(rel.x, rel.y, rel.z)); const twist = Q().set(axis.x * d, axis.y * d, axis.z * d, rel.w).normalize(); if (twist.w < 0) twist.set(-twist.x, -twist.y, -twist.z, -twist.w);
-    const swing = rel.multiply(twist.clone().invert()); const angle = 2 * Math.acos(min(1, abs(swing.w))); if (angle > WRIST) swing.slerp(Q(), 1 - WRIST / angle);
+    const swing = rel.multiply(twist.clone().invert()); const angle = 2 * Math.acos(min(1, abs(swing.w))); if (angle > bend) swing.slerp(Q(), 1 - bend / angle);
     fore.quaternion.multiply(Q().setFromAxisAngle(along, 2 * atan2(d, rel.w))); fore.updateMatrixWorld(true);
     hand.quaternion.copy(bind).multiply(swing); hand.updateMatrixWorld(true);
   }
   /** Hand: the palm goes to `target`, facing `palm`; curl 0..1 closes the fingers. */
-  arm(s, target, { palm = null, curl = 0.12, pole = null, aim = null } = {}) {
+  arm(s, target, { palm = null, curl = 0.12, pole = null, aim = null, roll = 0.35, bend = WRIST } = {}) {
     // the collar bone lifts with a raised arm, so the armpit folds instead of stretching
     const clav = this.b[`${s}Shoulder`]; if (clav) { const sh = this.b[`${s}Arm`].getWorldPosition(V()); const lift = ease((target.y - sh.y) / this.m[s].arm * 0.9 + 0.45); if (lift > 0) this.turn(clav, 0, 0, (s === 'l' ? 1 : -1) * 0.46 * lift); }
     const B = this.b; const side = s === 'l' ? 1 : -1;
@@ -248,7 +238,7 @@ class Performer {
     let wrist = target.clone();
     for (let i = 0; i < 9; i++) {
       [B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`]].forEach((b, k) => b.quaternion.copy(start[k])); B[`${s}Arm`].updateMatrixWorld(true);
-      this.solve(B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`], wrist, p); this.orient(s, face, aim); this.wrist(s);
+      this.solve(B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`], wrist, p); this.orient(s, face, aim, roll, bend); this.wrist(s, bend);
       wrist.lerp(target.clone().sub(this.palmOf(s).sub(B[`${s}Hand`].getWorldPosition(V()))), i < 3 ? 1 : 0.55);
     }
     // settle the palm exactly on its target: small turns of the forearm, then the upper arm (the hand keeps its angle)
@@ -547,10 +537,10 @@ export class GlowStage {
       let palm = V(side * pn[0], pn[1], pn[2]).applyQuaternion(P.q).normalize();
       if (!use.palm && use.baby && use.baby !== 'under') palm = this.babySeat.clone().add(V(0, 0.1 * this.actors.baby.H / 0.7, 0)).sub(p).normalize(); // against the baby's body
       if (!use.palm && use.star) palm = this.star.position.clone().sub(p).normalize(); // against the star's side
-      return { p, curl: gs.curl ?? 0.12, palm, aim: gs.aim ? V(side * gs.aim[0], gs.aim[1], gs.aim[2]).applyQuaternion(P.q).normalize() : null, pole: gs.pole ? V(side * gs.pole[0], gs.pole[1], gs.pole[2]) : null };
+      return { p, curl: gs.curl ?? 0.12, palm, roll: use.clap ? 1.55 : use.palm || use.baby || use.star != null ? ROLL : 0.35, bend: use.clap ? 0.85 : WRIST, aim: gs.aim ? V(side * gs.aim[0], gs.aim[1], gs.aim[2]).applyQuaternion(P.q).normalize() : null, pole: gs.pole ? V(side * gs.pole[0], gs.pole[1], gs.pole[2]) : null };
     };
-    const [H, top] = chain(keys, t, val, (x, y, w) => ({ p: x.p.lerp(y.p, w), curl: mixN(x.curl, y.curl, w), palm: x.palm.lerp(y.palm, w).normalize(), aim: x.aim && y.aim ? x.aim.lerp(y.aim, w).normalize() : w > 0.5 ? y.aim : x.aim, pole: w > 0.5 ? y.pole : x.pole }));
-    const p = H.p; let curl = H.curl; const palm = H.palm; const pole = H.pole; const aim = H.aim;
+    const [H, top] = chain(keys, t, val, (x, y, w) => ({ p: x.p.lerp(y.p, w), curl: mixN(x.curl, y.curl, w), palm: x.palm.lerp(y.palm, w).normalize(), roll: mixN(x.roll, y.roll, w), bend: mixN(x.bend, y.bend, w), aim: x.aim && y.aim ? x.aim.lerp(y.aim, w).normalize() : w > 0.5 ? y.aim : x.aim, pole: w > 0.5 ? y.pole : x.pole }));
+    const p = H.p; let curl = H.curl; let roll = H.roll; const palm = H.palm; const bend = H.bend; const pole = H.pole; const aim = H.aim;
     // walking arms swing
     if (st?.walking > 0 && !top.g) p.add(V(0, 0, side * -sin(t * 7) * 0.09 * st.walking * P.H).applyQuaternion(P.q));
     // holding an ornament overrides: the palm meets its loop
@@ -558,14 +548,14 @@ export class GlowStage {
       if (own.who !== P.name || own.hand !== s || t <= own.take - 0.7 || t >= own.hang + 0.85) continue;
       const k = ramp(t, own.take - 0.7, own.take) * (1 - ramp(t, own.hang + 0.1, own.hang + 0.85));
       const q0 = this.story.pickOf(own); const grip = t < own.take ? V(q0.x, q0.y, q0.z) : (t < own.hang ? own.state.p : this.story.slotOf(own)).clone();
-      p.lerp(grip, k); curl = curl + (0.55 - curl) * k;
+      p.lerp(grip, k); curl = curl + (0.55 - curl) * k; roll = roll + (ROLL - roll) * k;
       if (k > 0.6) { const err = grip.distanceTo(P.b[`${s}Arm`].getWorldPosition(V())) - P.m[s].arm; if (err > 0.03 && abs(t - own.hang) < 0.1) this.report.push({ t: +t.toFixed(2), who: P.name, what: own.id, short: +err.toFixed(3) }); }
     }
     // a hand never goes into a face: keep the palm outside every head
     for (const other of Object.values(this.actors)) { const c = other.headPoint(); if (other === P && p.y < c.y - other.m.headR * 0.55) continue; /* own chest, below the chin */ const need = other.m.headR + P.m[s].palm * 0.55; const d = p.distanceTo(c); if (d < need) { const away = p.clone().sub(c); if (away.lengthSq() < 1e-6) away.set(0, 0, 1).applyQuaternion(P.q); away.setLength(need); p.copy(c).add(away); } }
     // a reach that is a little too far: the body leans into it (feet stay)
     if (this.ornaments.some((o) => o.who === P.name && o.hand === s && t > o.take - 0.75 && t < o.hang + 0.3)) { const sh = P.b[`${s}Arm`].getWorldPosition(V()); const over = sh.distanceTo(p) - P.m[s].arm * 0.96; if (over > 0) { const d = p.clone().sub(sh).setY(0).normalize(); const torso = max(0.1, P.m.shoulderY - P.m.hipY); const k = min(0.62, over / torso); const ax = V(0, 1, 0).cross(d).normalize(); P.worldTurn(P.b.spine, Q().setFromAxisAngle(ax, k * 0.6)); P.worldTurn(P.b.spine1, Q().setFromAxisAngle(ax, k * 0.4)); } }
-    P.arm(s, p, { aim, palm, curl, pole: pole || (P.name === 'daddy' ? V(side * 0.22, -0.96, -0.18) : null) }); // his elbows stay down, so the cardigan does not pull
+    P.arm(s, p, { aim, palm, curl, roll, bend, pole: pole || (P.name === 'daddy' ? V(side * 0.22, -0.96, -0.18) : null) }); // his elbows stay down, so the cardigan does not pull
   }
 
   babyBody(P, spec, t) {

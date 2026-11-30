@@ -7,6 +7,7 @@
 | `projects/epNN-name/` | One production: plan, direction scripts, music work, QA reports |
 | `logs/epNN-name/` | That production's execution log |
 | `assets/songs/`, `assets/screenshots/` | Files you provide |
+| `assets/brand/` | Brand logo files, one folder per version |
 | `storage/` | Database, media and videos. Managed by the app: **never rename or move by hand** |
 | `tools/checks/` | Quality, overlap and motion checks (`check-all.mjs` runs three) |
 | `tools/preview/` | Frame sheets, close-ups and page screenshots |

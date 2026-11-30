@@ -148,23 +148,56 @@ function mixHex(a, b, k) {
 }
 
 /**
- * The channel watermark (opt-in: look.watermark): a small bunny head and the channel name in the TOP-LEFT corner, clear
- * of the captions (bottom), YouTube's own channel badge (bottom-right) and its info button (top-right).
+ * The channel marks (opt-in: look.watermark), approved by the user 29 November 2026: the pink-and-yellow Bunny Meadow
+ * logo bright in the bottom-right corner, and a faint one at the middle left (hard to crop away, easy to ignore).
  */
-export function drawWatermark(ctx, w, h, name, alpha = 0.82) {
-  const size = h * 0.032; const x = w * 0.025; const y = h * 0.055; const r = size * 0.56; const cx = x + r; const ink = '#3A2350';
-  ctx.save(); ctx.globalAlpha = alpha; ctx.shadowColor = 'rgba(30,15,40,0.45)'; ctx.shadowBlur = size * 0.22; ctx.shadowOffsetY = size * 0.07;
-  const oval = (ox, oy, rx, ry, rot, fill) => { ctx.fillStyle = fill; ctx.beginPath(); ctx.ellipse(ox, oy, rx, ry, rot, 0, Math.PI * 2); ctx.fill(); };
-  for (const s of [-1, 1]) oval(cx + s * r * 0.42, y - r * 0.82, r * 0.27, r * 0.72, s * 0.2, '#FFFFFF');
-  oval(cx, y + r * 0.18, r * 0.9, r * 0.74, 0, '#FFFFFF');
-  ctx.shadowColor = 'transparent';
-  for (const s of [-1, 1]) { oval(cx + s * r * 0.42, y - r * 0.84, r * 0.11, r * 0.46, s * 0.2, '#FF9EC4'); oval(cx + s * r * 0.3, y + r * 0.06, r * 0.09, r * 0.12, 0, ink); }
-  oval(cx, y + r * 0.34, r * 0.12, r * 0.09, 0, '#FF66A8');
-  ctx.font = `800 ${Math.round(size)}px ${FONT}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-  const tx = x + r * 2 + size * 0.3;
-  ctx.lineWidth = size * 0.2; ctx.strokeStyle = ink; ctx.strokeText(name, tx, y); ctx.fillStyle = '#FFFFFF'; ctx.fillText(name, tx, y);
+const MARK = typeof Image === 'undefined' ? null : Object.assign(new Image(), { src: '/brand/wordmark-candy.png' });
+export function drawWatermark(ctx, w, h) {
+  if (!MARK?.complete || !MARK.naturalWidth) return;
+  const ratio = MARK.naturalHeight / MARK.naturalWidth; const big = w * (660 / 3840); const small = w * (520 / 3840);
+  const draw = (width, x, y, alpha) => { ctx.globalAlpha = alpha; ctx.drawImage(MARK, x, y, width, width * ratio); };
+  ctx.save(); draw(big, w - big - w * (80 / 3840), h - big * ratio - h * (60 / 2160), 0.92); draw(small, w * (60 / 3840), (h - small * ratio) / 2, 0.2); ctx.restore();
+}
+
+/**
+ * The channel lettering for the rhyme name and the greeting (opt-in: look.lettering = 'brand'): two stacked lines at the
+ * top, pink then yellow, white edge and dark blue drop, letters popping in one by one. k = seconds since it started,
+ * out = 0 to 1 while it leaves.
+ */
+const BRAND_FONT = "'Fredoka', 'Baloo Thambi 2', 'Noto Sans Tamil', 'Nirmala UI', sans-serif";
+if (typeof document !== 'undefined') document.fonts?.load("700 80px 'Fredoka'", 'Merry').catch(() => {});
+function twoLines(text) {
+  const t = String(text).trim(); const comma = t.indexOf(',');
+  if (comma > 0 && comma < t.length - 1) return [t.slice(0, comma + 1), t.slice(comma + 1).trim()];
+  const words = t.split(/\s+/); if (words.length < 2) return [t];
+  const longest = (i) => Math.max(words.slice(0, i).join(' ').length, words.slice(i).join(' ').length);
+  let best = 1; for (let i = 2; i < words.length; i++) if (longest(i) < longest(best)) best = i;
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')];
+}
+export function brandCard(ctx, w, h, { text, k, out, greeting = false }) {
+  const alpha = 1 - clamp01(out); if (alpha <= 0 || k < 0) return;
+  const rows = twoLines(text);
+  const style = greeting ? [{ size: 0.178, y: 0.156, fill: '#F4679A', at: 0.2 }, { size: 0.207, y: 0.356, fill: '#FFD23A', at: 0.55 }]
+    : [{ size: 0.13, y: 0.144, fill: '#F4679A', at: 0.3 }, { size: 0.163, y: 0.307, fill: '#FFD23A', at: 0.85 }];
+  ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  rows.forEach((line, r) => {
+    const s = style[rows.length === 1 ? 1 : r]; let size = h * s.size;
+    const font = () => { ctx.font = `700 ${size}px ${BRAND_FONT}`; };
+    const chars = [...line]; const measure = () => { font(); return chars.map((ch) => ctx.measureText(ch).width + size * 0.05); };
+    let widths = measure(); let total = widths.reduce((p, q) => p + q, 0); if (total > w * 0.86) { size *= (w * 0.86) / total; widths = measure(); total = widths.reduce((p, q) => p + q, 0); }
+    let x = w / 2 - total / 2; const glyphs = chars.map((ch, i) => { const g = { ch, i, x: x + widths[i] / 2 }; x += widths[i]; return g; }).filter((g) => g.ch !== ' ' && k >= s.at + g.i * 0.04);
+    for (const pass of [0, 1, 2]) for (const g of glyphs) { // all edges first, so no edge covers a neighbour's face
+      const p = easeOutBack(clamp01((k - s.at - g.i * 0.04) / 0.4)); ctx.save(); ctx.globalAlpha = alpha;
+      ctx.translate(g.x, h * s.y + Math.sin(k * 2.4 - g.i * 0.45) * size * 0.03); ctx.scale(Math.max(0.001, p), Math.max(0.001, p)); font();
+      if (pass === 0) { ctx.lineWidth = size * 0.27; ctx.strokeStyle = '#23305F'; ctx.strokeText(g.ch, 0, size * 0.07); }
+      else if (pass === 1) { ctx.lineWidth = size * 0.18; ctx.strokeStyle = '#FFFFFF'; ctx.strokeText(g.ch, 0, 0); }
+      else { ctx.fillStyle = s.fill; ctx.fillText(g.ch, 0, 0); }
+      ctx.restore();
+    }
+  });
   ctx.restore();
 }
+if (typeof window !== 'undefined') window.__drawOverlay = (...args) => drawOverlay(...args); // for the preview check tools
 
 /**
  * Draw everything that sits on top of the 3D picture at song time t.
@@ -181,14 +214,14 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   // Title card over the instrumental intro (or a short banner if the singing starts right away).
   if (look.title_card !== false && (look.title_text || title)) {
     const T = Math.min(Number(look.title_seconds) || 5, first); // a concise title when the project asks for it
-    if (T >= 1.2 && t < T) card(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors });
+    if (T >= 1.2 && t < T) (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors });
   }
   // End card over the instrumental outro.
   const endAt = Number(look.end_seconds) > 0 ? Math.max(last + 0.15, duration - Number(look.end_seconds)) : last + 0.15;
   if (look.end_card !== false && duration && duration - last >= 1.2 && t > endAt) {
-    card(ctx, w, h, { text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - endAt, out: (t - (duration - 0.6)) / 0.6, colors });
+    (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { greeting: true, text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - endAt, out: (t - (duration - 0.6)) / 0.6, colors });
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });
-  if (look.watermark && channel.name) drawWatermark(ctx, w, h, channel.name);
+  if (look.watermark) drawWatermark(ctx, w, h);
 }

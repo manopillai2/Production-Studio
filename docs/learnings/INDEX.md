@@ -4,7 +4,8 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
-- Every new video carries the channel watermark "Bunny Meadow Rhymes", top-left (`look.watermark`, on by default for new projects); delivered videos are never changed to add it.
+- CHANNEL PACKAGE for every new video AND every rework (user, 29 Nov): intro v2, brand lettering for rhyme name and greeting, bright watermark bottom-right + faint middle-left, end card B, captions shifted. See export.md "Channel package". Delivered videos change only when asked.
+- Hands: never roll a hand from an assumed neutral; keep the bind pose and run `tools/checks/anatomy.js` against an earlier episode.
 - Kids first: few props, one action per shot, timed to the lyric word; named object fully in frame; nothing goes through anything.
 - Use the user's song untouched unless they ask; move shots to the song, never the song to the shots.
 - Delivered videos must not change: engine changes are opt-in per shot; freeze the old engine before a rework.
