@@ -6,7 +6,7 @@ description: Run checks and render the final 4K video as a detached process with
 2. If `client/src` changed: `npx vite build` in `client/`. If `server/src` changed: restart the server (`node src/index.js` in `server/`, port 5175).
 3. Check no other session is exporting (ListAgents). Never restart, rebuild or kill node/chrome during another export.
 4. Start detached with output to a log in the scratchpad:
-   `GPU=1 node tools/render/export.mjs <ep> <outDir> 4k`
+   `node tools/render/export-segments.mjs <ep> 4k 600` (a fresh browser every 600 frames)
    Ask the user to close heavy apps. Report about every 20%, not more often. Keep the driving browser open.
 5. Verify with the jobs table and `ffprobe` on the newest folder in `storage/media/exports/episode-<ep>/`: 3840x2160, 30 fps, audio and video durations equal. The log may show an old cancelled job's error.
 6. Channel package (every new video and rework): look `watermark: true, lettering: 'brand'`; then `node tools/render/add-intro.mjs <render.mp4> <final.mp4> <captions.srt>` (intro + end card). Verify length = render + 10 s and look at one frame of each part. See `docs/learnings/export.md` "Channel package".

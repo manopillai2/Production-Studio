@@ -22,3 +22,5 @@ Project: app project 13 = episode id 24, lyrics 37 (not approved). Plan: `PLAN.m
 18. Applied to this video: face asymmetry, eye shapes, iris fibres, small eye movements, half blinks; varied firs; less glow; per-character sway timing; new motion.mjs check (20 shots flagged, then 0). Quality, clearance, motion checks passed; no head cut.
 19. Detached 4K export started (log in the session scratchpad, export/export.log). Meshy total for the project: about 38 of 79 credits.
 20. Export done (job 136, 1,962 s). Verified: 4K, 30 fps, 119.2 s, decodes cleanly, -16.6 LUFS as the song, 32 captions. Final: storage/media/exports/episode-24/final/. Report: QA-REPORT.md. Status: awaiting user review (not approved, not published). Code not committed.
+## 30 November: rework as "Bunny and Robin's Christmas" (episode 29)
+version2.mjs; two render stalls (memory), one rejected render (black textures), delivered with export-segments.mjs in 1,449 s. See projects/ep24-orange-peel-prayer/REWORK-REVIEW.md.

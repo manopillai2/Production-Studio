@@ -341,7 +341,7 @@ function wroom(p) {
   const m = moon(0.16); m.position.set(...(p.moon || [0.42, win.y + win.h * 0.76, -1.7])); view.add(m);
   for (const [x, y, z, sx, sy, c] of [[-1.4, 0.35, -1.9, 1.6, 0.75, '#9DB4EA'], [1.3, 0.3, -1.7, 1.5, 0.65, '#B4C8F4'], [0.1, 0.2, -1.2, 1.7, 0.5, '#E2ECFF']]) view.add(noCast(at(ball(1, new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.32, roughness: 1 }), sx, sy, 0.35), x, y, z)));
   for (const [x, y, z, hh] of [[-0.82, 0.38, -1.25, 0.85], [-0.45, 0.45, -1.5, 0.7], [0.78, 0.35, -1.2, 0.8], [0.25, 0.5, -1.6, 0.55]]) { const t = fir(hh, hh * 0.32, { tiers: 4, per: 14, frost: 0.65, colours: ['#1D5F56', '#17534C'], seed: hh * 10 }); t.position.set(x, y, z); view.add(noCast(t)); }
-  const flakes = snow({ box: [win.w + 0.6, win.h + 0.7, 0.75], n: 150, size: 0.03, speed: 0.16 }); flakes.group.position.set(0, win.y - 0.2, -0.65); view.add(flakes.group);
+  const flakes = snow({ box: [win.w + 0.6, win.h + 0.7, 0.75], n: p.flakes ?? 150, size: 0.03, speed: 0.16 }); flakes.group.position.set(0, win.y - 0.2, -0.65); view.add(flakes.group);
   // sill outside with a cushion of snow (kept low in the middle so a bird's feet show)
   view.add(noCast(at(box(win.w + 0.2, 0.08, 0.34, wood), 0, win.y - 0.06, -0.15)));
   for (let i = 0; i < 15; i++) { const k = i / 14; const edge = abs(k - 0.5) * 2; view.add(noCast(at(ball(0.09, snowM(), 1.3, 0.18 + 0.55 * edge ** 3, 1), (k - 0.5) * win.w, win.y - 0.025, -0.23))); }

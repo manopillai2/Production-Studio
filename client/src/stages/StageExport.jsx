@@ -47,8 +47,10 @@ export default function StageExport() {
     setLeaveGuard('A video is rendering in this tab. Leaving this screen stops the export. Leave anyway?');
     try {
       setRun({ phase: 'Loading models…', done: 0, total: 1 });
-      const job = await api.post(`/api/episodes/${episode.id}/render/start`, { width: w, height: h, fps, duration });
-      jobId = job.id;
+      // tools/render/export-segments.mjs renders one job in pieces, a fresh browser for each (window.__segment)
+      const seg = window.__segment || null;
+      jobId = seg?.jobId || (await api.post(`/api/episodes/${episode.id}/render/start`, { width: w, height: h, fps, duration })).id;
+      window.__segmentJob = jobId;
       const canvas = offscreen.current; canvas.width = w; canvas.height = h;
       const engine = new SceneEngine(canvas, { width: w, height: h, preserveDrawingBuffer: true, pixelRatio: 1 });
       await engine.load({ shots: scene.shots, assets: scene.assets, timing: scene.timing, duration: scene.audio?.duration, audio: scene.audio,
@@ -60,7 +62,8 @@ export default function StageExport() {
       const comp = document.createElement('canvas'); comp.width = w; comp.height = h; const ctx = comp.getContext('2d');
       let batch = new FormData(); let n = 0;
       const flush = async () => { if (!n) return; const r = await fetch(`/api/render/${jobId}/frames`, { method: 'POST', body: batch }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || `Upload failed (${r.status})`); batch = new FormData(); n = 0; };
-      for (let f = 0; f < total; f++) {
+      const upTo = seg ? Math.min(total, seg.to) : total;
+      for (let f = seg?.from || 0; f < upTo; f++) {
         if (stop.current) { engine.dispose(); throw new Error('Cancelled'); }
         engine.renderAt(f / fps);
         ctx.drawImage(canvas, 0, 0, w, h);
@@ -72,6 +75,7 @@ export default function StageExport() {
       }
       await flush();
       engine.dispose();
+      if (upTo < total) { window.__segmentDone = jobId; return; }
       setRun({ phase: 'Encoding MP4 with the approved audio…', done: total, total, jobId });
       await api.post(`/api/render/${jobId}/finish`);
       for (;;) {
@@ -112,7 +116,7 @@ export default function StageExport() {
           </div>
           <p className="muted small">The video is rendered frame by frame from the same 3D scene as the preview, then encoded with the approved audio ({fmtTime(duration)}). The lyrics appear on the picture, as in the preview; a captions .srt from your lyric timing is also included. The project stays editable afterwards.</p>
           {problems.length > 0 && <ul className="error-text small">{problems.map((p) => <li key={p}>{p}</li>)}</ul>}
-          <button className="btn primary block" disabled={!!run || active || problems.length > 0} onClick={exportMp4}>{run ? 'Exporting…' : `Export MP4 (${res})`}</button>
+          <button className="btn primary block" disabled={!!run || (active && !window.__segment?.jobId) || problems.length > 0} onClick={exportMp4}>{run ? 'Exporting…' : `Export MP4 (${res})`}</button>
           {run && (
             <div className="export-progress">
               <div className="small">{run.phase}{run.total > 1 ? ` · ${run.done}/${run.total} frames` : ''}</div>

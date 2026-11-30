@@ -12,7 +12,7 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 | # | Rework | Based on | New title | Status |
 |---|---|---|---|---|
 | 0 | Little by Little V4 final with channel package, commit + push | episode 28 | same | DONE 30 Nov: final verified, committed, pushed |
-| 1 | Orange Peel Prayer | episode 24 | **Bunny and Robin's Christmas** (user's rename) | to do |
+| 1 | Orange Peel Prayer | episode 24 | **Bunny and Robin's Christmas** (user's rename) | DONE 30 Nov: episode 29, committed and pushed |
 | 2 | What's Beneath the Christmas Tree? | episode 23 | same | to do |
 | 3 | My Little Home (latest) | episode 20 (Starlight Show) | same | to do |
 | 4 | Mira and Mango: Playground Party! (latest) | episode 17 | same | to do |
@@ -30,3 +30,8 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 
 ## Log
 - 29 Nov ~23:45: user allows closing unnecessary processes that use memory (never VS Code, Claude, the studio server or a running render; same safe list as earlier). Log every step here and in each project's execution log. Give ONE final report when the whole queue is done.
+- 30 Nov: project 1 = episode 29 (version2.mjs). Checks clean except one 8 cm planted-foot slide (shot 6). 4K render started, pid 15324, log export29.log. Next: tools/render/finish.mjs 29 Bunny-and-Robins-Christmas-4K.mp4
+- 30 Nov 01:25: render of 29 stalled at 1,426/3,576 (memory full, headless Chrome at 10 GB). Killed, server restarted, render restarted (log export29b.log, pid 8988).
+- 30 Nov ~02:00: StageExport.jsx edited (fresh engine every 500 frames) but NOT built yet; after project 1 render ends: npx vite build, then verify frames at 499/500 look identical in the next render.
+- 30 Nov 02:00: second stall at 1,801. Built the exporter fix and restarted (log export29c.log, pid 13156).
+- 30 Nov ~03:05: render with engine-reset fix gave BLACK textures after ~2,000 frames (rejected, StageExport reverted). New: tools/render/export-segments.mjs (fresh Chrome every 600 frames, one job). Rendering 29 with it (log seg29.log, pid 14128). ALWAYS check late frames of every render.
