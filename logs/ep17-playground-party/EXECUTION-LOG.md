@@ -213,3 +213,5 @@ Changes:
 - 1920×1080, 30 fps, 212.37 s, −15.7 LUFS. Rendered detached; coordinated with the Project 07 session.
 - Checked from the MP4: every shot at 3 s spacing; the slow-chorus swing (she stays seated); the yes/no/hello wave run (one gentle movement each). Mouth checked in the preview.
 - Status: **Awaiting User Review**.
+## 30 November: version 2 (episode 32)
+version2.mjs; segmented 4K render 2,063 s; delivered. See projects/ep17-playground-party/REWORK-REVIEW.md.

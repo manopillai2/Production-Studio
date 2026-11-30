@@ -15,7 +15,7 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 | 1 | Orange Peel Prayer | episode 24 | **Bunny and Robin's Christmas** (user's rename) | DONE 30 Nov: episode 29, committed and pushed |
 | 2 | What's Beneath the Christmas Tree? | episode 23 | same | DONE 30 Nov: episode 30, committed and pushed |
 | 3 | My Little Home (latest) | episode 20 (Starlight Show) | same | DONE 30 Nov: episode 31, committed and pushed |
-| 4 | Mira and Mango: Playground Party! (latest) | episode 17 | same | to do |
+| 4 | Mira and Mango: Playground Party! (latest) | episode 17 | same | DONE 30 Nov: episode 32, committed and pushed |
 | 5 | Riding over the Rainbow Hill | episode 15 (no video yet) | same | DROPPED by the user, 30 Nov ~08:25 |
 
 ## Per-project steps
@@ -39,3 +39,5 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 - 30 Nov ~04:15: episode 30 checks: quality clean; clearance 5 cm kitten stroke contact; motion flags are the train ride (seated) + 2 head turns eased. 4K segmented render started (seg30.log, pid 17004). Next: finish.mjs 30 Whats-Beneath-the-Christmas-Tree-v4-4K.mp4, thumbnail, review file, commit, push.
 - 30 Nov ~06:40: project 3 = episode 31 (starlight2-make.mjs). Quality: one 0.6 s shot (as before), edges fixed; clearance 5 cm seated contact on the sofa. 4K render started (seg31.log, pid 9360). Next: finish.mjs 31 My-Little-Home-Starlight-v2-4K.mp4.
 - 30 Nov ~07:05: episode 31 render slowed to a stop at frame ~820; resumed job 160 from 600 with 400-frame pieces and retry (seg31b.log, pid 24504). Resume syntax: export-segments.mjs 31 4k 400 <job> <frame>.
+- 30 Nov ~09:25: project 4 = episode 32 (version2.mjs in ep17). Clearance: 2-5 cm seat/handle contacts on rides; motion: foot slides/head turns inherited from the move library. 4K render started (seg32.log, pid 11420). Next: finish.mjs 32 Mira-and-Mango-Playground-Party-v2-4K.mp4, thumbnail, review, learnings, commit, push, FINAL REPORT. User asked at 09:20: after all, update learnings and commit+push.
+- 30 Nov ~09:50: QUEUE COMPLETE (project 5 dropped by the user). Resume timer deleted.

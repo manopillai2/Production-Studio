@@ -108,3 +108,11 @@ For every new video and every rework:
 - Do NOT dispose and rebuild the engine inside one browser: textures turn black after a few rebuilds.
 - A decode check does not catch black pictures. `finish.mjs` reports `dark_seconds`; also look at LATE frames before delivering.
 - Stuck piece: `export-segments.mjs` now restarts a piece that stops for 5 minutes and can resume: `export-segments.mjs <ep> 4k 400 <jobId> <frame>`. 400-frame pieces worked best for long videos.
+
+## Overnight rework run (30 November 2026): process lessons
+- 4K speed on this machine varies from 0.4 to 3 frames a second with free memory: budget 25 minutes to 2 hours per 2-3 minute video. Quote ranges, not single times.
+- Claude Code may stop a background shell for low memory: start renders with Start-Process (detached) and watch them with a monitor; keep a resume note in the queue file and a timer.
+- Check free memory and close relaunched background apps (Edge, WebView, Copilot, WhatsApp) before every heavy step. Never close VS Code, Claude, the studio server or a running render.
+- Tools: `export-segments.mjs` (render), `finish.mjs` (intro + end card + checks incl. dark seconds), `thumbnail.js` (draft), `tools/preview/shot-sheet.js` (one frame per shot).
+- A last second flagged dark is the normal fade-out; dark seconds elsewhere mean a broken render.
+- Do not use a bare `cat` or other stdin-waiting command inside a tool call; write multi-line edit scripts with the editor tool.

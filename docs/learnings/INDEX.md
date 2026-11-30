@@ -6,6 +6,8 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 ## Always true
 - CHANNEL PACKAGE for every new video AND every rework (user, 29 Nov): intro v2, brand lettering for rhyme name and greeting, bright watermark bottom-right + faint middle-left, end card B, captions shifted. See export.md "Channel package". Delivered videos change only when asked.
 - Hands: never roll a hand from an assumed neutral; keep the bind pose and run `tools/checks/anatomy.js` against an earlier episode.
+- Render 4K with `tools/render/export-segments.mjs` (fresh browser per piece), then `finish.mjs`; check late frames before delivery.
+- Rework = new duplicated version + review table; see story.md "Reworking a delivered video".
 - Kids first: few props, one action per shot, timed to the lyric word; named object fully in frame; nothing goes through anything.
 - Use the user's song untouched unless they ask; move shots to the song, never the song to the shots.
 - Delivered videos must not change: engine changes are opt-in per shot; freeze the old engine before a rework.

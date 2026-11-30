@@ -136,3 +136,11 @@ Full rules: `STUDIO-STANDARDS.md` ("Professional studio quality"). Honest capabi
 | Strange hand movements | The solver left the wrist twist uncontrolled; fast finger wiggles | Give every gesture a palm direction, share the twist with the forearm, no finger wiggling (`Performer.orient`) |
 | Bodies hidden behind the tree | Hang positions were beside and behind the tree | Stand on the camera side of any large prop (stand angle within ±75°, never behind its centre) |
 | Too much on the tree | Extra ornaments and many lights added for richness | Hang only what the lyric names; few small lights; remove teaching effects after their line |
+
+## Reworking a delivered video (30 November 2026, five productions in one night)
+1. Make a new version: duplicate the project (it gets the channel look), and generate the new direction from the old one with a small script (`projects/*/version*.mjs`, `starlight2-make.mjs`). Never edit the delivered direction.
+2. Duplicated projects get new card ids: map them by card NAME.
+3. Review frames of the delivered video first and write a numbered table (found / done / status) in REWORK-REVIEW.md.
+4. Safe, effective improvements: closer framing (about 10-12%, never on rides, trains or object close-ups), faces turned to the viewer, brighter fill light, plain cuts instead of iris transitions, channel package.
+5. After tightening, run the quality check for heads at the frame edge and loosen only those shots. A name-matching rule can hit the wrong shot (a "close-up" of the pet decapitated the child): look at every shot frame.
+6. What direction changes cannot fix (hair, fur, skin, materials, motion quality, foot slides from the move library) must be reported as open, not claimed.

@@ -3,7 +3,11 @@
 ## Awaiting the user's review (nothing approved or published)
 | Episode | Production | Notes |
 |---|---|---|
-| 28 | Little by Little, Version 4 (4K with intro and watermark, 29 Nov): hands and claps fixed; 5 thumbnails to choose from. Open items in V4-REPORT.md | `projects/ep25-27-little-by-little/V4-REPORT.md` |
+| 32 | Mira and Mango: Playground Party, version 2 (4K) | `projects/ep17-playground-party/REWORK-REVIEW.md` |
+| 31 | My Little Home, Starlight version 2 (4K) | `projects/ep18-20-my-little-home/REWORK-REVIEW.md` |
+| 30 | What's Beneath the Christmas Tree, version 4 (4K) | `projects/ep21-23-christmas-tree/REWORK-REVIEW.md` |
+| 29 | Bunny and Robin's Christmas, rework of Orange Peel Prayer (4K) | `projects/ep24-orange-peel-prayer/REWORK-REVIEW.md` |
+| 28 | Little by Little, Version 4 (final with the channel package, 30 Nov): hands and claps fixed; 5 thumbnails to choose from. Open items in V4-REPORT.md | `projects/ep25-27-little-by-little/V4-REPORT.md` |
 | 27 | Little by Little, Version 3 (4K, 29 Nov). Open: "Round red ball" shot starts on the empty tree (~43 s); quick head turn ~109-112 s. Not watched in full motion | `projects/ep25-27-little-by-little/` |
 | 25, 26 | Little by Little, Versions 1 and 2 | same folder (`V2-REPORT.md`) |
 | 24 | Orange Peel Prayer (4K) | `projects/ep24-orange-peel-prayer/` |
@@ -14,7 +18,7 @@
 | app | New interface (branch `ui-redesign`); studio standards enhancement | `docs/app/` |
 
 ## Current task
-Rework queue in progress: see docs/REWORK-QUEUE.md. Episode 28 final delivered (30 Nov), awaiting review.
+Rework queue COMPLETE (30 Nov). Nothing running. Waiting for the user's review.
 
 Folder restructure, skills and agents (29 Nov). Done; see `docs/FOLDERS.md`.
 
