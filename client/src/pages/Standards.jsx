@@ -29,7 +29,7 @@ function Overview() {
     <div className="stack">
       <div className="card">
         <h3>Studio standards v{o.version}</h3>
-        <p className="small">Calm, premium, original, safe to imitate. Full text: <code>docs/STUDIO-STANDARDS.md</code>. Each project has a “Release” stage.</p>
+        <p className="small">Calm, premium, original, safe to imitate. Full text: <code>docs/standards/STUDIO-STANDARDS.md</code>. Each project has a “Release” stage.</p>
         <h4>Needs your attention ({o.alerts.length})</h4>
         {o.alerts.length ? <ul>{o.alerts.map((a) => <li key={a} className="warn">{a}</li>)}</ul> : <p className="ok">Nothing open.</p>}
         <p className="muted small">{o.snapshots} archived snapshot(s) · {o.incidents} open incident(s)</p>

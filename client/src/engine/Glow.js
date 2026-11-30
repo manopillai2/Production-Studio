@@ -114,6 +114,8 @@ function shownRy(M) {
   return M.ry + turnBy * 0.5 * ease(turnW) * clamp01((M.D - 0.45) / 0.5) * (1 - ease((abs(turnBy) - 1.3) / 0.8));
 }
 
+const WRIST = 0.7; // 40 degrees
+
 class Performer {
   constructor(name, gltf, height, seed) {
     this.name = name; this.H = height; this.holder = new THREE.Group();
@@ -146,7 +148,7 @@ class Performer {
       if (idx && pky && thb) { const tip = thb.children.find((o) => o.isBone) || thb; const t = wp(tip).sub(wp(idx).add(wp(pky)).multiplyScalar(0.5)); const f = dir.clone().normalize(); nrm = side > 0 ? f.cross(t) : t.cross(f); nrm.normalize(); }
       const inv = B[`${s}Hand`].getWorldQuaternion(Q()).invert();
       const frame = { f: dir.clone().normalize().applyQuaternion(inv), n: nrm.clone().applyQuaternion(inv) };
-      this.m[s] = { shoulder: sh, frame, upper: sh.distanceTo(el), lower: el.distanceTo(wr), palm: palm.length(), fingers: fingers.map((f) => {
+      this.m[s] = { shoulder: sh, frame, handRest: B[`${s}Hand`].quaternion.clone(), upper: sh.distanceTo(el), lower: el.distanceTo(wr), palm: palm.length(), fingers: fingers.map((f) => {
         // a finger joint bends toward the front of the body (the palms face forward in the A-pose)
         const d = (f.children.find((x) => x.isBone) ? wp(f.children.find((x) => x.isBone)).sub(wp(f)) : wp(f).sub(wp(f.parent))).normalize();
         const axis = d.clone().cross(nrm).normalize(); const local = axis.applyQuaternion(f.getWorldQuaternion(Q()).invert());
@@ -222,8 +224,18 @@ class Performer {
     const from = basis(F.f, F.n.clone().addScaledVector(F.f, -F.n.dot(F.f)).normalize()); const want = Q().setFromRotationMatrix(basis(f, n).multiply(from.transpose()));
     const delta = want.clone().multiply(hand.getWorldQuaternion(Q()).invert());
     const p = f.dot(V(delta.x, delta.y, delta.z)); let twist = 2 * atan2(p, delta.w); twist = atan2(sin(twist), cos(twist));
-    this.worldTurn(fore, Q().setFromAxisAngle(f, twist * 0.5));
+    this.worldTurn(fore, Q().setFromAxisAngle(f, twist));
     hand.quaternion.copy(hand.parent.getWorldQuaternion(Q()).invert().multiply(want)); hand.updateMatrixWorld(true);
+  }
+  /** A real wrist bends but cannot roll: any roll left between hand and forearm (against the model's own bind pose, which
+   *  every earlier production kept) goes to the forearm, and the bend stays within WRIST. */
+  wrist(s) {
+    const hand = this.b[`${s}Hand`], fore = this.b[`${s}Fore`]; const bind = this.m[s].handRest; const along = hand.position.clone().normalize();
+    const axis = along.clone().applyQuaternion(bind.clone().invert()); // the forearm's line, seen from the hand
+    const rel = bind.clone().invert().multiply(hand.quaternion); const d = axis.dot(V(rel.x, rel.y, rel.z)); const twist = Q().set(axis.x * d, axis.y * d, axis.z * d, rel.w).normalize(); if (twist.w < 0) twist.set(-twist.x, -twist.y, -twist.z, -twist.w);
+    const swing = rel.multiply(twist.clone().invert()); const angle = 2 * Math.acos(min(1, abs(swing.w))); if (angle > WRIST) swing.slerp(Q(), 1 - WRIST / angle);
+    fore.quaternion.multiply(Q().setFromAxisAngle(along, 2 * atan2(d, rel.w))); fore.updateMatrixWorld(true);
+    hand.quaternion.copy(bind).multiply(swing); hand.updateMatrixWorld(true);
   }
   /** Hand: the palm goes to `target`, facing `palm`; curl 0..1 closes the fingers. */
   arm(s, target, { palm = null, curl = 0.12, pole = null, aim = null } = {}) {
@@ -236,7 +248,7 @@ class Performer {
     let wrist = target.clone();
     for (let i = 0; i < 9; i++) {
       [B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`]].forEach((b, k) => b.quaternion.copy(start[k])); B[`${s}Arm`].updateMatrixWorld(true);
-      this.solve(B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`], wrist, p); this.orient(s, face, aim);
+      this.solve(B[`${s}Arm`], B[`${s}Fore`], B[`${s}Hand`], wrist, p); this.orient(s, face, aim); this.wrist(s);
       wrist.lerp(target.clone().sub(this.palmOf(s).sub(B[`${s}Hand`].getWorldPosition(V()))), i < 3 ? 1 : 0.55);
     }
     // settle the palm exactly on its target: small turns of the forearm, then the upper arm (the hand keeps its angle)

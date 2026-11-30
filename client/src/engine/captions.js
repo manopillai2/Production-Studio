@@ -148,6 +148,25 @@ function mixHex(a, b, k) {
 }
 
 /**
+ * The channel watermark (opt-in: look.watermark): a small bunny head and the channel name in the TOP-LEFT corner, clear
+ * of the captions (bottom), YouTube's own channel badge (bottom-right) and its info button (top-right).
+ */
+export function drawWatermark(ctx, w, h, name, alpha = 0.82) {
+  const size = h * 0.032; const x = w * 0.025; const y = h * 0.055; const r = size * 0.56; const cx = x + r; const ink = '#3A2350';
+  ctx.save(); ctx.globalAlpha = alpha; ctx.shadowColor = 'rgba(30,15,40,0.45)'; ctx.shadowBlur = size * 0.22; ctx.shadowOffsetY = size * 0.07;
+  const oval = (ox, oy, rx, ry, rot, fill) => { ctx.fillStyle = fill; ctx.beginPath(); ctx.ellipse(ox, oy, rx, ry, rot, 0, Math.PI * 2); ctx.fill(); };
+  for (const s of [-1, 1]) oval(cx + s * r * 0.42, y - r * 0.82, r * 0.27, r * 0.72, s * 0.2, '#FFFFFF');
+  oval(cx, y + r * 0.18, r * 0.9, r * 0.74, 0, '#FFFFFF');
+  ctx.shadowColor = 'transparent';
+  for (const s of [-1, 1]) { oval(cx + s * r * 0.42, y - r * 0.84, r * 0.11, r * 0.46, s * 0.2, '#FF9EC4'); oval(cx + s * r * 0.3, y + r * 0.06, r * 0.09, r * 0.12, 0, ink); }
+  oval(cx, y + r * 0.34, r * 0.12, r * 0.09, 0, '#FF66A8');
+  ctx.font = `800 ${Math.round(size)}px ${FONT}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const tx = x + r * 2 + size * 0.3;
+  ctx.lineWidth = size * 0.2; ctx.strokeStyle = ink; ctx.strokeText(name, tx, y); ctx.fillStyle = '#FFFFFF'; ctx.fillText(name, tx, y);
+  ctx.restore();
+}
+
+/**
  * Draw everything that sits on top of the 3D picture at song time t.
  * opts: { lines (timed lyric lines), look (project look), title, channel: {name, colors, caption_style}, duration }
  */
@@ -171,4 +190,5 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });
+  if (look.watermark && channel.name) drawWatermark(ctx, w, h, channel.name);
 }

@@ -15,6 +15,7 @@ import { buildCine, cineCamera, CinePost, refPoint, span } from './Cine.js';
 import { perform, eyeTarget } from './Perform.js';
 import { dressToon } from './Toon.js';
 import { GlowStage } from './Glow.js';
+import { GlowStage as GlowStage3 } from './glow3/Glow.js'; // Version 3, frozen as delivered
 import { GlowStage as GlowStage2 } from './glow2/Glow.js'; // Version 2, frozen as delivered
 import { GlowStage as GlowStage1 } from './glow1/Glow.js'; // Version 1 of "Little by Little", frozen as delivered
 
@@ -400,7 +401,7 @@ export class SceneEngine {
     await Promise.all([...urls].map((u) => loadGLTF(u).catch((e) => this.warnings.push(`Could not load ${u}: ${e.message}`)).finally(() => onProgress?.(++done / urls.size))));
     const fields = new Map(); // height maps are reused by shots that place the same setting the same way
     // One continuous performance on one set (opt-in: setting.glow): every shot shares the stage; only the camera differs.
-    const glow = shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version === 3) ? GlowStage : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
+    const glow = shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
     if (glow) { glow.renderer = this.renderer; this.scene.add(glow.group); this.glow = glow; glow.environment?.(this.pmrem); }
     for (const s of shots) {
       if (glow && s.setting?.glow) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }

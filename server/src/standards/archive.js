@@ -53,7 +53,7 @@ function sourceFiles() {
   const skip = (p, e) => e.isDirectory() && ['node_modules', '.git', '.claude'].includes(e.name);
   for (const d of ['client/src', 'client/dist', 'client/public', 'server/src', 'tools']) keep.push(...walk(path.join(ROOT_DIR, d), skip));
   for (const f of ['package.json', 'package-lock.json', 'README.md', 'client/package.json', 'client/package-lock.json', 'client/index.html', 'client/vite.config.js', 'server/package.json', 'server/package-lock.json']) if (fs.existsSync(path.join(ROOT_DIR, f))) keep.push(path.join(ROOT_DIR, f));
-  keep.push(...walk(path.join(ROOT_DIR, 'docs'), skip).filter((f) => /\.(mjs|js|py|json|md|ps1|txt|html)$/i.test(f) && fs.statSync(f).size < 5e6));
+  keep.push(...['docs', 'projects', 'logs'].flatMap((d) => walk(path.join(ROOT_DIR, d), skip)).filter((f) => /\.(mjs|js|py|json|md|ps1|txt|html)$/i.test(f) && fs.statSync(f).size < 5e6));
   return keep;
 }
 const cmd = (bin, args) => { try { return execFileSync(bin, args, { cwd: ROOT_DIR, encoding: 'utf8', windowsHide: true }).trim(); } catch { return null; } };

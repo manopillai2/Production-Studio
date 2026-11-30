@@ -1,0 +1,90 @@
+# Learnings index
+
+Read this page, then open **only the topic file you need**. Search all topics with Grep in `docs/learnings/`.
+Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
+
+## Always true
+- Every new video carries the channel watermark "Bunny Meadow Rhymes", top-left (`look.watermark`, on by default for new projects); delivered videos are never changed to add it.
+- Kids first: few props, one action per shot, timed to the lyric word; named object fully in frame; nothing goes through anything.
+- Use the user's song untouched unless they ask; move shots to the song, never the song to the shots.
+- Delivered videos must not change: engine changes are opt-in per shot; freeze the old engine before a rework.
+- "Fixed" needs a measurement against a real rule (anatomy, collision, loudness) plus close-ups from the rendered file.
+- Run `node tools/checks/check-all.mjs <episodeId>` before every export; check hands and gestures for every new character.
+- Review the finished MP4 the way a viewer would. Fix every instance of a problem in one round.
+- Keep a numbered feedback register and end with a status for every item, including partly done ones.
+- A character never mouths a solo line the song does not support; keep the heard singer in the picture.
+- Pets: calm diagonal-pair walk, arrive before they matter, out of frame at the emotional climax.
+- Render detached with other heavy apps closed; verify with the jobs table and ffprobe, not the log's error text.
+
+## Topics
+| File | Covers |
+|---|---|
+| [story.md](story.md) | Planning a rhyme, kids-first rules, checklist, costs |
+| [faces.md](faces.md) | Meshy models, eyes, singing mouths, code-built characters |
+| [movement.md](movement.md) | Gestures, riding, contact, clothing stretch, pets |
+| [scenes.md](scenes.md) | Landscape, sets, staging, framing, cinematic reviews |
+| [music.md](music.md) | Song handling, timing, singers |
+| [export.md](export.md) | Rendering, bugs, Windows quirks, archive, interface |
+
+## Section headings
+### story.md
+- 1. Making a good nursery-rhyme video (creative lessons)
+- 2. World Style, references and Claude
+- 11. Costs and limits
+- 12. Checklist for the next project
+- Working cost-efficiently (user rule, 28 Nov 2026; applies to every project)
+- Permanent professional studio standard (user, 29 Nov 2026)
+- 20. Little by Little, Watch It Glow! (project started 29 November 2026)
+- What worked (use again for multi-character stories)
+- User review of the first "Little by Little" render (29 November 2026)
+
+### faces.md
+- 3. Characters and Meshy 3D models
+- 4. Faces: eyes and singing mouths
+- Round 5 lessons (the singing mouth)
+- Singing mouth, round 6 (27 Nov 2026): a mouth layer instead of painting into the texture
+- 18. Christmas version 3: audit and code-built characters (28 November 2026)
+- Version 3: studio-built characters in the engine (29 November 2026)
+
+### movement.md
+- 5. Body animation and gestures
+- 13. Round 3 lessons: making movement and singing feel real
+- Round 4 lessons (deep review)
+- Project 06 round 2 lessons (riding poses, more movement)
+- Project 06 round 5 (28 Nov 2026): the user's screenshot review
+- Project 07 rounds 2–4: gestures, contact and indoor staging
+- 21. Little by Little, Version 2: the family kitten (29 November 2026)
+- Permanent animal animation rules (add to every pet)
+- Hands turned backwards: root cause found (29 November 2026, Little by Little V2)
+- 22. Little by Little Version 2 rework (29 November 2026): permanent lessons
+- Tools for every character-based project
+- Process lessons from this project (29 November 2026)
+
+### scenes.md
+- 6. Landscape, scenery and the "alive" world
+- 7. Camera, framing and Shot Doctor
+- Project 06 lessons (playground, rich landscapes, cinematic direction)
+- Project 06 round 3 lessons (made for young viewers to follow; nothing goes through anything)
+- Project 07 lessons (indoor home, Mommy and child)
+- Project 06 round 6 (28 Nov 2026): "polite, soft, slow" for toddlers
+- Project 07 round 1 (indoor home): staging, faces, rooms
+- Project 07 round 6: the user's review of the 4K video (28 Nov 2026)
+- Project 07 cinematic versions (28 Nov 2026): "mechanical and cold" → two film-style directions
+- 16. Christmas rhyme (project 10): a new style, a still kitten, an engine-built set (29 November 2026)
+- 17. Christmas version 2: the user's cinematic review (28 November 2026)
+- Christmas version 2 delivery (28 November 2026): interrupted render and final review
+- The user's review of Christmas version 3 (29 November 2026): no version 4; apply in future productions
+- 19. Orange Peel Prayer (29 November 2026)
+- What went wrong and the fix (winter set and direction)
+
+### music.md
+- 8. Music, lyrics and timing
+- 23. Little by Little Version 3: original song and 11 fixes (29 November 2026)
+
+### export.md
+- 9. Export and verification
+- 10. Engineering lessons (bugs, tooling, Windows quirks)
+- 14. Known limitations and ideas for later
+- 15. Studio standards: approval, archive, evidence and screening (28 November 2026)
+- Interface redesign (28 November 2026)
+- Engine notes

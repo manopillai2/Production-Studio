@@ -45,7 +45,7 @@ export async function status() {
   const remote = !['127.0.0.1', 'localhost', '::1'].includes(host);
   const vram = Math.max(0, ...gpuCache.gpus.map((g) => g.vram_gb));
   const srv = await serverReachable();
-  const cpu = srv.device === 'cpu'; // tools/hunyuan3d_cpu_server.py — shape-only, no NVIDIA GPU needed
+  const cpu = srv.device === 'cpu'; // tools/local-ai/hunyuan3d_cpu_server.py — shape-only, no NVIDIA GPU needed
   const checks = cpu ? [
     { key: 'cpu', label: 'CPU mode (no NVIDIA GPU needed)', ok: true, detail: 'Hunyuan3D-2mini shape-only on the CPU — very slow (can take over an hour with 8 GB RAM); no texturing' },
     { key: 'server', label: 'Hunyuan3D CPU server running', ok: true, detail: `${URL_()} responded` },
@@ -66,7 +66,7 @@ export async function status() {
       { key: 'texture', label: 'Texture refinement (separate step)', available: textureReady, note: textureReady ? '' : `Needs api_server.py --enable_tex, LOCAL_AI_TEXTURE=true and ≥ ${MIN_TEXTURE_VRAM_GB} GB VRAM` },
       { key: 'text_to_3d', label: 'Text → 3D', available: false, note: 'Not supported by the stock api_server.py (text-to-image path is disabled)' },
       { key: 'multi_image', label: 'Multi-image → 3D', available: false, note: 'Needs the Hunyuan3D-2mv model and a custom server; not wired up' },
-      { key: 'cpu', label: 'CPU mode', available: cpu, note: cpu ? 'Shape only, slow' : 'Run tools/hunyuan3d_cpu_server.py (see README)' },
+      { key: 'cpu', label: 'CPU mode', available: cpu, note: cpu ? 'Shape only, slow' : 'Run tools/local-ai/hunyuan3d_cpu_server.py (see README)' },
     ],
     license: 'Tencent Hunyuan 3D 2.0 Community License — not licensed in the EU, UK or South Korea; identify AI-generated content when publishing.',
   };

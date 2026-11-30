@@ -66,12 +66,14 @@ Exported `.glb` files include their materials and any embedded textures (the hil
 - **Home:** continue where you left off, each project's stages and next step, duplicate or delete.
 
 ## Studio standards, approval and archive
-Rules for every rhyme: `docs/STUDIO-STANDARDS.md`.
+Folder map: `docs/FOLDERS.md`.
+
+Rules for every rhyme: `docs/standards/STUDIO-STANDARDS.md`.
 - **Project → Release & Archive:** plan (age group, objective, direction, camera), quality checks, copyright risk screening, final approval and archive, YouTube check and monitoring records.
 - **Studio Standards** (sidebar): direction and camera libraries, assets and licensing evidence, character bible, snapshots, backups, copyright incidents, settings.
 - Snapshots are read-only and tamper-evident, **not** immutable. Set a backup folder on another drive: private records, evidence and archives are not in git.
 - The server listens on this computer only (`HOST` changes that).
-- Test on a copy: `node tools/testing/standards.mjs . <empty-folder>`.
+- Test on a copy: `node tools/checks/standards.mjs . <empty-folder>`.
 
 ## World Style (My World → World Style)
 
@@ -92,7 +94,7 @@ This is the single place for your world's visual rules: characters, faces, fur, 
 
 ## Look, framing and checks (v0.6, 26 Nov 2026)
 
-The full step-by-step guide is in **docs/Rhymes-Studio-Guide.pdf**.
+The full step-by-step guide is in **docs/guides/Rhymes-Studio-Guide.pdf**.
 
 - **Landscape around the scenery** (`client/src/engine/Landscape.js`). Every shot gets a gradient sky, drifting clouds, three layers of hills that fade into haze, trees, set dressing (flowers, bushes, grass) and a blended ground, all in the World Style colours. Stars appear at night. Project defaults are in **Stage 4 → 🎨 Look**; a shot can override them under **Landscape for this shot**, which is stored in `lighting.look`.
 - **Rendering.** Neutral tone mapping, sky-based reflections (PMREM), a rim light, softer shadows fitted to the action, and contact shadows under everything standing.
@@ -115,7 +117,7 @@ The full step-by-step guide is in **docs/Rhymes-Studio-Guide.pdf**.
 > If you have a PC with an NVIDIA card, you can run the server there and point this app at it: `LOCAL_AI_URL=http://<that-pc-ip>:8081`, and start the server with `--host 0.0.0.0`. The app then only checks that the server is reachable.
 
 **Requirements and licence**, checked from the project's README, `api_server.py` and LICENSE in Nov 2026:
-- **Hardware:** an NVIDIA GPU with CUDA. Shape generation needs about 6 GB of video memory; shape plus texture needs about 16 GB. Integrated graphics can't run it on the GPU. Shape-only generation also runs on the CPU (slowly) through `tools/hunyuan3d_cpu_server.py`.
+- **Hardware:** an NVIDIA GPU with CUDA. Shape generation needs about 6 GB of video memory; shape plus texture needs about 16 GB. Integrated graphics can't run it on the GPU. Shape-only generation also runs on the CPU (slowly) through `tools/local-ai/hunyuan3d_cpu_server.py`.
 - **What the server supports:**
   - Image-to-3D: supported.
   - Separate texture pass on an existing mesh: supported, but needs `--enable_tex`.
@@ -128,7 +130,7 @@ The full step-by-step guide is in **docs/Rhymes-Studio-Guide.pdf**.
 
 ### Local AI on a laptop without an NVIDIA GPU (CPU, shape only)
 
-`tools/hunyuan3d_cpu_server.py` runs Hunyuan3D-2mini (turbo) on the CPU in float32 and speaks the same API as `api_server.py`, so the app needs no settings: it detects the CPU server and shows **CPU mode**.
+`tools/local-ai/hunyuan3d_cpu_server.py` runs Hunyuan3D-2mini (turbo) on the CPU in float32 and speaks the same API as `api_server.py`, so the app needs no settings: it detects the CPU server and shows **CPU mode**.
 
 - **Shape only.** Texturing needs CUDA-only extensions.
 - **Very slow on 8 GB of RAM.** The server needs about 9 GB of memory once loaded, so on this laptop (i5-1235U, 7.6 GB) Windows pages it to disk. In the first test (Nov 2026), image prep plus the first of 5 diffusion steps took about 21 minutes, and the run was stopped for low memory before it finished. Close VS Code, browsers and other apps before using it. A machine with 16 GB or more is far more practical.
@@ -229,4 +231,4 @@ storage/                  database + media (in git; API keys live in storage/sec
 ```
 
 ## Learnings
-See [docs/LEARNINGS.md](docs/LEARNINGS.md) for detailed lessons from building the studio and producing Project 05, and `tools/testing/` for the headless test harness.
+See [docs/learnings/INDEX.md](docs/learnings/INDEX.md) for detailed lessons from building the studio and producing Project 05, and `tools/` for the headless test harness.

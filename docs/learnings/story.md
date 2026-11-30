@@ -1,0 +1,138 @@
+# Learnings: Creative, process and checklists
+
+## 1. Making a good nursery-rhyme video (creative lessons)
+
+- **"Scenery" vs "landscape".** *Scenery* is the stage the characters stand on: a Stage 2 location card and its 3D model. *Landscape* is everything around it out to the horizon: sky, clouds, hills, trees, river, houses and birds. A small scenery model with no landscape looks like a green disc floating in blue. Always design both.
+- **The world must feel alive.** The first review said it plainly: the world felt static. Viewers notice:
+  - **moving water**, such as a river that flows;
+  - **things moving in the wind**, such as trees, flowers and grass;
+  - **life in the background**, such as birds;
+  - **colour around the play area**, such as colourful houses and flowers.
+
+  These are now landscape options (section 6). Turn them on by default for outdoor songs.
+- **Colour.** Rhymes channels use saturated pastels with bright accents: rainbow props, pastel walls with bright red, blue and purple roofs, and pink or orange skies at sunset. If an asset looks dull next to the characters, regenerate it more colourful rather than trying to fix it with lighting.
+- **Never reuse a previous project's props or sceneries unless the user asks.** The user wants each video to look new. Characters can be reused when the user says so (Mira and Mango were). Check Stage 2 for cards matched from My World by name: a "Sunny Meadow" card silently reused an old model.
+- **Repetition reads as "copy-paste".** If the same gesture, framing or close-up repeats in every chorus, viewers notice. Vary the following:
+  - the shot size (wide → full → medium → close-up);
+  - the camera move;
+  - who is featured;
+  - the gesture's energy and the number of waves (the engine now varies these automatically; see section 5).
+- **Actions must be big enough to see.** A wave in an extreme-wide shot is invisible, and the user reported that "waving is not working". The wave was working, but the character was tiny. Put gesture lines in **full or medium shots**.
+- **Title card and end card belong in the upper third**, so they never cover the characters.
+- **Shot length.** A still camera longer than about 8 seconds feels slow. Add a slow push-in (dolly-in) or a pan; Shot Doctor flags these.
+
+## 2. World Style, references and Claude
+
+- **World Style is compulsory input to every Claude call**: direction, characters, props, sceneries and landscapes. `worldFor(reference)` in `server/src/index.js` builds it.
+- **The reference chooser** asks on every Claude call what to use:
+  - *My World*: the description only;
+  - *My World + characters*: also sends existing character images;
+  - *Something new*: the description pasted in the box.
+
+  Use "Something new" when the user wants a fresh look for one item.
+- **Inspiration screenshots** (World Style → Inspiration) are reference only, about 80% of the ideas. The prompt tells Claude never to copy them.
+- **Claude output size.** A 36-shot animation plan was longer than a 16k output limit and got cut off. Fix: `claudeJSON` now **streams** (`client.beta.messages.stream(...).finalMessage()`) with `max_tokens: 64000` and throws a clear error when `stop_reason === 'max_tokens'`. Always stream long calls.
+- **Model and fallbacks.** The default is `claude-opus-5-5` (overridable with `CLAUDE_MODEL`), with server-side fallbacks and `effort: 'medium'`.
+- **When you add an engine feature, add it to Claude's prompts too.** Claude can only choose options it knows about. New landscape keys (river, houses, wind, birds) had to be added to `designLandscape`, `worldLandscape` and the shot-director landscape list in `providers.js`.
+- **Every look key lives in several places.** Keep them in sync when adding one:
+  - `client/src/engine/Landscape.js`: `LOOK_DEFAULTS` and `LOOK_OPTIONS`;
+  - `server/src/studio.js`: `LOOK_KEYS`;
+  - `server/src/index.js`: `WORLD_LOOK`;
+  - `StageAnimate.jsx`: Look panel and per-shot panel;
+  - `LandscapeSection.jsx`: `FIELDS`;
+  - `WorldStyle.jsx`: WorldLookPanel;
+  - `providers.js`: prompts.
+
+## 11. Costs and limits
+
+- **Meshy:**
+  - round 1: Mira, Mango, garden, meadow, kite and balloons previews, generations and rigs;
+  - round 2: about 137 credits (4 previews ≈ 12, 4 generations ≈ 120, Mango quadruped rig ≈ 5).
+
+  Preview first, and generate 3D only for approved previews.
+- **Claude:** the studio doesn't record token usage yet, so costs can only be estimated.
+- **Project 05 limits respected:** 2 characters, 2 sceneries, 2 props, 2 landscapes, 3:32 duration. No new subscriptions or paid computing were used.
+
+## 12. Checklist for the next project
+
+1. **World Style**: is the description current? Add inspiration screenshots if wanted.
+2. **Stage 1–2**: approve the lyrics. Check that no scenery or prop card was auto-matched from an old project unless that's wanted.
+3. **Stage 2 Landscape**: use Claude or set it by hand. Outdoor songs get wind breezy, birds few, houses and flowers, and a river where the story allows.
+4. **Stage 3**:
+   - preview images before 3D;
+   - `remove-islands` when needed;
+   - look check;
+   - quadruped rig for animals.
+5. **Music**: use the user's song when given; align the lyrics with whisper + alignment; add instrumental shots.
+6. **Stage 4**:
+   - Generate Preview and work through Shot Doctor;
+   - one establishing shot per place;
+   - gestures in full or medium shots;
+   - vary the chorus shots.
+7. **Look at frames**: faces (mouth on the face), the river and houses visible, captions in sync.
+8. **Export 1080p** with GPU and run the checks in section 9.
+9. **Log everything** in `docs/project-XX/EXECUTION-LOG.md`, then set the status to Awaiting User Review.
+10. **Kids-first direction** (Project 06):
+    - one action per shot, timed to the word;
+    - at most three things to follow, and only the props the lyric needs;
+    - the named object fully in frame;
+    - gestures in medium or full shots;
+    - characters face what they play with;
+    - an arm's length apart;
+    - landscape detail `focus`.
+
+    These rules are also in the World Style and the Claude director prompt.
+11. **Before export:**
+    - `tools/checks/clearance.mjs` (nothing through anything);
+    - a contact sheet (`shots.mjs`);
+    - face close-ups AND medium shots (`peek.mjs` with `{face: 0}`);
+    - blinks (`__forceBlink`).
+12. **After export:** review the MP4 itself (frames from every shot at full size, singing and blink runs), the way the user does.
+13. **Render** as a detached process (`Start-Process node export.mjs …`) with Edge, Teams and Phone Link closed.
+14. **New characters:** separated fingers in the preview image (Meshy adds finger bones), a small painted closed mouth, and arms and legs clear of the body.
+15. **Update LEARNINGS.md the moment** a cause is found or a fix is verified, and commit it with the code.
+
+### Working cost-efficiently (user rule, 28 Nov 2026; applies to every project)
+- Sonnet by default, Haiku for routine self-contained helper jobs, **never Opus**. The user-wide rules are in `~/.claude/CLAUDE.md`.
+- Search before reading; read only the needed ranges; keep command output short.
+- Tile frames into one image; check changed shots first, then one full check before delivery.
+- Fix every instance of a problem in one round, and verify in the preview before the ~17 min full render.
+- Read this file and `docs/WORK-IN-PROGRESS.md` first on a new project. What cost the most so far was repeated fix-and-render rounds: root causes found late (timing units, the leg solver) and fixes checked on only some shots.
+
+### Permanent professional studio standard (user, 29 Nov 2026)
+Full rules: `STUDIO-STANDARDS.md` ("Professional studio quality"). Honest capability map: `PRODUCTION-CAPABILITIES.md`. Per project, in the QA report: the five review views, the artificial-appearance issue table, and feedback classified by type. Applying a standard means adding a measurement or an engine feature, or listing it as not supported; a prompt alone changes nothing on screen.
+
+| Applied now | How | Type |
+|---|---|---|
+| Slight facial asymmetry, own eye shapes, iris fibres, small eye movements, half blinks | `Toon.js`, fine toon ids only | animation / character |
+| Planted-foot sliding, snapping heads, characters moving as copies | `tools/checks/motion.mjs`: run before every export (this video: 20 shots flagged at first, 0 at render) | animation system |
+| Each character sways with its own delay and size | direction `leanLR(line, start, late, amp)` | direction |
+| Less artificial glow; varied firs | `Winter.js`, bloom 0.3 | rendering / environment |
+
+## 20. Little by Little, Watch It Glow! (project started 29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Brief expected about 3:25; the supplied song is 147.6 s | Estimates in briefs come from the lyric sheet | Measure the song first. The user allows lengthening the music-only parts (vocals untouched), only where the direction needs time: write the shot plan first, then extend on bar lines into a new file |
+| Installing the vocal separator failed in the session temp folder | Probably the Windows path limit (very deep scratchpad path) | Python packages with deep trees (torch) go in a short venv path: `C:/Users/atcha/.venvs/dm` |
+| Lyric sheet says "Daddy – warm male voice", but no line has a low voice (medians 248–349 Hz, like Mommy's) | The generated song did not follow the singer tags | Before animating mouths, separate the vocals (`demucs --two-stems=vocals`) and measure each line (`projects/ep25-27-little-by-little/music/singers.py`, `timbre.py`). Pitch and formants cannot reliably tell a high-singing man from a woman: give the user a clip to check by ear. The song decides who sings |
+| 0.8 GB free of 7.75 GB at the start | Edge alone held 1.3 GB | The user asks to close unneeded processes for the whole project and to re-check memory before heavy steps |
+| Meshy baby rig came back with no finger bones; the face finder took Daddy's nose side for an eye and the baby's red collar for lips | Generated models differ | Run `projects/ep25-27-little-by-little/check-mouth.js` (resting, mouth open, eyes closed) for every new character; measured `hint` offsets in `addFace` fix a wrong face |
+| Characters jumped, heads and hands snapped | A cue that started before the last one ended blended from the old cue's END value, and walks restarted from the previous destination | Chain cues from wherever the value is (`chain()` in `Glow.js`); each walk starts at the character's position at that moment, with a minimum time for its distance |
+| Unlit effect objects showed as dull blobs on the tree | Counting bulbs were visible before their cue | Hide effect objects until their cue, shrink them after it |
+| Blocky shadow patches on toddler faces | Self-shadowing on low-polygon skin | `receiveShadow = false` on characters (they still cast shadows) |
+| Backs blocked the hanging close-ups | Camera behind the hanger, others in front | Stand the hanger beside the branch, camera in front of it, and leave other characters out of that close-up (`solo`) |
+
+### What worked (use again for multi-character stories)
+- **One continuous performance on one set** (`setting.glow`, `GlowStory.js`): shots only choose cameras, so ornaments, positions and light never lose continuity.
+- **Pose from scratch each frame with a two-bone solver** for feet and hands: a baby can be lifted, hold a star and place it with measured contact (Daddy's support within 6 mm, ornaments within 3 cm).
+- **Measure inside the running preview** (`tools/preview/evalpreview.mjs` + `check-contact.js`, `check-motion.js`, `check-faces.js`): a whole-film contact and motion check takes under 2 minutes and found defects no contact sheet showed.
+- **Clean cuts need `look.transition: 'cut'` (singular) or `camera.transition: 'cut'` on each shot.** A wrong key silently leaves automatic dissolves; check finished frames just before every section change for ghosting.
+- The captions download (`/api/episodes/:id/captions.srt`) is empty without saved caption rows: write the .srt from the timing data.
+
+### User review of the first "Little by Little" render (29 November 2026)
+| What the user saw | Cause | Lesson / fix |
+|---|---|---|
+| Daddy's clothes stretched when the arms opened | Generated rigs stretch knitwear when upper arms lift far from the rest pose | Keep adult free gestures close and low (outward ≤ 0.2–0.3 arm lengths), elbows pointing down |
+| Strange hand movements | The solver left the wrist twist uncontrolled; fast finger wiggles | Give every gesture a palm direction, share the twist with the forearm, no finger wiggling (`Performer.orient`) |
+| Bodies hidden behind the tree | Hang positions were beside and behind the tree | Stand on the camera side of any large prop (stand angle within ±75°, never behind its centre) |
+| Too much on the tree | Extra ornaments and many lights added for richness | Hang only what the lyric names; few small lights; remove teaching effects after their line |

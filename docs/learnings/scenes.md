@@ -1,0 +1,236 @@
+# Learnings: Scenery, camera and direction
+
+## 6. Landscape, scenery and the "alive" world
+
+`client/src/engine/Landscape.js` builds it, layered **World Style → project → place → shot**. Options:
+
+| Key | Values | What it does |
+|---|---|---|
+| sky | auto, clear, soft, storybook | sky colours |
+| clouds | none, few, some, many | drifting clouds |
+| hills | none, low, rolling, tall | three hazy hill rings |
+| trees | none, few, some, many | trees on the hills, **swaying** |
+| dressing | none, light, lush | flowers, bushes and tufts near the set, **swaying** |
+| river | none, behind, winding | river behind the play area, **flowing water**, sandy banks |
+| houses | none, few, some, many | colourful cottages, windows glow at night |
+| wind | calm, breezy, windy | how much plants sway |
+| birds | none, few, some | birds circling and flapping (not at night) |
+
+Implementation lessons:
+- **Animate in `update(t)` only, as a pure function of t.** The engine calls `land.update(t)` every frame, so scrubbing, preview and export agree.
+- **Flowing water.** A tileable canvas texture (turquoise bands, ripple lines, sparkles) is scrolled by `texture.offset.x = −t·0.09`. Its cost is close to zero.
+- **Sway.** Rewrite the instance matrices of the InstancedMesh each frame with a small rotation from the base. Each instance has its own phase so neighbours aren't in step, and a slow "gust" factor varies the amplitude.
+- **New features use their own random sequence** (`r2`), so adding a river or houses doesn't move every existing tree and flower.
+- **Keep-clear zones.** Dressing, trees and houses must avoid:
+  - where characters stand or travel (`keepClear`);
+  - the river;
+  - the camera side of the set.
+- **Houses go in the back half of the circle**, beyond the river, facing the action, so they appear behind the characters.
+- **Show new elements on purpose.** A river behind the set is invisible from a low medium shot. Use one or two **extreme-wide or high establishing shots** per place (shots 13 and 24 in Project 05).
+- **Verifying motion.** Difference two frames one second apart (`ffmpeg blend=difference` + `signalstats`) and compare regions. The water area changed about twice as much as the trees area. Stills alone can't prove that something moves.
+
+## 7. Camera, framing and Shot Doctor
+
+- **Shot sizes**: extreme-wide, wide, full, medium, close-up. `frameFor` computes the camera from the subject's bounding box.
+- **Quadrupeds** are long and low. Medium and close-up shots must frame the body differently (`F.quad`) and use a minimum frame size, or the camera ends up inside the dog's head.
+- **Shot Doctor** (`SceneEngine.analyse()`) flags:
+  - out-of-frame or cut-off actors;
+  - long still shots;
+  - the same framing twice in a row.
+
+  Lessons:
+  - **Know the main subject**: the camera target, else the first character, else the first traveller, else the first actor. Don't flag intentional crops of other actors in single-subject or close-up shots.
+  - An automatic fix must **never move the main subject**. One fix put a bear behind a rainbow; it was restored from a JSON backup.
+  - Back up the shots (`GET /api/episodes/:id/scene` → JSON) before batch edits.
+- **`face_travel: false`** keeps a rider or vehicle character facing the viewer while moving.
+
+### Project 06 lessons (playground, rich landscapes, cinematic direction)
+
+- **Moving equipment must be built in the engine.** Meshy makes one solid piece, so a Meshy seesaw would tip over base and all. Build seesaws, swings, slides and merry-go-rounds procedurally, with named seat points. Riders are placed on the seat every frame, and their hips are then moved exactly onto it (`_rideAt`, `_seatHips`). Turn ground contact off while riding.
+- **Riding poses must match the equipment's rhythm.** The seesaw push happens at the bottom and the swing tuck going back. Use the equipment's period as the move's `seconds`. A ride covering the whole shot must start already seated (`hold` + `at: 0` means no fade-in), or a stand-to-sit blend shows at the cut.
+- **Check each rig's bone chain.** Mango's rear leg is lower leg → hock → foot, with no upper leg, so add the hock to the bone map before posing him.
+- **"Colourful and detailed" means arranged, not scattered.** Use flower beds in colour bands, bunting along poles, blossom trees in candy colours, patchwork hills, a rainbow, balloons and butterflies. They fill the frame with order and colour.
+- **What the lyric names must be in the picture** (round 3 lesson), even when the props change. The lyric still sings of a red kite and pink balloons, so build them for this project (engine kite with a fluttering tail, pink balloon bunch) and time them to the line.
+- **A cinematic grammar for rhymes:**
+  - an establishing crane per place;
+  - low hero angles on rides;
+  - side angles for swings and slides (the motion is along the camera's view otherwise);
+  - close-ups while singing;
+  - orbits on the merry-go-round;
+  - push-ins on long shots;
+  - a sunset palette for the ending;
+  - a subtle vignette.
+- **Camera blockers.** Big set pieces (giant mushrooms, lollipop trees, equipment) can sit between the camera and the actors. Check every shot on a contact sheet, then fix it by moving equipment (keeping the same layout across a place's shots), scaling the setting up, or choosing another side angle.
+- **Reverse angles need the actors turned too** (`rot`), or Shot Doctor reports backs to the camera.
+- **Preview-image backgrounds become geometry.** The cart preview's cloud and leaves came out as flat pieces. `tools/assets/remove-islands.mjs` with `BOXES=1` shows each piece's box: flat (thin z) pieces beside the object are background bits.
+- **Scripted exports: watch the right job.** The browser export creates a job of type `render`, not `export`. Wait on that job id reaching `done`; never wait on button text (a stuck job disables the button, which looked like "finished").
+- **Duplicating a project** (no app feature yet): copy the episode, the approved lyrics, the song file, the timing (remap `lyrics_id`/`audio_id`) and the character cards (their My World versions carry the rigs and clips). See `projects/ep17-playground-party/duplicate.mjs`.
+
+### Project 06 round 3 lessons (made for young viewers to follow; nothing goes through anything)
+- **Design for following, not for filling.** Research on young children points one way: decorated rooms cut attention and learning (Fisher et al. 2014); one picture at a time beats two (Flack & Horst 2017); toddlers track about three objects (Feigenson); motion and brightness pull the eye (Huston & Wright). So:
+  - one clear action per shot, the one being sung;
+  - at most three things to follow: the two characters and the one object they use;
+  - only the equipment in use is in the shot, centre stage;
+  - no decoration that moves (bunting, butterflies, sky balloons, birds);
+  - colour in big calm areas, not many small objects.
+  Sources are in `logs/ep17-playground-party/EXECUTION-LOG.md` (round 3).
+- **The character must be the most salient thing on screen.** Background blur (depth of field), a rim light and a calmer, hazier background do this. Landscape `detail: focus` keeps the colour without the clutter.
+- **Repeat the chorus action, vary the angle.** Use the same action for the same words every time: seesaw = up and down, swing = high and low, merry-go-round = spin around, then nod, shake and wave. Change the camera side, height and time of day.
+- **Measure overlaps; don't eyeball them.** `tools/checks/clearance.mjs <episode> <outDir>` measures skin points against equipment, props, the other character, the scenery and the ground, for every shot. Run it before every export. `tools/preview/peek.mjs` renders any moment from any camera, for a close look at the contact.
+- **Riders need a limb solver, and the equipment needs to fit the body.**
+  - Poses can't know the equipment, so after posing, legs and arms are pushed out of it (swing out, knee up, bend).
+  - Four-legged riders keep their pose and are lifted onto the seat.
+  - Equipment proportions matter as much: a seat wider than a child's hips can't be straddled, so the seesaw seat is narrow and the dog's seat is wide. A tower must be taller and wider than the character and her hair.
+  - A slide must end low, and the child must step off.
+- **The same trap twice:** `rig.map` bones belong to a hidden analysis copy of the skeleton. Anything that moves a character's bones after posing must use `body.obj.getObjectByName(name)` (see `liveMap`).
+- **Long renders on this laptop (7.6 GB):** run `export.mjs` as its own Windows process (`Start-Process node …` with its output going to a log file) and watch progress from the server's frame folder. As a background task of Claude Code, it gets stopped when memory runs low. Close Edge, Teams and Phone Link first.
+- **The server and the built client don't hot-reload.** Port 5175 serves `client/dist`, so rebuild with `npx vite build`. Server changes, such as a new allowed look value, need a server restart. Until then, the old code silently drops the new value.
+
+- **Meshy rigging options (checked against the API docs, 27 Nov 2026).**
+  - `include_fingers: true` adds finger bones to two-legged characters at no extra cost. The studio now asks for it for every NEW two-legged character, and retries without it when the hands can't take fingers (mitten hands). Existing characters are never re-rigged automatically.
+  - Meshy has no face, eye or jaw bones and no blend shapes, so expressions must be painted by the studio (FaceRig).
+  - Four-legged rigs can't have fingers.
+
+### Project 07 lessons (indoor home, Mommy and child)
+
+- **Read the exact prompt that was sent before re-trying a bad preview.** Both character previews came back in a meadow full of plush creatures, with the wrong clothes. The prompt stored in the job (`jobs.params`) showed why:
+  - the 800-character fitter kept the generic World Style summary (which said "Sculpted soft creatures") and dropped the card's clothing and "plain background" sentences;
+  - the rig stance was then pasted over the end, in animal wording ("two hind legs… front paws").
+
+  Now:
+  - the card's own description, the stance sentence and a "plain background, nothing else" sentence always survive;
+  - the summary only fills what's left;
+  - "creature" wording is never sent;
+  - humans get a human stance.
+
+  Check with `POST /api/cards/:id/meshy-plan` (free) before paying for a preview.
+- **Finger bones are per model.** With `include_fingers`, Meshy gave the child all five fingers (68 bones) but the mother only a thumb and middle finger (44 bones). Check the bone list (`glbinfo`) before planning hand grips; give a grip to the character with full fingers.
+- **The song can be measured for its beat**, not only its words: `projects/ep18-20-my-little-home/music/beats.py` (onset envelope + autocorrelation) gave 89.1 bpm. Time bobs, claps and steps to `beats.json`.
+- **Keep character card prompts at about 450 characters** when the character will be rigged. The stance and background sentences take about 310 of the 800.
+
+### Project 06 round 6 (28 Nov 2026): "polite, soft, slow" for toddlers
+| What the user saw | Cause | Lesson / fix | Status |
+|---|---|---|---|
+| "While spinning, the shots collapse… multiple shots moving at the same time" | Dissolves between short (~2.3 s) chorus shots showed two MOVING shots at once for 0.8 s, and the camera orbited while the merry-go-round spun, so everything on screen moved. | **For toddlers, change only one thing at a time:** clean cuts (a dissolve only for slow, calm moments; an iris for a change of place); when the subject spins, the camera stays still. The merry-go-round is slower (0.22 turns/s). | Checked in the finished video |
+| Mira's hands, feet and head movements "very fast", hard to follow | Gestures squeezed several cycles into the word time (3 head shakes in ~0.6 s, 2–4 random waves); swing legs kicked and tucked hard; energy varied up to +14%. | **Calm tempo:** each wave, shake, nod and clap takes at least ~0.6–0.9 s, so a short action does FEWER movements; smaller amplitudes (shake 20°, wave forearm 17°); energy never above the designed move; swing hands steady on the chains with gentle legs; slower swings (3.2 s, slow chorus 3.8 s). **A gesture children are meant to copy must be slow enough to copy.** | Checked in the finished video |
+| Ball "not colourful" | The Meshy ball's texture read orange-brown in sunset light. | A studio-built glossy rainbow beach ball in the playground palette (`procedural: 'beachball'`). **Key props children watch should use the world's brightest palette colours.** | Checked in the finished video |
+| Swing legs still wrong in a later swing shot | The slow-chorus swing had its own, slower settings that the earlier fix didn't cover. | **After a fix, re-check EVERY shot of that kind, not just the ones in the screenshots.** | Checked in the finished video |
+| **ROOT CAUSE: swing legs and hands "very fast"; Mira standing up through the swing seat in the slow chorus** | An action's `seconds` is the TOTAL length of all its repeats (the engine divides by `repeats`), but the direction passed the length of ONE cycle. So the swing pose ran 8 cycles in 3.8 s (8× too fast), the seesaw 10 bounces in 2.4 s, skipping 9 steps in 0.6 s and climbing 3 steps in 0.6 s. Then the ride pose simply ENDED after those seconds, and in the long slow-chorus swing she stood up inside the seat. | `seconds = period × repeats` for every repeating action (rides, skip, climb). **Check the units of every timing parameter against the code that reads it; a ride pose ending mid-shot is a sign of exactly this.** | Checked in the finished video |
+| (From the Project 07 session) the mouth cover picked up T-shirt colour | The skin-sampling ring around the mouth reached the clothes on a small character. | Sample only beside and above the mouth, near the face's own skin colour (fixed in FaceRig by the Project 07 session). | Checked: Mira's mouth is clean |
+
+### Project 07 round 1 (indoor home): staging, faces, rooms
+| What we saw | Cause (measured) | Lesson / fix | Status |
+|---|---|---|---|
+| Leo had his back to the camera at the TV, fan and fridge | The objects stood against the BACK wall or flat on a side wall, so a child FACING them faced away from the camera. | **Staging rule for rooms:** things you sit or lie on (sofa, bed) go on the back wall and face the camera. Things you look at (TV, fan) stand near the FRONT of a side wall, angled toward the camera, with the characters DEEPER in the room turned three-quarters toward them. A fridge goes in a back corner with the characters beside it in profile; hinge it on the side away from them. | Restaged; checking |
+| A yellow-green "moustache" around Leo's singing mouth | The mouth-cover skin colour was sampled in a ring reaching 7 cm below the mouth. On a toddler with a short chin, that hit his yellow T-shirt (cover = 250,213,91). Found by reading the cover canvas's pixels in the running app. | Sample only beside and above the mouth, near the face's own skin colour (`FaceRig.js`). **Read the actual drawn colour before guessing at shaders.** | Fixed; seen in close-ups |
+| An olive patch on Mommy's singing face | The median skin near the carved smile includes Meshy's baked shadow, so the cover was darker and duller than her lit cheeks. A magenta test cover rendered bright, which proved the shading was fine and the colour was wrong. | Sample beyond the groove (1.15–1.65 mouth widths) and use the brighter half (50th–85th percentile). | Better; a slight tint remains in extreme close-ups in shade |
+| The outdoor landscape seen above the room walls; tiny characters | `wide` and `crane` shots lift the camera above the 3.1 m walls of an open-top room. | Indoors, use `full` with `distance` for wide views, at child's eye level. No cranes over the walls. | Fixed in the direction |
+| The camera needed to know about a TV that isn't an actor | Framing only measures actors; equipment is invisible to it. | `camera.include: [[x,y,z]…]` adds points the frame must hold: the object the lyric names. | Built |
+| Wall decorations seen from behind | A room's walls are one-sided (invisible from outside), but a door or shelf on them is not. | The room hides a wall's decorations when the camera is outside that wall (`onCamera` hook, called every frame). | Built |
+| `headTilt` silently skipped on a human | It's a four-legged move; the engine warns in the render log. | Read the render warnings; use `nod` or `look` on two-legged characters. | Fixed |
+| A peek close-up crashed | `face: i` counts ALL actors in the shot, including props (the sofa was actor 0). | Count props when indexing actors (`look_at`, `turn_to`, `target`, `hold.actor`, peek `face`). | Noted |
+
+### Project 07 round 6: the user's review of the 4K video (28 Nov 2026)
+| What the user saw | Real cause (measured) | Why I missed it | Fix | Status |
+|---|---|---|---|---|
+| Mouths broken in most shots (like Project 06's Mira) | The singing mouth painted a skin cover about 3× the lips' width, over a flattened patch of face: an olive "beard", off-centre, with red lip showing beside the opening. The mouth width was over-measured (cheek blush counted). | I judged extreme close-ups lit one way and called it "a faint patch". I never cropped the faces **as they appear in the video**. | Lips-only mouth (`mouth_style: 'lips'`): the real painted lips are measured; only a parting-lips shape is drawn and everything else is discarded. Closed = the untouched painted face. | Fixed, seen in close-ups |
+| One talks, the other is a statue or absent | Solo shots for the child's lines; no listening behaviour. | I followed "one action per shot" too literally. | Both characters in the dialogue shots; `actor.listen`: head turns to the singer, nods on the beat, an excited smile as the word lands; Leo hops as Mommy names each object. | Built |
+| Both sitting characters' legs through the sofa | Seat points were guessed. Measured: seat top 0.35 m (not 0.42), usable 0.12–0.48 m in front of centre; hips were 0.25–0.4 m too far back. | **I dismissed the clearance tool's "5 cm sofa contact" as resting contact and never looked from the side.** | Seat points from measured geometry; knees beyond the front edge. **Measure furniture surfaces (raycast/vertices) before placing seats; look from the side; never wave a contact report away.** | Fixed, side view seen |
+| Mommy walked fast to the wall and stopped before the shot ended | A 4.6 m path with no end time. | Contact sheets show one moment per shot. | Short paths (≈0.35 m/s), `motion.end` = shot length, ending mid-room. **Check walks as frame sequences.** | Fixed, sequence seen |
+| The house didn't feel like home | Bare walls and floor: "few props" applied to the whole room instead of to the action area. | I treated clutter rules as emptiness rules. | Bookcases with books and toys, sideboards, glowing lamps, family photos, clocks, bunting, toy baskets, a dining table, shelves with jars — **along the walls, low and still**; the acting floor stays open. | Built, seen |
+| (Found by me) the cup went into Leo's hair on "yes I can" | A jump raises the arms beside a toddler's big head. | — | Hop (arms low) instead of jump while holding things. | Fixed |
+
+#### How to play the video yourself before saying it is ready (do ALL of these)
+1. Faces: crop **each character's head from the final video** at 15+ singing moments (project the head bone to screen) and tile them. Look for patches, double lips, off-centre mouths.
+2. Motion: sample every walk, gesture and sit at 2 frames per second, not one frame per shot.
+3. Dialogue: in every line, is the other character visible and reacting?
+4. Contact: side view of every sit / lie / hold; read every clearance line and view it.
+5. Place: does each room read as a lived-in home at normal shot size?
+6. Say plainly what cannot be judged from frames (sound, rhythm feel) and ask the user to watch for it.
+7. Deliver 4K only unless asked otherwise (user, Project 07).
+
+**4K renders on this 8 GB laptop:** one run stalled at frame 3,066 (the headless browser reached ~5.7 GB). 4K now uploads frames in batches of 6; watch for a log that stops advancing for 4 minutes; to clear a stuck job, stop the export processes and restart the server. After a restart, `export.mjs` can print the OLD job's error although the new job succeeded: check the jobs table and ffprobe the newest folder.
+
+### Project 07 cinematic versions (28 Nov 2026): "mechanical and cold" → two film-style directions
+The user liked the 4K video's correctness but found it **mechanical and cold**, and flagged the cup (it hid the hand or the hand went through it).
+
+| What felt wrong | Cause | What fixed it |
+|---|---|---|
+| Cold, flat picture | One flat light, white glowing ceiling, no grade; every room looked the same | Per-shot key / fill / rim light (`lighting.cine`), room mood (ceiling, lamps), grade + bloom + vignette (`lighting.grade`), window light shafts and dust (`Cine.js`) |
+| Mechanical camera | Preset moves around everything in frame | Keyed camera (`camera.keys`): list what must be seen, the distance is solved exactly; eased moves, a slight float, rack focus (`camera.focus`) |
+| Statue-like characters | Heads fixed forward; no eye contact; perfectly still stance | Keyed gaze (`actor.gaze`: each other → the object → the viewer), slow weight shift (`actor.warm`) — `Perform.js` |
+| Cup hides the hand / goes through it | A fixed arm pose with the cup glued to the palm point | **Place the cup first, then bring the hands to its SIDES** (two-bone reach), measure the hand's skin vertices inside the cup and push out until none (`cup.cradle`; measured ≤1 mm). A child holds it in both hands; handover = new hands arrive before the old let go |
+| The thing being sung doesn't stand out | Same light on everything | Starlight style: a spotlight + stars + a small bounce exactly on the name |
+
+Traps found while building it:
+- **Captions cover bodies in close framing:** keep the bottom 30% of the half-frame free.
+- **A light from above-behind leaves faces black.** A character's light must come from the front; coloured spots on faces turn skin blue or purple — colour only the background.
+- **A held posture after a cut replays its entry** (she popped up and knelt again): give the action `offset` so it starts already down.
+- **A hand on a toddler's shoulder goes into the big head** while walking (measured 5 cm): use eye contact.
+- **Sparkles must be big** (about 0.2 m at 6 m distance); 10 px stars are invisible to a toddler.
+- A "different direction" keeps the original: copy the project (`projects/ep18-20-my-little-home/cinematic/duplicate.mjs`); every new engine feature is opt-in per shot, so older projects render unchanged.
+
+- **A session hung while blocking on a render** (a 10-minute process wait never returned; the render itself finished). Start long renders detached and use a background watcher, never one long blocking wait.
+
+## 16. Christmas rhyme (project 10): a new style, a still kitten, an engine-built set (29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| A new visual style would have been diluted by the global World Style | Its summary is appended to short card prompts | Write card prompts long enough that the summary doesn't fit (check with the free `meshy-plan`); leave the global style alone |
+| Needle-felt prompt gave a very distinct, well-built set of models | — | "Handmade needle-felted wool doll, stop-motion look, visible stitches" works; the lips mouth works on felt faces |
+| The kitten never sat or tilted | The engine didn't recognise its four-legged skeleton (46 unnamed joints): it loads as a still model and moves are silently skipped | Check `actor.body` after the first preview; give still animals whole-body motion; hide legs in a basket |
+| A still animal couldn't sleep | Faces aren't built for animals | `actor.eyes_closed {from}`: finds blue irises in the texture and lays lids with a sleep curve over them (blue eyes only) |
+| Kneeling Mommy stood up during a nod | A gesture takes all the blend weight from a held posture | On a kneel, use gaze or `touch`, not gesture moves |
+| Faces dim in a night room | Lit for mood | Exposure ≈ 1.14, front key ≈ 2.7: night is the window and lamps, not dark faces |
+| Boxes hid the toddler's face | Carried too high | Box at 0.36 of height; kneel the adult so both faces share the frame |
+| A script with a greedy regex wrecked several lines | No commit and no exact-match edit | Edit direction files with exact strings only |
+
+## 17. Christmas version 2: the user's cinematic review (28 November 2026)
+Standards added to `STUDIO-STANDARDS.md` ("Cinematic storytelling"); director prompt updated. Code: `projects/ep21-23-christmas-tree/direction-v2.mjs` (episode 22).
+| What was criticised | What worked |
+|---|---|
+| Performers on a fixed stage | Point-of-view shot, over-object angles, face close-ups, a following camera in interludes; split one lyric line into build-up and reveal shots |
+| No emotion | `actor.mood [{t, m, dur}]`: wonder (open eyes, round mouth), delight, joy (arched closed eyes, big smile), curious, calm. Eyes and mouth only: no eyebrows |
+| Weak reveals | Shake, lid, spotlight, the child's face, then the object |
+| Same verses | One light per act (lamp, moonlight, firelight), different side and framing; the same lyric keeps the same action |
+| Crossfades ghost | Clean cuts only |
+| Late opening | Character in frame at 0 s; `look.title_seconds` for a short title (server restart needed) |
+| Still kitten | `actor.tilt [{t, roll, pitch}]` bends a still model's head; lids ride along |
+| Rug foot dips | Walk 0.025 m above the floor on a rug |
+Check measurable rules with `tools/checks/quality.mjs` (v1: 10 flagged shots and a character at 3.5 s; v2 before render: 0–1). Don't write script bodies with backticks inside `node -e "…"` in Git Bash: use a file.
+
+### Christmas version 2 delivery (28 November 2026): interrupted render and final review
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| VS Code closed during the 4K render | The export runs detached | It keeps going: look for a running `export.mjs` and its log (in the old session's scratchpad) before starting another; watch it, don't restart |
+| 4K took 2,617 s (version 1: 1,534 s) for the same 3,527 frames | Not investigated | Allow about 45 minutes; encoding after the last frame takes several more |
+| A shoe shows under the toy train (~69 s, side view) | Likely the seated rider's foot passing through the car floor; not confirmed or fixed. The pre-render checks did not report it | View every ride shot from each camera side at full size before rendering; zoom under and between the vehicle's parts |
+| `/api/episodes/22/captions.srt` returned an empty file although captions show in the video | Episode 22 has no saved caption rows | Check the .srt is not empty before delivery. Version 1's file was reused (same song and lines) |
+| The Chrome profile folder path in `export.mjs` and the check tools contains `%20` | It is taken from a file URL without decoding | Use `fileURLToPath` when next editing these tools |
+
+### The user's review of Christmas version 3 (29 November 2026): no version 4; apply in future productions
+| Character | Score (before) | Worked | Still to improve |
+|---|---:|---|---|
+| Older girl | 8.0 (6.7) | Facial geometry, eyes, smooth skin, hairstyle | More natural, detailed hair; softer facial shading; more distinctive facial personality; more expressive mouth and cheeks |
+| Younger child | 8.4 (7.3) | The biggest improvement: proportions, larger eyes, softer cheeks, cleaner look | More naturally sculpted curls; less uniform, artificial-looking skin; greater emotional variation; more distinctive clothing and personality for non-seasonal videos |
+| Kitten | 8.5 | Appealing: retain the model | Fur quality, natural movement, interaction with the people |
+
+| Gap against premium animation | What it asks for next time |
+|---|---|
+| Character sophistication: faces look simple and constructed | More harmonious facial anatomy, richer hair geometry, subtle facial shading |
+| Environment: fireplace much better; tree, furniture, walls and window still basic | More realistic materials, depth and architectural detail |
+| Emotional storytelling | Characters connect with each other and the kitten; the viewer feels curiosity, excitement and affection through faces and body language |
+
+What to take from it: the code-built, smooth-skinned route scored clearly higher than the felt Meshy dolls, so keep it as the base (`Toon.js`) and refine it. Start the next production from these gaps, not from camera or colour changes.
+
+## 19. Orange Peel Prayer (29 November 2026)
+
+### What went wrong and the fix (winter set and direction)
+| Problem | Cause | Lesson |
+|---|---|---|
+| Head snapped at 450-750 degrees a second | A gaze target almost behind the character flips between sides; a walker with `face_travel` turns suddenly at the end of its path | Never aim a gaze behind a character; for short walks set `rot` and `face_travel: false` |
+| Children showed the backs of their heads in the chorus | Glancing at the tree behind them | Look at the other character or the viewer; point or present toward things behind |
+| Foot-slide check flagged almost every standing shot | It added up tiny sway movements | Measure net drift while planted, not path length |
+| Bunny hidden behind the gate | Fence taller than the character's head | Size set pieces to the smallest character |
+| Child cannot see out of the window | Sill higher than a toddler's eyes | Set window height from the shortest character |
+| Satin bow looked pink | Pale sheen and clearcoat under warm light | Keep sheen the ribbon's own colour for pure reds |
+| Heredoc edit scripts failed in the shell again | Quoting | Write patch scripts with the editor tool |

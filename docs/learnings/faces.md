@@ -1,0 +1,93 @@
+# Learnings: Characters and faces
+
+## 3. Characters and Meshy 3D models
+
+- **Pipeline:**
+  1. Claude drafts the prompt from World Style and the card.
+  2. Meshy makes a **preview image** (about 3 credits). Look at it before paying for 3D.
+  3. **Image-to-3D** (about 30 credits).
+  4. **Rig** (about 5 credits), with walking and running clips. Choose biped or **quadruped** (dogs, cats) for the rig.
+- **Prompt composition (`meshyPrompt`).** Two bugs taught us:
+  - Scenery and prop prompts received the *character* part of World Style ("big eyes, fur, cheeks…"), and Meshy then added faces to flowers. Character words are now filtered out for non-characters.
+  - Prompts were cut mid-sentence, and the cut removed "No animals, no creatures". The prompt is now fitted by whole sentences, and sentences starting with No, Never, Without or Only are always kept.
+- **Stray islands.** Image-to-3D sometimes keeps a piece of the background, such as a floating slab behind Mira. Use `node tools/assets/remove-islands.mjs in.glb out.glb 0.1`, which removes detached pieces smaller than 10% of the largest. It works on rigged GLBs. Check its output: balloons legitimately have 2 pieces (the balloons and the bow).
+- **Details the user dislikes, such as Mango's long tail, need a regeneration, not a fix.** Put the wanted detail in the description ("a short fluffy pom-pom tail") and make a new version. Saving to My World then creates a new version of the same item, so other projects keep the old one.
+- **Look check** (Stage 3 → Look check) asks Claude whether the model matches the card. Run it before approving, because name and model mismatches happen (project 15 had a "bear" that is a bunny). Fixing such a mismatch is the user's decision.
+- **Approval rules.** An approved card can't be deleted; un-approve first. Removing reused cards: un-approve, delete, then point every shot's `setting.card_id` / `actors[].card_id` at the new card (`projects/ep16-up-and-down/round2-approve.mjs`).
+- **Scale.** A new scenery model may be a different size from the one it replaces. Tune `setting.scale` per shot (the Rainbow Flower Meadow needed 0.75).
+
+## 4. Faces: eyes and singing mouths
+
+`client/src/engine/FaceRig.js` finds the face on the character's texture and draws blinking eyelids and a singing mouth attached to the head bone.
+
+- **The bug: the mouth was drawn on Mira's stomach.** Two causes:
+  1. Two unequal texture blobs, such as a button and an eye, were accepted as an "eye pair".
+  2. The mouth search had no lower limit, so it found a dark spot on the overalls.
+
+  Fixes:
+  - Eyes must be about the same size (`min/max size ≥ 0.4`), 0.15–0.75 head-lengths apart and level.
+  - The mouth must be in a **zone between the eyes and the chin** (`chin = max(eyeY − 0.9·sep, headY − 0.55·L)`), close to the face centre line.
+  - A **sanity check** returns `null` (no overlay) when the result is more than 1.1 head-lengths from the head or below it. **No mouth is better than a mouth in the wrong place.**
+- **Disproved hypothesis.** We first thought the head was turned in the rest pose. Measuring the yaw from the `headfront` bone gave 0. Measure before fixing. Yaw handling stays in for models that do turn.
+- **How to verify.** Render close-ups and medium shots with `tools/preview/shots.mjs` and look at them. The debug info in the browser console reports the eye and mouth positions and `found: "texture"`.
+- **Still open.** In some close-ups the mouth overlay shows a small dark mark at its right corner.
+
+### Round 5 lessons (the singing mouth)
+
+- **Judge faces at full resolution.** 1080p crops showed problems that 780-px thumbnails hid: a mouth twice the width of the painted smile, pointed corners and a thick outline.
+- **Match the character's own design.** The singing mouth should be about the painted smile's width: a cute "D" shape (nearly flat top, round bottom), dark inside, pink tongue, a soft band of upper teeth and no hard outline. A sudden bigger mouth reads as a strange grin.
+- **Use a colour test patch to find what's what.** Painting the cover bright green, then painting every mouth triangle green, proved the remaining red "horns" were the painted smile reaching beyond the cover.
+- **Meshy carves painted features into the mesh.** The smile is a groove. Its walls face up or down and are seen edge-on from the front, so:
+  - include those triangles (don't filter by "facing the camera" only);
+  - give triangles that project to slivers a flat colour instead of skipping them;
+  - start the drawn mouth just below the groove.
+- **Upload only small patches, from CPU canvases.** The face triangles are scattered over the texture. Group them into connected 32-px cells, so you upload 18 small patches instead of one 1900×1900 rectangle. Draw the never-changing skin cover once. Create the canvases with `getContext('2d', { willReadFrequently: true })` so `copyTextureToTexture` doesn't stall reading a GPU canvas. The result: ~150 ms → ~25–33 ms per singing frame.
+- **Profile before optimising.** Timing each step showed drawing took 2.4 ms and uploading took 87 ms.
+- **Memory on an 8 GB laptop.** Background apps (Edge startup boost, WhatsApp, Copilot) and Claude Code's low-memory reaper can stop long exports. Close them before exporting. An export stopped half-way leaves its job "running", which blocks the next export.
+
+### Singing mouth, round 6 (27 Nov 2026): a mouth layer instead of painting into the texture
+- **Why the painted singing mouth looked bad:** it was painted into the skin texture triangle by triangle. Meshy cuts that texture into many small, scattered pieces around the mouth (about 600 triangles), so the edges came out ragged and torn, and the low texture resolution made them jagged. It also sat on the chin, below the carved smile groove, and looked nothing like her own smile.
+- **The mouth layer (`FaceRig.mouthLayer`):**
+  - a COPY of the character's own face triangles around the mouth;
+  - the same material, uvs and bone weights (a SkinnedMesh bound to the same skeleton), so where nothing is drawn it is pixel-identical to the face, and it moves exactly with the skin;
+  - a second set of uvs laid flat across the mouth carries a sharp canvas picture (cover + mouth), blended into the material's colour and glow in the shader.
+- **What didn't work (and why):**
+  - a DecalGeometry sticker on its own material: Meshy skin is a MeshPhysicalMaterial driven by metalness, roughness and emissive maps, so a plain material rendered as dark metal ("brown moustache");
+  - attaching it rigidly to the head bone: the chin skin bends with the neck, so the edges tore.
+- **Traps on the way:**
+  - The carved smile groove is deeper than expected: include deep triangles.
+  - Copy only triangles that lie WHOLLY inside the mouth area. One that reaches outside smears the picture across it and lets the skin texture show through (a red wedge at the corners).
+  - The geometry's `position` is in the BIND pose. To move a vertex to a measured (posed) place, invert that vertex's own skinning with `applyBoneTransform`.
+  - `computeVertexNormals()` reuses a shared normal attribute: clone it first, or the whole face goes black.
+- **How to debug a face:**
+  - paint the cover bright green (`globalThis.__mouthCover = '#00ff00'`);
+  - hide the real face (colorWrite off) or turn the layer's skin texture blue, to tell "layer" from "model";
+  - render close-ups with `peek.mjs` using `{face: 0}`.
+- **The cover's skin colour** is sampled from a ring around the mouth (the forehead's colour was wrong). The cover stays below the nose and fades out before the layer's edge.
+- **The same layer for blinking:** the old eyelid was a separate small dome with its own colour and material. It showed as an orange patch with a black bar over part of the eye. Now each eye gets a copy of the skin around it, with the closing lid drawn on it: skin sampled around the eyes, a curved lid edge, and a soft curved lash line when closed. The lid starts at the top of the eye, so the eyebrows stay visible. Test any lid position with `globalThis.__forceBlink = 0..1`.
+- **Check the finished video's frames, not only the preview.** The round 4 render looked right in the singing close-ups, but frame-by-frame extraction of another close-up caught the broken blink.
+- **Mouth design:** her own smile opening. The top edge sits on the painted smile line with the corners slightly raised, the corners are rounded, the bottom is round, and there's a tongue and a soft band of teeth. Closed, it is the smile line itself.
+
+## 18. Christmas version 3: audit and code-built characters (28 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Grainy faces in versions 1-2 | The prompt asked for felt fibres; baked into the one colour map | For smooth skin, ask for smooth materials; grain in a raster render is texture, not noise |
+| No eyebrows or real expressions | Generated models have no shapes or face bones | Expressive faces need separate eyes, lids, brows and mouth (built in code or modelled) |
+| Code-built characters looked usable in a few passes | Head from a deformed sphere, features placed by ray cast | `v3/character-preview.html`; check lids against eye glints, and texture seams at the front of lathe shapes |
+| A scalp cap made by shrinking vertices had a jagged hairline | Step between neighbouring vertices | Build the cap row by row down to a smooth hairline function |
+
+### Version 3: studio-built characters in the engine (29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| New characters worked with every existing move at once | They are skinned onto the existing model's skeleton (`Toon.js`, `actor.toon`) | Replace the surface, keep the bones: no retargeting |
+| Fingers stretched into sticks | Stray finger bones on one rig | Use finger bones only when the hand has four or more chains |
+| Upper bodies vanished in some shots | A name ('leo') in a gaze list added after names were converted to numbers gave NaN bone turns | Override scripts use actor numbers; the engine now ignores invalid targets; look at every shot after any direction change |
+| Soft faces looked cross | Eyebrow rotation sign inverted | Check one close-up of each soft expression |
+| Preview loading took far longer with new characters | Ray casting the head and re-modelling hair per shot | Solve the surface mathematically and cache geometry; preview load is still about 2 minutes (shader compiling) |
+| Hair poked through hats; steam covered a face; feet under the train | Geometry not checked from the camera side | `shots.mjs` now reports heads cut by the frame; check head-on and side views of rides |
+| 4K render took 2,112 s | Measured | About 35 minutes for this length with the new characters |
+| A file edit script run inside a shell heredoc failed to parse | Long mixed quoting | Write edit scripts as files |
+| An approval gate before the big build avoided rework | Characters were previewed as stills first (`v3/character-preview.html`) | Preview new character designs, get approval, then connect them to the engine |
+| First render estimate (60-90 min) was far too high, then too low mid-render | Estimated before measuring | Give an estimate from the first progress reading of the actual render |
+| Memory was tight (about 2 GB free of 8) during captures and renders | Browser and note apps open | Close unneeded apps before long captures and renders |
+| 4K videos cannot be pushed to GitHub | About 280-300 MB each; the limit is 100 MB | They are ignored by git: back them up separately |

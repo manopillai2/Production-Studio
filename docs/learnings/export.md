@@ -1,0 +1,81 @@
+# Learnings: Export, engineering and standards
+
+## 9. Export and verification
+
+- The browser renders every frame with the same engine as the preview. The server encodes with FFmpeg (H.264 + AAC), so **preview = export**.
+- **Headless rendering speed (on this laptop):**
+  - software WebGL (swiftshader): about 1 frame/s, which is too slow;
+  - **GPU flags** `--use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist`: about 126 fps raw and about 31 fps through the full export path. A 3:32 1080p export takes about 6.5 minutes.
+- **Keep the driving browser open until the export finishes.** Closing it aborts the job. Wait inside a page `eval` until the button stops saying "Exporting…".
+- **Verification checklist** used for each preview:
+  1. `ffprobe`: 1920×1080, 30 fps, video and audio durations equal (212.37 s).
+  2. Audio identical to the source: waveform correlation 1.000 at 0 ms, or equal loudness (−15.7 LUFS both).
+  3. Frames at about six times across the video: the right assets, captions in sync, title and end cards placed well.
+  4. Only then set the status to **Awaiting User Review**. Never approve or publish without the user.
+- **4K** isn't offered in the UI (the server supports it). On an integrated GPU it would also need about 10 GB of temporary JPEGs.
+
+## 10. Engineering lessons (bugs, tooling, Windows quirks)
+
+- **Mixed CRLF/LF files** (FaceRig.js, StageAnimate.jsx…) made exact-text patches fail. Normalise `\r\n` → `\n`, patch, then restore.
+- **Bash heredocs and backticks mangle JS and Markdown.** Write scripts as files with an editor tool and run them with node.
+- **URL-encoded paths.** `new URL(import.meta.url).pathname` produced a `Production%20Studio` folder. Use `fileURLToPath(import.meta.url)`.
+- **Express route regex** `:id(\\d+)` lost its backslash when written through a shell. Check the route after writing it.
+- **Non-ASCII through the shell** (an en dash) arrived as U+FFFD. Send text with node `fetch` instead of curl from bash.
+- **A server restart is needed** after changing `server/src` (option whitelists such as `LOOK_KEYS`). Values sent before the restart were silently dropped, so re-apply them after restarting.
+- **The test harness** is in `tools/` (no dependencies; Chrome over CDP):
+  - `flow.mjs <outDir> <route> <steps…>`: steps are `click:Text`, `wait:ms`, `built`, `eval:js`, `save:file|js`, `vshot:name`, `shot:name` and `scroll:Text`.
+  - `shots.mjs <episodeId> <outDir> 0.5`: a screenshot in the middle of every shot. The env vars `ONLY=0,4,12`, `TIMES=84.5,85.5` and `GPU=1` narrow it down.
+  - `pages.mjs <outDir> <routes…>`: full-page screenshots.
+- Debug hooks: `window.__sceneEngine.renderAt(t)` and `window.__scenePlayer.seek(t)`.
+- **A diagnostic script can break the thing it measures.** A check script killed the browser and aborted an export that was actually working.
+
+- **Editing JS through scripts:** an apostrophe inside a single-quoted JS string ("ball's") breaks the file, and shell heredocs can turn `
+` into real line breaks inside JS strings. After every scripted edit, run `node --check` or import the module (and build the client) before committing.
+
+## 14. Known limitations and ideas for later
+
+- Faces: no expressions on cue (blinks and singing mouths only). Lip-sync is spelling-based (no phoneme dictionary). Faint traces of the carved smile can show at the mouth corners. Four-legged characters (Mango) keep their painted mouth (his rig has a jaw bone that could be used).
+- Hands: Meshy biped rigs have no finger bones.
+- A stuck export job can only be cleared by restarting the server (no cancel button yet).
+- No hand contact: Mira can't hold the kite string or balloon ribbons. Props have no part animation.
+- Repeated chorus close-ups are still framed similarly. Shot Doctor could flag "same shot as the last chorus".
+- Shot Doctor idea: "action too small to see" when a gesture plays while the character covers less than 25% of the frame height.
+- No water reflections or particles (leaves, sparkles). (Depth of field was added in Project 06 round 3.)
+- No "duplicate project" button yet (Project 06 used a script).
+- 4K export is missing from the UI.
+- Claude token usage isn't tracked.
+
+## 15. Studio standards: approval, archive, evidence and screening (28 November 2026)
+Rules: `docs/standards/STUDIO-STANDARDS.md`. Code: `server/src/standards/`. Test: `tools/checks/standards.mjs` (copy of storage, never the real data).
+
+| What happened | Why | What to do |
+|---|---|---|
+| `studio.sqlite` is committed to git | Anything stored there is pushed | Billing and licensing records go in `governance.sqlite` and `storage/evidence/` (git-ignored, so **only a backup protects them**) |
+| A download route could reach other files in `storage` through a `..` folder name | `path.basename('..')` is still `..` | Validate IDs against their exact shape (64 hex) AND check the resolved path stays inside the folder; test with `%2e%2e` |
+| The server was reachable from the network, with no login | `app.listen(port)` uses every interface | Listen on `127.0.0.1` and `::1`. With only IPv4, `localhost` calls waited about 2 s |
+| Calling read-only files "immutable" would be false | Windows attributes can be removed | Say "tamper-evident"; true immutability needs WORM storage |
+| A manual "passed" could carry to a re-exported video | Results were about a particular video | Tie manual results and reviews to the export job id |
+| Several new screens looked unstyled | A chained shell command stopped at a failed patch, so the CSS was never appended | After chained edits, check each step happened; look at screenshots |
+| A panel opened below a long list and seemed not to work | It was off-screen | Put detail panels above long tables |
+| Automatic checks cannot judge learning, comfort, contact or similarity | They measure only files and numbers | Leave them "manual review required"; never auto-pass |
+| Long work was interruptible | VS Code or a session can stop | Named task folder with `RESUME.md` and a copy-paste prompt, written before coding |
+| Warnings the user asked to see until fixed | A one-time notice is easy to miss | Show it on every stage and on the project list; make its link list exactly what it counts |
+
+### Interface redesign (28 November 2026)
+| What was wrong or happened | Lesson |
+|---|---|
+| ~300 px of stepper, banners and guide sat above every stage | One top bar for stages; required warnings as one compact line; help on demand |
+| A stuck export blocked the next one until a server restart | The cancel route already existed: give it a button |
+| Leaving the Export screen silently killed a long render | Ask before leaving, and offer Stop; tested by really starting a render |
+| Disabled buttons for tools that were never built | Remove them; list unbuilt tools in one folded section |
+| Deleting old CSS by pattern also removed shared classes (status dots) | After removing styles, search the code for each removed class |
+| Screenshots taken before data loaded said "Nothing open" | Show "Checking…" until loaded; never show an all-clear early |
+| The World Style description could not be found after the redesign | Keep the most important page first and one click away; a hidden-scrollbar tab row can hide the last tab |
+
+### Engine notes
+- The committed `Toon.js` did not compile: a `//` note added mid-line after the version 3 render swallowed a closing brace, and the old built client hid it. After ANY engine edit, even a comment, run `node --check` and build the client before committing.
+
+## Channel watermark (user, 29 November 2026; required from now on)
+- Every new video: `look.watermark: true` (`drawWatermark` in `captions.js`; new projects get it automatically; direction scripts must not drop it).
+- Place: top-left, about 3.2% of frame height. Bottom-right is YouTube's own channel badge, top-right its info button, bottom the captions and player controls. Web guidance is from blogs, not official YouTube advice; check on a phone.
+- Check before delivery: no overlap with the title card, faces or the named object.

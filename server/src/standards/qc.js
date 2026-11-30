@@ -27,7 +27,7 @@ export const QC_ITEMS = [
   I('characters', 'Animation', 'Character identity is consistent across shots'),
   I('movement', 'Animation', 'Movements are smooth, readable and slow enough to copy'),
   I('lipsync', 'Animation', 'Lip-sync and actions are accurate'),
-  I('clipping', 'Animation', 'No clipping, floating or foot sliding (run tools/testing/clearance.mjs and look)'),
+  I('clipping', 'Animation', 'No clipping, floating or foot sliding (run tools/checks/clearance.mjs and look)'),
   I('contact', 'Animation', 'Hands, feet and playground equipment contact is believable and safe'),
   I('full-review', 'Animation', 'Complete shots, transitions and final frames reviewed in the finished video'),
   I('direction', 'Direction', 'The approved creative direction is followed'),

@@ -337,6 +337,7 @@ app.post('/api/episodes', h((req) => {
       (c.description_template || '').replaceAll('{title}', b.title.trim()),
       JSON.stringify(c.caption_style || DEFAULT_CHANNEL.caption_style));
     const eid = r.lastInsertRowid;
+    run('UPDATE episodes SET look=? WHERE id=?', JSON.stringify({ watermark: true }), eid); // every new video carries the channel watermark
     // Reuse cast: each item is pinned to its latest APPROVED version (or the one given).
     for (const it of b.cast || []) {
       const vid = it.version_id || one(`SELECT id FROM item_versions WHERE item_id=? AND status='approved' ORDER BY id DESC LIMIT 1`, it.item_id)?.id || null;

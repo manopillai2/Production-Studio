@@ -446,7 +446,7 @@ export function registerStudio(app, ctx) {
   // ---- Landscapes in My World (a copy of everything around a scenery: World Style → project → place) ----
   const fullLandscape = (c) => { const ep = one('SELECT * FROM episodes WHERE id=?', c.episode_id); const own = landscapeOf(c);
     const look = { ...getSetting('world_look', {}), ...lookOf(ep), ...Object.fromEntries(Object.entries(own).filter(([k]) => !['time_of_day', 'why'].includes(k))) };
-    for (const k of ['title_card', 'end_card', 'end_text', 'karaoke', 'transition', 'fade_in_out', 'title_text']) delete look[k]; // video settings, not landscape
+    for (const k of ['watermark', 'title_card', 'end_card', 'end_text', 'karaoke', 'transition', 'fade_in_out', 'title_text']) delete look[k]; // video settings, not landscape
     return { look, time_of_day: own.time_of_day || 'day', why: own.why || '', roles: currentProfile().roles }; };
   const landscapeHash = (c) => crypto.createHash('sha1').update(JSON.stringify(fullLandscape(c))).digest('hex').slice(0, 16);
   const landscapeSaved = (c) => {
@@ -874,7 +874,7 @@ export function registerStudio(app, ctx) {
     const o = { ...prev };
     for (const [k, opts] of Object.entries(LOOK_KEYS)) if (k in b) { if (opts.includes(b[k])) o[k] = b[k]; else if (b[k] === '' || b[k] === null) delete o[k]; }
     for (const k of ['ground', 'hill_tint']) if (k in b) { if (/^#[0-9a-f]{6}$/i.test(b[k] || '')) o[k] = b[k]; else delete o[k]; }
-    for (const k of ['title_card', 'end_card', 'karaoke', 'fade_in_out']) if (k in b) o[k] = !!b[k];
+    for (const k of ['title_card', 'end_card', 'karaoke', 'fade_in_out', 'watermark']) if (k in b) o[k] = !!b[k];
     for (const k of ['title_text', 'end_text']) if (k in b) o[k] = String(b[k] || '').slice(0, 120);
     if ('end_seconds' in b) { const n = Number(b.end_seconds); if (n >= 2 && n <= 15) o.end_seconds = n; else delete o.end_seconds; }
     if ('title_seconds' in b) { const n = Number(b.title_seconds); if (n >= 1.2 && n <= 5) o.title_seconds = n; else delete o.title_seconds; }
