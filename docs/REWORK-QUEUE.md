@@ -13,7 +13,7 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 |---|---|---|---|---|
 | 0 | Little by Little V4 final with channel package, commit + push | episode 28 | same | DONE 30 Nov: final verified, committed, pushed |
 | 1 | Orange Peel Prayer | episode 24 | **Bunny and Robin's Christmas** (user's rename) | DONE 30 Nov: episode 29, committed and pushed |
-| 2 | What's Beneath the Christmas Tree? | episode 23 | same | to do |
+| 2 | What's Beneath the Christmas Tree? | episode 23 | same | DONE 30 Nov: episode 30, committed and pushed |
 | 3 | My Little Home (latest) | episode 20 (Starlight Show) | same | to do |
 | 4 | Mira and Mango: Playground Party! (latest) | episode 17 | same | to do |
 | 5 | Riding over the Rainbow Hill | episode 15 (no video yet) | same | to do: check what exists first |
@@ -35,3 +35,5 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 - 30 Nov ~02:00: StageExport.jsx edited (fresh engine every 500 frames) but NOT built yet; after project 1 render ends: npx vite build, then verify frames at 499/500 look identical in the next render.
 - 30 Nov 02:00: second stall at 1,801. Built the exporter fix and restarted (log export29c.log, pid 13156).
 - 30 Nov ~03:05: render with engine-reset fix gave BLACK textures after ~2,000 frames (rejected, StageExport reverted). New: tools/render/export-segments.mjs (fresh Chrome every 600 frames, one job). Rendering 29 with it (log seg29.log, pid 14128). ALWAYS check late frames of every render.
+- 30 Nov ~03:55: project 2 = episode 30 (version4.mjs in ep21-23). A check run was stopped by Claude Code for low memory. Pending: re-run 'node version4.mjs' (loosens 4 framings, moves Leo off the kitten), then shot sheet + checks, run DETACHED, one at a time.
+- 30 Nov ~04:15: episode 30 checks: quality clean; clearance 5 cm kitten stroke contact; motion flags are the train ride (seated) + 2 head turns eased. 4K segmented render started (seg30.log, pid 17004). Next: finish.mjs 30 Whats-Beneath-the-Christmas-Tree-v4-4K.mp4, thumbnail, review file, commit, push.

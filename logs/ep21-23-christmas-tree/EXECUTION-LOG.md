@@ -29,3 +29,5 @@
 - Reviewed from sampled frames only; sound and motion not heard or watched.
 - Found in review, not fixed: a red shoe pokes out under the toy train between the wheels (~69 s, side view; check all ride shots).
 - Shot Doctor notes: tree/characters cut off or out of frame in several shots, repeated "full" framing, shot 34 long still camera.
+## 30 November: rework version 4 (episode 30)
+version4.mjs; segmented render 7,293 s (low memory); delivered. See projects/ep21-23-christmas-tree/REWORK-REVIEW.md.
