@@ -80,3 +80,5 @@ All 7 assets checked on the Meshy thumbnails (contact sheet), approved and saved
 
 ## Round 6 (28 Nov 2026): user review fixes, 4K only
 See FINAL-REPORT.md and LEARNINGS "Project 07 round 6". Meshy calls this round: 0. One 4K render stalled (memory) and was re-run.
+## 30 November: Starlight version 2 (episode 31)
+starlight2-make.mjs; render resumed once after a stall (5,799 s). See REWORK-REVIEW.md.

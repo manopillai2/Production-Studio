@@ -1,12 +1,13 @@
 // 4K export in pieces, each in a fresh headless Chrome, into ONE render job. On this 7.6 GB machine one browser stalls
 // after ~1,500-1,800 heavy frames, and resetting the 3D engine inside one browser produced black textures.
-// usage: node tools/render/export-segments.mjs <episodeId> [4k|1080p] [framesPerBrowser]
+// usage: node tools/render/export-segments.mjs <episodeId> [4k|1080p] [framesPerBrowser] [resumeJobId resumeFrame]
+// A piece that stops moving for 5 minutes is started again in a new browser (frames already sent are kept).
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
-const [ep, res = '4k', per = '600'] = process.argv.slice(2); const SEG = Number(per); const B = 'http://localhost:5175';
+const [ep, res = '4k', per = '600', resumeJob, resumeFrom] = process.argv.slice(2); const SEG = Number(per); const B = 'http://localhost:5175';
 if (!ep) throw new Error('usage: export-segments.mjs <episodeId> [4k] [framesPerBrowser]');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const api = async (u) => (await fetch(B + u)).json();
@@ -37,7 +38,7 @@ async function segment(from, jobId) {
       if (s.phase && s.phase !== last) { last = s.phase; moved = Date.now(); started = true; console.log(`[${from}] ${s.phase}`); }
       if (s.done) return { jobId: s.done, finished: false };
       if (started && !s.busy) return { jobId: s.job || jobId, finished: true };
-      if (Date.now() - moved > 12 * 60000) throw new Error(`stalled at "${last}" ${s.err}`);
+      if (!s.phase.startsWith('Encoding') && Date.now() - moved > 5 * 60000) throw new Error(`stalled at "${last}" ${s.err}`);
     }
   } finally {
     if (errors.length) console.log('PAGE ERRORS:', [...new Set(errors)].join(' | '));
@@ -45,9 +46,14 @@ async function segment(from, jobId) {
   }
 }
 
-const t0 = Date.now(); let jobId = null; let from = 0;
+const t0 = Date.now(); let jobId = resumeJob ? Number(resumeJob) : null; let from = Number(resumeFrom || 0); let tries = 0;
 for (;;) {
-  const r = await segment(from, jobId); jobId = r.jobId; if (r.finished) break; from += SEG;
+  let r;
+  try { r = await segment(from, jobId); } catch (e) {
+    console.log(`[${from}] retry after: ${e.message}`); if (++tries > 4) throw e;
+    jobId ||= (await api(`/api/episodes/${ep}`)).renders.find((j) => j.status === 'running')?.id || null; await sleep(20000); continue;
+  }
+  tries = 0; jobId = r.jobId; if (r.finished) break; from += SEG;
 }
 const job = (await api(`/api/episodes/${ep}`)).renders.find((j) => j.id === jobId);
 console.log(job?.status === 'done' ? `finished in ${Math.round((Date.now() - t0) / 1000)} s` : `FAILED job ${jobId}: ${job?.status} ${job?.message || ''}`);

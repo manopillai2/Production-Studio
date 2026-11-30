@@ -107,3 +107,4 @@ For every new video and every rework:
 - One headless browser stalls after ~1,500-1,800 heavy frames (8-11 GB used). Use `node tools/render/export-segments.mjs <ep> 4k 600`: fresh Chrome per 600 frames, one job. 3,576 frames took 24 min (a stalled single run never finished).
 - Do NOT dispose and rebuild the engine inside one browser: textures turn black after a few rebuilds.
 - A decode check does not catch black pictures. `finish.mjs` reports `dark_seconds`; also look at LATE frames before delivering.
+- Stuck piece: `export-segments.mjs` now restarts a piece that stops for 5 minutes and can resume: `export-segments.mjs <ep> 4k 400 <jobId> <frame>`. 400-frame pieces worked best for long videos.

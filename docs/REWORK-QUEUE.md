@@ -14,9 +14,9 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 | 0 | Little by Little V4 final with channel package, commit + push | episode 28 | same | DONE 30 Nov: final verified, committed, pushed |
 | 1 | Orange Peel Prayer | episode 24 | **Bunny and Robin's Christmas** (user's rename) | DONE 30 Nov: episode 29, committed and pushed |
 | 2 | What's Beneath the Christmas Tree? | episode 23 | same | DONE 30 Nov: episode 30, committed and pushed |
-| 3 | My Little Home (latest) | episode 20 (Starlight Show) | same | to do |
+| 3 | My Little Home (latest) | episode 20 (Starlight Show) | same | DONE 30 Nov: episode 31, committed and pushed |
 | 4 | Mira and Mango: Playground Party! (latest) | episode 17 | same | to do |
-| 5 | Riding over the Rainbow Hill | episode 15 (no video yet) | same | to do: check what exists first |
+| 5 | Riding over the Rainbow Hill | episode 15 (no video yet) | same | DROPPED by the user, 30 Nov ~08:25 |
 
 ## Per-project steps
 1. Read `docs/learnings/INDEX.md`, the project's notes/log and its open items. Watch frames of the delivered video.
@@ -37,3 +37,5 @@ Not allowed without the user: approval, publishing, paid generation (Meshy etc.)
 - 30 Nov ~03:05: render with engine-reset fix gave BLACK textures after ~2,000 frames (rejected, StageExport reverted). New: tools/render/export-segments.mjs (fresh Chrome every 600 frames, one job). Rendering 29 with it (log seg29.log, pid 14128). ALWAYS check late frames of every render.
 - 30 Nov ~03:55: project 2 = episode 30 (version4.mjs in ep21-23). A check run was stopped by Claude Code for low memory. Pending: re-run 'node version4.mjs' (loosens 4 framings, moves Leo off the kitten), then shot sheet + checks, run DETACHED, one at a time.
 - 30 Nov ~04:15: episode 30 checks: quality clean; clearance 5 cm kitten stroke contact; motion flags are the train ride (seated) + 2 head turns eased. 4K segmented render started (seg30.log, pid 17004). Next: finish.mjs 30 Whats-Beneath-the-Christmas-Tree-v4-4K.mp4, thumbnail, review file, commit, push.
+- 30 Nov ~06:40: project 3 = episode 31 (starlight2-make.mjs). Quality: one 0.6 s shot (as before), edges fixed; clearance 5 cm seated contact on the sofa. 4K render started (seg31.log, pid 9360). Next: finish.mjs 31 My-Little-Home-Starlight-v2-4K.mp4.
+- 30 Nov ~07:05: episode 31 render slowed to a stop at frame ~820; resumed job 160 from 600 with 400-frame pieces and retry (seg31b.log, pid 24504). Resume syntax: export-segments.mjs 31 4k 400 <job> <frame>.
