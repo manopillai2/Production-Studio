@@ -1,0 +1,1866 @@
+{
+ "duration": 203.252,
+ "lines": [
+  {
+   "i": 0,
+   "text": "I'll stand our tree up straight and tall,",
+   "who": "daddy",
+   "matched": 8,
+   "total": 8,
+   "start": 19.753,
+   "end": 22.633,
+   "words": [
+    {
+     "w": "ill",
+     "start": 19.753,
+     "end": 20.553
+    },
+    {
+     "w": "stand",
+     "start": 20.553,
+     "end": 20.733
+    },
+    {
+     "w": "our",
+     "start": 20.733,
+     "end": 20.973
+    },
+    {
+     "w": "tree",
+     "start": 20.973,
+     "end": 21.213
+    },
+    {
+     "w": "up",
+     "start": 21.213,
+     "end": 21.493
+    },
+    {
+     "w": "straight",
+     "start": 21.493,
+     "end": 21.833
+    },
+    {
+     "w": "and",
+     "start": 21.833,
+     "end": 22.233
+    },
+    {
+     "w": "tall",
+     "start": 22.233,
+     "end": 22.633
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "I'll spread the branches, one and all.",
+   "who": "mommy",
+   "matched": 7,
+   "total": 7,
+   "start": 22.633,
+   "end": 25.213,
+   "words": [
+    {
+     "w": "ill",
+     "start": 22.633,
+     "end": 23.153
+    },
+    {
+     "w": "spread",
+     "start": 23.153,
+     "end": 23.353
+    },
+    {
+     "w": "the",
+     "start": 23.353,
+     "end": 23.553
+    },
+    {
+     "w": "branches",
+     "start": 23.553,
+     "end": 23.973
+    },
+    {
+     "w": "one",
+     "start": 23.973,
+     "end": 24.493
+    },
+    {
+     "w": "and",
+     "start": 24.493,
+     "end": 24.813
+    },
+    {
+     "w": "all",
+     "start": 24.813,
+     "end": 25.213
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "We'll hang the bows and ribbons red!",
+   "who": "toddlers",
+   "matched": 7,
+   "total": 7,
+   "start": 25.213,
+   "end": 27.793,
+   "words": [
+    {
+     "w": "well",
+     "start": 25.213,
+     "end": 25.853
+    },
+    {
+     "w": "hang",
+     "start": 25.853,
+     "end": 26.033
+    },
+    {
+     "w": "the",
+     "start": 26.033,
+     "end": 26.233
+    },
+    {
+     "w": "bows",
+     "start": 26.233,
+     "end": 26.493
+    },
+    {
+     "w": "and",
+     "start": 26.493,
+     "end": 26.753
+    },
+    {
+     "w": "ribbons",
+     "start": 26.753,
+     "end": 27.393
+    },
+    {
+     "w": "red",
+     "start": 27.393,
+     "end": 27.793
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Baby peeks from the cradle bed.",
+   "who": "mommy",
+   "matched": 6,
+   "total": 6,
+   "start": 27.793,
+   "end": 30.373,
+   "words": [
+    {
+     "w": "baby",
+     "start": 27.793,
+     "end": 28.413
+    },
+    {
+     "w": "peeks",
+     "start": 28.413,
+     "end": 28.993
+    },
+    {
+     "w": "from",
+     "start": 28.993,
+     "end": 29.233
+    },
+    {
+     "w": "the",
+     "start": 29.233,
+     "end": 29.393
+    },
+    {
+     "w": "cradle",
+     "start": 29.393,
+     "end": 29.813
+    },
+    {
+     "w": "bed",
+     "start": 29.813,
+     "end": 30.373
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Twinkle, jingle, here we go!",
+   "who": "chorus",
+   "matched": 5,
+   "total": 5,
+   "start": 30.373,
+   "end": 32.953,
+   "words": [
+    {
+     "w": "twinkle",
+     "start": 30.373,
+     "end": 31.093
+    },
+    {
+     "w": "jingle",
+     "start": 31.093,
+     "end": 31.793
+    },
+    {
+     "w": "here",
+     "start": 31.793,
+     "end": 32.213
+    },
+    {
+     "w": "we",
+     "start": 32.213,
+     "end": 32.553
+    },
+    {
+     "w": "go",
+     "start": 32.553,
+     "end": 32.953
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Little by little, watch it glow!",
+   "who": "chorus",
+   "matched": 6,
+   "total": 6,
+   "start": 32.953,
+   "end": 35.513,
+   "words": [
+    {
+     "w": "little",
+     "start": 32.953,
+     "end": 33.473
+    },
+    {
+     "w": "by",
+     "start": 33.473,
+     "end": 33.813
+    },
+    {
+     "w": "little",
+     "start": 33.813,
+     "end": 34.293
+    },
+    {
+     "w": "watch",
+     "start": 34.293,
+     "end": 34.793
+    },
+    {
+     "w": "it",
+     "start": 34.793,
+     "end": 35.113
+    },
+    {
+     "w": "glow",
+     "start": 35.113,
+     "end": 35.513
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Clap your hands, one, two, three,",
+   "who": "chorus",
+   "matched": 6,
+   "total": 6,
+   "start": 35.513,
+   "end": 38.053,
+   "words": [
+    {
+     "w": "clap",
+     "start": 35.513,
+     "end": 36.113
+    },
+    {
+     "w": "your",
+     "start": 36.113,
+     "end": 36.353
+    },
+    {
+     "w": "hands",
+     "start": 36.353,
+     "end": 36.913
+    },
+    {
+     "w": "one",
+     "start": 37.073,
+     "end": 37.293
+    },
+    {
+     "w": "two",
+     "start": 37.593,
+     "end": 37.613
+    },
+    {
+     "w": "three",
+     "start": 37.933,
+     "end": 38.053
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Shine, shine, little Christmas tree!",
+   "who": "chorus",
+   "matched": 5,
+   "total": 5,
+   "start": 38.593,
+   "end": 40.613,
+   "words": [
+    {
+     "w": "shine",
+     "start": 38.593,
+     "end": 38.733
+    },
+    {
+     "w": "shine",
+     "start": 39.113,
+     "end": 39.253
+    },
+    {
+     "w": "little",
+     "start": 39.413,
+     "end": 39.553
+    },
+    {
+     "w": "christmas",
+     "start": 39.553,
+     "end": 40.133
+    },
+    {
+     "w": "tree",
+     "start": 40.133,
+     "end": 40.613
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Golden bells go ding, ding, ding!",
+   "who": "toddler1",
+   "matched": 6,
+   "total": 6,
+   "start": 41.173,
+   "end": 43.093,
+   "words": [
+    {
+     "w": "golden",
+     "start": 41.173,
+     "end": 41.413
+    },
+    {
+     "w": "bells",
+     "start": 41.413,
+     "end": 41.813
+    },
+    {
+     "w": "go",
+     "start": 41.813,
+     "end": 42.133
+    },
+    {
+     "w": "ding",
+     "start": 42.133,
+     "end": 42.453
+    },
+    {
+     "w": "ding",
+     "start": 42.633,
+     "end": 42.673
+    },
+    {
+     "w": "ding",
+     "start": 42.893,
+     "end": 43.093
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Silver bells go ring, ring, ring!",
+   "who": "toddler2",
+   "matched": 6,
+   "total": 6,
+   "start": 43.393,
+   "end": 45.753,
+   "words": [
+    {
+     "w": "silver",
+     "start": 43.393,
+     "end": 43.913
+    },
+    {
+     "w": "bells",
+     "start": 43.913,
+     "end": 44.393
+    },
+    {
+     "w": "go",
+     "start": 44.393,
+     "end": 44.713
+    },
+    {
+     "w": "ring",
+     "start": 44.713,
+     "end": 44.993
+    },
+    {
+     "w": "ring",
+     "start": 45.233,
+     "end": 45.313
+    },
+    {
+     "w": "ring",
+     "start": 45.413,
+     "end": 45.753
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Hang one high and hang one low,",
+   "who": "mommy",
+   "matched": 7,
+   "total": 7,
+   "start": 45.993,
+   "end": 48.253,
+   "words": [
+    {
+     "w": "hang",
+     "start": 45.993,
+     "end": 46.273
+    },
+    {
+     "w": "one",
+     "start": 46.273,
+     "end": 46.593
+    },
+    {
+     "w": "high",
+     "start": 46.593,
+     "end": 47.073
+    },
+    {
+     "w": "and",
+     "start": 47.073,
+     "end": 47.333
+    },
+    {
+     "w": "hang",
+     "start": 47.333,
+     "end": 47.553
+    },
+    {
+     "w": "one",
+     "start": 47.553,
+     "end": 47.873
+    },
+    {
+     "w": "low",
+     "start": 47.873,
+     "end": 48.253
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Hear them jingle as we go!",
+   "who": "daddy",
+   "matched": 6,
+   "total": 6,
+   "start": 48.513,
+   "end": 50.773,
+   "words": [
+    {
+     "w": "hear",
+     "start": 48.513,
+     "end": 48.833
+    },
+    {
+     "w": "them",
+     "start": 48.833,
+     "end": 49.173
+    },
+    {
+     "w": "jingle",
+     "start": 49.173,
+     "end": 49.633
+    },
+    {
+     "w": "as",
+     "start": 49.633,
+     "end": 50.133
+    },
+    {
+     "w": "we",
+     "start": 50.133,
+     "end": 50.473
+    },
+    {
+     "w": "go",
+     "start": 50.473,
+     "end": 50.773
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "A round red ball goes on the tree,",
+   "who": "toddler1",
+   "matched": 8,
+   "total": 8,
+   "start": 50.953,
+   "end": 53.353,
+   "words": [
+    {
+     "w": "a",
+     "start": 50.953,
+     "end": 51.173
+    },
+    {
+     "w": "round",
+     "start": 51.173,
+     "end": 51.453
+    },
+    {
+     "w": "red",
+     "start": 51.453,
+     "end": 51.693
+    },
+    {
+     "w": "ball",
+     "start": 51.693,
+     "end": 52.073
+    },
+    {
+     "w": "goes",
+     "start": 52.073,
+     "end": 52.373
+    },
+    {
+     "w": "on",
+     "start": 52.373,
+     "end": 52.713
+    },
+    {
+     "w": "the",
+     "start": 52.713,
+     "end": 52.973
+    },
+    {
+     "w": "tree",
+     "start": 52.973,
+     "end": 53.353
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "A little blue bow for you and me!",
+   "who": "toddler2",
+   "matched": 8,
+   "total": 8,
+   "start": 53.553,
+   "end": 55.893,
+   "words": [
+    {
+     "w": "a",
+     "start": 53.553,
+     "end": 53.773
+    },
+    {
+     "w": "little",
+     "start": 53.773,
+     "end": 53.993
+    },
+    {
+     "w": "blue",
+     "start": 53.993,
+     "end": 54.273
+    },
+    {
+     "w": "bow",
+     "start": 54.273,
+     "end": 54.553
+    },
+    {
+     "w": "for",
+     "start": 54.553,
+     "end": 54.913
+    },
+    {
+     "w": "you",
+     "start": 54.913,
+     "end": 55.253
+    },
+    {
+     "w": "and",
+     "start": 55.253,
+     "end": 55.573
+    },
+    {
+     "w": "me",
+     "start": 55.573,
+     "end": 55.893
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "A candy cane with stripes of white,",
+   "who": "mommy",
+   "matched": 7,
+   "total": 7,
+   "start": 56.053,
+   "end": 58.433,
+   "words": [
+    {
+     "w": "a",
+     "start": 56.053,
+     "end": 56.293
+    },
+    {
+     "w": "candy",
+     "start": 56.293,
+     "end": 56.753
+    },
+    {
+     "w": "cane",
+     "start": 56.753,
+     "end": 57.133
+    },
+    {
+     "w": "with",
+     "start": 57.133,
+     "end": 57.353
+    },
+    {
+     "w": "stripes",
+     "start": 57.353,
+     "end": 57.733
+    },
+    {
+     "w": "of",
+     "start": 57.733,
+     "end": 58.093
+    },
+    {
+     "w": "white",
+     "start": 58.093,
+     "end": 58.433
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "A snowflake sparkling in the light!",
+   "who": "daddy",
+   "matched": 6,
+   "total": 6,
+   "start": 58.573,
+   "end": 61.073,
+   "words": [
+    {
+     "w": "a",
+     "start": 58.573,
+     "end": 58.673
+    },
+    {
+     "w": "snowflake",
+     "start": 58.673,
+     "end": 59.273
+    },
+    {
+     "w": "sparkling",
+     "start": 59.273,
+     "end": 59.773
+    },
+    {
+     "w": "in",
+     "start": 59.773,
+     "end": 60.333
+    },
+    {
+     "w": "the",
+     "start": 60.333,
+     "end": 60.653
+    },
+    {
+     "w": "light",
+     "start": 60.653,
+     "end": 61.073
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Twinkle, jingle, here we go!",
+   "who": "chorus",
+   "matched": 5,
+   "total": 5,
+   "start": 64.027,
+   "end": 66.207,
+   "words": [
+    {
+     "w": "twinkle",
+     "start": 64.027,
+     "end": 64.347
+    },
+    {
+     "w": "jingle",
+     "start": 64.667,
+     "end": 64.987
+    },
+    {
+     "w": "here",
+     "start": 65.207,
+     "end": 65.467
+    },
+    {
+     "w": "we",
+     "start": 65.467,
+     "end": 65.807
+    },
+    {
+     "w": "go",
+     "start": 65.807,
+     "end": 66.207
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "Little by little, watch it glow!",
+   "who": "chorus",
+   "matched": 6,
+   "total": 6,
+   "start": 66.207,
+   "end": 68.687,
+   "words": [
+    {
+     "w": "little",
+     "start": 66.207,
+     "end": 66.747
+    },
+    {
+     "w": "by",
+     "start": 66.747,
+     "end": 67.067
+    },
+    {
+     "w": "little",
+     "start": 67.067,
+     "end": 67.567
+    },
+    {
+     "w": "watch",
+     "start": 67.947,
+     "end": 68.027
+    },
+    {
+     "w": "it",
+     "start": 68.027,
+     "end": 68.327
+    },
+    {
+     "w": "glow",
+     "start": 68.327,
+     "end": 68.687
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Clap your hands, one, two, three,",
+   "who": "chorus",
+   "matched": 6,
+   "total": 6,
+   "start": 68.687,
+   "end": 71.267,
+   "words": [
+    {
+     "w": "clap",
+     "start": 68.687,
+     "end": 69.287
+    },
+    {
+     "w": "your",
+     "start": 69.287,
+     "end": 69.587
+    },
+    {
+     "w": "hands",
+     "start": 69.587,
+     "end": 70.127
+    },
+    {
+     "w": "one",
+     "start": 70.427,
+     "end": 70.507
+    },
+    {
+     "w": "two",
+     "start": 70.767,
+     "end": 70.807
+    },
+    {
+     "w": "three",
+     "start": 71.227,
+     "end": 71.267
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Shine, shine, little Christmas tree!",
+   "who": "chorus",
+   "matched": 5,
+   "total": 5,
+   "start": 71.267,
+   "end": 73.847,
+   "words": [
+    {
+     "w": "shine",
+     "start": 71.267,
+     "end": 71.887
+    },
+    {
+     "w": "shine",
+     "start": 72.367,
+     "end": 72.427
+    },
+    {
+     "w": "little",
+     "start": 72.567,
+     "end": 72.747
+    },
+    {
+     "w": "christmas",
+     "start": 72.747,
+     "end": 73.307
+    },
+    {
+     "w": "tree",
+     "start": 73.307,
+     "end": 73.847
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "I'll switch the lights on, watch them glow!",
+   "who": "daddy",
+   "matched": 8,
+   "total": 8,
+   "start": 81.164,
+   "end": 83.984,
+   "words": [
+    {
+     "w": "ill",
+     "start": 81.164,
+     "end": 81.804
+    },
+    {
+     "w": "switch",
+     "start": 81.804,
+     "end": 82.004
+    },
+    {
+     "w": "the",
+     "start": 82.004,
+     "end": 82.384
+    },
+    {
+     "w": "lights",
+     "start": 82.384,
+     "end": 82.664
+    },
+    {
+     "w": "on",
+     "start": 82.664,
+     "end": 83.024
+    },
+    {
+     "w": "watch",
+     "start": 83.104,
+     "end": 83.244
+    },
+    {
+     "w": "them",
+     "start": 83.244,
+     "end": 83.624
+    },
+    {
+     "w": "glow",
+     "start": 83.624,
+     "end": 83.984
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "One, two, three, in a little row!",
+   "who": "toddlers",
+   "matched": 7,
+   "total": 7,
+   "start": 83.984,
+   "end": 86.524,
+   "words": [
+    {
+     "w": "one",
+     "start": 83.984,
+     "end": 84.604
+    },
+    {
+     "w": "two",
+     "start": 84.864,
+     "end": 84.904
+    },
+    {
+     "w": "three",
+     "start": 85.224,
+     "end": 85.284
+    },
+    {
+     "w": "in",
+     "start": 85.404,
+     "end": 85.504
+    },
+    {
+     "w": "a",
+     "start": 85.504,
+     "end": 85.684
+    },
+    {
+     "w": "little",
+     "start": 85.684,
+     "end": 86.104
+    },
+    {
+     "w": "row",
+     "start": 86.104,
+     "end": 86.524
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Red and yellow, green and blue!",
+   "who": "toddlers",
+   "matched": 6,
+   "total": 6,
+   "start": 86.524,
+   "end": 89.164,
+   "words": [
+    {
+     "w": "red",
+     "start": 86.524,
+     "end": 87.244
+    },
+    {
+     "w": "and",
+     "start": 87.244,
+     "end": 87.484
+    },
+    {
+     "w": "yellow",
+     "start": 87.484,
+     "end": 87.884
+    },
+    {
+     "w": "green",
+     "start": 88.364,
+     "end": 88.444
+    },
+    {
+     "w": "and",
+     "start": 88.444,
+     "end": 88.744
+    },
+    {
+     "w": "blue",
+     "start": 88.744,
+     "end": 89.164
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Ooh! Ahh!",
+   "who": "baby",
+   "matched": 2,
+   "total": 2,
+   "start": 89.164,
+   "end": 90.584,
+   "words": [
+    {
+     "w": "ooh",
+     "start": 89.164,
+     "end": 89.944
+    },
+    {
+     "w": "ahh",
+     "start": 90.344,
+     "end": 90.584
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Baby claps and giggles too!",
+   "who": "mommy",
+   "matched": 5,
+   "total": 5,
+   "start": 91.084,
+   "end": 92.944,
+   "words": [
+    {
+     "w": "baby",
+     "start": 91.084,
+     "end": 91.084
+    },
+    {
+     "w": "claps",
+     "start": 91.084,
+     "end": 91.684
+    },
+    {
+     "w": "and",
+     "start": 91.684,
+     "end": 91.964
+    },
+    {
+     "w": "giggles",
+     "start": 91.964,
+     "end": 92.464
+    },
+    {
+     "w": "too",
+     "start": 92.464,
+     "end": 92.944
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Our tree looks lovely, don't you see?",
+   "who": "mommy",
+   "matched": 7,
+   "total": 7,
+   "start": 95.498,
+   "end": 98.018,
+   "words": [
+    {
+     "w": "our",
+     "start": 95.498,
+     "end": 95.818
+    },
+    {
+     "w": "tree",
+     "start": 95.818,
+     "end": 96.078
+    },
+    {
+     "w": "looks",
+     "start": 96.078,
+     "end": 96.358
+    },
+    {
+     "w": "lovely",
+     "start": 96.358,
+     "end": 96.958
+    },
+    {
+     "w": "dont",
+     "start": 97.118,
+     "end": 97.398
+    },
+    {
+     "w": "you",
+     "start": 97.398,
+     "end": 97.638
+    },
+    {
+     "w": "see",
+     "start": 97.638,
+     "end": 98.018
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "But something's missing from our tree!",
+   "who": "mommy",
+   "matched": 6,
+   "total": 6,
+   "start": 98.178,
+   "end": 100.618,
+   "words": [
+    {
+     "w": "but",
+     "start": 98.178,
+     "end": 98.298
+    },
+    {
+     "w": "somethings",
+     "start": 98.298,
+     "end": 99.018
+    },
+    {
+     "w": "missing",
+     "start": 99.018,
+     "end": 99.458
+    },
+    {
+     "w": "from",
+     "start": 99.458,
+     "end": 99.878
+    },
+    {
+     "w": "our",
+     "start": 99.878,
+     "end": 100.218
+    },
+    {
+     "w": "tree",
+     "start": 100.218,
+     "end": 100.618
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "A golden star! We know, we know!",
+   "who": "toddlers",
+   "matched": 7,
+   "total": 7,
+   "start": 100.618,
+   "end": 103.158,
+   "words": [
+    {
+     "w": "a",
+     "start": 100.618,
+     "end": 100.878
+    },
+    {
+     "w": "golden",
+     "start": 100.878,
+     "end": 101.338
+    },
+    {
+     "w": "star",
+     "start": 101.338,
+     "end": 101.938
+    },
+    {
+     "w": "we",
+     "start": 101.938,
+     "end": 102.258
+    },
+    {
+     "w": "know",
+     "start": 102.258,
+     "end": 102.518
+    },
+    {
+     "w": "we",
+     "start": 102.558,
+     "end": 102.778
+    },
+    {
+     "w": "know",
+     "start": 102.778,
+     "end": 103.158
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Come, little baby, up we go!",
+   "who": "daddy",
+   "matched": 6,
+   "total": 6,
+   "start": 103.158,
+   "end": 105.818,
+   "words": [
+    {
+     "w": "come",
+     "start": 103.158,
+     "end": 103.618
+    },
+    {
+     "w": "little",
+     "start": 103.618,
+     "end": 103.978
+    },
+    {
+     "w": "baby",
+     "start": 103.978,
+     "end": 104.498
+    },
+    {
+     "w": "up",
+     "start": 104.538,
+     "end": 104.978
+    },
+    {
+     "w": "we",
+     "start": 104.978,
+     "end": 105.338
+    },
+    {
+     "w": "go",
+     "start": 105.338,
+     "end": 105.818
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Here's your star, hold it with care,",
+   "who": "daddy",
+   "matched": 7,
+   "total": 7,
+   "start": 113.423,
+   "end": 117.863,
+   "words": [
+    {
+     "w": "heres",
+     "start": 113.423,
+     "end": 114.363
+    },
+    {
+     "w": "your",
+     "start": 114.363,
+     "end": 114.683
+    },
+    {
+     "w": "star",
+     "start": 114.683,
+     "end": 115.583
+    },
+    {
+     "w": "hold",
+     "start": 115.883,
+     "end": 116.203
+    },
+    {
+     "w": "it",
+     "start": 116.203,
+     "end": 116.623
+    },
+    {
+     "w": "with",
+     "start": 116.623,
+     "end": 117.043
+    },
+    {
+     "w": "care",
+     "start": 117.043,
+     "end": 117.863
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "I'll lift you up, we're almost there!",
+   "who": "daddy",
+   "matched": 7,
+   "total": 7,
+   "start": 117.863,
+   "end": 123.103,
+   "words": [
+    {
+     "w": "ill",
+     "start": 117.863,
+     "end": 118.843
+    },
+    {
+     "w": "lift",
+     "start": 118.843,
+     "end": 119.123
+    },
+    {
+     "w": "you",
+     "start": 119.123,
+     "end": 119.703
+    },
+    {
+     "w": "up",
+     "start": 119.703,
+     "end": 120.163
+    },
+    {
+     "w": "were",
+     "start": 120.923,
+     "end": 121.263
+    },
+    {
+     "w": "almost",
+     "start": 121.263,
+     "end": 122.163
+    },
+    {
+     "w": "there",
+     "start": 122.163,
+     "end": 123.103
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Baby sets the star on top, so high!",
+   "who": "mommy",
+   "matched": 8,
+   "total": 8,
+   "start": 128.176,
+   "end": 133.176,
+   "words": [
+    {
+     "w": "baby",
+     "start": 128.176,
+     "end": 128.616
+    },
+    {
+     "w": "sets",
+     "start": 128.616,
+     "end": 129.176
+    },
+    {
+     "w": "the",
+     "start": 129.176,
+     "end": 129.796
+    },
+    {
+     "w": "star",
+     "start": 129.796,
+     "end": 130.336
+    },
+    {
+     "w": "on",
+     "start": 130.336,
+     "end": 130.956
+    },
+    {
+     "w": "top",
+     "start": 130.956,
+     "end": 131.376
+    },
+    {
+     "w": "so",
+     "start": 131.376,
+     "end": 132.256
+    },
+    {
+     "w": "high",
+     "start": 132.256,
+     "end": 133.176
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Yay!",
+   "who": "baby",
+   "matched": 1,
+   "total": 1,
+   "start": 133.176,
+   "end": 133.956,
+   "words": [
+    {
+     "w": "yay",
+     "start": 133.176,
+     "end": 133.956
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "text": "It shines like stars up in the sky!",
+   "who": "toddlers",
+   "matched": 8,
+   "total": 8,
+   "start": 134.516,
+   "end": 139.696,
+   "words": [
+    {
+     "w": "it",
+     "start": 134.516,
+     "end": 135.056
+    },
+    {
+     "w": "shines",
+     "start": 135.056,
+     "end": 135.536
+    },
+    {
+     "w": "like",
+     "start": 135.536,
+     "end": 136.116
+    },
+    {
+     "w": "stars",
+     "start": 136.116,
+     "end": 136.836
+    },
+    {
+     "w": "up",
+     "start": 136.836,
+     "end": 137.456
+    },
+    {
+     "w": "in",
+     "start": 137.456,
+     "end": 138.196
+    },
+    {
+     "w": "the",
+     "start": 138.196,
+     "end": 138.636
+    },
+    {
+     "w": "sky",
+     "start": 138.636,
+     "end": 139.696
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Come sit down, the tree is bright,",
+   "who": "mommy",
+   "matched": 7,
+   "total": 7,
+   "start": 150.241,
+   "end": 152.701,
+   "words": [
+    {
+     "w": "come",
+     "start": 150.241,
+     "end": 150.761
+    },
+    {
+     "w": "sit",
+     "start": 150.761,
+     "end": 151.021
+    },
+    {
+     "w": "down",
+     "start": 151.021,
+     "end": 151.601
+    },
+    {
+     "w": "the",
+     "start": 151.781,
+     "end": 151.841
+    },
+    {
+     "w": "tree",
+     "start": 151.841,
+     "end": 152.061
+    },
+    {
+     "w": "is",
+     "start": 152.061,
+     "end": 152.361
+    },
+    {
+     "w": "bright",
+     "start": 152.361,
+     "end": 152.701
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "text": "Let's enjoy its lovely light.",
+   "who": "daddy",
+   "matched": 5,
+   "total": 5,
+   "start": 152.701,
+   "end": 155.381,
+   "words": [
+    {
+     "w": "lets",
+     "start": 152.701,
+     "end": 153.501
+    },
+    {
+     "w": "enjoy",
+     "start": 153.501,
+     "end": 153.941
+    },
+    {
+     "w": "its",
+     "start": 153.941,
+     "end": 154.301
+    },
+    {
+     "w": "lovely",
+     "start": 154.301,
+     "end": 154.841
+    },
+    {
+     "w": "light",
+     "start": 154.841,
+     "end": 155.381
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "text": "Baby smiles on Daddy's knee,",
+   "who": "toddlers",
+   "matched": 5,
+   "total": 5,
+   "start": 155.381,
+   "end": 157.841,
+   "words": [
+    {
+     "w": "baby",
+     "start": 155.381,
+     "end": 156.001
+    },
+    {
+     "w": "smiles",
+     "start": 156.001,
+     "end": 156.461
+    },
+    {
+     "w": "on",
+     "start": 156.461,
+     "end": 156.881
+    },
+    {
+     "w": "daddys",
+     "start": 156.881,
+     "end": 157.421
+    },
+    {
+     "w": "knee",
+     "start": 157.421,
+     "end": 157.841
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "text": "All together by the tree!",
+   "who": "family",
+   "matched": 5,
+   "total": 5,
+   "start": 157.841,
+   "end": 160.401,
+   "words": [
+    {
+     "w": "all",
+     "start": 157.841,
+     "end": 158.521
+    },
+    {
+     "w": "together",
+     "start": 158.521,
+     "end": 158.981
+    },
+    {
+     "w": "by",
+     "start": 158.981,
+     "end": 159.641
+    },
+    {
+     "w": "the",
+     "start": 159.641,
+     "end": 159.921
+    },
+    {
+     "w": "tree",
+     "start": 159.921,
+     "end": 160.401
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "text": "Twinkle, jingle, here we go!",
+   "who": "family",
+   "matched": 5,
+   "total": 5,
+   "start": 160.401,
+   "end": 162.901,
+   "words": [
+    {
+     "w": "twinkle",
+     "start": 160.401,
+     "end": 161.081
+    },
+    {
+     "w": "jingle",
+     "start": 161.481,
+     "end": 161.701
+    },
+    {
+     "w": "here",
+     "start": 161.941,
+     "end": 162.181
+    },
+    {
+     "w": "we",
+     "start": 162.181,
+     "end": 162.521
+    },
+    {
+     "w": "go",
+     "start": 162.521,
+     "end": 162.901
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "text": "Little by little, watch it glow!",
+   "who": "family",
+   "matched": 6,
+   "total": 6,
+   "start": 162.901,
+   "end": 165.401,
+   "words": [
+    {
+     "w": "little",
+     "start": 162.901,
+     "end": 163.421
+    },
+    {
+     "w": "by",
+     "start": 163.421,
+     "end": 163.781
+    },
+    {
+     "w": "little",
+     "start": 163.781,
+     "end": 164.381
+    },
+    {
+     "w": "watch",
+     "start": 164.661,
+     "end": 164.741
+    },
+    {
+     "w": "it",
+     "start": 164.741,
+     "end": 165.021
+    },
+    {
+     "w": "glow",
+     "start": 165.021,
+     "end": 165.401
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "text": "Clap your hands, one, two, three,",
+   "who": "family",
+   "matched": 6,
+   "total": 6,
+   "start": 165.401,
+   "end": 167.961,
+   "words": [
+    {
+     "w": "clap",
+     "start": 165.401,
+     "end": 165.981
+    },
+    {
+     "w": "your",
+     "start": 165.981,
+     "end": 166.281
+    },
+    {
+     "w": "hands",
+     "start": 166.281,
+     "end": 166.841
+    },
+    {
+     "w": "one",
+     "start": 167.001,
+     "end": 167.221
+    },
+    {
+     "w": "two",
+     "start": 167.501,
+     "end": 167.541
+    },
+    {
+     "w": "three",
+     "start": 167.961,
+     "end": 167.961
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "text": "Shine, shine, little Christmas tree!",
+   "who": "family",
+   "matched": 5,
+   "total": 5,
+   "start": 167.961,
+   "end": 173.741,
+   "words": [
+    {
+     "w": "shine",
+     "start": 167.961,
+     "end": 168.641
+    },
+    {
+     "w": "shine",
+     "start": 169.761,
+     "end": 169.761
+    },
+    {
+     "w": "little",
+     "start": 170.241,
+     "end": 170.641
+    },
+    {
+     "w": "christmas",
+     "start": 170.641,
+     "end": 172.061
+    },
+    {
+     "w": "tree",
+     "start": 172.061,
+     "end": 173.741
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "text": "Little by little, watch it glow!",
+   "who": "family",
+   "matched": 6,
+   "total": 6,
+   "start": 180.786,
+   "end": 184.526,
+   "words": [
+    {
+     "w": "little",
+     "start": 180.786,
+     "end": 181.246
+    },
+    {
+     "w": "by",
+     "start": 181.246,
+     "end": 181.606
+    },
+    {
+     "w": "little",
+     "start": 181.606,
+     "end": 182.426
+    },
+    {
+     "w": "watch",
+     "start": 182.886,
+     "end": 183.386
+    },
+    {
+     "w": "it",
+     "start": 183.386,
+     "end": 183.966
+    },
+    {
+     "w": "glow",
+     "start": 183.966,
+     "end": 184.526
+    }
+   ]
+  }
+ ],
+ "inserts": [
+  {
+   "at": 11.96,
+   "length": 7.5929,
+   "bars": 3,
+   "why": "Daddy brings the tree in",
+   "match": 0.072,
+   "new_start": 11.96,
+   "vocal_rms_at_cut": 0.0116
+  },
+  {
+   "at": 53.675,
+   "length": 2.5542,
+   "bars": 1,
+   "why": "family admires the decorations",
+   "match": 0.582,
+   "new_start": 61.268,
+   "vocal_rms_at_cut": 0.0037
+  },
+  {
+   "at": 65.35,
+   "length": 5.0968,
+   "bars": 2,
+   "why": "Daddy goes to the switch",
+   "match": 0.491,
+   "new_start": 75.497,
+   "vocal_rms_at_cut": 0.0028
+  },
+  {
+   "at": 77.84,
+   "length": 2.5542,
+   "bars": 1,
+   "why": "baby wonder",
+   "match": -0.03,
+   "new_start": 93.084,
+   "vocal_rms_at_cut": 0.0034
+  },
+  {
+   "at": 88.15,
+   "length": 7.6045,
+   "bars": 3,
+   "why": "cradle, lift and hug",
+   "match": 0.026,
+   "new_start": 105.948,
+   "vocal_rms_at_cut": 0.0042
+  },
+  {
+   "at": 97.1,
+   "length": 5.0736,
+   "bars": 2,
+   "why": "rising to the top",
+   "match": 0.28,
+   "new_start": 122.503,
+   "vocal_rms_at_cut": 0.0062
+  },
+  {
+   "at": 111.85,
+   "length": 7.6045,
+   "bars": 3,
+   "why": "joy and hugs",
+   "match": -0.01,
+   "new_start": 142.326,
+   "vocal_rms_at_cut": 0.0001
+  },
+  {
+   "at": 137.55,
+   "length": 5.0852,
+   "bars": 2,
+   "why": "quiet together",
+   "match": 0.31,
+   "new_start": 175.631,
+   "vocal_rms_at_cut": 0.005
+  },
+  {
+   "at": 142.14,
+   "length": 12.4865,
+   "bars": 5,
+   "why": "slow warm ending",
+   "match": 0.219,
+   "new_start": 185.306,
+   "vocal_rms_at_cut": 0.0047
+  }
+ ]
+}

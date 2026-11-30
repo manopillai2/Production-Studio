@@ -1,5 +1,20 @@
 # Work in progress — read this first after any interruption
 
+## "Little by Little" VERSION 3 (episode 27): 4K delivered 29 Nov, AWAITING USER REVIEW
+Video: `storage/media/exports/episode-27/final/`. Original song unchanged (147.6 s). Preview and file checks passed; not watched in full motion. Open: the "Round red ball" shot starts on the empty tree before the girl enters (~43 s); a quick head turn by the girl ~109-112 s (motion check). Not approved, not published. No Meshy calls.
+Rebuild: `VERSION=3 node docs/little-by-little/direction.mjs`, `npx vite build`, export episode 27.
+
+## "Little by Little" VERSION 2 (episode 26): 4K delivered 29 Nov, AWAITING USER REVIEW
+Video: `storage/media/exports/episode-26/final/`. Report: `docs/little-by-little/V2-REPORT.md` (status per item, limits). Brief: `V2-FEEDBACK.md`. Version 1: episode 25, engine frozen in `engine/glow1/`. No Meshy calls for V2. Not approved, not published, not committed.
+
+## "Little by Little, Watch It Glow!" (episode 25): 4K (second version, with the user's fixes) delivered 29 Nov, AWAITING USER REVIEW
+Video: `storage/media/exports/episode-25/final/`. Notes: `docs/little-by-little/` (PLAN, QA-REPORT, EXECUTION-LOG). Meshy 15 calls (~190 credits); no more calls without asking.
+Not approved, not published, code not committed. Rebuild: `node docs/little-by-little/direction.mjs`, `npx vite build` in client; export `GPU=1 node tools/testing/export.mjs 25 <dir> 4k` (detached).
+
+## "Orange Peel Prayer" (episode 24): 4K delivered 29 Nov, awaiting user review
+Video: `storage/media/exports/episode-24/final/`. Report, plan and log: `docs/orange-peel-prayer/`. Meshy about 38 of 79 credits. Code not committed. The server needs a restart for the new director-prompt lines.
+Before any export run `quality.mjs`, `clearance.mjs` and `tools/testing/motion.mjs`.
+
 ## Christmas rhyme VERSION 3 (episode 23): 4K delivered and REVIEWED by the user 29 Nov (no version 4; gaps in LEARNINGS.md; not final-approved)
 Video: `storage/media/exports/episode-23/final/`. Report: `docs/christmas-tree/v3/QA-REPORT.md`; comparison in `v3/compare/`. No Meshy calls. Code not committed. The server needs a restart to pick up the new director rules.
 

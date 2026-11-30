@@ -165,8 +165,9 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
     if (T >= 1.2 && t < T) card(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors });
   }
   // End card over the instrumental outro.
-  if (look.end_card !== false && duration && duration - last >= 1.2 && t > last + 0.15) {
-    card(ctx, w, h, { text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - (last + 0.15), out: (t - (duration - 0.6)) / 0.6, colors });
+  const endAt = Number(look.end_seconds) > 0 ? Math.max(last + 0.15, duration - Number(look.end_seconds)) : last + 0.15;
+  if (look.end_card !== false && duration && duration - last >= 1.2 && t > endAt) {
+    card(ctx, w, h, { text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - endAt, out: (t - (duration - 0.6)) / 0.6, colors });
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });

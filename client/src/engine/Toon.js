@@ -14,6 +14,15 @@ export const TOONS = {
   leo: { skin: '#dc9d74', blush: '#ee6a66', hair: '#4a2616', iris: '#7a3f16', brow: '#4a2414', lip: '#b8524e', eyeR: 0.17, eyeX: 0.247, head: [1.05, 0.97, 0.96], headW: 0.46, curls: true, outfit: 'pyjamas', hat: 'elf' },
   mira: { skin: '#cf8d66', blush: '#e86066', hair: '#35190f', iris: '#5b3212', brow: '#341a10', lip: '#c0485a', eyeR: 0.152, eyeX: 0.232, head: [0.97, 1.01, 0.94], headW: 0.36, lashes: true, outfit: 'sweater', hat: 'santa' },
 };
+// "Orange Peel Prayer": winter versions with finer hair, softer face shading, cheeks that rise with a smile and a fuller
+// mouth. New ids only, so videos that use 'leo' / 'mira' render exactly as before.
+const fine = (base, look) => ({ ...TOONS[base], fine: true, child: base === 'leo', outfit: 'winter', hat: 'none', ...look });
+Object.assign(TOONS, {
+  holly: fine('mira', { key: 'holly', eyeShape: [1.0, 1.05], skew: 1, top: '#1F8E86', trim: '#FFF1DC', legs: '#4A3C8C', shoes: '#C8483E' }),
+  holly_snow: fine('mira', { key: 'holly', eyeShape: [1.0, 1.05], skew: 1, top: '#C22A4E', trim: '#FFF1DC', legs: '#2F4C8C', shoes: '#6E3E26', hat: 'bobble', hatColor: '#F2B22E', scarf: '#F2B22E' }),
+  sunny: fine('leo', { key: 'sunny', eyeShape: [1.03, 1.13], skew: -1, top: '#E8A21E', trim: '#FFF1DC', legs: '#2C5C9C', shoes: '#8A3C2C' }),
+  sunny_snow: fine('leo', { key: 'sunny', eyeShape: [1.03, 1.13], skew: -1, top: '#2E8A52', trim: '#FFF1DC', legs: '#7A4A2E', shoes: '#5A2E1E', hat: 'bobble', hatColor: '#D8343E', scarf: '#D8343E' }),
+});
 const REST = { open: 0, smile: 0.55, wide: 1, round: 0, lid: 0.1, lidR: 0, low: 0.05, browY: 0, browIn: 0, browAsym: 0, gx: 0, gy: 0, tilt: 0, happy: 0 };
 export const EXPRESSIONS = {
   happy: { smile: 0.9, open: 0.3, low: 0.2, browY: 0.02 },
@@ -75,10 +84,20 @@ function buildHead(W) {
   // the head is a sphere reshaped by one function, so the face surface can be solved directly (no ray casting)
   const shape = (x, y, z) => { const cheek = exp(-((y + 0.36) ** 2) / 0.09) * max(0, z + 0.25); const jaw = max(0, -y - 0.55);
     return [0.62 * x * (1 + 0.11 * cheek) * (1 - 0.22 * jaw) * W.head[0], 0.62 * y * W.head[1] * (y < -0.6 ? 1 - 0.07 * jaw : 1), 0.62 * z * (1 + 0.035 * cheek) * W.head[2]]; };
-  const g = shared(`head:${W.skin}`, () => { const g = new THREE.SphereGeometry(0.62, 128, 96); const P = g.attributes.position, C = []; const sb = col(W.skin), bl = col(W.blush);
+  let g = shared(`head:${W.skin}${W.fine ? ':fine' : ''}`, () => { const g = new THREE.SphereGeometry(0.62, 128, 96); const P = g.attributes.position, C = []; const sb = col(W.skin), bl = col(W.blush);
     for (let i = 0; i < P.count; i++) { const x = P.getX(i) / 0.62, y = P.getY(i) / 0.62, z = P.getZ(i) / 0.62; P.setXYZ(i, ...shape(x, y, z));
-      const b = z > 0 ? 0.55 * exp(-(((abs(x) - 0.55) ** 2) / 0.032 + ((y + 0.34) ** 2) / 0.016)) : 0; const c = sb.clone().lerp(bl, b); C.push(c.r, c.g, c.b); }
+      const b = z > 0 ? 0.55 * exp(-(((abs(x) - 0.55) ** 2) / 0.032 + ((y + 0.34) ** 2) / 0.016)) : 0; const c = sb.clone().lerp(bl, b);
+      if (W.fine && z > 0) { const soft = (cx, cy, sx, sy) => exp(-(((abs(x) - cx) ** 2) / sx + ((y - cy) ** 2) / sy));
+        c.lerp(bl, 0.2 * soft(0.55, -0.33, 0.09, 0.05)).lerp(col('#ffd9ba'), 0.2 * exp(-((x * x) / 0.12 + ((y - 0.34) ** 2) / 0.05))).lerp(col('#ffd9ba'), 0.16 * soft(0.46, -0.2, 0.025, 0.006))
+          .lerp(col('#b4694c'), 0.17 * soft(0.4, -0.1, 0.05, 0.05)).lerp(bl, 0.12 * exp(-((x * x) / 0.01 + ((y + 0.68) ** 2) / 0.008))); }
+      if (W.fine) c.lerp(col('#9c5a42'), 0.22 * (1 - smooth(-1, -0.62, y)));
+      C.push(c.r, c.g, c.b); }
     g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.computeVertexNormals(); return g; });
+  if (W.fine) g = g.clone(); // its own copy: the cheeks move
+  const rest = W.fine ? g.attributes.position.array.slice() : null; let lastCheek = 0;
+  const cheeks = (E) => { if (!W.fine) return; const k = Math.round(max(0, min(1.2, E.smile - 0.35 + E.happy * 0.4)) * 20) / 20; if (k === lastCheek) return; lastCheek = k;
+    const P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = rest[i * 3] / 0.62, y = rest[i * 3 + 1] / 0.62, z = rest[i * 3 + 2]; const w = z > 0 ? exp(-(((abs(x) - 0.6) ** 2) / 0.04 + ((y + 0.31) ** 2) / 0.025)) : 0; P.setXYZ(i, rest[i * 3] * (1 + 0.025 * k * w), rest[i * 3 + 1] + 0.016 * k * w, z + 0.026 * k * w); }
+    P.needsUpdate = true; g.computeVertexNormals(); };
   const head = mesh(g, skin); head.receiveShadow = false; H.add(head);
   const surf = (x, y, off = 0) => { let ux = x / (0.62 * W.head[0]), uy = y / (0.62 * W.head[1]), z = 0;
     for (let k = 0; k < 6; k++) { z = sqrt(max(0.02, 1 - ux * ux - uy * uy)); const p = shape(ux, uy, z); ux += (x - p[0]) / (0.62 * W.head[0]); uy += (y - p[1]) / (0.62 * W.head[1]); const l = Math.hypot(ux, uy); if (l > 0.99) { ux *= 0.99 / l; uy *= 0.99 / l; } }
@@ -86,11 +105,11 @@ function buildHead(W) {
 
   const R = W.eyeR, ey = -0.06, ink = mat('#1c0c07', { roughness: 0.5 });
   const eyes = [-1, 1].map((s) => {
-    const eye = new THREE.Group(); const at = surf(s * W.eyeX, ey); eye.position.set(at.x, ey, at.z - R * 0.4); eye.rotation.y = s * 0.2; eye.scale.set(1, 1.1, 0.52); H.add(eye);
+    const eye = new THREE.Group(); const at = surf(s * W.eyeX, ey); eye.position.set(at.x, ey, at.z - R * 0.4); eye.rotation.y = s * 0.2; const shp = W.eyeShape || [1, 1.1]; const odd = W.fine && s === W.skew ? 0.975 : 1; eye.scale.set(shp[0] * odd, shp[1] * odd, 0.52); H.add(eye);
     eye.add(ball(R, mat('#fbf8f4', { roughness: 0.16, sheen: 0, clearcoat: 1, emissive: col('#4a4240') })));
     const ig = new THREE.SphereGeometry(R * 1.006, 72, 56, 0, PI * 2, 0, 0.66); const ip = ig.attributes.position, ic = [];
     const dark = col('#1a0b05'), mid = col(W.iris), warm = col(W.iris).lerp(col('#ffb14a'), 0.55);
-    for (let i = 0; i < ip.count; i++) { const a = Math.acos(THREE.MathUtils.clamp(ip.getY(i) / (R * 1.006), -1, 1)) / 0.66; const low = max(0, ip.getZ(i) / (R * 0.62)); const c = a < 0.52 ? col('#050202') : a > 0.88 ? dark.clone() : mid.clone().lerp(warm, low * 0.9).lerp(dark, max(0, (a - 0.76) / 0.12)); ic.push(c.r, c.g, c.b); }
+    for (let i = 0; i < ip.count; i++) { const a = Math.acos(THREE.MathUtils.clamp(ip.getY(i) / (R * 1.006), -1, 1)) / 0.66; const low = max(0, ip.getZ(i) / (R * 0.62)); const c = a < 0.52 ? col('#050202') : a > 0.88 ? dark.clone() : mid.clone().lerp(warm, low * 0.9).lerp(dark, max(0, (a - 0.76) / 0.12)); if (W.fine && a > 0.52 && a < 0.9) { const th = Math.atan2(ip.getZ(i), ip.getX(i)); c.multiplyScalar(1 + 0.2 * sin(th * 17) + 0.12 * sin(th * 31 + a * 9)); } ic.push(c.r, c.g, c.b); }
     ig.setAttribute('color', new THREE.Float32BufferAttribute(ic, 3)); ig.rotateX(PI / 2);
     const iris = mesh(ig, new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.1, clearcoat: 1 })); iris.castShadow = false; eye.add(iris);
     const glints = [[-0.24, 0.27, 0.15], [0.22, -0.2, 0.065]].map(([dx, dy, r]) => { const d = new THREE.Mesh(new THREE.CircleGeometry(R * r, 20), new THREE.MeshBasicMaterial({ color: '#ffffff', toneMapped: false })); eye.add(d); return { d, dx, dy, r }; });
@@ -123,16 +142,17 @@ function buildHead(W) {
   let lastMouth = '';
   const mouth = (E) => {
     const key = [E.smile, E.open, E.wide, E.round].map((x) => x.toFixed(2)).join(); if (key === lastMouth) return; lastMouth = key;
-    const wHalf = 0.15 * E.wide * (1 - 0.42 * E.round), open = E.open * 0.17;
-    const upper = (u) => my + E.smile * 0.062 * (u * u - 0.45) + E.round * open * 0.38 * sqrt(max(0, 1 - u * u));
+    const wHalf = 0.15 * E.wide * (1 - 0.42 * E.round) * (W.fine ? 1 + 0.08 * max(0, E.smile - 0.5) : 1), open = E.open * (W.fine ? 0.185 : 0.17);
+    const upper = (u) => my + E.smile * 0.062 * (u * u - 0.45) + E.round * open * 0.38 * sqrt(max(0, 1 - u * u)) + (W.fine ? W.skew * 0.0065 * u * max(0, E.smile) : 0);
     const lower = (u) => upper(u) - open * Math.pow(max(0, 1 - u * u), 0.55);
     const isOpen = open > 0.012; inside.x.visible = isOpen; teeth.x.visible = isOpen && E.round < 0.5; tongue.x.visible = open > 0.05;
     if (isOpen) fill(inside, wHalf, upper, lower, 0.006);
     if (teeth.x.visible) fill(teeth, wHalf, upper, (u) => upper(u) - min(0.034, (upper(u) - lower(u)) * 0.45), 0.009, -0.82, 0.82);
     if (tongue.x.visible) fill(tongue, wHalf, (u) => lower(u) + (upper(u) - lower(u)) * 0.42 * (1 - (u / 0.7) ** 2), lower, 0.011, -0.7, 0.7);
     const line = (m, f, r) => tubeGeo([-1, -0.75, -0.4, 0, 0.4, 0.75, 1].map((u) => surf(u * wHalf, f(u), 0.011)), (t) => 0.004 + r * sin(PI * t), { seg: 32, sides: 10, geo: m.geometry });
-    line(lips[0], upper, 0.009); line(lips[1], isOpen ? lower : (u) => upper(u) - 0.012 * (1 - u * u), isOpen ? 0.013 : 0.007);
+    line(lips[0], upper, W.fine ? 0.01 : 0.009); line(lips[1], isOpen ? lower : (u) => upper(u) - (W.fine ? 0.017 : 0.012) * (1 - u * u), isOpen ? (W.fine ? 0.016 : 0.013) : (W.fine ? 0.01 : 0.007));
   };
+  const dimples = W.fine ? [-1, 1].map((s) => { const p = surf(s * 0.205, my + 0.012, 0.004); const d = tube([[-s * 0.004, 0.022, 0], [s * 0.008, 0, 0.002], [-s * 0.002, -0.02, 0]], (t) => 0.0035 * sin(PI * t) + 0.001, mat(col(W.skin).lerp(col(W.lip), 0.55)), { seg: 10, sides: 8 }); d.position.copy(p); H.add(d); return d; }) : [];
   const apply = (E, blink) => {
     for (const q of eyes) {
       const lid = max(q.s === 1 && E.lidR > E.lid ? E.lidR : E.lid, blink);
@@ -142,40 +162,55 @@ function buildHead(W) {
       q.iris.rotation.set(E.gy * -0.34, E.gx * 0.36, 0);
       for (const { d, dx, dy, r } of q.glints) { const x = dx + E.gx * 0.26, y = dy + E.gy * 0.24, z = sqrt(max(0.1, 1 - x * x - y * y)); d.position.set(x, y, z).multiplyScalar(R * 1.04); d.lookAt(q.eye.localToWorld(V(x, y, z).multiplyScalar(R * 2))); d.visible = Math.atan2(y, z) < up - r - 0.04; }
     }
-    for (const b of brows) { b.m.position.set(b.base.x, b.base.y + E.browY + (b.s === 1 ? E.browAsym : -E.browAsym * 0.35), b.base.z - max(0, E.browY + E.browAsym * (b.s === 1 ? 1 : 0)) * 0.22); b.m.rotation.z = -b.s * E.browIn * 4.5; // inner ends up (soft), never down (cross) }
-    mouth(E);
+    // brows: inner ends up reads soft, never down (cross)
+    for (const b of brows) { b.m.position.set(b.base.x, b.base.y + E.browY + (b.s === 1 ? E.browAsym : -E.browAsym * 0.35), b.base.z - max(0, E.browY + E.browAsym * (b.s === 1 ? 1 : 0)) * 0.22); b.m.rotation.z = -b.s * E.browIn * 4.5; if (W.fine && b.s === W.skew) { b.m.position.y += 0.007; b.m.rotation.z += 0.035 * b.s; } }
+    mouth(E); cheeks(E);
+    for (const d of dimples) { const k = smooth(0.7, 1, E.smile) * (1 - smooth(0.5, 0.8, E.open)); d.visible = k > 0.1; d.scale.setScalar(max(0.01, k)); }
   };
   for (const s of [-1, 1]) { H.add(ball(0.12, plain, [s * 0.635 * W.head[0], -0.1, -0.02], [0.5, 1, 0.75])); H.add(ball(0.06, mat(col(W.skin).lerp(col(W.blush), 0.4)), [s * 0.685 * W.head[0], -0.1, 0.01], [0.3, 1, 0.7])); }
   hairAndHat(H, W);
   apply(REST, 0);
-  return { H, apply, mouthAt: V(0, my, surf(0, my).z) };
+  return { H, apply, fine: !!W.fine, mouthAt: V(0, my, surf(0, my).z) };
 }
 
 function hairAndHat(H, W) {
   let seed = W.curls ? 7 : 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const hairs = (W.curls ? [W.hair, '#63341d', '#3c1d10'] : [W.hair]).map((c) => mat(c, { roughness: 0.46, sheenColor: col('#c07a4a'), sheen: 0.7 }));
+  const hairs = (W.curls ? [W.hair, '#63341d', '#3c1d10'] : W.fine ? [W.hair, '#4c2414', '#27100a'] : [W.hair]).map((c) => mat(c, { roughness: W.fine ? 0.4 : 0.46, sheenColor: col(W.fine ? '#e09a62' : '#c07a4a'), sheen: 0.7 }));
+  const hairKey = `hair:${W.hair}${W.fine ? `:${W.key}:${W.hat}` : ''}`;
   const bins = hairs.map(() => []);
   const onHead = (th, ph, r) => V(sin(th) * sin(ph) * r * W.head[0], cos(th) * r * W.head[1], sin(th) * cos(ph) * r * W.head[2]);
   const line = (z, x) => { const front = 0.52 - 0.3 * x * x - (W.curls ? 0 : 0.16 * x * x), back = -0.58; return back + (front - back) * smooth(-0.25, 0.55, z); };
   const NA = 128, NB = 32, pos = [], idx = [];
   for (let i = 0; i <= NA; i++) { const ph = (i / NA) * PI * 2; let end = 0.05; while (end < 2.6 && cos(end) > line(sin(end) * cos(ph), sin(end) * sin(ph))) end += 0.01; for (let j = 0; j <= NB; j++) pos.push(...onHead(end * j / NB, ph, 0.648 - 0.022 * (j / NB) ** 10).toArray()); }
   for (let i = 0; i < NA; i++) for (let j = 0; j < NB; j++) { const k = i * (NB + 1) + j; idx.push(k, k + 1, k + NB + 1, k + 1, k + NB + 2, k + NB + 1); }
-  const cg = new THREE.BufferGeometry(); cg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); cg.setIndex(idx); cg.computeVertexNormals(); const cm = hairs[0].clone(); cm.side = THREE.DoubleSide; H.add(mesh(cg, cm));
+  const cg = new THREE.BufferGeometry(); cg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); cg.setIndex(idx); cg.computeVertexNormals(); const cm = hairs[0].clone(); cm.side = THREE.DoubleSide;
+  if (W.fine) { const uv = []; for (let i = 0; i <= NA; i++) for (let j = 0; j <= NB; j++) uv.push(i / NA, j / NB); cg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); cm.color.set('#ffffff');
+    cm.map = canvasTex(`strands:${W.hair}`, (x, w, h) => { let q = 5; const r = () => (q = (q * 16807) % 2147483647) / 2147483647; x.fillStyle = W.hair; x.fillRect(0, 0, w, h); for (let i = 0; i < 1500; i++) { const px = r() * w; x.strokeStyle = r() > 0.55 ? 'rgba(196,122,72,0.34)' : 'rgba(10,3,0,0.32)'; x.lineWidth = 1 + r() * 2.4; x.beginPath(); x.moveTo(px, 0); x.bezierCurveTo(px + 30 * (r() - 0.5), h * 0.35, px + 50 * (r() - 0.5), h * 0.7, px + 40 * (r() - 0.5), h); x.stroke(); } }); }
+  H.add(mesh(cg, cm));
   const hatPos = V(0.03, 0.52 * W.head[1], -0.13), hatRot = new THREE.Euler(-0.34, 0, -0.13);
   const hatInv = new THREE.Matrix4().compose(hatPos, new THREE.Quaternion().setFromEuler(hatRot), V(1, 1, 1)).invert();
-  const done = geoCache.has(`hair:${W.hair}`);
+  const done = geoCache.has(hairKey);
   const curl = (p, r, thick) => { if (done) return; const c = []; const axis = p.clone().normalize().add(V(rnd() - 0.5, rnd() - 0.8, rnd() - 0.5).multiplyScalar(1.5)).normalize(); const a = V(0.01, 1, 0.01).cross(axis).normalize(); const b = axis.clone().cross(a); const ph = rnd() * 7, out = p.clone().normalize();
     for (let i = 0; i <= 14; i++) { const t = i / 14, an = ph + t * PI * 2.5, rr = r * (1 - t * 0.35); c.push(p.clone().addScaledVector(a, cos(an) * rr).addScaledVector(b, sin(an) * rr).addScaledVector(axis, (t - 0.35) * r * 1.25).addScaledVector(out, 0.012)); }
-    if (c.some((q) => V(...q.toArray()).applyMatrix4(hatInv).y > -0.04)) return; // nothing pokes up through the hat
+    if (W.hat !== 'none' && c.some((q) => V(...q.toArray()).applyMatrix4(hatInv).y > -0.04)) return; // nothing pokes up through the hat
     const q = tubeGeo(c, (t) => thick * (1 - t * 0.45), { seg: 16, sides: 7 }); bins[(rnd() * bins.length) | 0].push(q); };
   if (W.curls) {
-    for (let i = 0; i < 430; i++) { const y = 1 - 2 * (i + 0.5) / 430, ph = i * 2.39996, r = sqrt(1 - y * y), x = sin(ph) * r, z = cos(ph) * r; if (y < line(z, x) + 0.015 || y > 0.74) continue; curl(onHead(Math.acos(y), Math.atan2(x, z), 0.65), 0.043 + rnd() * 0.02, 0.028); }
+    const N = W.fine ? 620 : 430; for (let i = 0; i < N; i++) { const y = 1 - 2 * (i + 0.5) / N, ph = i * 2.39996, r = sqrt(1 - y * y), x = sin(ph) * r, z = cos(ph) * r; if (y < line(z, x) + 0.015 || y > (W.hat === 'none' ? 1 : 0.74)) continue; if (W.fine) curl(onHead(Math.acos(y), Math.atan2(x, z), 0.645 + rnd() * 0.022), 0.032 + rnd() * 0.034, 0.014 + rnd() * 0.012); else curl(onHead(Math.acos(y), Math.atan2(x, z), 0.65), 0.043 + rnd() * 0.02, 0.028); }
   } else {
+    if (W.fine) for (let i = 0; i < 46; i++) { const u = i / 45, o = 0.668 + 0.008 * rnd(); H.add(tube([onHead(0.28 + 0.1 * rnd(), -0.2 + u * 0.4, o - 0.004), onHead(0.66 + u * 0.1, -0.85 + u * 1.2, o + 0.004), onHead(0.96 + (u - 0.4) ** 2 * 0.95 + 0.05 * rnd(), -1.25 + u * 1.28, o - 0.012)], (t) => 0.011 * (1 - t * 0.85), hairs[i % 3], { seg: 18, sides: 6 })); }
     for (let i = 0; i < 9; i++) { const u = i / 8; H.add(tube([onHead(0.35, -0.15 + u * 0.3, 0.665), onHead(0.72 + u * 0.06, -0.75 + u, 0.668), onHead(0.98 + (u - 0.4) ** 2 * 0.9, -1.15 + u * 1.15, 0.655)], (t) => 0.052 * (1 - t * 0.75), hairs[0], { seg: 24, sides: 10 })); }
     for (const s of [-1, 1]) { const c = V(s * 0.66, -0.2, -0.16); H.add(ball(0.19, hairs[0], c.toArray())); for (let i = 0; i < 100; i++) { const y = 1 - 2 * (i + 0.5) / 100, ph = i * 2.39996, r = sqrt(1 - y * y); curl(V(sin(ph) * r, y, cos(ph) * r).multiplyScalar(0.2).add(c).add(V(0, -rnd() * 0.05, 0)), 0.037, 0.018); }
-      const tie = mesh(new THREE.TorusGeometry(0.1, 0.032, 14, 36), mat('#e8b23a', { roughness: 0.35 }), [s * 0.6, -0.04, -0.1]); tie.rotation.set(PI / 2, s * 0.5, 0); H.add(tie); }
+      if (W.fine) for (let i = 0; i < 7; i++) { const a = i * 0.9; H.add(tube([[s * 0.62, -0.18, -0.16], [s * (0.76 + 0.05 * sin(a)), -0.34 - 0.012 * i, -0.16 + 0.1 * cos(a)], [s * (0.68 + 0.07 * cos(a)), -0.5 - 0.015 * i, -0.14 + 0.08 * sin(a)], [s * (0.75 + 0.04 * sin(a * 2)), -0.62 - 0.012 * (i % 3), -0.12 + 0.07 * cos(a * 2)]], (t) => 0.036 * (1 - t * 0.85), hairs[i % 3], { seg: 20, sides: 8 })); }
+      const tie = mesh(new THREE.TorusGeometry(0.1, 0.032, 14, 36), mat(W.fine ? '#e0334a' : '#e8b23a', { roughness: 0.35 }), [s * 0.6, -0.04, -0.1]); tie.rotation.set(PI / 2, s * 0.5, 0); H.add(tie); }
   }
-  shared(`hair:${W.hair}`, () => bins.map((list) => { const m = list.length ? mergeGeometries(list) : null; list.forEach((q) => q.dispose()); return m; })).forEach((q, k) => { if (q) H.add(mesh(q, hairs[k])); });
+  shared(hairKey, () => bins.map((list) => { const m = list.length ? mergeGeometries(list) : null; list.forEach((q) => q.dispose()); return m; })).forEach((q, k) => { if (q) H.add(mesh(q, hairs[k])); });
+  if (W.hat === 'none') return;
+  if (W.hat === 'bobble') { const hat = new THREE.Group(); const wool = (c) => mat(c, { roughness: 0.96, sheen: 1, sheenColor: col('#fff0d0') });
+    hat.add(mesh(new THREE.SphereGeometry(0.47, 48, 24, 0, PI * 2, 0, PI / 2), wool(W.hatColor), null, [1.04, 0.86, 1.02]));
+    for (let i = 0; i < 36; i++) { const a = (i / 36) * PI * 2; hat.add(tube([0, 1, 2, 3].map((k) => { const t = (k / 3) * 1.35; return [sin(a) * cos(t) * 0.492, sin(t) * 0.41, cos(a) * cos(t) * 0.483]; }), () => 0.012, wool(W.hatColor), { seg: 10, sides: 6 })); }
+    const brim = mesh(new THREE.TorusGeometry(0.47, 0.075, 18, 72), wool('#fff4e4')); brim.rotation.x = PI / 2; brim.scale.set(1.03, 1.01, 1); hat.add(brim);
+    hat.add(ball(0.14, wool('#fff4e4'), [0, 0.48, 0])); for (let i = 0; i < 70; i++) { const y = 1 - (2 * (i + 0.5)) / 70, ph = i * 2.39996, r = sqrt(1 - y * y); hat.add(ball(0.03, wool('#fff4e4'), [sin(ph) * r * 0.14, 0.48 + y * 0.14, cos(ph) * r * 0.14])); }
+    hat.position.copy(hatPos); hat.rotation.copy(hatRot); H.add(hat); return; }
   const elf = W.hat === 'elf'; const hat = new THREE.Group(); const c = elf ? '#1f8a52' : '#c81e32', trim = elf ? '#f2c14e' : '#fff6e8';
   hat.add(tube([[0, 0, 0], [0.02, 0.2, -0.02], [0.2, 0.4, -0.06], [0.5, 0.36, -0.04], [0.68, 0.16, 0]], (t) => 0.43 * Math.pow(1 - t, 1.25) + 0.035, mat(c, { roughness: 0.95, sheen: 1, sheenColor: col(elf ? '#8fe0b0' : '#ff8a8a') }), { seg: 60, sides: 32 }));
   const brim = mesh(new THREE.TorusGeometry(0.45, elf ? 0.062 : 0.095, 20, 72), mat(trim, { roughness: 0.9 })); brim.rotation.x = PI / 2; hat.add(brim);
@@ -223,15 +258,17 @@ export function dressToon(obj, id, seed = 1) {
   old.forEach((o) => o.parent.remove(o));
   const Hh = box.max.y - box.min.y; const headP = at(B.head), hips = at(B.hips), neck = at(B.neck);
   const shW = abs(at(B.leftarm).x - at(B.rightarm).x);
-  const child = id === 'leo';
+  const child = W.child ?? id === 'leo';
   const glow = col(W.skin).multiplyScalar(0.09), skinM = mat(W.skin, { roughness: 0.6, emissive: glow });
   const stripes = (x, w, h) => { x.fillStyle = '#fff1dc'; for (let j = 40; j < h; j += 128) x.fillRect(0, j, w, 52); };
   const flakes = (x, w) => { x.strokeStyle = '#fff6ea'; x.lineWidth = 9; x.lineCap = 'round'; for (let i = 0; i < 8; i++) for (const [row, off] of [[470, 96], [650, 40]]) for (let a = 0; a < 6; a++) { const cx = i * 128 + off; x.beginPath(); x.moveTo(cx, row); x.lineTo(cx + cos(a * PI / 3) * 36, row + sin(a * PI / 3) * 26); x.stroke(); } x.fillStyle = '#f2c14e'; x.fillRect(0, 780, w, 24); x.fillRect(0, 340, w, 24); };
   const pj = W.outfit === 'pyjamas';
-  const topM = pj ? knit('pj', '#d3202f', stripes) : knit('sweater', '#b81438', flakes);
-  const sleeveM = pj ? knit('pj', '#d3202f', stripes, [1, 1.2]) : knit('sweaterPlain', '#b81438');
-  const legM = pj ? sleeveM : knit('trousers', '#137a5a');
-  const cuffM = knit('cuff', '#fff1dc'); const shoeM = mat(pj ? '#d3202f' : '#7a4326', { roughness: 0.7 });
+  const win = W.outfit === 'winter';
+  const motif = (x) => { x.fillStyle = W.trim; x.fillRect(0, 332, 1024, 16); x.fillRect(0, 590, 1024, 16); for (let i = 0; i < 10; i++) { const cx = i * 102.4 + 50; x.beginPath(); for (let k = 0; k < 10; k++) { const a = -PI / 2 + (k * PI) / 5, r = k % 2 ? 18 : 42; if (k) x.lineTo(cx + cos(a) * r, 470 + sin(a) * r); else x.moveTo(cx + cos(a) * r, 470 + sin(a) * r); } x.fill(); x.beginPath(); x.arc(cx + 51, 470, 10, 0, 7); x.fill(); } };
+  const topM = win ? knit(`top:${W.top}`, W.top, motif) : pj ? knit('pj', '#d3202f', stripes) : knit('sweater', '#b81438', flakes);
+  const sleeveM = win ? knit(`topPlain:${W.top}`, W.top) : pj ? knit('pj', '#d3202f', stripes, [1, 1.2]) : knit('sweaterPlain', '#b81438');
+  const legM = win ? knit(`legs:${W.legs}`, W.legs) : pj ? sleeveM : knit('trousers', '#137a5a');
+  const cuffM = knit('cuff', '#fff1dc'); const shoeM = mat(win ? W.shoes : pj ? '#d3202f' : '#7a4326', { roughness: 0.7 });
 
   // torso: a rounded shell from just under the hips to the collar
   const spineB = [B.hips, B.spine02, B.spine01, B.spine, B.neck].filter(Boolean);
@@ -247,6 +284,9 @@ export function dressToon(obj, id, seed = 1) {
   ring(y0 + th * 0.07, rw * 1.04, Hh * 0.014, cuffM); ring(y0 + th * 0.945, rw * 0.47, Hh * 0.016, cuffM);
   { const g = new THREE.SphereGeometry(rw * 0.9, 32, 24); g.scale(1, 0.55, 0.76); g.translate(hips.x, hips.y - Hh * 0.01, hips.z); skinned(obj, skeleton, g, legM, () => [[id_(B.hips), 1]]); }
   { const g = tubeGeo([V(neck.x, neck.y - Hh * 0.03, neck.z), headP.clone().add(V(0, Hh * 0.03, 0))], () => rw * 0.34, { seg: 8, sides: 24 }); skinned(obj, skeleton, g, skinM, chainWeights([neck, headP, headP.clone().add(V(0, Hh * 0.1, 0))], [id_(B.neck), id_(B.head)])); }
+  if (W.scarf) { const sm = knit(`scarf:${W.scarf}`, W.scarf);
+    ring(y0 + th * 0.975, rw * 0.5, Hh * 0.032, sm); ring(y0 + th * 0.93, rw * 0.54, Hh * 0.022, sm);
+    const zf = zAtY(y0 + th * 0.7) + rw * 0.8; const sg = tubeGeo([V(neck.x + rw * 0.22, y0 + th * 0.94, zf - rw * 0.28), V(neck.x + rw * 0.3, y0 + th * 0.76, zf), V(neck.x + rw * 0.33, y0 + th * 0.5, zf + rw * 0.06)], () => Hh * 0.027, { seg: 16, sides: 16 }); skinned(obj, skeleton, sg, sm, spineW); }
   const sole = box.min.y;
   for (const side of ['left', 'right']) {
     const up = B[`${side}upleg`], knee = B[`${side}leg`], foot = B[`${side}foot`], toe = B[`${side}toebase`];
@@ -283,7 +323,7 @@ export function dressToon(obj, id, seed = 1) {
   }
   // head: built in "design units", scaled to this skeleton and carried by the head bone
   const s = (W.headW * Hh) / (1.24 * W.head[0]);
-  const { H, apply, mouthAt } = buildHead(W);
+  const { H, apply, mouthAt, fine: lively } = buildHead(W);
   const pivot = new THREE.Group(); pivot.position.copy(headP); const tiltG = new THREE.Group(); pivot.add(tiltG); H.scale.setScalar(s); H.position.set(0, 0.55 * s * W.head[1], 0.01 * Hh); tiltG.add(H);
   obj.add(pivot); obj.updateMatrixWorld(true); B.head.attach(pivot);
   const rnd = (k) => { const x = sin(seed * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
@@ -300,6 +340,10 @@ export function dressToon(obj, id, seed = 1) {
       if (sh && sh.open > 0.05) { const k = smooth(0.05, 0.25, sh.open); E.open = E.open * (1 - k) + clamp01(0.1 + sh.open * 0.75) * k; E.wide = E.wide * (1 - k) + (0.55 + 0.5 * (sh.wide ?? 1)) * k; E.round = E.round * (1 - k) + (sh.round || 0) * k; }
       if (look) { H.updateWorldMatrix(true, false); const p = H.worldToLocal(look.clone()); const ax = Math.atan2(p.x, max(0.2, p.z)), ay = Math.atan2(p.y, Math.hypot(p.x, p.z)); E.gx = THREE.MathUtils.clamp(E.gx + ax / 0.8, -0.85, 0.85); E.gy = THREE.MathUtils.clamp(E.gy + ay / 0.7, -0.8, 0.8); }
       let blink = 0; for (const b of blinks) { if (b > t) break; const k = (t - b) / 0.24; if (k < 1) blink = max(blink, k < 0.4 ? k / 0.4 : 1 - (k - 0.4) / 0.6); }
+      if (lively) { // small eye movements a few times a second apart, and now and then a half blink
+        const n = Math.floor((t + seed) / 0.85); const j = smooth(0, 0.07, (t + seed) - n * 0.85); const hop = (k, m) => rnd(m * 7 + k) - 0.5;
+        E.gx += 0.11 * (hop(1, n - 1) + (hop(1, n) - hop(1, n - 1)) * j); E.gy += 0.07 * (hop(2, n - 1) + (hop(2, n) - hop(2, n - 1)) * j);
+        const q = ((t + seed * 1.7) % 5.3) / 0.3; if (q < 1) blink = max(blink, 0.45 * sin(PI * q)); }
       if (shut != null) { E.lid = max(E.lid, shut); E.lidR = max(E.lidR, shut); E.open *= 1 - shut; E.happy = 0; }
       if (globalThis.__forceBlink != null) blink = globalThis.__forceBlink;
       tiltG.rotation.z = E.tilt * 0.8 + 0.012 * sin(t * 0.9 + seed);

@@ -80,7 +80,7 @@ function bakeRegion(obj, keep) {
  * Work out where the eyes and mouth are, in the head bone's local space. `obj` must be in its rest pose
  * and not yet parented (its own world frame: Y up, the character faces +Z).
  */
-function findFace(obj, head) {
+function findFace(obj, head, hint = null) {
   const box = measureBox(obj); // also poses the skeleton, so skinned vertices are in their rest positions
   const h = box.getSize(new THREE.Vector3()).y || 1;
   const H = head.getWorldPosition(new THREE.Vector3());
@@ -160,6 +160,8 @@ function findFace(obj, head) {
   let le, re, found = 'texture';
   if (best) { le = best.l; re = best.r; }
   else { const y = H.y + 0.45 * L; le = { x: cx + 0.17 * L, y, r: 0.1 * L }; re = { x: cx - 0.17 * L, y, r: 0.1 * L }; found = 'proportions'; }
+  // measured places for a face the search gets wrong (opt-in): offsets in metres from the head bone
+  if (hint?.eyes) { [le, re] = hint.eyes.map(([dx, dy, r]) => ({ x: cx + dx, y: H.y + dy, r })); found = 'hint'; }
   const sep = Math.abs(le.x - re.x); const fx = (le.x + re.x) / 2; // the face's centre line
   const eyeR = THREE.MathUtils.clamp((le.r + re.r) / 2, 0.12 * sep, 0.45 * sep);
   const eyeY = (le.y + re.y) / 2;
@@ -192,6 +194,7 @@ function findFace(obj, head) {
     mouth = { x: marks[0].x, y: noseBottom - Math.max(eyeR * 0.9, cell * 1.5), w: 0.45 * sep }; // only the nose found: mouth just below it
   } else mouth = { x: fx, y: eyeY - 0.8 * sep, w: 0.45 * sep };
   mouth.w = THREE.MathUtils.clamp(mouth.w, 0.3 * sep, 0.8 * sep);
+  if (hint?.mouth) mouth = { x: cx + hint.mouth[0], y: H.y + hint.mouth[1], w: hint.mouth[2] };
 
   // Surface point + normal (from neighbouring depths) for placing a part flat on the face.
   const d = cell * 0.7;
@@ -680,11 +683,11 @@ function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0
  * Add a face to one rigged character. Returns a controller, or null when the model has no head bone or no
  * readable face. `key` identifies the model, so the face search runs once per model.
  */
-export function addFace(obj, head, key, seed = 1, { quad = false, style = null } = {}) {
+export function addFace(obj, head, key, seed = 1, { quad = false, style = null, hint = null } = {}) {
   // Four-legged characters have their eyes on the sides of a snout: the front-facing placement isn't reliable there,
   // and a lid in the wrong place looks worse than no blink, so they keep their painted face.
   if (!head || quad) return null;
-  if (!layouts.has(key)) { let l = null; try { l = findFace(obj, head); } catch (e) { console.warn(`Face: could not place a face on ${key}: ${e.message}`); l = null; } layouts.set(key, l); }
+  if (!layouts.has(key)) { let l = null; try { l = findFace(obj, head, hint); } catch (e) { console.warn(`Face: could not place a face on ${key}: ${e.message}`); l = null; } layouts.set(key, l); }
   const L = layouts.get(key); if (!L) return null;
   const skinMat = new THREE.MeshStandardMaterial({ color: new THREE.Color().setRGB(...L.skin), roughness: 0.75, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
   const lashMat = new THREE.MeshBasicMaterial({ color: '#2a1d22' });

@@ -615,3 +615,115 @@ Check measurable rules with `tools/testing/quality.mjs` (v1: 10 flagged shots an
 | Emotional storytelling | Characters connect with each other and the kitten; the viewer feels curiosity, excitement and affection through faces and body language |
 
 What to take from it: the code-built, smooth-skinned route scored clearly higher than the felt Meshy dolls, so keep it as the base (`Toon.js`) and refine it. Start the next production from these gaps, not from camera or colour changes.
+
+## 19. Orange Peel Prayer (29 November 2026)
+### Permanent professional studio standard (user, 29 Nov 2026)
+Full rules: `STUDIO-STANDARDS.md` ("Professional studio quality"). Honest capability map: `PRODUCTION-CAPABILITIES.md`. Per project, in the QA report: the five review views, the artificial-appearance issue table, and feedback classified by type. Applying a standard means adding a measurement or an engine feature, or listing it as not supported; a prompt alone changes nothing on screen.
+
+| Applied now | How | Type |
+|---|---|---|
+| Slight facial asymmetry, own eye shapes, iris fibres, small eye movements, half blinks | `Toon.js`, fine toon ids only | animation / character |
+| Planted-foot sliding, snapping heads, characters moving as copies | `tools/testing/motion.mjs`: run before every export (this video: 20 shots flagged at first, 0 at render) | animation system |
+| Each character sways with its own delay and size | direction `leanLR(line, start, late, amp)` | direction |
+| Less artificial glow; varied firs | `Winter.js`, bloom 0.3 | rendering / environment |
+
+### What went wrong and the fix (winter set and direction)
+| Problem | Cause | Lesson |
+|---|---|---|
+| Head snapped at 450-750 degrees a second | A gaze target almost behind the character flips between sides; a walker with `face_travel` turns suddenly at the end of its path | Never aim a gaze behind a character; for short walks set `rot` and `face_travel: false` |
+| Children showed the backs of their heads in the chorus | Glancing at the tree behind them | Look at the other character or the viewer; point or present toward things behind |
+| Foot-slide check flagged almost every standing shot | It added up tiny sway movements | Measure net drift while planted, not path length |
+| Bunny hidden behind the gate | Fence taller than the character's head | Size set pieces to the smallest character |
+| Child cannot see out of the window | Sill higher than a toddler's eyes | Set window height from the shortest character |
+| Satin bow looked pink | Pale sheen and clearcoat under warm light | Keep sheen the ribbon's own colour for pure reds |
+| Heredoc edit scripts failed in the shell again | Quoting | Write patch scripts with the editor tool |
+
+### Engine notes
+- The committed `Toon.js` did not compile: a `//` note added mid-line after the version 3 render swallowed a closing brace, and the old built client hid it. After ANY engine edit, even a comment, run `node --check` and build the client before committing.
+
+## 20. Little by Little, Watch It Glow! (project started 29 November 2026)
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Brief expected about 3:25; the supplied song is 147.6 s | Estimates in briefs come from the lyric sheet | Measure the song first. The user allows lengthening the music-only parts (vocals untouched), only where the direction needs time: write the shot plan first, then extend on bar lines into a new file |
+| Installing the vocal separator failed in the session temp folder | Probably the Windows path limit (very deep scratchpad path) | Python packages with deep trees (torch) go in a short venv path: `C:/Users/atcha/.venvs/dm` |
+| Lyric sheet says "Daddy – warm male voice", but no line has a low voice (medians 248–349 Hz, like Mommy's) | The generated song did not follow the singer tags | Before animating mouths, separate the vocals (`demucs --two-stems=vocals`) and measure each line (`docs/little-by-little/music/singers.py`, `timbre.py`). Pitch and formants cannot reliably tell a high-singing man from a woman: give the user a clip to check by ear. The song decides who sings |
+| 0.8 GB free of 7.75 GB at the start | Edge alone held 1.3 GB | The user asks to close unneeded processes for the whole project and to re-check memory before heavy steps |
+| Meshy baby rig came back with no finger bones; the face finder took Daddy's nose side for an eye and the baby's red collar for lips | Generated models differ | Run `docs/little-by-little/check-mouth.js` (resting, mouth open, eyes closed) for every new character; measured `hint` offsets in `addFace` fix a wrong face |
+| Characters jumped, heads and hands snapped | A cue that started before the last one ended blended from the old cue's END value, and walks restarted from the previous destination | Chain cues from wherever the value is (`chain()` in `Glow.js`); each walk starts at the character's position at that moment, with a minimum time for its distance |
+| Unlit effect objects showed as dull blobs on the tree | Counting bulbs were visible before their cue | Hide effect objects until their cue, shrink them after it |
+| Blocky shadow patches on toddler faces | Self-shadowing on low-polygon skin | `receiveShadow = false` on characters (they still cast shadows) |
+| Backs blocked the hanging close-ups | Camera behind the hanger, others in front | Stand the hanger beside the branch, camera in front of it, and leave other characters out of that close-up (`solo`) |
+
+### What worked (use again for multi-character stories)
+- **One continuous performance on one set** (`setting.glow`, `GlowStory.js`): shots only choose cameras, so ornaments, positions and light never lose continuity.
+- **Pose from scratch each frame with a two-bone solver** for feet and hands: a baby can be lifted, hold a star and place it with measured contact (Daddy's support within 6 mm, ornaments within 3 cm).
+- **Measure inside the running preview** (`tools/testing/evalpreview.mjs` + `check-contact.js`, `check-motion.js`, `check-faces.js`): a whole-film contact and motion check takes under 2 minutes and found defects no contact sheet showed.
+- **Clean cuts need `look.transition: 'cut'` (singular) or `camera.transition: 'cut'` on each shot.** A wrong key silently leaves automatic dissolves; check finished frames just before every section change for ghosting.
+- The captions download (`/api/episodes/:id/captions.srt`) is empty without saved caption rows: write the .srt from the timing data.
+
+### User review of the first "Little by Little" render (29 November 2026)
+| What the user saw | Cause | Lesson / fix |
+|---|---|---|
+| Daddy's clothes stretched when the arms opened | Generated rigs stretch knitwear when upper arms lift far from the rest pose | Keep adult free gestures close and low (outward ≤ 0.2–0.3 arm lengths), elbows pointing down |
+| Strange hand movements | The solver left the wrist twist uncontrolled; fast finger wiggles | Give every gesture a palm direction, share the twist with the forearm, no finger wiggling (`Performer.orient`) |
+| Bodies hidden behind the tree | Hang positions were beside and behind the tree | Stand on the camera side of any large prop (stand angle within ±75°, never behind its centre) |
+| Too much on the tree | Extra ornaments and many lights added for richness | Hang only what the lyric names; few small lights; remove teaching effects after their line |
+
+## 21. Little by Little, Version 2: the family kitten (29 November 2026)
+User brief: one pet in the family, reused if good enough, meaningful but never the centre of attention, believable animal behaviour; no soundtrack change; Meshy only with approval.
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| The approved kitten had always been animated as a still model ("46 unnamed joints") | The engine matched bones by name only | Map an unnamed skeleton by **what each joint moves** (weighted vertex centres from the GLB): legs, head, ear, tail, paws. No regeneration needed (`GlowPet.js`) |
+| Paws did not follow the legs | In this rig the paws hang from a separate ground joint | Re-apply each paw's rest relation to its leg bone every frame |
+| Pet cut by the frame in tight shots | Floor is outside medium shots | Check every shot for a partly visible pet; open room shots downward slightly, leave it out of close and teaching shots (`solo`) |
+| New version without touching the delivered one | — | Duplicate the project, make the feature opt-in (`setting.pet`), keep Version 1's files |
+
+### Permanent animal animation rules (add to every pet)
+- Diagonal-pair walk with the stance paw moving back exactly as fast as the body goes forward; calm speed (about 0.35 m/s).
+- Sit (chest up, back legs folded, face kept level), curl up (legs forward, tail wrapped), sleep (eyes closed, slow breathing); blinks, an occasional ear flick, tail sway.
+- It looks at what the story shows (neck limits, nothing behind), arrives before it matters, and is out of the picture at the emotional climax.
+- Measure its clearance to people's feet and every piece of furniture over the whole film (`docs/little-by-little/check-pet.js`).
+
+### Hands turned backwards: root cause found (29 November 2026, Little by Little V2)
+| What the user saw | Real cause (measured) | Fix | Check |
+|---|---|---|---|
+| Wrists reversed or broken on nearly everyone, in many shots | The engine assumed every model's palms face forward in the rest pose. By anatomy (thumb position) Daddy and both toddlers were 160–177° wrong, Mommy 39°: hands turned over, fingers curled backwards | Palm normal from chirality (left: fingers × thumb; right: thumb × fingers); wrist rotation measured from a neutral thumb-up hand and limited to ±85°, vague or impossible requests fade to neutral | `check-hands.js` (error 0° on all), `check-gestures.js` pose sheet. **Run both for every new character.** |
+
+**QA lesson:** my still-frame sheets at normal size called these hands fixed twice. Hands must be checked with a measurement against anatomy and in close-ups, not by glancing at contact sheets.
+| Toddler's chin and cheeks looked shattered while singing (0:37) | Generated mesh stores separate normals per texture patch, so soft skin lights as flat triangles (worst on the girl: 46,885 vertices for 31,190 triangles). Not the mouth layer: the facets stayed with it off | Smooth normals by shared position (angle-weighted, crease 80°) before the face is built (`smoothNormals` in `Glow.js`) | `check-chin.js` close-ups |
+
+## 22. Little by Little Version 2 rework (29 November 2026): permanent lessons
+| Problem | Cause found | Fix (opt-in; Version 1 engine frozen in `client/src/engine/glow1/`) |
+|---|---|---|
+| Changing the engine would change the delivered Version 1 | Version 1 used the same files | Freeze the delivered engine before a rework and pick it per shot (`setting.version`); prove it with a frame comparison |
+| Awkward silence (1:33) and thin passage (2:23) | Music added from a vocal-free stem that falls to −65 dB in places | Measure every added section's loudness floor; use the song's full instrumental parts (`music/extend2.py`) |
+| "Daddy" lines heard as a young girl | No male voice exists in the song; lyric tags were trusted | Never let a character mouth a solo line the song does not support; confirm with a voice-embedding comparison and the user's ear (`music/voices2.py`); keep the heard singer in the picture |
+| Hands "pushed out of a face" ended up in the middle of it | A vector was overwritten before it was used | Check collision fixes with the same measurement that found the problem (`check-v2.js`) |
+| Clapping did not read | Palm direction and finger direction uncontrolled | Open → meet palm to palm on the word → part; wrist may bend about 40°; baby smaller and uneven |
+| Switch, counting bulbs and carpet looked staged | Teaching props sized for emphasis | Household scale: small hand remote, counting bulbs barely larger than the rest, carpet under the action only |
+| Claps missed or passed through | The hand solver oscillated between orientation and position | After orienting, settle the palm on its target with small arm turns; measure palm gaps at every clap word |
+| Jumper still stretched on a toddler | Weight fix alone is not enough when short arms go high | Move chest weight off the arm bones, lift the collar bone, and keep children's free gestures near shoulder height |
+| Children's torsos entered the tree while hanging | They leaned in after being pushed clear | Hang children's ornaments on branch tips; push bodies out of the tree by body volumes |
+| Heads whipped round near held objects or on new walks | Gaze angles to very close targets; walks restarting from an unblended facing | Fade gaze for close or behind targets; start each walk from the facing actually shown |
+| A requested pet moment (rubbing a leg) happened off screen | It was timed inside shots that leave the pet out | For every moment the brief asks for, name the shot that shows it and look at that frame |
+| Long static branding at the end | The end card started right after the last line | `look.end_seconds` keeps the card to the last seconds (needs a server restart when first added) |
+| Characters showed little emotion | Generated faces have no brow bones | A shape added to the face mesh above each eye lifts the painted brows (`addBrows`); cheeks and jaw still cannot move |
+| Light string visible before the story brought it | Lights were always on the tree | Show story objects only from their cue |
+| Export log showed an error although the render succeeded | `export.mjs` prints the error text of an older cancelled job | Check the jobs table and `ffprobe` the newest folder |
+
+### Tools for every character-based project
+`check-hands.js` (palm anatomy), `check-v2.js` (mesh in tree, hand in face, claps, contact, clothing stretch), `check-motion.js`, `check-faces.js` / `check-mouth.js`, `check-pet.js`, via `tools/testing/evalpreview.mjs`.
+
+### Process lessons from this project (29 November 2026)
+- Keep a numbered feedback register from the moment feedback arrives, and end with a status for every item, saying plainly which are only partly done.
+- "Fixed" needs a measurement against a real rule (anatomy, collision, loudness) plus close-ups from the rendered file; normal-size contact sheets passed broken hands twice.
+- Measure on the posed mesh, not only on bones, for penetration and clothing.
+- Still open after Version 2: armpit stretch (worst on Daddy at 2:13), brief fast head turns, slight brushing between characters and the small table, sharp needles close up, no cloth motion, cheek or jaw shapes, bounced light or new textures.
+
+## 23. Little by Little Version 3: original song and 11 fixes (29 November 2026)
+
+| Problem | Cause | Fix / rule |
+|---|---|---|
+| Music damaged at many spots (V1, V2) | I lengthened the song with inserted bars | Use the user's song untouched unless they ask; move shots to the song, never the song to the shots |
+| Silver bells "flew" to the tree (hand 32-61 cm away) | One child's next pick-up started before the previous hang ended | After any retiming, measure hand-to-object distance for EVERY pick-up and hang; one person's tasks must not overlap |
+| Decorations touched toddlers' faces | Hanging height equalled head height; standing farther back did not help (arms too short) | Toddlers hang below chin height (0.50-0.64 m); measure object-to-head gap |

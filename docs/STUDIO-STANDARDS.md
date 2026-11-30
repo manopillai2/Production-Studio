@@ -52,6 +52,24 @@ The aim is premium cinematic children's animation, not only higher resolution. T
 5. **Animals:** breathing, blinking, ear and tail movement (`actor.alive`).
 6. **Gates:** no head partly cut by the frame (`tools/testing/shots.mjs` reports it); a look-at target must be an actor number or a point; ride shots checked from each side.
 
+## Professional studio quality and artistic authenticity (added 29 November 2026 on the user's instruction; permanent)
+The benchmark: the finished film withstands detailed scrutiny by 3D artists and by animation, camera and VFX professionals. The aim is real craftsmanship, never hiding or misrepresenting AI use (platform disclosure rules still apply). These add to every other rule; where rich detail meets toddler clarity, clarity wins. What the engine can really do: `PRODUCTION-CAPABILITIES.md`. A prompt or a rule alone does not count as implemented.
+1. **Original characters:** harmonious stylised anatomy, slight asymmetry, own eye and brow shapes, iris detail, natural skin variation, layered hair, clothing with thickness, seams and folds, personality in the design. No generic, plastic, over-symmetrical faces.
+2. **Faces:** brows, lids, partial blinks, eye tracking and small eye movements, cheeks, lips, jaw, asymmetric and anticipated expressions, smooth changes, viseme lip-sync. Every expression has a reason; listeners react.
+3. **The 12 animation principles**, applied per character and scene: squash and stretch, anticipation, staging, pose planning, follow-through and overlap, ease, arcs, secondary action, timing, exaggeration, solid posing, appeal.
+4. **No robotic movement:** eased starts and stops, weight transfer, planted feet, natural walk and hands, breathing, recovery; no sliding, floating, unison, snapping heads or repeated identical gestures; each character moves in its own way.
+5. **Behaviour:** per shot decide what each character feels, looks at, wants and does, and whether it leads or reacts; a waiting character stays purposefully alive.
+6. **Physical truth:** contact, grips, support, weight and no penetration for every hold, seat, ride, climb, hug and step; fix by hand where automation fails.
+7. **Environments:** composed foreground, middle and background, believable scale, varied (never repeated or random) elements, consistent style, coordinated colour, quiet meaningful movement.
+8. **Materials:** skin, fur, hair, eyes, cloth, wood, metal, glass, water, stone, plants, plastic, snow, soil, clouds and reflective surfaces each need their own roughness, variation, scale and light response.
+9. **Lighting and rendering:** motivated key, fill, rim, soft and contact shadows, controlled bloom and glow, no flicker, noise, crushed or blown tones. 4K is a delivery rule, not quality.
+10. **Direction:** before animating, write the intention, emotional progression, relationships, objective, camera, colour and light plan and pacing; every camera choice has a purpose.
+11. **No automated sameness:** new story, staging, performance, environment and camera per rhyme; approved assets may be reused, identical performances may not. Repeated lyrics keep the copyable action with fresh detail.
+12. **Audio:** natural clear singing, consistent mix, no distracting effects; gestures on meaningful beats and words. (The user supplies the song and judges the sound.)
+13. **Mandatory review before approval, five views:** character artist, animation director, cinematographer, VFX and rendering, child-centred creative. Plus an artificial-appearance check (plastic or empty faces, eye direction, mechanical or identical behaviour, procedural hair, generic or repetitive staging, unmotivated camera, unreal contact, inconsistency, symmetry, perfect surfaces, flicker, disconnected scenes). For every issue: time, evidence, problem, cause, severity, proposed fix, fix made, verification. A finished render is not approval.
+14. **Targets:** 9.5/10 aspirations for character design and originality, facial and body animation, emotion, interaction, materials, environment, lighting, camera, music, storytelling, temporal consistency and artistic appearance. Never assign scores automatically; cite evidence and mark what needs human review.
+15. **Learning:** classify validated feedback (project, character, environment, animation, direction, material, rendering, permanent standard); keep all earlier instructions, assets and learnings, with no duplicates or conflicts; commercial rights and platform rules still apply.
+
 ## Engagement, emotion, stories
 Calm moments, a real beginning and a natural goodbye. No cliffhangers, endless loops, surprise bait, pressure to keep watching or buy. No fear, bullying, humiliation or unsafe imitation; tantrums never earn rewards. Screens never replace real play or family time.
 
