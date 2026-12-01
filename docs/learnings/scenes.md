@@ -234,3 +234,44 @@ What to take from it: the code-built, smooth-skinned route scored clearly higher
 | Child cannot see out of the window | Sill higher than a toddler's eyes | Set window height from the shortest character |
 | Satin bow looked pink | Pale sheen and clearcoat under warm light | Keep sheen the ribbon's own colour for pure reds |
 | Heredoc edit scripts failed in the shell again | Quoting | Write patch scripts with the editor tool |
+
+## "Where Is Santa?" (30 November 2026): a hide-and-reveal mystery
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Hat and mitten hardly showed; sleigh hid the children | Sleigh rail was taller than the toddlers | Set the hiding prop's height from what must peek over it: measure head, eye and shoulder height in the preview first (`SantaSet.js` `SLEIGH.rail`) |
+| The preview image had red mittens, the 3D model bare hands | Image-to-3D redraws small parts | Check the model thumbnail, not only the preview; a code-built mitten on the wrist fixes it for free (`Santa.js` `mitten`) |
+| The pat could not reach without showing Santa's face, and arm stretching looked wrong | Short generated arms | For an action framed in close-up, use a purpose-built part (sleeve + mitten) and keep the character hidden |
+| Boots barely visible under the rail | Seated legs could not reach the opening | Separate boot props that swing into the opening, shown only on their line |
+| A sack behind the sleigh read as a second head | Round brown shape near the clue | Keep round or skin-coloured shapes away from a place the viewer is asked to search |
+| Reindeer must be a guess first | Whole animal visible too early | Keep it wholly behind the prop and move it only across a cut |
+
+## "Ring Your Little Bells" (30 November 2026): hands, bells and direction words
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| "Merry Christmas!" covered the faces on the final hold | End title is drawn high; the last camera framed heads in the upper half | Frame any shot that carries a title with heads below the middle; check it in the preview (`direction.mjs`, last shot) |
+| "High", "low", "left", "right" were hard to read | Small arm range, bells tilted | Bigger upright props, exaggerated hand targets, add a body lean; a right hand reaches less far to the left side, so plan the weaker side |
+| Thumbnail hero prop hid a face | Foreground prop placed at face height | Keep a foreground prop below the chins; lower the camera aim to lift the children |
+| Whole-song speech recognition invented repeats | Repeated lyrics confuse it | Cut the vocal stem into phrases and transcribe each (`music/segs.py`) |
+
+## "Where Is Santa?" Version 2 (1 Dec 2026): a village journey on one stage
+| What happened | Cause | Lesson / fix |
+|---|---|---|
+| Footprint hollows invisible | The hollow was below the ground mesh, which covered it | Raise each print on a soft mound of fresh snow that blends into the ground (`Santa2Set.js` `prints`) |
+| Tracking shots rendered empty | `shot.start` is not a field; the stage camera gets only shot-relative time | Use `shot.start_override + u` for a follow camera |
+| A 7 m tree is about 5 m wide | Tiers bulge and lobe beyond their nominal radius | Measure set-piece footprints in the preview before placing walks and hiding spots |
+| Cameras inside firs, backs of heads | Paper coordinates | Contact sheet after every staging change; keep the camera on the side the faces turn to |
+| Two sessions' previews got mixed | Shared preview browser or port | Take turns with preview tools, not only builds and renders |
+| Hiding behind a wing wall | A wall only hides from one side | Check the sightline from each camera and each child; accept "the viewer sees him" only when the story says so |
+
+## Ring Your Little Bells Version 2 (1 Dec 2026): what the preview taught
+| What happened | Cause | Fix |
+|---|---|---|
+| Bell under the chin at pick-up (head gap −12 cm) | Toddler heads are 17 cm radius and arms only ~25 cm: anything at shoulder height sits beside the face | Put picked-up props at belly height (stand bar 0.5 m) and in front of the hand's own shoulder (mark offset 12 cm) |
+| Hand ended inside the head on "high" | Target near the own head; the push-out and solver fought | Raise the bell out to the side (high = out 0.85, up 0.5, forward 0.5 arm lengths) |
+| "Left" invisible from behind | The bell crossed in front of the tummy, hidden by the body | Turn the torso 45° and film from behind-left (≤ 40° off their facing) |
+| Head turns of 500–700°/s | Looking at one's own bell as it crosses under the face | Aim the look along the line to a near bell, 1.2 m out; look ahead during left/right |
+| Two children met on the bridge | Waypoints each eased to a stop, so the leader paused while the next caught up | One long move per child, starts staggered |
+| Preview returned the other session's film | Two sessions ran the preview tools at the same time | Take turns: message before every preview run, not only builds and renders |
+| The final "all sing" chorus showed the family from the side and behind | Family staged facing the tree; camera kept south | On every line where a character sings, their face must face the camera (three-quarters or better); check singing lines on the frame sheet, not only the action |
+| Hiding a character at a wall corner while another reaches round it | A corner hides only from one direction, and reach is limited (Santa's arm is about 0.6 m) | Place the toucher first from the measured arm length, then the hider, then check each camera; measure the contact distance in the whole-film check (`v2/check-v2.js`) |
+| Off-screen moves between hiding places | No walk fits the music | Hide the character for those seconds and move it; list it as a limit |

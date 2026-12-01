@@ -144,3 +144,32 @@ Full rules: `STUDIO-STANDARDS.md` ("Professional studio quality"). Honest capabi
 4. Safe, effective improvements: closer framing (about 10-12%, never on rides, trains or object close-ups), faces turned to the viewer, brighter fill light, plain cuts instead of iris transitions, channel package.
 5. After tightening, run the quality check for heads at the frame edge and loosen only those shots. A name-matching rule can hit the wrong shot (a "close-up" of the pet decapitated the child): look at every shot frame.
 6. What direction changes cannot fix (hair, fur, skin, materials, motion quality, foot slides from the move library) must be reported as open, not claimed.
+
+## "Where Is Santa?" Version 2: why Version 1 regressed and the permanent rules (user, 1 Dec 2026)
+| Cause in Version 1 | Rule from now on |
+|---|---|
+| Plan was a cue sheet of what is visible per line: no journey, no geography, no goals | Plan a miniature film: beginning (curiosity), middle (discoveries that change place, pose, emotion and camera), ending (emotional payoff). Choose one place, connected zones or several places from the story, not a template |
+| Kids-first rules read as "static and empty"; three characters on fixed marks for 2 minutes | Slow is not static: every section gives each character a want, a gaze target and an action; no one holds one spot over 12 s without a reason |
+| One measured voice became "nobody sings" | Every rhyme gets a singer map: the voice is assigned to an on-screen character (V2: Mommy leads, the children join the hooks); listeners react. Mouths only for the assigned singer |
+| A hiding trick (low hips, separate boots and sleeve through a cut panel) instead of the real rig | Test the rig (stand, walk, sit, kneel, reach) before planning; never hide a defect with staging or camera |
+| Brief ambiguity dropped the intro and end card | Channel package is mandatory; `tools/checks/release-gate.mjs` fails without them |
+| Checks only counted defects | Also check progression, variety, performance and beauty: muted 2 fps sheet, creative self-review in the QA report, compare with our best film |
+| Repeated chorus = repeated picture | Same copyable gesture, new place, angle or discovery each time |
+
+Model use: creative direction by the Opus `bunny-meadow-creative-director` agent (one call per decision, transcript checked for the model); building and checks by Sonnet. On V2 the Opus plan fixed a flaw the Sonnet draft had (Santa found at 45 s left 80 s of empty searching).
+
+## Ring Your Little Bells, Version 2 (30 Nov – 1 Dec 2026): permanent production rules from the user's brief
+**Why Version 1 repeated old mistakes (root cause, not a new rule):** the newest lessons (Where Is Santa V2 brief) lived only in another project's folder, so nothing loaded them; the build copied a "one performance on one set" template that had no walking, so the plan never asked for any; the checks measured physics only (wrists, overlaps), nothing about story, variety or teaching. Fix: (1) lessons go into `docs/learnings/` the same day, (2) the creative plan is made first by the Opus creative director (`.claude/agents/bunny-meadow-creative-director.md`) and then built, (3) the gates below are written into the plan and checked before any render (`.claude/skills/direct-shots` step 6).
+| Rule | How it is applied |
+|---|---|
+| Educational actions (high/low, left/right, loud/soft, stop/go, open/close, colours, counting, sound) must read without words | Measure the pose at the word: Version 2 `check-v2.js` gates (bell ≥ 5 cm above the shoulder at "high", ~0.45 m drop to "low", left/right on the children's own sides seen from behind in one continuous shot, no blinks within 0.35 s of the word) |
+| Musical props behave as instruments | Hold with the fist round the handle, motion comes from the arm, each visible strike lands on a heard tone or sung bell word, swing settles, nothing moves in "be still"; grips measured (`handle off palm`), no bell inside heads or bodies |
+| Musical repetition is not visual repetition | Each chorus gets its own purpose (V2: discover, take turns, lamp + lane, parade + tree colours, circle, finale); the copyable gesture may repeat |
+| Scenery must take part in the story | Every built place has a job (V2: the stand gives the bells, lamps and arch wake, the bridge is the journey, the tree is the destination) |
+| Every character has a want, an arc, a reaction delay and their own habits | V2: Leo curious and quick (0.15 s), Girl the singer and leader (0.25 s), Boy the shy observer (0.5 s) |
+| Report model use honestly | Check the subagent transcript for the model id before saying Opus was used |
+| Branding | Official intro and end card B via `add-intro.mjs` for every new video and rework |
+
+### Model choice for the creative plan (1 Dec 2026)
+- Asking a helper for `model: opus` silently ran Sonnet while `~/.claude/settings.json` limited `availableModels` to Sonnet and Haiku. Always read the helper's transcript for the model that actually ran before reporting it.
+- Once Opus was allowed, one Opus planning call (about 25 minutes) gave a clearly better story than the Sonnet draft: it caught a search that ended 80 s too early and made Mommy the lead. Use Opus for the plan only; build, check and render with Sonnet.

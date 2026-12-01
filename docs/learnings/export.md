@@ -116,3 +116,12 @@ For every new video and every rework:
 - Tools: `export-segments.mjs` (render), `finish.mjs` (intro + end card + checks incl. dark seconds), `thumbnail.js` (draft), `tools/preview/shot-sheet.js` (one frame per shot).
 - A last second flagged dark is the normal fade-out; dark seconds elsewhere mean a broken render.
 - Do not use a bare `cat` or other stdin-waiting command inside a tool call; write multi-line edit scripts with the editor tool.
+- Two sessions on one repo (30 Nov): agree episode IDs (the app assigns them in creation order), message before `vite build`, server restart or render; a build during the other's edit fails once and works when repeated.
+- A brief may say intro/end card only if it fits inside the song: then skip `finish.mjs` (it adds 10 s) and set `look.end_card: false` (otherwise a "Bye-bye" card covers the outro).
+
+## Where Is Santa? Version 2 (1 Dec 2026): tooling and coordination
+- **4K speed with memory freed:** 4,325 frames in 32 minutes (`export-segments.mjs 36 4k 400`), much faster than the overnight runs with little free memory. Ask the user to free memory before a 4K render.
+- **Release gate:** `tools/checks/release-gate.mjs <ep> <final.mp4> <projectDir>` checks the intro and end card by picture match, so it fails when either is missing. Run it after `finish.mjs`.
+- **Shell slip, again:** backticks inside a double-quoted `node -e "..."` in Git Bash ran Markdown and JS files as shell scripts (harmless this time). Never put backticks in `node -e`; write the script to a file with the editor tool, or use a quoted heredoc (`<<'EOF'`).
+- **Two sessions:** take turns for previews as well as for builds and renders, because the preview tools collide. If the other session goes idle without starting its agreed turn, check the process list and say you are going first rather than waiting.
+- **Walk timing in a stage engine:** when a walk is slowed to a speed limit, delay the next walk instead of starting it from the unreached mark (`Santa2.js` `path`); otherwise the character jumps.

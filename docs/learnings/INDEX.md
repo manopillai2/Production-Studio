@@ -17,6 +17,10 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Keep a numbered feedback register and end with a status for every item, including partly done ones.
 - A character never mouths a solo line the song does not support; keep the heard singer in the picture.
 - Pets: calm diagonal-pair walk, arrive before they matter, out of frame at the emotional climax.
+- Every rhyme is planned as a small film: story progression, singer map, per-character performance, varied choruses; Opus creative director for the plan; release gate must pass (story.md "Where Is Santa? Version 2").
+- Creative plans (new and rework) come from the Opus creative director first; teaching actions, musical props, chorus purposes, scenery jobs and character arcs are measured gates before any render (story.md "Ring Your Little Bells, Version 2").
+- Two sessions: message before every preview run as well as builds and renders (the preview tools collide).
+- Singing characters face the camera on their lines; check the singing lines on the frame sheet (scenes.md, Where Is Santa V2).
 - Render detached with other heavy apps closed; verify with the jobs table and ffprobe, not the log's error text.
 
 ## Topics
@@ -38,6 +42,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Working cost-efficiently (user rule, 28 Nov 2026; applies to every project)
 - Permanent professional studio standard (user, 29 Nov 2026)
 - 20. Little by Little, Watch It Glow! (project started 29 November 2026)
+- "Where Is Santa?" Version 2: why Version 1 regressed and the permanent rules
 - What worked (use again for multi-character stories)
 - User review of the first "Little by Little" render (29 November 2026)
 

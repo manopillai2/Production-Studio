@@ -1,0 +1,3 @@
+(()=>{ const E = window.__sceneEngine; E.renderAt(80.9); const G = E.glow; const f=(v)=>[+v.x.toFixed(3),+v.y.toFixed(3),+v.z.toFixed(3)]; const out={};
+ for (const [n,P] of Object.entries(G.actors)) { const m=P.m; out[n]={H:P.H,hipY:+m.hipY.toFixed(3),shY:+m.shoulderY.toFixed(3),half:+m.half.toFixed(3),arm:+m.l.arm.toFixed(3),thigh:+m.l.thigh.toFixed(3),shin:+m.l.shin.toFixed(3),head:f(m.head),face:!!P.face,eyes:P.face?.debug?.eyes, mouth:P.face?.debug?.mouth, headNow:f(P.headPoint()), lPalm:f(P.palmOf('l')), lSh:f(P.b.lArm.getWorldPosition(P.holder.position.clone()))}; }
+ out.deerHead=f(G.deer.userData.head.position); return out; })()

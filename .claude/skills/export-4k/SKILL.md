@@ -10,4 +10,5 @@ description: Run checks and render the final 4K video as a detached process with
    Ask the user to close heavy apps. Report about every 20%, not more often. Keep the driving browser open.
 5. Verify with the jobs table and `ffprobe` on the newest folder in `storage/media/exports/episode-<ep>/`: 3840x2160, 30 fps, audio and video durations equal. The log may show an old cancelled job's error.
 6. Channel package (every new video and rework): look `watermark: true, lettering: 'brand'`; then `node tools/render/add-intro.mjs <render.mp4> <final.mp4> <captions.srt>` (intro + end card). Verify length = render + 10 s and look at one frame of each part. See `docs/learnings/export.md` "Channel package".
-7. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Next: `deliver`.
+7. Release gate (mandatory, user rule 1 Dec 2026): `node tools/checks/release-gate.mjs <ep> <final.mp4> <projectDir>`. Every line must PASS (intro, end card, 4K, channel look, singer map, direction plan, creative self-review, channel name). A FAIL means the video is not complete.
+8. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Next: `deliver`.

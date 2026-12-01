@@ -1,0 +1,23 @@
+# Execution log: BM-H02 Ring Your Little Bells (episode 34), 30 Nov 2026
+1. Song analysed (demucs, faster-whisper per phrase, pitch, stereo width, bell-note onsets, tempo). Findings in PLAN.md.
+2. User approved up to about 150 Meshy credits; none needed (reused Glow Girl, Little Leo, Glow Boy).
+3. Coordinated with the parallel session (BM-H04, episode 33): separate engine files, messages before builds and renders.
+4. Built BellsPerformer.js (copy of the Little by Little V4 posing rules), BellsSet.js, Bells.js, small opt-in hook in SceneEngine.js.
+5. Project 34 created with song, lyric timing, cast; 30 shots.
+6. Three preview rounds: closer framing, calmer colours, upright bells, clearer high/low and left/right.
+7. Measurements (check-bells.js, anatomy.js): wrists and forearms 0% over limit; bells clear heads by at least 3 cm; body contact at most 1 cm; feet drift under 1 cm; head turns at most 181°/s.
+8. check-all 34: quality, clearance, motion: nothing to report.
+9. Started the 1080p Stage 4 preview render.
+10. 1080p render (job 164) stopped by Claude Code for low memory at 1590/4191 frames. Not restarted without the user's go-ahead. Resume: `node tools/render/export-segments.mjs 34 1080p 600 164 1200`. Also written: CUE-SHEET.md, thumbnail.js (not yet run).
+Note: one shell command containing an unnecessary delete of /tmp_fix.js was blocked by Claude Code's safety check; nothing ran, nothing was deleted, step redone without it.
+11. User replied "resume": 1080p preview finished (job 164, pieces of 400).
+12. Preview reviewed from frames; one fault fixed: the end greeting covered faces (last shot reframed).
+13. 4K rendered (0 retries, 1731 s). Verified 3840x2160, 30 fps, 139.68 s; soundtrack matches the master; check-all clean.
+14. Thumbnail made and adjusted so the bell clears the faces. Files in storage/media/exports/episode-34/final/. QA-REPORT.md written. Meshy: 0 credits. Awaiting user review.
+
+## Version 2 (episode 35), started 30 Nov
+15. Brief condensed to projects/ep34-ring-your-little-bells/v2/BRIEF.md; context DIRECTOR-CONTEXT.md; V1 review sheets in v2/v1-review/.
+16. Opus creative director ran (transcript: claude-opus-5-5). Plan "The Bells That Wake the Lights": v2/DIRECTION-PLAN.md. Meshy: 0.
+17. Episode 34 duplicated as episode 35 "Ring Your Little Bells (version 2)" (cards 157-159); v2/state.json.
+18. New engine files (opt-in setting.bells2): client/src/engine/Bells2Set.js (village, shop, stand, bridge, arch, tree, bells, scarf, beanie), Bells2.js (walks, pick-up, strikes, light events, singer map LEAD='girl', cameras with track). SceneEngine.js hook added. NOT YET BUILT OR TESTED.
+STOPPED: usage limit. Next: v2/direction.mjs (38 shots, camera.bells2, setting.bells2, lighting per act, look with watermark), message peer, npx vite build, preview frames, fix, checks, 4K, add-intro.mjs (intro + end card), QA report.

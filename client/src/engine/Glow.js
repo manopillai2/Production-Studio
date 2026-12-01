@@ -117,7 +117,7 @@ function shownRy(M) {
 const WRIST = 0.6; // 34 degrees of wrist bend
 const ROLL = 1.3; // the most a forearm turns from the model's own pose: 75 degrees
 
-class Performer {
+export class Performer {
   constructor(name, gltf, height, seed) {
     this.name = name; this.H = height; this.holder = new THREE.Group();
     const obj = skeletonClone(gltf.scene); this.obj = obj;

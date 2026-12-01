@@ -1,5 +1,8 @@
 # Work in progress: read this first after any interruption
 
+## "Where Is Santa?" VERSION 2 (episode 36): 4K delivered 1 Dec, awaiting the user's review
+`projects/ep33-where-is-santa/v2/V2-REPORT.md`; video `storage/media/exports/episode-36/final/Where-Is-Santa-V2-4K.mp4`. Engine `Santa2*.js` (setting.santa2). Release gate passed. Next if asked: final-chorus camera so the three singing faces show, then re-render. Not version-locked.
+
 ## Awaiting the user's review (nothing approved or published)
 | Episode | Production | Notes |
 |---|---|---|
@@ -18,9 +21,18 @@
 | app | New interface (branch `ui-redesign`); studio standards enhancement | `docs/app/` |
 
 ## Current task
-Rework queue COMPLETE (30 Nov). Nothing running. Waiting for the user's review.
+Rework queue COMPLETE; BM-H02 and BM-H04 delivered (30 Nov). Nothing running. Waiting for the user's review.
 
 Folder restructure, skills and agents (29 Nov). Done; see `docs/FOLDERS.md`.
+
+## BM-H04 "Where Is Santa?" (episode 33): 4K delivered 30 Nov, awaiting the user's review
+`projects/ep33-where-is-santa/QA-REPORT.md` (differences from the brief, open limits), `CUE-SHEET.md`. Video in `storage/media/exports/episode-33/final/`. Meshy: 3 calls, about 38 of 150 credits. Engine: `client/src/engine/Santa.js`, `SantaSet.js`. Not committed. Not version-locked until the user's final approval.
+
+## BM-H02 "Ring Your Little Bells" (episode 34): 4K delivered 30 Nov, awaiting the user's review
+`projects/ep34-ring-your-little-bells/QA-REPORT.md`, `CUE-SHEET.md`. Video in `storage/media/exports/episode-34/final/`. Meshy: 0 credits. Engine: `client/src/engine/Bells*.js`, `bells-data.json`. Not watched with sound by a person. Not committed. Not version-locked until the user's final approval.
+
+## BM-H02 Version 2 (episode 35): IN PROGRESS, stopped at the usage limit (30 Nov)
+Plan by Opus: `projects/ep34-ring-your-little-bells/v2/DIRECTION-PLAN.md`. Engine written but not built or tested: `client/src/engine/Bells2.js`, `Bells2Set.js` (opt-in setting.bells2; SceneEngine hook added). Next steps: end of `logs/ep34-ring-your-little-bells/EXECUTION-LOG.md`. Coordinate builds and renders with the Where Is Santa V2 session.
 
 ## How to resume
 - Server: `node src/index.js` in `server/` (port 5175 serves `client/dist`; rebuild with `npx vite build` in `client/`).

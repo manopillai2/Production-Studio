@@ -18,6 +18,10 @@ import { GlowStage } from './Glow.js';
 import { GlowStage as GlowStage3 } from './glow3/Glow.js'; // Version 3, frozen as delivered
 import { GlowStage as GlowStage2 } from './glow2/Glow.js'; // Version 2, frozen as delivered
 import { GlowStage as GlowStage1 } from './glow1/Glow.js'; // Version 1 of "Little by Little", frozen as delivered
+import { BellsStage } from './Bells.js'; // "Ring Your Little Bells" (opt-in: setting.bells)
+import { Bells2Stage } from './Bells2.js'; // "Ring Your Little Bells" Version 2 (opt-in: setting.bells2)
+import { Santa2Stage } from './Santa2.js'; // "Where Is Santa?" Version 2 (opt-in: setting.santa2)
+import { SantaStage } from './Santa.js'; // "Where Is Santa?" (opt-in: setting.santa with setting.glow)
 
 /** Shot start/end times from lyric timestamps (Stage 3). Gaps (instrumental breaks) belong to the shot before. */
 export function shotTimes(shots, timing, duration) {
@@ -401,10 +405,10 @@ export class SceneEngine {
     await Promise.all([...urls].map((u) => loadGLTF(u).catch((e) => this.warnings.push(`Could not load ${u}: ${e.message}`)).finally(() => onProgress?.(++done / urls.size))));
     const fields = new Map(); // height maps are reused by shots that place the same setting the same way
     // One continuous performance on one set (opt-in: setting.glow): every shot shares the stage; only the camera differs.
-    const glow = shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
+    const glow = shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
     if (glow) { glow.renderer = this.renderer; this.scene.add(glow.group); this.glow = glow; glow.environment?.(this.pmrem); }
     for (const s of shots) {
-      if (glow && s.setting?.glow) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
+      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
       const group = new THREE.Group(); group.visible = false;
       const setting = byCard[s.setting?.card_id];
       let surface = () => 0; let settingObj = null;
@@ -777,7 +781,7 @@ export class SceneEngine {
     this.groups.forEach((x) => { x.group.visible = false; }); g.group.visible = true;
     const { start, length: D } = this.times[k]; const u = Math.max(0, t - start);
     if (g.glow) { // camera first: characters may look into it
-      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, g.shot.camera?.glow?.solo || null);
+      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2)?.solo || null);
     } else {
     this._poseActors(g, u, D);
     this._alive(g, t);

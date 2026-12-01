@@ -1,0 +1,1432 @@
+{
+"duration": 144.16,
+"lines": [
+{
+"i": 0,
+"section": "Chorus 1",
+"text": "Where is Santa? Where, oh where?",
+"start": 8.2,
+"end": 10.66,
+"words": [
+{
+"w": "where",
+"start": 8.2,
+"end": 8.92
+},
+{
+"w": "is",
+"start": 8.92,
+"end": 9.22
+},
+{
+"w": "santa",
+"start": 9.22,
+"end": 9.52
+},
+{
+"w": "where",
+"start": 9.88,
+"end": 10.04
+},
+{
+"w": "oh",
+"start": 10.14,
+"end": 10.28
+},
+{
+"w": "where",
+"start": 10.28,
+"end": 10.66
+}
+],
+"sameVoice": 0.733,
+"f0": 348
+},
+{
+"i": 1,
+"section": "Chorus 1",
+"text": "Can you spot him over there?",
+"start": 10.66,
+"end": 12.84,
+"words": [
+{
+"w": "oh",
+"start": 10.14,
+"end": 10.28
+},
+{
+"w": "where",
+"start": 10.28,
+"end": 10.66
+},
+{
+"w": "can",
+"start": 10.66,
+"end": 10.98
+},
+{
+"w": "you",
+"start": 10.98,
+"end": 11.22
+},
+{
+"w": "spot",
+"start": 11.22,
+"end": 11.52
+},
+{
+"w": "him",
+"start": 11.52,
+"end": 11.9
+},
+{
+"w": "over",
+"start": 11.9,
+"end": 12.3
+},
+{
+"w": "there",
+"start": 12.3,
+"end": 12.84
+}
+],
+"sameVoice": 0.763,
+"f0": 347
+},
+{
+"i": 2,
+"section": "Chorus 1",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 13.04,
+"end": 14.76,
+"words": [
+{
+"w": "there",
+"start": 12.3,
+"end": 12.84
+},
+{
+"w": "ho",
+"start": 13.04,
+"end": 13.1
+},
+{
+"w": "ho",
+"start": 13.26,
+"end": 13.38
+},
+{
+"w": "ho",
+"start": 13.4,
+"end": 13.76
+},
+{
+"w": "the",
+"start": 13.8,
+"end": 13.96
+},
+{
+"w": "bells",
+"start": 13.96,
+"end": 14.18
+},
+{
+"w": "are",
+"start": 14.18,
+"end": 14.44
+},
+{
+"w": "near",
+"start": 14.44,
+"end": 14.76
+}
+],
+"sameVoice": 0.652,
+"f0": 347
+},
+{
+"i": 3,
+"section": "Chorus 1",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 15.0,
+"end": 17.7,
+"words": [
+{
+"w": "near",
+"start": 14.44,
+"end": 14.76
+},
+{
+"w": "look",
+"start": 15.0,
+"end": 15.22
+},
+{
+"w": "whos",
+"start": 15.22,
+"end": 15.52
+},
+{
+"w": "coming",
+"start": 15.52,
+"end": 15.9
+},
+{
+"w": "santas",
+"start": 16.68,
+"end": 17.12
+},
+{
+"w": "here",
+"start": 17.12,
+"end": 17.66
+}
+],
+"sameVoice": 0.723,
+"f0": 312
+},
+{
+"i": 4,
+"section": "Verse 1",
+"text": "Footprints in the fluffy snow,",
+"start": 19.75,
+"end": 22.8,
+"words": [
+{
+"w": "footprints",
+"start": 19.32,
+"end": 20.04
+},
+{
+"w": "in",
+"start": 20.04,
+"end": 20.8
+},
+{
+"w": "the",
+"start": 20.8,
+"end": 21.26
+},
+{
+"w": "fluffy",
+"start": 21.26,
+"end": 21.84
+},
+{
+"w": "snow",
+"start": 21.84,
+"end": 22.6
+}
+],
+"sameVoice": 0.723,
+"f0": 249
+},
+{
+"i": 5,
+"section": "Verse 1",
+"text": "Which way do those footsteps go?",
+"start": 23.44,
+"end": 26.9,
+"words": [
+{
+"w": "which",
+"start": 23.44,
+"end": 23.8
+},
+{
+"w": "way",
+"start": 23.8,
+"end": 24.4
+},
+{
+"w": "do",
+"start": 24.4,
+"end": 24.94
+},
+{
+"w": "those",
+"start": 24.94,
+"end": 25.44
+},
+{
+"w": "footsteps",
+"start": 25.44,
+"end": 26.3
+}
+],
+"sameVoice": 0.703,
+"f0": 348
+},
+{
+"i": 6,
+"section": "Chorus 2",
+"text": "Where is Santa? Where, oh where?",
+"start": 27.45,
+"end": 29.85,
+"words": [
+{
+"w": "where",
+"start": 27.32,
+"end": 27.96
+},
+{
+"w": "is",
+"start": 27.96,
+"end": 28.26
+},
+{
+"w": "santa",
+"start": 28.26,
+"end": 28.58
+},
+{
+"w": "where",
+"start": 28.96,
+"end": 29.1
+},
+{
+"w": "oh",
+"start": 29.3,
+"end": 29.38
+},
+{
+"w": "where",
+"start": 29.4,
+"end": 29.72
+},
+{
+"w": "can",
+"start": 29.72,
+"end": 30.1
+}
+],
+"sameVoice": 0.676,
+"f0": 346
+},
+{
+"i": 7,
+"section": "Chorus 2",
+"text": "Can you spot him over there?",
+"start": 29.9,
+"end": 31.9,
+"words": [
+{
+"w": "where",
+"start": 29.4,
+"end": 29.72
+},
+{
+"w": "can",
+"start": 29.72,
+"end": 30.1
+},
+{
+"w": "you",
+"start": 30.1,
+"end": 30.32
+},
+{
+"w": "spot",
+"start": 30.32,
+"end": 30.62
+},
+{
+"w": "him",
+"start": 30.62,
+"end": 31.0
+},
+{
+"w": "over",
+"start": 31.0,
+"end": 31.38
+},
+{
+"w": "there",
+"start": 31.38,
+"end": 31.9
+}
+],
+"sameVoice": 0.744,
+"f0": 348
+},
+{
+"i": 8,
+"section": "Chorus 2",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 32.15,
+"end": 33.82,
+"words": [
+{
+"w": "ho",
+"start": 32.18,
+"end": 32.18
+},
+{
+"w": "ho",
+"start": 32.26,
+"end": 32.44
+},
+{
+"w": "ho",
+"start": 32.48,
+"end": 32.84
+},
+{
+"w": "the",
+"start": 32.92,
+"end": 33.04
+},
+{
+"w": "bells",
+"start": 33.04,
+"end": 33.26
+},
+{
+"w": "are",
+"start": 33.26,
+"end": 33.52
+},
+{
+"w": "near",
+"start": 33.52,
+"end": 33.82
+}
+],
+"sameVoice": 0.699,
+"f0": 349
+},
+{
+"i": 9,
+"section": "Chorus 2",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 33.92,
+"end": 36.75,
+"words": [
+{
+"w": "near",
+"start": 33.52,
+"end": 33.82
+},
+{
+"w": "look",
+"start": 33.92,
+"end": 34.28
+},
+{
+"w": "whos",
+"start": 34.28,
+"end": 34.6
+},
+{
+"w": "coming",
+"start": 34.6,
+"end": 35.0
+},
+{
+"w": "santas",
+"start": 35.6,
+"end": 36.24
+},
+{
+"w": "here",
+"start": 36.24,
+"end": 36.72
+}
+],
+"sameVoice": 0.77,
+"f0": 311
+},
+{
+"i": 10,
+"section": "Verse 2",
+"text": "Red hat, black boots, what a show,",
+"start": 38.0,
+"end": 41.75,
+"words": [
+{
+"w": "red",
+"start": 38.06,
+"end": 38.52
+},
+{
+"w": "hat",
+"start": 38.52,
+"end": 38.76
+},
+{
+"w": "black",
+"start": 39.14,
+"end": 39.24
+},
+{
+"w": "boots",
+"start": 39.24,
+"end": 39.66
+},
+{
+"w": "what",
+"start": 40.42,
+"end": 40.7
+},
+{
+"w": "a",
+"start": 40.7,
+"end": 41.0
+},
+{
+"w": "show",
+"start": 41.0,
+"end": 41.62
+}
+],
+"sameVoice": 0.75,
+"f0": 376
+},
+{
+"i": 11,
+"section": "Verse 2",
+"text": "Santa waves a big hello!",
+"start": 42.35,
+"end": 45.9,
+"words": [
+{
+"w": "santa",
+"start": 42.74,
+"end": 43.08
+},
+{
+"w": "waves",
+"start": 43.08,
+"end": 44.22
+},
+{
+"w": "a",
+"start": 44.22,
+"end": 44.6
+},
+{
+"w": "big",
+"start": 44.6,
+"end": 44.92
+},
+{
+"w": "hello",
+"start": 44.92,
+"end": 45.92
+}
+],
+"sameVoice": 0.777,
+"f0": 330
+},
+{
+"i": 12,
+"section": "Chorus 3",
+"text": "Where is Santa? Where, oh where?",
+"start": 46.75,
+"end": 48.95,
+"words": [
+{
+"w": "where",
+"start": 46.78,
+"end": 47.02
+},
+{
+"w": "is",
+"start": 47.02,
+"end": 47.28
+},
+{
+"w": "santa",
+"start": 47.28,
+"end": 47.62
+},
+{
+"w": "where",
+"start": 48.0,
+"end": 48.08
+},
+{
+"w": "oh",
+"start": 48.26,
+"end": 48.32
+},
+{
+"w": "where",
+"start": 48.52,
+"end": 48.68
+},
+{
+"w": "can",
+"start": 48.68,
+"end": 49.06
+}
+],
+"sameVoice": 0.718,
+"f0": 333
+},
+{
+"i": 13,
+"section": "Chorus 3",
+"text": "Can you spot him over there?",
+"start": 48.95,
+"end": 50.86,
+"words": [
+{
+"w": "where",
+"start": 48.52,
+"end": 48.68
+},
+{
+"w": "can",
+"start": 48.68,
+"end": 49.06
+},
+{
+"w": "you",
+"start": 49.06,
+"end": 49.28
+},
+{
+"w": "spot",
+"start": 49.28,
+"end": 49.58
+},
+{
+"w": "him",
+"start": 49.58,
+"end": 49.94
+},
+{
+"w": "over",
+"start": 49.94,
+"end": 50.34
+},
+{
+"w": "there",
+"start": 50.34,
+"end": 50.86
+}
+],
+"sameVoice": 0.732,
+"f0": 277
+},
+{
+"i": 14,
+"section": "Chorus 3",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 51.05,
+"end": 52.8,
+"words": [
+{
+"w": "there",
+"start": 50.34,
+"end": 50.86
+},
+{
+"w": "ho",
+"start": 51.06,
+"end": 51.14
+},
+{
+"w": "ho",
+"start": 51.2,
+"end": 51.42
+},
+{
+"w": "ho",
+"start": 51.7,
+"end": 51.72
+},
+{
+"w": "the",
+"start": 51.76,
+"end": 52.0
+},
+{
+"w": "bells",
+"start": 52.0,
+"end": 52.2
+},
+{
+"w": "are",
+"start": 52.2,
+"end": 52.46
+},
+{
+"w": "near",
+"start": 52.46,
+"end": 52.78
+}
+],
+"sameVoice": 0.698,
+"f0": 312
+},
+{
+"i": 15,
+"section": "Chorus 3",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 53.05,
+"end": 55.7,
+"words": [
+{
+"w": "near",
+"start": 52.46,
+"end": 52.78
+},
+{
+"w": "look",
+"start": 53.1,
+"end": 53.24
+},
+{
+"w": "whos",
+"start": 53.24,
+"end": 53.58
+},
+{
+"w": "coming",
+"start": 53.58,
+"end": 53.98
+},
+{
+"w": "santas",
+"start": 54.52,
+"end": 55.14
+},
+{
+"w": "here",
+"start": 55.14,
+"end": 55.66
+}
+],
+"sameVoice": 0.728,
+"f0": 311
+},
+{
+"i": 16,
+"section": "Verse 3",
+"text": "Two long ears peek round the sleigh,",
+"start": 57.2,
+"end": 60.96,
+"words": [
+{
+"w": "two",
+"start": 56.8,
+"end": 57.56
+},
+{
+"w": "long",
+"start": 57.56,
+"end": 58.16
+},
+{
+"w": "ears",
+"start": 58.16,
+"end": 58.76
+},
+{
+"w": "peek",
+"start": 58.76,
+"end": 59.08
+},
+{
+"w": "around",
+"start": 59.08,
+"end": 59.72
+},
+{
+"w": "the",
+"start": 59.72,
+"end": 60.1
+},
+{
+"w": "sleigh",
+"start": 60.1,
+"end": 60.96
+}
+],
+"sameVoice": 0.7,
+"f0": 239
+},
+{
+"i": 17,
+"section": "Verse 3",
+"text": "Santa\u2019s reindeer munching hay!",
+"start": 60.98,
+"end": 65.15,
+"words": [
+{
+"w": "sleigh",
+"start": 60.1,
+"end": 60.96
+},
+{
+"w": "santas",
+"start": 60.96,
+"end": 62.36
+},
+{
+"w": "a",
+"start": 62.36,
+"end": 62.7
+},
+{
+"w": "reindeer",
+"start": 62.7,
+"end": 63.36
+},
+{
+"w": "munching",
+"start": 63.36,
+"end": 64.56
+},
+{
+"w": "hay",
+"start": 64.56,
+"end": 65.2
+}
+],
+"sameVoice": 0.772,
+"f0": 290
+},
+{
+"i": 18,
+"section": "Chorus 4",
+"text": "Where is Santa? Where, oh where?",
+"start": 65.2,
+"end": 67.62,
+"words": [
+{
+"w": "hay",
+"start": 64.56,
+"end": 65.2
+},
+{
+"w": "where",
+"start": 65.2,
+"end": 65.98
+},
+{
+"w": "is",
+"start": 65.98,
+"end": 66.24
+},
+{
+"w": "santa",
+"start": 66.24,
+"end": 66.48
+},
+{
+"w": "where",
+"start": 66.48,
+"end": 67.0
+},
+{
+"w": "oh",
+"start": 67.14,
+"end": 67.26
+},
+{
+"w": "where",
+"start": 67.46,
+"end": 67.62
+}
+],
+"sameVoice": 0.751,
+"f0": 316
+},
+{
+"i": 19,
+"section": "Chorus 4",
+"text": "Can you spot him over there?",
+"start": 67.62,
+"end": 69.82,
+"words": [
+{
+"w": "oh",
+"start": 67.14,
+"end": 67.26
+},
+{
+"w": "where",
+"start": 67.46,
+"end": 67.62
+},
+{
+"w": "can",
+"start": 67.62,
+"end": 68.0
+},
+{
+"w": "you",
+"start": 68.0,
+"end": 68.22
+},
+{
+"w": "spot",
+"start": 68.22,
+"end": 68.52
+},
+{
+"w": "him",
+"start": 68.52,
+"end": 68.88
+},
+{
+"w": "over",
+"start": 68.88,
+"end": 69.26
+},
+{
+"w": "there",
+"start": 69.26,
+"end": 69.82
+}
+],
+"sameVoice": 0.745,
+"f0": 280
+},
+{
+"i": 20,
+"section": "Chorus 4",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 70.02,
+"end": 71.74,
+"words": [
+{
+"w": "there",
+"start": 69.26,
+"end": 69.82
+},
+{
+"w": "ho",
+"start": 70.04,
+"end": 70.08
+},
+{
+"w": "ho",
+"start": 70.22,
+"end": 70.36
+},
+{
+"w": "ho",
+"start": 70.38,
+"end": 70.72
+},
+{
+"w": "the",
+"start": 70.72,
+"end": 70.92
+},
+{
+"w": "bells",
+"start": 70.92,
+"end": 71.14
+},
+{
+"w": "are",
+"start": 71.14,
+"end": 71.4
+},
+{
+"w": "near",
+"start": 71.4,
+"end": 71.74
+}
+],
+"sameVoice": 0.705,
+"f0": 313
+},
+{
+"i": 21,
+"section": "Chorus 4",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 71.76,
+"end": 74.68,
+"words": [
+{
+"w": "are",
+"start": 71.14,
+"end": 71.4
+},
+{
+"w": "near",
+"start": 71.4,
+"end": 71.74
+},
+{
+"w": "look",
+"start": 71.74,
+"end": 72.18
+},
+{
+"w": "whos",
+"start": 72.18,
+"end": 72.5
+},
+{
+"w": "coming",
+"start": 72.5,
+"end": 72.92
+},
+{
+"w": "santas",
+"start": 73.12,
+"end": 74.12
+},
+{
+"w": "here",
+"start": 74.12,
+"end": 74.68
+}
+],
+"sameVoice": 0.776,
+"f0": 313
+},
+{
+"i": 22,
+"section": "Verse 4",
+"text": "See that mitten, soft and red?",
+"start": 76.0,
+"end": 79.54,
+"words": [
+{
+"w": "see",
+"start": 75.76,
+"end": 76.52
+},
+{
+"w": "that",
+"start": 76.52,
+"end": 77.08
+},
+{
+"w": "mitten",
+"start": 77.08,
+"end": 77.66
+},
+{
+"w": "soft",
+"start": 78.42,
+"end": 78.56
+},
+{
+"w": "and",
+"start": 78.56,
+"end": 79.12
+},
+{
+"w": "red",
+"start": 79.12,
+"end": 79.5
+}
+],
+"sameVoice": 0.742,
+"f0": 312
+},
+{
+"i": 23,
+"section": "Verse 4",
+"text": "Santa pats a reindeer\u2019s head.",
+"start": 80.23,
+"end": 83.9,
+"words": [
+{
+"w": "santa",
+"start": 79.5,
+"end": 81.12
+},
+{
+"w": "pats",
+"start": 81.12,
+"end": 81.74
+},
+{
+"w": "a",
+"start": 81.74,
+"end": 82.5
+},
+{
+"w": "reindeers",
+"start": 82.5,
+"end": 83.62
+},
+{
+"w": "head",
+"start": 83.62,
+"end": 83.94
+}
+],
+"sameVoice": 0.764,
+"f0": 325
+},
+{
+"i": 24,
+"section": "Chorus 5",
+"text": "Where is Santa? Where, oh where?",
+"start": 83.94,
+"end": 86.5,
+"words": [
+{
+"w": "head",
+"start": 83.62,
+"end": 83.94
+},
+{
+"w": "where",
+"start": 83.94,
+"end": 84.96
+},
+{
+"w": "is",
+"start": 84.96,
+"end": 85.2
+},
+{
+"w": "santa",
+"start": 85.2,
+"end": 85.52
+},
+{
+"w": "where",
+"start": 85.52,
+"end": 86.04
+},
+{
+"w": "where",
+"start": 86.08,
+"end": 86.46
+}
+],
+"sameVoice": 0.702,
+"f0": 349
+},
+{
+"i": 25,
+"section": "Chorus 5",
+"text": "Can you spot him over there?",
+"start": 86.5,
+"end": 88.84,
+"words": [
+{
+"w": "where",
+"start": 86.08,
+"end": 86.46
+},
+{
+"w": "can",
+"start": 86.46,
+"end": 87.0
+},
+{
+"w": "you",
+"start": 87.0,
+"end": 87.22
+},
+{
+"w": "spot",
+"start": 87.22,
+"end": 87.52
+},
+{
+"w": "him",
+"start": 87.52,
+"end": 87.92
+},
+{
+"w": "over",
+"start": 87.92,
+"end": 88.26
+},
+{
+"w": "there",
+"start": 88.26,
+"end": 88.84
+}
+],
+"sameVoice": 0.727,
+"f0": 344
+},
+{
+"i": 26,
+"section": "Chorus 5",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 89.05,
+"end": 90.84,
+"words": [
+{
+"w": "there",
+"start": 88.26,
+"end": 88.84
+},
+{
+"w": "ho",
+"start": 89.12,
+"end": 89.16
+},
+{
+"w": "ho",
+"start": 89.4,
+"end": 89.44
+},
+{
+"w": "ho",
+"start": 89.44,
+"end": 89.76
+},
+{
+"w": "the",
+"start": 89.76,
+"end": 89.94
+},
+{
+"w": "bells",
+"start": 89.94,
+"end": 90.16
+},
+{
+"w": "are",
+"start": 90.16,
+"end": 90.42
+},
+{
+"w": "near",
+"start": 90.42,
+"end": 90.84
+}
+],
+"sameVoice": 0.714,
+"f0": 349
+},
+{
+"i": 27,
+"section": "Chorus 5",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 90.98,
+"end": 93.96,
+"words": [
+{
+"w": "near",
+"start": 90.42,
+"end": 90.84
+},
+{
+"w": "look",
+"start": 91.0,
+"end": 91.22
+},
+{
+"w": "whos",
+"start": 91.22,
+"end": 91.5
+},
+{
+"w": "coming",
+"start": 91.5,
+"end": 91.88
+},
+{
+"w": "santas",
+"start": 92.74,
+"end": 93.16
+},
+{
+"w": "here",
+"start": 93.16,
+"end": 93.96
+}
+],
+"sameVoice": 0.734,
+"f0": 310
+},
+{
+"i": 28,
+"section": "Final chorus",
+"text": "Where is Santa? Where, oh where?",
+"start": 112.12,
+"end": 114.2,
+"words": [
+{
+"w": "where",
+"start": 111.28,
+"end": 111.96
+},
+{
+"w": "is",
+"start": 111.96,
+"end": 112.64
+},
+{
+"w": "santa",
+"start": 112.64,
+"end": 113.02
+},
+{
+"w": "where",
+"start": 113.02,
+"end": 113.46
+},
+{
+"w": "oh",
+"start": 113.46,
+"end": 113.74
+},
+{
+"w": "where",
+"start": 113.74,
+"end": 114.1
+},
+{
+"w": "can",
+"start": 114.1,
+"end": 114.46
+}
+],
+"sameVoice": 0.754,
+"f0": 348
+},
+{
+"i": 29,
+"section": "Final chorus",
+"text": "Can you spot him over there?",
+"start": 114.2,
+"end": 116.26,
+"words": [
+{
+"w": "where",
+"start": 113.74,
+"end": 114.1
+},
+{
+"w": "can",
+"start": 114.1,
+"end": 114.46
+},
+{
+"w": "you",
+"start": 114.46,
+"end": 114.68
+},
+{
+"w": "spot",
+"start": 114.68,
+"end": 115.0
+},
+{
+"w": "him",
+"start": 115.0,
+"end": 115.32
+},
+{
+"w": "over",
+"start": 115.32,
+"end": 115.7
+},
+{
+"w": "there",
+"start": 115.7,
+"end": 116.26
+}
+],
+"sameVoice": 0.693,
+"f0": 349
+},
+{
+"i": 30,
+"section": "Final chorus",
+"text": "Ho, ho, ho! The bells are near,",
+"start": 116.4,
+"end": 118.24,
+"words": [
+{
+"w": "there",
+"start": 115.7,
+"end": 116.26
+},
+{
+"w": "ho",
+"start": 116.26,
+"end": 116.56
+},
+{
+"w": "ho",
+"start": 116.56,
+"end": 116.84
+},
+{
+"w": "ho",
+"start": 116.84,
+"end": 117.18
+},
+{
+"w": "the",
+"start": 117.18,
+"end": 117.38
+},
+{
+"w": "bells",
+"start": 117.38,
+"end": 117.66
+},
+{
+"w": "are",
+"start": 117.66,
+"end": 117.86
+},
+{
+"w": "near",
+"start": 117.86,
+"end": 118.24
+}
+],
+"sameVoice": 0.604,
+"f0": 345
+},
+{
+"i": 31,
+"section": "Final chorus",
+"text": "Look who\u2019s coming! Santa\u2019s here!",
+"start": 118.24,
+"end": 124.2,
+"words": [
+{
+"w": "are",
+"start": 117.66,
+"end": 117.86
+},
+{
+"w": "near",
+"start": 117.86,
+"end": 118.24
+},
+{
+"w": "look",
+"start": 118.24,
+"end": 118.64
+},
+{
+"w": "whos",
+"start": 118.64,
+"end": 118.96
+},
+{
+"w": "coming",
+"start": 118.96,
+"end": 119.56
+},
+{
+"w": "santas",
+"start": 122.48,
+"end": 123.68
+},
+{
+"w": "here",
+"start": 123.68,
+"end": 124.28
+}
+],
+"sameVoice": 0.659,
+"f0": 311
+}
+]
+}
