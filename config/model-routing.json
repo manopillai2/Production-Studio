@@ -91,6 +91,59 @@
       ]
     },
     {
+      "category": "artistic-review",
+      "route": "Artistic review: run the deterministic checks first, prepare dense frame sheets, then one Artistic Reviewer call (Opus) with that evidence.",
+      "role": "artistic_reviewer",
+      "keywords": [
+        "artistic review",
+        "artistic quality",
+        "artistic check",
+        "review the artistic",
+        "premium enough",
+        "against the benchmark",
+        "quality review",
+        "is it good enough",
+        "review the video",
+        "critique"
+      ]
+    },
+    {
+      "category": "quality-checks",
+      "route": "Technical checks: the qa-runner agent (Haiku) runs tools/checks and reports only failures; verify what it reports before calling it done.",
+      "role": "qa_runner",
+      "max_chars": 200,
+      "keywords": [
+        "quality check",
+        "run the checks",
+        "run checks",
+        "run all checks",
+        "check-all",
+        "qa check",
+        "run qa",
+        "overlap check",
+        "motion check",
+        "clearance check"
+      ]
+    },
+    {
+      "category": "log-search",
+      "route": "Past work: the log-searcher agent (Haiku) searches learnings, logs and reports; a single quick search can be done inline.",
+      "role": "log_searcher",
+      "max_chars": 200,
+      "keywords": [
+        "solved before",
+        "fixed before",
+        "how did we",
+        "did we solve",
+        "have we fixed",
+        "search the logs",
+        "search the learnings",
+        "search past",
+        "in the logs",
+        "past reports"
+      ]
+    },
+    {
       "category": "new-production",
       "route": "New rhyme: skill new-rhyme. One Creative Director call (Opus) for the plan, then Sonnet builds. Artistic Reviewer once before the final render.",
       "role": "creative_director",
@@ -130,20 +183,6 @@
         "next version",
         "new version",
         "version 4"
-      ]
-    },
-    {
-      "category": "artistic-review",
-      "route": "Artistic review: run the deterministic checks first, prepare dense frame sheets, then one Artistic Reviewer call (Opus) with that evidence.",
-      "role": "artistic_reviewer",
-      "keywords": [
-        "artistic review",
-        "premium",
-        "benchmark",
-        "quality review",
-        "is it good enough",
-        "review the video",
-        "critique"
       ]
     },
     {

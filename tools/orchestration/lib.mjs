@@ -36,9 +36,10 @@ export function projectTranscriptDir() {
   const hit = fs.existsSync(base) && fs.readdirSync(base).find((d) => d.toLowerCase() === slug.toLowerCase()); return hit ? path.join(base, hit) : exact;
 }
 
-/** Classify a task description with the routing table (keywords, first match by table order). */
+/** Classify a task description with the routing table (keywords, first match by table order).
+ *  A route with `max_chars` applies only to short requests, so a long brief that mentions e.g. "run the checks" keeps its own route. */
 export function classify(cfg, text) {
   const t = ` ${String(text || '').toLowerCase()} `;
-  for (const r of cfg.routing) { const hits = r.keywords.filter((k) => t.includes(k)); if (hits.length) return { ...r, hits }; }
+  for (const r of cfg.routing) { if (r.max_chars && t.length > r.max_chars) continue; const hits = r.keywords.filter((k) => t.includes(k)); if (hits.length) return { ...r, hits }; }
   return { ...cfg.default_route, hits: [] };
 }
