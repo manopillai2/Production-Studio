@@ -7,5 +7,5 @@ description: Start a new rhyme video - song intake, folders, plan, direction cho
 3. Song: the user's file stays untouched unless they ask. Get lyric timing; check which singers the song really has.
 4. Ask the direction for this project (default Cinematic).
 5. Creative plan by Opus: write a short context file (brief, song analysis, singers, cast, engine limits), then call the `bunny-meadow-creative-director` agent once. Turn its plan into `PLAN.md`: lyric line, action, shot, characters, props. One action per shot, only the props the lyric needs. Report which model ran.
-6. Paid generation (Meshy): state the estimated calls and credits and wait for approval. Never exceed it.
+6. Paid generation (Meshy): state the estimated calls and credits and wait for one approval of the budget. After that, work inside it without asking again; ask only if more is needed. Never exceed it.
 7. Add the project to `docs/WORK-IN-PROGRESS.md`. Next: `direct-shots`.

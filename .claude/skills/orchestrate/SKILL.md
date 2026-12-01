@@ -8,4 +8,4 @@ description: Decide who does a task (main session, Opus helper, Haiku helper or 
 4. Check the reply against the acceptance criteria and evidence. Never forward a helper's claims unchecked. Haiku output must be checked against the sources.
 5. Run `node tools/orchestration/ledger.mjs report` and tell the user which model really ran, including the main session.
 6. Store the result as a versioned file in the project (for example `DIRECTION-PLAN.md`), so it is reused, not regenerated.
-7. Paid Meshy: propose (assets, exact calls, credits, why local is not enough) and wait. The server refuses calls outside an approved budget.
+7. Paid Meshy: inside the project's approved budget (`GET /api/meshy/approvals`), proceed without asking. Only if there is none or the plan needs more: propose (assets, exact calls, credits, why local is not enough) and wait. The server refuses calls outside an approved budget.

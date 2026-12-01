@@ -85,9 +85,9 @@ If a helper ran on a different model than requested, the ledger flags it ("NOT T
 1. **Studio server:**
    - `server/src/meshy.js` refuses any paid Meshy request (preview, generate, rig, animate, retexture) unless the user approved a budget for that project in the studio: calls and credits, under *Connections → Meshy budget*.
    - Calls are counted from the Meshy call log; once the budget is used up, further calls are refused.
-2. **Claude Code:** `tools/orchestration/paid-guard.mjs` (PreToolUse hook on Bash and PowerShell) asks the user before any command or script that could start a paid job or change a budget.
+2. **Claude Code:** `tools/orchestration/paid-guard.mjs` (PreToolUse hook on Bash and PowerShell) asks the user only when a command would go beyond the approved budget: setting or raising a budget, changing the usage count, or calling Meshy directly (outside the server). Starting the server, reading, searching and paid calls through the studio inside the budget run without a prompt.
 
-A proposal always lists the assets, the exact call count, the credits and why local assets are not enough; then wait.
+**Rule:** inside an approved budget, proceed without asking. Only if there is no budget or the plan needs more: list the assets, the exact call count, the credits and why local assets are not enough, then wait.
 
 ## Versioning and protection
 - Delivered and approved videos never change.

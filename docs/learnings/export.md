@@ -129,6 +129,7 @@ For every new video and every rework:
 ## Model orchestration (1 Dec 2026)
 - **Enforce in code, not in prompts.** Meshy budgets are checked in the server (`assertBudget`), helper limits in a PreToolUse hook. An instruction alone is not a control.
 - **Hooks see only the command line.** A hook cannot read what a script does when it runs, so `paid-guard.mjs` also reads the script files a command runs.
+- **A guard must match actions, not words.** The first guard asked on any mention of Meshy (server start, searches, reading files), even inside an approved budget. Ask only for spending beyond the approval (budget set or raised, usage count changed, direct Meshy call); the server enforces the rest (user, 1 Dec).
 - **Escaping in node -e.** Regex backslashes written through `node -e "..."` in Git Bash were lost. Edit JS with the editor tool.
 - **Test the server on a copy.** `STORAGE_DIR=<copy> PORT=5199 node src/index.js`, without real keys; test budget logic by calling the functions, not Meshy.
 - **The real model is in the transcript.** Each reply in a Claude Code transcript (main session and helpers) is tagged with its model. `ledger.mjs` uses this; never report the model from the request or the settings alone.

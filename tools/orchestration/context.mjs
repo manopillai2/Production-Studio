@@ -17,7 +17,7 @@ const proj = path.isAbsolute(projectDir) ? projectDir : path.join(ROOT, projectD
 const projFiles = fs.existsSync(proj) ? fs.readdirSync(proj, { recursive: true }).filter((f) => /\.(md|json|mjs|js)$/.test(f) && !/node_modules|handoffs/.test(f)).slice(0, 60) : [];
 let state = {}; try { state = JSON.parse(fs.readFileSync(path.join(proj, opt('version') ? `${opt('version')}/state.json` : 'state.json'), 'utf8')); } catch {}
 let meshy = 'No paid Meshy calls are approved for this task. If an asset is needed, list it with the exact call count and credits and stop; the user decides.';
-try { const ap = JSON.parse(fs.readFileSync(path.join(ROOT, 'logs/orchestration/meshy-approvals.json'), 'utf8')); const a = ap[String(state.episode)]; if (a) meshy = `Meshy budget approved by the user for episode ${state.episode}: ${a.calls} calls / ${a.credits} credits (${a.note || ''}).`; } catch {}
+try { const ap = JSON.parse(fs.readFileSync(path.join(ROOT, 'logs/orchestration/meshy-approvals.json'), 'utf8')); const a = ap[String(state.episode)]; if (a) meshy = `Meshy budget approved by the user for episode ${state.episode}: ${a.calls} calls / ${a.credits} credits (${a.note || ''}). Work inside it without asking; ask only if more is needed.`; } catch {}
 const id = `${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}-${role}`;
 const md = `# Handoff ${id}
 

@@ -80,7 +80,7 @@
   "routing": [
     {
       "category": "meshy-paid",
-      "route": "Paid Meshy generation: list assets, exact call count and credits, then WAIT for the user's approval (set in the studio). The server refuses calls outside an approved budget.",
+      "route": "Paid Meshy generation: if the planned calls and credits fit the project's approved budget, proceed without asking. Only if there is no budget or the plan needs more: list assets, calls and credits, then WAIT. The server refuses calls outside the budget.",
       "role": "implementation",
       "keywords": [
         "meshy",
