@@ -138,3 +138,10 @@ For every new video and every rework:
 - Review rounds use `node tools/render/preview.mjs <ep>`; 4K only after `tools/render/approve.mjs` records the user's explicit approval. Skills: `preview-video`, then `export-4k`.
 - Why: a full 4K round costs 20-35 minutes of GPU on this machine, and Santa V3 needed two renders because of one camera fault.
 - Preview caching is per shot. It compares shot data and sample pictures (every 0.5 s), so a very short engine-only change can be missed: use `--force` then.
+
+## Where Is Santa V3 delivery lessons (1 Dec 2026)
+- A 4K render can be stopped by Claude Code for low memory (about 1 GB free). Resume from the last finished piece: `export-segments.mjs <ep> 4k 400 <jobId> <resumeFrame>`. Do not restart on your own after a stop; wait for the user. Close heavy apps first, and turn off background apps that start with Windows (Teams, WhatsApp, Copilot, Xbox, Edge): about 1.3 GB.
+- The first finished 4K file looked fine in single stills but had the sleigh filling the picture for about 1 s. Look at the finished file as a sheet every 2 s, with closer steps (0.8 s) near the changed shots, before saying it is clean.
+- Re-run every measurement last, on the final direction and after the final edits (hiding, anatomy, check-all, check-v3, check-front). The hiding result changed from 79.3 s to 76.7 s because one earlier edit moved Santa's step.
+- `release-gate.mjs` needs the project folder to hold: a singer map, a direction plan, a creative self-review and a muted-viewing note.
+- Give ETAs from measured numbers: Santa 4K about 32 minutes of frames plus finish; preview about 6 minutes.

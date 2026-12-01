@@ -10,4 +10,5 @@ description: Make the low-quality review preview after animation or rework (the 
    - Interrupted: run the same command again; finished shots are kept.
 4. Do not add intro, end card, watermark, lettering, thumbnails or publishing files.
 5. Review the preview yourself (`visual-review`), then give the user the file path, what changed, what was re-rendered and what is still weak. Status: "Preview awaiting review".
-6. Stop. Wait for feedback (then `fix-from-screenshots` and a new preview) or an explicit approval with a 4K request (then `export-4k`).
+6. Update `docs/learnings/` with every new lesson from this round (or write "no new learnings" in the report and log) before reporting.
+7. Stop. Wait for feedback (then `fix-from-screenshots` and a new preview) or an explicit approval with a 4K request (then `export-4k`).

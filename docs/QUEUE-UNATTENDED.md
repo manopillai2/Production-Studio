@@ -46,3 +46,4 @@ New version folder and episode (title renamed), old versions untouched, opt-in e
 - 18:13 UTC: Santa V3 confirmed complete. Starting Bells V3.
 - Bells V3 = episode 41 (copy of 35). Folder projects/ep34-ring-your-little-bells/v3/.
 - 18:47 UTC: preview-first rule received via production-studio-93 (user instruction): productions end at preview.mjs; no 4K. Bells V3 (episode 41) movement fixes measured; waiting for the preview tool test slot.
+- 19:12 UTC: rule from production-studio-93: write each production's new lessons into docs/learnings/ + INDEX before reporting a round (or state 'no new learnings'). Bells V3 preview running; Opus plan for Little by Little V5 running; audio check passed (v3/audio-check.mjs).

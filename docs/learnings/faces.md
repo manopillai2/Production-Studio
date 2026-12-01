@@ -91,3 +91,8 @@
 | First render estimate (60-90 min) was far too high, then too low mid-render | Estimated before measuring | Give an estimate from the first progress reading of the actual render |
 | Memory was tight (about 2 GB free of 8) during captures and renders | Browser and note apps open | Close unneeded apps before long captures and renders |
 | 4K videos cannot be pushed to GitHub | About 280-300 MB each; the limit is 100 MB | They are ignored by git: back them up separately |
+
+## Where Is Santa V3 (1 Dec 2026): word-timed mouths
+- Mouth shapes follow each measured word (closed in gaps and between words); children's mouths are 20% wider so a toddler's face reads at medium distance. Done in `Santa3.js face()`.
+- Not measured: a correlation between the sound and the rendered mouth. Judged on stills only; say so in the report. Eye-direction movement and an iris trial are still not built.
+- Faces at the emotional moments (about 1:12, 1:26, 2:10-2:18 of Version 2) needed new cameras, not new faces: reverse shots from the clue's side, and a finale restaged to face the viewer.

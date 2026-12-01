@@ -7,4 +7,5 @@ description: Turn the user's screenshots or video feedback into a numbered regis
 3. Find the real cause by measurement. Check the whole film for the same kind of problem.
 4. Delivered videos must not change: make a new version; engine changes via `engine-change`. A rework that needs new creative choices (story, staging, camera, performance) gets its creative plan from the `bunny-meadow-creative-director` agent (Opus, one call); technical fixes stay on Sonnet.
 5. Verify in the preview with the same measurement that found the problem, plus close-ups.
-6. Report a status for every number. Then `preview-video` (never 4K without the user's explicit approval and request).
+6. Add every new lesson from this feedback round to `docs/learnings/` (or write "no new learnings"); the report names them.
+7. Report a status for every number. Then `preview-video` (never 4K without the user's explicit approval and request).

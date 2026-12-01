@@ -163,3 +163,8 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 - Asset gate first: `node tools/assets/glb-inspect.mjs <rig.glb>` (texture size, named joints, mesh pieces), then close stills in the film.
 - Drive the new rig through the OLD animal's pose interface (head point, hoof targets): the whole performance carries over. See `Santa3Deer.js`.
 - Fit harness and bells from slices of the bind mesh and attach them to bones; never reuse the old animal's radii. Paint closed lids into a copy of the texture for blinks.
+
+- Meshy rig bone names: three.js drops the dots (`frontUp.L` becomes `frontUpL`), so look bones up by the sanitised names printed by `glb-inspect.mjs`. Legs: two-bone IK to planted hoof targets; neck: aim the head by turning the neck bones in turn.
+- Measure contact on the surface, not the wrist origin: the mitten's vertices against the animal's skinned vertices (`getVertexPosition`). Pat gap measured 4-24 mm; the plan's 5 mm was met only in part of the goodbye pat. A small per-frame nudge of the animal's head toward the hand closes the last centimetres without moving the hand.
+- A character must not be routed through an animal or the sleigh: check every walk path against their positions. A short walk that adds a head turn can read as a snap: remove it if the character can simply stand.
+- Fast head turns (over 140 degrees a second) also happen at hidden moves; list them with `v3/check-v3.js` and only review the ones on screen.

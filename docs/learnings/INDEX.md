@@ -4,6 +4,7 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
+- LEARNINGS ARE UPDATED EVERY TIME (user, 1 Dec 2026; permanent): every new production, rework and round of feedback ends by writing each new lesson into the right file here (and the index), or by saying "no new learnings" in the report. Read these first; Opus helpers must too and say which ones they applied.
 - PREVIEW FIRST (user, 1 Dec 2026; permanent, overrides any line below about when to render): every round ends with a low-quality preview (`tools/render/preview.mjs`); 4K, channel package and publishing files only after the user explicitly approves and asks. See export.md "Preview first".
 - CHANNEL PACKAGE for every new video AND every rework (user, 29 Nov): intro v2, brand lettering for rhyme name and greeting, bright watermark bottom-right + faint middle-left, end card B, captions shifted. See export.md "Channel package". Delivered videos change only when asked.
 - Hands: never roll a hand from an assumed neutral; keep the bind pose and run `tools/checks/anatomy.js` against an earlier episode.
@@ -13,6 +14,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Use the user's song untouched unless they ask; move shots to the song, never the song to the shots.
 - Delivered videos must not change: engine changes are opt-in per shot; freeze the old engine before a rework.
 - "Fixed" needs a measurement against a real rule (anatomy, collision, loudness) plus close-ups from the rendered file.
+- Hiding, foreground and anatomy measurements are re-run last, on the final direction; look at the finished file every 2 s (export.md, Santa V3 delivery lessons).
 - Run `node tools/checks/check-all.mjs <episodeId>` before every export; check hands and gestures for every new character.
 - Review the finished MP4 the way a viewer would. Fix every instance of a problem in one round.
 - Keep a numbered feedback register and end with a status for every item, including partly done ones.
@@ -55,6 +57,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Singing mouth, round 6 (27 Nov 2026): a mouth layer instead of painting into the texture
 - 18. Christmas version 3: audit and code-built characters (28 November 2026)
 - Version 3: studio-built characters in the engine (29 November 2026)
+- Where Is Santa V3 (1 Dec 2026): word-timed mouths
 
 ### movement.md
 - 5. Body animation and gestures
@@ -65,6 +68,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Project 07 rounds 2–4: gestures, contact and indoor staging
 - 21. Little by Little, Version 2: the family kitten (29 November 2026)
 - Permanent animal animation rules (add to every pet)
+- Generated four-legged animals (Where Is Santa V3, 1 Dec 2026)
 - Hands turned backwards: root cause found (29 November 2026, Little by Little V2)
 - 22. Little by Little Version 2 rework (29 November 2026): permanent lessons
 - Tools for every character-based project
@@ -86,6 +90,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - The user's review of Christmas version 3 (29 November 2026): no version 4; apply in future productions
 - 19. Orange Peel Prayer (29 November 2026)
 - What went wrong and the fix (winter set and direction)
+- Where Is Santa V3 (1 Dec 2026): foliage, hiding, faces
 
 ### music.md
 - 8. Music, lyrics and timing
@@ -98,3 +103,5 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - 15. Studio standards: approval, archive, evidence and screening (28 November 2026)
 - Interface redesign (28 November 2026)
 - Engine notes
+- Preview first (1 Dec 2026)
+- Where Is Santa V3 delivery lessons (1 Dec 2026)

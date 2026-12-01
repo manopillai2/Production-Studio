@@ -16,3 +16,4 @@ description: Build or change the shot direction of a rhyme so actions match the 
    - every interaction (touch, pat, hold, sit, ride, pull) measured for contact and penetration, never hidden by the camera;
    - rig capability tested before use (walk, sit, kneel, reach, wave, mouth); write down what the rig cannot do.
 7. If the engine cannot do something, use `engine-change`. Next: the `qa-runner` agent, then `visual-review`, then `preview-video`.
+When the direction work taught something new, record it in `docs/learnings/` before reporting.

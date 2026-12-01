@@ -13,6 +13,9 @@ Applies to every ongoing project, rework, new project and later revision. Defaul
 5. **After approval:** record it (`node tools/render/approve.mjs <ep> --words "<the user's words>"`), then: full-quality 4K, approved intro, outro and branding, thumbnails and publishing deliverables, final quality validation (release gate), and the existing version-locking. A change to shots, timing, look or song cancels the approval: preview and ask again. After an engine or asset change, also preview and ask again (the automatic check does not detect those).
 Enforced by: `server/src/render-gate.js` (the studio server, `export-segments.mjs` and `finish.mjs` refuse final sizes without a recorded approval).
 
+## Learnings are updated every time (added 1 December 2026 on the user's instruction; permanent)
+For every new production, rework and round of user feedback: (1) read `docs/learnings/INDEX.md` and the needed topic files first; (2) when the round finishes, add every new lesson to the right topic file (and the section list in `INDEX.md`; one line under "Always true" if it must always apply); (3) the round report and execution log name the lessons added, or say "no new learnings". A round is not reported complete without this. Learnings go in git with the code.
+
 ## Philosophy
 Premium cinematic quality + low overstimulation + educational value + meaningful engagement + parent trust + originality.
 A child's well-being comes before watch time, clicks or revenue.
