@@ -6,3 +6,4 @@
 5. Test standards or archive changes on a copy of storage (`STORAGE_DIR`, another `PORT`).
 6. Folders: see `docs/FOLDERS.md`. Production files in `projects/`, execution logs in `logs/`; never rename anything in `storage/`.
 7. Use the skills in `.claude/skills/` for rhyme workflows; run checks through the `qa-runner` agent.
+8. Models and helpers follow `docs/standards/MODEL-ORCHESTRATION.md` (settings: `config/model-routing.json`, edited in Connections). Sonnet orchestrates and builds; Opus helpers for creative plans, artistic review and hard technical root causes; Haiku helpers and local tools for small or measurable jobs. Report the model that really ran (`node tools/orchestration/ledger.mjs report`).

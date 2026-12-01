@@ -53,10 +53,13 @@ Options compared (scores in `DIRECTION-PLAN.md`): night village adventure, home 
 ## 4. Meshy
 No Meshy calls. The reindeer, sleigh, mitten, tree and village are built in code; Santa and the family are the approved models.
 
-## 5. Model use
-- **Creative plan:** the `bunny-meadow-creative-director` agent. The first run asked for Opus but ran on Sonnet, because your settings allowed only Sonnet and Haiku. After you allowed Opus it was rerun, and the transcript confirms Opus 5.5.
-- **Value:** the Opus plan found a real story flaw in the Sonnet draft (the children found Santa at 0:45, leaving 80 s with nothing to search for) and gave Mommy the lead role.
-- **Everything else:** built and checked on Sonnet.
+## 5. Model use (checked from the session record, which tags every reply with its model)
+| Period (UTC, 1 Dec) | Model | Work |
+|---|---|---|
+| until 04:37 | Sonnet 5.5 | Version 1; Version 2 audit; the first "Opus" plan (it really ran on Sonnet: your settings then allowed only Sonnet and Haiku); first drafts of `Santa2Set.js` and `Santa2Deer.js` |
+| from 04:37 | Opus 5.5 (main session) | The creative director plan (Opus 5.5 confirmed in its own transcript) and all remaining Version 2 work: engine, shots, fixes, checks, render, report |
+
+An earlier version of this report said the building was done on Sonnet; that was wrong. The main session switched to Opus around the time Opus was allowed; it was not a deliberate routing choice. The Opus plan's value was clear: it found that the Sonnet draft's search ended at 0:45, leaving 80 s with nothing to search for, and it gave Mommy the lead role.
 
 ## 6. Checks
 | Check | Result |

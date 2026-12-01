@@ -1,14 +1,51 @@
 {
+  "model": "sonnet",
   "autoContinueAtUsageLimit": true,
+  "permissions": {
+    "deny": [
+      "Read(./storage/secrets.json)",
+      "Read(./server/.env)",
+      "Edit(./storage/secrets.json)",
+      "Write(./storage/secrets.json)"
+    ]
+  },
   "hooks": {
     "SessionStart": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "echo \"WORK IN PROGRESS (from docs/WORK-IN-PROGRESS.md) - continue from here:\"; cat \"$CLAUDE_PROJECT_DIR/docs/WORK-IN-PROGRESS.md\" 2>/dev/null || true",
+            "command": "echo \"WORK IN PROGRESS (from docs/WORK-IN-PROGRESS.md) - continue from here:\"; cat \"$CLAUDE_PROJECT_DIR/docs/WORK-IN-PROGRESS.md\" 2>/dev/null || true; echo; echo \"ALWAYS-TRUE STUDIO RULES (docs/learnings/INDEX.md) and model routing (docs/standards/MODEL-ORCHESTRATION.md):\"; sed -n '/^## Always true/,/^## Topics/p' \"$CLAUDE_PROJECT_DIR/docs/learnings/INDEX.md\" 2>/dev/null | grep '^- ' || true",
             "timeout": 10
           }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/tools/orchestration/route.mjs\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/tools/orchestration/agent-guard.mjs\"", "timeout": 10 }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/tools/orchestration/paid-guard.mjs\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"$CLAUDE_PROJECT_DIR/tools/orchestration/ledger.mjs\"", "timeout": 30 }
         ]
       }
     ]

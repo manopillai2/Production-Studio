@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { api } from '../api.js';
 import { useStudio, useAction } from '../ui.jsx';
+import { Orchestration } from './Orchestration.jsx';
 
 const GROUPS = [
   ['assistant', 'Assistant · every stage'],
@@ -35,6 +36,8 @@ export default function Connections() {
       </div>
 
       <Usage usage={health.claudeUsage || {}} />
+
+      <Orchestration />
 
       {GROUPS.filter(([stage]) => health.providers.some((p) => p.stage === stage && p.implemented)).map(([stage, label]) => (
         <div key={stage}>

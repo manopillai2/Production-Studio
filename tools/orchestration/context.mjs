@@ -1,0 +1,58 @@
+// Handoff builder: writes one task-specific context package for a helper, so every helper starts from the same
+// mandatory rules (the "Always true" learnings are copied in full, not just linked) and only the files its role needs.
+// usage: node tools/orchestration/context.mjs <role> <projectDir> "<objective>" [--version v2] [--accept "criteria"] [--inputs a,b]
+// prints the path of the handoff file; pass that path to the helper and ask it to read it first.
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT, config } from './lib.mjs';
+
+const [role, projectDir, objective, ...rest] = process.argv.slice(2);
+if (!role || !projectDir || !objective) { console.error('usage: context.mjs <role> <projectDir> "<objective>" [--version v] [--accept "..."] [--inputs a,b]'); process.exit(2); }
+const opt = (k) => { const i = rest.indexOf(`--${k}`); return i >= 0 ? rest[i + 1] : ''; };
+const cfg = config(); const R = cfg.roles[role]; if (!R) { console.error(`unknown role ${role}; roles: ${Object.keys(cfg.roles).join(', ')}`); process.exit(2); }
+const read = (f) => { try { return fs.readFileSync(path.join(ROOT, f), 'utf8'); } catch { return ''; } };
+const always = (read('docs/learnings/INDEX.md').split('## Always true')[1] || '').split('\n## ')[0].trim();
+const standardsHeads = read('docs/standards/STUDIO-STANDARDS.md').split('\n').filter((l) => l.startsWith('## ')).join('\n');
+const proj = path.isAbsolute(projectDir) ? projectDir : path.join(ROOT, projectDir);
+const projFiles = fs.existsSync(proj) ? fs.readdirSync(proj, { recursive: true }).filter((f) => /\.(md|json|mjs|js)$/.test(f) && !/node_modules|handoffs/.test(f)).slice(0, 60) : [];
+let state = {}; try { state = JSON.parse(fs.readFileSync(path.join(proj, opt('version') ? `${opt('version')}/state.json` : 'state.json'), 'utf8')); } catch {}
+let meshy = 'No paid Meshy calls are approved for this task. If an asset is needed, list it with the exact call count and credits and stop; the user decides.';
+try { const ap = JSON.parse(fs.readFileSync(path.join(ROOT, 'logs/orchestration/meshy-approvals.json'), 'utf8')); const a = ap[String(state.episode)]; if (a) meshy = `Meshy budget approved by the user for episode ${state.episode}: ${a.calls} calls / ${a.credits} credits (${a.note || ''}).`; } catch {}
+const id = `${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}-${role}`;
+const md = `# Handoff ${id}
+
+| Field | Value |
+|---|---|
+| Project | ${path.relative(ROOT, proj).split(path.sep).join('/')} |
+| Version | ${opt('version') || 'current'}${state.episode ? ` (episode ${state.episode})` : ''} |
+| Task id | ${id} |
+| Assigned role | ${R.label}${R.agent ? ` (agent \`${R.agent}\`, model ${R.model})` : ''} |
+| Objective | ${objective} |
+| Cost boundary | ${meshy} Claude: one focused pass; do not loop or re-plan settled decisions. |
+
+## Mandatory rules (copied from docs/learnings/INDEX.md "Always true"; they override anything below)
+${always}
+
+## Studio standards (docs/standards/STUDIO-STANDARDS.md; open the sections you need)
+${standardsHeads}
+
+## Files for this role
+${[...(cfg.context.always || []), ...(cfg.context[role] || [])].map((f) => `- ${f}`).join('\n')}
+${(opt('inputs') || '').split(',').filter(Boolean).map((f) => `- ${f} (task input)`).join('\n')}
+
+## Project files
+${projFiles.map((f) => `- ${f}`).join('\n') || '- (none yet)'}
+
+## Known limits
+See docs/guides/PRODUCTION-CAPABILITIES.md; say plainly when a requirement needs something the engine cannot do.
+
+## Acceptance criteria
+${opt('accept') || 'Actionable, specific, buildable on this engine; every claim tied to evidence; unverified items listed.'}
+
+## Reply format (required)
+1. Completed work  2. Recommendations or results  3. Evidence (files, times, measurements)  4. Assumptions
+5. Unresolved issues  6. Technical dependencies  7. Next actions  8. Validation status (what you inspected, what you could not)
+`;
+const dir = path.join(proj, 'handoffs'); fs.mkdirSync(dir, { recursive: true });
+const file = path.join(dir, `${id}.md`); fs.writeFileSync(file, md);
+console.log(path.relative(ROOT, file).split(path.sep).join('/'));

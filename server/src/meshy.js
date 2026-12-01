@@ -16,6 +16,7 @@ import path from 'node:path';
 import { one, all, run } from './db.js';
 import { MEDIA_DIR } from './paths.js';
 import { ProviderError, keyFor, isActive } from './providers.js';
+import { assertBudget } from './orchestration.js';
 
 const BASE = process.env.MESHY_BASE_URL || 'https://api.meshy.ai'; // override only for local testing
 const PURPOSES = new Set(['generate', 'preview', 'rig', 'animate', 'status', 'balance', 'motion-library']);
@@ -24,6 +25,7 @@ const PERMIT = Symbol('meshy-permit');
 /** Create a permit. Call this ONLY from a route handling an explicit user action (or a status poll). */
 export function permit(purpose, { episodeId = null, ref = '' } = {}) {
   if (!PURPOSES.has(purpose)) throw new Error(`Unknown Meshy purpose ${purpose}`);
+  try { assertBudget(purpose, episodeId); } catch (e) { throw new ProviderError(e.message, e.status || 403); } // the user's approved budget (Connections)
   return { [PERMIT]: true, purpose, episodeId, ref: String(ref) };
 }
 
@@ -32,6 +34,7 @@ async function call(p, method, url, body) {
   if (!isActive('meshy')) {
     throw new ProviderError(keyFor('MESHY_API_KEY') ? 'Paid generation is switched off. Turn it on in AI Connections.' : 'Meshy is not connected. Add your Meshy API key in AI Connections — importing a model works without it.', 400);
   }
+  if (method === 'POST') { try { assertBudget(p.purpose, p.episodeId); } catch (e) { throw new ProviderError(e.message, e.status || 403); } }
   run('INSERT INTO meshy_calls(method,path,purpose,episode_id,ref) VALUES(?,?,?,?,?)', method, url, p.purpose, p.episodeId, p.ref);
   const r = await fetch(BASE + url, {
     method,

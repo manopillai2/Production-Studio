@@ -1,0 +1,11 @@
+---
+name: orchestrate
+description: Decide who does a task (main session, Opus helper, Haiku helper or a script), build the handoff, delegate once, check the reply and record the real model. Use whenever the routing note suggests a helper, or before any Opus call.
+---
+1. Read the routing note added to the prompt. Judge the real complexity: a router keyword match is not proof. Rules: `docs/standards/MODEL-ORCHESTRATION.md`.
+2. Scripts first: if a local tool can measure or do it, run the tool (`tools/checks/*`, `tools/assets/*`, ffprobe).
+3. If a helper is justified, build the package: `node tools/orchestration/context.mjs <role> <projectDir> "<objective>" --version <v> --accept "<criteria>" --inputs <files>`. Then call the role's agent once with: "Read <handoff path> first, then do the task. Reply in its format."
+4. Check the reply against the acceptance criteria and evidence. Never forward a helper's claims unchecked. Haiku output must be checked against the sources.
+5. Run `node tools/orchestration/ledger.mjs report` and tell the user which model really ran, including the main session.
+6. Store the result as a versioned file in the project (for example `DIRECTION-PLAN.md`), so it is reused, not regenerated.
+7. Paid Meshy: propose (assets, exact calls, credits, why local is not enough) and wait. The server refuses calls outside an approved budget.

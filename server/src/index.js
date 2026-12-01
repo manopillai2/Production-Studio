@@ -19,6 +19,7 @@ import { seedSkySample } from './samples.js';
 import { flagStages } from './model.js';
 import { currentProfile, saveProfile } from './style.js';
 import { registerStandards } from './standards/routes.js';
+import * as orchestration from './orchestration.js';
 import { duplicateEpisode } from './duplicate.js';
 import { BRAND_LOOK } from './brand.js';
 
@@ -920,6 +921,7 @@ registerStudio(app, { h, need, HttpError, upload, touchEpisode, findMatch, libra
 
 // ---------- studio standards: direction, evidence, screening, quality checks, approval, archive, backups ----------
 registerStandards(app, { h, upload });
+orchestration.routes(app, h);
 
 // ---------- static ----------
 app.use('/media', express.static(MEDIA_DIR, { fallthrough: false }));

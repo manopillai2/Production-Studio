@@ -104,7 +104,7 @@ function recordUsage(res) {
   all[month] = { calls: m.calls + 1, input: m.input + (u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0), output: m.output + (u.output_tokens || 0), model: res.model };
   setSetting('claude_usage', all);
 }
-async function claudeJSON(system, history, userContent) {
+async function claudeJSON(system, history, userContent, task = 'analysis') {
   assertActive('claude');
   const client = new Anthropic({ apiKey: keyValue('ANTHROPIC_API_KEY') });
   const messages = [...history.slice(-12).map((m) => ({ role: m.role, content: m.content })), { role: 'user', content: userContent }];
@@ -113,7 +113,7 @@ async function claudeJSON(system, history, userContent) {
   try {
     // Streamed, so long answers (a full shot plan for a 3-4 minute song) can use a high max_tokens without HTTP timeouts.
     res = await client.beta.messages.stream({
-      model: process.env.CLAUDE_MODEL || 'claude-opus-5-5',
+      model: modelForTask(task), // Connections > AI Intelligence and Model Orchestration (CLAUDE_MODEL still overrides)
       max_tokens: 64000,
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
@@ -157,7 +157,7 @@ Reply with ONLY a JSON object: {"reply": short friendly message in English sayin
 When you change or create lyrics, return the COMPLETE song. Use null only when the user just asks a question.${world ? `\n\n${worldText(world)}\nKeep the words, places, characters and mood consistent with this world.` : ''}`;
   const toAI = (sections) => sections.map((s) => ({ type: s.type, label: s.label, lines: s.lines.map((l) => (en ? { line: l.en, cue: l.cue } : { line: l.ta, english: l.en, cue: l.cue })) }));
   const ctx = lyrics ? `Current lyrics (version "${lyrics.title}"):\n${JSON.stringify({ title: lyrics.title, sections: toAI(lyrics.sections) })}` : 'There are no lyrics yet.';
-  const out = await claudeJSON(system, history, `${ctx}\n\nProject: ${episode.title}.\n\nMy request: ${message}`);
+  const out = await claudeJSON(system, history, `${ctx}\n\nProject: ${episode.title}.\n\nMy request: ${message}`, 'lyrics');
   if (out.lyrics?.sections) {
     out.lyrics.sections = out.lyrics.sections.map((s) => ({
       type: s.type || 'verse', label: s.label || '',
@@ -214,7 +214,7 @@ Otherwise create a first design that follows the world style guide and is unique
 Reply with ONLY JSON: {"items": [{"kind": "character"|"location"|"prop", "name": short name, "appears_in": quoted lyric line, "reuse": string|null, "spec": {${specFields('character')}} for characters, {${specFields('location')}} for locations/props, or null}]}.
 Max 5 characters, 3 locations, 4 props.
 ${standardsPrompt('art')}`;
-  return claudeJSON(system, [], `Lyrics:\n${lyricsText}`);
+  return claudeJSON(system, [], `Lyrics:\n${lyricsText}`, 'analysis');
 }
 
 const MESHY_RULES = `Meshy prompt rules: "meshy_prompt" max 700 characters, describes ONLY this single subject as a 3D model (shape, proportions, silhouette, colours, materials, signature features), in the studio's visual rules; no background, scene, camera or lighting words. "texture_prompt" max 500 characters: exact colours (hex), materials and surface details. Static pose only — no movement.`;
@@ -234,7 +234,7 @@ For every asset give: "usages" = the line numbers (0-based) where it appears or 
 ${MESHY_RULES}
 Reply with ONLY JSON: {"items": [{"kind": "character"|"location"|"prop", "name": string, "description": one sentence, "usages": [int], "signature_features": string, "reuse_name": string|null, "meshy_prompt": string, "texture_prompt": string}]}. Max 6 characters, 3 locations, 5 props.
 ${standardsPrompt('art')}`;
-  return claudeJSON(system, [], lines.map((l, i) => `${i}: ${l}`).join('\n'));
+  return claudeJSON(system, [], lines.map((l, i) => `${i}: ${l}`).join('\n'), 'analysis');
 }
 
 /** Decide which skeleton a character needs for Meshy rigging. Never calls Meshy. */
@@ -249,7 +249,7 @@ Reply with ONLY JSON: {"rig_type": "biped"|"quadruped"|"none", "reason": one sho
 Description: ${card.description || '-'}
 Signature features: ${card.signature || '-'}
 Meshy prompt: ${card.prompt || '-'}
-The user's own notes about it (follow them, e.g. if they say it walks upright or on four legs): ${card.user_notes || '-'}`);
+The user's own notes about it (follow them, e.g. if they say it walks upright or on four legs): ${card.user_notes || '-'}`, 'analysis');
 }
 
 export async function refineMeshyPrompt({ card, world, instruction, notes, lyrics = [] }) {
@@ -262,7 +262,7 @@ Reply with ONLY JSON: {"reply": one short sentence, "meshy_prompt": string, "tex
 Lyric lines where it appears (design it to fit them): ${lyrics.length ? `\n${lyrics.map((l) => `- ${l}`).join('\n')}` : '(not in the current lyrics)'}
 Current Meshy prompt: ${card.prompt || '(none)'}
 Current texture prompt: ${card.texture_prompt || '(none)'}
-Request: ${instruction || 'Write the best Meshy prompts for this asset.'}`));
+Request: ${instruction || 'Write the best Meshy prompts for this asset.'}`), 'assets');
 }
 
 export async function designAssistant({ item, spec, history, message, channel, world, refImages = [], styleImages = [] }) {
@@ -276,7 +276,7 @@ Reply with ONLY JSON: {"reply": short message explaining the design or change, "
 Attached images: ${refImages.length ? `the first ${refImages.length} are the user's reference images for ${item.name}` : 'no reference images for this item yet'}${styleImages.length ? `; the last ${styleImages.length} are locked designs from the world, for STYLE only (do not copy their characters)` : ''}.
 
 My request: ${message}`;
-  return claudeJSON(system, history, [...imgBlocks([...refImages, ...styleImages]), ...inspirationBlocks(world), { type: 'text', text }]);
+  return claudeJSON(system, history, [...imgBlocks([...refImages, ...styleImages]), ...inspirationBlocks(world), { type: 'text', text }], 'design');
 }
 
 export async function musicAssistant({ channel, episode, lyricsText, brief, history, message, world }) {
@@ -285,7 +285,7 @@ Recommend music directions that fit the lyrics and a ${episode.target_duration |
 ${standardsPrompt('music', episode.id)}
 Reply with ONLY JSON: {"reply": short message, "options": [{"title", "style", "tempo_bpm": number, "key", "time_signature", "mood", "instruments": [string], "vocal" (who sings and how), "structure" (e.g. "intro 4 bars, verse, chorus x2, outro"), "music_ai_prompt" (a ready-to-paste prompt for an AI song generator, without the lyrics)}]}. Give 3 options unless asked otherwise.${world ? `\n\n${worldText(world)}\nKeep the words, places, characters and mood consistent with this world.` : ''}`;
   const ctx = `Lyrics:\n${lyricsText}\n\nCurrent options: ${JSON.stringify(brief?.options || [])}`;
-  return claudeJSON(system, history, `${ctx}\n\nMy request: ${message || 'Recommend music for this song.'}`);
+  return claudeJSON(system, history, `${ctx}\n\nMy request: ${message || 'Recommend music for this song.'}`, 'music');
 }
 
 /** Stage 4: propose a shot plan in the scene engine's own shot format. The caller validates every field. */
@@ -355,7 +355,7 @@ ${current ? `CURRENT SHOT PLAN (revise it: change only what the director's note 
 ${JSON.stringify(current)}
 
 ` : ''}${message ? `Director's note: ${message}` : 'Propose the best shot plan for this song.'}`;
-  return claudeJSON(system, [], withInspiration(world, text));
+  return claudeJSON(system, [], withInspiration(world, text), 'direction');
 }
 
 // ---------------- GPT Image ----------------
@@ -395,7 +395,7 @@ export async function lookCheck({ card, images }) {
   const system = `You check 3D models for a preschool nursery-rhyme channel. You get pictures of ONE model (front and side views) plus the name and description it is supposed to have.
 Say plainly what the model actually is (species / object, colours, clothing), and whether it matches. Be strict about species and object type (a mouse is not a bunny, a bunny is not a bear), and about anything the name or description promises (a helmet, wings, a bicycle). Small style differences are fine.
 Reply with ONLY JSON: {"verdict": "match" | "partly" | "mismatch", "looks_like": short description of what the model actually is, "issues": [short strings: each thing that does not match], "suggestion": one sentence: rename the card to what it is, or regenerate / re-import a model that matches}.`;
-  return claudeJSON(system, [], [...imgBlocks(images), { type: 'text', text: `Name: ${card.name}\nKind: ${card.kind}\nDescription: ${card.description || '-'}\nRecognizable features: ${card.signature || '-'}` }]);
+  return claudeJSON(system, [], [...imgBlocks(images), { type: 'text', text: `Name: ${card.name}\nKind: ${card.kind}\nDescription: ${card.description || '-'}\nRecognizable features: ${card.signature || '-'}` }], 'review');
 }
 
 /**
@@ -408,7 +408,7 @@ Write an INSPIRATION BRIEF that every later design, prop, scenery, landscape and
 Write it as short, concrete rules (hex colours where useful). No more than 1800 characters for the brief.
 Reply with ONLY JSON: {"brief": the brief as plain text with short lines, "palette": [up to 8 hex colours you took from the screenshots], "landscape": {"sky": "auto"|"clear"|"soft"|"storybook", "clouds": "none"|"few"|"some"|"many", "hills": "none"|"low"|"rolling"|"tall", "trees": "none"|"few"|"some"|"many", "dressing": "none"|"light"|"lush", "ground": "#hex", "hill_tint": "#hex"}, "avoid": [short strings: what not to copy]}.`;
   const text = `MY WORLD STYLE (my own description, it wins where it differs):\n${guide}\n\nMy notes on the screenshots: ${notes.length ? notes.map((n, i) => `${i + 1}. ${n}`).join(' | ') : '(none)'}`;
-  return claudeJSON(system, [], [{ type: 'text', text: `The next ${images.length} image(s) are my inspiration screenshots.` }, ...imgBlocks(images), { type: 'text', text }]);
+  return claudeJSON(system, [], [{ type: 'text', text: `The next ${images.length} image(s) are my inspiration screenshots.` }, ...imgBlocks(images), { type: 'text', text }], 'world');
 }
 
 /** Landscape defaults for the whole channel (sky, clouds, hills, trees, dressing, colours) from the World Style. Claude only. */
@@ -416,7 +416,7 @@ export async function worldLandscape({ world }) {
   const system = `You set the default landscape for every video of a preschool nursery-rhyme channel. Around each 3D scenery the app builds: a gradient sky, cartoon clouds, three rings of rolling far hills fading into haze, round trees on the hills, small flowers / bushes / grass tufts around the set, and a ground colour.
 ${worldText(world)}
 Choose values that match the world and the inspiration. Reply with ONLY JSON: {"sky": "auto"|"clear"|"soft"|"storybook", "clouds": "none"|"few"|"some"|"many", "hills": "none"|"low"|"rolling"|"tall", "trees": "none"|"few"|"some"|"many", "dressing": "none"|"light"|"lush", "ground": "#hex", "hill_tint": "#hex", "transition": "auto"|"cut"|"dissolve"|"dip-white"|"iris"|"wipe", "why": one or two sentences}.`;
-  return claudeJSON(system, [], withInspiration(world, 'Set the default landscape for my world.'));
+  return claudeJSON(system, [], withInspiration(world, 'Set the default landscape for my world.'), 'world');
 }
 
 /**
@@ -436,5 +436,5 @@ ${lines.map((l, i) => `${i}. ${l.text}${l.cue ? `  [on screen: ${l.cue}]` : ''}`
 Places (scenery cards):
 ${sceneries.length ? sceneries.map((s) => `card_id ${s.card_id}: ${s.name}${s.usages?.length ? ` (lines ${s.usages.join(', ')})` : ''}: ${s.description || '-'}`).join('\n') : '(no scenery cards yet: design the project landscape only)'}
 ${current ? `\nCurrent landscape (improve it): ${JSON.stringify(current)}` : ''}`;
-  return claudeJSON(system, [], withInspiration(world, text));
+  return claudeJSON(system, [], withInspiration(world, text), 'world');
 }

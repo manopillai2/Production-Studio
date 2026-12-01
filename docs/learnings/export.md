@@ -125,3 +125,10 @@ For every new video and every rework:
 - **Shell slip, again:** backticks inside a double-quoted `node -e "..."` in Git Bash ran Markdown and JS files as shell scripts (harmless this time). Never put backticks in `node -e`; write the script to a file with the editor tool, or use a quoted heredoc (`<<'EOF'`).
 - **Two sessions:** take turns for previews as well as for builds and renders, because the preview tools collide. If the other session goes idle without starting its agreed turn, check the process list and say you are going first rather than waiting.
 - **Walk timing in a stage engine:** when a walk is slowed to a speed limit, delay the next walk instead of starting it from the unreached mark (`Santa2.js` `path`); otherwise the character jumps.
+
+## Model orchestration (1 Dec 2026)
+- **Enforce in code, not in prompts.** Meshy budgets are checked in the server (`assertBudget`), helper limits in a PreToolUse hook. An instruction alone is not a control.
+- **Hooks see only the command line.** A hook cannot read what a script does when it runs, so `paid-guard.mjs` also reads the script files a command runs.
+- **Escaping in node -e.** Regex backslashes written through `node -e "..."` in Git Bash were lost. Edit JS with the editor tool.
+- **Test the server on a copy.** `STORAGE_DIR=<copy> PORT=5199 node src/index.js`, without real keys; test budget logic by calling the functions, not Meshy.
+- **The real model is in the transcript.** Each reply in a Claude Code transcript (main session and helpers) is tagged with its model. `ledger.mjs` uses this; never report the model from the request or the settings alone.

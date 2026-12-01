@@ -21,6 +21,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Creative plans (new and rework) come from the Opus creative director first; teaching actions, musical props, chorus purposes, scenery jobs and character arcs are measured gates before any render (story.md "Ring Your Little Bells, Version 2").
 - Two sessions: message before every preview run as well as builds and renders (the preview tools collide).
 - Singing characters face the camera on their lines; check the singing lines on the frame sheet (scenes.md, Where Is Santa V2).
+- Before animating: asset quality gate (code-built assets next to our best character, close-up); emotional moments show faces; story sightlines are measured (scenes.md, Where Is Santa V2 review).
 - Render detached with other heavy apps closed; verify with the jobs table and ffprobe, not the log's error text.
 
 ## Topics

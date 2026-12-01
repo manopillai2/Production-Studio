@@ -275,3 +275,14 @@ What to take from it: the code-built, smooth-skinned route scored clearly higher
 | The final "all sing" chorus showed the family from the side and behind | Family staged facing the tree; camera kept south | On every line where a character sings, their face must face the camera (three-quarters or better); check singing lines on the frame sheet, not only the action |
 | Hiding a character at a wall corner while another reaches round it | A corner hides only from one direction, and reach is limited (Santa's arm is about 0.6 m) | Place the toucher first from the measured arm length, then the hider, then check each camera; measure the contact distance in the whole-film check (`v2/check-v2.js`) |
 | Off-screen moves between hiding places | No walk fits the music | Hide the character for those seconds and move it; list it as a limit |
+
+## The user's review of "Where Is Santa?" Version 2 (1 Dec 2026): what to apply everywhere
+| Feedback | Reusable rule |
+|---|---|
+| Story, places, evening light, sleigh, tree lighting, intro and end card: big improvement | Keep: Opus plan, a journey through zones, motivated warm light, the channel package |
+| Code-built reindeer looks angular, with visible seams and mechanical joints, below the quality of the human characters | **Asset quality gate:** before animating, put every code-built asset in one close-up still next to our best character, and judge whether it is the same quality. If not, improve it or propose a premium (Meshy) asset with calls and credits. Zero Meshy calls is not a goal in itself |
+| Tree and firs show triangles and broken snow up close, worst at the final reveal | **Hero set pieces get premium geometry:** smooth, layered branches, never cone triangles in close shots. Check the emotional-destination asset at the closest camera used |
+| Backs of heads and Mommy's body cover the emotional moments (1:12, 1:26, 2:10-2:18) | **Faces at emotional moments:** for every reaction, discovery and sung line, the feeling character's face is three-quarter or better and no foreground body covers it. Check on the frame sheet of exactly those moments |
+| Santa visible to the children at 1:12 | **Sightlines are a gate, not advice:** when the story says "hidden from X", a solid object must block every child's eyeline (raycast in the whole-film check must find 0) |
+| Pat must read clearly | **Interaction framing:** frame contact so a toddler sees both parts (hand and head) and the reaction; never use framing to hide a defect |
+| Plan versus result | **Check that the plan was carried out:** before the final render, compare the rendered frames with the plan's key moments (Artistic Reviewer for major productions) |

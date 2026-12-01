@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01",
+  "note": "Single source of truth for model routing. Edit it in the studio (Connections > AI Intelligence and Model Orchestration) or here; saving in the studio rewrites the model lines of .claude/agents/*.md (tools/orchestration/sync-agents.mjs). Git keeps the history for rollback.",
+  "auto_select": true,
+  "roles": {
+    "orchestrator": {
+      "label": "Main orchestrator (the Claude Code session)",
+      "model": "sonnet",
+      "active": true
+    },
+    "implementation": {
+      "label": "Production implementation (code, assets, animation, lip-sync, Blender, Meshy integration)",
+      "model": "sonnet",
+      "active": true
+    },
+    "creative_director": {
+      "label": "Creative Director",
+      "agent": "bunny-meadow-creative-director",
+      "model": "opus",
+      "effort": "high",
+      "active": true
+    },
+    "artistic_reviewer": {
+      "label": "Independent Artistic Reviewer (selective)",
+      "agent": "bunny-meadow-artistic-reviewer",
+      "model": "opus",
+      "effort": "high",
+      "active": true
+    },
+    "technical_architect": {
+      "label": "Technical Architect (escalations only)",
+      "agent": "production-technical-architect",
+      "model": "opus",
+      "effort": "high",
+      "active": true
+    },
+    "assistant": {
+      "label": "Production Assistant (lightweight)",
+      "agent": "production-assistant",
+      "model": "haiku",
+      "effort": "low",
+      "active": true
+    },
+    "qa_runner": {
+      "label": "QA runner (runs the deterministic checks)",
+      "agent": "qa-runner",
+      "model": "haiku",
+      "active": true
+    },
+    "log_searcher": {
+      "label": "Learnings and log search",
+      "agent": "log-searcher",
+      "model": "haiku",
+      "active": true
+    }
+  },
+  "limits": {
+    "opus_calls_per_day": 6,
+    "duplicate_window_minutes": 30,
+    "max_delegation_depth": 1,
+    "max_concurrent_agents": 2,
+    "retry_limit": 1
+  },
+  "fallback": {
+    "opus": "sonnet",
+    "haiku": "sonnet",
+    "policy": "report-never-silent"
+  },
+  "app_tasks": {
+    "lyrics": "sonnet",
+    "direction": "opus",
+    "design": "sonnet",
+    "analysis": "sonnet",
+    "assets": "sonnet",
+    "music": "sonnet",
+    "review": "sonnet",
+    "world": "sonnet"
+  },
+  "routing": [
+    {
+      "category": "meshy-paid",
+      "route": "Paid Meshy generation: list assets, exact call count and credits, then WAIT for the user's approval (set in the studio). The server refuses calls outside an approved budget.",
+      "role": "implementation",
+      "keywords": [
+        "meshy",
+        "generate a model",
+        "new character asset",
+        "rig in meshy",
+        "retexture"
+      ]
+    },
+    {
+      "category": "new-production",
+      "route": "New rhyme: skill new-rhyme. One Creative Director call (Opus) for the plan, then Sonnet builds. Artistic Reviewer once before the final render.",
+      "role": "creative_director",
+      "keywords": [
+        "new rhyme",
+        "new song",
+        "new production",
+        "create this project",
+        "new project",
+        "brief",
+        "bm-h",
+        "nursery rhyme",
+        "rhyme production",
+        "create a new",
+        "new lyrics",
+        "write lyrics"
+      ]
+    },
+    {
+      "category": "major-creative-rework",
+      "route": "Major creative rework: new version (never edit the delivered one). One Creative Director call (Opus) with the user's feedback, then Sonnet builds; Artistic Reviewer before the final render.",
+      "role": "creative_director",
+      "keywords": [
+        "redesign",
+        "re-direction",
+        "redirection",
+        "complete rework",
+        "rethink",
+        "version 2",
+        "version 3",
+        "not satisfied",
+        "storytelling",
+        "repetitive",
+        "visual treat",
+        "direction of",
+        "rework",
+        "next version",
+        "new version",
+        "version 4"
+      ]
+    },
+    {
+      "category": "artistic-review",
+      "route": "Artistic review: run the deterministic checks first, prepare dense frame sheets, then one Artistic Reviewer call (Opus) with that evidence.",
+      "role": "artistic_reviewer",
+      "keywords": [
+        "artistic review",
+        "premium",
+        "benchmark",
+        "quality review",
+        "is it good enough",
+        "review the video",
+        "critique"
+      ]
+    },
+    {
+      "category": "technical-escalation",
+      "route": "Complex or recurring technical defect: Sonnet investigates first; escalate to the Technical Architect (Opus) only if it is architectural, recurring, or a fix attempt has already failed.",
+      "role": "technical_architect",
+      "keywords": [
+        "still wrong",
+        "still broken",
+        "again wrong",
+        "keeps happening",
+        "recurring",
+        "root cause",
+        "architecture",
+        "architectural",
+        "reversed wrist",
+        "wrists",
+        "inverse kinematics",
+        "ik ",
+        "rigging fails",
+        "lip-sync is",
+        "lip sync is",
+        "facial animation",
+        "regression"
+      ]
+    },
+    {
+      "category": "metadata",
+      "route": "Lightweight organising: deterministic tools first (tools/assets/*, ffprobe); the Production Assistant (Haiku) for classification or summaries; validate its output.",
+      "role": "assistant",
+      "keywords": [
+        "categorize",
+        "categorise",
+        "classify",
+        "inventory",
+        "tag",
+        "summarize",
+        "summarise",
+        "list of",
+        "metadata"
+      ]
+    },
+    {
+      "category": "minor-revision",
+      "route": "Minor revision: Sonnet and existing tools, no helper. Make a new version if the project is delivered.",
+      "role": "implementation",
+      "keywords": [
+        "change the colour",
+        "change the color",
+        "colour of",
+        "color of",
+        "caption",
+        "move the camera",
+        "small",
+        "minor",
+        "fix the typo",
+        "rename"
+      ]
+    }
+  ],
+  "default_route": {
+    "category": "implementation",
+    "route": "Sonnet handles it directly with the existing skills and tools; no helper unless the task grows.",
+    "role": "implementation"
+  },
+  "context": {
+    "always": [
+      "docs/learnings/INDEX.md#Always true",
+      "docs/standards/STUDIO-STANDARDS.md",
+      "docs/standards/MODEL-ORCHESTRATION.md"
+    ],
+    "creative_director": [
+      "docs/learnings/story.md",
+      "docs/learnings/scenes.md",
+      "docs/guides/PRODUCTION-CAPABILITIES.md",
+      "server/src/standards/libraries.js",
+      "MY WORLD (studio /api/world, guide)"
+    ],
+    "artistic_reviewer": [
+      "docs/learnings/scenes.md",
+      "docs/learnings/story.md",
+      "docs/standards/STUDIO-STANDARDS.md#Professional studio quality"
+    ],
+    "technical_architect": [
+      "docs/learnings/movement.md",
+      "docs/learnings/faces.md",
+      "docs/learnings/export.md",
+      "docs/guides/PRODUCTION-CAPABILITIES.md"
+    ],
+    "assistant": []
+  },
+  "project_overrides": {}
+}
