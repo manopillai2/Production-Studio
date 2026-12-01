@@ -5,10 +5,13 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { refusal } from '../../server/src/render-gate.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const [ep, name, sheet] = process.argv.slice(2);
 if (!ep || !name?.endsWith('4K.mp4') || !sheet) throw new Error('usage: finish.mjs <ep> <Name-4K.mp4> <sheet.jpg>');
+const no = refusal(ep, await (await fetch(`${process.env.STUDIO_URL || 'http://localhost:5175'}/api/episodes/${ep}/scene`)).json());
+if (no) { console.error(no); process.exit(2); }
 const base = path.join(root, 'storage/media/exports', `episode-${ep}`);
 const dir = fs.readdirSync(base).filter((d) => /^20/.test(d) && fs.readdirSync(path.join(base, d)).some((f) => f.endsWith('.mp4'))).sort().at(-1);
 if (!dir) throw new Error('no render folder');

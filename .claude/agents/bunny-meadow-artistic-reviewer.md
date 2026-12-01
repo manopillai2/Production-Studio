@@ -1,6 +1,6 @@
 ---
 name: bunny-meadow-artistic-reviewer
-description: Independent artistic quality review of a rendered or previewed Bunny Meadow video against its creative plan, My World and our best earlier films. Use selectively - before the final render of a new production or major rework, or when artistic quality is in doubt. Not for routine revisions or technical checks.
+description: Independent artistic quality review of a rendered or previewed Bunny Meadow video against its creative plan, My World and our best earlier films. Use selectively - on the low-quality preview, before the user is asked to approve it of a new production or major rework, or when artistic quality is in doubt. Not for routine revisions or technical checks.
 tools: Read, Grep, Glob
 model: opus
 effort: high

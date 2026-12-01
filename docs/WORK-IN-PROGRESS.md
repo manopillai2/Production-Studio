@@ -1,5 +1,14 @@
 # Work in progress: read this first after any interruption
 
+**Standing rule (1 Dec): preview first. No 4K without the user's explicit approval and request (`docs/standards/STUDIO-STANDARDS.md` "Preview first"). Queued and ongoing work ends at a low-quality preview.**
+
+## "Where Is Santa?" VERSION 3 (episode 37): 4K delivered 1 Dec, awaiting the user's review
+Report and open limits: `projects/ep33-where-is-santa/v3/V3-REPORT.md`; video `storage/media/exports/episode-37/final/Where-Is-Santa-V3-4K.mp4`. Engine `Santa3*.js` (setting.santa3). Release gate passed. Meshy about 38 credits; keep card 168. Not approved, locked or committed.
+
+## QUEUED (start only after Where Is Santa V3 is complete): "Ring Your Little Bells" VERSION 3
+User asked on 1 Dec. Feedback (verbatim): `projects/ep34-ring-your-little-bells/v3/FEEDBACK.md`; it refines the V2 plan "The Bells That Wake the Lights". New episode duplicated from 35; V1 and V2 unchanged. Meshy: 0. Ends at a low-quality preview (preview-first rule). No new creative plan document.
+**Unattended queue (user away; Bells, then episodes 38, 39, 40): follow `docs/QUEUE-UNATTENDED.md`.**
+
 ## "Where Is Santa?" VERSION 2 (episode 36): 4K delivered 1 Dec, awaiting the user's review
 `projects/ep33-where-is-santa/v2/V2-REPORT.md`; video `storage/media/exports/episode-36/final/Where-Is-Santa-V2-4K.mp4`. Engine `Santa2*.js` (setting.santa2). Release gate passed. Next if asked: final-chorus camera so the three singing faces show, then re-render. Not version-locked.
 
@@ -31,13 +40,13 @@ Folder restructure, skills and agents (29 Nov). Done; see `docs/FOLDERS.md`.
 ## BM-H02 "Ring Your Little Bells" (episode 34): 4K delivered 30 Nov, awaiting the user's review
 `projects/ep34-ring-your-little-bells/QA-REPORT.md`, `CUE-SHEET.md`. Video in `storage/media/exports/episode-34/final/`. Meshy: 0 credits. Engine: `client/src/engine/Bells*.js`, `bells-data.json`. Not watched with sound by a person. Not committed. Not version-locked until the user's final approval.
 
-## BM-H02 Version 2 (episode 35): IN PROGRESS, stopped at the usage limit (30 Nov)
-Plan by Opus: `projects/ep34-ring-your-little-bells/v2/DIRECTION-PLAN.md`. Engine written but not built or tested: `client/src/engine/Bells2.js`, `Bells2Set.js` (opt-in setting.bells2; SceneEngine hook added). Next steps: end of `logs/ep34-ring-your-little-bells/EXECUTION-LOG.md`. Coordinate builds and renders with the Where Is Santa V2 session.
+## BM-H02 Version 2 (episode 35): 4K delivered 1 Dec, awaiting the user's review
+`projects/ep34-ring-your-little-bells/v2/QA-REPORT-V2.md` (faults found; a fix round is recommended). Video in `storage/media/exports/episode-35/final/`. Meshy 0. Not committed after the last changes. Not approved or locked; no Version 3 without the user.
 
 ## How to resume
 - Server: `node src/index.js` in `server/` (port 5175 serves `client/dist`; rebuild with `npx vite build` in `client/`).
 - Rebuild a direction: `node projects/<project>/direction.mjs` (episode 27: `VERSION=3`).
-- Checks: `node tools/checks/check-all.mjs <episodeId>`. Export: skill `export-4k`.
+- Checks: `node tools/checks/check-all.mjs <episodeId>`. Preview: skill `preview-video`. Final (approved only): skill `export-4k`.
 - Workflows: skills `new-rhyme`, `direct-shots`, `visual-review`, `export-4k`, `deliver`, `fix-from-screenshots`, `engine-change`; agents `qa-runner`, `log-searcher`.
 - Meshy: no calls without asking. Another session may share the server: check before restarting or building.
 - Older detail: `docs/history/`.

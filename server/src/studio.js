@@ -7,6 +7,7 @@ import { MEDIA_DIR, TMP_DIR } from './paths.js';
 import { runFfmpeg, FFMPEG, probe } from './media.js';
 import { cardOut, cardsFor, sceneShotOut, sceneShotsFor, libraryPreview, flagStages, clearFlag, episodeFull, jobOut, channel } from './model.js';
 import { toSrt } from './export.js';
+import { isPreviewSize, refusal } from './render-gate.js';
 import { sungLine, isEnglish } from './langs.js';
 import * as providers from './providers.js';
 import * as meshy from './meshy.js';
@@ -1368,6 +1369,11 @@ export function registerStudio(app, ctx) {
 
   // ================= Stage 5: preview & export (frames rendered by the browser's 3D engine) =================
   const renderDir = (jobId) => path.join(TMP_DIR, `render-${jobId}`);
+  // the parts of /scene that the preview-first approval covers
+  const finalScene = (epId) => { const ep = one('SELECT * FROM episodes WHERE id=?', epId); const a = ep.master_audio_id && one('SELECT file_path FROM assets WHERE id=?', ep.master_audio_id);
+    return { shots: sceneShotsFor(epId), timing: timingOf(epId), look: { ...getSetting('world_look', {}), ...lookOf(ep) }, audio: a ? { url: `/media/${a.file_path}` } : null }; };
+  app.locals.finalRefusal = (epId) => refusal(epId, finalScene(epId));
+  app.get('/api/episodes/:id/final-approval', h((req) => ({ refusal: app.locals.finalRefusal(+req.params.id) })));
   app.post('/api/episodes/:id/render/start', h((req) => {
     const epId = +req.params.id;
     const ep = need(one('SELECT * FROM episodes WHERE id=?', epId), 'Project');
@@ -1379,6 +1385,8 @@ export function registerStudio(app, ctx) {
     const duration = Number(req.body.duration);
     if (!(duration > 0 && duration < 1200)) throw new HttpError(400, 'Invalid duration.');
     const frames = Math.ceil(duration * fps);
+    const no = !isPreviewSize(width, height) && refusal(epId, finalScene(epId));
+    if (no) throw new HttpError(403, no);
     const id = Number(run(`INSERT INTO jobs(type,episode_id,status,progress,message,params) VALUES('render',?, 'running', 0, 'Rendering frames in the browser…', ?)`, epId, JSON.stringify({ width, height, fps, duration, frames })).lastInsertRowid);
     fs.mkdirSync(renderDir(id), { recursive: true });
     return jobOut(one('SELECT * FROM jobs WHERE id=?', id));

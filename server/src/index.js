@@ -587,6 +587,9 @@ app.post('/api/episodes/:id/export', h((req) => {
   const resolution = RESOLUTIONS[req.body.resolution] ? req.body.resolution : '1080p';
   const problems = preflight(ep);
   if (problems.length) throw new HttpError(400, problems.join(' '));
+  // preview-first rule: this export is always larger than a preview
+  const no = app.locals.finalRefusal(ep.id);
+  if (no) throw new HttpError(403, no);
   const r = run(`INSERT INTO jobs(type,episode_id,status,message,params) VALUES('export',?, 'queued', 'Queued', ?)`,
     ep.id, JSON.stringify({ resolution, burn_captions: !!req.body.burn_captions }));
   setImmediate(() => runExportJob(r.lastInsertRowid));

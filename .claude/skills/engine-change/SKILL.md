@@ -9,3 +9,5 @@ description: Change the animation engine or server safely without altering deliv
 5. Prove old episodes render the same with a frame comparison.
 6. Test standards or archive changes on a copy of storage (`STORAGE_DIR`, another `PORT`).
 7. Record the lesson in `docs/learnings/`.
+
+Verify changes with checks and low-quality previews only; never a 4K render without the user's approval of that video.

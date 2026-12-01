@@ -45,3 +45,6 @@ tools/**/chrome-prof-*/
 # Over GitHub's 100 MB per-file limit (Ring Your Little Bells 1080p previews)
 storage/media/exports/episode-34/2026-12-01T03-41-15-1080p/*.mp4
 storage/media/exports/episode-34/final/Ring-Your-Little-Bells-Stage4-preview-1080p.mp4
+
+# Low-quality review previews and their per-shot cache (can be regenerated)
+storage/media/previews/

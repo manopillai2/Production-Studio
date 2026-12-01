@@ -157,3 +157,9 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 | Wrists backward or twisted, claps not meeting, only in this rhyme | `Glow.js` set each hand's rotation from a "palm should face" wish, up to 85° from an assumed thumb-up neutral, and left half of it on the wrist: wrist roll up to 90°, the girl over limit about 85% of the time. Projects 6-24 (`Perform.js`) never rolled the hand: wrist roll under 26°, forearm under 43° | Keep the model's own bind pose carried by the arm; a gesture may only turn the forearm (35°, 75° for hold/touch, 89° for clap); wrist has no roll and bends 34° (49° in clap) |
 
 **Rules for every new animation code:** never assume a neutral hand; measure against the bind pose. Run `tools/checks/anatomy.js` (every character, whole film) and compare with an earlier delivered episode before any delivery; also photograph claps from the front and measure palm facing (adults within 20°).
+
+## Generated four-legged animals (Where Is Santa V3, 1 Dec 2026)
+- A Meshy quadruped (preview, image-to-3D, rig; about 38 credits) beat the code-built reindeer clearly. Prompt for legs apart, mouth closed, thick antlers, no harness.
+- Asset gate first: `node tools/assets/glb-inspect.mjs <rig.glb>` (texture size, named joints, mesh pieces), then close stills in the film.
+- Drive the new rig through the OLD animal's pose interface (head point, hoof targets): the whole performance carries over. See `Santa3Deer.js`.
+- Fit harness and bells from slices of the bind mesh and attach them to bones; never reuse the old animal's radii. Paint closed lids into a copy of the texture for blinks.

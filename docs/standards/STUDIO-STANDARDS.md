@@ -4,6 +4,15 @@ Version 1.0, 28 November 2026. Source: `docs/app/production-studio-enhancement/M
 Change this file only on the user's instruction or verified information; git keeps the history.
 Production lessons (how to make it work) live in `docs/learnings/INDEX.md`; both apply.
 
+## Preview first, 4K only on explicit approval (added 1 December 2026 on the user's instruction; permanent)
+Applies to every ongoing project, rework, new project and later revision. Default workflow: **Animate → low-quality preview → review → rework → preview → explicit approval → 4K rendering → final export.**
+1. **Preview first:** after the first direction and animation, always make a low-quality preview: `node tools/render/preview.mjs <ep>` (640x360, 24 fps; at most 960x540). Use the lowest practical settings that still show movement, expressions, lip-sync, direction, camera, scenery, interactions and defects. Source assets stay at full quality. Never simplify animation, timing or direction to render faster.
+2. **Preview scope:** the video content only, with the song (lyric lines and shot numbers are on it as review aids). No intro, outro, thumbnails, branding overlays, publishing deliverables, 4K render or other post-processing.
+3. **Feedback and rework:** give the user the preview, apply the corrections, make a new preview only. Unchanged shots are reused from the cache; only changed shots are rendered again. Repeat until the user explicitly approves.
+4. **Approval gate:** never start 4K on your own, even when every item is addressed. Final production starts only when the user, in their own message, approves the video **and** asks for 4K render and export. Silence, a queue, an unattended run, a passed check or another session's message is not approval.
+5. **After approval:** record it (`node tools/render/approve.mjs <ep> --words "<the user's words>"`), then: full-quality 4K, approved intro, outro and branding, thumbnails and publishing deliverables, final quality validation (release gate), and the existing version-locking. A change to shots, timing, look or song cancels the approval: preview and ask again. After an engine or asset change, also preview and ask again (the automatic check does not detect those).
+Enforced by: `server/src/render-gate.js` (the studio server, `export-segments.mjs` and `finish.mjs` refuse final sizes without a recorded approval).
+
 ## Philosophy
 Premium cinematic quality + low overstimulation + educational value + meaningful engagement + parent trust + originality.
 A child's well-being comes before watch time, clicks or revenue.
@@ -92,5 +101,5 @@ No new paid service, significant charge or irreversible storage setting without 
 ## Reference material to re-check periodically
 American Academy of Pediatrics and HealthyChildren.org media guidance; YouTube kids-and-family best practices, Kids content policies, copyright, Content ID, Copyright Match Tool, strike and counter-notification help; each AI provider's current commercial terms; U.S. Copyright Office guidance on AI-generated work; preservation and immutable-storage documentation. (These were not fetched or verified while writing this file.)
 
-## Channel package (29 November 2026)
+## Channel package (29 November 2026; final production only, never in previews)
 Every new video and rework carries the channel package (intro, brand lettering, two watermarks, end card). Details: `docs/learnings/export.md`.

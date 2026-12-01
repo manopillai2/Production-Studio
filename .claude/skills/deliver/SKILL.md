@@ -1,7 +1,8 @@
 ---
 name: deliver
-description: Review the finished video, write the QA report and update logs, notes and learnings.
+description: Review a preview or an approved final video, write the report and update logs, notes and learnings.
 ---
+A **preview** round does steps 1, 4, 5 and 6 on the preview only; steps 2, 3 and publishing files are for an approved final.
 1. Review frames from the MP4 itself (every shot, singing and blink runs). Use `visual-review`.
 2. Put the video in `storage/media/exports/episode-<ep>/final/`.
 3. Run `tools/checks/release-gate.mjs`; it must pass before the word "complete" is used.

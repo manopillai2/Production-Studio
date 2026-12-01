@@ -286,3 +286,13 @@ What to take from it: the code-built, smooth-skinned route scored clearly higher
 | Santa visible to the children at 1:12 | **Sightlines are a gate, not advice:** when the story says "hidden from X", a solid object must block every child's eyeline (raycast in the whole-film check must find 0) |
 | Pat must read clearly | **Interaction framing:** frame contact so a toddler sees both parts (hand and head) and the reaction; never use framing to hide a defect |
 | Plan versus result | **Check that the plan was carried out:** before the final render, compare the rendered frames with the plan's key moments (Artistic Reviewer for major productions) |
+
+## Where Is Santa V3 (1 Dec 2026): foliage, hiding, faces
+- Premium conifer = many drooping boughs with soft needle sprigs and smooth snow pillows lying on them; never intersecting cones (they read as triangles). `Santa3Set.js boughFir`, instanced; copy 3 shapes for the whole village.
+- Hiding is a measured raycast from each child's eyes to 9 body points while they look that way (`v3/check-v3.js`). Raycast only visible, solid, non-instanced set pieces.
+- A feed hatch in a wall lets an arm reach through while the body stays hidden: the child sees only the mitten and sleeve.
+- Discoveries and clues: shoot from the clue's side, back toward the faces. Before moving a character in a finale, check the path against the animal and sleigh positions.
+- "Pumpkin / pine cones in the foreground" in screenshots were family heads seen from above: identify an object before removing it.
+- Scan whole shots for foreground obstruction (`v3/check-front.js`), not one still per shot: a moving prop can fill the frame a few seconds in.
+- Any later change to a hiding character's route or timing makes the sightline measurement stale: re-run it last, on the final direction.
+

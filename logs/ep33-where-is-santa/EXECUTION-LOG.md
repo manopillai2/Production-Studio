@@ -24,3 +24,13 @@ App episode 33.
 6. Preview rounds 1-7: blank follow shots (shot.start bug), cameras in firs, back-of-head shots, invisible prints (below ground), stable-corner restaging so the mitten reaches, tree spacing, fir moves. Whole-film check: hands in faces 0; pat mitten-to-forehead 0.10 m (wrist origin, contact seen in close-ups); remaining fast turns are Santa's unseen jumps and walk-end turns; kids walk 0.6 m/s.
 7. New: tools/checks/release-gate.mjs; skills export-4k, direct-shots, deliver updated; learnings story.md, scenes.md, INDEX.md.
 8. 4K render (export-segments 36 4k 400): 4325 frames in 1919 s. finish.mjs: intro + end card, 154.17 s, decode clean, -16.2 LUFS. release-gate: 9/9 PASS. Frames and singing moments viewed from the final file. Limit found: final chorus faces seen from the side/behind.
+
+## Version 3 (episode 37), 1 Dec 2026
+1. Server restarted after the Windows Update reboot. Meshy: preview (job 169, 3 credits), model + quadruped rig (job 170, about 35).
+2. New opt-in engine files (setting.santa3): Santa3.js, Santa3Deer.js, Santa3Set.js; v3/direction.mjs (57 shots). V2 files unchanged.
+3. Checks: check-all (clearance and motion clean; 3 short shots noted), v3/check-v3.js (hands in faces 0), hiding raycast, mitten surface gap 4-24 mm.
+4. 4K render started (export-segments 37 4k 400; log render-v3-4k.log).
+5. First 4K render + finish done; review found the sleigh filling the frame in 'Counting the lights'; camera moved. Re-render (job 172) stopped by Claude Code for low memory at 3200/4325. Not restarted without the user.
+6. User asked to restart: render resumed from frame 2800 (809 s), finish.mjs done (154.17 s, decode clean, -16.2 LUFS), release gate 9/9. Sleigh fault gone. Hiding re-measured: unseen 48.8-76.7 s, shoulder visible 76.7-84. Anatomy, check-all, check-v3, check-front rerun. Screenshots, V2 comparison and V3-REPORT.md completed. Awaiting user review.
+
+7. Preview-first workflow added (user instruction, 1 Dec): tools/render/preview.mjs and approve.mjs, server/src/render-gate.js (server, export-segments, finish refuse final sizes without approval); rules, skills, standards, notes and memory updated. Tested: gate on a storage copy (refuse, allow after approval, refuse after change) and on the live server (4K refused); preview of ep37 v1 382 s, unchanged rerun 73 s (57/57 reused), simulated app change 112 s (54 reused, 3 re-rendered).

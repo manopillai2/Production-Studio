@@ -1,0 +1,112 @@
+// Low-quality review preview (preview-first rule). Same engine and timing as the final render, only small: picture,
+// song, lyric lines and a shot number. No intro, end card, watermark, lettering, thumbnail or 4K.
+// Each shot is cached: a shot is rendered again only if its data or its picture changed.
+// usage: node tools/render/preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]
+//   --shots: render these again; every other shot is taken from the cache WITHOUT checking it.
+import { spawn, execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { MEDIA_DIR } from '../../server/src/paths.js';
+import { fingerprint, isPreviewSize } from '../../server/src/render-gate.js';
+
+const args = process.argv.slice(2); const ep = args[0];
+const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
+if (!/^\d+$/.test(ep || '')) throw new Error('usage: preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]');
+const [W, H] = opt('--size', '640x360').split('x').map(Number); const fps = Number(opt('--fps', 24));
+if (!isPreviewSize(W, H)) throw new Error('A preview is at most 960x540.');
+const only = opt('--shots', null)?.split(',').map(Number);
+const B = process.env.STUDIO_URL || 'http://localhost:5175';
+const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 20);
+const dir = path.join(MEDIA_DIR, 'previews', `episode-${ep}`); const cache = path.join(dir, 'cache'); fs.mkdirSync(cache, { recursive: true });
+const indexFile = path.join(cache, 'index.json');
+let index = {}; try { index = JSON.parse(fs.readFileSync(indexFile, 'utf8')); } catch {}
+
+const scene = await (await fetch(`${B}/api/episodes/${ep}/scene`)).json();
+if (!scene.audio || !scene.shots?.length) throw new Error('The episode needs approved audio and shots.');
+const build = sha(await (await fetch(`${B}/`)).text()); // the built app: its file names change whenever the engine changes
+const direction = fingerprint(scene);
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const port = 9333 + Math.floor(Math.random() * 500); const prof = path.join(os.tmpdir(), `studio-preview-${port}`);
+const t0 = Date.now();
+const proc = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, '--window-size=1600,1200', '--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
+let ws; let id = 0; const pending = new Map();
+const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });
+const js = async (expression) => {
+  const r = await Promise.race([send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true }), sleep(180000).then(() => { throw new Error('the browser stopped answering: run the same command again, finished shots are kept'); })]);
+  if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || 'page error'); return r.result.value;
+};
+let report;
+try {
+  let target; for (let i = 0; i < 80 && !target; i++) { await sleep(500); try { target = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((t) => t.type === 'page'); } catch {} }
+  ws = new WebSocket(target.webSocketDebuggerUrl); await new Promise((r) => ws.addEventListener('open', r));
+  ws.addEventListener('message', (e) => { const m = JSON.parse(e.data); const p = pending.get(m.id); if (p) { pending.delete(m.id); m.error ? p.rej(new Error(m.error.message)) : p.res(m.result); } });
+  await send('Page.enable'); await send('Runtime.enable');
+  await send('Emulation.setDeviceMetricsOverride', { width: 1600, height: 1200, deviceScaleFactor: 1, mobile: false });
+  await send('Page.navigate', { url: `${B}/#/project/${ep}/export` });
+  const button = `[...document.querySelectorAll('button')].find(b=>b.textContent.includes('Generate Preview'))`;
+  for (let i = 0; i < 120; i++) { await sleep(500); if (await js(`!!${button}`)) break; }
+  await js(`${button}.click(), 1`);
+  for (let i = 0; i < 600; i++) { await sleep(500); if (await js(`!!window.__sceneEngine && !document.querySelector('.scene-overlay')`)) break; }
+  await sleep(1500);
+  const times = await js(`window.__sceneEngine.times.map(x=>({start:x.start,end:x.end,title:x.shot.title}))`);
+  await js(`(()=>{ const E = window.__sceneEngine; E.setSize(${W}, ${H}); window.__shoot = (fs, q) => fs.map((f) => { E.renderAt(f / ${fps}); return E.renderer.domElement.toDataURL('image/jpeg', q); }); return 1; })()`);
+  const size = await js(`[window.__sceneEngine.renderer.domElement.width, window.__sceneEngine.renderer.domElement.height]`);
+  if (size[0] !== W || size[1] !== H) throw new Error(`the engine canvas is ${size.join('x')}, expected ${W}x${H}`);
+
+  const duration = Math.max(times.at(-1).end, scene.audio.duration || 0); const total = Math.ceil(duration * fps);
+  const first = times.map((x, k) => (k ? Math.ceil(x.start * fps - 1e-6) : 0));
+  const global = sha(JSON.stringify([W, H, fps, scene.timing, scene.look, scene.audio.url, scene.assets]));
+  const unchanged = index.build === build && index.direction === direction && index.global === global;
+  const shots = {}; const rendered = []; const reused = []; const segments = [];
+  for (let k = 0; k < times.length; k++) {
+    const from = first[k]; const to = k + 1 < times.length ? first[k + 1] : total; if (to <= from) continue;
+    const key = `${k}`; const old = index.shots?.[key]; const file = path.join(cache, `shot-${String(k + 1).padStart(3, '0')}.mp4`);
+    const data = sha(JSON.stringify([global, from, to, scene.shots[k]?.setting, scene.shots[k]?.actors, scene.shots[k]?.camera, scene.shots[k]?.lighting]));
+    const cached = old && fs.existsSync(file);
+    let probe = old?.probe;
+    let keep;
+    if (only) keep = cached && !only.includes(k + 1);
+    else if (args.includes('--force')) keep = false;
+    else if (unchanged) keep = cached;
+    else keep = null; // compare pictures: one every half second, and the last frame
+    if (!keep) {
+      const picks = []; for (let f = from; f < to; f += Math.max(1, Math.round(fps / 2))) picks.push(f); picks.push(to - 1);
+      probe = sha((await js(`window.__shoot(${JSON.stringify(picks)}, 0.85)`)).join(''));
+      if (keep === null) keep = cached && old.data === data && old.probe === probe;
+    }
+    if (keep) reused.push(k + 1);
+    else {
+      const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'studio-prev-'));
+      for (let f = from; f < to; f += 24) {
+        const list = Array.from({ length: Math.min(24, to - f) }, (_, i) => f + i);
+        (await js(`window.__shoot(${JSON.stringify(list)}, 0.85)`)).forEach((u, i) => fs.writeFileSync(path.join(tmp, `f${String(f - from + i).padStart(6, '0')}.jpg`), Buffer.from(u.split(',')[1], 'base64')));
+      }
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(fps), '-i', path.join(tmp, 'f%06d.jpg'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-pix_fmt', 'yuv420p', file]);
+      fs.rmSync(tmp, { recursive: true, force: true }); rendered.push(k + 1);
+      console.log(`shot ${k + 1}/${times.length} rendered (${to}/${total} frames)`);
+    }
+    shots[key] = { data, probe }; segments.push(file);
+    // saved after every shot, so an interrupted run continues where it stopped
+    fs.writeFileSync(indexFile, JSON.stringify({ global, shots: { ...index.shots, ...shots } }));
+  }
+  fs.writeFileSync(indexFile, JSON.stringify({ build, direction, global, shots }));
+
+  const stamp = (t) => { const ms = Math.round(t * 1000); const p = (n, l = 2) => String(n).padStart(l, '0'); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
+  const srt = (list) => list.map((c, i) => `${i + 1}\n${stamp(c.start)} --> ${stamp(c.end)}\n${c.text}\n`).join('\n');
+  fs.writeFileSync(path.join(cache, 'lines.srt'), srt((scene.timing?.lines || []).filter((l) => l.start != null && l.end > l.start)));
+  fs.writeFileSync(path.join(cache, 'shots.srt'), srt(times.map((x, k) => ({ start: x.start, end: x.end, text: `shot ${k + 1}: ${x.title || ''}` }))));
+  fs.writeFileSync(path.join(cache, 'concat.txt'), segments.map((f) => `file '${path.basename(f)}'`).join('\n'));
+  const n = fs.readdirSync(dir).reduce((a, f) => Math.max(a, Number(/^preview-v(\d+)\.mp4$/.exec(f)?.[1] || 0)), 0) + 1;
+  const out = path.join(dir, `preview-v${n}.mp4`);
+  const audio = path.join(MEDIA_DIR, scene.audio.url.replace(/^\/media\//, ''));
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, '-map', '0:v:0', '-map', '1:a:0',
+    '-vf', "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'",
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
+  report = { preview: out, version: n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
+  fs.writeFileSync(out.replace(/mp4$/, 'json'), JSON.stringify(report, null, 1));
+} finally { try { ws?.close(); } catch {} proc.kill(); await sleep(1500); try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }
+console.log(JSON.stringify(report));
+process.exit(0);

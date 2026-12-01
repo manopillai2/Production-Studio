@@ -13,7 +13,7 @@ All settings live in one file, `config/model-routing.json`, edited in the studio
 |---|---|---|
 | Orchestration, classification, implementation (code, assets, Meshy integration, rigging, animation, lip-sync, Blender, routine debugging and QA, coordination, delivery) | Sonnet (main session) | Default model of this project (`.claude/settings.json` `model`) |
 | Creative development, story, lyric-to-visual, cinematic direction, shot planning, performance, environment concepts | Opus | Agent `bunny-meadow-creative-director`, once per new production or major creative rework |
-| Independent artistic review | Opus, selectively | Agent `bunny-meadow-artistic-reviewer`, before the final render of a major production, or when quality is in doubt |
+| Independent artistic review | Opus, selectively | Agent `bunny-meadow-artistic-reviewer`, on the low-quality preview, before the user is asked to approve it of a major production, or when quality is in doubt |
 | Complex root cause, architecture, recurring defects, feasibility of ambitious plans | Opus, as an escalation | Agent `production-technical-architect`, after a normal attempt failed or the problem is architectural; Sonnet implements |
 | Classification, tagging, inventory, summaries, checklists | Haiku, or a script first | Agent `production-assistant`; its output is checked by the main session |
 | Running checks, finding past solutions | Haiku runners of deterministic tools | Agents `qa-runner`, `log-searcher` |

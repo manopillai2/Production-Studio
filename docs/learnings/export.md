@@ -133,3 +133,8 @@ For every new video and every rework:
 - **Escaping in node -e.** Regex backslashes written through `node -e "..."` in Git Bash were lost. Edit JS with the editor tool.
 - **Test the server on a copy.** `STORAGE_DIR=<copy> PORT=5199 node src/index.js`, without real keys; test budget logic by calling the functions, not Meshy.
 - **The real model is in the transcript.** Each reply in a Claude Code transcript (main session and helpers) is tagged with its model. `ledger.mjs` uses this; never report the model from the request or the settings alone.
+
+## Preview first (user, 1 December 2026)
+- Review rounds use `node tools/render/preview.mjs <ep>`; 4K only after `tools/render/approve.mjs` records the user's explicit approval. Skills: `preview-video`, then `export-4k`.
+- Why: a full 4K round costs 20-35 minutes of GPU on this machine, and Santa V3 needed two renders because of one camera fault.
+- Preview caching is per shot. It compares shot data and sample pictures (every 0.5 s), so a very short engine-only change can be missed: use `--force` then.

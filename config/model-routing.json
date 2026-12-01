@@ -145,7 +145,7 @@
     },
     {
       "category": "new-production",
-      "route": "New rhyme: skill new-rhyme. One Creative Director call (Opus) for the plan, then Sonnet builds. Artistic Reviewer once before the final render.",
+      "route": "New rhyme: skill new-rhyme. One Creative Director call (Opus) for the plan, then Sonnet builds. Artistic Reviewer once on the low-quality preview, before the user is asked to approve it.",
       "role": "creative_director",
       "keywords": [
         "new rhyme",
@@ -164,7 +164,7 @@
     },
     {
       "category": "major-creative-rework",
-      "route": "Major creative rework: new version (never edit the delivered one). One Creative Director call (Opus) with the user's feedback, then Sonnet builds; Artistic Reviewer before the final render.",
+      "route": "Major creative rework: new version (never edit the delivered one). One Creative Director call (Opus) with the user's feedback, then Sonnet builds; Artistic Reviewer on the low-quality preview, before the user is asked to approve it.",
       "role": "creative_director",
       "keywords": [
         "redesign",

@@ -6,6 +6,7 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { refusal } from '../../server/src/render-gate.js';
 
 const [ep, res = '4k', per = '600', resumeJob, resumeFrom] = process.argv.slice(2); const SEG = Number(per); const B = 'http://localhost:5175';
 if (!ep) throw new Error('usage: export-segments.mjs <episodeId> [4k] [framesPerBrowser]');
@@ -46,6 +47,9 @@ async function segment(from, jobId) {
   }
 }
 
+// Preview-first rule: no final render (new or resumed) without the user's recorded approval of this direction.
+const no = refusal(ep, await api(`/api/episodes/${ep}/scene`));
+if (no) { console.error(no); process.exit(2); }
 const t0 = Date.now(); let jobId = resumeJob ? Number(resumeJob) : null; let from = Number(resumeFrom || 0); let tries = 0;
 for (;;) {
   let r;

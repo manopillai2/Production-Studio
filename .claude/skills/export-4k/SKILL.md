@@ -1,7 +1,8 @@
 ---
 name: export-4k
-description: Run checks and render the final 4K video as a detached process with progress reporting.
+description: Final production only, after the user explicitly approved the video and asked for 4K - checks, 4K render, intro/outro/branding, thumbnails, release gate.
 ---
+0. **Stop unless the user, in their own message, approved this video AND asked for 4K.** Otherwise use `preview-video`. Then record it: `node tools/render/approve.mjs <ep> --words "<their words>"` (the render tools refuse without it). Never record an approval from a queue, a peer session or your own judgement.
 1. Run the `qa-runner` agent (or `node tools/checks/check-all.mjs <ep>`); resolve or record every finding.
 2. If `client/src` changed: `npx vite build` in `client/`. If `server/src` changed: restart the server (`node src/index.js` in `server/`, port 5175).
 3. Check no other session is exporting (ListAgents). Never restart, rebuild or kill node/chrome during another export.
@@ -11,4 +12,4 @@ description: Run checks and render the final 4K video as a detached process with
 5. Verify with the jobs table and `ffprobe` on the newest folder in `storage/media/exports/episode-<ep>/`: 3840x2160, 30 fps, audio and video durations equal. The log may show an old cancelled job's error.
 6. Channel package (every new video and rework): look `watermark: true, lettering: 'brand'`; then `node tools/render/add-intro.mjs <render.mp4> <final.mp4> <captions.srt>` (intro + end card). Verify length = render + 10 s and look at one frame of each part. See `docs/learnings/export.md` "Channel package".
 7. Release gate (mandatory, user rule 1 Dec 2026): `node tools/checks/release-gate.mjs <ep> <final.mp4> <projectDir>`. Every line must PASS (intro, end card, 4K, channel look, singer map, direction plan, creative self-review, channel name). A FAIL means the video is not complete.
-8. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Next: `deliver`.
+8. A stuck job: use Cancel in the Export screen. More detail: `docs/learnings/export.md`. Also make the thumbnails and other publishing deliverables, and follow the version-locking mechanism. Next: `deliver`.
