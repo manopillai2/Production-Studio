@@ -22,11 +22,11 @@
       "active": true
     },
     "artistic_reviewer": {
-      "label": "Independent Artistic Reviewer (selective)",
+      "label": "Independent Artistic Reviewer (OFF by default: user rule 2 Dec 2026; only when the user asks)",
       "agent": "bunny-meadow-artistic-reviewer",
       "model": "opus",
       "effort": "high",
-      "active": true
+      "active": false
     },
     "technical_architect": {
       "label": "Technical Architect (escalations only)",
@@ -92,7 +92,7 @@
     },
     {
       "category": "artistic-review",
-      "route": "Artistic review: run the deterministic checks first, prepare dense frame sheets, then one Artistic Reviewer call (Opus) with that evidence.",
+      "route": "OFF by default (user rule, 2 Dec 2026): no reviewer-driven fixing before or after v1. Build from the Creative Director plan, deliver ONE preview v1 and stop. Run an artistic review only when the user asks for it.",
       "role": "artistic_reviewer",
       "keywords": [
         "artistic review",
@@ -164,7 +164,7 @@
     },
     {
       "category": "major-creative-rework",
-      "route": "Major creative rework: new version (never edit the delivered one). One Creative Director call (Opus) with the user's feedback, then Sonnet builds; Artistic Reviewer on the low-quality preview, before the user is asked to approve it.",
+      "route": "Major creative rework: new version (never edit the delivered one). First check direction mode: if Opus already directed this production, send only the corrections; if never, it is a COMPLETE NEW WORK for the director. One Creative Director call (Opus) with the user's feedback, then Sonnet builds; Artistic Reviewer on the low-quality preview, before the user is asked to approve it.",
       "role": "creative_director",
       "keywords": [
         "redesign",

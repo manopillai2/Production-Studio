@@ -1,6 +1,6 @@
 ---
 name: visual-review
-description: Look at preview frames or a rendered video the way a viewer would and list problems.
+description: OFF by default (user rule 2 Dec 2026): do not use to drive fixes or new versions. Use only when the user asks for a review.
 ---
 Tools (`<episodeId> <outDir>`): `tools/preview/shots.mjs` (frame per shot), `peek.mjs` (close-ups, `{face: 0}`), `evalpreview.mjs` (measurement scripts). Write outputs to the scratchpad.
 

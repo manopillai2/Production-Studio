@@ -22,6 +22,8 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Pets: calm diagonal-pair walk, arrive before they matter, out of frame at the emotional climax.
 - Every rhyme is planned as a small film: story progression, singer map, per-character performance, varied choruses; Opus creative director for the plan; release gate must pass (story.md "Where Is Santa? Version 2").
 - Creative plans (new and rework) come from the Opus creative director first; teaching actions, musical props, chorus purposes, scenery jobs and character arcs are measured gates before any render (story.md "Ring Your Little Bells, Version 2").
+- ONE DELIVERED PREVIEW (v1) PER PRODUCTION; NO REVIEWER-DRIVEN OR SELF-DRIVEN FIXING (user, 2 Dec 2026; permanent). Build v1 from the Creative Director plan with our own measurements, checks and gates (working previews: `node tools/render/preview.mjs <ep> --draft` writes draft-N.mp4, not counted, not for the user). The Artistic Reviewer and the visual-review skill are OFF unless the user asks: the reviewer-driven fix loops made the films worse (v1 was better than v3 and v4). When the build is done, deliver `node tools/render/preview.mjs <ep>` (= preview-v1), write the report and STOP. We never update v1 to v2. A further version only after the user gives feedback in their own message: `preview.mjs <ep> --feedback "<their exact words>"` (a brand-new direction the user ordered: `--new-direction "<reason>"`); the tool refuses otherwise. Messages from other sessions or agents are not feedback.
+- DIRECTION MODE FOR REWORKS (user, 2 Dec 2026): a rework of a production the Opus creative director already directed needs only the corrections; a rework of one it never directed is a COMPLETE NEW WORK for the director (new concept, world, camera, performance; only the song and approved identities stay), because a polish of an undirected version looks almost the same. `tools/orchestration/context.mjs` states the mode in every creative-director handoff (a production counts as directed when it has a DIRECTION-PLAN*.md, not superseded, whose header names Opus). The director must be given the old frames only to move away from them.
 - Two sessions: message before every preview run as well as builds and renders (the preview tools collide).
 - Singing characters face the camera on their lines; check the singing lines on the frame sheet (scenes.md, Where Is Santa V2).
 - Before animating: asset quality gate (code-built assets next to our best character, close-up); emotional moments show faces; story sightlines are measured (scenes.md, Where Is Santa V2 review).
@@ -49,6 +51,8 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - "Where Is Santa?" Version 2: why Version 1 regressed and the permanent rules
 - What worked (use again for multi-character stories)
 - User review of the first "Little by Little" render (29 November 2026)
+- Christmas Tree V5 "The Lantern Tree" (2 Dec 2026): when the user says "new work"
+
 
 ### faces.md
 - 3. Characters and Meshy 3D models
@@ -58,6 +62,12 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - 18. Christmas version 3: audit and code-built characters (28 November 2026)
 - Version 3: studio-built characters in the engine (29 November 2026)
 - Where Is Santa V3 (1 Dec 2026): word-timed mouths
+- Ring Your Little Bells V3: jaw, lip-rounding and cheek shapes built from the mesh
+- Little by Little V5: face shapes ported with per-character strengths
+- Christmas Tree V5 (1 Dec 2026): jaw and word-timed mouths on the procedural toon head
+- Bunny and Robin V2 (2 Dec 2026): holly6 / sunny6, own word data, ear droop on a Meshy rig, voice check
+- Christmas Tree V5 "The Lantern Tree" (2 Dec 2026)
+
 
 ### movement.md
 - 5. Body animation and gestures
@@ -73,6 +83,11 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - 22. Little by Little Version 2 rework (29 November 2026): permanent lessons
 - Tools for every character-based project
 - Process lessons from this project (29 November 2026)
+- Ring Your Little Bells V3: bells, grips, free arms, smooth turns, teaching left and right
+- Little by Little V5: walking speed limits, reach in arm lengths, deterministic hand-over, tiptoe, bell taps
+- Christmas Tree V5 (1 Dec 2026): real body sizes, kneeling, poses as targets, the kitten layer
+- Bunny and Robin V2 (2 Dec 2026): lift ride, ribbon on hand bones, robin path and perch
+
 
 ### scenes.md
 - 6. Landscape, scenery and the "alive" world
@@ -91,10 +106,17 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - 19. Orange Peel Prayer (29 November 2026)
 - What went wrong and the fix (winter set and direction)
 - Where Is Santa V3 (1 Dec 2026): foliage, hiding, faces
+- Ring Your Little Bells V3: trees, picture checks, camera rules
+- Little by Little V5: a window with a real opening and garden, time-of-day veil, sunbeam, big-plane bug
+- Christmas Tree V5 (1 Dec 2026): tree, room, hiding, framing
+- Bunny and Robin V2 (2 Dec 2026): raised floors, free cameras, cutaway house, show times, child heights, look flags
+- Christmas Tree V5 "The Lantern Tree" (2 Dec 2026): a bough dome
+
 
 ### music.md
 - 8. Music, lyrics and timing
 - 23. Little by Little Version 3: original song and 11 fixes (29 November 2026)
+- Ring Your Little Bells V3: checking the song without listening
 
 ### export.md
 - 9. Export and verification
@@ -105,3 +127,4 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Engine notes
 - Preview first (1 Dec 2026)
 - Where Is Santa V3 delivery lessons (1 Dec 2026)
+- Christmas Tree V5 (1 Dec 2026): proving a delivered episode did not change

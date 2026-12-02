@@ -1,6 +1,6 @@
 ---
 name: fix-from-screenshots
-description: Turn the user's screenshots or video feedback into a numbered register and fix them in one round.
+description: Only when the USER gives feedback on preview v1 (their own words or screenshots): turn it into a numbered register, fix it in one round, then make the next preview with --feedback.
 ---
 1. Look in `assets/screenshots/` (new files only). Number every item and classify it (story, character, movement, scene, music, render).
 2. For each, find the shot and time. Ask `log-searcher` whether it was solved before.

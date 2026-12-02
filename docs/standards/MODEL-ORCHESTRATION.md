@@ -73,6 +73,14 @@ If a helper ran on a different model than requested, the ledger flags it ("NOT T
 - Retry at most once (`limits.retry_limit`).
 - Never enable paid usage automatically.
 
+## Reviews and versions (user rule, 2 Dec 2026)
+The Independent Artistic Reviewer is OFF by default (`config/model-routing.json`; the agent guard refuses it). Builds follow the Creative Director plan; v1 is delivered once and nothing drives a v2 except the user. Switch the reviewer on in the studio settings only when the user asks. See `docs/learnings/INDEX.md` "Always true".
+
+## Direction mode for reworks (user rule, 2 Dec 2026)
+- Opus already directed the production (it has a non-superseded `DIRECTION-PLAN*.md` naming Opus): the rework needs only the corrections. One short Creative Director call at most, with the feedback; keep its concept.
+- Opus never directed it: the rework is a COMPLETE NEW WORK for the Creative Director. The handoff says so (`context.mjs` adds a *Direction mode* row), tells it to look at the old frames only to move away from them, to evaluate at least five really different concepts, and to make the film visibly different. A conservative polish plan is not accepted.
+- The plan of a new direction is saved as `DIRECTION-PLAN.md` with the Opus header, so later reworks count as directed. A superseded plan is renamed `DIRECTION-PLAN-...-SUPERSEDED.md`.
+
 ## Cost controls
 - Opus helpers: at most `opus_calls_per_day` (6) without asking.
 - No duplicate requests within 30 minutes.

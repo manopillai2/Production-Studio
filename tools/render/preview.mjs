@@ -1,7 +1,9 @@
 // Low-quality review preview (preview-first rule). Same engine and timing as the final render, only small: picture,
 // song, lyric lines and a shot number. No intro, end card, watermark, lettering, thumbnail or 4K.
 // Each shot is cached: a shot is rendered again only if its data or its picture changed.
-// usage: node tools/render/preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]
+// usage: node tools/render/preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force] [--feedback "<user words>" | --new-direction "<reason>"]
+//   --draft = a working preview for the build and its internal review before v1 is delivered (draft-N.mp4, not counted, not shown to the user).
+//   The first DELIVERED preview of an episode needs no flag. Every later one needs the user's recorded feedback (see the guard below).
 //   --shots: render these again; every other shot is taken from the cache WITHOUT checking it.
 import { spawn, execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
@@ -21,6 +23,19 @@ const B = process.env.STUDIO_URL || 'http://localhost:5175';
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 20);
 const dir = path.join(MEDIA_DIR, 'previews', `episode-${ep}`); const cache = path.join(dir, 'cache'); fs.mkdirSync(cache, { recursive: true });
 const indexFile = path.join(cache, 'index.json');
+// ONE PREVIEW PER ROUND (user rule, 2 Dec 2026): later rounds of self-driven fixing made the films worse. A production gets
+// preview-v1 and then waits for the user's own feedback. A further version needs --feedback "<the user's exact words>"
+// (never another session's or an agent's message), or --new-direction "<reason>" for a brand-new direction the user ordered.
+{
+  const prior = fs.readdirSync(dir).filter((f) => /^preview-v[0-9]+.mp4$/.test(f)).length;
+  const fb = opt('--feedback', null), nd = opt('--new-direction', null);
+  if (!process.argv.includes('--draft') && prior > 0 && !fb && !nd) {
+    console.error(`REFUSED: episode ${ep} already has ${prior} preview(s). One preview per round: deliver it and wait for the user's feedback. A new version needs --feedback "<the user's own words>" (or --new-direction "<reason>" for a direction the user ordered).`);
+    process.exit(4);
+  }
+  if (!process.argv.includes('--draft') && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
+}
+
 let index = {}; try { index = JSON.parse(fs.readFileSync(indexFile, 'utf8')); } catch {}
 
 const scene = await (await fetch(`${B}/api/episodes/${ep}/scene`)).json();
@@ -99,13 +114,16 @@ try {
   fs.writeFileSync(path.join(cache, 'lines.srt'), srt((scene.timing?.lines || []).filter((l) => l.start != null && l.end > l.start)));
   fs.writeFileSync(path.join(cache, 'shots.srt'), srt(times.map((x, k) => ({ start: x.start, end: x.end, text: `shot ${k + 1}: ${x.title || ''}` }))));
   fs.writeFileSync(path.join(cache, 'concat.txt'), segments.map((f) => `file '${path.basename(f)}'`).join('\n'));
-  const n = fs.readdirSync(dir).reduce((a, f) => Math.max(a, Number(/^preview-v(\d+)\.mp4$/.exec(f)?.[1] || 0)), 0) + 1;
-  const out = path.join(dir, `preview-v${n}.mp4`);
+  // --draft: a working preview for the build and its internal review BEFORE v1 is delivered (draft-N.mp4, never counted, not for the user).
+  const draft = process.argv.includes('--draft');
+  const pat = draft ? /^draft-([0-9]+)\.mp4$/ : /^preview-v([0-9]+)\.mp4$/;
+  const n = fs.readdirSync(dir).reduce((a, f) => Math.max(a, Number(pat.exec(f)?.[1] || 0)), 0) + 1;
+  const out = path.join(dir, draft ? `draft-${n}.mp4` : `preview-v${n}.mp4`);
   const audio = path.join(MEDIA_DIR, scene.audio.url.replace(/^\/media\//, ''));
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, '-map', '0:v:0', '-map', '1:a:0',
     '-vf', "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'",
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
-  report = { preview: out, version: n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
+  report = { preview: out, version: draft ? `draft-${n}` : n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
   fs.writeFileSync(out.replace(/mp4$/, 'json'), JSON.stringify(report, null, 1));
 } finally { try { ws?.close(); } catch {} proc.kill(); await sleep(1500); try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }
 console.log(JSON.stringify(report));
