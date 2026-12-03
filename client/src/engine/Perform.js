@@ -212,7 +212,7 @@ function carry(g, eq, u) {
     const base = p.clone().applyMatrix4(inv); base.y -= (eq.height || 0.2) * sc * (bell ? 1 : 0.5);
     eq.group.position.lerp(base, w); eq.group.updateMatrixWorld(true);
     const now = eq.group.getWorldPosition(V()); now.y += (eq.height || 0.2) * sc * (bell ? 1 : 0.5);
-    let shake = 0; for (const [s0, s1] of eq.spec.shake || []) shake = Math.max(shake, smooth((u - s0) / 0.25) * smooth((s1 - u) / 0.25));
+    let shake = 0; for (const [s0, s1, kk = 1] of eq.spec.shake || []) shake = Math.max(shake, kk * smooth((u - s0) / 0.25) * smooth((s1 - u) / 0.25)); // kk (opt-in third value): a harder shake
     now.x += shake * 0.018 * Math.sin(u * 15 + 1.2); now.y += shake * 0.012 * Math.abs(Math.sin(u * 15));
     for (const s of bell ? [(c.hands || 'right')[0]] : ['l', 'r']) {
       const R = armOf(a, s); if (!R) continue; const Lh = handLength(a, s);

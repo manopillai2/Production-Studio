@@ -31,3 +31,14 @@
 - Shot Doctor notes: tree/characters cut off or out of frame in several shots, repeated "full" framing, shot 34 long still camera.
 ## 30 November: rework version 4 (episode 30)
 version4.mjs; segmented render 7,293 s (low memory); delivered. See projects/ep21-23-christmas-tree/REWORK-REVIEW.md.
+
+## Version 5 (episode 39), 1 Dec 2026 (build session, Sonnet)
+1. Read plan v5/DIRECTION-PLAN.md (Opus creative director, 1 Dec). No re-planning. Episode 39 = copy of episode 30; cards 175 Mira, 176 Leo, 177 kitten, 178 felt tree (not used: replaced by the code-built fir).
+2. New engine files (all opt-in by item or actor id, nothing existing changes for ids already in use): Xmas5.js (xroom5, fir5, treelights5, gift5, bell5, train5, basket5), Tree5Fir.js (frozen copy of the Bells V3 bough fir, no snow), Tree5Pet.js (Kitten5: sit/curl, look, tail flick, ear twitch, head lift, yawn, purr, sleep, hand contact), Xmas5Perform.js (word-timed mouths, kitten layer), xmas5-data.json (measured word times). Toon.js: new ids mira5 and leo5 (jaw drop, 20% wider child mouth); Perform.js: optional third value in shake [from, to, k] (harder shake); SceneEngine.js: 4 small hooks (import, buildXmas5, post5, word mouth line).
+3. v5/direction.mjs written (37 shots to the song's word times, singer map on cards 175 and 176 via usages). Contact sheets looked at; asset gate: tree and room judged by close-up sheets (code-built, Meshy 0).
+4. Measurements: v5/check-v5.js (faces, framing, camera clearance, hiding sightline, head speed), v5/check-events.js (lean, clap, bell, star, shake, lid, carry, chug, stroke, back, shoulder).
+5. 2 Dec: the user ruled V5 a COMPLETE NEW WORK; the polish film (preview-v1) is superseded (v5/direction.mjs, kept untouched). New plan "The Lantern Tree" (Opus, v5/DIRECTION-PLAN.md, 43 shots).
+6. New engine (opt-in): Den.js (denhouse, denfir, denquilt, denlights, dennest, dengift/denbell/dentrain via Xmas5), Tree5Fir.js `dome` (lowest tiers bulge up then sweep to the floor) and `gap`, Toon ids mira_den / leo_den (no hats), SceneEngine hooks (buildDen, word-mouth condition). v5/direction-lantern.mjs (43 shots), v5/check-den.js.
+7. Dome measured from the built tips (check-den.js): underside tips at r 2.0 = 1.48 m, r 2.5 = 0.0 m, r 1.5 = 3.9 m (the planned 0.97 m at r 2.0 was not reached; cameras and children stay at r <= 2.3). Contact sheets looked at 4 times; cameras clamped inside the den, tree scaled R 3.4.
+8. Preview: storage/media/previews/episode-39/preview-v3.mp4 (final); v2 and v1 earlier. Meshy 0. Episode 30 frame proof (3 frames identical) was done on the polish engine before Den.js; not repeated for Den.js or for episode 23.
+9. Opus stills review fix round done: clipping plane for needles, riders seated, act 3 restaged, lantern glow and act grades, preview-v4. Open faults in V5-REPORT.md. Gates, check-all and ep23 proof not run.

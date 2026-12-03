@@ -50,7 +50,7 @@ const proc = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--
 let ws; let id = 0; const pending = new Map();
 const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });
 const js = async (expression) => {
-  const r = await Promise.race([send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true }), sleep(180000).then(() => { throw new Error('the browser stopped answering: run the same command again, finished shots are kept'); })]);
+  const r = await Promise.race([send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true }), sleep(Number(process.env.JS_TIMEOUT_MS) || 180000).then(() => { throw new Error('the browser stopped answering: run the same command again, finished shots are kept'); })]);
   if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || 'page error'); return r.result.value;
 };
 let report;

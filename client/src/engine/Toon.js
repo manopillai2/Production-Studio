@@ -23,6 +23,21 @@ Object.assign(TOONS, {
   sunny: fine('leo', { key: 'sunny', eyeShape: [1.03, 1.13], skew: -1, top: '#E8A21E', trim: '#FFF1DC', legs: '#2C5C9C', shoes: '#8A3C2C' }),
   sunny_snow: fine('leo', { key: 'sunny', eyeShape: [1.03, 1.13], skew: -1, top: '#2E8A52', trim: '#FFF1DC', legs: '#7A4A2E', shoes: '#5A2E1E', hat: 'bobble', hatColor: '#D8343E', scarf: '#D8343E' }),
 });
+// "What's Beneath the Christmas Tree?" Version 5 (opt-in ids): jaw drop (jaw), wider children's mouth (wideMouth), Santa hat / pyjamas kept.
+Object.assign(TOONS, {
+  mira5: fine('mira', { key: 'mira5', eyeShape: [1.0, 1.05], skew: 1, outfit: 'sweater', hat: 'santa', jaw: true }),
+  leo5: fine('leo', { key: 'leo5', eyeShape: [1.03, 1.13], skew: -1, outfit: 'pyjamas', hat: 'elf', jaw: true, wideMouth: 1.2 }),
+});
+// "The Lantern Tree" (Christmas Tree V5, new work): den outfits, no hats (opt-in ids).
+Object.assign(TOONS, {
+  mira_den: fine('mira', { key: 'mira_den', eyeShape: [1.0, 1.05], skew: 1, top: '#9C7BC4', trim: '#F6EBD8', legs: '#3E2A4F', shoes: '#8A4A2A', jaw: true }),
+  leo_den: fine('leo', { key: 'leo_den', eyeShape: [1.03, 1.13], skew: -1, top: '#6C7FD8', trim: '#F6EBD8', legs: '#2B3A6B', shoes: '#D9A441', jaw: true, wideMouth: 1.2 }),
+});
+// "The House in the Old Oak" (Bunny and Robin V2, new work): violet / mint outfits, jaw and word-timed singing (opt-in ids).
+Object.assign(TOONS, {
+  holly6: fine('mira', { key: 'holly6', eyeShape: [1.0, 1.05], skew: 1, top: '#7A4FB4', trim: '#F7EBD3', legs: '#2E8C8A', shoes: '#E6B04A', jaw: true }),
+  sunny6: fine('leo', { key: 'sunny6', eyeShape: [1.03, 1.13], skew: -1, top: '#58C29B', trim: '#F7EBD3', legs: '#3F3A8C', shoes: '#C9773A', jaw: true, wideMouth: 1.2 }),
+});
 const REST = { open: 0, smile: 0.55, wide: 1, round: 0, lid: 0.1, lidR: 0, low: 0.05, browY: 0, browIn: 0, browAsym: 0, gx: 0, gy: 0, tilt: 0, happy: 0 };
 export const EXPRESSIONS = {
   happy: { smile: 0.9, open: 0.3, low: 0.2, browY: 0.02 },
@@ -94,9 +109,9 @@ function buildHead(W) {
       C.push(c.r, c.g, c.b); }
     g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.computeVertexNormals(); return g; });
   if (W.fine) g = g.clone(); // its own copy: the cheeks move
-  const rest = W.fine ? g.attributes.position.array.slice() : null; let lastCheek = 0;
-  const cheeks = (E) => { if (!W.fine) return; const k = Math.round(max(0, min(1.2, E.smile - 0.35 + E.happy * 0.4)) * 20) / 20; if (k === lastCheek) return; lastCheek = k;
-    const P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = rest[i * 3] / 0.62, y = rest[i * 3 + 1] / 0.62, z = rest[i * 3 + 2]; const w = z > 0 ? exp(-(((abs(x) - 0.6) ** 2) / 0.04 + ((y + 0.31) ** 2) / 0.025)) : 0; P.setXYZ(i, rest[i * 3] * (1 + 0.025 * k * w), rest[i * 3 + 1] + 0.016 * k * w, z + 0.026 * k * w); }
+  const rest = W.fine ? g.attributes.position.array.slice() : null; let lastCheek = 0, lastJaw = 0;
+  const cheeks = (E) => { if (!W.fine) return; const k = Math.round(max(0, min(1.2, E.smile - 0.35 + E.happy * 0.4)) * 20) / 20; const jk = W.jaw ? Math.round(min(1, E.open) * 20) / 20 : 0; if (k === lastCheek && jk === lastJaw) return; lastCheek = k; lastJaw = jk;
+    const P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = rest[i * 3] / 0.62, y = rest[i * 3 + 1] / 0.62, z = rest[i * 3 + 2]; const w = z > 0 ? exp(-(((abs(x) - 0.6) ** 2) / 0.04 + ((y + 0.31) ** 2) / 0.025)) : 0; const jw = jk && z > -0.1 ? smooth(-0.4, -0.52, rest[i * 3 + 1]) : 0; P.setXYZ(i, rest[i * 3] * (1 + 0.025 * k * w), rest[i * 3 + 1] + 0.016 * k * w - 0.05 * jk * jw, z + 0.026 * k * w); }
     P.needsUpdate = true; g.computeVertexNormals(); };
   const head = mesh(g, skin); head.receiveShadow = false; H.add(head);
   const surf = (x, y, off = 0) => { let ux = x / (0.62 * W.head[0]), uy = y / (0.62 * W.head[1]), z = 0;
@@ -142,7 +157,7 @@ function buildHead(W) {
   let lastMouth = '';
   const mouth = (E) => {
     const key = [E.smile, E.open, E.wide, E.round].map((x) => x.toFixed(2)).join(); if (key === lastMouth) return; lastMouth = key;
-    const wHalf = 0.15 * E.wide * (1 - 0.42 * E.round) * (W.fine ? 1 + 0.08 * max(0, E.smile - 0.5) : 1), open = E.open * (W.fine ? 0.185 : 0.17);
+    const wHalf = 0.15 * (W.wideMouth || 1) * E.wide * (1 - 0.42 * E.round) * (W.fine ? 1 + 0.08 * max(0, E.smile - 0.5) : 1), open = E.open * (W.fine ? 0.185 : 0.17);
     const upper = (u) => my + E.smile * 0.062 * (u * u - 0.45) + E.round * open * 0.38 * sqrt(max(0, 1 - u * u)) + (W.fine ? W.skew * 0.0065 * u * max(0, E.smile) : 0);
     const lower = (u) => upper(u) - open * Math.pow(max(0, 1 - u * u), 0.55);
     const isOpen = open > 0.012; inside.x.visible = isOpen; teeth.x.visible = isOpen && E.round < 0.5; tongue.x.visible = open > 0.05;

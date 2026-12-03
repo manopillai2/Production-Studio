@@ -24,3 +24,10 @@ Project: app project 13 = episode id 24, lyrics 37 (not approved). Plan: `PLAN.m
 20. Export done (job 136, 1,962 s). Verified: 4K, 30 fps, 119.2 s, decodes cleanly, -16.6 LUFS as the song, 32 captions. Final: storage/media/exports/episode-24/final/. Report: QA-REPORT.md. Status: awaiting user review (not approved, not published). Code not committed.
 ## 30 November: rework as "Bunny and Robin's Christmas" (episode 29)
 version2.mjs; two render stalls (memory), one rejected render (black textures), delivered with export-segments.mjs in 1,449 s. See projects/ep24-orange-peel-prayer/REWORK-REVIEW.md.
+## 2 Dec 2026: Bunny and Robin V2 (episode 40), "The House in the Old Oak" (Sonnet build session)
+1. Voice measurement (demucs + singers.py, v2/voice/singers.json): one lead voice, f0 about 220-390 Hz on all 32 lines, no second or low voice. Decision: Holly sings every line, Leo listens (jaw <= 0.1), bunny and robin do not mouth words.
+2. T11 height probe (v2/tools/probe-heights.js): Holly mouth 0.729 m, shoulder 0.587, wrist max 0.864; Leo mouth 0.675, shoulder 0.498; bunny head bone 0.51, shoulder 0.40, ears top 1.04 (mesh y 0.57-0.75). Children are about 0.9 m tall, so: window D 1.1 m with sill 0.6, railing 0.45, fir 0.84 m.
+3. New files written: Oak6Base.js, Oak6Set.js, Oak6Fir.js, Oak6House.js (not yet built). Still to do: Oak6Robin.js, Oak6Perform.js, oak6-data.json, SceneEngine/Cine/Toon hooks, direction.mjs, gates, preview.
+4. Engine hooks done (SceneEngine, Cine path6/free, Toon holly6/sunny6), Oak6* files built, direction.mjs written and applied (43 shots), first contact sheet viewed; fixing framing; next check-all 40, gates, preview.
+5. Gates run (check-frame): Holly visible 51% of sung time (fail, rotations then adjusted but not re-measured), no camera nearer than 0.55 m to a head, bunny head cut in 5 ranges. Delivering preview v1 now.
+6. Preview v1 delivered (404 s). Report v2/V2-REPORT.md, learnings, review table written. STOP.

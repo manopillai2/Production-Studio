@@ -4,6 +4,8 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
+- HIDING IS MEASURED (3 Dec 2026): when a character must not be seen, run the sightline check (every searcher's head cone against 9 body points, real set as occluder) and fix with gaze, heading, crouch or a real occluder before any camera trick; re-measure contact items (pat) after moving the hider (scenes.md, Where Is Santa V5).
+- CAMERA OBSTRUCTION is measured, not eyeballed (2 Dec 2026): run `tools/preview/check-camera-obstruction.js` on every episode before the preview (frames filled by a wall, lens in geometry, hidden heads); a camera key behind a wall is fixed by moving cast and camera into the room, never by hiding the wall (scenes.md, Christmas Tree v1 rework). Gesture hand = the side the target is on (movement.md).
 - LEARNINGS ARE UPDATED EVERY TIME (user, 1 Dec 2026; permanent): every new production, rework and round of feedback ends by writing each new lesson into the right file here (and the index), or by saying "no new learnings" in the report. Read these first; Opus helpers must too and say which ones they applied.
 - PREVIEW FIRST (user, 1 Dec 2026; permanent, overrides any line below about when to render): every round ends with a low-quality preview (`tools/render/preview.mjs`); 4K, channel package and publishing files only after the user explicitly approves and asks. See export.md "Preview first".
 - CHANNEL PACKAGE for every new video AND every rework (user, 29 Nov): intro v2, brand lettering for rhyme name and greeting, bright watermark bottom-right + faint middle-left, end card B, captions shifted. See export.md "Channel package". Delivered videos change only when asked.
@@ -85,6 +87,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Process lessons from this project (29 November 2026)
 - Ring Your Little Bells V3: bells, grips, free arms, smooth turns, teaching left and right
 - Little by Little V5: walking speed limits, reach in arm lengths, deterministic hand-over, tiptoe, bell taps
+- Little by Little V6: pull cord as a time function
 - Christmas Tree V5 (1 Dec 2026): real body sizes, kneeling, poses as targets, the kitten layer
 - Bunny and Robin V2 (2 Dec 2026): lift ride, ribbon on hand bones, robin path and perch
 
@@ -108,6 +111,7 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Where Is Santa V3 (1 Dec 2026): foliage, hiding, faces
 - Ring Your Little Bells V3: trees, picture checks, camera rules
 - Little by Little V5: a window with a real opening and garden, time-of-day veil, sunbeam, big-plane bug
+- Little by Little V6 (Lantern House): new set, never retry a deterministic random, furniture hides children, contact sheet first
 - Christmas Tree V5 (1 Dec 2026): tree, room, hiding, framing
 - Bunny and Robin V2 (2 Dec 2026): raised floors, free cameras, cutaway house, show times, child heights, look flags
 - Christmas Tree V5 "The Lantern Tree" (2 Dec 2026): a bough dome

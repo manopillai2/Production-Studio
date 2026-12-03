@@ -145,3 +145,13 @@ For every new video and every rework:
 - Re-run every measurement last, on the final direction and after the final edits (hiding, anatomy, check-all, check-v3, check-front). The hiding result changed from 79.3 s to 76.7 s because one earlier edit moved Santa's step.
 - `release-gate.mjs` needs the project folder to hold: a singer map, a direction plan, a creative self-review and a muted-viewing note.
 - Give ETAs from measured numbers: Santa 4K about 32 minutes of frames plus finish; preview about 6 minutes.
+
+## Christmas Tree, Version 5 (1 Dec 2026): proving a delivered episode did not change
+- Make the "before" engine from git, not from memory: `git worktree add <scratch>/wt HEAD`, junction `node_modules`, `client/node_modules`, `server/node_modules` into it, `vite build` there (through the lock), start its server on another port with a storage copy (`STORAGE_DIR`: copy of studio.sqlite, junction to the shared media folder), run a copy of evalpreview.mjs pointed at that port, and compare a hash of the canvas pixels (FNV over getImageData) at 10, 60 and 100 s with the same script on the real server. Remove the worktree afterwards (`git worktree remove --force`).
+
+## Preview renders use the BUILT client (2 Dec 2026, rework of the five v1 previews)
+- Port 5175 serves `client/dist`, not Vite. After any engine edit run `npm run build --prefix client` (about 16 s) or the preview shows the old code. Proof: a wall fix rendered identical frames until the build was run.
+- The user's review baseline is always preview-v1 of each episode (not later drafts or other directions). Before reworking, check the v1 frames against the user's timestamps and find which engine built v1 (Little by Little v1 = Glow5, not Glow6).
+- `preview.mjs --shots` still assembles the whole file (about 10 min); a detached run with output to a log file is the only reliable way to see its end line.
+- Preview server must be running (npm start --prefix server) before check scripts or preview.mjs; evalpreview fails with 'reading click' if not.
+echo done

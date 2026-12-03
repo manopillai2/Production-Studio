@@ -1,13 +1,16 @@
 # Work in progress: read this first after any interruption
+**3 Dec 2026 (after laptop restart): 4K FINALS DELIVERED, user-approved: ep 38 `storage/media/exports/episode-38/final/Little-by-Little-The-Lantern-House-4K.mp4` (157.6 s) and ep 40 `episode-40/final/Bunny-and-Robin-The-House-in-the-Old-Oak-4K.mp4` (129.2 s); both pass release-gate; reviews `projects/ep25-27-little-by-little/v5/V6-FINAL-REVIEW.md`, `projects/ep24-orange-peel-prayer/v2/V3-FINAL-REVIEW.md`; thumbnails are plain stills in `final/thumbnails/` (composed thumbnails not made). Ep 39 was NOT approved (user corrected it). Lesson: an episode look must carry watermark:true + lettering:brand BEFORE the 4K render (ep 40 first render lacked it; changing the episode after approval needs approve.mjs again). Santa V5 (ep 42) preview-v3 delivered, see `projects/ep33-where-is-santa/v5/V5-REPORT.md`. User ordered (no questions, away 1-2 h): complete the remaining reworks (Where Is Santa brief items 43, 45-48, ep 39/41 open items), see docs/REWORK-ROUND-3DEC.md.**
+**3 Dec 2026: feedback round delivered for ep 38 (v6), 39 (v6), 40 (v3), 41 (v6) and the new Santa v4 (ep 42, preview-v1). Status and open items: `docs/REWORK-ROUND-3DEC.md`. Waiting for the user's review; no 4K.**
+**Little by Little (episode 38), 2 Dec: NEW direction "The Lantern House"**, preview awaiting review: storage/media/previews/episode-38/preview-v3.mp4; report projects/ep25-27-little-by-little/v5/V5-REPORT.md (partial build, failed gates listed). Meshy 0, not committed.
+
 
 **Standing rule (1 Dec): preview first. No 4K without the user's explicit approval and request (`docs/standards/STUDIO-STANDARDS.md` "Preview first"). Queued and ongoing work ends at a low-quality preview.**
 
 ## "Where Is Santa?" VERSION 3 (episode 37): 4K delivered 1 Dec, awaiting the user's review
 Report and open limits: `projects/ep33-where-is-santa/v3/V3-REPORT.md`; video `storage/media/exports/episode-37/final/Where-Is-Santa-V3-4K.mp4`. Engine `Santa3*.js` (setting.santa3). Release gate passed. Meshy about 38 credits; keep card 168. Not approved, locked or committed.
 
-## QUEUED (start only after Where Is Santa V3 is complete): "Ring Your Little Bells" VERSION 3
-User asked on 1 Dec. Feedback (verbatim): `projects/ep34-ring-your-little-bells/v3/FEEDBACK.md`; it refines the V2 plan "The Bells That Wake the Lights". New episode duplicated from 35; V1 and V2 unchanged. Meshy: 0. Ends at a low-quality preview (preview-first rule). No new creative plan document.
-**Unattended queue (user away; Bells, then episodes 38, 39, 40): follow `docs/QUEUE-UNATTENDED.md`.**
+## "Ring Your Little Bells" VERSION 3 (episode 41): preview awaiting review (1 Dec)
+`projects/ep34-ring-your-little-bells/v3/V3-REPORT.md`; preview `storage/media/previews/episode-41/preview-v4.mp4` (640x360, song included). No 4K by rule. Meshy 0. Not committed. **Unattended queue (parallel mode): Little by Little V5 (ep 38) building by a helper; Christmas Tree V5 (ep 39) planned; Bunny and Robin V2 (ep 40) next: see `docs/QUEUE-UNATTENDED.md`.**
 
 ## "Where Is Santa?" VERSION 2 (episode 36): 4K delivered 1 Dec, awaiting the user's review
 `projects/ep33-where-is-santa/v2/V2-REPORT.md`; video `storage/media/exports/episode-36/final/Where-Is-Santa-V2-4K.mp4`. Engine `Santa2*.js` (setting.santa2). Release gate passed. Next if asked: final-chorus camera so the three singing faces show, then re-render. Not version-locked.
@@ -19,6 +22,7 @@ User asked on 1 Dec. Feedback (verbatim): `projects/ep34-ring-your-little-bells/
 | 31 | My Little Home, Starlight version 2 (4K) | `projects/ep18-20-my-little-home/REWORK-REVIEW.md` |
 | 30 | What's Beneath the Christmas Tree, version 4 (4K) | `projects/ep21-23-christmas-tree/REWORK-REVIEW.md` |
 | 29 | Bunny and Robin's Christmas, rework of Orange Peel Prayer (4K) | `projects/ep24-orange-peel-prayer/REWORK-REVIEW.md` |
+| 40 | Bunny and Robin V2 "The House in the Old Oak": preview v1 awaiting review (gates partly failed: see report) | `projects/ep24-orange-peel-prayer/v2/V2-REPORT.md` |
 | 28 | Little by Little, Version 4 (final with the channel package, 30 Nov): hands and claps fixed; 5 thumbnails to choose from. Open items in V4-REPORT.md | `projects/ep25-27-little-by-little/V4-REPORT.md` |
 | 27 | Little by Little, Version 3 (4K, 29 Nov). Open: "Round red ball" shot starts on the empty tree (~43 s); quick head turn ~109-112 s. Not watched in full motion | `projects/ep25-27-little-by-little/` |
 | 25, 26 | Little by Little, Versions 1 and 2 | same folder (`V2-REPORT.md`) |
@@ -50,3 +54,5 @@ Folder restructure, skills and agents (29 Nov). Done; see `docs/FOLDERS.md`.
 - Workflows: skills `new-rhyme`, `direct-shots`, `visual-review`, `export-4k`, `deliver`, `fix-from-screenshots`, `engine-change`; agents `qa-runner`, `log-searcher`.
 - Meshy: no calls without asking. Another session may share the server: check before restarting or building.
 - Older detail: `docs/history/`.
+
+- **Christmas Tree V5 (episode 39), "The Lantern Tree" (new work, 2 Dec):** preview `storage/media/previews/episode-39/preview-v3.mp4`, report `projects/ep21-23-christmas-tree/v5/V5-REPORT.md`. Open: tight/cut heads, 3 camera-in-needle ranges, head speed, events gates not measured. Awaiting review; not committed.

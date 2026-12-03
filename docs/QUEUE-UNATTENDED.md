@@ -60,3 +60,5 @@ New version folder and episode (title renamed), old versions untouched, opt-in e
 - 02 Dec ~01:20 UTC: USER CLARIFIED: internal review and working previews while BUILDING v1 are fine (artistic reviewer and visual-review active again; use `preview.mjs <ep> --draft`). What is forbidden: updating the delivered v1 to v2 on our own. Deliver ONE preview-v1 (no flag; for episode 38 use --new-direction) and stop.
 
 - 02 Dec ~02:00 UTC: USER: reviewer must NOT run before v1 either (the earlier clarification was a misreading). Artistic reviewer OFF, visual-review OFF; builders deliver ONE preview v1 from the plan and stop.
+- When all productions have delivered their one preview: refresh docs/STATUS-FOR-USER.md, stop the keep-awake process and delete the resume timer.
+- 02 Dec ~00:35 local: ALL FOUR DELIVERED (one preview each). Keep-awake stopped, resume timer deleted. Status: docs/STATUS-FOR-USER.md.

@@ -744,6 +744,8 @@ export function addFace(obj, head, key, seed = 1, { quad = false, style = null, 
     mouth: () => head.localToWorld(L.mouth.pos.clone()), // where the lips are now (world), for a cup brought to them
     found: L.found, debug: { ...L.debug, mouth_layer: !!decalMesh, eyelid_layers: useEyeLayers, paint: painter ? painter.region : false },
     canvas,
+    /** where the lips sit in head-bone space (for engines that add jaw / cheek shapes) */
+    lipsPlane: { pos: (L.lips || L.mouth).pos.clone(), scale: L.mouth.scale.clone() },
     /** t = song time (s); open = mouth shape {open, wide, round, teeth} or a number 0..1; forceClose (tests) sets the eyelids directly. */
     pose(t, open, forceClose = null, renderer = null, mood = null) {
       let close = 0; const B = 0.2; // blink length (s)

@@ -32,6 +32,10 @@ export function refPoint(g, ref) {
  *   key: {t, fit: [refs], look?: ref, yaw, elev, zoom (×distance), fov, top, bottom, side (free share of the half frame)}
  */
 export function cineCamera(cam, g, c, u) {
+  if (c.path6?.length) { // opt-in (episode 40): explicit eye / look / fov keys, eased; no room clamp
+    const [a, b, w] = span(c.path6, u); const L = (x, y) => x + (y - x) * w; const eye = new THREE.Vector3(L(a.eye[0], b.eye[0]), L(a.eye[1], b.eye[1]), L(a.eye[2], b.eye[2])); const look = new THREE.Vector3(L(a.look[0], b.look[0]), L(a.look[1], b.look[1]), L(a.look[2], b.look[2]));
+    cam.fov = L(a.fov ?? 36, b.fov ?? 36); cam.updateProjectionMatrix(); cam.position.copy(eye); cam.lookAt(look); cam.updateMatrixWorld(true); return { look, d: eye.distanceTo(look) };
+  }
   const solve = (k) => {
     const pts = (k.fit || [[0, 1, 0]]).map((r) => refPoint(g, r));
     const box = new THREE.Box3().setFromPoints(pts);
@@ -54,7 +58,7 @@ export function cineCamera(cam, g, c, u) {
   // a gentle hand-held float: slow, tiny, never shaky
   const f = Number(c.float ?? 0) * d * 0.004;
   pos.x += f * (Math.sin(u * 0.9) + 0.5 * Math.sin(u * 1.7 + 1)); pos.y += f * 0.7 * (Math.sin(u * 1.1 + 2) + 0.4 * Math.sin(u * 2.1));
-  pos.x = Math.max(-4.05, Math.min(4.05, pos.x)); pos.y = Math.max(0.12, pos.y); // inside the room
+  if (!c.free) { pos.x = Math.max(-4.05, Math.min(4.05, pos.x)); pos.y = Math.max(0.12, pos.y); } // inside the room (camera.free: no clamp)
   cam.fov = fov; cam.updateProjectionMatrix(); cam.position.copy(pos); cam.lookAt(look); cam.updateMatrixWorld(true);
   return { look, d };
 }

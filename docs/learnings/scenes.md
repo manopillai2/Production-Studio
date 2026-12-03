@@ -296,3 +296,83 @@ What to take from it: the code-built, smooth-skinned route scored clearly higher
 - Scan whole shots for foreground obstruction (`v3/check-front.js`), not one still per shot: a moving prop can fill the frame a few seconds in.
 - Any later change to a hiding character's route or timing makes the sightline measurement stale: re-run it last, on the final direction.
 
+
+## Ring Your Little Bells, Version 3 (1 Dec 2026): trees, picture checks, camera rules
+- **Trees.** The bough-built fir (many drooping boughs, needle sprigs, snow pillows) replaced paper-cone trees: the single biggest quality gain of the round. Each production keeps its own copy (`Bells3Fir.js`) so later work elsewhere cannot change it.
+- **Picture checks that caught real faults** (`v3/check-frame.js`, run in the preview, sampled at 5 fps): camera closer than 0.55 m to a head; a head cut by the frame (top above 0.98, chin below -0.98, or off to the side); a singing character facing away from the camera. Also useful: a stand rail crossing a face is found by looking at the frame, not by numbers. Fix with the camera, not with the characters.
+- **Camera behind a prop.** A low rail, canopy or fence between the camera and a face cannot be fixed by lowering or raising the camera a little: move to the side along the prop.
+- **Reveals.** Looking at the tree while singing a sung line means facing away from the camera: allowed only as a deliberate reveal, and recorded as such.
+- **A film from stills only.** The Opus reviewer worked from contact sheets and close-up sheets (no motion, no sound); it still found the blockers (camera inside a character, rails across faces, backs to the camera, cut heads). Always give it a sheet sampled on the teaching words and the singing lines.
+
+## Little by Little, Version 5 (1 Dec 2026): a real window, time-of-day, sunbeam
+- **A window that shows a garden needs a real hole.** Split the wall into four pieces around the opening and put a code-built garden behind it (ground, drifts, fence, bough-built firs, sky gradient, moon and stars). Tint everything outside with one transparent "veil" plane plus the sky/snow colours, changed in steps of at least 3 s (DAY, GOLD, DUSK, NIGHT): cheap, and the room lights do not need to change.
+- **Big ground planes**: a 30 m plane centred on the origin and shifted by a few metres still reached into the room (a white wedge across every shot). Shift by half its depth plus the wall offset, and look at a free-camera view through the window before trusting it.
+- Sunbeam = two crossed additive planes along the beam plus a halo patch on the tree; the patch climbs with the lyric ("little by little"). Cream plaster with a honey wainscot made the room read cleaner than stripes.
+- Free-camera views through the preview (v5/views.js) found these in one pass; contact sheets of the 44 shots at 256 px per tile were enough to see framing faults.
+
+## Christmas Tree, Version 5 (1 Dec 2026): tree, room, hiding, framing
+- **Tree and room as code** (`Xmas5.js`, `Tree5Fir.js`): the Bells V3 bough fir (no snow, 22 boughs/tier, trunk 0.34 m), glass baubles, 60 warm bulbs with cue states (star brightens over 0.8 s on its word, lights dim over 3 s), faceted gold star, velvet skirt; wallpaper, green wainscot, crown moulding, deep window with a 3D snowy garden, linen curtains, wool rug, velvet armchair. Looked at on close-up sheets: far better than the Meshy felt tree.
+- **Hiding a small animal behind a bough tree**: the needles hide it from every camera too. Solid parts only (trunk, needle volume, skirt) are used for the sightline measurement (a proxy: 80% of the bough radius from 0.3 m up), and a low opening in one sector of the tree (`gap`) lets a camera on that side see the tail or ear that the child cannot. Put the clue camera outside the tips (>= 0.2 m) on the opening's side.
+- **Tight fits need real head heights** (see movement.md): with the true heights a "face" fit becomes a close-up at 15-20% of the frame; two-shots need waist or full fits.
+- **Basket continuity**: the basket cannot sit behind the trunk and also be a place two people kneel beside. It moves across the cut at 79.9 s (behind the trunk, then out on the left, then on the rug for the lullaby). Say so in the report.
+- Camera runs through the shared lock take 4-5 minutes each (page load, 37 shots built): batch measurements into one script and one contact sheet of every shot (a 6-column sheet at 340 px shows every shot in one look).
+
+## Christmas Tree V5 "The Lantern Tree" (2 Dec 2026): a bough dome
+- `Tree5Fir dome`: lowest tiers bulge up near the trunk and then sweep to the floor (mid control point raised, droop 2.8 m); the interior is then free. Without that, boughs cross the camera in every shot.
+- Cameras for interior shots are written as positions (CAM from/to/fov) and clamped to r <= 2.3; exterior (r > 4.5) and clue cameras (through the back gap) keep their place.
+- The landscape's default houses show through glass: set houses 'none'.
+- Frame checks on the new film still list cut heads (many close two-shots) and a camera inside needles in 3 places: widen or move cameras in the next round.
+
+- Christmas Tree V5 (2 Dec, Opus stills review): when the camera sits at a toddler's height, the taller character must kneel or sit in every shared shot or her head is cut off the top; add a both-heads-inside-0.96-of-the-frame check on every sung moment. Cut needles away from the camera with a per-frame clipping plane (Den.js onCamera) instead of squeezing cameras into a small dome.
+
+## Bunny and Robin, Version 2 (2 Dec 2026): a house in a tree, raised floors, free cameras
+- **Raised floor without a new engine**: `setting.oak6` swaps the shot's `surface` function (2.4 m inside the cabin and on the deck, 0 outside) so walking, contact shadows and the ride all follow it; the landscape of that shot is hidden (the sky, ground and wood are items). Items placed in absolute coordinates carry `move: true` so the engine does not add the surface height to them.
+- **Camera**: `camera.free` removes the room clamp (x +-4.05, y >= 0.12); `camera.path6` is an explicit eye/look/fov key list (eased) for cranes and through-the-window moves. Both are read only when present, so delivered films are unchanged.
+- **Fit points in absolute coordinates must use the floor height**: points written at y = 0 on a raised floor put the solved camera under the deck (shot 13 looked at fence posts from below). Use FL + height.
+- **Cutaway house**: a 10-sided cabin of separate wall panels; `cut:[facets]` hides panels, `cutaway:true` hides the panels that face an outside camera (`onCamera` hook), `keep` protects the window panel. Round window = a panel with a circular hole plus a hinged sash.
+- **Objects that appear later need a `show` time** (the basket hung in every opening shot until it got one).
+- **Children are about 0.9 m tall** (Holly mouth 0.73 m, shoulder 0.59 m, wrist max 0.86 m; Leo mouth 0.68 m): size windows, railings and the tree from the T11 probe (`v2/tools/probe-heights.js`), not from adult dimensions. The fir is 0.84 m so a raised hand reaches the top.
+- `tools/preview/shots.mjs` `ONLY` is a 0-based shot index while the file names are 1-based (`ONLY=5` writes `s06`).
+- A preview must clear `title_card`, `end_card`, `watermark` and `lettering` in the episode look (the duplicated episode carried the channel package).
+
+## Little by Little, Version 6 "The Lantern House" (2 Dec 2026)
+- **A different place needs a different set, not a re-skin**: a glass garden-house (sage iron bars, glass roof, terracotta tiles, stove, wicker settee, barrel tree) with the garden and sky as part of the SAME scene (no exterior hidden at x=40). Exterior shots then cost nothing: put the camera outside; keep the long walls bar-free so bars do not cross faces.
+- **Never loop on a deterministic random**: `do { x = rnd(i,4) ... } while (inside house)` repeats the same numbers forever and hangs the browser (and the shared lock, 30 min, until it went stale). Clamp or move the sample instead; never retry a pure function.
+- **A tall piece of furniture between camera and children hides them** (kids are 1 m tall, the settee back 0.9 m). Show it only when it is needed (here from the hug) or film from outside/above.
+- Keyed sky: dome with vertex gradient, stars as sprites with their own appear time (3 on cue, 9 slowly, 48 on "sky"), moon rising, warm ring on the snow that swells on the lyric: the story cues drive the world, not the clock of a day.
+- A first contact sheet of all shots (6 columns) found a dozen cameras inside heads or behind legs in one look: do this before any detailed checking.
+
+## Missing side walls were a swallowed line (Little by Little v1, 2 Dec 2026)
+- `Glow5Set.js` had the two side `wallPiece(...)` calls on the same line AFTER a `//` comment, so they never ran and the room showed sky. Never put code after a `//` on a line; add a room check that counts wall pieces (back, left, right, floor) and fails if a side is missing. Fixed in the rendered draft (frames 0:08, 0:23, 0:27, 0:55, 1:03).
+
+## Ring Your Little Bells rework (ep 41, 2 Dec 2026): cameras around props
+- A stand or rail that hides faces is not removed: put the camera on the far side of it, above the bar, so faces, hands and hooks show (stand pickup: camera behind the stand at 1.2 m, 1.1 m from the children). Bridge: camera ahead of the walkers and above the rail line. Group circle: open it into a crescent facing the camera so nobody shows a back on a sung line. Magical lights answer every ring with a small swell (not a sparkle), so cause and effect can be followed. No artificial glints on metal: real brass reflections only.
+
+## Christmas Tree v1 rework (ep 39, Project 2 of the 2 Dec 2026 brief)
+- **A camera key that looks from the far side of a wall fills the frame with the wall.** Cause: shot 29 had `yaw 2.4` with the cast turned 2.9 rad (camera behind the back wall, window geometry in the lens, nobody visible) while the neighbouring shots used yaw 0 and the same place. Fix at the source: cast and camera on the room side of the wall, `min:` distance raised, never hide the wall. Reusable detector: `tools/preview/check-camera-obstruction.js` (9x5 ray grid against all non-character meshes plus rays to head/chest/hips; ranges for frameBlocked, nearPlane, headHidden, noPersonSeen; needs `window.__THREE`, set by ScenePlayer). Characters' own hair and hats must be excluded from the solids or every head reads as hidden. Candidates only: the intended close-up of a basket (37.5 s) also lights frameBlocked.
+- **Continuity beats a convenient set**: the lullaby was staged on the rug while the kitten had been found beside the tree (basket "carried out" across a cut, nobody carried it). Keep the finale where the kitten was found (same kneeling spots, same basket), change only camera angle.
+- **A prop that only has a rest position floats when its `carry` ends**: `carry ... to: 0.2` left the box hovering at its static `pos` (y 0.4) in front of Leo's face for the rest of the shot. Give a carried item a floor `pos` and a `blend` so it is set down, never an in-air `pos`.
+- Boxes: scale a gift to the child's body (0.23x0.18x0.20 m red, 0.27x0.20x0.21 m blue for a 0.98 m toddler), carry it at about 0.3 of his height (belly), not at 0.4 (chin).
+- A bell that rises out of the box needs a hand to take it: add `carry` to the rising item so it moves into the grip before the cut (otherwise it is "hovering" and then "in the hand").
+
+## Treehouse (ep 40) rework, 2 Dec 2026
+- **Additive glow sprites in front of or behind a glass window read as an opaque pane.** The "opaque window" was a 3.2 m spill sprite in front, an `inGlow` sprite behind, a frost disc over the whole glass and cross bars. Clear glass = opacity 0.04, frost as a thin rim ring only, haze sprites small and capped, no bars across faces.
+- **Rotate a hinged leaf about its hinge group, not about its own centre**: turning the sash about its centre left a leaf spinning in the middle of the window. A casement that opens outward never swings into characters standing at it.
+- **A balcony railing seen from a camera outside is a wall in front of the children.** Build rails in segments and hide the camera-side ones in cutaway shots (like the walls); for outside shots raise the camera well above rail height (about 5 m for a 2.4 m deck with a 0.45 m rail).
+- **A bird must always have something to stand on**: a robin keyed to hover inside the window floated for 9 s; give it a perch (deep window seat) and fly it through the open hole.
+- **Seen from outside through a window, face the bird in profile to the camera** (body angled about 40 degrees off the window normal) so the beak and eye show instead of its back.
+- **Hand side**: compute the target in the actor's own frame (left = (cos ry, -sin ry) on x,z); a left hand to a target on the right is a crossed arm. Swapping `hand` fixed 7 gestures in this film.
+- **One continuous lift curve**: per-shot rise overrides started with a 0.3 m jump and a stop at every cut; one eased curve over the whole lift is natural.
+
+## Dollhouse cutaway must not show the outside (Treehouse ep 40 V3, 3 Dec 2026)
+- **A lens outside a round cabin that hides the front walls sees sky, snow and trees past the cut at the frame edges.** The cabin interior (4.6 m wide) is too small to put the lens inside with three characters near the front wall (a dolly-in put the lens in the characters' faces: tried, rejected).
+- **Fix that worked (opt-in `smartCut: true` on `oak6house`)**: hide ONLY the wall panels that a fan of sight lines from the lens to the people (floor to head height, +-1 m wide) actually hits, and draw an inside-only wooden shell (open cylinder, `BackSide`, 1.28x the cabin radius, scaled to stay just beyond the lens) so any gap shows more wall. Interior shots then show wood in every direction, with the window and door still showing the night (they are real holes).
+- Screenshot every interior shot at 20/50/80 % after any camera or wall change; a hole shows up as sky or snow at a frame edge.
+- Raycaster needs `ray.camera = cam` if any Sprite is in the tested tree, and tests only non-transparent meshes (glow sprites and glass would hide walls by mistake).
+
+## Where Is Santa? V5 (ep 42, 3 Dec 2026): believable hiding (measured sightlines)
+- Measure first: `projects/ep33-where-is-santa/v5/check-hide.js` lists the windows in which each child's head direction (50 degree cone) has a clear ray to any of Santa's 9 body points. V4 had four windows (34.6-38.9, 76.8-83.9, 86.6-94.6, 114.6-122 s), the first three with Santa fully visible.
+- Cheapest honest fix is the children's gaze and heading, not the camera: look cues take coordinates (`{ at: [x, y, z] }`), and a moving child faces the travel direction, so also change the final `ry` of the move. A head can only turn about 70 degrees; a target behind the body does nothing.
+- A hatch in a wall leaks sightlines at exactly the height of Santa's head (stable east wall hatch y 0.9-1.2): crouch the hider (`kneel` cue v 1) while the children look at the clue. Moving him into the stable made it worse (he stood in the open front).
+- Crouching lowered his reach: pat gap 11 -> 24 cm. Moving him 0.1 m closer to the hatch and rising again after the discovery gave 4.2 cm (mitten radius) and kept the sightline window to a 1.7 s hat/boots sliver. Re-run the pat measure (`v3/check-v3.js`) after every change to his position.
+- Where the story needs only the boots to show (114-118 s), put the hider behind the real tree on the line from the children (11.15, -4.2 behind the great tree at about 9.5, -3.7); the reveal from 119.7 s is intended.

@@ -22,3 +22,11 @@ Note: one shell command containing an unnecessary delete of /tmp_fix.js was bloc
 18. New engine files (opt-in setting.bells2): client/src/engine/Bells2Set.js (village, shop, stand, bridge, arch, tree, bells, scarf, beanie), Bells2.js (walks, pick-up, strikes, light events, singer map LEAD='girl', cameras with track). SceneEngine.js hook added. NOT YET BUILT OR TESTED.
 STOPPED: usage limit. Next: v2/direction.mjs (38 shots, camera.bells2, setting.bells2, lighting per act, look with watermark), message peer, npx vite build, preview frames, fix, checks, 4K, add-intro.mjs (intro + end card), QA report.
 19. 4K render of episode 35 stopped by Claude Code for low memory (see render-v2-4k.log for the last frame and the job id above). Not restarted without the user's go-ahead. Resume: node tools/render/export-segments.mjs 35 4k 400 <jobId> <last completed multiple of 400>.
+20. User resumed; render finished (job 168); intro + end card added (149.68 s). Checks, screenshots, comparison and QA-REPORT-V2.md done. Awaiting user review.
+
+## Version 3 (episode 41), 1 Dec 2026
+1. Copy of episode 35 (episode 41); engine copies Bells3.js, Bells3Set.js, Bells3Performer.js, Bells3Fir.js (opt-in setting.bells3); v1 and v2 untouched. FEEDBACK saved in v3/FEEDBACK.md.
+2. Face shapes (jaw, lip rounding, cheek, brow) built from the character mesh; bough-built firs and the great tree; brighter bells of three sizes; left/right taught mirrored facing the viewer; free-hand poses; smoothed turns; camera changes (39 shots).
+3. Measurements: v3/check-v3.js, check-frame.js, audio-check.mjs. Audio: 10/10 instrumental strikes on onsets, 74/111 sung strikes with a bell onset, 44/44 vocals present.
+4. Previews v1-v4 (preview.mjs 41; unchanged shots reused). Opus artistic review (stills): blockers (camera in characters, rails across faces, backs to camera, cut heads, weak high/low) fixed in one round; chorus 2 camera moved three times (snowman, fence).
+5. Meshy: 0. Learnings: faces.md, movement.md, scenes.md, music.md and INDEX. Report: v3/V3-REPORT.md. Status: preview awaiting review (no 4K by rule).

@@ -173,3 +173,7 @@ Model use: creative direction by the Opus `bunny-meadow-creative-director` agent
 ### Model choice for the creative plan (1 Dec 2026)
 - Asking a helper for `model: opus` silently ran Sonnet while `~/.claude/settings.json` limited `availableModels` to Sonnet and Haiku. Always read the helper's transcript for the model that actually ran before reporting it.
 - Once Opus was allowed, one Opus planning call (about 25 minutes) gave a clearly better story than the Sonnet draft: it caught a search that ended 80 s too early and made Mommy the lead. Use Opus for the plan only; build, check and render with Sonnet.
+
+## Christmas Tree, Version 5 "The Lantern Tree" (2 Dec 2026): when the user says "new work"
+- A new room is not enough. Change place, palette, wardrobe and act structure so the first frame cannot be mistaken for the old film (here: glasshouse and a giant-fir den instead of a living room; emerald/honey/lilac instead of red/cream; no hats; out-in-out-in structure). The earlier polish plan was archived as superseded.
+- Build order that worked: measure the dome first, then cameras inside it. A bough dome has far less usable room than its drawing: the measured underside was 1.48 m at r 2.0 but 0 m at r 2.5; children and cameras had to stay at r <= 2.3, so every shot is intimate. Scale the tree (R 3.4) before staging, not after.

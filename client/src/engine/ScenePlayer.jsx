@@ -2,6 +2,7 @@
 // scene at audio.currentTime, so picture and sound stay together (also after seeking).
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { SceneEngine, shotTimes, timelineEnd } from './SceneEngine.js';
+import * as THREE from 'three';
 import { fmtTime } from '../api.js';
 import { drawOverlay, captionFontReady } from './captions.js';
 
@@ -46,7 +47,7 @@ const ScenePlayer = forwardRef(function ScenePlayer({ scene, autoBuild = false, 
       look: { ...(scene.look || {}), accent: scene.channel?.colors?.text }, roles: scene.roles, sections: scene.sections }, (p) => setBuilding(p));
     await captionFontReady();
     setWarnings(r.warnings); setBuilding(null); setBuilt(true);
-    window.__sceneEngine = engine.current; // for inspecting the preview from the browser console
+    window.__THREE = THREE; window.__sceneEngine = engine.current; // for inspecting the preview from the browser console
     window.__scenePlayer = { seek: (x) => seekRef.current?.(x) };
     // Shot Doctor + a small picture of every shot (middle of the shot) for the shot list.
     let issues = []; try { issues = engine.current.analyse(); } catch (e) { console.warn('Shot Doctor', e); }

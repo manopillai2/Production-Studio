@@ -96,3 +96,28 @@
 - Mouth shapes follow each measured word (closed in gaps and between words); children's mouths are 20% wider so a toddler's face reads at medium distance. Done in `Santa3.js face()`.
 - Not measured: a correlation between the sound and the rendered mouth. Judged on stills only; say so in the report. Eye-direction movement and an iris trial are still not built.
 - Faces at the emotional moments (about 1:12, 1:26, 2:10-2:18 of Version 2) needed new cameras, not new faces: reverse shots from the clue's side, and a finale restaged to face the viewer.
+
+## Ring Your Little Bells, Version 3 (1 Dec 2026): real jaw, lip and cheek movement from the character's own mesh
+- **What is possible locally.** Generated rigs have no face bones or blend shapes, but four morph targets can be built from the mesh itself at load time (`addFaceShapes` in `Bells3Performer.js`): 0 brow lift, 1 jaw drop, 2 lip rounding (corners in, lips forward), 3 cheek lift. They are measured from the eye positions and the lip plane FaceRig finds (`face.lipsPlane`), so they follow each model. The lip layers share the face geometry, so the drawn mouth moves with the skin.
+- **How they are driven.** Jaw = mouth opening of the sung vowel, rounding = the vowel's round value (scaled by opening), cheeks ease between moods (joy 0.85, smile 0.5) and rise a little with a wide mouth. Amplitudes stay small (jaw 0.2 of the lip width): large ones made faces rubbery.
+- **Check.** Close-ups of each character singing at 3 angles (`v3/views.js` face views). No distortion was seen, but the effect is subtle; say so, do not claim full facial animation (no tongue, no real lip closure, no per-viewer correction).
+- **Not a substitute for framing.** Singers still face the camera on their lines; `v3/check-frame.js` lists the sung moments where they do not.
+
+## Little by Little, Version 5 (1 Dec 2026): face shapes ported to the Little by Little performer
+- The jaw / lip-rounding / cheek shapes from Bells3Performer were copied into Glow5.js (addFaceShapes), with strengths per character (girl 1.1/0.6/0.6, boy 0.8/0.9/0.35, Mommy 0.95/0.7/0.5, Daddy 0.8/0.5/0.45, baby 1.0/1.0/0.7) and Daddy's jaw capped at 0.6 on group lines. The generic rule: scale shapes by character, not one global strength. Faces were judged on contact sheets only, not in motion.
+
+## Christmas Tree, Version 5 (1 Dec 2026): jaw and word-timed mouths on the procedural toon head
+- The studio-built head (Toon.js buildHead) already has lips, cheeks and dimples that move; the jaw was missing. New toon ids only (`mira5`, `leo5`, flag `jaw`): the lower face (vertices below the mouth line) drops 0.05 x mouth opening, about 0.2 of the lip width at most, inside the same cheek function. `wideMouth` makes a child's mouth 20% wider. Ids already in use run the same numbers (x1, minus 0, same early return), so delivered videos do not change.
+- Word-timed mouths in the normal scene path: the server's timing carries lines only, not words, so the measured words are copied into `xmas5-data.json` (Xmas5Perform.js `wordMouth5`, closed between words, jaw scaled for a sleepy line). Hooked with one line in SceneEngine `_poseFaces`, only for `mira5`/`leo5`.
+- Singer map comes from the card usages (one line per character); a listener who is alone in a shot would sing by the engine's fallback (nobody owns the line), so listeners get `sing5: false` where Mira is not in the picture. Not measured by ear: say so.
+
+## Christmas Tree V5 "The Lantern Tree" (2 Dec 2026)
+- New ids mira_den / leo_den: the fine head without hats; hair is visible and curly; same word-timed mouths and jaw as mira5 / leo5. Skin stayed readable in the den by one warm point light per nook plus a key light; L* was not measured.
+
+## Bunny and Robin, Version 2 (2 Dec 2026): toons holly6 / sunny6, bunny ears, voice check
+- New toon ids `holly6` / `sunny6` (jaw, wider child mouth for Leo) with the word-timed mouth of the song's own measured words (`oak6-data.json`; the Christmas Tree data file holds a different song). `actor.hum6 [[from,to]]` gives a closed-mouth hum. Leo and the bunny get `sing5:false` so a line without its owner is not sung by the engine's fallback.
+- **Voice check by measurement** (demucs on CPU about 2 min, `singers.py`): one lead voice, 220-390 Hz on all 32 lines, no second or low voice. So Holly sings every line and Leo only listens; not verified by ear.
+- **Bunny ears on a Meshy rig**: the ear vertices (mesh y above 0.56 in a 0.75 tall model) are turned outward about a root at x = +-0.075 from the untouched bind positions, with a 0.25 s lag, driven by song time (1.0 flat -> 0 up at 42.30). Cheeks and brow lift were not added; the face stays the painted texture.
+
+## Sleeping is for the kitten only (Christmas Tree V6, 3 Dec 2026)
+- A child who stays awake while the pet sleeps keeps their eyes open: do not use `sleep_from` on the children in the goodnight shots; let the pet sleep. Baby smiles in the final chorus use the `smile` mood (gentle), not `joy` (wide mouth).

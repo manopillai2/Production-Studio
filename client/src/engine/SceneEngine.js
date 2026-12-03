@@ -21,7 +21,17 @@ import { GlowStage as GlowStage1 } from './glow1/Glow.js'; // Version 1 of "Litt
 import { BellsStage } from './Bells.js'; // "Ring Your Little Bells" (opt-in: setting.bells)
 import { Bells2Stage } from './Bells2.js'; // "Ring Your Little Bells" Version 2 (opt-in: setting.bells2)
 import { Santa2Stage } from './Santa2.js'; // "Where Is Santa?" Version 2 (opt-in: setting.santa2)
+import { GlowStage as Glow6Stage } from './Glow6.js'; // Little by Little Version 6 "The Lantern House" (opt-in: setting.glow6)
+import { GlowStage as Glow5Stage } from './Glow5.js'; // Little by Little Version 5 (opt-in: setting.glow5)
+import { Bells3Stage } from './Bells3.js'; // Ring Your Little Bells Version 3 (opt-in: setting.bells3)
+import { Santa5Stage } from './Santa5.js'; // "Where Is Santa?" Version 5 (opt-in: setting.santa5)
+import { Santa4Stage } from './Santa4.js'; // "Where Is Santa?" Version 4 (opt-in: setting.santa4)
 import { Santa3Stage } from './Santa3.js'; // "Where Is Santa?" Version 3 (opt-in: setting.santa3)
+import { buildDen } from './Den.js'; // Christmas Tree V5 'The Lantern Tree' (opt-in: equipment types starting with den)
+import { buildXmas5 } from './Xmas5.js'; // Christmas Tree Version 5 set pieces (opt-in: equipment types ending in 5)
+import { buildOak6, surface6 } from './Oak6Set.js'; // Bunny and Robin V2 'The House in the Old Oak' (opt-in: setting.oak6, equipment oak6*)
+import { post6, wordMouth6 } from './Oak6Perform.js';
+import { post5, wordMouth5 } from './Xmas5Perform.js'; // Version 5: word-timed mouths (toon mira5 / leo5) and the kitten layer (actor.kitten5)
 import { SantaStage } from './Santa.js'; // "Where Is Santa?" (opt-in: setting.santa with setting.glow)
 
 /** Shot start/end times from lyric timestamps (Stage 3). Gaps (instrumental breaks) belong to the shot before. */
@@ -406,13 +416,13 @@ export class SceneEngine {
     await Promise.all([...urls].map((u) => loadGLTF(u).catch((e) => this.warnings.push(`Could not load ${u}: ${e.message}`)).finally(() => onProgress?.(++done / urls.size))));
     const fields = new Map(); // height maps are reused by shots that place the same setting the same way
     // One continuous performance on one set (opt-in: setting.glow): every shot shares the stage; only the camera differs.
-    const glow = shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
+    const glow = shots.some((s) => s.setting?.glow6) ? await Glow6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow5) ? await Glow5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.bells3) ? await Bells3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa5) ? await Santa5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa4) ? await Santa4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
     if (glow) { glow.renderer = this.renderer; this.scene.add(glow.group); this.glow = glow; glow.environment?.(this.pmrem); }
     for (const s of shots) {
-      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
+      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2 || s.setting?.bells3)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
       const group = new THREE.Group(); group.visible = false;
       const setting = byCard[s.setting?.card_id];
-      let surface = () => 0; let settingObj = null;
+      let surface = () => 0; let settingObj = null; if (s.setting?.oak6) surface = surface6;
       if (setting) {
         const g = await loadGLTF(setting.model_url).catch(() => null);
         if (g) {
@@ -427,7 +437,7 @@ export class SceneEngine {
       // Playground equipment with moving parts (seesaw, swings, slide, merry-go-round), standing on the scenery.
       const equip = [];
       for (const e of Array.isArray(s.setting?.equipment) ? s.setting.equipment : []) {
-        const eq = buildEquipment(e) || buildHome(e) || buildXmas(e) || buildWinter(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
+        const eq = buildEquipment(e) || buildHome(e) || buildXmas(e) || buildXmas5(e) || buildDen(e) || buildOak6(e) || buildWinter(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
         const p = e.pos || [0, 0, 0]; if (!e.move) eq.group.position.y = surface(p[0], p[2]) + Number(p[1] || 0);
         eq.group.traverse((m) => { if (m.isMesh) { m.castShadow = !m.userData.noCast; m.receiveShadow = true; } }); // room walls and ceiling cast no shadow (the sun would darken the whole room)
         group.add(eq.group); equip.push(eq);
@@ -495,7 +505,7 @@ export class SceneEngine {
       const keepClear = (s.actors || []).flatMap((a) => [a.pos || [0, 0, 0], a.motion?.to, a.motion?.center].filter(Boolean));
       const L = LIGHTING[preset] || LIGHTING.day;
       const land = buildLandscape({ look: shotLook, preset, roles: this.roles, setRadius, seed: (s.setting?.card_id || 1) * 97 + 11, sunDir: new THREE.Vector3(...L.sunPos), keepClear });
-      group.add(land.group);
+      group.add(land.group); if (s.setting?.oak6) land.group.visible = false;
       this.scene.add(group);
       this.groups.push({ group, actors, equip, shot: s, surface, focusY, settingObj, land, look: shotLook, preset, camAdjust: { dy: 0, toward: 0, yaw: 0 } });
     }
@@ -782,11 +792,11 @@ export class SceneEngine {
     this.groups.forEach((x) => { x.group.visible = false; }); g.group.visible = true;
     const { start, length: D } = this.times[k]; const u = Math.max(0, t - start);
     if (g.glow) { // camera first: characters may look into it
-      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2)?.solo || null);
+      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3)?.solo || null);
     } else {
     this._poseActors(g, u, D);
     this._alive(g, t);
-    perform(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
+    perform(g, u); post5(g, u); post6(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
     this._camera(g, u, D, g.camAdjust);
     this._poseFaces(g, t); // after the camera: studio-built characters look at it
     this._skyInFrame(g);
@@ -961,7 +971,7 @@ export class SceneEngine {
     const singers = new Set(own.length ? own : withFace);
     const at = this.times?.find((x) => t >= x.start && t < x.end); const u = at ? t - at.start : 0;
     withFace.forEach((a) => { const mood = moodAt(a.actor.mood, u); const sf = a.actor.sleep_from; const shut = sf != null && t >= sf ? Math.min(1, (t - sf) / 0.5) : null; // falling asleep: eyes close and stay closed, mouth rests
-      let shape = shut == null && line && singers.has(a) ? mouthShape(this.env, t, line) : 0;
+      let shape = shut == null && line && singers.has(a) && a.actor.sing5 !== false ? (a.actor.toon === 'holly6' || a.actor.toon === 'sunny6' ? wordMouth6(this.env, t, line, a.actor.open6 ?? 1, (a.actor.hum6 || []).some((q) => u >= q[0] && u < q[1])) : a.actor.toon === 'mira5' || a.actor.toon === 'leo5' || a.actor.toon === 'mira_den' || a.actor.toon === 'leo_den' ? wordMouth5(this.env, t, line, (a.actor.open5 || []).find((q) => u >= q[0] && u < q[1])?.[2] ?? 1) : mouthShape(this.env, t, line)) : 0;
       // listening (a.actor.listen): while the other one sings, an excited little open smile as the word lands
       if (shape === 0 && shut == null && line && a.actor.listen && !singers.has(a)) { const k = (t - line.start) / Math.max(0.5, line.end - line.start); const s = ease((k - 0.45) / 0.15) * ease((1 - k) / 0.12); if (s > 0.05) shape = { open: 0.1 + 0.28 * s, wide: 1.1, round: 0, teeth: 0.9 }; }
       // a mood shapes the resting mouth; singing keeps its own lip shapes
@@ -1193,7 +1203,7 @@ export class SceneEngine {
    */
   _camera(g, u, D, adj = { dy: 0, toward: 0, yaw: 0 }) {
     const c = g.shot.camera || {};
-    if (c.keys?.length) { g.group.updateMatrixWorld(true); const r = cineCamera(this.camera, g, c, u); this._lookAt = r.look; this._frameV = r.d * 0.7; this._shotSize = c.size || 'medium'; return; }
+    if (c.keys?.length || c.path6?.length) { g.group.updateMatrixWorld(true); const r = cineCamera(this.camera, g, c, u); this._lookAt = r.look; this._frameV = r.d * 0.7; this._shotSize = c.size || 'medium'; return; }
     const preset = CAMERAS.includes(c.preset) ? c.preset : 'wide';
     const k = ease(u / D); const lin = Math.min(1, Math.max(0, u / D)); const cam = this.camera;
     cam.fov = Number(c.fov || 40); cam.updateProjectionMatrix();
