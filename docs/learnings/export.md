@@ -155,3 +155,8 @@ For every new video and every rework:
 - `preview.mjs --shots` still assembles the whole file (about 10 min); a detached run with output to a log file is the only reliable way to see its end line.
 - Preview server must be running (npm start --prefix server) before check scripts or preview.mjs; evalpreview fails with 'reading click' if not.
 echo done
+
+## Black picture in a 4K piece (Where Is Santa V6, ep 42, 3 Dec 2026)
+- One browser piece (600 frames) came out black from its 360th frame on (8 s, 132-140 s), although the job reported done and the file decoded. Always run `ffmpeg -i <render> -vf "scale=480:-1,blackdetect=d=0.2:pic_th=0.6:pix_th=0.12" -an -f null -` on the render (a 0.2 s fade at the very end is the planned fade-out) and look at a tile sheet of the last 40 s, before the intro is added.
+- Repair without re-rendering everything: `POST /api/episodes/<ep>/render/start` (4K, fps 30, duration), then `node tools/render/export-segments.mjs <ep> 4k 300 <newJobId> <firstBadFrame-30>`; when 300 frames are in `storage/tmp/render-<id>` kill the script, copy the frames out, close the job with `/api/render/<id>/fail`. Encode them (`-framerate 30 -start_number <first>`), then overlay: `[1:v]setpts=PTS+<first/30>/TB[p];[0:v][p]overlay=enable='between(t,a,b)':eof_action=pass`, audio copied. Take about 5 minutes instead of 25. Re-run blackdetect on the final file.
+- Piece size 300 instead of 600 on this 7.6 GB machine would avoid it; the black started after about 360 frames.

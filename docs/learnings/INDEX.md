@@ -133,3 +133,4 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - Preview first (1 Dec 2026)
 - Where Is Santa V3 delivery lessons (1 Dec 2026)
 - Christmas Tree V5 (1 Dec 2026): proving a delivered episode did not change
+- (3 Dec, ep 39) RoundedBoxGeometry reports width/height/depth 1 in `parameters`: never hide or find meshes by those; match by position. Un-hidden old base-room parts z-fight the new ones and flicker with the camera float (red bars on the green wall).

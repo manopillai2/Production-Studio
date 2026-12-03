@@ -48,3 +48,6 @@ storage/media/exports/episode-34/final/Ring-Your-Little-Bells-Stage4-preview-108
 
 # Low-quality review previews and their per-shot cache (can be regenerated)
 storage/media/previews/
+
+# Repaired intermediate 4K renders (over GitHub 100 MB limit)
+storage/media/exports/**/*-repaired.mp4
