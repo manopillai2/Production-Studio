@@ -110,6 +110,7 @@ function xroom5(p) {
     if (!m.isMesh) return; const gt = m.geometry?.type; const pr = m.geometry?.parameters || {};
     if (gt === 'ShapeGeometry') m.material = paperM;
     else if (pr.width === W && pr.depth !== undefined && pr.height < 0.6) m.visible = false; // old dado and its trim
+    else if (p.hideDado && m.position.x === 0 && Math.abs(m.position.z + D / 2) < 0.05 && (Math.abs(m.position.y - 0.28) < 1e-6 || Math.abs(m.position.y - 0.57) < 1e-6)) m.visible = false; // opt-in hideDado (3 Dec, ep 39): RoundedBox reports width 1, so the old cranberry dado was never hidden and z-fought the green panels (red flicker)
     else if (pr.widthSegments === 24 && pr.heightSegments === 8) m.visible = false; // old curtains
     else if (gt === 'PlaneGeometry' && Math.abs((pr.width || 0) - (win.w + 0.7)) < 1e-6) m.visible = false; // old window sky
     else if (gt === 'CircleGeometry' && pr.radius === 1.75) m.visible = false; // old rug

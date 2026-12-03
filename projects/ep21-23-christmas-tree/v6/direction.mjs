@@ -22,7 +22,7 @@ const person = (card_id, scale, extra) => (pos, more = {}) => ({ ...extra, card_
 const mira = person(ID.mira, 1.035, { toon: 'mira5' }), leo = person(ID.leo, 0.653, { toon: 'leo5' });
 const kit = (pos, more = {}) => ({ card_id: ID.kit, pos, scale: 0.34, ...more });
 const TREE = [0.1, 0, -2.8];
-const ROOM = { type: 'xroom5', pos: [0, 0, 0], fire: 2.0 };
+const ROOM = { type: 'xroom5', pos: [0, 0, 0], fire: 2.0, hideDado: true };
 const motes = { type: 'motes', at: [0, 1.5, -1.6], box: [4.5, 2.2, 2.4], n: 60, color: '#ffe0a0', opacity: 0.45, size: 0.02 };
 const spot = (to, on, o = {}) => ({ type: 'spotlight', from: [to[0] * 0.4, 3.0, to[2] + 1.6], to, radius: 0.5, color: '#ffe2a8', intensity: 8, cone: 0.08, on, ...o });
 const stars = (at, times, o = {}) => ({ type: 'sparkles', at, times: times.map(r2), radius: 0.4, size: 0.06, ...o });
@@ -293,12 +293,12 @@ const kitSleep = (sleepAt, curl = true) => S_KIT([{ t: 0, ev: 'purr', d: 60 }], 
   shot('Sweet goodnight (Mira sings to the camera)', s0, s1, [basket(BK)], {
     kit: kit([BK[0], BK[1], BK[2]], { rot: [0, 0.05, 0], eyes_closed: { from: 0 }, kitten5: kitSleep(0) }),
     leo: leo(LL, { rot: [0, 0.5, 0], actions: kneel(0.9), lean: [{ t: 0, a: -1.0 }], gaze: look(['mira', 0]), mood: mood(['calm', 0, 20]), sing5: false }),
-    mira: mira(ML, { rot: [0, 0.4, 0], actions: kneel(), gaze: look(['leo', 0], ['front', 0.8]), mood: mood(['calm', 0, gn], ['joy', gn + 2.2, 2]), touch: [{ from: 0.2, hand: 'right', a: 'leo', bone: 'spine2', d: [0, 0, -0.07], short: 0.2 }] }),
+    mira: mira(ML, { rot: [0, 0.4, 0], actions: kneel(), gaze: look(['leo', 0], ['front', 0.8]), mood: mood(['calm', 0, gn], ['joy', gn + 2.2, 2]) }), // 3 Dec: the right-hand touch on Leo made the arm float/wave; arms rest
   }, cam([K(0, [...face('mira'), ...face('leo'), { a: 'kit', h: 0 }], { yaw: 0.15, elev: 0.06, fov: 32 }), K(s1 - s0, [...face('mira'), ...face('leo'), { a: 'kit', h: 0 }], { yaw: 0.1, elev: 0.06, fov: 32, zoom: 0.96 })], { float: 0.2, dof: 1.3 })); }
 { const s0 = 106.87, s1 = END;
   shot('Goodnight, Christmas (rise past the lights to the star)', s0, s1, [basket(BK), openBox(BOXR, RED, 0.3), openBox(BOXB, BLUE, -0.3)], {
     kit: kit([BK[0], BK[1], BK[2]], { rot: [0, 0.05, 0], eyes_closed: { from: 0 }, kitten5: kitSleep(0) }),
-    leo: leo(LL, { rot: [0, 0.5, 0], actions: kneel(0.9), lean: [{ t: 0, a: -1.0 }], gaze: look(['mira', 0]), sing5: false }),
+    leo: leo(LL, { rot: [0, 0.5, 0], actions: kneel(0.9), lean: [{ t: 0, a: -1.0 }], gaze: look([[0.1, 1.5, -2.8], 0]) /* 3 Dec: Leo looks at the tree */, sing5: false }),
     mira: mira(ML, { rot: [0, 0.4, 0], actions: kneel(), gaze: look(['leo', 0], [[0.1, 1.9, -2.7], 3.0]), mood: mood(['calm', 0, 30]), sing5: false }),
   }, cam([K(0, [...full('leo'), ...full('mira'), [BK[0], 0, BK[2]]], { yaw: 0.0, elev: 0.1, fov: 40 }), K(5, [...full('leo'), ...full('mira'), [-0.3, 1.2, -2.9]], { yaw: 0.0, elev: 0.12, fov: 44, top: 0.12 }), K(s1 - s0, [[0.1, 2.35, -2.7], [-2.15, 1.2, -3.7], [2.0, 0.4, -2.0], [0.0, 0.2, -1.0]], { yaw: 0.1, elev: 0.18, fov: 46, top: 0.2, bottom: 0.12 })], { float: 0.25, dof: 0.6 }), { dim: [1.2, 3.0] }); }
 
