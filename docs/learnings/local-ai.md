@@ -6,20 +6,28 @@ Set up 6 Dec 2026 on the new PC (RTX 5060 Ti 16 GB, Ryzen 7 7700X, 31 GB RAM). C
 - The RTX 50-series needs PyTorch built for CUDA 12.8: `pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128` (torch 2.11+cu128 sees compute capability 12.0).
 - **Pin `transformers<5` and `diffusers==0.35.2` (huggingface_hub 0.36).** transformers 5.x renames the DINOv2 image encoder layers, so the Hunyuan3D checkpoint fails with "Error(s) in loading state_dict for SingleImageEncoder". diffusers 0.43 then needs a newer huggingface_hub, so pin it too.
 - The first worker start downloads the turbo shape model (`hunyuan3d-dit-v2-mini-turbo`) if it is missing.
-- Texture refinement is NOT installed: it needs a C++ compiler and the CUDA toolkit to build `custom_rasterizer` and the differentiable renderer (neither is on this PC), plus >= 16 GB VRAM. The app shows it as unavailable.
+- **Texture refinement is installed (6 Dec 2026).** Needs Visual Studio Build Tools (C++ workload) and the **CUDA Toolkit 12.8** (must match torch's cu128; `winget install Nvidia.CUDA --version 12.8` asks for an administrator prompt that the user must accept, it fails with 0x800704c7 otherwise). Then run `tools/local-ai/build-tex.cmd` (vcvars64, TORCH_CUDA_ARCH_LIST=12.0, builds `custom_rasterizer` and `mesh_processor`). Apply `tools/local-ai/patches/rasterizer-nvcc-msvc.patch` to the Hunyuan3D-2 checkout first: with torch >= 2.9 nvcc + MSVC fails with "C2872 'std' ambiguous" because rasterizer.h includes torch/extension.h.
+- The paint model is the **turbo** variant (hunyuan3d-paint-v2-0-turbo) plus delight: about 10 GB more weights (the cache is ~39 GB in total). Pre-download them or the first texture job looks hung while it downloads.
+- The stock api_server already runs FloaterRemover, DegenerateFaceRemover and FaceReducer (40,000 faces) before texturing, also for a mesh you pass in. Raw shape meshes are 180k-300k faces, that is normal.
+- Hunyuan3D meshes have no normals: they render black until `computeVertexNormals()`. `client/src/engine/three-common.js` now adds them on load.
 
 ## Measured on this PC
 - One shape worker: ~4.6 GB VRAM resident, **~13 GB RAM at the load peak** (the resting size is much lower). A shape job takes ~20-45 s once the model is loaded; a cold worker start is ~30-60 s.
-- RAM, not VRAM, limits parallel workers here: 16 GB VRAM would fit 3 workers, but the load peak needs ~13 GB free RAM each.
+- Texture worker (shape + paint models loaded): ~10.5 GB VRAM and ~15.7 GB RAM at the load peak; a texture job takes about 35-70 s once loaded. Shape-only worker RAM peak was measured at 13-18 GB.
+- RAM, not VRAM, limits parallel workers here: 16 GB VRAM would fit 3 shape workers, but the load peak needs ~13-18 GB free RAM each.
 
 ## Rules
 - **Measure before every start (user, 6 Dec 2026):** never start local AI work from a fixed count. `localpool.js` measures free RAM, free VRAM, GPU % and CPU % each time and starts another worker only if all fit; otherwise the job waits in a FIFO queue and its message says why. 1, 3 or 5 jobs run depending on what is free at that moment. `LOCAL_AI_MAX_PARALLEL` (default 4) is only a safety cap.
 - **Measure the PEAK, not the resting size.** The first version saved the RAM used after loading (7.3 GB); a second worker then loaded while the first generated and free RAM fell to 0.4 GB. The scheduler now records the minimum free RAM during loading (13 GB) and gates on that. The costs are stored in `storage/localai-measured.json` and replace the defaults after the first run.
 - Do not match processes by command line to stop workers; stop them by port/pid (the pool kills its own workers on exit).
+- **Stop your own test servers.** A forgotten api_server on port 8199 held ~4.6 GB VRAM and a large share of RAM; the next texture job then waited (correct) and an earlier one died with "other side closed". Check `nvidia-smi` and the listening ports before blaming the model.
 - Concurrency is per card (one local job per card), not per project, so a project can run many cards at once.
 - Licence: Tencent Hunyuan 3D 2.0 Community License (not licensed in the EU, UK or South Korea; identify AI-generated content when publishing).
 
+## Gallery
+- My World > Local gallery (`client/src/pages/LocalGallery.jsx`, API `GET /api/localai/gallery`): lists card revisions made with Local AI or Build Locally, plus standalone files in `storage/media/localai/` (<name>.glb with an optional <name>.json {name, kind, stage, note, ref, project}).
+
 ## Not done yet
 - Local text-to-image (e.g. FLUX) for concept images: cards still need a reference image. Realism of the 3D result follows the reference image style.
-- Local auto-rigging: characters and animals that need a skeleton still go through Meshy.
-- Texture / PBR refinement (see above).
+- Local auto-rigging: characters and animals that need a skeleton still go through Meshy. The models in the gallery have no skeleton, so they cannot walk yet.
+- PBR materials (roughness/metal) from the texture step.

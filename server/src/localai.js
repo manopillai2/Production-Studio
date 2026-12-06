@@ -12,13 +12,22 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { one, all, run } from './db.js';
 import { MEDIA_DIR } from './paths.js';
 import * as pool from './localpool.js';
 
 const URL_ = () => (process.env.LOCAL_AI_URL || 'http://127.0.0.1:8081').replace(/\/$/, '');
-const TEX_ENABLED = () => String(process.env.LOCAL_AI_TEXTURE || '').toLowerCase() === 'true';
-const MIN_SHAPE_VRAM_GB = 6, MIN_TEXTURE_VRAM_GB = 16;
+// Texture needs the compiled CUDA extensions (custom_rasterizer, mesh_processor). Managed installs are detected automatically; LOCAL_AI_TEXTURE=true/false overrides.
+const texInstalled = () => {
+  try {
+    const sp = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../tools/local-ai/.venv/Lib/site-packages');
+    const names = fs.readdirSync(sp);
+    return names.some((f) => /^custom_rasterizer/i.test(f)) && names.some((f) => /^mesh_processor/i.test(f));
+  } catch { return false; }
+};
+const TEX_ENABLED = () => (process.env.LOCAL_AI_TEXTURE ? String(process.env.LOCAL_AI_TEXTURE).toLowerCase() === 'true' : texInstalled());
+const MIN_SHAPE_VRAM_GB = 6, MIN_TEXTURE_VRAM_GB = 12;
 
 function detectGpu() {
   const r = spawnSync('nvidia-smi', ['--query-gpu=name,memory.total', '--format=csv,noheader,nounits'], { encoding: 'utf8', windowsHide: true });
@@ -52,7 +61,7 @@ async function managedStatus() {
     model: 'Hunyuan3D-2 (managed, on demand)', managed: true, url: 'managed', device: 'gpu', checks, ready: shapeReady, capacity: cap,
     capabilities: [
       { key: 'image_to_3d', label: 'Image → 3D shape (preview geometry)', available: shapeReady, note: `${cap.parallelNow.shape} job(s) could run in parallel right now` },
-      { key: 'texture', label: 'Texture refinement (separate step)', available: textureReady, note: textureReady ? `${cap.parallelNow.texture} job(s) in parallel right now` : `Needs LOCAL_AI_TEXTURE=true, the texture extensions built, and ≥ ${MIN_TEXTURE_VRAM_GB} GB VRAM` },
+      { key: 'texture', label: 'Texture refinement (separate step)', available: textureReady, note: textureReady ? `${cap.parallelNow.texture} job(s) in parallel right now` : `Needs the compiled texture extensions (tools/local-ai/build-tex.cmd) and ≥ ${MIN_TEXTURE_VRAM_GB} GB VRAM` },
       { key: 'text_to_3d', label: 'Text → 3D', available: false, note: 'Needs a concept image first (use a reference image)' },
       { key: 'multi_image', label: 'Multi-image → 3D', available: false, note: 'Not wired up' },
       { key: 'cpu', label: 'CPU mode', available: false, note: 'GPU only on this PC' },

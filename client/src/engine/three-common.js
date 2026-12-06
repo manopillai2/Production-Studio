@@ -6,13 +6,18 @@ import { clone as skeletonClone } from 'three/examples/jsm/utils/SkeletonUtils.j
 
 const loader = new GLTFLoader();
 const cache = new Map();
+/** Local AI (Hunyuan3D) meshes come without surface normals, so they render black. Add them where missing (cheap; skinned meshes are left alone). */
+const withNormals = (gltf) => {
+  gltf.scene.traverse((o) => { if (o.isMesh && !o.isSkinnedMesh && o.geometry && !o.geometry.attributes.normal) o.geometry.computeVertexNormals(); });
+  return gltf;
+};
 /** Load a .glb once per URL (blob: URLs and /media/ URLs both work). */
 export function loadGLTF(url) {
-  if (!cache.has(url)) cache.set(url, loader.loadAsync(url).catch((e) => { cache.delete(url); throw e; }));
+  if (!cache.has(url)) cache.set(url, loader.loadAsync(url).then(withNormals).catch((e) => { cache.delete(url); throw e; }));
   return cache.get(url);
 }
 export const forgetGLTF = (url) => cache.delete(url);
-export const parseGLB = (arrayBuffer) => new Promise((res, rej) => loader.parse(arrayBuffer, '', res, rej));
+export const parseGLB = (arrayBuffer) => new Promise((res, rej) => loader.parse(arrayBuffer, '', (g) => res(withNormals(g)), rej));
 
 /**
  * Bounding box that is correct for rigged (skinned) models too. Before the first render a skeleton's bone

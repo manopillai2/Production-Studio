@@ -37,7 +37,8 @@ const RESERVE_VRAM = () => num('LOCAL_AI_RESERVE_VRAM_GB', 1.5);
 export const installed = () => process.env.LOCAL_AI_MANAGED !== 'false' && !process.env.LOCAL_AI_URL && fs.existsSync(PY) && fs.existsSync(API);
 
 // ---- measured costs ----
-const DEFAULT_COST = { shape: { ram: 6, vram: 7 }, texture: { ram: 10, vram: 16 } };
+// First guesses only: replaced by the measured peak after the first worker of each kind loads.
+const DEFAULT_COST = { shape: { ram: 6, vram: 7 }, texture: { ram: 14, vram: 12 } };
 const readMeasured = () => { try { return JSON.parse(fs.readFileSync(MEASURED, 'utf8')); } catch { return {}; } };
 export function cost(kind) {
   const m = readMeasured()[kind];

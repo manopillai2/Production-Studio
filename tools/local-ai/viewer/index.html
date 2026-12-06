@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#cfe3f1;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const q = new URLSearchParams(location.search);
+const t = parseFloat(q.get('t') || '0'), set = q.get('set') || 'boy-pet-photo', still = q.get('still') === '1';
+const yawB = parseFloat(q.get('yb') || '0'), yawD = parseFloat(q.get('yd') || '0');
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.toneMapping = THREE.ACESFilmicToneMapping; document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xcfe3f1); sc.fog = new THREE.Fog(0xcfe3f1, 12, 30);
+const cam = new THREE.PerspectiveCamera(32, W / H, 0.1, 100);
+sc.add(new THREE.HemisphereLight(0xffffff, 0x9aa88a, 1.1));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4); sun.position.set(-4, 7, 5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 6, bottom: -6, near: 1, far: 25 }); sc.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({ color: 0x9bbf7a, roughness: 1 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; sc.add(ground);
+const path = new THREE.Mesh(new THREE.PlaneGeometry(60, 1.8), new THREE.MeshStandardMaterial({ color: 0xcdb892, roughness: 1 })); path.rotation.x = -Math.PI / 2; path.position.y = 0.01; path.receiveShadow = true; sc.add(path);
+async function load(name, height, color, yaw) {
+  const g = (await new GLTFLoader().loadAsync(`/${set}/${name}.glb`)).scene;
+  g.traverse((o) => { if (o.isMesh) { o.geometry.deleteAttribute('normal'); o.geometry.computeVertexNormals(); o.castShadow = true; o.receiveShadow = true; o.material = new THREE.MeshStandardMaterial({ color, roughness: 0.85, metalness: 0 }); } });
+  const box = new THREE.Box3().setFromObject(g); const s = height / (box.max.y - box.min.y); g.scale.setScalar(s);
+  const b2 = new THREE.Box3().setFromObject(g); const c = b2.getCenter(new THREE.Vector3());
+  g.position.set(-c.x, -b2.min.y, -c.z);
+  const pivot = new THREE.Group(); pivot.add(g); const outer = new THREE.Group(); outer.add(pivot); pivot.rotation.y = yaw; sc.add(outer); return { outer, pivot };
+}
+const boy = await load('boy', 1.15, 0x9fc3e8, yawB), dog = await load('dog', 0.42, 0xf0e6d6, yawD);
+const leash = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0x24407a })); sc.add(leash);
+// the walk: meshes have no skeleton, so this is a body bob + sway + stride drift along a path, not a limb animation
+const speed = 0.7, x0 = -3.2;
+const bx = x0 + speed * t, ph = t * 2 * Math.PI * 1.8;
+boy.outer.position.set(bx, Math.abs(Math.sin(ph)) * 0.035, 0); boy.pivot.rotation.z = Math.sin(ph) * 0.04; boy.outer.rotation.y = still ? 0 : 0;
+const dph = t * 2 * Math.PI * 3.2;
+dog.outer.position.set(bx + 0.95, Math.abs(Math.sin(dph)) * 0.03, 0.55 + Math.sin(t * 0.9) * 0.08); dog.pivot.rotation.z = Math.sin(dph) * 0.05;
+const hand = new THREE.Vector3(bx + 0.15, 0.55, 0.12), collar = new THREE.Vector3(bx + 0.9, 0.3, 0.5 + Math.sin(t * 0.9) * 0.08);
+const mid = hand.clone().lerp(collar, 0.5); mid.y -= 0.12;
+leash.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(hand, mid, collar).getPoints(20));
+if (still) { cam.position.set(0, 1.0, 4.2); cam.lookAt(0, 0.6, 0); boy.outer.position.set(-0.7, 0, 0); dog.outer.position.set(0.7, 0, 0.2); leash.visible = false; }
+else { cam.position.set(bx + 0.6, 0.95, 6.3); cam.lookAt(bx + 0.5, 0.55, 0); }
+r.render(sc, cam); document.title = 'ready';
+</script>

@@ -375,6 +375,42 @@ export function registerStudio(app, ctx) {
 
   // ---- Local AI (optional) ----
   app.get('/api/localai/status', h(() => localai.status()));
+
+  /**
+   * Gallery of everything built on this PC (no cloud): card revisions made with Local AI or Build Locally, plus standalone
+   * files in storage/media/localai/ (<name>.glb with an optional <name>.json {name, kind, stage, note, ref, project}).
+   * Read-only; nothing here starts a job.
+   */
+  app.get('/api/localai/gallery', h(() => {
+    const items = [];
+    const rows = all(`SELECT r.id rev_id, r.card_id, r.n, r.method, r.model_path, r.note, r.created_at,
+        c.name, c.kind, c.status, c.thumb_path, c.ref_image_path, c.episode_id, e.title project
+      FROM card_revisions r JOIN asset_cards c ON c.id=r.card_id LEFT JOIN episodes e ON e.id=c.episode_id
+      WHERE r.method IN ('local_ai','procedural') AND r.model_path IS NOT NULL ORDER BY r.id DESC`);
+    const seen = new Set();
+    for (const r of rows) {
+      const key = `${r.card_id}:${r.method}`; if (seen.has(key)) continue; seen.add(key); // newest revision of each method per card
+      if (!fs.existsSync(path.join(MEDIA_DIR, r.model_path))) continue;
+      const textured = r.method === 'local_ai' && /textur/i.test(r.note || '');
+      items.push({ id: `card-${r.card_id}-${r.method}`, source: 'card', card_id: r.card_id, episode_id: r.episode_id, project: r.project || '',
+        name: r.name, kind: r.kind, method: r.method, stage: r.method === 'procedural' ? 'built' : textured ? 'textured' : 'shape',
+        note: r.note || '', model_url: `/media/${r.model_path}`, ref_url: r.ref_image_path ? `/media/${r.ref_image_path}` : null,
+        revisions: rows.filter((x) => x.card_id === r.card_id && x.method === r.method).length, created_at: r.created_at });
+    }
+    const dir = path.join(MEDIA_DIR, 'localai');
+    if (fs.existsSync(dir)) {
+      for (const f of fs.readdirSync(dir).filter((x) => /\.glb$/i.test(x))) {
+        const base = f.replace(/\.glb$/i, ''); let meta = {};
+        try { meta = JSON.parse(fs.readFileSync(path.join(dir, `${base}.json`), 'utf8')); } catch { /* no sidecar */ }
+        const st = fs.statSync(path.join(dir, f));
+        items.push({ id: `file-${base}`, source: 'file', card_id: null, episode_id: null, project: meta.project || '', name: meta.name || base.replace(/[-_]+/g, ' '),
+          kind: meta.kind || 'character', method: 'local_ai', stage: meta.stage || 'shape', note: meta.note || '', model_url: `/media/localai/${encodeURIComponent(f)}`,
+          ref_url: meta.ref ? `/media/localai/${encodeURIComponent(meta.ref)}` : null, revisions: 1, size_mb: Math.round(st.size / 1e5) / 10, created_at: st.mtime.toISOString() });
+      }
+    }
+    items.sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
+    return { items, counts: { total: items.length, characters: items.filter((i) => i.kind === 'character').length, local_ai: items.filter((i) => i.method === 'local_ai').length, textured: items.filter((i) => i.stage === 'textured').length } };
+  }));
   app.post('/api/cards/:id/ref-image', upload.single('files'), h((req) => {
     const c = one('SELECT * FROM asset_cards WHERE id=?', +req.params.id);
     if (!c || !req.file || !/^image\//.test(req.file.mimetype)) { cleanupTmp([req.file].filter(Boolean)); throw new HttpError(400, 'Upload one image (PNG/JPG).'); }

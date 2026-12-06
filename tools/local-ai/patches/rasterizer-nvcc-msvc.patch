@@ -1,0 +1,17 @@
+diff --git a/hy3dgen/texgen/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.h b/hy3dgen/texgen/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.h
+index cf4f987..676f2d4 100644
+--- a/hy3dgen/texgen/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.h
++++ b/hy3dgen/texgen/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.h
+@@ -1,7 +1,12 @@
+ #ifndef RASTERIZER_H_
+ #define RASTERIZER_H_
+ 
++#ifdef __CUDACC__
++// nvcc + MSVC + torch>=2.9: torch/extension.h pulls in dynamo/compiled_autograd.h, which fails with C2872 'std' ambiguous. The kernel file only needs tensors.
++#include <torch/types.h>
++#else
+ #include <torch/extension.h>
++#endif
+ #include <vector>
+ #include <ATen/ATen.h>
+ #include <ATen/cuda/CUDAContext.h> // For CUDA context

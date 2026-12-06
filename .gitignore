@@ -58,3 +58,10 @@ tools/local-ai/Hunyuan3D-2/
 tools/local-ai/models/
 tools/local-ai/test-out/
 tools/local-ai/*.log
+tools/local-ai/*.png
+tools/local-ai/boy-pet*/
+tools/local-ai/walk-frames/
+tools/local-ai/*.mp4
+tools/local-ai/refs/
+tools/local-ai/mamba-dl/
+tools/local-ai/mamba-root/
