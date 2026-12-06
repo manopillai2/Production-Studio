@@ -178,7 +178,8 @@ function CardEditor({ card, lines, templates, local, anyGenerating, update, onDe
   const { health, toast } = useStudio();
   const [act, busy] = useAction();
   const [f, setF] = useState({ name: card.name, description: card.description, signature: card.signature || '', prompt: card.prompt || '', texture_prompt: card.texture_prompt || '', pose: card.pose || 'none', user_notes: card.user_notes || '' });
-  const [method, setMethod] = useState(card.method === 'library' ? 'procedural' : card.method || 'procedural');
+  // New cards (no model yet) start on Local AI when this PC can run it; cards that already have a method keep it.
+  const [method, setMethod] = useState(card.method === 'library' ? 'procedural' : (!card.model_url && (!card.method || card.method === 'procedural') && local?.ready) ? 'local_ai' : card.method || 'procedural');
   const [recipe, setRecipe] = useState(card.recipe);
   const [previewBuf, setPreviewBuf] = useState(null);
   const [info, setInfo] = useState(null);
@@ -630,6 +631,11 @@ function LocalAiPanel({ card, local, busy, call }) {
       <div className="row wrap"><b>{local.model}</b><span className={`pill ${local.ready ? 'ok' : 'muted'}`}>{local.ready ? 'Ready' : 'Not available'}</span><span className="muted small">{local.url}</span></div>
       <ul className="checks">{local.checks.map((c) => <li key={c.key} className={c.ok ? 'ok' : 'bad'}>{c.ok ? '✓' : '✗'} {c.label} — <span className="muted">{c.detail}</span></li>)}</ul>
       <div className="small"><b>Capabilities on this machine:</b> {local.capabilities.map((c) => <span key={c.key} className={`tag ${c.available ? '' : 'off'}`} title={c.note}>{c.available ? '✓' : '✗'} {c.label}</span>)}</div>
+      {local.capacity && (() => { const c = local.capacity, g = c.measured.gpu; return (
+        <div className="small" title={Object.entries(c.blockedBy).filter(([, v]) => v.length).map(([k, v]) => `${k}: ${v.join('; ')}`).join('\n')}>
+          <b>Right now:</b> CPU {c.measured.cpu}% · GPU {g ? `${g.util}% · ${g.freeGB.toFixed(1)} GB free` : 'n/a'} · RAM {c.measured.freeRamGB.toFixed(1)} GB free ·
+          {' '}<b>{c.parallelNow.shape}</b> shape job(s) can run at once (cap {c.maxParallel}) · {c.workers.filter((w) => w.state === 'busy').length} running, {c.queued} waiting
+        </div>); })()}
       <p className="small muted">{local.license}</p>
       <div className="row wrap">
         <label className="btn small">Upload reference image<input type="file" accept="image/*" hidden onChange={(e) => { const file = e.target.files[0]; e.target.value = ''; if (file) call(() => api.upload(`/api/cards/${card.id}/ref-image`, [file], {}), 'Reference image added'); }} /></label>

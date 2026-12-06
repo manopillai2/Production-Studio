@@ -395,7 +395,10 @@ export function registerStudio(app, ctx) {
     if (!cap.available) throw new HttpError(400, `Local AI ${action === 'texture' ? 'texture refinement' : 'image → 3D'} isn't available on this machine: ${st.checks.filter((x) => !x.ok).map((x) => x.label).join(', ') || cap.note}. Use Build Locally, Import or Meshy instead.`);
     if (!c.ref_image_path) throw new HttpError(400, 'Upload a reference image on this card first (Local AI is image-to-3D).');
     if (action === 'texture' && !c.model_path) throw new HttpError(400, 'Generate the shape first, then refine its texture.');
-    assertNoActiveGen(c.episode_id);
+    // Local jobs no longer wait for each other per project: localpool.js queues them and runs as many in parallel as the measured
+    // free GPU memory, RAM and CPU allow. Only the SAME card can't have two jobs at once.
+    const busyCard = one(`SELECT id FROM jobs WHERE type LIKE 'localai-%' AND status IN ('queued','running') AND json_extract(params,'$.card_id')=?`, c.id);
+    if (busyCard) throw new HttpError(409, `“${c.name}” already has a local AI job running (job #${busyCard.id}).`);
     const jobId = localai.startJob(action === 'texture' ? 'localai-texture' : 'localai-shape', c.episode_id, { card_id: c.id, image_path: c.ref_image_path, mesh_path: c.model_path }, `Local AI ${action} for ${c.name}`);
     run(`UPDATE asset_cards SET status='generating', job_id=?, method='local_ai', error=NULL WHERE id=?`, jobId, c.id);
     return out(c.id);

@@ -9,6 +9,13 @@ const GB = 1024 ** 3;
 export const freeGB = () => os.freemem() / GB;
 export const totalGB = () => os.totalmem() / GB;
 
+/** CPU busy % over the last `ms` (default 600 ms), measured from os.cpus() tick deltas. */
+export async function cpuLoad(ms = 600) {
+  const snap = () => os.cpus().reduce((a, c) => { const t = Object.values(c.times).reduce((x, y) => x + y, 0); a.idle += c.times.idle; a.total += t; return a; }, { idle: 0, total: 0 });
+  const a = snap(); await new Promise((r) => setTimeout(r, ms)); const b = snap();
+  const total = b.total - a.total; return total > 0 ? Math.round(100 * (1 - (b.idle - a.idle) / total)) : 0;
+}
+
 /** NVIDIA GPU memory in GB (null when there is no nvidia-smi, e.g. an integrated GPU). */
 export function gpu() {
   try {
@@ -40,7 +47,7 @@ export async function waitForRam(needGB, maxWaitSec = 600) {
   return true;
 }
 
-if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('resources.mjs')) {
+if (process.argv[1]?.endsWith('resources.mjs')) {
   const p = plan({});
   console.log(`RAM ${freeGB().toFixed(1)} / ${totalGB().toFixed(1)} GB free, CPU ${os.cpus().length} cores`, p.gpu ? `, GPU ${p.gpu.freeGB.toFixed(1)} / ${p.gpu.totalGB.toFixed(1)} GB free (${p.gpu.util}% busy)` : ', no NVIDIA GPU');
   console.log(`workers that fit now (4K, 2.5 GB RAM + 3 GB VRAM each): ${p.workers}   [${p.why}]`);

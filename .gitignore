@@ -51,3 +51,10 @@ storage/media/previews/
 
 # Repaired intermediate 4K renders (over GitHub 100 MB limit)
 storage/media/exports/**/*-repaired.mp4
+
+# Local AI install (large, machine-specific)
+tools/local-ai/.venv/
+tools/local-ai/Hunyuan3D-2/
+tools/local-ai/models/
+tools/local-ai/test-out/
+tools/local-ai/*.log

@@ -14,6 +14,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { one, all, run } from './db.js';
 import { MEDIA_DIR } from './paths.js';
+import * as pool from './localpool.js';
 
 const URL_ = () => (process.env.LOCAL_AI_URL || 'http://127.0.0.1:8081').replace(/\/$/, '');
 const TEX_ENABLED = () => String(process.env.LOCAL_AI_TEXTURE || '').toLowerCase() === 'true';
@@ -36,9 +37,34 @@ async function serverReachable() {
   } catch { return { reachable: false }; }
 }
 
+/** Managed install on this PC (tools/local-ai/.venv): workers start on demand, sized by live measurements (localpool.js). */
+async function managedStatus() {
+  const vram = Math.max(0, ...gpuCache.gpus.map((g) => g.vram_gb));
+  const cap = await pool.capacity();
+  const checks = [
+    { key: 'gpu', label: 'NVIDIA GPU (CUDA)', ok: gpuCache.nvidia, detail: gpuCache.gpus.map((g) => `${g.name} · ${g.vram_gb} GB`).join(', ') || 'none' },
+    { key: 'vram', label: `Video memory ≥ ${MIN_SHAPE_VRAM_GB} GB (shape)`, ok: vram >= MIN_SHAPE_VRAM_GB, detail: `${vram} GB total` },
+    { key: 'install', label: 'Local AI installed (workers start on demand)', ok: true, detail: 'tools/local-ai/.venv + Hunyuan3D-2' },
+  ];
+  const shapeReady = checks.every((c) => c.ok);
+  const textureReady = shapeReady && TEX_ENABLED() && vram >= MIN_TEXTURE_VRAM_GB;
+  return {
+    model: 'Hunyuan3D-2 (managed, on demand)', managed: true, url: 'managed', device: 'gpu', checks, ready: shapeReady, capacity: cap,
+    capabilities: [
+      { key: 'image_to_3d', label: 'Image → 3D shape (preview geometry)', available: shapeReady, note: `${cap.parallelNow.shape} job(s) could run in parallel right now` },
+      { key: 'texture', label: 'Texture refinement (separate step)', available: textureReady, note: textureReady ? `${cap.parallelNow.texture} job(s) in parallel right now` : `Needs LOCAL_AI_TEXTURE=true, the texture extensions built, and ≥ ${MIN_TEXTURE_VRAM_GB} GB VRAM` },
+      { key: 'text_to_3d', label: 'Text → 3D', available: false, note: 'Needs a concept image first (use a reference image)' },
+      { key: 'multi_image', label: 'Multi-image → 3D', available: false, note: 'Not wired up' },
+      { key: 'cpu', label: 'CPU mode', available: false, note: 'GPU only on this PC' },
+    ],
+    license: 'Tencent Hunyuan 3D 2.0 Community License — not licensed in the EU, UK or South Korea; identify AI-generated content when publishing.',
+  };
+}
+
 /** Free, local status check — shown before any job is offered. */
 export async function status() {
   gpuCache ??= detectGpu();
+  if (pool.installed()) return managedStatus();
   // If the AI server runs on ANOTHER computer (e.g. a desktop with an NVIDIA card on your network), its hardware
   // is what matters — this laptop's graphics are irrelevant. Trust the server's own start-up checks then.
   const host = (() => { try { return new URL(URL_()).hostname; } catch { return '127.0.0.1'; } })();
@@ -86,19 +112,27 @@ export function startJob(type, episodeId, params, message) {
 async function runJob(jobId) {
   const job = one('SELECT * FROM jobs WHERE id=?', jobId);
   const p = JSON.parse(job.params);
+  let slot = null;
   try {
     const body = { seed: 1234, octree_resolution: 256, num_inference_steps: 30, guidance_scale: 5.0, type: 'glb' };
     body.image = fs.readFileSync(path.join(MEDIA_DIR, p.image_path)).toString('base64');
     if (job.type === 'localai-texture') { body.mesh = fs.readFileSync(path.join(MEDIA_DIR, p.mesh_path)).toString('base64'); body.texture = true; }
     else body.texture = false;
-    setJob(jobId, { status: 'running', progress: 0.05, message: 'Sent to local Hunyuan3D server…' });
-    const r = await fetch(`${URL_()}/send`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    // Managed install: wait (FIFO) until the machine has room for a worker, measured live (see localpool.js). Otherwise one external server.
+    let base = URL_();
+    if (pool.installed()) {
+      setJob(jobId, { status: 'queued', message: 'Waiting for a free local AI slot…' });
+      slot = await pool.acquire(job.type === 'localai-texture' ? 'texture' : 'shape', (m) => setJob(jobId, { message: m }));
+      base = slot.url;
+    }
+    setJob(jobId, { status: 'running', progress: 0.05, message: 'Sent to local Hunyuan3D worker…' });
+    const r = await fetch(`${base}/send`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (!r.ok) throw new Error(`Local AI server error ${r.status}`);
     const { uid } = await r.json();
     const started = Date.now();
     for (;;) {
       await new Promise((res) => setTimeout(res, 3000));
-      const s = await (await fetch(`${URL_()}/status/${uid}`)).json();
+      const s = await (await fetch(`${base}/status/${uid}`)).json();
       if (s.status === 'error') throw new Error(`Local AI failed: ${s.message || 'unknown error'}`);
       if (s.status === 'completed' && s.model_base64) {
         const rel = `cards/${p.card_id}/localai-${job.type === 'localai-texture' ? 'textured' : 'shape'}-${Date.now()}.glb`;
@@ -117,7 +151,7 @@ async function runJob(jobId) {
   } catch (e) {
     setJob(jobId, { status: 'error', message: e.message || String(e) });
     onFailed?.(p.card_id, e.message || String(e));
-  }
+  } finally { slot?.release(); }
 }
 
 /** Local jobs can't be resumed after a restart (the local server's state is unknown) — mark them stopped. */
