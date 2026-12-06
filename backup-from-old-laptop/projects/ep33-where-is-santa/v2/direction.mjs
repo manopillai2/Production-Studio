@@ -1,0 +1,88 @@
+// "Where Is Santa?" Version 2 (episode 36): cameras and light per shot. The performance is client/src/engine/Santa2.js.
+// usage: node direction.mjs [--dry]
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const DIR = path.dirname(fileURLToPath(import.meta.url)); const B = 'http://localhost:5175';
+const EP = JSON.parse(fs.readFileSync(path.join(DIR, 'state.json'), 'utf8')).episode;
+const D = JSON.parse(fs.readFileSync(path.join(DIR, '../../../client/src/engine/santa-data.json'), 'utf8'));
+const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${m} ${u}: ${j.error}`); return j; };
+const r2 = (x) => Math.round(x * 1000) / 1000;
+
+// Blue hour → starry evening. A warm key always comes from the camera side so faces stay bright; the moon is the cool rim.
+const light = (t, o = {}) => {
+  const k = Math.min(1, Math.max(0, (t - 20) / 90));
+  return { preset: 'night', cine: { hemi: { sky: k < 0.5 ? '#9AAAE8' : '#8494DA', ground: '#5A4C7A', i: 0.95 - 0.15 * k }, sun: { color: '#FFDDB0', i: 1.9, pos: o.key || [-1.2, 1.6, 2.6] }, rim: { color: '#AFC0FF', i: 1.1 }, env: 0.32, ...(o.cine || {}) },
+    grade: { exposure: 1.16 - 0.04 * k, sat: 1.12, contrast: 1.07, temp: 0.0, shadows: '#1C2860', highlights: '#FFF1DC', vignette: 0.2, bloom: 0.32, threshold: 0.88, ...(o.grade || {}) } };
+};
+const V = [];
+/** a shot: start, title, eye, look, options (to / look2 = where the move ends; follow = keep a moving subject framed) */
+const sh = (t, title, from, look, o = {}) => V.push({ t, title, glow: { from, look, fov: o.fov || 36, ...o }, light: light(t, o.light) });
+
+// Act 1: Christmas Eve, the flight, the window
+sh(0, 'Christmas Eve over the village', [-3, 4.6, 12], [-14, 5.6, -10], { to: [-3, 3.0, 11.4], look2: [-12, 3.4, -10], fov: 48 });
+sh(3.4, 'Santa flies in', [0.7, 0.55, 4.4], [0.9, 0.45, 0], { follow: 'sleigh', fov: 40 });
+sh(5.6, 'A glow at the window', [-10.15, 1.05, 0.3], [-10.25, 1.0, -1.4], { to: [-10.15, 1.03, 0.05], fov: 34 });
+sh(8.2, 'Where is Santa?', [-9.95, 1.05, 0.85], [-9.95, 0.95, -1.5], { fov: 36 });
+sh(10.66, 'Over there!', [-10.1, 1.08, -1.2], [-10.7, 1.6, 6], { look2: [-10.7, 0.5, 6], fov: 52 });
+sh(12.84, 'The sleigh lands', [-8.2, 1.0, 7.9], [-10.3, 0.8, 4.2], { to: [-8.5, 1.0, 7.5], fov: 40 });
+sh(14.9, 'Santa is here', [-9.0, 0.95, -0.2], [-10.3, 1.0, 3.6], { fov: 40 });
+sh(17.7, 'Up, not down', [-8.9, 0.75, 2.5], [-9.1, 1.1, -0.8], { fov: 42 });
+sh(19.75, 'Footprints in the snow', [-8.6, 0.36, 1.3], [-8.3, 0.0, 0.42], { to: [-6.7, 0.36, 1.3], look2: [-6.4, 0.0, 0.42], fov: 38 });
+sh(21.4, 'They see the footprints', [-10.0, 1.05, -0.4], [-10.0, 0.92, -1.45], { fov: 42 });
+sh(23.3, 'Which way do they go?', [-9.85, 1.12, 0.55], [-9.9, 1.0, -1.6], { fov: 34 });
+// Act 2: the lane and the toy shop
+sh(27.0, 'Out of the door', [-7.3, 0.95, 1.9], [-8.6, 0.7, -0.5], { fov: 42 });
+sh(29.85, 'Can you spot him?', [-6.5, 6.5, 5.2], [-4.4, 0, -0.8], { fov: 46 });
+sh(32.15, 'Ho, ho, ho', [-6.4, 0.95, 2.4], [-6.5, 0.7, 0.1], { fov: 38 });
+sh(33.92, 'Santa peeks', [-1.95, 1.35, -2.3], [-1.95, 1.0, -0.4], { fov: 42 });
+sh(36.75, 'The toy shop window', [-3.6, 0.82, -1.05], [-3.6, 0.85, 0.5], { fov: 46 });
+sh(38.0, 'Red hat, black boots', [-4.75, 1.45, 0.8], [-2.0, 1.15, -0.5], { look2: [-2.0, 0.35, -0.5], delay: 0.9, move: 1.7, fov: 30 });
+sh(41.75, 'Mommy sees him', [-3.4, 1.35, 1.3], [-4.45, 1.3, 0.3], { fov: 32 });
+sh(42.6, 'Santa waves hello', [-3.3, 1.2, 0.95], [-1.98, 1.0, -0.5], { fov: 32 });
+sh(44.4, 'Just missed him', [-3.0, 1.05, 3.0], [-3.0, 0.8, -0.5], { fov: 42 });
+// Act 3: the yard, the reindeer, the mitten
+sh(46.75, 'Follow the lane', [-0.2, 0.75, 2.7], [0.5, 0.5, 0], { follow: 'girl', fov: 40 });
+sh(48.95, 'The sleigh!', [1.2, 5.5, 3.6], [1.5, 0, -1.6], { fov: 48 });
+sh(51.05, 'Ho, ho, ho (together)', [-1.5, 0.95, 2.6], [-1.6, 0.7, -0.1], { fov: 38 });
+sh(53.05, 'Santa hides', [5.0, 1.3, -0.6], [3.95, 1.15, -2.08], { fov: 34 });
+sh(55.7, 'Two long ears', [-1.0, 1.25, 1.4], [2.8, 1.0, -1.6], { fov: 32 });
+sh(59.3, 'A reindeer!', [-1.0, 1.15, 0.9], [2.4, 0.95, -1.4], { fov: 40 });
+sh(61.0, 'Munching hay', [2.2, 1.0, 0.3], [3.2, 0.95, -1.3], { fov: 34 });
+sh(63.0, 'Along the sleigh', [1.3, 1.1, 2.1], [1.9, 0.7, -0.9], { fov: 42 });
+sh(65.2, 'Gentle hands', [2.5, 0.85, 1.2], [2.7, 0.7, -1.0], { fov: 38 });
+sh(67.62, 'Where is it looking?', [1.6, 1.2, 0.9], [3.6, 1.0, -1.6], { fov: 38 });
+sh(70.02, 'The bells are near', [2.0, 0.95, 1.0], [3.0, 0.85, -1.1], { fov: 38 });
+sh(71.76, 'Santa listens', [5.0, 1.45, -1.0], [3.95, 1.3, -2.08], { fov: 30 });
+sh(74.68, 'See that mitten', [3.4, 1.0, 0.7], [3.45, 1.0, -1.5], { fov: 32 });
+sh(77.4, 'Soft and red', [3.3, 1.1, -0.6], [3.55, 1.05, -1.5], { fov: 28 });
+sh(79.54, 'Santa pats a reindeer', [4.6, 1.35, -0.1], [3.75, 1.05, -1.7], { fov: 34 });
+// Act 4: the tree
+sh(83.94, 'It\'s him!', [0.2, 0.8, 2.7], [0.6, 0.5, 0], { follow: 'girl', fov: 40 });
+sh(86.5, 'A glimpse of red', [4.0, 1.1, 1.6], [7.6, 0.9, -5.2], { fov: 34 });
+sh(89.05, 'Ho, ho, ho (the tree)', [6.6, 1.0, 0.95], [4.6, 0.75, -1.2], { fov: 40 });
+sh(90.98, 'Santa lights the tree', [9.9, 1.4, -7.9], [8.5, 1.4, -6.4], { fov: 40 });
+sh(92.2, 'The first light', [3.4, 1.6, 3.7], [8.0, 1.6, -2.2], { fov: 46 });
+sh(93.96, 'Off to the tree', [6.0, 1.5, 4.6], [7.0, 0.8, 0.3], { to: [6.4, 4.0, 6.1], look2: [8.5, 2.2, -1.5], fov: 46 });
+sh(99.5, 'Counting the lights', [0.2, 0.85, 2.7], [0.6, 0.6, 0], { follow: 'boy', fov: 38 });
+sh(105.5, 'Four lights', [1.5, 0.9, 0.7], [0, 0.82, 0], { follow: 'girl', fov: 36 });
+sh(109.0, 'The star is dark', [9.4, 0.5, 4.3], [9.7, 2.5, -2.9], { look2: [9.7, 6.6, -2.9], fov: 54 });
+sh(112.12, 'Where is Santa? (all together)', [10.0, 1.0, 3.0], [8.2, 0.9, 0.1], { fov: 40 });
+sh(114.2, 'Black boots!', [7.7, 0.8, 2.4], [11.4, 0.3, -2.8], { fov: 28 });
+sh(116.4, 'Ho, ho, ho (all three)', [10.0, 1.1, 3.2], [8.5, 0.9, -0.2], { fov: 42 });
+sh(118.24, 'Look who\'s coming', [7.0, 1.3, 3.6], [10.2, 1.2, -1.6], { fov: 46 });
+sh(119.56, 'Oh!', [9.9, 0.95, 0.6], [8.4, 0.85, 0.2], { fov: 36 });
+sh(121.96, 'Santa\'s here!', [10.8, 1.0, 3.3], [8.9, 2.0, -1.4], { to: [10.5, 1.0, 2.9], fov: 50 });
+sh(124.2, 'A big hello', [8.2, 1.0, 1.6], [9.3, 0.75, -0.6], { fov: 38 });
+sh(129.5, 'Gentle friends', [9.6, 0.95, 1.6], [10.2, 0.8, -0.6], { fov: 38 });
+sh(135.0, 'Goodbye', [9.6, 1.0, 4.6], [9.0, 0.9, -0.4], { fov: 44 });
+sh(139.5, 'Goodnight, village', [9.6, 1.1, 4.6], [9.0, 0.9, -0.4], { to: [9.4, 7.5, 9.6], look2: [9.7, 7.0, -3.6], move: 4.4, fov: 44 });
+
+V.sort((a, b) => a.t - b.t);
+const lineAt = (t) => { let i = 0; for (const l of D.lines) if (l.start <= t + 0.2) i = l.i; return i; };
+const shots = V.map((v, k) => { const end = V[k + 1]?.t ?? D.duration; if (end - v.t < 0.8) throw new Error(`short shot "${v.title}" ${end - v.t}`); const i = lineAt(v.t);
+  return { title: v.title, line_from: i, line_to: i, start_override: r2(v.t), end_override: r2(end), setting: { glow: true, santa2: true }, actors: [], camera: { glow: v.glow, dof: 'off', transition: 'cut' }, lighting: v.light }; });
+if (process.argv[2] === '--dry') { shots.forEach((s, i) => console.log(i + 1, s.start_override, s.end_override, s.title)); process.exit(0); }
+await call('PUT', `/api/episodes/${EP}/look`, { watermark: true, lettering: 'brand', sky: 'storybook', clouds: 'none', hills: 'none', trees: 'none', dressing: 'none', river: 'none', houses: 'none', wind: 'calm', birds: 'none', detail: 'focus', transition: 'cut', title_text: 'Where Is Santa?', title_seconds: 3.0, end_card: false });
+const scene = await call('GET', `/api/episodes/${EP}/scene`);
+for (const old of scene.shots || []) await call('DELETE', `/api/scene-shots/${old.id}`);
+for (const s of shots) { const c = await call('POST', `/api/episodes/${EP}/scene-shots`, { title: s.title }); await call('PUT', `/api/scene-shots/${c.id}`, s); }
+console.log(shots.length, 'shots written to episode', EP);

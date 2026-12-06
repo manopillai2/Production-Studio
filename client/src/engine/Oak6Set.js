@@ -14,6 +14,8 @@ import { OAK, surface6, keyed, O6, plankTex, barkTex, snowM, pillows, std, mesh,
 import { buildOak6House } from './Oak6House.js';
 import { buildOak6Robin } from './Oak6Robin.js';
 import { buildOak6Fir } from './Oak6Fir.js';
+import { oak6rich, oak6crown, oak6xmas } from './Oak6Rich.js';
+import { oak6world7 } from './Oak6World7.js';
 
 export { OAK, surface6, keyed } from './Oak6Base.js';
 const { PI, sin, cos, min, max, sqrt, atan2, hypot } = Math;
@@ -21,9 +23,13 @@ const { PI, sin, cos, min, max, sqrt, atan2, hypot } = Math;
 function oak6sky(p) {
   const g = new THREE.Group();
   const dome = new THREE.Mesh(new THREE.SphereGeometry(110, 32, 16), new THREE.MeshBasicMaterial({ map: tex('o6sky', 8, 256, (c, w, h) => { const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, '#171346'); l.addColorStop(0.45, '#2E2670'); l.addColorStop(0.75, '#5A4A98'); l.addColorStop(1, '#8E78BC'); c.fillStyle = l; c.fillRect(0, 0, w, h); }), side: THREE.BackSide, toneMapped: false, fog: false, depthWrite: false })); dome.renderOrder = -10; g.add(dome);
+  if (p.rich) { // 3 Dec 2026 (user: no stars in the sky): the stars are painted on the dome (always visible), the old sprites stay as twinkles
+    const st = tex('o6skyrich', 2048, 1024, (c, w, h) => { const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, '#171346'); l.addColorStop(0.35, '#2E2670'); l.addColorStop(0.5, '#5A4A98'); l.addColorStop(0.62, '#8E78BC'); l.addColorStop(1, '#8E78BC'); c.fillStyle = l; c.fillRect(0, 0, w, h);
+      for (let i = 0; i < (p.stars ?? 900); i++) { const x = rnd(i, 51) * w, y = Math.pow(rnd(i, 52), 0.8) * h * 0.47; const r = 0.8 + 2.2 * Math.pow(rnd(i, 53), 3); c.fillStyle = `rgba(255,248,225,${0.55 + 0.45 * rnd(i, 54)})`; c.beginPath(); c.arc(x, y, r, 0, PI * 2); c.fill(); if (r > 2) { c.strokeStyle = 'rgba(255,248,225,0.6)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x - r * 3, y); c.lineTo(x + r * 3, y); c.moveTo(x, y - r * 3); c.lineTo(x, y + r * 3); c.stroke(); } } });
+    dome.material.map = st; dome.material.needsUpdate = true; }
   const stars = []; const sm = (i) => new THREE.SpriteMaterial({ map: glowTex(), color: ['#FFFFFF', '#FFF2C8', '#D8E0FF'][i % 3], transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false });
   for (let i = 0; i < 90; i++) { const a = rnd(i, 1) * PI * 2, el = 0.12 + rnd(i, 2) * 1.2; const s = new THREE.Sprite(sm(i)); s.position.set(sin(a) * cos(el) * 100, sin(el) * 100, cos(a) * cos(el) * 100); s.scale.setScalar(1.1 + 1.2 * rnd(i, 3)); s.userData.noCast = s.userData.noCollide = true; g.add(s); stars.push(s); }
-  const moonP = new THREE.Vector3(-34, 44, -52);
+  const moonP = p.moonDir ? new THREE.Vector3(...p.moonDir).normalize().multiplyScalar(88) : new THREE.Vector3(-34, 44, -52); // v5: opt-in moonDir, the moon stands in the SSW so it is seen from the south window
   const moon = new THREE.Mesh(new THREE.SphereGeometry(5.2, 28, 18), new THREE.MeshBasicMaterial({ color: '#FFF6DC', toneMapped: false, fog: false })); moon.position.copy(moonP); g.add(moon);
   const halo = glow('#CFD0FF', 38, 0.5); halo.position.copy(moonP); g.add(halo); const halo2 = glow('#FFF0D0', 15, 0.5); halo2.position.copy(moonP); g.add(halo2);
   const curtains = [0, 1, 2].map((i) => { const geo = new THREE.CylinderGeometry(70 + i * 4, 70 + i * 4, 26, 40, 1, true, -0.5 + i * 0.5, 1.1); const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, toneMapped: false, fog: false,
@@ -81,6 +87,7 @@ function oak6oak(p) {
   const hole = mesh(new THREE.CircleGeometry(0.32, 24), new THREE.MeshStandardMaterial({ color: '#150C08', roughness: 1 }), false); hole.scale.set(0.9, 1.15, 1); kh.add(hole);
   const rim = mesh(new THREE.TorusGeometry(0.32, 0.05, 8, 28), bark, false); rim.scale.set(0.9, 1.15, 1); rim.position.z = 0.01; kh.add(rim);
   const inner = glow('#FFB060', 0.9, 0); inner.position.z = 0.06; kh.add(inner);
+  if (p.hole) { kh.position.set(...p.hole); kh.rotation.y = p.holeRy ?? PI; const ledge = mesh(new THREE.BoxGeometry(0.62, 0.05, 0.34), bark, false); ledge.position.set(p.hole[0], p.hole[1] - 0.36, p.hole[2] + (p.holeRy === 0 ? 0.12 : -0.12)); g.add(ledge); const sn = mesh(new THREE.SphereGeometry(0.2, 12, 8), snowM(), false); sn.scale.set(1.4, 0.25, 0.8); sn.position.set(p.hole[0], p.hole[1] - 0.33, ledge.position.z); g.add(sn); } // opt-in (3 Dec rework): the robin's knothole on the open back of the oak with a little ledge, so the robin is seen whole
   g.position.set(tx, 0, tz); free(g);
   return { group: g, fixed: true, invisible: true, height: 0, pose(u) { inner.material.opacity = 0.7 * keyed(p.glow, u, 0); } };
 }
@@ -120,9 +127,10 @@ function oak6notes(p) {
 
 export { oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes };
 /** Builder chain entry (same contract as buildDen): null for a type that is not ours. */
-const BUILD = { oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes };
+const BUILD = { oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes, oak6rich, oak6crown, oak6xmas, oak6world7 };
 export function buildOak6(e) {
   if (typeof e.type !== 'string' || !e.type.startsWith('oak6')) return null;
+  OAK.R = e.v7 ? 2.9 : 2.3; OAK.WH = e.v7 ? 2.3 : 2.1; // v7 (ep 40 v5) cabin size; every v7 item carries v7:true so the floor test and trim follow
   const eq = buildOak6House(e) || buildOak6Fir(e) || buildOak6Robin(e) || (BUILD[e.type] ? { seats: {}, height: 0, ...BUILD[e.type](e) } : null); if (!eq) return null;
   eq.type = e.type; eq.spec = e; if (!eq.fixed) { eq.group.position.set(...(e.pos || [0, 0, 0])); eq.group.rotation.y = Number(e.rot_y || 0); }
   return eq;

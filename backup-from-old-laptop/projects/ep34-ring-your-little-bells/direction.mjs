@@ -1,0 +1,54 @@
+// Cameras and light for "Ring Your Little Bells" (the performance is client/src/engine/Bells.js). usage: node direction.mjs
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const DIR = path.dirname(fileURLToPath(import.meta.url)); const B = 'http://localhost:5175';
+const { episode: EP } = JSON.parse(fs.readFileSync(path.join(DIR, 'state.json'), 'utf8'));
+const D = JSON.parse(fs.readFileSync(path.join(DIR, '../../client/src/engine/bells-data.json'), 'utf8'));
+const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${u}: ${j.error}`); return j; };
+const grade = (o) => ({ exposure: 1.04, sat: 1.1, contrast: 1.05, temp: -0.015, shadows: '#1c2448', highlights: '#fff1da', vignette: 0.18, bloom: 0.24, threshold: 0.9, ...o });
+const light = (hemi, sun, rim, env, g) => ({ preset: 'day', cine: { hemi, sun, rim, env }, grade: grade(g) });
+const GOLD = light({ sky: '#f2f6ff', ground: '#b4a29c', i: 1.1 }, { color: '#fff2e0', i: 1.95, pos: [-1.8, 2.6, 3.4] }, { color: '#8fe6ee', i: 0.9 }, 0.34, {});
+const SOFT = light({ sky: '#e6ecff', ground: '#a8949c', i: 1.0 }, { color: '#ffeacf', i: 1.8, pos: [-1.4, 2.4, 3.6] }, { color: '#ffc27a', i: 1.15 }, 0.3, { temp: 0.005, bloom: 0.32, vignette: 0.24 });
+const near = (p, l, o) => (o.wide || o.solo || p[2] < 2.4 ? p : p.map((x, i) => l[i] + (x - l[i]) * 0.86));
+const V = []; const sh = (t, title, from, look, o = {}) => V.push({ t, title, cam: { from: near(from, look, o), look, fov: o.fov || 38, ...(o.solo ? { solo: o.solo } : {}), ...(o.to ? { to: near(o.to, o.look2 || look, o) } : {}), ...(o.look2 ? { look2: o.look2 } : {}) }, light: o.light || GOLD });
+const TRIO = [[0, 0.95, 3.1], [0, 0.63, 0]];
+sh(0, 'The market: one bell at a time', [-0.3, 1.18, 4.5], [-0.35, 0.78, -0.4], { wide: true, fov: 40, to: [0.1, 1.02, 3.5], look2: [0.05, 0.66, -0.1] });
+sh(6.35, 'Chorus 1: ding-a-ling', TRIO[0], TRIO[1], { to: [0, 0.93, 2.9] });
+sh(11.35, 'Chorus 1: ding-a-dong', [0.65, 0.98, 2.85], [0.02, 0.62, 0], { to: [0.4, 0.95, 2.75] });
+sh(17.05, 'Bells answer by the stall', [-1.15, 1.15, 3.5], [-0.42, 0.72, -0.35], { to: [-0.85, 1.05, 3.15] });
+sh(21.4, 'Verse 1: little bell', [-1.0, 0.84, 1.85], [-0.84, 0.63, 0.05], { solo: ['girl'], fov: 33, to: [-0.97, 0.83, 1.72] });
+sh(24.65, 'Verse 1: a friend listens', [-0.55, 0.88, 2.15], [-0.42, 0.62, 0], { solo: ['girl', 'leo'], fov: 34, to: [-0.5, 0.86, 1.98] });
+sh(28.75, 'Chorus 2: ding-a-ling', [-0.55, 0.96, 3.0], [0, 0.62, 0], { to: [-0.35, 0.95, 2.85] });
+sh(34.55, 'Chorus 2: ding-a-dong', [0.3, 0.9, 2.65], [0.05, 0.65, 0], { to: [0.15, 0.9, 2.55], fov: 39 });
+sh(39.65, 'Verse 2: high, low, be still', TRIO[0], TRIO[1], { fov: 39 });
+sh(47.3, 'Chorus 3: ding-a-ling', [0.6, 0.96, 3.0], [0, 0.62, 0], { to: [0.35, 0.95, 2.85] });
+sh(53.05, 'Chorus 3: ding-a-dong', [-0.2, 0.88, 2.55], [0, 0.65, 0], { to: [-0.05, 0.88, 2.45], fov: 40 });
+sh(58.0, 'Bell answers: red and teal', [-0.5, 0.82, 2.0], [-0.52, 0.55, 0], { solo: ['girl', 'leo'], fov: 35, to: [-0.45, 0.8, 1.88] });
+sh(62.75, 'Bell answers: purple', [0.55, 0.82, 2.0], [0.52, 0.55, 0], { solo: ['boy'], fov: 35, to: [0.5, 0.8, 1.9] });
+sh(67.35, 'Verse 3: left and right', TRIO[0], TRIO[1], { fov: 39 });
+sh(71.15, 'Verse 3: the stars', [-0.15, 0.82, 3.35], [0.55, 0.95, -0.4], { wide: true, fov: 42, look2: [1.05, 1.28, -0.9], to: [0.1, 0.8, 3.15] });
+sh(75.1, 'Chorus 4: ding-a-ling', [-0.65, 0.96, 2.95], [0, 0.62, 0], { to: [-0.45, 0.95, 2.82] });
+sh(80.4, 'Chorus 4: ding-a-dong', [0.2, 1.05, 3.1], [0, 0.62, 0], { to: [0.05, 0.98, 2.8] });
+sh(85.3, 'Verse 4: softly', [1.02, 0.86, 2.25], [0.9, 0.7, -0.4], { fov: 36, to: [0.98, 0.85, 2.1], light: SOFT });
+sh(88.05, 'Verse 4: by the Christmas tree', [0.55, 0.88, 2.45], [0.98, 0.82, -0.5], { fov: 39, to: [0.7, 0.86, 2.2], light: SOFT });
+sh(93.25, 'Chorus 5: ding-a-ling', TRIO[0], TRIO[1], { to: [-0.15, 0.93, 2.9] });
+sh(98.5, 'Chorus 5: ding-a-dong', [0.55, 0.92, 2.7], [0, 0.63, 0], { to: [0.35, 0.92, 2.6] });
+sh(103.35, 'Gentle bells: the market', [-0.45, 1.12, 3.8], [-0.1, 0.72, -0.3], { to: [-0.15, 1.02, 3.35] });
+sh(107.55, 'Gentle bells: red and teal', [-0.38, 0.84, 2.05], [-0.45, 0.56, 0], { solo: ['girl', 'leo'], fov: 36, to: [-0.45, 0.82, 1.92] });
+sh(112.05, 'Gentle bells: teal and purple', [0.38, 0.84, 2.05], [0.42, 0.56, 0], { solo: ['leo', 'boy'], fov: 36, to: [0.45, 0.82, 1.92] });
+sh(115.45, 'Gentle bells: together', TRIO[0], TRIO[1]);
+sh(118.15, 'The circle', [0, 1.28, 3.25], [0, 0.58, -0.1], { to: [0, 1.12, 3.0], light: SOFT });
+sh(123.1, 'Final chorus: ding-a-ling', [-0.8, 1.02, 2.75], [0, 0.62, -0.1], { to: [-0.55, 1.0, 2.7], light: SOFT });
+sh(128.05, 'Final chorus: ding-a-dong', [0.8, 1.02, 2.75], [0, 0.62, -0.1], { to: [0.55, 1.0, 2.7], light: SOFT });
+sh(130.75, 'Final chorus: ring your bell along', [0, 0.98, 2.85], [0, 0.64, -0.1], { to: [0, 0.96, 2.6], light: SOFT });
+sh(136.85, 'Last bells: hold the circle', [0, 1.06, 3.2], [0, 0.93, -0.15], { wide: true, to: [0, 1.2, 3.45], look2: [0, 1.0, -0.2], light: SOFT });
+
+const lyrics = []; for (let i = 0; i < D.lines.length; i++) { const l = D.lines[i]; const two = /^Ding.*\(1\)$/.test(l.text); lyrics.push({ start: l.start }); if (two) i++; }
+const lineAt = (t) => { let k = 0; lyrics.forEach((l, i) => { if (l.start <= t + 0.5) k = i; }); return k; };
+const r2 = (x) => Math.round(x * 1000) / 1000;
+const shots = V.map((v, k) => { const end = V[k + 1]?.t ?? D.duration; if (end - v.t < 1.2) throw new Error(`short shot ${v.title}`); const i = lineAt(v.t);
+  return { title: v.title, line_from: i, line_to: i, start_override: r2(v.t), end_override: r2(end), setting: { bells: true }, actors: [], camera: { bells: v.cam, dof: 'off', transition: 'cut' }, lighting: v.light }; });
+const { all } = await import('../../server/src/db.js');
+for (const o of all('SELECT id FROM scene_shots WHERE episode_id=?', EP)) await call('DELETE', `/api/scene-shots/${o.id}`);
+for (const s of shots) { const c = await call('POST', `/api/episodes/${EP}/scene-shots`, { title: s.title }); await call('PUT', `/api/scene-shots/${c.id}`, s); }
+await call('PUT', `/api/episodes/${EP}/look`, { watermark: true, lettering: 'brand', sky: 'storybook', clouds: 'none', hills: 'none', trees: 'none', dressing: 'none', river: 'none', houses: 'none', wind: 'calm', birds: 'none', detail: 'focus', transition: 'cut', title_text: 'Ring Your Little Bells', title_seconds: 4.4, end_text: 'Merry Christmas!', end_seconds: 2.4 });
+console.log('shots', shots.length);

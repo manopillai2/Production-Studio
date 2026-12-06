@@ -1,0 +1,4934 @@
+[
+ {
+  "id": 2024,
+  "episode_id": 18,
+  "position": 0,
+  "title": "Intro · morning in the living room, Leo runs to Mommy",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 5.8,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.95,
+     0,
+     -1.2
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.5,
+     0
+    ],
+    "actions": [
+     {
+      "move": "wave",
+      "at": 3.6,
+      "seconds": 1.8
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -3.2,
+     0,
+     0.2
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      0,
+      0,
+      -1.2
+     ],
+     "start": 0.6
+    },
+    "turn_to": 2
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "wide",
+   "size": "full",
+   "distance": 1,
+   "height": 0.15,
+   "dof": "off",
+   "include": [
+    [
+     0,
+     2.9,
+     -1.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2025,
+  "episode_id": 18,
+  "position": 1,
+  "title": "Mommy, Mommy, what is this? (Leo asks, points at the sofa)",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 5.8,
+  "end_override": 11.22,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.95,
+     0,
+     -1.2
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1.25,
+     0
+    ],
+    "look_at": 2
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     0,
+     0,
+     -1.2
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.25,
+     0
+    ],
+    "actions": [
+     {
+      "move": "greet",
+      "at": 0.08,
+      "seconds": 1.6
+     },
+     {
+      "move": "point",
+      "at": 2.56,
+      "points": 2,
+      "seconds": 2.2,
+      "height": "low",
+      "hand": "right"
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0,
+   "height": -0.4,
+   "include": [
+    [
+     -0.6,
+     0.9,
+     -3.25
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2026,
+  "episode_id": 18,
+  "position": 2,
+  "title": "Tell me, tell me, what is this? (Leo bounces, Mommy smiles)",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 11.22,
+  "end_override": 16.6,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.95,
+     0,
+     -1.2
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1.25,
+     0
+    ],
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "nod",
+      "at": 2.56,
+      "nods": 2,
+      "amount": 12,
+      "seconds": 1.4
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     0,
+     0,
+     -1.2
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.25,
+     0
+    ],
+    "look_at": 1,
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.06,
+      "seconds": 0.55,
+      "repeats": 1
+     },
+     {
+      "move": "hop",
+      "at": 1.5,
+      "height": 0.06,
+      "seconds": 0.55
+     },
+     {
+      "move": "nod",
+      "at": 2.56,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 1.2
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": 0.1,
+   "height": -0.5
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2027,
+  "episode_id": 18,
+  "position": 3,
+  "title": "This is a sofa, soft and wide! (Mommy presents)",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 16.6,
+  "end_override": 21.62,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.75,
+     0,
+     -1.9
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.55,
+     0
+    ],
+    "actions": [
+     {
+      "move": "present",
+      "at": 0.08,
+      "hand": "right",
+      "seconds": 4.889999999999997
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -1.65,
+     0,
+     -1.55
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.5,
+     0
+    ],
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "hop",
+      "at": 2.37,
+      "height": 0.05,
+      "seconds": 0.6
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0,
+   "height": -0.3,
+   "include": [
+    [
+     -1.5,
+     0.9,
+     -3.7
+    ],
+    [
+     0.3,
+     0.9,
+     -3.7
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2028,
+  "episode_id": 18,
+  "position": 4,
+  "title": "Oh, a sofa! Sofa, sofa! (Leo points on every \"sofa\")",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 21.62,
+  "end_override": 23.74,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -1.65,
+     0,
+     -1.55
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.55,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.07,
+      "seconds": 0.5
+     },
+     {
+      "move": "point",
+      "at": 0.16,
+      "points": 3,
+      "height": "low",
+      "hand": "left",
+      "seconds": 2.000000000000001
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.75,
+     0,
+     -1.95
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1.15,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 1.1,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": -0.45,
+   "height": -0.5,
+   "include": [
+    [
+     -1.45,
+     0.9,
+     -3.7
+    ],
+    [
+     0.25,
+     0.9,
+     -3.7
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2029,
+  "episode_id": 18,
+  "position": 5,
+  "title": "Sit, sit, sit by my side! (together on the sofa)",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 23.74,
+  "end_override": 29.32,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27
+    },
+    {
+     "type": "seats",
+     "pos": [
+      -0.6,
+      0,
+      -3.25
+     ],
+     "seats": {
+      "a": {
+       "pos": [
+        -0.4,
+        0.42,
+        0.31
+       ]
+      },
+      "b": {
+       "pos": [
+        0.46,
+        0.42,
+        0.42
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -1.02,
+     0,
+     -3.25
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "a",
+     "lift": 0.09
+    },
+    "look_at": 3,
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "sway",
+      "at": 2.68,
+      "base": "sit",
+      "beats": 4,
+      "seconds": 2.6936
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.19999999999999996,
+     0,
+     -3.25
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "b",
+     "lift": 0.06
+    },
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true,
+      "short": "yes"
+     },
+     {
+      "move": "pat",
+      "at": 0,
+      "base": "sitShort",
+      "hand": "left",
+      "pats": 3,
+      "reach": 0.15,
+      "seconds": 2.6199999999999997
+     },
+     {
+      "move": "sway",
+      "at": 2.68,
+      "base": "sitShort",
+      "beats": 4,
+      "seconds": 2.6936
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": 0.1,
+   "height": -0.2
+  },
+  "lighting": {
+   "preset": "morning",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2030,
+  "episode_id": 18,
+  "position": 6,
+  "title": "This is a TV, look and see! (the TV switches on)",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 29.32,
+  "end_override": 34.76,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": 2.08
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     2.3,
+     0,
+     -2.4
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.571,
+     0
+    ],
+    "actions": [
+     {
+      "move": "present",
+      "at": 0.08,
+      "hand": "left",
+      "seconds": 5.5
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     1.45,
+     0,
+     -1.8
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.016,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 2.43,
+      "height": 0.05,
+      "seconds": 0.6
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.2,
+   "yaw": 0.2,
+   "height": -0.2,
+   "include": [
+    [
+     3.75,
+     1.35,
+     -1.3
+    ],
+    [
+     3.3,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2031,
+  "episode_id": 18,
+  "position": 7,
+  "title": "Oh, a TV! TV, TV! (Leo points on every \"TV\")",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 34.76,
+  "end_override": 37.48,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 69,
+    "pos": [
+     1.45,
+     0,
+     -1.8
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.016,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.07,
+      "seconds": 0.5
+     },
+     {
+      "move": "point",
+      "at": 0.66,
+      "points": 3,
+      "height": "level",
+      "hand": "right",
+      "seconds": 1.980000000000001
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     2.35,
+     0,
+     -2.45
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.55,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 1.37,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.2,
+   "yaw": 0.35,
+   "height": -0.4,
+   "include": [
+    [
+     3.75,
+     1.35,
+     -1.3
+    ],
+    [
+     3.3,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2032,
+  "episode_id": 18,
+  "position": 8,
+  "title": "Sing a little song with me! (sway together, the TV star sings)",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 37.48,
+  "end_override": 42.74,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     1.6,
+     0,
+     -1.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.35,
+     0
+    ],
+    "actions": [
+     {
+      "move": "sway",
+      "at": 0.2,
+      "beats": 6,
+      "seconds": 4.0404,
+      "arms": "low"
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     0.75,
+     0,
+     -1
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.15,
+     0
+    ],
+    "actions": [
+     {
+      "move": "sway",
+      "at": 0.2,
+      "beats": 6,
+      "seconds": 4.0404,
+      "arms": "up"
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.2,
+   "yaw": 0.15,
+   "height": -0.3,
+   "include": [
+    [
+     3.75,
+     1.35,
+     -1.3
+    ],
+    [
+     3.3,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2033,
+  "episode_id": 18,
+  "position": 9,
+  "title": "This is a bed, soft and sweet! (bedroom; Mommy presents)",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 42.74,
+  "end_override": 48.08,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 71,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 1.64,
+    "rot": [
+     0,
+     1.5707963267948966,
+     0
+    ]
+   },
+   {
+    "card_id": 72,
+    "pos": [
+     -2.55,
+     0,
+     -2.2
+    ],
+    "scale": 0.39,
+    "rot": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.15,
+     0,
+     -2
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.7,
+     0
+    ],
+    "actions": [
+     {
+      "move": "present",
+      "at": 0.08,
+      "hand": "right",
+      "seconds": 5.399999999999999
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.65,
+     0,
+     -1.4
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.9,
+     0
+    ],
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "hop",
+      "at": 2.49,
+      "height": 0.05,
+      "seconds": 0.6
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "iris",
+   "preset": "dolly-in",
+   "size": "full",
+   "distance": 1.2,
+   "yaw": 0.15,
+   "height": -0.1,
+   "include": [
+    [
+     -2.2,
+     0.95,
+     -2.6
+    ],
+    [
+     -0.65,
+     0.3,
+     -2.4
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2034,
+  "episode_id": 18,
+  "position": 10,
+  "title": "Oh, a bed! Bed, bed! (Leo pats the bed on every \"bed\")",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 48.08,
+  "end_override": 50.98,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 71,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 1.64,
+    "rot": [
+     0,
+     1.5707963267948966,
+     0
+    ]
+   },
+   {
+    "card_id": 72,
+    "pos": [
+     -2.55,
+     0,
+     -2.2
+    ],
+    "scale": 0.39,
+    "rot": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.55,
+     0,
+     -1.9
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.06,
+      "seconds": 0.5
+     },
+     {
+      "move": "pat",
+      "at": 0.77,
+      "hand": "right",
+      "pats": 3,
+      "reach": 0.55,
+      "seconds": 1.8599999999999965
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.75,
+     0,
+     -2.25
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1.2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 1.55,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": -0.4,
+   "height": -0.1,
+   "include": [
+    [
+     -2.2,
+     0.95,
+     -2.6
+    ],
+    [
+     -0.65,
+     0.3,
+     -2.4
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2035,
+  "episode_id": 18,
+  "position": 11,
+  "title": "Rest your head and go to sleep! (tucked in)",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 50.98,
+  "end_override": 56.93,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    },
+    {
+     "type": "seats",
+     "pos": [
+      -1.4,
+      0,
+      -2.6
+     ],
+     "seats": {
+      "lie": {
+       "pos": [
+        0.12,
+        0.48,
+        0
+       ],
+       "rot": [
+        -1.5707963267948966,
+        1.5707963267948966,
+        0
+       ]
+      }
+     }
+    },
+    {
+     "type": "blanket",
+     "pos": [
+      -0.98,
+      0.44,
+      -2.6
+     ],
+     "rot_y": 1.5707963267948966,
+     "w": 0.85,
+     "l": 0.72,
+     "hem": 0.018,
+     "color": "#B79CFF",
+     "bump": 0.25,
+     "cover": {
+      "at": 0.6,
+      "dur": 2
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 71,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 1.64,
+    "rot": [
+     0,
+     1.5707963267948966,
+     0
+    ]
+   },
+   {
+    "card_id": 72,
+    "pos": [
+     -2.55,
+     0,
+     -2.2
+    ],
+    "scale": 0.39,
+    "rot": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "sleep_from": 53.6,
+    "ride": {
+     "equip": 3,
+     "seat": "lie",
+     "lift": 0.11
+    },
+    "actions": [
+     {
+      "move": "lie",
+      "at": 0,
+      "seconds": 30,
+      "hold": true
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -1.35,
+     0,
+     -3.4
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "tuck",
+      "at": 0.4,
+      "seconds": 2.6
+     },
+     {
+      "move": "nod",
+      "at": 3.4,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 1.2
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": 0.05,
+   "height": 1.2,
+   "include": [
+    [
+     -2.2,
+     0.95,
+     -2.6
+    ],
+    [
+     -0.65,
+     0.3,
+     -2.4
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2036,
+  "episode_id": 18,
+  "position": 12,
+  "title": "This is a fan, round and round! (the fan starts to spin)",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 56.93,
+  "end_override": 61.74,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15,
+     "on": {
+      "at": 1.53
+     }
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     2,
+     0,
+     -2.4
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.418,
+     0
+    ],
+    "actions": [
+     {
+      "move": "point",
+      "at": 0.73,
+      "points": 1,
+      "height": "low",
+      "hand": "left",
+      "seconds": 1.4
+     },
+     {
+      "move": "present",
+      "at": 2.27,
+      "hand": "left",
+      "seconds": 2.4
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     1.1,
+     0,
+     -1.9
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.918,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 1.98,
+      "height": 0.05,
+      "seconds": 0.6
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.2,
+   "height": -0.3,
+   "include": [
+    [
+     2.8,
+     1.6,
+     -0.6
+    ],
+    [
+     3.1,
+     0,
+     -0.3
+    ],
+    [
+     2.5,
+     0,
+     -0.9
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2037,
+  "episode_id": 18,
+  "position": 13,
+  "title": "Oh, a fan! Fan, fan! (Leo points on every \"fan\")",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 61.74,
+  "end_override": 64.58,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 69,
+    "pos": [
+     1.1,
+     0,
+     -1.9
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.918,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.07,
+      "seconds": 0.5
+     },
+     {
+      "move": "point",
+      "at": 0.9,
+      "points": 3,
+      "height": "high",
+      "hand": "right",
+      "seconds": 1.6799999999999968
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0,
+     0,
+     -2.35
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.75,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 1.49,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.3,
+   "height": -0.6,
+   "include": [
+    [
+     2.8,
+     1.6,
+     -0.6
+    ],
+    [
+     3.1,
+     0,
+     -0.3
+    ],
+    [
+     2.5,
+     0,
+     -0.9
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2038,
+  "episode_id": 18,
+  "position": 14,
+  "title": "Round and round and round it goes! (both twirl with the fan)",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 64.58,
+  "end_override": 70.5,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     0.9,
+     0,
+     -1.9
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.2,
+     0
+    ],
+    "look_at": 1,
+    "actions": [
+     {
+      "move": "sway",
+      "at": 0.08,
+      "beats": 8,
+      "seconds": 5.3872
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     0.1,
+     0,
+     -1.15
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.1,
+     0
+    ],
+    "actions": [
+     {
+      "move": "twirl",
+      "at": 0.08,
+      "seconds": 2.4
+     },
+     {
+      "move": "twirl",
+      "at": 2.24,
+      "seconds": 2.2
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.15,
+   "height": -0.3,
+   "include": [
+    [
+     2.8,
+     1.6,
+     -0.6
+    ],
+    [
+     3.1,
+     0,
+     -0.3
+    ],
+    [
+     2.5,
+     0,
+     -0.9
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2039,
+  "episode_id": 18,
+  "position": 15,
+  "title": "Instrumental · off to the kitchen (walk past the bed)",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 70.5,
+  "end_override": 77.5,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 71,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 1.64,
+    "rot": [
+     0,
+     1.5707963267948966,
+     0
+    ]
+   },
+   {
+    "card_id": 72,
+    "pos": [
+     -2.55,
+     0,
+     -2.2
+    ],
+    "scale": 0.39,
+    "rot": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     1.5,
+     0,
+     -1.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      -0.9,
+      0,
+      -1.4
+     ],
+     "start": 0,
+     "end": 7
+    }
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     2.1,
+     0,
+     -0.85
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      -0.2,
+      0,
+      -0.7
+     ],
+     "start": 0,
+     "end": 7
+    },
+    "actions": [
+     {
+      "move": "skip",
+      "at": 0.2,
+      "seconds": 0.7,
+      "repeats": 8
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0,
+   "height": -0.3,
+   "include": [
+    [
+     -3,
+     1.7,
+     -1.6
+    ],
+    [
+     2.4,
+     0,
+     -1
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2040,
+  "episode_id": 18,
+  "position": 16,
+  "title": "Instrumental · into the sunny kitchen (establishing)",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 77.5,
+  "end_override": 85,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 74,
+    "pos": [
+     -2.6,
+     0.9,
+     -3.5
+    ],
+    "scale": 0.4,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -3.5,
+     0.9,
+     -3.52
+    ],
+    "scale": 0.5,
+    "rot": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -2.9,
+     0,
+     -1.2
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      -0.9,
+      0,
+      -1.8
+     ],
+     "start": 0,
+     "end": 7.5
+    }
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -3.1,
+     0,
+     -0.45
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      -1.4,
+      0,
+      -1
+     ],
+     "start": 0,
+     "end": 7.5
+    }
+   }
+  ],
+  "camera": {
+   "transition": "iris",
+   "preset": "dolly-in",
+   "size": "full",
+   "distance": 1.15,
+   "height": -0.1,
+   "dof": "off",
+   "include": [
+    [
+     -2.9,
+     0.9,
+     -3.5
+    ],
+    [
+     2.1,
+     1.85,
+     -3.1
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2041,
+  "episode_id": 18,
+  "position": 17,
+  "title": "Instrumental · Leo looks up at the big fridge",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 85,
+  "end_override": 91.54,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     -0.9,
+     0,
+     -1.8
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      0.55,
+      0,
+      -2.55
+     ],
+     "start": 0,
+     "end": 4.2
+    },
+    "turn_to": 1
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -1.4,
+     0,
+     -1
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      -0.3,
+      0,
+      -2.15
+     ],
+     "start": 0,
+     "end": 3.6
+    },
+    "rot": [
+     0,
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "move": "lookUp",
+      "at": 0.3,
+      "seconds": 2
+     },
+     {
+      "move": "hop",
+      "at": 2.33,
+      "height": 0.06,
+      "seconds": 0.6734,
+      "repeats": 3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "tilt-up",
+   "size": "full",
+   "yaw": -0.25,
+   "height": -1,
+   "include": [
+    [
+     1.2,
+     1.85,
+     -3.1
+    ],
+    [
+     2.15,
+     0,
+     -3.1
+    ],
+    [
+     2.1,
+     1.2,
+     -2.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2042,
+  "episode_id": 18,
+  "position": 18,
+  "title": "This is a fridge, nice and cold! (the door opens on a cool light)",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 91.54,
+  "end_override": 96.92,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0,
+     "open": {
+      "at": 1.6600000000000001,
+      "dur": 0.9
+     }
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     0.55,
+     0,
+     -2.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.45,
+     0
+    ],
+    "actions": [
+     {
+      "move": "greet",
+      "at": 1.26,
+      "seconds": 1.3
+     },
+     {
+      "move": "present",
+      "at": 2.66,
+      "hand": "left",
+      "seconds": 2.6
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.3,
+     0,
+     -2.15
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.3,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 2.41,
+      "height": 0.05,
+      "seconds": 0.6
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": -0.2,
+   "height": -0.3,
+   "include": [
+    [
+     1.2,
+     1.85,
+     -3.1
+    ],
+    [
+     2.15,
+     0,
+     -3.1
+    ],
+    [
+     2.1,
+     1.2,
+     -2.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2043,
+  "episode_id": 18,
+  "position": 19,
+  "title": "Oh, a fridge! Fridge, fridge! (Leo points into the cold)",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 96.92,
+  "end_override": 99.88,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0,
+     "open": {
+      "at": -10,
+      "dur": 0.9
+     }
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 69,
+    "pos": [
+     -0.3,
+     0,
+     -2.15
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.3,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.07,
+      "seconds": 0.5
+     },
+     {
+      "move": "point",
+      "at": 0.66,
+      "points": 3,
+      "height": "level",
+      "hand": "right",
+      "seconds": 1.8599999999999965
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.55,
+     0,
+     -2.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.5,
+      "nods": 2,
+      "amount": 10,
+      "seconds": 1.8
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": -0.35,
+   "height": -0.5,
+   "include": [
+    [
+     1.2,
+     1.85,
+     -3.1
+    ],
+    [
+     2.15,
+     0,
+     -3.1
+    ],
+    [
+     2.1,
+     1.2,
+     -2.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2044,
+  "episode_id": 18,
+  "position": 20,
+  "title": "Cold, cold, cold inside! (brrr!)",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 99.88,
+  "end_override": 104.88,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0,
+     "open": {
+      "at": -10,
+      "dur": 0.9,
+      "close": 4
+     }
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     0.55,
+     0,
+     -2.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.5,
+     0
+    ],
+    "look_at": 1,
+    "actions": [
+     {
+      "move": "nod",
+      "at": 1.92,
+      "nods": 2,
+      "amount": 10,
+      "seconds": 1.2
+     },
+     {
+      "move": "shiver",
+      "at": 0.38,
+      "seconds": 1.8,
+      "shakes": 3
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.3,
+     0,
+     -2.15
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "shiver",
+      "at": 0,
+      "seconds": 3.0000000000000058,
+      "shakes": 4
+     },
+     {
+      "move": "yay",
+      "at": 3.18,
+      "height": 0.04,
+      "seconds": 1.2
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": -0.1,
+   "height": -0.3,
+   "include": [
+    [
+     1.2,
+     1.85,
+     -3.1
+    ],
+    [
+     2.15,
+     0,
+     -3.1
+    ],
+    [
+     2.1,
+     1.2,
+     -2.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2045,
+  "episode_id": 18,
+  "position": 21,
+  "title": "This is a cup, take a sip! (Mommy offers the cup)",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 104.88,
+  "end_override": 110.2,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25,
+     "hold": [
+      {
+       "actor": 0,
+       "hand": "right",
+       "from": 0,
+       "to": 3.44
+      },
+      {
+       "actor": 1,
+       "hand": "left",
+       "from": 3.44,
+       "to": 99
+      }
+     ]
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     1.05,
+     0,
+     -1.6
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1.235,
+     0
+    ],
+    "look_at": 1,
+    "actions": [
+     {
+      "move": "kneel",
+      "at": 0,
+      "down": 1,
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "holdCup",
+      "at": 0.2,
+      "base": "kneel",
+      "hand": "right",
+      "lift": "yes",
+      "seconds": 3.2399999999999998
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     1.68,
+     0,
+     -1.38
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -1.907,
+     0
+    ],
+    "look_at": 0,
+    "actions": [
+     {
+      "move": "holdCup",
+      "at": 3.44,
+      "hand": "left",
+      "seconds": 30,
+      "hold": true
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0,
+   "height": -0.6
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2046,
+  "episode_id": 18,
+  "position": 22,
+  "title": "Oh, a cup! Cup, cup! (Leo shows the cup)",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 110.2,
+  "end_override": 113.32,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25,
+     "hold": [
+      {
+       "actor": 0,
+       "hand": "right",
+       "from": 0,
+       "to": 99
+      }
+     ]
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 69,
+    "pos": [
+     1.6,
+     0,
+     -1
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "holdCup",
+      "at": 0,
+      "hand": "right",
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "holdCup",
+      "at": 0.93,
+      "hand": "right",
+      "lift": "yes",
+      "seconds": 0.960000000000008
+     },
+     {
+      "move": "holdCup",
+      "at": 1.89,
+      "hand": "right",
+      "lift": "yes",
+      "seconds": 0.7
+     },
+     {
+      "move": "holdCup",
+      "at": 2.25,
+      "hand": "right",
+      "lift": "yes",
+      "seconds": 0.9000000000000057
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.45,
+     0,
+     -1.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 1.77,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.1,
+   "height": -0.35
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2047,
+  "episode_id": 18,
+  "position": 23,
+  "title": "Sip, sip, sip, sip, sip! (a sip on every \"sip\")",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 113.32,
+  "end_override": 119.26,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25,
+     "hold": [
+      {
+       "actor": 1,
+       "hand": "right",
+       "from": 0,
+       "to": 99,
+       "sip_at": [
+        0.13,
+        1.35,
+        1.85,
+        2.4499999999999997,
+        3.05
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     0.75,
+     0,
+     -1.7
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.6,
+     0
+    ],
+    "look_at": 1,
+    "actions": [
+     {
+      "move": "clap",
+      "at": 0.08,
+      "claps": 5,
+      "seconds": 3.4199999999999875
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     1.6,
+     0,
+     -1
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.35,
+     0
+    ],
+    "actions": [
+     {
+      "move": "holdCup",
+      "at": 0,
+      "hand": "right",
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "sip",
+      "at": 0,
+      "hand": "right",
+      "sips": 1,
+      "seconds": 0.85
+     },
+     {
+      "move": "sip",
+      "at": 1,
+      "hand": "right",
+      "sips": 1,
+      "seconds": 0.55
+     },
+     {
+      "move": "sip",
+      "at": 1.5,
+      "hand": "right",
+      "sips": 1,
+      "seconds": 0.5999999999999943
+     },
+     {
+      "move": "sip",
+      "at": 2.1,
+      "hand": "right",
+      "sips": 1,
+      "seconds": 0.5999999999999943
+     },
+     {
+      "move": "sip",
+      "at": 2.7,
+      "hand": "right",
+      "sips": 1,
+      "seconds": 0.8499999999999943
+     },
+     {
+      "move": "yay",
+      "at": 4.53,
+      "height": 0.05,
+      "seconds": 1.2
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": -0.1,
+   "height": -0.3
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2048,
+  "episode_id": 18,
+  "position": 24,
+  "title": "Mommy, Mommy, now I know! (a big hug)",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 119.26,
+  "end_override": 124.16,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 68,
+    "pos": [
+     1.2,
+     0,
+     -1.6
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.9,
+     0
+    ],
+    "actions": [
+     {
+      "move": "kneel",
+      "at": 0,
+      "down": 0.9,
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "hug",
+      "at": 3.12,
+      "base": "kneel",
+      "seconds": 2.6
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     2.6,
+     0,
+     -0.6
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "motion": {
+     "type": "path",
+     "to": [
+      1.75,
+      0,
+      -1.25
+     ],
+     "start": 0.2,
+     "end": 1.6
+    },
+    "turn_to": 0,
+    "actions": [
+     {
+      "move": "hug",
+      "at": 3.22,
+      "seconds": 2.4
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.2,
+   "height": -0.5
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2049,
+  "episode_id": 18,
+  "position": 25,
+  "title": "Recap · Sofa, TV… (living room)",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 124.16,
+  "end_override": 125.91,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     1,
+     0,
+     -1.2
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.6,
+     0
+    ],
+    "actions": [
+     {
+      "move": "point",
+      "at": 0,
+      "points": 1,
+      "height": "low",
+      "hand": "right",
+      "seconds": 0.8
+     },
+     {
+      "move": "point",
+      "at": 1.16,
+      "points": 1,
+      "height": "level",
+      "hand": "left",
+      "seconds": 0.8
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -0.15,
+     0,
+     -1.7
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.5,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.5,
+      "nods": 2,
+      "amount": 10,
+      "seconds": 1.15
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.15,
+   "yaw": 0.1,
+   "height": -0.2,
+   "include": [
+    [
+     -1.45,
+     0.9,
+     -3.7
+    ],
+    [
+     3.75,
+     1.35,
+     -1.3
+    ],
+    [
+     3.3,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2050,
+  "episode_id": 18,
+  "position": 26,
+  "title": "Recap · …bed and fan (bedroom)",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 125.91,
+  "end_override": 127.22,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "bedroom",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fan",
+     "pos": [
+      2.8,
+      0,
+      -0.6
+     ],
+     "rot_y": -1.1,
+     "height": 1.15,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "nightstand",
+     "pos": [
+      -2.65,
+      0,
+      -3.45
+     ],
+     "lit": true
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 71,
+    "pos": [
+     -1.4,
+     0,
+     -2.6
+    ],
+    "scale": 1.64,
+    "rot": [
+     0,
+     1.5707963267948966,
+     0
+    ]
+   },
+   {
+    "card_id": 72,
+    "pos": [
+     -2.55,
+     0,
+     -2.2
+    ],
+    "scale": 0.39,
+    "rot": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     0.6,
+     0,
+     -1.6
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "point",
+      "at": 0.05,
+      "points": 1,
+      "height": "low",
+      "hand": "right",
+      "seconds": 0.8
+     },
+     {
+      "move": "point",
+      "at": 0.83,
+      "points": 1,
+      "height": "high",
+      "hand": "left",
+      "seconds": 0.9
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -0.45,
+     0,
+     -1.55
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.6,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.5,
+      "nods": 2,
+      "amount": 10,
+      "seconds": 0.7100000000000023
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.08,
+   "yaw": 0.1,
+   "height": -0.1,
+   "include": [
+    [
+     -2.2,
+     0.95,
+     -2.6
+    ],
+    [
+     -0.65,
+     0.3,
+     -2.4
+    ],
+    [
+     2.8,
+     1.6,
+     -0.6
+    ],
+    [
+     3.1,
+     0,
+     -0.3
+    ],
+    [
+     2.5,
+     0,
+     -0.9
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2051,
+  "episode_id": 18,
+  "position": 27,
+  "title": "Recap · Fridge and cup — yes, I can! (kitchen, a proud cheer)",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 127.22,
+  "end_override": 130.86,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "kitchen",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "fridge",
+     "pos": [
+      1.65,
+      0,
+      -3.42
+     ],
+     "rot_y": 0
+    },
+    {
+     "type": "cup",
+     "pos": [
+      0.45,
+      0.9,
+      -3.42
+     ],
+     "size": 1.25,
+     "hold": [
+      {
+       "actor": 0,
+       "hand": "right",
+       "from": 0,
+       "to": 99
+      }
+     ]
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 69,
+    "pos": [
+     0.4,
+     0,
+     -2
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.5,
+     0
+    ],
+    "actions": [
+     {
+      "move": "holdCup",
+      "at": 0,
+      "hand": "right",
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "hop",
+      "at": 1.47,
+      "height": 0.07,
+      "seconds": 0.6,
+      "repeats": 2
+     },
+     {
+      "move": "nod",
+      "at": 0.96,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.8
+     }
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -0.7,
+     0,
+     -1.9
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.8,
+     0
+    ],
+    "actions": [
+     {
+      "move": "nod",
+      "at": 0.35,
+      "nods": 1,
+      "amount": 10,
+      "seconds": 0.9
+     },
+     {
+      "move": "clap",
+      "at": 2.29,
+      "claps": 2,
+      "seconds": 1.3
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "group",
+   "size": "full",
+   "yaw": -0.2,
+   "height": -0.5,
+   "include": [
+    [
+     1.2,
+     1.85,
+     -3.1
+    ],
+    [
+     2.15,
+     0,
+     -3.1
+    ],
+    [
+     2.1,
+     1.2,
+     -2.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "day",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2052,
+  "episode_id": 18,
+  "position": 28,
+  "title": "Learn and play, every day (dance together, golden light)",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 130.86,
+  "end_override": 137.86,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.55,
+     0,
+     -1.35
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.25,
+     0
+    ],
+    "look_at": 3,
+    "actions": [
+     {
+      "move": "sway",
+      "at": 0.1,
+      "beats": 4,
+      "seconds": 2.6936,
+      "arms": "low"
+     },
+     {
+      "move": "dance",
+      "at": 2.79,
+      "seconds": 2.6936
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.35,
+     0,
+     -0.85
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.2,
+     0
+    ],
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "sway",
+      "at": 0.1,
+      "beats": 4,
+      "seconds": 2.6936,
+      "arms": "up"
+     },
+     {
+      "move": "dance",
+      "at": 2.79,
+      "seconds": 2.6936
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "iris",
+   "preset": "group",
+   "size": "full",
+   "yaw": 0.05,
+   "height": -0.3
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2053,
+  "episode_id": 18,
+  "position": 29,
+  "title": "Hip, hip, hip, hooray! (hops, then the big cheer)",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 137.86,
+  "end_override": 143.6,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     0.55,
+     0,
+     -1.35
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     -0.25,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.05,
+      "seconds": 0.5
+     },
+     {
+      "move": "hop",
+      "at": 0.99,
+      "height": 0.05,
+      "seconds": 0.5
+     },
+     {
+      "move": "hop",
+      "at": 1.59,
+      "height": 0.05,
+      "seconds": 0.5
+     },
+     {
+      "move": "cheer",
+      "at": 2.48,
+      "height": 0.08,
+      "seconds": 1.3,
+      "repeats": 2
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.35,
+     0,
+     -0.85
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "rot": [
+     0,
+     0.2,
+     0
+    ],
+    "actions": [
+     {
+      "move": "hop",
+      "at": 0,
+      "height": 0.08,
+      "seconds": 0.5
+     },
+     {
+      "move": "hop",
+      "at": 0.99,
+      "height": 0.08,
+      "seconds": 0.5
+     },
+     {
+      "move": "hop",
+      "at": 1.59,
+      "height": 0.08,
+      "seconds": 0.5
+     },
+     {
+      "move": "jump",
+      "at": 2.38,
+      "height": 0.22,
+      "seconds": 1.2
+     },
+     {
+      "move": "yay",
+      "at": 3.68,
+      "height": 0.06,
+      "seconds": 1.4
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "tilt-up",
+   "size": "full",
+   "height": -1,
+   "yaw": 0.1
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2054,
+  "episode_id": 18,
+  "position": 30,
+  "title": "Outro · cosy on the sofa, waving goodbye",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 143.6,
+  "end_override": 153.5,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "seats",
+     "pos": [
+      -0.6,
+      0,
+      -3.25
+     ],
+     "seats": {
+      "a": {
+       "pos": [
+        -0.4,
+        0.42,
+        0.31
+       ]
+      },
+      "b": {
+       "pos": [
+        0.46,
+        0.42,
+        0.42
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -1.02,
+     0,
+     -3.25
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "a",
+     "lift": 0.09
+    },
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true
+     },
+     {
+      "move": "wave",
+      "at": 3,
+      "base": "sit",
+      "hand": "right",
+      "waves": 3,
+      "seconds": 2.6
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.19999999999999996,
+     0,
+     -3.25
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "b",
+     "lift": 0.06
+    },
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true,
+      "short": "yes"
+     },
+     {
+      "move": "wave",
+      "at": 2.6,
+      "base": "sitShort",
+      "hand": "left",
+      "waves": 4,
+      "seconds": 2.8
+     },
+     {
+      "move": "wave",
+      "at": 6.4,
+      "base": "sitShort",
+      "hand": "left",
+      "waves": 3,
+      "seconds": 2.4
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "cut",
+   "preset": "dolly-in",
+   "size": "full",
+   "yaw": 0.05,
+   "height": -0.2
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ },
+ {
+  "id": 2055,
+  "episode_id": 18,
+  "position": 31,
+  "title": "Outro · the warm living room (end card)",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 153.5,
+  "end_override": 164.64,
+  "setting": {
+   "scale": 1,
+   "equipment": [
+    {
+     "type": "room",
+     "style": "living",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "tv",
+     "pos": [
+      3.55,
+      0,
+      -0.55
+     ],
+     "rot_y": -1.27,
+     "on": {
+      "at": -10
+     }
+    },
+    {
+     "type": "seats",
+     "pos": [
+      -0.6,
+      0,
+      -3.25
+     ],
+     "seats": {
+      "a": {
+       "pos": [
+        -0.4,
+        0.42,
+        0.31
+       ]
+      },
+      "b": {
+       "pos": [
+        0.46,
+        0.42,
+        0.42
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "actors": [
+   {
+    "card_id": 70,
+    "pos": [
+     -0.6,
+     0,
+     -3.25
+    ],
+    "scale": 1.9,
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "card_id": 73,
+    "pos": [
+     -2.25,
+     0,
+     -3.35
+    ],
+    "scale": 0.89,
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   {
+    "card_id": 68,
+    "pos": [
+     -1.02,
+     0,
+     -3.25
+    ],
+    "scale": 1.08,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "a",
+     "lift": 0.09
+    },
+    "look_at": 3,
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true
+     }
+    ]
+   },
+   {
+    "card_id": 69,
+    "pos": [
+     -0.19999999999999996,
+     0,
+     -3.25
+    ],
+    "scale": 0.633,
+    "mouth_style": "lips",
+    "listen": 0.6734,
+    "ride": {
+     "equip": 2,
+     "seat": "b",
+     "lift": 0.06
+    },
+    "look_at": 2,
+    "actions": [
+     {
+      "move": "sitRelax",
+      "at": 0,
+      "seconds": 30,
+      "hold": true,
+      "short": "yes"
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "transition": "dissolve",
+   "preset": "group",
+   "size": "full",
+   "distance": 1.4,
+   "height": 0,
+   "dof": "off",
+   "include": [
+    [
+     -2.3,
+     0.9,
+     -3.4
+    ],
+    [
+     3.75,
+     1.35,
+     -1.3
+    ],
+    [
+     3.3,
+     0,
+     0.2
+    ]
+   ]
+  },
+  "lighting": {
+   "preset": "sunset",
+   "look": {
+    "detail": "focus",
+    "houses": "few",
+    "dressing": "none",
+    "trees": "some",
+    "birds": "none",
+    "wind": "calm",
+    "clouds": "few",
+    "river": "none",
+    "hills": "rolling"
+   }
+  },
+  "notes": "",
+  "created_at": "2026-11-28 08:46:24"
+ }
+]

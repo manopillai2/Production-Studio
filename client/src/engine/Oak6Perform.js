@@ -35,7 +35,7 @@ const resolve = (g, spec, T, u) => { const k = (spec || []).filter((q) => u >= q
   if (k.p) return V(...k.p); const a = g.actors[k.actor]; const b = boneOf(a, k.hand === 'l' ? 'lHand' : k.hand === 'r' ? 'rHand' : k.bone); if (!b) return null; return b.getWorldPosition(V()).add(V(...(k.off || [0, 0, 0]))); };
 export function post6(g, u) {
   const T = (g.shot.start_override ?? 0) + u;
-  for (const a of g.actors) { if (a.actor.bunny6 && a.body) { ears(a, T); const sh = a.actor.shiver6; if (sh && T >= sh[0] && T < sh[1]) { const f = Math.min(1, (T - sh[0]) / 0.3, (sh[1] - T) / 0.3); a.holder.rotation.z += 0.026 * Math.sin(T * Math.PI * 2 * 5.5) * f; a.holder.position.x += 0.003 * Math.sin(T * Math.PI * 2 * 5.5 + 1) * f; } } }
+  for (const a of g.actors) { if (a.actor.bunny6 && a.body) { ears(a, T); const s7 = a.actor.shiver7; if (s7) for (const [b0, b1] of s7) if (T >= b0 && T < b1) { const f = Math.min(1, (T - b0) / 0.25, (b1 - T) / 0.25); a.holder.rotation.z += 0.0087 * Math.sin(T * Math.PI * 2 * 3.0) * f; a.holder.position.x += 0.0015 * Math.sin(T * Math.PI * 2 * 3.0 + 1) * f; } /* v5: bursts only, 0.5 deg peak, 3 Hz, eased 0.25 s */ const sh = a.actor.shiver6; if (sh && T >= sh[0] && T < sh[1]) { const f = Math.min(1, (T - sh[0]) / 0.3, (sh[1] - T) / 0.3); const am = a.actor.shiverAmp ?? 1, hz = a.actor.shiverHz ?? 5.5; a.holder.rotation.z += 0.026 * am * Math.sin(T * Math.PI * 2 * hz) * f; a.holder.position.x += 0.003 * am * Math.sin(T * Math.PI * 2 * hz + 1) * f; /* shiverAmp/shiverHz: opt-in, 3 Dec rework (too much shivering) */ } } }
   for (const eq of g.equip || []) {
     const sp = eq.spec; if (!sp || typeof sp.type !== 'string' || !sp.type.startsWith('oak6')) continue;
     g.group.updateMatrixWorld(true);

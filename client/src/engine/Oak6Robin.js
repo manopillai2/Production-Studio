@@ -30,6 +30,7 @@ function oak6robin(p) {
   const wings = [-1, 1].map((d) => { const w = new THREE.Group(); w.position.set(d * 0.092 * s, 0.165 * s, -0.005 * s); g.add(w);
     const a = ball(0.062 * s, std(dark), 0.32, 0.72, 1.12); a.position.set(d * 0.006 * s, -0.035 * s, -0.025 * s); a.rotation.x = 0.35; w.add(a);
     for (let i = 0; i < 3; i++) { const f = ball(0.024 * s, std(i % 2 ? brown : dark), 0.35, 0.45, 1.7); f.position.set(d * 0.01 * s, (-0.045 - i * 0.017) * s, (-0.07 - i * 0.004) * s); f.rotation.x = 0.42; w.add(f); } return { w, d }; });
+  const cheeks = p.cheeks ? [-1, 1].map((d) => { const c = new THREE.Mesh(new THREE.CircleGeometry(0.02 * s, 14), new THREE.MeshBasicMaterial({ color: '#FF8A7A', transparent: true, opacity: 0.55, toneMapped: false, depthWrite: false })); c.position.set(d * 0.05 * s, -0.012 * s, 0.066 * s); c.rotation.y = d * 0.6; head.add(c); return c; }) : []; // 3 Dec rework: expression
   const tail = new THREE.Group(); tail.position.set(0, 0.11 * s, -0.095 * s); g.add(tail);
   for (let i = -1; i <= 1; i++) { const f = ball(0.03 * s, std(dark), 0.42, 0.18, 2.0); f.position.set(i * 0.016 * s, 0.012 * s, -0.048 * s); f.rotation.set(0.45, i * 0.2, 0); tail.add(f); }
   const legM = std('#8A4A28');
@@ -55,7 +56,7 @@ function oak6robin(p) {
     let a = 0; const tk = p.tilt || []; for (let i = 0; i < tk.length; i++) if (u >= tk[i].t) { const prev = i ? tk[i - 1].a : 0; a = prev + (tk[i].a - prev) * ease((u - tk[i].t) / 0.35); }
     head.rotation.set(0.5 * tap - 0.16 * sing + 0.35 * sleep + 0.05 * sin(u * 1.7) * (1 - sing), 0.16 * sin(u * 0.9) * (1 - sleep), a + 0.08 * sing * sin(u * 2.4));
     head.position.z = (0.03 + 0.012 * tap) * s; body.scale.y = 1 + 0.025 * sin(u * 3.2); tail.rotation.x = 0.1 * sin(u * 2.2) + 0.18 * hop + (w.fly ? 0.3 : 0);
-    const blink = sleep || (u + 0.9) % 3.1 > 2.94; for (const e of eyes) e.visible = !blink; for (const l of lids) l.visible = !!blink;
+    const happy = p.cheeks && (chirp > 0.35 || sing > 0.5) ? 1 : 0; cheeks.forEach((c) => { c.visible = !sleep; }); const blink = sleep || happy || (u + 0.9) % 3.1 > 2.94; for (const e of eyes) e.visible = !blink; for (const l of lids) l.visible = !!blink;
     legs.forEach(([l, t]) => { l.visible = t.visible = !w.fly; }); } };
 }
 export function buildOak6Robin(e) { return e.type === 'oak6robin' ? { seats: {}, ...oak6robin(e) } : null; }

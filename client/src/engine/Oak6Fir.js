@@ -18,9 +18,16 @@ function oak6fir(p) {
   const n = 44; const bulbs = []; const cols = ['#FFC878', '#FF9AA8', '#9DEBCB', '#FFE08A'];
   for (let i = 0; i < n; i++) { const k = i / (n - 1); const y = 0.1 + (H - 0.2) * k; const r = (R * (1 - k) ** 0.9 + R * 0.06) * 0.78; const a = k * PI * 2 * 5.5; const col = cols[i % 4];
     const s = glow(col, 0.1, 0); s.position.set(sin(a) * r, y, cos(a) * r); g.add(s); const b = mesh(new THREE.SphereGeometry(0.014, 8, 6), new THREE.MeshBasicMaterial({ color: col, toneMapped: false }), false); b.position.copy(s.position); g.add(b); bulbs.push({ s, b, k }); }
+  if (p.orn) { // v8 (ep 40 v6): baubles on the tips, a gold tinsel spiral and a star on top, so the fir is a proper Christmas tree
+    const oc = ['#D8283A', '#E8B040', '#3A7FD0', '#F4F2FF', '#D8283A', '#9A4FC0'];
+    for (let i = 0; i < 34; i++) { const k = 0.08 + 0.78 * rnd(i, 81); const y = H * 0.12 + (H * 0.8) * k; const r = R * (1 - k) ** 0.9 * 0.98 + 0.02; const a = rnd(i, 82) * PI * 2;
+      const b = mesh(new THREE.SphereGeometry(0.036 + 0.012 * rnd(i, 83), 10, 8), new THREE.MeshStandardMaterial({ color: oc[i % 6], roughness: 0.18, metalness: 0.55, emissive: oc[i % 6], emissiveIntensity: 0.22 }), false); b.position.set(sin(a) * r, y - 0.05, cos(a) * r); g.add(b); }
+    const tp = []; for (let i = 0; i <= 60; i++) { const k = i / 60; const a = k * PI * 2 * 4.2 + 1; const r = (R * (1 - 0.05 - k * 0.9) ** 0.9 + 0.03); tp.push(new THREE.Vector3(sin(a) * r, H * 0.1 + (H * 0.84) * k, cos(a) * r)); }
+    g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(tp), 120, 0.011, 5, false), new THREE.MeshStandardMaterial({ color: '#F0C860', roughness: 0.3, metalness: 0.7, emissive: '#7A5A10', emissiveIntensity: 0.4 }), false));
+    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.075), new THREE.MeshBasicMaterial({ color: '#FFE08A', toneMapped: false })); star.scale.set(1, 1, 0.4); star.position.set(0, H + 0.04, 0); g.add(star); g.add(at(glow('#FFE08A', 0.35, 0.6), 0, H + 0.04, 0.05)); }
   const light = new THREE.PointLight('#FFC27A', 0, 3, 1.6); light.position.set(0, H * 0.55, 0.2); g.add(light);
   free(g);
-  const top = new THREE.Vector3(OAK.FIR[0], OAK.FIR[1] + H, OAK.FIR[2]);
+  const FP = p.pos || OAK.FIR; /* opt-in pos (3 Dec rework: the tree stands in the middle of the room) */ const top = new THREE.Vector3(FP[0], FP[1] + H, FP[2]);
   return { group: g, height: H, tips: f.tips, top, pose(u) {
     let all = 0;
     bulbs.forEach(({ s, b, k }, i) => { const lit = p.wake ? clamp01((u - (p.wake.at + (p.wake.dur ?? 1.9) * k)) / 0.35) : (p.lit ?? 0); const tw = 0.9 + 0.1 * sin(u * 2 + i * 1.7); s.material.opacity = 0.85 * ease(lit) * tw; b.material.color.set(cols[i % 4]).multiplyScalar(0.18 + 0.82 * ease(lit)); if (k > 0.99) all = ease(lit); });
@@ -31,7 +38,7 @@ function oak6fir(p) {
 function oak6ribbon(p) {
   const g = new THREE.Group(); const N = 28; const geo = new THREE.BufferGeometry(); const pos = new Float32Array((N + 1) * 2 * 3); const idx = [];
   for (let i = 0; i < N; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
-  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setIndex(idx); const strip = new THREE.Mesh(geo, satin()); strip.frustumCulled = false; strip.castShadow = false; g.add(strip);
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setIndex(idx); const strip = new THREE.Mesh(geo, p.lit ? new THREE.MeshStandardMaterial({ color: '#D01830', roughness: 0.4, side: THREE.DoubleSide, flatShading: true, emissive: '#3A0308' }) : satin()); /* opt-in lit: the strip has no normals, so the satin was black from the front */ strip.frustumCulled = false; strip.castShadow = false; g.add(strip);
   const roll = new THREE.Group(); const rm = satin(); const spool = mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.075, 18), rm, false); spool.rotation.z = PI / 2; roll.add(spool); roll.add(mesh(new THREE.TorusGeometry(0.052, 0.008, 6, 18), std('#E8B23A'), false)); g.add(roll);
   free(g);
   const state = { A: new THREE.Vector3(0, 0, 0), B: new THREE.Vector3(0, 0, 0), u: 0, top: new THREE.Vector3(...(p.top || [OAK.FIR[0], OAK.FIR[1] + 0.82, OAK.FIR[2]])) };
@@ -46,7 +53,7 @@ function oak6ribbon(p) {
     pts.push(B.clone()); const curve = new THREE.CatmullRomCurve3(pts); const P = geo.attributes.position; const vis = clamp01(Lr / max(0.05, d + sag * 1.3)); const showFrac = Lr < 0.06 ? 0 : 1;
     for (let i = 0; i <= N; i++) { const k = (i / N) * (showFrac ? 1 : 0.0001); const c = curve.getPoint(k); const t = curve.getTangent(k); const side2 = new THREE.Vector3().crossVectors(t, new THREE.Vector3(0, 1, 0)); if (side2.lengthSq() < 1e-6) side2.set(1, 0, 0); side2.normalize().multiplyScalar(0.024); const tw = sin(k * 9 + u) * 0.4; side2.applyAxisAngle(t, tw);
       P.setXYZ(i * 2, c.x - side2.x, c.y - side2.y, c.z - side2.z); P.setXYZ(i * 2 + 1, c.x + side2.x, c.y + side2.y, c.z + side2.z); }
-    P.needsUpdate = true; strip.visible = showFrac > 0; roll.position.copy(A); roll.visible = p.roll !== false && (w < 0.99) && Lr < Math.max(0.7, d + 0.1); roll.rotation.y = 0.0; roll.rotation.x = u * 3 * (Lr > 0.1 && Lr < 1.2 ? 1 : 0);
+    P.needsUpdate = true; strip.visible = showFrac > 0; roll.position.copy(A); roll.visible = p.roll !== false && (w < 0.99) && Lr < Math.max(0.7, d + 0.1); roll.rotation.y = 0.0; roll.scale.setScalar(p.rollScale ?? 1); roll.rotation.x = u * 3 * (Lr > 0.1 && Lr < 1.2 ? 1 : 0);
   };
   return { group: g, invisible: true, height: 0.1, fixed: true, setEnds(A, B) { state.A.copy(A); state.B.copy(B); }, pose(u) { state.u = u; build(); } };
 }
@@ -64,4 +71,4 @@ function oak6bow(p) {
 }
 
 const BUILD = { oak6fir, oak6ribbon, oak6bow };
-export function buildOak6Fir(e) { const f = BUILD[e.type]; if (!f) return null; const eq = { seats: {}, height: 0, ...f(e) }; if (e.type === 'oak6fir') eq.group.position.set(...OAK.FIR); else if (e.type === 'oak6bow') eq.group.position.set(OAK.FIR[0], OAK.FIR[1] + (e.H ?? 0.84) - 0.02, OAK.FIR[2]); eq.fixed = true; return eq; }
+export function buildOak6Fir(e) { const f = BUILD[e.type]; if (!f) return null; const eq = { seats: {}, height: 0, ...f(e) }; const FQ = e.pos || OAK.FIR; if (e.type === 'oak6fir') eq.group.position.set(...FQ); else if (e.type === 'oak6bow') eq.group.position.set(...(e.bowAt || [FQ[0], FQ[1] + (e.H ?? 0.84) - 0.02, FQ[2]])); eq.fixed = true; return eq; }

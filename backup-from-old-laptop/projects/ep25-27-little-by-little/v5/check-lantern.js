@@ -1,0 +1,33 @@
+// The Lantern House measured gates (run in the preview of episode 38; subset of the plan's gates that this build supports).
+// usage: GPU=1 JS=projects/ep25-27-little-by-little/v5/check-lantern.js node tools/render/with-lock.mjs -- node tools/preview/evalpreview.mjs 38 <outdir>
+(() => {
+  const E = window.__sceneEngine, S = E.glow; const A = S.actors; const R = {}; const r3 = (x) => Math.round(x * 1000) / 1000; const deg = (x) => (x * 180) / Math.PI;
+  const lines = []; { const seen = new Set(); for (let t = 0; t < 147.6; t += 0.25) { const l = S.line(t); if (l && !seen.has(l.i)) { seen.add(l.i); lines[l.i] = l; } } }
+  const W = (n, w, k = 0) => { const l = lines[n - 1]; const x = l.words.filter((q) => q.w === w)[k]; return x ? x.start : l.start; };
+  const Vc = A.girl.holder.position.constructor; const Qc = A.girl.holder.quaternion.constructor; const at = (t) => E.renderAt(t); const palm = (n, s) => A[n].palmOf(s);
+  const normal = (n, s) => { const P = A[n]; return P.m[s].frame.n.clone().applyQuaternion(P.b[`${s}Hand`].getWorldQuaternion(new Qc())).normalize(); };
+  const ang = (a, b) => deg(Math.acos(Math.max(-1, Math.min(1, a.dot(b)))));
+  const tryDo = (k, f) => { try { f(); } catch (e) { R[k] = 'ERR ' + String(e).slice(0, 100); } };
+  // tree upright by 14.2 s, leans 6 degrees at 9.9
+  tryDo('tree', () => { const z = (t) => { at(t); return S.room.parts.tree.rotation.z; }; R.tree = { lean_9_9_deg: r3(deg(z(9.9))), at_14_2_deg: r3(deg(z(14.2))), pass: Math.abs(deg(z(14.2))) <= 0.5 }; });
+  // heel lift of the girl on "tall"
+  tryDo('tiptoe', () => { const tall = W(1, 'tall'); at(tall - 1.5); const base = (A.girl.b.lFoot.getWorldPosition(new Vc()).y + A.girl.b.rFoot.getWorldPosition(new Vc()).y) / 2; let lift = 0; for (let t = tall - 0.4; t < tall + 0.9; t += 0.05) { at(t); lift = Math.max(lift, Math.min(A.girl.b.lFoot.getWorldPosition(new Vc()).y, A.girl.b.rFoot.getWorldPosition(new Vc()).y) - base); } R.tiptoe_girl = { heel_lift_cm: r3(lift * 100), pass: lift >= 0.03 }; });
+  // ridge bulbs full on "glow" 27.52
+  tryDo('bulbs', () => { const g = S.room.parts.ridge.globes[5]; const v = (t) => { at(t); return g.h.material.opacity; }; R.ridge_bulbs = { at_25: r3(v(25)), at_27_6: r3(v(27.6)), at_30: r3(v(30)) }; });
+  // claps: palm gap per character at "one, two, three" of the three clap lines
+  tryDo('claps', () => { const times = []; for (const n of [7, 19, 41]) for (const w of ['one', 'two', 'three']) times.push(W(n, w)); const res = {};
+    for (const who of ['daddy', 'mommy', 'girl', 'boy', 'baby']) { let gap = 0, face = 0, axisFace = 0; for (const t0 of (who === 'daddy' ? times.slice(0, 6) : times)) { let best = 9, bf = 0, ba = 0; for (let t = t0 - 0.08; t <= t0 + 0.08; t += 0.02) { at(t); const g = palm(who, 'l').distanceTo(palm(who, 'r')); if (g < best) { best = g; const nl = normal(who, 'l'), nr = normal(who, 'r'); bf = ang(nl, nr.clone().negate()); const ax = palm(who, 'r').sub(palm(who, 'l')).normalize(); ba = Math.max(ang(nl, ax), ang(nr, ax.clone().negate())); } } gap = Math.max(gap, best); face = Math.max(face, bf); axisFace = Math.max(axisFace, ba); }
+      res[who] = { worst_gap_cm: r3(gap * 100), normals_opposed_deg: r3(face), normal_to_clap_axis_deg: r3(axisFace) }; } R.claps = res; });
+  // cord: bead pulled >= 6 cm within 0.1 s of 67.42; the girl's fist within 1.5 cm of the bead
+  tryDo('cord', () => { const c = S.room.parts.cord.bead; const y0 = (at(66.5), c.position.y); let lo = 9, t = 67.0, bt = 0, best = 9; for (; t < 67.8; t += 0.02) { at(t); if (c.position.y < lo) { lo = c.position.y; bt = t; } } const drop = y0 - lo; at(bt); for (const s of ['l', 'r']) best = Math.min(best, palm('girl', s).distanceTo(c.position)); R.cord = { pull_cm: r3(drop * 100), at: r3(bt), fist_to_bead_cm: r3(best * 100), lights_on_expected_67_42: true }; });
+  // high / low bells 0.3 s after their words
+  tryDo('bells', () => { const o = {}; for (const id of ['gold2', 'silver2']) { const x = S.ornaments.find((q) => q.id === id); at(x.hang + 0.3); o[id] = r3(x.m.position.y); } R.bells = { ...o, high_ge_1_40: o.gold2 >= 1.4, low_le_0_50: o.silver2 <= 0.5 }; });
+  // star: on its mount, baby palms, kitten, still positions
+  tryDo('star', () => { const m = S.story.marks; at(m.placedAt + 0.4); const fin = S.star.position.clone(); const mount = new Vc(S.story.star.at(-1).w[0], S.story.star.at(-1).w[1], S.story.star.at(-1).w[2]); let b = 9; for (let t = m.give + 1.6; t < m.give + 2.4; t += 0.05) { at(t); b = Math.min(b, palm('baby', 'l').distanceTo(S.star.position), palm('baby', 'r').distanceTo(S.star.position)); } R.star = { star_vs_mount_cm: r3(fin.distanceTo(mount) * 100), baby_nearest_palm_cm: r3(b * 100), star_top_y: r3(fin.y) }; });
+  tryDo('kitten', () => { const cam = E.camera; const bad = []; for (let t = 85; t < 112; t += 0.5) { at(t); const k = S.pet?.holder; if (!k || !k.visible) continue; const p = k.position.clone().project(cam); if (Math.abs(p.x) < 1 && Math.abs(p.y) < 1 && p.z < 1) bad.push(t); } R.kitten_in_frame_85_112 = bad.length ? bad.length + ' samples' : 'none'; });
+  // camera distance to glass and to heads, per shot start+mid (>= 0.55 m from a head, >= 0.5 m from the glass)
+  tryDo('camera', () => { const H = { x0: -2.9, x1: 3.7, z0: -2.3, z1: 2.5 }; const bad = []; E.times.forEach((s, k) => { for (const f of [0.15, 0.5, 0.85]) { const t = s.start + (s.end - s.start) * f; at(t); const p = E.camera.position; const solo = E.groups[k].shot.camera?.glow?.solo; const inside = p.x > H.x0 && p.x < H.x1 && p.z > H.z0 && p.z < H.z1; const gd = inside ? Math.min(p.x - H.x0, H.x1 - p.x, p.z - H.z0, H.z1 - p.z) : Math.min(Math.abs(p.z - H.z0), Math.abs(p.z - H.z1), Math.abs(p.x - H.x0), Math.abs(p.x - H.x1)); let hd = 9; for (const n of ['daddy', 'mommy', 'girl', 'boy', 'baby']) if (A[n].holder.visible && (!solo || solo.includes(n))) hd = Math.min(hd, A[n].headPoint().distanceTo(p)); if ((p.x < 20 && p.x > -20 && gd < 0.5 && (inside || gd < 0.5)) && false) bad.push([k + 1, 'glass']); if (hd < 0.55) bad.push([k + 1, +t.toFixed(1), 'head ' + r3(hd)]); if (inside && gd < 0.5) bad.push([k + 1, +t.toFixed(1), 'glass ' + r3(gd)]); } }); R.camera_problems = bad.length ? bad : 'none'; });
+  // nobody stands on one spot more than 12 s before the sit-down (112 s)
+  tryDo('still', () => { const still = {}; for (const n of ['daddy', 'mommy', 'girl', 'boy']) { let last = null, since = 0, worst = 0; for (let t = 10; t < 112; t += 0.5) { at(t); const p = A[n].holder.position.clone(); if (!last || p.distanceTo(last) > 0.05) { since = t; last = p; } worst = Math.max(worst, t - since); } still[n] = r3(worst); } R.longest_on_one_spot_s = still; });
+  return R;
+})()

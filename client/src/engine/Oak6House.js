@@ -13,7 +13,7 @@ const ph = (i) => OAK.theta0 + (i * 2 * PI) / OAK.N; const AP = OAK.R * cos(PI /
 const honey = () => new THREE.MeshStandardMaterial({ map: plankTex('o6plank', '#D39A58', 'rgba(70,35,12,0.55)', [0.5, 0.5]), roughness: 0.8, side: THREE.DoubleSide });
 const roofTex = () => tex('o6shingle', 256, 256, (g, w, h) => { g.fillStyle = '#7C4B3E'; g.fillRect(0, 0, w, h); for (let r = 0; r < 8; r++) for (let c = -1; c < 8; c++) { const x = c * 36 + (r % 2) * 18, y = r * 32; g.fillStyle = ['#8A5546', '#74443A', '#93604E'][(r + c + 9) % 3]; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 34, y); g.lineTo(x + 34, y + 20); g.quadraticCurveTo(x + 17, y + 44, x, y + 20); g.closePath(); g.fill(); g.strokeStyle = 'rgba(40,18,10,0.5)'; g.lineWidth = 2; g.stroke(); } }, [3, 2]);
 const arch = (w, h) => { const s = new THREE.Shape(); s.moveTo(-w / 2, 0); s.lineTo(w / 2, 0); s.lineTo(w / 2, h - w / 2); s.absarc(0, h - w / 2, w / 2, 0, PI, false); s.lineTo(-w / 2, 0); return s; };
-const panel = (hole) => { const s = new THREE.Shape(); s.moveTo(-FW / 2 - 0.01, 0); s.lineTo(FW / 2 + 0.01, 0); s.lineTo(FW / 2 + 0.01, WH); s.lineTo(-FW / 2 - 0.01, WH); s.lineTo(-FW / 2 - 0.01, 0);
+const panel = (hole, FW = 2 * OAK.R * sin(PI / OAK.N), WH = OAK.WH) => { const s = new THREE.Shape(); s.moveTo(-FW / 2 - 0.01, 0); s.lineTo(FW / 2 + 0.01, 0); s.lineTo(FW / 2 + 0.01, WH); s.lineTo(-FW / 2 - 0.01, WH); s.lineTo(-FW / 2 - 0.01, 0);
   if (hole === 'win') { const h = new THREE.Path(); h.absarc(0, WIN.sill + WIN.D / 2, WIN.D / 2, 0, PI * 2, true); s.holes.push(h); }
   if (hole === 'door') { const a = arch(DOOR.w, DOOR.h); const h = new THREE.Path(); h.moveTo(-DOOR.w / 2, 0.0); h.lineTo(-DOOR.w / 2, DOOR.h - DOOR.w / 2); h.absarc(0, DOOR.h - DOOR.w / 2, DOOR.w / 2, PI, 0, true); h.lineTo(DOOR.w / 2, 0.0); h.lineTo(-DOOR.w / 2, 0.0); s.holes.push(h); void a; }
   const geo = new THREE.ExtrudeGeometry(s, { depth: 0.16, bevelEnabled: false, curveSegments: 28 }); geo.translate(0, 0, -0.08); return geo; };
@@ -21,15 +21,16 @@ const tube = (pts, r, m, seg = 40) => mesh(new THREE.TubeGeometry(new THREE.Catm
 const arcPts = (cx, y, cz, r, a0, a1, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * i / n; return new THREE.Vector3(cx + sin(a) * r, y, cz + cos(a) * r); });
 
 function oak6house(p) {
+  const R = p.v7 ? 2.9 : OAK.R, WH = p.v7 ? 2.3 : OAK.WH, AP = R * cos(PI / OAK.N), FW = 2 * R * sin(PI / OAK.N); // v7 (3 Dec 2026, ep 40 v5): a bigger cabin (R 2.9, walls 2.3 m), closed ceiling, no cut walls
   const g = new THREE.Group(); const honeyM = honey(); const dark = std('#5E3F2A'); const iron = std('#2C2A2E', { metalness: 0.5, roughness: 0.5 });
   g.position.y = 0;
   // floor, trim
-  const floor = mesh(new THREE.CylinderGeometry(OAK.R, OAK.R, 0.3, 10), new THREE.MeshStandardMaterial({ map: plankTex('o6floor', '#C48C52', 'rgba(70,35,12,0.6)', [2, 2]), roughness: 0.7 }), false); floor.rotation.y = OAK.theta0 + PI / OAK.N; floor.position.set(CX, FL - 0.15, CZ); g.add(floor);
+  const floor = mesh(new THREE.CylinderGeometry(R, R, 0.3, 10), new THREE.MeshStandardMaterial({ map: plankTex('o6floor', '#C48C52', 'rgba(70,35,12,0.6)', [2, 2]), roughness: 0.7 }), false); floor.rotation.y = OAK.theta0 + PI / OAK.N; floor.position.set(CX, FL - 0.15, CZ); g.add(floor);
   // wall panels
   const facets = []; const win = new THREE.Group(); const doorG = new THREE.Group();
   for (let i = 0; i < OAK.N; i++) {
     const a = ph(i); const pg = new THREE.Group(); pg.position.set(CX + sin(a) * AP, FL, CZ + cos(a) * AP); pg.rotation.y = a;
-    const m = mesh(panel(i === 0 ? 'win' : i === 1 ? 'door' : null), honeyM, false); pg.add(m);
+    const m = mesh(panel(i === 0 ? 'win' : i === 1 ? 'door' : null, FW, WH), honeyM, false); pg.add(m);
     // snow line at the foot, a dark sill band at the top
     const top = at(mesh(new THREE.BoxGeometry(FW + 0.04, 0.09, 0.22), dark, false), 0, WH + 0.02, 0); pg.add(top);
     if (i !== 1) { const sn = at(mesh(new THREE.SphereGeometry(0.3, 10, 6), snowM(), false), 0, 0.02, 0.1); sn.scale.set(2.5, 0.35, 1.0); pg.add(sn); }
@@ -55,16 +56,19 @@ function oak6house(p) {
     doorG.add(at(mesh(new THREE.SphereGeometry(0.03, 8, 6), new THREE.MeshStandardMaterial({ color: '#E2B54A', metalness: 0.8, roughness: 0.3 }), false), DOOR.w - 0.12, 0.6, 0.06));
     const arc = tube(Array.from({ length: 16 }, (_, i) => { const a = PI * i / 15; return new THREE.Vector3(cos(a) * (DOOR.w / 2 + 0.03), DOOR.h - DOOR.w / 2 + sin(a) * (DOOR.w / 2 + 0.03), 0.09); }), 0.03, dark, 20); f.add(arc); }
   // interior shell (smartCut shots only): an open cylinder drawn from the inside only, a little wider than the cabin, so the gap left by a hidden front wall shows more wall, never sky or snow
-  const shellM = honeyM.clone(); shellM.side = THREE.BackSide; const shell = new THREE.Mesh(new THREE.CylinderGeometry(OAK.R * 1.28, OAK.R * 1.28, WH + 3.0, 10, 1, true), shellM); shell.rotation.y = OAK.theta0 + PI / OAK.N; shell.position.set(CX, FL - 1.5 + (WH + 3.0) / 2, CZ); shell.visible = false; g.add(shell);
+  const shellM = honeyM.clone(); shellM.side = THREE.BackSide; const shell = new THREE.Mesh(new THREE.CylinderGeometry(R * 1.28, R * 1.28, WH + 3.0, 10, 1, true), shellM); shell.rotation.y = OAK.theta0 + PI / OAK.N; shell.position.set(CX, FL - 1.5 + (WH + 3.0) / 2, CZ); shell.visible = false; g.add(shell);
   // roof: shingles with a thick snow cap
   const roof = new THREE.Group(); roof.position.set(CX, FL + WH + 0.08, CZ); g.add(roof);
-  const cone = new THREE.Mesh(new THREE.ConeGeometry(OAK.R * 1.2, 1.5, 10, 1, true), new THREE.MeshStandardMaterial({ map: roofTex(), roughness: 0.75, side: THREE.DoubleSide })); cone.rotation.y = OAK.theta0 + PI / OAK.N; cone.position.y = 0.75; roof.add(cone);
-  const cap = new THREE.Mesh(new THREE.ConeGeometry(OAK.R * 1.2 * 0.78, 1.5 * 0.78, 10, 1, true), snowM()); cap.material.side = THREE.DoubleSide; cap.rotation.y = cone.rotation.y; cap.scale.set(1.05, 1.03, 1.05); cap.position.y = 1.5 - 0.75 * 0.78 + 0.04; roof.add(cap);
-  for (let i = 0; i < 10; i++) { const a = OAK.theta0 + PI / OAK.N + i * 2 * PI / 10; const pil = at(mesh(new THREE.SphereGeometry(0.3, 12, 8), snowM(), false), sin(a) * OAK.R * 1.2 * 0.78 * 0.96, 1.5 - 1.5 * 0.78 + 0.1, cos(a) * OAK.R * 1.2 * 0.78 * 0.96); pil.scale.set(1.0, 0.55, 1.0); roof.add(pil); }
+  const cone = new THREE.Mesh(new THREE.ConeGeometry(R * 1.2, 1.5, 10, 1, true), new THREE.MeshStandardMaterial({ map: roofTex(), roughness: 0.75, side: THREE.DoubleSide })); cone.rotation.y = OAK.theta0 + PI / OAK.N; cone.position.y = 0.75; roof.add(cone);
+  const cap = new THREE.Mesh(new THREE.ConeGeometry(R * 1.2 * 0.78, 1.5 * 0.78, 10, 1, true), snowM()); cap.material.side = THREE.DoubleSide; cap.rotation.y = cone.rotation.y; cap.scale.set(1.05, 1.03, 1.05); cap.position.y = 1.5 - 0.75 * 0.78 + 0.04; roof.add(cap);
+  for (let i = 0; i < 10; i++) { const a = OAK.theta0 + PI / OAK.N + i * 2 * PI / 10; const pil = at(mesh(new THREE.SphereGeometry(0.3, 12, 8), snowM(), false), sin(a) * R * 1.2 * 0.78 * 0.96, 1.5 - 1.5 * 0.78 + 0.1, cos(a) * R * 1.2 * 0.78 * 0.96); pil.scale.set(1.0, 0.55, 1.0); roof.add(pil); }
   const chim = at(mesh(new THREE.BoxGeometry(0.4, 0.8, 0.4), std('#6E5A56')), 1.1, 0.55, 0.2); roof.add(chim); roof.add(at(mesh(new THREE.BoxGeometry(0.46, 0.1, 0.46), snowM(), false), 1.1, 0.98, 0.2));
+  if (p.v7) { // closed plank ceiling (a cone with a small apex) so no shot ever sees the open gap under the roof
+    const ceilM = honeyM.clone(); ceilM.side = THREE.DoubleSide; const ceil = new THREE.Mesh(new THREE.ConeGeometry(R * 1.02, 0.9, 10, 1, true), ceilM); ceil.rotation.y = OAK.theta0 + PI / OAK.N; ceil.position.set(CX, FL + WH + 0.45, CZ); ceil.userData.noCast = true; g.add(ceil);
+    for (let i = 0; i < 10; i++) { const a = OAK.theta0 + i * 2 * PI / 10; g.add(tube([new THREE.Vector3(CX + sin(a) * R * 0.98, FL + WH, CZ + cos(a) * R * 0.98), new THREE.Vector3(CX, FL + WH + 0.9, CZ)], 0.04, dark, 6)); } }
   // deck, solid railing wall, posts
   const [dx, dz, dr] = OAK.deck; const deck = mesh(new THREE.CylinderGeometry(dr, dr, 0.14, 30), new THREE.MeshStandardMaterial({ map: plankTex('o6deck', '#BF8A50', 'rgba(60,30,10,0.6)', [2, 2]), roughness: 0.8 }), false); deck.position.set(dx, FL - 0.07, dz); g.add(deck);
-  const dopen = atan2(CX - dx, CZ - dz); const arcLen = 2 * PI - 1.0; const a0 = dopen + 0.5;
+  const dopen = atan2(CX - dx, CZ - dz); const arcLen = 2 * PI - (p.railGap ?? 1.0); const a0 = dopen + 0.5;
   const railSegs = []; const NS = 14; // the railing is built in segments: a cutaway shot hides the segments between the camera and the room (like the walls)
   for (let k = 0; k < NS; k++) { const s0 = a0 + (arcLen * k) / NS, s1 = a0 + (arcLen * (k + 1)) / NS; const sg = new THREE.Group();
     const rw = new THREE.Mesh(new THREE.CylinderGeometry(dr - 0.05, dr - 0.05, OAK.RAIL, 6, 1, true, s0, s1 - s0), honeyM); rw.position.set(dx, FL + OAK.RAIL / 2, dz); rw.castShadow = false; sg.add(rw);
@@ -78,29 +82,29 @@ function oak6house(p) {
   // interior: rug, cushions, lanterns, light cord
   const rug = new THREE.Mesh(new THREE.CircleGeometry(1.25, 48), new THREE.MeshStandardMaterial({ map: tex('o6rug', 256, 256, (c, w, h) => { c.fillStyle = '#F2E6CF'; c.fillRect(0, 0, w, h); c.lineWidth = 12; for (const [r, col] of [[120, '#2E8C8A'], [96, '#E6B04A'], [72, '#F2E6CF'], [48, '#2E8C8A'], [24, '#E6B04A']]) { c.strokeStyle = col; c.beginPath(); c.arc(128, 128, r, 0, 7); c.stroke(); } }), roughness: 1 })); rug.rotation.x = -PI / 2; rug.position.set(0, FL + 0.012, -0.6); rug.receiveShadow = true; g.add(rug);
   const cush = (x, z, c, ry) => { const m = mesh(new THREE.SphereGeometry(0.2, 18, 10), new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.9, sheen: 1, sheenColor: new THREE.Color(c).lerp(new THREE.Color('#ffffff'), 0.5) }), false); m.scale.set(1, 0.34, 1); m.position.set(x, FL + 0.07, z); m.rotation.y = ry; g.add(m); };
-  cush(-0.9, -0.1, '#E6B04A', 0.4); cush(-0.45, -0.25, '#2E8C8A', -0.3);
+  cush(-0.9, -0.1, '#E6B04A', 0.4); cush(-0.45, -0.25, '#2E8C8A', -0.3); if (p.v7) { cush(-0.62, -1.55, '#E6B04A', 0.4); cush(-0.62, -1.55, '#D8504A', 0.9); }
   const lanM = new THREE.MeshStandardMaterial({ color: '#FFE0A0', emissive: '#FFA83C', emissiveIntensity: 1.2 }); const lans = [];
   [[-1.4, -0.4], [1.3, -0.6], [0.2, -1.6]].forEach(([x, z], i) => { const l = new THREE.Group(); l.position.set(x, FL + 1.55 + 0.2 * (i % 2), z); l.add(at(mesh(new THREE.CylinderGeometry(0.003, 0.003, 0.5, 4), iron, false), 0, 0.33, 0)); l.add(mesh(new THREE.CylinderGeometry(0.09, 0.07, 0.17, 8), lanM, false)); l.add(at(mesh(new THREE.ConeGeometry(0.11, 0.08, 8), std('#B5703A', { metalness: 0.6, roughness: 0.4 }), false), 0, 0.12, 0)); const gl = glow('#FFB860', 0.9, 0.5); l.add(gl); g.add(l); lans.push(gl); });
-  const cord = new THREE.Group(); cord.position.set(-0.55, FL + 1.55, 0.75); g.add(cord); cord.add(at(mesh(new THREE.CylinderGeometry(0.006, 0.006, 1.0, 5), std('#E8D8B8'), false), 0, -0.5, 0)); const toggle = at(mesh(new THREE.CapsuleGeometry(0.02, 0.06, 4, 8), std('#C98A3C'), false), 0, -1.04, 0); cord.add(toggle); cord.userData.base = cord.position.y;
+  const cord = new THREE.Group(); cord.position.set(...(p.cordAt || [-0.55, FL + 1.55, 0.75])); /* opt-in cordAt (3 Dec rework: the cord hangs in the middle of the room) */ g.add(cord); cord.add(at(mesh(new THREE.CylinderGeometry(0.006, 0.006, 1.0, 5), std('#E8D8B8'), false), 0, -0.5, 0)); const toggle = at(mesh(new THREE.CapsuleGeometry(0.02, 0.06, 4, 8), std('#C98A3C'), false), 0, -1.04, 0); cord.add(toggle); cord.userData.base = cord.position.y;
   free(g); flat(g); [floor, rug].forEach((m) => { m.receiveShadow = true; });
   const eq = { group: g, height: 0, fixed: true, facets, points: {}, pose(u) {
     const wo = p.win?.open; const kk = wo ? ease((u - wo.at) / (wo.dur ?? 1.2)) : 0; const sash = win.userData.sash; win.rotation.y = -kk * (wo?.deg ?? 100) * PI / 180; // opens OUTWARD (v2 rework): the leaf never swings into the room
-    const dO = p.door?.open; doorG.rotation.y = dO ? -ease((u - dO.at) / (dO.dur ?? 1.2)) * (dO.deg ?? 100) * PI / 180 : 0;
+    const dO = p.door?.open; doorG.rotation.y = dO ? -(ease((u - dO.at) / (dO.dur ?? 1.2)) - (dO.shut != null ? ease((u - dO.shut) / 0.8) : 0)) * (dO.deg ?? 100) * PI / 180 : 0;
     const gl = keyed(p.glow, u, 0.7); win.userData.spill.material.opacity = Math.min(0.2, p.spill ?? 0.35) * gl; win.userData.inGlow.material.opacity = Math.min(0.12, (p.inGlow ?? 0) * 0.3) * gl; lanM.emissiveIntensity = 0.5 + 0.9 * gl; lans.forEach((l, i) => { l.material.opacity = 0.18 + 0.4 * gl * (0.92 + 0.08 * sin(u * 3 + i * 2)); });
     const c = p.cord; const d = c ? 0.06 * sin(PI * clamp01((u - c.at) / 0.8)) : 0; toggle.position.y = -1.04 - d; cord.children[0].scale.y = 1 + d; cord.children[0].position.y = -0.5 - d / 2;
     g.updateMatrixWorld(true); eq.points.latch = win.userData.latch.getWorldPosition(new THREE.Vector3());
     const cut = new Set(p.cut || []); facets.forEach((f, i) => { f.visible = !cut.has(i); }); roof.visible = p.roof !== false; frost.visible; },
-  onCamera(cam) { railSegs.forEach((sg) => { sg.visible = true; }); if (p.smartCut) return smartCut(cam); if (!p.cutaway) return; if (p.railCut !== false) { const ca = atan2(cam.position.x - OAK.deck[0], cam.position.z - OAK.deck[1]); railSegs.forEach((sg) => { const d = abs(((sg.userData.mid - ca + 3 * PI) % (2 * PI)) - PI); if (d < 0.95) sg.visible = false; }); } const cx = cam.position.x - CX, cz = cam.position.z - CZ; if (hypot(cx, cz) < OAK.R + 0.05) return; const keep = new Set(p.keep || []); const l = hypot(cx, cz); facets.forEach((f, i) => { if (keep.has(i)) return; const a = ph(i); if ((sin(a) * cx + cos(a) * cz) / l > 0.3) f.visible = false; }); } };
+  onCamera(cam) { railSegs.forEach((sg) => { sg.visible = true; }); if (p.smartCut) return smartCut(cam); if (!p.cutaway) return; if (p.railCut !== false) { const ca = atan2(cam.position.x - OAK.deck[0], cam.position.z - OAK.deck[1]); railSegs.forEach((sg) => { const d = abs(((sg.userData.mid - ca + 3 * PI) % (2 * PI)) - PI); if (d < 0.95) sg.visible = false; }); } const cx = cam.position.x - CX, cz = cam.position.z - CZ; if (hypot(cx, cz) < R + 0.05) return; const keep = new Set(p.keep || []); const l = hypot(cx, cz); facets.forEach((f, i) => { if (keep.has(i)) return; const a = ph(i); if ((sin(a) * cx + cos(a) * cz) / l > 0.3) f.visible = false; }); } };
   // 3 Dec 2026 (user feedback: shots inside the house showed the outside): the SMART cutaway hides ONLY the wall panels that stand between the lens and the people
   // (a fan of sight lines from the lens to points around the room centre, from the floor to head height), never the panels beside the view, so the walls keep closing the room.
   const smartRay = new THREE.Raycaster(); const smartTo = new THREE.Vector3(), smartDir = new THREE.Vector3(), smartFwd = new THREE.Vector3();
   const smartCache = []; const smartMeshes = (f, i) => smartCache[i] || (smartCache[i] = (() => { const l = []; f.traverse((o) => { if (o.isMesh && !o.isSprite && !(o.material && o.material.transparent)) l.push(o); }); return l; })());
-  function smartCut(cam) { facets.forEach((f) => { f.visible = true; }); shell.visible = false; g.updateMatrixWorld(true); const cx = cam.position.x - CX, cz = cam.position.z - CZ; if (hypot(cx, cz) < OAK.R - 0.35) return; /* lens already inside the room: nothing to hide */
+  function smartCut(cam) { facets.forEach((f) => { f.visible = true; }); shell.visible = false; g.updateMatrixWorld(true); const cx = cam.position.x - CX, cz = cam.position.z - CZ; if (hypot(cx, cz) < R - 0.35) return; /* lens already inside the room: nothing to hide */
     if (p.inLens === true) { /* 3 Dec: a lens OUTSIDE the cabin sees sky and snow past the cut walls; bring it just inside the circle along its own view and widen the lens so the framing of the people stays about the same */
       const RIN = AP - 0.55; const fw = cam.getWorldDirection(new THREE.Vector3()); const px = cam.position.x - CX, pz = cam.position.z - CZ; const bq = fw.x * px + fw.z * pz, cq = px * px + pz * pz - RIN * RIN; const fh = fw.x * fw.x + fw.z * fw.z;
       if (cq > 0 && fh > 1e-4) { const disc = bq * bq - fh * cq; if (disc > 0) { const dl = (-bq - Math.sqrt(disc)) / fh; if (dl > 0 && dl < 4) { const s0 = Math.max(dl + 0.6, -(px * fw.x + pz * fw.z) / Math.sqrt(fh)); cam.position.addScaledVector(fw, dl); const k = s0 / Math.max(0.4, s0 - dl); const nf = 2 * Math.atan(Math.tan(cam.fov * PI / 360) * k) * 180 / PI; cam.fov = Math.min(Math.max(cam.fov, nf), p.maxFov ?? 62); cam.updateProjectionMatrix(); cam.updateMatrixWorld(true); } } } }
-    if (hypot(cam.position.x - CX, cam.position.z - CZ) < OAK.R - 0.15) return;
-    shell.visible = true; shell.scale.set(Math.min(1.5, Math.max(1, hypot(cam.position.x - CX, cam.position.z - CZ) * 1.03 / (OAK.R * 1.28))), 1, Math.min(1.5, Math.max(1, hypot(cam.position.x - CX, cam.position.z - CZ) * 1.03 / (OAK.R * 1.28))));
+    if (hypot(cam.position.x - CX, cam.position.z - CZ) < R - 0.15) return;
+    shell.visible = true; shell.scale.set(Math.min(1.5, Math.max(1, hypot(cam.position.x - CX, cam.position.z - CZ) * 1.03 / (R * 1.28))), 1, Math.min(1.5, Math.max(1, hypot(cam.position.x - CX, cam.position.z - CZ) * 1.03 / (R * 1.28))));
     cam.getWorldDirection(smartFwd); smartFwd.y = 0; smartFwd.normalize(); const sideX = smartFwd.z, sideZ = -smartFwd.x; const along = Math.max(0.5, -(cx * smartFwd.x + cz * smartFwd.z)); // distance from the lens to the room axis, along the view
     const spread = p.smartSpread ?? 1.0; const hide = new Set();
     for (const lat of [-spread, -spread / 2, 0, spread / 2, spread]) for (const h of [0.25, 0.9, 1.6]) for (const dz of [-0.4, 0.4]) {
