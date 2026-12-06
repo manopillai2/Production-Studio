@@ -25,7 +25,7 @@ const opusDirected = (() => { try { for (const f of fs.readdirSync(proj, { recur
 const mode = role !== 'creative_director' ? '' : opusDirected
   ? 'CORRECTIONS ONLY: the Opus director already directed this production. Keep its concept, plan and identity; plan only the fixes that the user feedback and the review ask for. Do not redesign.'
   : 'COMPLETE NEW WORK: the Opus director never directed this production. Treat the rework as a brand-new film direction (new concept, world, camera language, choreography, performance); do not polish the old version. Keep only the song and approved identities.';
-const id = `${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}-${role}`;
+const id = `${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}-${role}${opt('tag') ? `-${opt('tag')}` : ''}`; // --tag keeps parallel passes of the same second apart
 const md = `# Handoff ${id}
 
 | Field | Value |

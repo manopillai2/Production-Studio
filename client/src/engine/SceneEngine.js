@@ -22,10 +22,14 @@ import { GlowStage as GlowStage1 } from './glow1/Glow.js'; // Version 1 of "Litt
 import { BellsStage } from './Bells.js'; // "Ring Your Little Bells" (opt-in: setting.bells)
 import { Bells2Stage } from './Bells2.js'; // "Ring Your Little Bells" Version 2 (opt-in: setting.bells2)
 import { Santa2Stage } from './Santa2.js'; // "Where Is Santa?" Version 2 (opt-in: setting.santa2)
+import { GlowStage as Glow7Stage } from './Glow7.js'; // Little by Little Version 7 "Studio Quality" (opt-in: setting.glow7)
 import { GlowStage as Glow6Stage } from './Glow6.js'; // Little by Little Version 6 "The Lantern House" (opt-in: setting.glow6)
 import { GlowStage as Glow5Stage } from './Glow5.js'; // Little by Little Version 5 (opt-in: setting.glow5)
+import { Santa7Stage } from './Santa7.js'; // Where Is Santa? V5 "Peekaboo Valley" (episode 4, opt-in: setting.santa7)
+import { Bells4Stage } from './Bells4.js'; // Ring Your Little Bells V4 (episode 3, opt-in: setting.bells4)
 import { Bells3Stage } from './Bells3.js'; // Ring Your Little Bells Version 3 (opt-in: setting.bells3)
 import { Santa5Stage } from './Santa5.js'; // "Where Is Santa?" Version 5 (opt-in: setting.santa5)
+import { Santa8Stage } from './Santa8.js'; // ep 42 technical fixes (opt-in: setting.santa8, extends Santa6)
 import { Santa6Stage } from './Santa6.js'; // "Where Is Santa?" Version 6 (opt-in: setting.santa6)
 import { Santa4Stage } from './Santa4.js'; // "Where Is Santa?" Version 4 (opt-in: setting.santa4)
 import { Santa3Stage } from './Santa3.js'; // "Where Is Santa?" Version 3 (opt-in: setting.santa3)
@@ -33,6 +37,8 @@ import { buildDen } from './Den.js'; // Christmas Tree V5 'The Lantern Tree' (op
 import { buildXmas5 } from './Xmas5.js'; // Christmas Tree Version 5 set pieces (opt-in: equipment types ending in 5)
 import { buildOak6, surface6 } from './Oak6Set.js'; // Bunny and Robin V2 'The House in the Old Oak' (opt-in: setting.oak6, equipment oak6*)
 import { post6, wordMouth6 } from './Oak6Perform.js';
+import { buildPeel5 } from './Peel5Set.js'; // Orange Peel Prayer V3 (ep 5): opt-in setting.peel5, equipment peel5*
+import { postPeel } from './Peel5Perform.js';
 import { post5, wordMouth5 } from './Xmas5Perform.js'; // Version 5: word-timed mouths (toon mira5 / leo5) and the kitten layer (actor.kitten5)
 import { SantaStage } from './Santa.js'; // "Where Is Santa?" (opt-in: setting.santa with setting.glow)
 
@@ -428,10 +434,10 @@ export class SceneEngine {
     await Promise.all([...urls].map((u) => loadGLTF(u).catch((e) => this.warnings.push(`Could not load ${u}: ${e.message}`)).finally(() => onProgress?.(++done / urls.size))));
     const fields = new Map(); // height maps are reused by shots that place the same setting the same way
     // One continuous performance on one set (opt-in: setting.glow): every shot shares the stage; only the camera differs.
-    const glow = shots.some((s) => s.setting?.glow6) ? await Glow6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow5) ? await Glow5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.bells3) ? await Bells3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa6) ? await Santa6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa5) ? await Santa5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa4) ? await Santa4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
+    const glow = shots.some((s) => s.setting?.santa8) ? await Santa8Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa7) ? await Santa7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells4) ? await Bells4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow7) ? await Glow7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow6) ? await Glow6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow5) ? await Glow5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.bells3) ? await Bells3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa6) ? await Santa6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa5) ? await Santa5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa4) ? await Santa4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
     if (glow) { glow.renderer = this.renderer; this.scene.add(glow.group); this.glow = glow; glow.environment?.(this.pmrem); }
     for (const s of shots) {
-      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2 || s.setting?.bells3)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
+      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2 || s.setting?.bells3 || s.setting?.bells4)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
       const group = new THREE.Group(); group.visible = false;
       const setting = byCard[s.setting?.card_id];
       let surface = () => 0; let settingObj = null; if (s.setting?.oak6) surface = surface6;
@@ -449,7 +455,7 @@ export class SceneEngine {
       // Playground equipment with moving parts (seesaw, swings, slide, merry-go-round), standing on the scenery.
       const equip = [];
       for (const e of Array.isArray(s.setting?.equipment) ? s.setting.equipment : []) {
-        const eq = buildEquipment(e) || buildHome(e) || buildXmas(e) || buildXmas5(e) || buildDen(e) || buildOak6(e) || buildWinter(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
+        const eq = buildEquipment(e) || buildHome(e) || buildXmas(e) || buildXmas5(e) || buildDen(e) || buildOak6(e) || buildPeel5(e) || buildWinter(e) || buildCine(e); if (!eq) { this.warnings.push(`Shot “${s.title}”: unknown equipment “${e.type}”.`); continue; }
         const p = e.pos || [0, 0, 0]; if (!e.move) eq.group.position.y = surface(p[0], p[2]) + Number(p[1] || 0);
         eq.group.traverse((m) => { if (m.isMesh) { m.castShadow = !m.userData.noCast; m.receiveShadow = true; } }); // room walls and ceiling cast no shadow (the sun would darken the whole room)
         group.add(eq.group); equip.push(eq);
@@ -517,7 +523,7 @@ export class SceneEngine {
       const keepClear = (s.actors || []).flatMap((a) => [a.pos || [0, 0, 0], a.motion?.to, a.motion?.center].filter(Boolean));
       const L = LIGHTING[preset] || LIGHTING.day;
       const land = buildLandscape({ look: shotLook, preset, roles: this.roles, setRadius, seed: (s.setting?.card_id || 1) * 97 + 11, sunDir: new THREE.Vector3(...L.sunPos), keepClear });
-      group.add(land.group); if (s.setting?.oak6) land.group.visible = false;
+      group.add(land.group); if (s.setting?.oak6 || s.setting?.peel5) land.group.visible = false;
       this.scene.add(group);
       this.groups.push({ group, actors, equip, shot: s, surface, focusY, settingObj, land, look: shotLook, preset, camAdjust: { dy: 0, toward: 0, yaw: 0 } });
     }
@@ -804,11 +810,11 @@ export class SceneEngine {
     this.groups.forEach((x) => { x.group.visible = false; }); g.group.visible = true;
     const { start, length: D } = this.times[k]; const u = Math.max(0, t - start); this._u = u; // shot time, for lighting.keys
     if (g.glow) { // camera first: characters may look into it
-      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3)?.solo || null);
+      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3 || g.shot.camera?.bells4)?.solo || null);
     } else {
     this._poseActors(g, u, D);
     this._alive(g, t);
-    perform(g, u); post5(g, u); post6(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
+    perform(g, u); post5(g, u); post6(g, u); postPeel(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
     this._camera(g, u, D, g.camAdjust);
     this._poseFaces(g, t); // after the camera: studio-built characters look at it
     this._skyInFrame(g);

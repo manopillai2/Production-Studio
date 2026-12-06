@@ -1,0 +1,3 @@
+(() => { const { E, G, A, V3, verts } = window.__L; const o = [];
+ for (const t of [109.0, 109.8, 110.2, 110.4, 110.6, 110.8, 110.9]) { E.renderAt(t); const dv = verts(G.deer, 12000); let lo = 1e9, li = 0; for (let i = 1; i < dv.length; i += 3) { const u = dv[i] - G.gy(dv[i - 1], dv[i + 1]); if (u < lo) { lo = u; li = i - 1; } }
+  const p = G.deer.position; o.push({ t, deer: [p.x, p.y, p.z].map((x) => +x.toFixed(2)), gyDeer: +G.gy(p.x, p.z).toFixed(2), rotX: +G.deer.rotation.x.toFixed(3), under: +lo.toFixed(3), at: [dv[li], dv[li + 1], dv[li + 2]].map((x) => +x.toFixed(2)) }); } return o; })()

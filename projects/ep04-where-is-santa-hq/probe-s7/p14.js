@@ -1,0 +1,2 @@
+(() => { const { E, G, A, V3, skinBox } = window.__L; const S = A.santa; const o = []; const r = (v) => v.toArray().map((x) => +x.toFixed(2));
+  for (const t of [75.0, 76.0, 76.4, 77.1, 78.4, 79.1]) { E.renderAt(t); const sb = skinBox(S); o.push({ t, lArm: r(S.b.lArm.getWorldPosition(new V3())), lHand: r(S.b.lHand.getWorldPosition(new V3())), mitten: r(G.mittens.l.getWorldPosition(new V3())), headTop: +sb.mx[1].toFixed(2), head: r(S.headPoint()), armLen: S.m.l.arm }); } return o; })()

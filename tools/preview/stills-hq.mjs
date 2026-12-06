@@ -31,7 +31,7 @@ try {
   const info = await js(`(()=>{ const e = window.__sceneEngine; e.setSize(${W}, ${H}); const gl = e.renderer.getContext(); return { hq: !!e.look?.hq, samples: gl.getParameter(gl.MAX_SAMPLES), renderer: (gl.getExtension('WEBGL_debug_renderer_info') ? gl.getParameter(gl.getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL) : 'n/a') }; })()`);
   console.log('page:', JSON.stringify(info));
   const timing = [];
-  for (const mode of ['off', 'on']) {
+  for (const mode of (process.env.MODES || 'off,on').split(',')) {
     for (const t of times) {
       // set the tier, warm the frame once (shader compile, shadow map), then time three frames and keep the pixels of the last one
       const r = await js(`(async () => { const e = window.__sceneEngine; const L = e.look || {}; ${mode === 'on' ? 'L.hq = L.hq || true' : 'delete L.hq'}; e.look = L; e._applyHq();

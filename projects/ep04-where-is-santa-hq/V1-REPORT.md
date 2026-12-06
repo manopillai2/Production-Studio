@@ -1,0 +1,5 @@
+# Ep 4 "Where Is Santa? V5 Peekaboo Valley" - preview v1 (6 Dec 2026)
+File: storage/media/previews/episode-4/preview-v1.mp4 (960x540, 24 fps, 144.17 s, 53 shots, song included). No 4K, no Meshy, no reviewer.
+Gates: check-all (quality, clearance, motion) 0 issues; camera probe 53/53 (frame, hidden, lens >= 0.45 m, fov <= 50); official check-hand-head 0 events.
+Known open items (not fixed, no self-driven loop): strict skinned-surface check has ~4 frames with a mitten within 5 mm of Santa's head (66.8, 83.9); remaining head overlaps in shots 8, 25, 39, 40, 50 were measured with OLD cameras (re-solved since, not re-measured); shot 17/45/47/50 compositions weak (small kids / tiny sleigh); pat (82.6) face partly behind the antler from the chosen camera; ~14 key-light angles outside 25-60 deg and 6 off-beat cuts (from builders) not re-checked; girl-vs-little-fir bbox 126.3-127.5 unverified.
+Learnings: scenes.md (Peekaboo Valley rounds), INDEX.md line. Multitask-by-memory tooling: tools/orchestration/capacity.mjs, passes.mjs.

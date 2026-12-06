@@ -1,0 +1,27 @@
+# Brief: "Orange Peel Prayer" Version 3, Studio Quality (episode 5) - 6 Dec 2026
+
+## What the user asked (own words, 6 Dec 2026)
+"ep24-orange-peel-prayer redesign it and create me v1 preview using the learning and myworld description.. this pc is new, so adapt to the hardware and do your best"
+
+## Interpretation (build session; the director may propose a better reading)
+- COMPLETE NEW WORK (direction mode): a brand-new film DESIGN for the same song and the same approved identities. New concept, world, story, places, cameras, choreography, performance. The earlier designs are NOT protected: v1 (4K, Nov 29), "Bunny and Robin's Christmas" (ep 29) and "The House in the Old Oak" (ep 40 V2..V7, delivered 4K). Old plans are read only to move away from them; the first frame must not be mistakable for the Old Oak house.
+- My World description = `docs/world-style/world-style-2026-11-27.txt` (Skyleaf Meadow bright: sculpted soft creatures, oversized heads, glossy jewel eyes with catchlights, rosy cheeks, small closed painted mouth, satin finish, bright clean colours, never grey or dull) plus the saved My World items (Snowy Bunny item 118). Night/winter use the night exception already recorded in the world style, with faces front-lit.
+- The machine is new: RTX 5060 Ti 16 GB, 21+ GB RAM. Use the opt-in tier `look.hq` (already set on episode 5): supersampling, MSAA 8, 4096 shadows, ambient occlusion, live reflections, light shafts, dense instanced particles, 16x anisotropy. Say per place what needs the tier (snow, frost glass, orange-peel/fruit gloss, tree-light bokeh, breath, window reflections are natural fits).
+- ONE low-quality preview v1 (max 960x540, song included) is the deliverable. No 4K, no Meshy.
+
+## Fixed (do not change)
+- Song: the user's untouched mp3 (episode asset 326, copy of `backup-from-old-laptop/songs/ep24/`), 119.2 s, ~89.1 bpm, 32 sung lines in 8 sections (verse x4, chorus x2, verse, outro). Timing approved in the episode (`episodes.timing`; also `music/timing.json`, `words.json`, `beats.json`). Vocals about 10.3-108.8 s; intro 0-10 s instrumental, break about 45-48.5 s, outro from 109 s.
+- Lyrics (sung order): V1 Snow is on the window / Stars are in the sky / Someone's at the garden gate / Let's go and say hi! | V2 It's a little bunny / Cold from head to toe / Come inside our cosy house / Out of all that snow. | CHORUS There's a place beside the tree / Just for you and just for me / Christmas lights are shining bright / Come and share our joy tonight. | V3 Bunny brings a ribbon / Red as red can be / We can tie a lovely bow / On our Christmas tree. | V4 Someone's at the window / Who could that one be? / It's a tiny robin bird / Peeking in at me! | CHORUS | V5 Robin sings a little tune / Bunny sways along / I can hum and you can sway / Join our Christmas song. | OUTRO Snow is softly falling / Moon is shining too / Christmas feels so warm inside / When I'm here with you.
+- Cast (approved identities and rigs, NO new characters, no Meshy): Holly (girl, card 205, rig exists, singer), Little Leo (card 206), Snowy Bunny (card 204 / item 118, Meshy biped rig with walking/running clips, ears top ~1.04 m, head bone 0.51 m). The robin is code-built (existing `Oak6Robin.js`-style engine bird, may be redesigned).
+- Voice measurement (`music/singers.json`, from ep 40 V2): one lead voice, f0 about 220-390 Hz on all 32 lines. Decision stays unless the director argues otherwise: Holly sings every line; Leo listens (jaw <= 0.1); bunny and robin never mouth words.
+- Channel package (intro, brand lettering "Orange Peel Prayer" and "Merry Christmas!", watermarks, end card) is added at 4K only.
+
+## Known weak points of the earlier designs (move past them; plan the fix, not a polish)
+- Old Oak V2-V7: Holly visible only 51% of sung time, bunny head cut in 5 ranges, a pane covering the robin (shot 28), heads at frame edge, camera nearer than 0.55 m to a head, repetitive interior two-shots, "outside looks artificial", flat snow, code-built set simpler than modelled assets.
+- Children were never the heroes of the camera; the bunny reveal and the ribbon-tying (contact between hands, ribbon and tree) were weak; "orange peel" (the song title) never appears on screen at all - the director may weave it into the story (e.g. orange peel and cloves pomander, a candle in an orange, peel stars on the window).
+
+## Free to reinvent
+Everything except the song and the three identities: concept and story, place(s), time of night, the bunny's arrival, props, set dressing, camera plan, per-chorus purposes, performance beats, colour and light story, materials, particles, render-tier features per place.
+
+## Output wanted from the director
+A buildable PLAN (like `projects/ep25-27-little-by-little/v5/DIRECTION-PLAN.md`): concept and why it beats the old versions, story map with times, singer map, per-character arcs, set map with real dimensions (use measured heights: Holly mouth 0.729 m, shoulder 0.587, wrist max 0.864; Leo mouth 0.675, shoulder 0.498; bunny head bone 0.51), ALL shots (time, camera, one action, props, lyric-word cue), chorus choreography, contact gates with numbers, light and material story, asset list (code-built; no Meshy), render-tier features each shot needs, risks, and a prioritised "what to cut first if time runs short". Name the learnings applied. Plan to what one build session can really finish with existing engine pieces (Toon holly6/sunny6, Oak6* set/perform code, Cine paths, hq tier) plus new code.

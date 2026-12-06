@@ -1,0 +1,23 @@
+// G-HEAD on skinned surfaces, whole film at 10 fps (HQ ep 4). Hand/finger vertices (dominant bone in the hand subtree; Santa also his mitten meshes)
+// against every visible actor's head (vertices dominant to the head subtree, sphere fitted per frame: inner radius = 0.8 x rest 90th percentile).
+(() => { const { E, G, A, V3 } = window.__L; const names = ['girl', 'boy', 'mommy', 'santa']; const info = {};
+  const subtree = (b) => { const s = new Set(); b.traverse((o) => s.add(o)); return s; };
+  for (const n of names) { const P = A[n]; const hb = { l: subtree(P.b.lHand), r: subtree(P.b.rHand) }; const head = subtree(P.b.head); const meshes = [];
+    P.obj.traverse((m) => { if (!m.isSkinnedMesh) return; const bones = m.skeleton.bones; const si = m.geometry.attributes.skinIndex, sw = m.geometry.attributes.skinWeight; const cnt = m.geometry.attributes.position.count; const H = { l: [], r: [] }, Hd = [];
+      for (let i = 0; i < cnt; i++) { let bi = 0, bw = -1; for (let k = 0; k < 4; k++) { const w = sw.getComponent(i, k); if (w > bw) { bw = w; bi = si.getComponent(i, k); } } const b = bones[bi]; if (hb.l.has(b)) H.l.push(i); else if (hb.r.has(b)) H.r.push(i); else if (head.has(b)) Hd.push(i); }
+      meshes.push({ m, H, Hd }); });
+    info[n] = { P, meshes }; }
+  const v = new V3(); const pts = (rec, kind, key) => { const out = []; for (const { m, H, Hd } of rec.meshes) { if (!m.visible) continue; m.skeleton.update(); const list = kind === 'hand' ? H[key] : Hd; for (const i of list) { m.getVertexPosition(i, v); v.applyMatrix4(m.matrixWorld); out.push(v.x, v.y, v.z); } } return out; };
+  const fit = (a) => { let cx = 0, cy = 0, cz = 0; const n = a.length / 3; for (let i = 0; i < a.length; i += 3) { cx += a[i]; cy += a[i + 1]; cz += a[i + 2]; } cx /= n; cy /= n; cz /= n; const d = []; for (let i = 0; i < a.length; i += 3) d.push(Math.hypot(a[i] - cx, a[i + 1] - cy, a[i + 2] - cz)); d.sort((x, y) => x - y); return { c: [cx, cy, cz], r90: d[Math.floor(d.length * 0.9)] }; };
+  E.renderAt(0); const rest = {}; for (const n of names) rest[n] = fit(pts(info[n], 'head')).r90;
+  const open = {}; const ev = []; let frames = 0, bad = 0; const mit = { l: G.mittens.l, r: G.mittens.r }; const mv = (M) => { const out = []; M.updateMatrixWorld(true); M.traverse((o) => { if (!o.isMesh) return; const p = o.geometry.attributes.position; for (let i = 0; i < p.count; i += 2) { v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld); out.push(v.x, v.y, v.z); } }); return out; };
+  for (let t = 66.0; t <= 67.6; t += 0.1) { E.renderAt(t); frames++; const heads = {}; for (const n of names) if (A[n].holder.visible) { const f = fit(pts(info[n], 'head')); heads[n] = { c: f.c, r: rest[n] * 0.68, pts: pts(info[n], 'head') }; }
+    const now = new Set();
+    for (const hn of names) { for (const s of ['l', 'r']) { const hv = pts(info[hn], 'hand', s); const sets = [[`${hn}.${s}`, hv]]; if (hn === 'santa' && A.santa.holder.visible) sets.push([`santa.${s}.mitten`, mv(mit[s])]);
+        for (const [key, arr] of sets) for (const [tn, H] of Object.entries(heads)) { let deep = 0; for (let i = 0; i < arr.length; i += 3) { const d = H.r - Math.hypot(arr[i] - H.c[0], arr[i + 1] - H.c[1], arr[i + 2] - H.c[2]); if (d > deep) deep = d; }
+          let sd = 1e9; { let mx = 0, my = 0, mz = 0; const nn = arr.length / 3; if (nn) { for (let i = 0; i < arr.length; i += 3) { mx += arr[i]; my += arr[i + 1]; mz += arr[i + 2]; } mx /= nn; my /= nn; mz /= nn; if (Math.hypot(mx - H.c[0], my - H.c[1], mz - H.c[2]) < 0.6) { const hp = H.pts; for (let i = 0; i < arr.length; i += 3) for (let j = 0; j < hp.length; j += 6) { const d = (arr[i] - hp[j]) ** 2 + (arr[i + 1] - hp[j + 1]) ** 2 + (arr[i + 2] - hp[j + 2]) ** 2; if (d < sd) sd = d; } sd = Math.sqrt(sd); } } }
+          if (sd < 0.005 && deep <= 0.002) { const k = `${key}>${tn}#touch`; now.add(k); const o = open[k] ||= { who: key, head: tn + ' (surface <5mm)', from: +t.toFixed(1), deep: 0, frames: 0, minSurf: 1 }; o.to = +t.toFixed(1); o.frames++; o.minSurf = Math.min(o.minSurf, sd); }
+          if (deep > 0.002) { const k = `${key}>${tn}`; now.add(k); const o = open[k] ||= { who: key, head: tn, from: +t.toFixed(1), deep: 0, frames: 0 }; o.to = +t.toFixed(1); o.frames++; o.deep = Math.max(o.deep, deep); } } } }
+    let any = false; for (const k of Object.keys(open)) if (!now.has(k)) { ev.push(open[k]); delete open[k]; } if (now.size) { bad++; } }
+  for (const k of Object.keys(open)) ev.push(open[k]);
+  return { frames, badFrames: bad, restR90: rest, events: ev.map((e) => ({ ...e, deep_cm: Math.round(e.deep * 1000) / 10, deep: undefined })) }; })()

@@ -1,0 +1,1 @@
+(() => { const { E, G, V3 } = window.__L; const o = []; for (const t of [121.0, 121.8, 122.3]) { E.renderAt(t); const s = G.sleighPos(t); o.push({ t, sleigh: s.toArray().map((x) => +x.toFixed(2)), yaw: +G.sleighYaw.toFixed(2) }); } return o; })()

@@ -82,9 +82,9 @@ The Independent Artistic Reviewer is OFF by default (`config/model-routing.json`
 - The plan of a new direction is saved as `DIRECTION-PLAN.md` with the Opus header, so later reworks count as directed. A superseded plan is renamed `DIRECTION-PLAN-...-SUPERSEDED.md`.
 
 ## Cost controls
-- Opus helpers: at most `opus_calls_per_day` (6) without asking.
+- Opus helpers: at most `opus_calls_per_day` (12) without asking.
 - No duplicate requests within 30 minutes.
-- One helper per job, never several in parallel for one job. EXCEPTION (user, 6 Dec 2026, free RAM on the GPU PC): when the user asks for it, run several Opus passes in parallel (up to `limits.max_concurrent_agents`, 4 on the GPU PC: 31 GB RAM, 16 GB VRAM; it was 2 on the old laptop), each with a DIFFERENT deliverable (for example performance / camera and light / concept and shot list) and a separate handoff file; the concept owner wins conflicts. Each pass still counts against `opus_calls_per_day`.
+- MULTITASK BY MEMORY (user, 6 Dec 2026; permanent, every ongoing and new production): a creative job is never sent as one big helper call. Split it into specialist passes with DIFFERENT deliverables (config `parallel.passes`: A concept+set+shot list, B performance, C camera+light+render tier) using `node tools/orchestration/passes.mjs <projectDir> "<job>"`, which writes one handoff per pass and says how many to start in parallel (one message, several Agent calls). The number of slots comes from FREE MEMORY (`node tools/orchestration/capacity.mjs`: min(`limits.max_concurrent_agents`, (free GB - `parallel.reserve_gb`) / `parallel.per_agent_gb`) minus running helpers); passes that do not fit are queued, not dropped. `agent-guard.mjs` refuses a helper when free memory is under the reserve (kept for renders) or all slots are busy. Pass A owns the concept and wins conflicts. Each pass still counts against `opus_calls_per_day` (limit 12 per day since 6 Dec 2026, set by the user). Switch off with `parallel.mode: "off"`.
 - No re-planning of settled decisions; reuse validated plans for minor changes.
 - Scripts before models.
 - The app's own Claude calls use the per-task model (direction on Opus, everything else Sonnet), with token totals per month on the Connections page.

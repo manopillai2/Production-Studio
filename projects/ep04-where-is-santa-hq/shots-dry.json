@@ -1,0 +1,8431 @@
+{
+ "episode": 4,
+ "tiled": true,
+ "shots": [
+  {
+   "title": "01 Extreme wide: bright valley, sledge track",
+   "line_from": 0,
+   "line_to": 0,
+   "start_override": 0,
+   "end_override": 4.2,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      16,
+      7,
+      14
+     ],
+     "look": [
+      2,
+      0.6,
+      -3
+     ],
+     "fov": 40,
+     "float": 0.004,
+     "to": [
+      13,
+      3,
+      9.5
+     ],
+     "move": 4.2,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.764,
+       0.616,
+       -0.191
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.15,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "S0",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 350
+    }
+   }
+  },
+  {
+   "title": "02 Intro bells: three-shot on the ice",
+   "line_from": 0,
+   "line_to": 0,
+   "start_override": 4.2,
+   "end_override": 8.2,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      3.6,
+      0.85,
+      -1.8
+     ],
+     "look": [
+      6.3,
+      0.75,
+      0.7
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.764,
+       0.616,
+       -0.191
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.15,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "S0",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 350
+    }
+   }
+  },
+  {
+   "title": "03 Where is Santa? Where, oh where? (girl MCU)",
+   "line_from": 0,
+   "line_to": 0,
+   "start_override": 8.2,
+   "end_override": 10.66,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      5,
+      0.8,
+      -0.9
+     ],
+     "look": [
+      5.4,
+      0.76,
+      0.8
+     ],
+     "fov": 26,
+     "float": 0,
+     "family": "S"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.755,
+       0.616,
+       -0.227
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.3,
+     "aoR": 0.12,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 200
+    }
+   }
+  },
+  {
+   "title": "04 Can you spot him over there? (OTS to the boulder)",
+   "line_from": 1,
+   "line_to": 1,
+   "start_override": 10.66,
+   "end_override": 12.84,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      6.3,
+      0.95,
+      2.2
+     ],
+     "look": [
+      8,
+      0.8,
+      -20
+     ],
+     "fov": 16,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.788,
+       0.616,
+       0.013
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 200
+    }
+   }
+  },
+  {
+   "title": "05 Ho, ho, ho! The bells are near",
+   "line_from": 2,
+   "line_to": 2,
+   "start_override": 12.84,
+   "end_override": 14.9,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      4.4,
+      0.75,
+      -1.2
+     ],
+     "look": [
+      5.9,
+      0.6,
+      1
+     ],
+     "fov": 32,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.764,
+       0.616,
+       -0.191
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 200
+    }
+   }
+  },
+  {
+   "title": "06 Look who's coming! Santa's here! (tele, 21 m)",
+   "line_from": 3,
+   "line_to": 3,
+   "start_override": 14.9,
+   "end_override": 17.7,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl out of frame (insert <= 2.8 s)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      6,
+      1,
+      1.6
+     ],
+     "look": [
+      8,
+      1,
+      -20.4
+     ],
+     "fov": 13,
+     "float": 0,
+     "family": "I"
+    },
+    "dof": 1.2,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.788,
+       0.616,
+       0.013
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 200
+    }
+   }
+  },
+  {
+   "title": "07 Breath: kids jump and point north",
+   "line_from": 3,
+   "line_to": 3,
+   "start_override": 17.7,
+   "end_override": 19.32,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      2.8,
+      1.1,
+      -2.6
+     ],
+     "look": [
+      6.2,
+      0.7,
+      0.8
+     ],
+     "fov": 38,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFF3E2",
+      "i": 2.4,
+      "pos": [
+       -0.764,
+       0.616,
+       -0.191
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.04,
+     "temp": -0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF3E2"
+     },
+     "flakes": 200
+    }
+   }
+  },
+  {
+   "title": "08 Footprints in the fluffy snow (low close; the rack to the girl at 21.26 is a focus job, camera locked)",
+   "line_from": 3,
+   "line_to": 4,
+   "start_override": 19.32,
+   "end_override": 22.6,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      3.3,
+      0.45,
+      1.9
+     ],
+     "look": [
+      4.6,
+      0.05,
+      0.6
+     ],
+     "fov": 34,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4DCF8",
+      "ground": "#EEF2F8",
+      "i": 0.75
+     },
+     "sun": {
+      "color": "#FFF0D8",
+      "i": 2.5,
+      "pos": [
+       -0.912,
+       0.342,
+       -0.228
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.6
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.08,
+     "temp": -0.1,
+     "shadows": "#34588F",
+     "highlights": "#FFF8EE",
+     "bloom": 0.16,
+     "threshold": 0.93,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF0D8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "09 Which way do those footsteps go?",
+   "line_from": 4,
+   "line_to": 5,
+   "start_override": 22.6,
+   "end_override": 27.32,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      3.4,
+      0.9,
+      4.6
+     ],
+     "look": [
+      4.4,
+      0.6,
+      0.8
+     ],
+     "fov": 38,
+     "float": 0,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4DCF8",
+      "ground": "#EEF2F8",
+      "i": 0.75
+     },
+     "sun": {
+      "color": "#FFF0D8",
+      "i": 2.5,
+      "pos": [
+       -0.94,
+       0.342,
+       0.016
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.6
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.1,
+     "sat": 1.04,
+     "contrast": 1.08,
+     "temp": -0.1,
+     "shadows": "#34588F",
+     "highlights": "#FFF8EE",
+     "bloom": 0.16,
+     "threshold": 0.93,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V1",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF0D8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "10 Where is Santa? (tracking, walking)",
+   "line_from": 6,
+   "line_to": 6,
+   "start_override": 27.32,
+   "end_override": 29.72,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      0.2,
+      0.95,
+      3.6
+     ],
+     "look": [
+      2.7,
+      0.7,
+      0.9
+     ],
+     "fov": 36,
+     "float": 0.004,
+     "to": [
+      -0.35,
+      0.95,
+      3.45
+     ],
+     "look2": [
+      1.7,
+      0.7,
+      0.95
+     ],
+     "move": 2.5,
+     "family": "G"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF1DC",
+      "i": 2.5,
+      "pos": [
+       -0.827,
+       0.53,
+       -0.188
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.06,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF1DC"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "11 Can you spot him? (high wide, hat behind the drift)",
+   "line_from": 7,
+   "line_to": 7,
+   "start_override": 29.72,
+   "end_override": 32.1,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      7.5,
+      5.2,
+      7
+     ],
+     "look": [
+      -0.5,
+      0.4,
+      -4
+     ],
+     "fov": 40,
+     "float": 0,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF1DC",
+      "i": 2.5,
+      "pos": [
+       -0.823,
+       0.53,
+       -0.206
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.06,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": true,
+     "envAt": [
+      1.44,
+      0.3,
+      -1.752
+     ]
+    },
+    "world": {
+     "section": "C2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF1DC"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "12 Ho, ho, ho! (on the ice)",
+   "line_from": 8,
+   "line_to": 8,
+   "start_override": 32.1,
+   "end_override": 33.82,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      0.6,
+      0.8,
+      -2.2
+     ],
+     "look": [
+      0.9,
+      0.65,
+      1.2
+     ],
+     "fov": 32,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF1DC",
+      "i": 2.5,
+      "pos": [
+       -0.769,
+       0.53,
+       -0.358
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.06,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF1DC"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "13 Look who's coming! Santa's here! (OTS low to the drift, 9 m)",
+   "line_from": 9,
+   "line_to": 10,
+   "start_override": 33.82,
+   "end_override": 38.06,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      1.1,
+      0.9,
+      2.3
+     ],
+     "look": [
+      -1.5,
+      1,
+      -7.4
+     ],
+     "fov": 24,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF1DC",
+      "i": 2.5,
+      "pos": [
+       -0.848,
+       0.53,
+       0.014
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.8
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.06,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF1DC"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "14 Red hat, black boots",
+   "line_from": 10,
+   "line_to": 10,
+   "start_override": 38.06,
+   "end_override": 40.4,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl out of frame (insert <= 2.8 s)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -1.6,
+      0.95,
+      -2.6
+     ],
+     "look": [
+      -2.4,
+      0.9,
+      -6.8
+     ],
+     "fov": 30,
+     "float": 0,
+     "family": "I"
+    },
+    "dof": 1.2,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#DDEBFF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF4E6",
+      "i": 2.4,
+      "pos": [
+       -0.866,
+       0.5,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.08,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF4E6"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "15 What a show: kids copy the belly wiggle",
+   "line_from": 10,
+   "line_to": 11,
+   "start_override": 40.4,
+   "end_override": 42.7,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -1.4,
+      0.75,
+      -1.6
+     ],
+     "look": [
+      0.7,
+      0.65,
+      1.2
+     ],
+     "fov": 28,
+     "float": 0,
+     "family": "S"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#DDEBFF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF4E6",
+      "i": 2.4,
+      "pos": [
+       -0.84,
+       0.5,
+       -0.21
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.08,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.28,
+     "aoR": 0.12,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF4E6"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "16 Santa waves a big",
+   "line_from": 11,
+   "line_to": 11,
+   "start_override": 42.7,
+   "end_override": 44.6,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl out of frame (insert <= 2.8 s)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -0.8,
+      1.2,
+      -3.4
+     ],
+     "look": [
+      -2.4,
+      1.3,
+      -6.8
+     ],
+     "fov": 26,
+     "float": 0,
+     "family": "I"
+    },
+    "dof": 1.2,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#DDEBFF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF4E6",
+      "i": 2.4,
+      "pos": [
+       -0.866,
+       0.5,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.08,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF4E6"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "17 hello! (over Santa's shoulder)",
+   "line_from": 11,
+   "line_to": 11,
+   "start_override": 44.6,
+   "end_override": 46.78,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      1.8,
+      1.3,
+      -7.8
+     ],
+     "look": [
+      0.6,
+      0.8,
+      1
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#DDEBFF",
+      "ground": "#EEF2F8",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFF4E6",
+      "i": 2.4,
+      "pos": [
+       -0.757,
+       0.5,
+       -0.42
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.12,
+     "sat": 1.08,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.18,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V2",
+     "sun": {
+      "dir": [
+       -0.823,
+       0.53,
+       -0.206
+      ],
+      "el": 32,
+      "color": "#FFF4E6"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "18 Where is Santa? (copse interior wide)",
+   "line_from": 12,
+   "line_to": 12,
+   "start_override": 46.78,
+   "end_override": 48.68,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -7.8,
+      1.2,
+      -0.6
+     ],
+     "look": [
+      -2.5,
+      0.8,
+      0.2
+     ],
+     "fov": 38,
+     "float": 0.004,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFF6EA",
+      "i": 2.6,
+      "pos": [
+       -0.743,
+       0.643,
+       -0.186
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": true,
+     "envAt": [
+      -2.294,
+      0.3,
+      -2.541
+     ]
+    },
+    "world": {
+     "section": "C3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFF6EA"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "19 Can you spot him? (high secret side)",
+   "line_from": 12,
+   "line_to": 13,
+   "start_override": 48.68,
+   "end_override": 50.86,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -6.8,
+      3,
+      -6.9
+     ],
+     "look": [
+      -4.6,
+      0.7,
+      -1.6
+     ],
+     "fov": 38,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFF6EA",
+      "i": 2.6,
+      "pos": [
+       -0.743,
+       0.643,
+       -0.186
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFF6EA"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "20 Ho, ho, ho! (copse)",
+   "line_from": 14,
+   "line_to": 14,
+   "start_override": 50.86,
+   "end_override": 52.9,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -5.6,
+      0.75,
+      1.9
+     ],
+     "look": [
+      -3.2,
+      0.6,
+      -0.4
+     ],
+     "fov": 32,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFF6EA",
+      "i": 2.6,
+      "pos": [
+       -0.743,
+       0.643,
+       -0.186
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFF6EA"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "21 Look who's coming! Santa's here! (4.6 m)",
+   "line_from": 15,
+   "line_to": 15,
+   "start_override": 52.9,
+   "end_override": 56.2,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -6.9,
+      1.3,
+      -5.6
+     ],
+     "look": [
+      -4,
+      0.9,
+      -0.8
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#CFE5FF",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFF6EA",
+      "i": 2.6,
+      "pos": [
+       -0.743,
+       0.643,
+       -0.186
+      ]
+     },
+     "rim": {
+      "color": "#FFFFFF",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF8EE",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFF6EA"
+     },
+     "flakes": 150
+    }
+   }
+  },
+  {
+   "title": "22 Two long ears (low OTS)",
+   "line_from": 15,
+   "line_to": 16,
+   "start_override": 56.2,
+   "end_override": 58.76,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -3.6,
+      0.85,
+      -0.2
+     ],
+     "look": [
+      -6.6,
+      0.95,
+      -1.7
+     ],
+     "fov": 28,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D6E4F7",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFE9C8",
+      "i": 2.3,
+      "pos": [
+       -0.872,
+       0.438,
+       -0.218
+      ]
+     },
+     "rim": {
+      "color": "#FFE2B0",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF0DA",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFE9C8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "23 peek round the sleigh (tele)",
+   "line_from": 16,
+   "line_to": 16,
+   "start_override": 58.76,
+   "end_override": 60.96,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl out of frame (insert <= 2.8 s)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -4.6,
+      0.9,
+      -0.4
+     ],
+     "look": [
+      -8.4,
+      1.1,
+      -1
+     ],
+     "fov": 18,
+     "float": 0,
+     "family": "I"
+    },
+    "dof": 1.2,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D6E4F7",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFE9C8",
+      "i": 2.3,
+      "pos": [
+       -0.872,
+       0.438,
+       -0.218
+      ]
+     },
+     "rim": {
+      "color": "#FFE2B0",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF0DA",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFE9C8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "24 Santa's reindeer (ahead of walkers)",
+   "line_from": 17,
+   "line_to": 17,
+   "start_override": 60.96,
+   "end_override": 63.36,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -9.6,
+      0.9,
+      1.9
+     ],
+     "look": [
+      -6.2,
+      0.75,
+      -0.7
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D6E4F7",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFE9C8",
+      "i": 2.3,
+      "pos": [
+       -0.872,
+       0.438,
+       -0.218
+      ]
+     },
+     "rim": {
+      "color": "#FFE2B0",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF0DA",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFE9C8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "25 munching hay!",
+   "line_from": 17,
+   "line_to": 17,
+   "start_override": 63.36,
+   "end_override": 65.2,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -10,
+      0.95,
+      0.9
+     ],
+     "look": [
+      -10,
+      0.8,
+      -2.3
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D6E4F7",
+      "ground": "#EEF2F8",
+      "i": 1
+     },
+     "sun": {
+      "color": "#FFE9C8",
+      "i": 2.3,
+      "pos": [
+       -0.872,
+       0.438,
+       -0.218
+      ]
+     },
+     "rim": {
+      "color": "#FFE2B0",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.07,
+     "contrast": 1.04,
+     "temp": 0.1,
+     "shadows": "#2B4A7A",
+     "highlights": "#FFF0DA",
+     "bloom": 0.2,
+     "threshold": 0.92,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V3",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFE9C8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "26 Where is Santa? (girl sings to the reindeer)",
+   "line_from": 18,
+   "line_to": 18,
+   "start_override": 65.2,
+   "end_override": 67.62,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -10.6,
+      0.85,
+      0.5
+     ],
+     "look": [
+      -8.5,
+      0.75,
+      -0.4
+     ],
+     "fov": 28,
+     "float": 0,
+     "family": "S"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFDDAA",
+      "i": 2.4,
+      "pos": [
+       -0.9,
+       0.375,
+       -0.225
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.3,
+     "aoR": 0.12,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFDDAA"
+     },
+     "flakes": 250
+    }
+   }
+  },
+  {
+   "title": "27 Can you spot him? (gaze follow, low two-shot)",
+   "line_from": 19,
+   "line_to": 19,
+   "start_override": 67.62,
+   "end_override": 69.82,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -9.9,
+      0.8,
+      0.9
+     ],
+     "look": [
+      -8.9,
+      0.75,
+      -0.4
+     ],
+     "fov": 30,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFDDAA",
+      "i": 2.4,
+      "pos": [
+       -0.9,
+       0.375,
+       -0.225
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFDDAA"
+     },
+     "flakes": 250
+    }
+   }
+  },
+  {
+   "title": "28 Ho, ho, ho! The bells are near (collar)",
+   "line_from": 20,
+   "line_to": 20,
+   "start_override": 69.82,
+   "end_override": 71.74,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -9.2,
+      0.95,
+      0.3
+     ],
+     "look": [
+      -10,
+      0.95,
+      -1.6
+     ],
+     "fov": 30,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFDDAA",
+      "i": 2.4,
+      "pos": [
+       -0.9,
+       0.375,
+       -0.225
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 6,
+     "env": true,
+     "envAt": [
+      -9.903,
+      0.95,
+      -1.37
+     ]
+    },
+    "world": {
+     "section": "C4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFDDAA"
+     },
+     "flakes": 250
+    }
+   }
+  },
+  {
+   "title": "29 Look who's coming! Santa's here! (3.3 m)",
+   "line_from": 21,
+   "line_to": 21,
+   "start_override": 71.74,
+   "end_override": 74.68,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -12.6,
+      1,
+      -1.6
+     ],
+     "look": [
+      -9.8,
+      1,
+      -2.2
+     ],
+     "fov": 40,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 0.9
+     },
+     "sun": {
+      "color": "#FFDDAA",
+      "i": 2.4,
+      "pos": [
+       -0.9,
+       0.375,
+       -0.225
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 1.2
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFDDAA"
+     },
+     "flakes": 250
+    }
+   }
+  },
+  {
+   "title": "30 See that mitten (OTS)",
+   "line_from": 21,
+   "line_to": 22,
+   "start_override": 74.68,
+   "end_override": 77.66,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -8.3,
+      0.95,
+      0.4
+     ],
+     "look": [
+      -10.6,
+      1.4,
+      -3.1
+     ],
+     "fov": 22,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 1.1
+     },
+     "sun": {
+      "color": "#FFD8A8",
+      "i": 2,
+      "pos": [
+       -0.913,
+       0.407,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFD8A8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "31 soft and red? (mitten close)",
+   "line_from": 22,
+   "line_to": 22,
+   "start_override": 77.66,
+   "end_override": 79.5,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl out of frame (insert <= 2.8 s)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -9.9,
+      1.55,
+      -1.9
+     ],
+     "look": [
+      -10.6,
+      1.45,
+      -3.2
+     ],
+     "fov": 30,
+     "float": 0,
+     "family": "I"
+    },
+    "dof": 1.8,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 1.1
+     },
+     "sun": {
+      "color": "#FFD8A8",
+      "i": 2,
+      "pos": [
+       -0.913,
+       0.407,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1.05,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.3,
+     "aoR": 0.12,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFD8A8"
+     },
+     "flakes": 0
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#D9E2F5",
+        "ground": "#F6EBDD",
+        "i": 1.1
+       },
+       "sun": {
+        "color": "#FFD8A8",
+        "i": 2,
+        "pos": [
+         -0.913,
+         0.407,
+         0.015
+        ]
+       },
+       "rim": {
+        "color": "#FFD49A",
+        "i": 0.9
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.13,
+       "sat": 1.08,
+       "contrast": 1.05,
+       "temp": 0.2,
+       "shadows": "#3A4C86",
+       "highlights": "#FFF0DC",
+       "bloom": 0.24,
+       "threshold": 0.9,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 0.24,
+      "cine": {
+       "hemi": {
+        "sky": "#D9E2F5",
+        "ground": "#F6EBDD",
+        "i": 1.1
+       },
+       "sun": {
+        "color": "#FFD8A8",
+        "i": 2,
+        "pos": [
+         -0.913,
+         0.407,
+         0.015
+        ]
+       },
+       "rim": {
+        "color": "#FFD49A",
+        "i": 0.9
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.13,
+       "sat": 1.08,
+       "contrast": 1.05,
+       "temp": 0.2,
+       "shadows": "#3A4C86",
+       "highlights": "#FFF0DC",
+       "bloom": 0.24,
+       "threshold": 0.9,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.24,
+      "cine": {
+       "hemi": {
+        "sky": "#D9E2F5",
+        "ground": "#F6EBDD",
+        "i": 1.1
+       },
+       "sun": {
+        "color": "#FFD8A8",
+        "i": 2,
+        "pos": [
+         -0.913,
+         0.407,
+         0.015
+        ]
+       },
+       "rim": {
+        "color": "#FFD49A",
+        "i": 0.9
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.13,
+       "sat": 1.08,
+       "contrast": 1,
+       "temp": 0.2,
+       "shadows": "#3A4C86",
+       "highlights": "#FFF0DC",
+       "bloom": 0.24,
+       "threshold": 0.9,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.84,
+      "cine": {
+       "hemi": {
+        "sky": "#D9E2F5",
+        "ground": "#F6EBDD",
+        "i": 1.1
+       },
+       "sun": {
+        "color": "#FFD8A8",
+        "i": 2,
+        "pos": [
+         -0.913,
+         0.407,
+         0.015
+        ]
+       },
+       "rim": {
+        "color": "#FFD49A",
+        "i": 0.9
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.13,
+       "sat": 1.08,
+       "contrast": 1,
+       "temp": 0.2,
+       "shadows": "#3A4C86",
+       "highlights": "#FFF0DC",
+       "bloom": 0.24,
+       "threshold": 0.9,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "32 Santa pats a",
+   "line_from": 22,
+   "line_to": 23,
+   "start_override": 79.5,
+   "end_override": 81.74,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -7,
+      1.25,
+      -2
+     ],
+     "look": [
+      -9.9,
+      1.1,
+      -3
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 1.1
+     },
+     "sun": {
+      "color": "#FFD8A8",
+      "i": 2,
+      "pos": [
+       -0.913,
+       0.407,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFD8A8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "33 reindeer's head (pat two-shot)",
+   "line_from": 23,
+   "line_to": 23,
+   "start_override": 81.74,
+   "end_override": 83.94,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -10.9,
+      1,
+      -0.6
+     ],
+     "look": [
+      -9.7,
+      1.1,
+      -2.8
+     ],
+     "fov": 32,
+     "float": 0,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#D9E2F5",
+      "ground": "#F6EBDD",
+      "i": 1.1
+     },
+     "sun": {
+      "color": "#FFD8A8",
+      "i": 2,
+      "pos": [
+       -0.913,
+       0.407,
+       0.015
+      ]
+     },
+     "rim": {
+      "color": "#FFD49A",
+      "i": 0.9
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.13,
+     "sat": 1.08,
+     "contrast": 1,
+     "temp": 0.2,
+     "shadows": "#3A4C86",
+     "highlights": "#FFF0DC",
+     "bloom": 0.24,
+     "threshold": 0.9,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "V4",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFD8A8"
+     },
+     "flakes": 0
+    }
+   }
+  },
+  {
+   "title": "34 Where is Santa? (gone, palms up)",
+   "line_from": 24,
+   "line_to": 24,
+   "start_override": 83.94,
+   "end_override": 86.46,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -10.4,
+      0.85,
+      1.6
+     ],
+     "look": [
+      -9,
+      0.7,
+      -0.5
+     ],
+     "fov": 32,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C9D6F2",
+      "ground": "#F5E3CF",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFC98C",
+      "i": 2.2,
+      "pos": [
+       -0.968,
+       0.242,
+       -0.062
+      ]
+     },
+     "rim": {
+      "color": "#FFB872",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.35,
+     "shadows": "#3E3F7E",
+     "highlights": "#FFE9CC",
+     "bloom": 0.28,
+     "threshold": 0.88,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C5",
+     "sun": {
+      "dir": [
+       -0.941,
+       0.242,
+       -0.235
+      ],
+      "el": 14,
+      "color": "#FFC98C"
+     },
+     "flakes": 400
+    }
+   }
+  },
+  {
+   "title": "35 Can you spot him? (high wide, he tiptoes)",
+   "line_from": 25,
+   "line_to": 25,
+   "start_override": 86.46,
+   "end_override": 89.05,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -3.2,
+      4.6,
+      4.2
+     ],
+     "look": [
+      -8.2,
+      0.5,
+      -1.8
+     ],
+     "fov": 40,
+     "float": 0.004,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C9D6F2",
+      "ground": "#F5E3CF",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFC98C",
+      "i": 2.2,
+      "pos": [
+       -0.941,
+       0.242,
+       -0.235
+      ]
+     },
+     "rim": {
+      "color": "#FFB872",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.35,
+     "shadows": "#3E3F7E",
+     "highlights": "#FFE9CC",
+     "bloom": 0.28,
+     "threshold": 0.88,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C5",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#FFC98C"
+     },
+     "flakes": 400
+    }
+   }
+  },
+  {
+   "title": "36 Ho, ho, ho! (reindeer shakes its bells)",
+   "line_from": 26,
+   "line_to": 26,
+   "start_override": 89.05,
+   "end_override": 90.98,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -12,
+      0.9,
+      0.9
+     ],
+     "look": [
+      -9.1,
+      0.75,
+      -0.6
+     ],
+     "fov": 34,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C9D6F2",
+      "ground": "#F5E3CF",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFC98C",
+      "i": 2.2,
+      "pos": [
+       -0.941,
+       0.242,
+       -0.235
+      ]
+     },
+     "rim": {
+      "color": "#FFB872",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.35,
+     "shadows": "#3E3F7E",
+     "highlights": "#FFE9CC",
+     "bloom": 0.28,
+     "threshold": 0.88,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 6,
+     "env": true,
+     "envAt": [
+      -10.156,
+      0.946,
+      -1.405
+     ]
+    },
+    "world": {
+     "section": "C5",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#FFC98C"
+     },
+     "flakes": 400
+    }
+   }
+  },
+  {
+   "title": "37 Look who's coming! (raised side)",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 90.98,
+   "end_override": 92.7,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -7.6,
+      2.2,
+      3.6
+     ],
+     "look": [
+      -7.4,
+      0.8,
+      -0.8
+     ],
+     "fov": 38,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C9D6F2",
+      "ground": "#F5E3CF",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFC98C",
+      "i": 2.2,
+      "pos": [
+       -0.97,
+       0.242,
+       0.016
+      ]
+     },
+     "rim": {
+      "color": "#FFB872",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.35,
+     "shadows": "#3E3F7E",
+     "highlights": "#FFE9CC",
+     "bloom": 0.28,
+     "threshold": 0.88,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C5",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#FFC98C"
+     },
+     "flakes": 400
+    }
+   }
+  },
+  {
+   "title": "38 Santa's here! (reverse past his shoulder, 0.6 m)",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 92.7,
+   "end_override": 95.4,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -6.7,
+      1.45,
+      -1
+     ],
+     "look": [
+      -8.5,
+      0.75,
+      -0.3
+     ],
+     "fov": 32,
+     "float": 0,
+     "to": [
+      -6.8,
+      1.2,
+      -0.9
+     ],
+     "look2": [
+      -8.5,
+      0.6,
+      -0.3
+     ],
+     "move": 2.5,
+     "delay": 0.1,
+     "family": "S"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C9D6F2",
+      "ground": "#F5E3CF",
+      "i": 0.95
+     },
+     "sun": {
+      "color": "#FFC98C",
+      "i": 2.2,
+      "pos": [
+       -0.848,
+       0.242,
+       -0.471
+      ]
+     },
+     "rim": {
+      "color": "#FFB872",
+      "i": 1.4
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.35,
+     "shadows": "#3E3F7E",
+     "highlights": "#FFE9CC",
+     "bloom": 0.28,
+     "threshold": 0.88,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.28,
+     "aoR": 0.12,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "C5",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#FFC98C"
+     },
+     "flakes": 400,
+     "flakeKeys": [
+      [
+       0,
+       400
+      ],
+      [
+       2.7,
+       400
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "title": "39 Instrumental: the group laughs",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 95.4,
+   "end_override": 98.4,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -9.6,
+      0.95,
+      2.4
+     ],
+     "look": [
+      -7.8,
+      0.75,
+      -0.3
+     ],
+     "fov": 36,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#B9C8EE",
+      "ground": "#F3DCCB",
+      "i": 1
+     },
+     "sun": {
+      "color": "#ffb884",
+      "i": 2,
+      "pos": [
+       -0.983,
+       0.174,
+       -0.063
+      ]
+     },
+     "rim": {
+      "color": "#FFA866",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "BR",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#ffb884"
+     },
+     "flakes": 400,
+     "flakeKeys": [
+      [
+       0,
+       400
+      ],
+      [
+       3,
+       871
+      ]
+     ]
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb884",
+        "i": 2,
+        "pos": [
+         -0.983,
+         0.174,
+         -0.063
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.14,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb683",
+        "i": 2,
+        "pos": [
+         -0.984,
+         0.167,
+         -0.063
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.142,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 3,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb582",
+        "i": 2,
+        "pos": [
+         -0.985,
+         0.161,
+         -0.064
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.144,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "40 Instrumental: he beckons, walks to the sleigh step (wide)",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 98.4,
+   "end_override": 102.95,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -6,
+      1.5,
+      6
+     ],
+     "look": [
+      -7.6,
+      0.8,
+      -1.2
+     ],
+     "fov": 38,
+     "float": 0.004,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#B9C8EE",
+      "ground": "#F3DCCB",
+      "i": 1
+     },
+     "sun": {
+      "color": "#ffb582",
+      "i": 2,
+      "pos": [
+       -0.958,
+       0.161,
+       -0.239
+      ]
+     },
+     "rim": {
+      "color": "#FFA866",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.144,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "BR",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#ffb582"
+     },
+     "flakes": 871,
+     "flakeKeys": [
+      [
+       0,
+       871
+      ],
+      [
+       3,
+       900
+      ]
+     ]
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb582",
+        "i": 2,
+        "pos": [
+         -0.958,
+         0.161,
+         -0.239
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.144,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb380",
+        "i": 2,
+        "pos": [
+         -0.959,
+         0.154,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.146,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 3,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb27f",
+        "i": 2,
+        "pos": [
+         -0.96,
+         0.148,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.148,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 4.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb07e",
+        "i": 2,
+        "pos": [
+         -0.96,
+         0.141,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.149,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 4.55,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb07e",
+        "i": 2,
+        "pos": [
+         -0.96,
+         0.141,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.15,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "41 Instrumental: seated, the reindeer walks (tracking ahead)",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 102.95,
+   "end_override": 106.65,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -12.8,
+      0.9,
+      1.4
+     ],
+     "look": [
+      -7.5,
+      0.75,
+      -1.4
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "to": [
+      -14,
+      0.9,
+      1.8
+     ],
+     "look2": [
+      -8.8,
+      0.75,
+      -1.4
+     ],
+     "move": 3.7,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#B9C8EE",
+      "ground": "#F3DCCB",
+      "i": 1
+     },
+     "sun": {
+      "color": "#ffb07e",
+      "i": 2,
+      "pos": [
+       -0.96,
+       0.141,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFA866",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.15,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 4,
+     "env": true,
+     "envAt": [
+      -7.854,
+      0.76,
+      -1.213
+     ]
+    },
+    "world": {
+     "section": "BR",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#ffb07e"
+     },
+     "flakes": 900,
+     "flakeKeys": [
+      [
+       0,
+       900
+      ],
+      [
+       3,
+       900
+      ]
+     ]
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffb07e",
+        "i": 2,
+        "pos": [
+         -0.96,
+         0.141,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.15,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffaf7d",
+        "i": 2,
+        "pos": [
+         -0.961,
+         0.134,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.151,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 3,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffad7b",
+        "i": 2,
+        "pos": [
+         -0.962,
+         0.128,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.153,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 3.7,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffad7b",
+        "i": 2,
+        "pos": [
+         -0.963,
+         0.125,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.154,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "42 Instrumental: the reindeer trots, kids run to the fir (side wide)",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 106.65,
+   "end_override": 109.05,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -14,
+      1.2,
+      6.5
+     ],
+     "look": [
+      -12,
+      1,
+      0.3
+     ],
+     "fov": 40,
+     "float": 0.004,
+     "look2": [
+      -13.2,
+      1,
+      0.6
+     ],
+     "move": 2.5,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#B9C8EE",
+      "ground": "#F3DCCB",
+      "i": 1
+     },
+     "sun": {
+      "color": "#ffad7b",
+      "i": 2,
+      "pos": [
+       -0.963,
+       0.125,
+       -0.241
+      ]
+     },
+     "rim": {
+      "color": "#FFA866",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.154,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false,
+     "shaft": {
+      "pos": [
+       -86.583,
+       6.432,
+       -11.646
+      ],
+      "k": 0.35,
+      "color": "#FFD49A"
+     }
+    },
+    "world": {
+     "section": "BR",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#ffad7b"
+     },
+     "flakes": 900,
+     "flakeKeys": [
+      [
+       0,
+       900
+      ],
+      [
+       2.4,
+       900
+      ]
+     ]
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffad7b",
+        "i": 2,
+        "pos": [
+         -0.963,
+         0.125,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.154,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffab7a",
+        "i": 2,
+        "pos": [
+         -0.963,
+         0.118,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.156,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 2.4,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffaa79",
+        "i": 2,
+        "pos": [
+         -0.964,
+         0.114,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.157,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "43 Instrumental build: canter, lift-off into the sun",
+   "line_from": 27,
+   "line_to": 27,
+   "start_override": 109.05,
+   "end_override": 111.28,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -13.2,
+      0.45,
+      4.6
+     ],
+     "look": [
+      -24,
+      2.5,
+      0.8
+     ],
+     "fov": 42,
+     "float": 0.004,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#B9C8EE",
+      "ground": "#F3DCCB",
+      "i": 1
+     },
+     "sun": {
+      "color": "#ffaa79",
+      "i": 2,
+      "pos": [
+       -0.964,
+       0.114,
+       -0.241
+      ]
+     },
+     "rim": {
+      "color": "#FFA866",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.157,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false,
+     "shaft": {
+      "pos": [
+       -85.783,
+       5.682,
+       -13.546
+      ],
+      "k": 0.5,
+      "color": "#FFD49A"
+     }
+    },
+    "world": {
+     "section": "BR",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#ffaa79"
+     },
+     "flakes": 900,
+     "flakeKeys": [
+      [
+       0,
+       900
+      ],
+      [
+       2.23,
+       1200
+      ]
+     ]
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffaa79",
+        "i": 2,
+        "pos": [
+         -0.964,
+         0.114,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.157,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffa978",
+        "i": 2,
+        "pos": [
+         -0.964,
+         0.108,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.159,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 2.23,
+      "cine": {
+       "hemi": {
+        "sky": "#B9C8EE",
+        "ground": "#F3DCCB",
+        "i": 1
+       },
+       "sun": {
+        "color": "#ffa877",
+        "i": 2,
+        "pos": [
+         -0.965,
+         0.105,
+         -0.241
+        ]
+       },
+       "rim": {
+        "color": "#FFA866",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.16,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "44 Where is Santa? (final chorus, scanning the sky)",
+   "line_from": 27,
+   "line_to": 28,
+   "start_override": 111.28,
+   "end_override": 114.1,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -16.2,
+      0.7,
+      3.6
+     ],
+     "look": [
+      -13,
+      0.95,
+      2.8
+     ],
+     "fov": 36,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.961,
+       0.139,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.968,
+       0.07,
+       -0.242
+      ],
+      "el": 4,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    }
+   }
+  },
+  {
+   "title": "45 Can you spot him? (low OTS to the circling sleigh)",
+   "line_from": 29,
+   "line_to": 29,
+   "start_override": 114.1,
+   "end_override": 116.26,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    },
+    "exception": "girl face > 45 deg allowed (OTS or profile)"
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -12.6,
+      0.55,
+      1.6
+     ],
+     "look": [
+      -20,
+      7,
+      -8
+     ],
+     "fov": 40,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.99,
+       0.139,
+       0.017
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.97,
+       0.014,
+       -0.243
+      ],
+      "el": 0.803,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    }
+   }
+  },
+  {
+   "title": "46 Ho, ho, ho! (three-shot, Mommy bounces)",
+   "line_from": 30,
+   "line_to": 30,
+   "start_override": 116.26,
+   "end_override": 118.24,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -15.2,
+      0.95,
+      5.6
+     ],
+     "look": [
+      -13,
+      0.85,
+      3
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.975,
+       0.139,
+       -0.176
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.97,
+       0.01,
+       -0.243
+      ],
+      "el": 0.601,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    }
+   }
+  },
+  {
+   "title": "47 Look who's coming! (low wide, the sleigh swoops over)",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 118.24,
+   "end_override": 120.8,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -11,
+      0.5,
+      6.4
+     ],
+     "look": [
+      -18,
+      2.4,
+      -2
+     ],
+     "fov": 44,
+     "float": 0.004,
+     "family": "L"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.99,
+       0.139,
+       0.017
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.14,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.32,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.5,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.97,
+       0.007,
+       -0.243
+      ],
+      "el": 0.415,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.99,
+         0.139,
+         0.017
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.14,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.32,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.99,
+         0.139,
+         0.017
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.14,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.32,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.82,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.99,
+         0.139,
+         0.017
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.142,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.324,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 2.32,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.99,
+         0.139,
+         0.017
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.153,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.342,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 2.56,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.99,
+         0.139,
+         0.017
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.162,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.356,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "48 Held note: aerial beside the sleigh, Santa waves big",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 120.8,
+   "end_override": 122.48,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      0.4,
+      0.6,
+      3.2
+     ],
+     "look": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 34,
+     "float": 0.004,
+     "follow": "sleigh",
+     "followOffset": [
+      0.4,
+      0.6,
+      3.2
+     ],
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.961,
+       0.139,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.162,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.356,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false,
+     "shaft": {
+      "pos": [
+       -72.261,
+       4.525,
+       -14.965
+      ],
+      "k": 0.6,
+      "color": "#FFD49A"
+     }
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.97,
+       0.003,
+       -0.243
+      ],
+      "el": 0.175,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.961,
+         0.139,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.162,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.356,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 0.5,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.961,
+         0.139,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.181,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.388,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.961,
+         0.139,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.195,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.411,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.961,
+         0.139,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.2,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.42,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.68,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.961,
+         0.139,
+         -0.24
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.2,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.42,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "49 Santa's here! (held; fir lights, sparkles)",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 122.48,
+   "end_override": 127.5,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -16,
+      0.9,
+      3
+     ],
+     "look": [
+      -13,
+      0.95,
+      2.9
+     ],
+     "fov": 36,
+     "float": 0.004,
+     "to": [
+      -15.6,
+      0.9,
+      3
+     ],
+     "move": 5.02,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.911,
+       0.139,
+       -0.388
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.2,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.42,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "FC",
+     "sun": {
+      "dir": [
+       -0.97,
+       0,
+       -0.243
+      ],
+      "el": 0.017,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200
+    },
+    "keys": [
+     {
+      "t": 0,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.2,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.42,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 0.5,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.192,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.408,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.169,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.373,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.5,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.16,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.36,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 1.52,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.16,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.36,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     },
+     {
+      "t": 5.02,
+      "cine": {
+       "hemi": {
+        "sky": "#C4CFF0",
+        "ground": "#F6E0CC",
+        "i": 1.05
+       },
+       "sun": {
+        "color": "#FFC08A",
+        "i": 2.2,
+        "pos": [
+         -0.911,
+         0.139,
+         -0.388
+        ]
+       },
+       "rim": {
+        "color": "#FFAE6E",
+        "i": 1.5
+       },
+       "env": 0.32
+      },
+      "grade": {
+       "exposure": 1.16,
+       "sat": 1.1,
+       "contrast": 1.05,
+       "temp": 0.45,
+       "shadows": "#44407F",
+       "highlights": "#FFE4C6",
+       "bloom": 0.36,
+       "threshold": 0.86,
+       "vignette": 0.18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "title": "50 Outro jingle: village windows light (high crane)",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 127.5,
+   "end_override": 131.2,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -20,
+      6,
+      12
+     ],
+     "look": [
+      6,
+      2,
+      -8
+     ],
+     "fov": 42,
+     "float": 0.004,
+     "to": [
+      -20,
+      8,
+      12
+     ],
+     "move": 3.7,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.961,
+       0.139,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.16,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.36,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": true,
+     "envAt": [
+      -1.92,
+      0.3,
+      -2.064
+     ],
+     "shaft": {
+      "pos": [
+       -92.661,
+       9.925,
+       -6.165
+      ],
+      "k": 0.5,
+      "color": "#FFD49A"
+     }
+    },
+    "world": {
+     "section": "OUT",
+     "sun": {
+      "dir": [
+       -0.97,
+       -0.008,
+       -0.243
+      ],
+      "el": -0.453,
+      "color": "#FFC08A"
+     },
+     "flakes": 1200,
+     "flakeKeys": [
+      [
+       0,
+       1200
+      ],
+      [
+       3,
+       1024
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "title": "51 Outro: the presents under the fir",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 131.2,
+   "end_override": 135.55,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -15.9,
+      0.55,
+      4.6
+     ],
+     "look": [
+      -14.4,
+      0.4,
+      3.4
+     ],
+     "fov": 34,
+     "float": 0,
+     "family": "K"
+    },
+    "dof": 0.5,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.961,
+       0.139,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.16,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.36,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.4,
+     "aoR": 0.15,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "OUT",
+     "sun": {
+      "dir": [
+       -0.97,
+       -0.014,
+       -0.243
+      ],
+      "el": -0.8,
+      "color": "#FFC08A"
+     },
+     "flakes": 982,
+     "flakeKeys": [
+      [
+       0,
+       982
+      ],
+      [
+       3,
+       806
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "title": "52 Outro: goodbye waves (three-shot push)",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 135.55,
+   "end_override": 140.5,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -16.4,
+      1,
+      2.6
+     ],
+     "look": [
+      -13.2,
+      0.9,
+      3.1
+     ],
+     "fov": 36,
+     "float": 0.004,
+     "to": [
+      -16,
+      1,
+      2.7
+     ],
+     "move": 4.95,
+     "family": "T"
+    },
+    "dof": 0.6,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.866,
+       0.139,
+       -0.481
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.16,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.36,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.3,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "OUT",
+     "sun": {
+      "dir": [
+       -0.97,
+       -0.021,
+       -0.242
+      ],
+      "el": -1.208,
+      "color": "#FFC08A"
+     },
+     "flakes": 726,
+     "flakeKeys": [
+      [
+       0,
+       726
+      ],
+      [
+       3,
+       700
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "title": "53 Last notes: wide, the first star (heads in lower 45%)",
+   "line_from": 31,
+   "line_to": 31,
+   "start_override": 140.5,
+   "end_override": 144.16,
+   "setting": {
+    "glow": true,
+    "santa7": true,
+    "sing": "girl",
+    "singers": {
+     "girl": {
+      "sing5": true
+     },
+     "boy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "mommy": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "santa": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     },
+     "reindeer": {
+      "sing5": false,
+      "listen": 0,
+      "jaw": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "glow": {
+     "from": [
+      -18.6,
+      1.4,
+      6.8
+     ],
+     "look": [
+      -13,
+      1.6,
+      2
+     ],
+     "fov": 40,
+     "float": 0,
+     "family": "W"
+    },
+    "dof": 0.3,
+    "transition": "cut"
+   },
+   "lighting": {
+    "preset": "day",
+    "cine": {
+     "hemi": {
+      "sky": "#C4CFF0",
+      "ground": "#F6E0CC",
+      "i": 1.05
+     },
+     "sun": {
+      "color": "#FFC08A",
+      "i": 2.2,
+      "pos": [
+       -0.961,
+       0.139,
+       -0.24
+      ]
+     },
+     "rim": {
+      "color": "#FFAE6E",
+      "i": 1.5
+     },
+     "env": 0.32
+    },
+    "grade": {
+     "exposure": 1.16,
+     "sat": 1.1,
+     "contrast": 1.05,
+     "temp": 0.45,
+     "shadows": "#44407F",
+     "highlights": "#FFE4C6",
+     "bloom": 0.36,
+     "threshold": 0.86,
+     "vignette": 0.18
+    },
+    "hq": {
+     "ao": 0.45,
+     "aoR": 0.4,
+     "envRate": 2,
+     "env": false
+    },
+    "world": {
+     "section": "OUT",
+     "sun": {
+      "dir": [
+       -0.97,
+       -0.029,
+       -0.242
+      ],
+      "el": -1.672,
+      "color": "#FFC08A"
+     },
+     "flakes": 700,
+     "flakeKeys": [
+      [
+       0,
+       700
+      ],
+      [
+       3,
+       700
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "validation": [
+  {
+   "n": 1,
+   "start": 0,
+   "end": 4.2,
+   "len": 4.2,
+   "family": "W",
+   "who": "G B M tiny",
+   "clue": "sledge, track",
+   "section": "S0",
+   "eyeToTarget": 22.934,
+   "fov": 40,
+   "pondFrac": 0.026,
+   "angSpeedDps": 3.736,
+   "keyOffAxis": 143.509,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 2,
+   "start": 4.2,
+   "end": 8.2,
+   "len": 4,
+   "family": "T",
+   "who": "G B M",
+   "clue": "sledge",
+   "section": "S0",
+   "eyeToTarget": 3.681,
+   "fov": 34,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 28.761,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 3,
+   "start": 8.2,
+   "end": 10.66,
+   "len": 2.46,
+   "family": "S",
+   "who": "G",
+   "clue": "-",
+   "section": "C1",
+   "eyeToTarget": 1.747,
+   "fov": 26,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60,
+   "cheat": 2.723,
+   "flags": []
+  },
+  {
+   "n": 4,
+   "start": 10.66,
+   "end": 12.84,
+   "len": 2.18,
+   "family": "K",
+   "who": "G cheek, B1",
+   "clue": "Far Boulder 25%",
+   "section": "C1",
+   "eyeToTarget": 22.266,
+   "fov": 16,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 84.657,
+   "cheat": 15,
+   "flags": [
+    "KEY 85 deg off axis"
+   ]
+  },
+  {
+   "n": 5,
+   "start": 12.84,
+   "end": 14.9,
+   "len": 2.06,
+   "family": "T",
+   "who": "G B",
+   "clue": "-",
+   "section": "C1",
+   "eyeToTarget": 2.667,
+   "fov": 32,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 41.677,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 6,
+   "start": 14.9,
+   "end": 17.7,
+   "len": 2.8,
+   "family": "I",
+   "who": "S 36% height",
+   "clue": "Far Boulder",
+   "section": "C1",
+   "eyeToTarget": 22.091,
+   "fov": 13,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 83.842,
+   "cheat": 15,
+   "flags": [
+    "KEY 84 deg off axis"
+   ]
+  },
+  {
+   "n": 7,
+   "start": 17.7,
+   "end": 19.32,
+   "len": 1.62,
+   "family": "T",
+   "who": "G B M",
+   "clue": "-",
+   "section": "C1",
+   "eyeToTarget": 4.825,
+   "fov": 38,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 30.964,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 8,
+   "start": 19.32,
+   "end": 22.6,
+   "len": 3.28,
+   "family": "K",
+   "who": "prints, G",
+   "clue": ">= 3 prints",
+   "section": "V1",
+   "eyeToTarget": 1.881,
+   "fov": 34,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 59.036,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 9,
+   "start": 22.6,
+   "end": 27.32,
+   "len": 4.72,
+   "family": "T",
+   "who": "G B M",
+   "clue": "8 prints",
+   "section": "V1",
+   "eyeToTarget": 3.941,
+   "fov": 38,
+   "pondFrac": 0.039,
+   "angSpeedDps": 0,
+   "keyOffAxis": 74.293,
+   "cheat": 15,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1",
+    "KEY 74 deg off axis"
+   ]
+  },
+  {
+   "n": 10,
+   "start": 27.32,
+   "end": 29.72,
+   "len": 2.4,
+   "family": "G",
+   "who": "G B M",
+   "clue": "trail",
+   "section": "C2",
+   "eyeToTarget": 3.688,
+   "fov": 36,
+   "pondFrac": 0.069,
+   "angSpeedDps": 2.617,
+   "keyOffAxis": 60,
+   "cheat": 1.239,
+   "flags": []
+  },
+  {
+   "n": 11,
+   "start": 29.72,
+   "end": 32.1,
+   "len": 2.38,
+   "family": "W",
+   "who": "all small",
+   "clue": "Big Drift, hat, pond",
+   "section": "C2",
+   "eyeToTarget": 14.424,
+   "fov": 40,
+   "pondFrac": 0.09,
+   "angSpeedDps": 0,
+   "keyOffAxis": 140.064,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 12,
+   "start": 32.1,
+   "end": 33.82,
+   "len": 1.72,
+   "family": "T",
+   "who": "G B",
+   "clue": "-",
+   "section": "C2",
+   "eyeToTarget": 3.417,
+   "fov": 32,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60,
+   "cheat": 10.921,
+   "flags": []
+  },
+  {
+   "n": 13,
+   "start": 33.82,
+   "end": 38.06,
+   "len": 4.24,
+   "family": "K",
+   "who": "G, S",
+   "clue": "Big Drift",
+   "section": "C2",
+   "eyeToTarget": 10.043,
+   "fov": 24,
+   "pondFrac": 0.206,
+   "angSpeedDps": 0,
+   "keyOffAxis": 104.041,
+   "cheat": 15,
+   "flags": [
+    "KEY 104 deg off axis"
+   ]
+  },
+  {
+   "n": 14,
+   "start": 38.06,
+   "end": 40.4,
+   "len": 2.34,
+   "family": "I",
+   "who": "S",
+   "clue": "hat, boots",
+   "section": "V2",
+   "eyeToTarget": 4.276,
+   "fov": 30,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 99.821,
+   "cheat": 15,
+   "flags": [
+    "KEY 100 deg off axis"
+   ]
+  },
+  {
+   "n": 15,
+   "start": 40.4,
+   "end": 42.7,
+   "len": 2.3,
+   "family": "S",
+   "who": "G B",
+   "clue": "-",
+   "section": "V2",
+   "eyeToTarget": 3.501,
+   "fov": 28,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 39.094,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 16,
+   "start": 42.7,
+   "end": 44.6,
+   "len": 1.9,
+   "family": "I",
+   "who": "S",
+   "clue": "-",
+   "section": "V2",
+   "eyeToTarget": 3.759,
+   "fov": 26,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 114.237,
+   "cheat": 15,
+   "flags": [
+    "KEY 114 deg off axis"
+   ]
+  },
+  {
+   "n": 17,
+   "start": 44.6,
+   "end": 46.78,
+   "len": 2.18,
+   "family": "T",
+   "who": "S back, G B M",
+   "clue": "-",
+   "section": "V2",
+   "eyeToTarget": 8.896,
+   "fov": 34,
+   "pondFrac": 0.286,
+   "angSpeedDps": 0,
+   "keyOffAxis": 68.729,
+   "cheat": 15,
+   "flags": [
+    "KEY 69 deg off axis"
+   ]
+  },
+  {
+   "n": 18,
+   "start": 46.78,
+   "end": 48.68,
+   "len": 1.9,
+   "family": "W",
+   "who": "G B M",
+   "clue": "log pile",
+   "section": "C3",
+   "eyeToTarget": 5.375,
+   "fov": 38,
+   "pondFrac": 0.099,
+   "angSpeedDps": 0,
+   "keyOffAxis": 5.453,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 19,
+   "start": 48.68,
+   "end": 50.86,
+   "len": 2.18,
+   "family": "T",
+   "who": "S crouched, G B",
+   "clue": "log pile edge",
+   "section": "C3",
+   "eyeToTarget": 6.182,
+   "fov": 38,
+   "pondFrac": 0.168,
+   "angSpeedDps": 0,
+   "keyOffAxis": 53.421,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 20,
+   "start": 50.86,
+   "end": 52.9,
+   "len": 2.04,
+   "family": "T",
+   "who": "G B",
+   "clue": "-",
+   "section": "C3",
+   "eyeToTarget": 3.328,
+   "fov": 32,
+   "pondFrac": 0.163,
+   "angSpeedDps": 0,
+   "keyOffAxis": 57.817,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 21,
+   "start": 52.9,
+   "end": 56.2,
+   "len": 3.3,
+   "family": "T",
+   "who": "S, G B M",
+   "clue": "log pile",
+   "section": "C3",
+   "eyeToTarget": 5.622,
+   "fov": 34,
+   "pondFrac": 0.102,
+   "angSpeedDps": 0,
+   "keyOffAxis": 44.825,
+   "cheat": 0,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1"
+   ]
+  },
+  {
+   "n": 22,
+   "start": 56.2,
+   "end": 58.76,
+   "len": 2.56,
+   "family": "K",
+   "who": "G cheek, sleigh",
+   "clue": "sleigh back, ears",
+   "section": "V3",
+   "eyeToTarget": 3.356,
+   "fov": 28,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 167.471,
+   "cheat": 0,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1"
+   ]
+  },
+  {
+   "n": 23,
+   "start": 58.76,
+   "end": 60.96,
+   "len": 2.2,
+   "family": "I",
+   "who": "R head",
+   "clue": "ears",
+   "section": "V3",
+   "eyeToTarget": 3.852,
+   "fov": 18,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 174.936,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 24,
+   "start": 60.96,
+   "end": 63.36,
+   "len": 2.4,
+   "family": "T",
+   "who": "G B M, R edge",
+   "clue": "sleigh",
+   "section": "V3",
+   "eyeToTarget": 4.283,
+   "fov": 34,
+   "pondFrac": 0.061,
+   "angSpeedDps": 0,
+   "keyOffAxis": 51.442,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 25,
+   "start": 63.36,
+   "end": 65.2,
+   "len": 1.84,
+   "family": "T",
+   "who": "R, B G",
+   "clue": "hay bale",
+   "section": "V3",
+   "eyeToTarget": 3.204,
+   "fov": 34,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 104.036,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 26,
+   "start": 65.2,
+   "end": 67.62,
+   "len": 2.42,
+   "family": "S",
+   "who": "G, R head",
+   "clue": "-",
+   "section": "C4",
+   "eyeToTarget": 2.287,
+   "fov": 28,
+   "pondFrac": 0.069,
+   "angSpeedDps": 0,
+   "keyOffAxis": 37.235,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 27,
+   "start": 67.62,
+   "end": 69.82,
+   "len": 2.2,
+   "family": "T",
+   "who": "G B, R head",
+   "clue": "-",
+   "section": "C4",
+   "eyeToTarget": 1.641,
+   "fov": 30,
+   "pondFrac": 0.029,
+   "angSpeedDps": 0,
+   "keyOffAxis": 66.468,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 28,
+   "start": 69.82,
+   "end": 71.74,
+   "len": 1.92,
+   "family": "K",
+   "who": "R collar, G B",
+   "clue": "bells >= 3%",
+   "section": "C4",
+   "eyeToTarget": 2.062,
+   "fov": 30,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 126.87,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 29,
+   "start": 71.74,
+   "end": 74.68,
+   "len": 2.94,
+   "family": "T",
+   "who": "S, R, G B",
+   "clue": "bale",
+   "section": "C4",
+   "eyeToTarget": 2.864,
+   "fov": 40,
+   "pondFrac": 0.03,
+   "angSpeedDps": 0,
+   "keyOffAxis": 26.131,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 30,
+   "start": 74.68,
+   "end": 77.66,
+   "len": 2.98,
+   "family": "K",
+   "who": "G cheek, mitten",
+   "clue": "mitten",
+   "section": "V4",
+   "eyeToTarget": 4.212,
+   "fov": 22,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 122.347,
+   "cheat": 15,
+   "flags": [
+    "KEY 122 deg off axis"
+   ]
+  },
+  {
+   "n": 31,
+   "start": 77.66,
+   "end": 79.5,
+   "len": 1.84,
+   "family": "I",
+   "who": "mitten, sleeve",
+   "clue": "mitten 20%",
+   "section": "V4",
+   "eyeToTarget": 1.48,
+   "fov": 30,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 117.337,
+   "cheat": 15,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1",
+    "KEY 117 deg off axis"
+   ]
+  },
+  {
+   "n": 32,
+   "start": 79.5,
+   "end": 81.74,
+   "len": 2.24,
+   "family": "T",
+   "who": "S, R, bale",
+   "clue": "-",
+   "section": "V4",
+   "eyeToTarget": 3.071,
+   "fov": 34,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 160.011,
+   "cheat": 15,
+   "flags": [
+    "KEY 160 deg off axis"
+   ]
+  },
+  {
+   "n": 33,
+   "start": 81.74,
+   "end": 83.94,
+   "len": 2.2,
+   "family": "T",
+   "who": "S, R head, G B",
+   "clue": "mitten on forehead",
+   "section": "V4",
+   "eyeToTarget": 2.508,
+   "fov": 32,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60.426,
+   "cheat": 15,
+   "flags": [
+    "KEY 60 deg off axis"
+   ]
+  },
+  {
+   "n": 34,
+   "start": 83.94,
+   "end": 86.46,
+   "len": 2.52,
+   "family": "T",
+   "who": "G B, S far",
+   "clue": "-",
+   "section": "C5",
+   "eyeToTarget": 2.528,
+   "fov": 32,
+   "pondFrac": 0.022,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60,
+   "cheat": 10.346,
+   "flags": []
+  },
+  {
+   "n": 35,
+   "start": 86.46,
+   "end": 89.05,
+   "len": 2.59,
+   "family": "W",
+   "who": "all",
+   "clue": "sleigh",
+   "section": "C5",
+   "eyeToTarget": 8.821,
+   "fov": 40,
+   "pondFrac": 0.024,
+   "angSpeedDps": 0,
+   "keyOffAxis": 143.842,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 36,
+   "start": 89.05,
+   "end": 90.98,
+   "len": 1.93,
+   "family": "K",
+   "who": "G B, R",
+   "clue": "bells",
+   "section": "C5",
+   "eyeToTarget": 3.268,
+   "fov": 34,
+   "pondFrac": 0.04,
+   "angSpeedDps": 0,
+   "keyOffAxis": 41.386,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 37,
+   "start": 90.98,
+   "end": 92.7,
+   "len": 1.72,
+   "family": "T",
+   "who": "S, G B",
+   "clue": "-",
+   "section": "C5",
+   "eyeToTarget": 4.622,
+   "fov": 38,
+   "pondFrac": 0.023,
+   "angSpeedDps": 0,
+   "keyOffAxis": 86.434,
+   "cheat": 15,
+   "flags": [
+    "KEY 86 deg off axis"
+   ]
+  },
+  {
+   "n": 38,
+   "start": 92.7,
+   "end": 95.4,
+   "len": 2.7,
+   "family": "S",
+   "who": "S shoulder, G B faces",
+   "clue": "-",
+   "section": "C5",
+   "eyeToTarget": 2.054,
+   "fov": 32,
+   "pondFrac": 0,
+   "angSpeedDps": 1.714,
+   "keyOffAxis": 129.713,
+   "cheat": 15,
+   "flags": [
+    "KEY 130 deg off axis"
+   ]
+  },
+  {
+   "n": 39,
+   "start": 95.4,
+   "end": 98.4,
+   "len": 3,
+   "family": "T",
+   "who": "S G B M",
+   "clue": "-",
+   "section": "BR",
+   "eyeToTarget": 3.251,
+   "fov": 36,
+   "pondFrac": 0.042,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60,
+   "cheat": 10.346,
+   "flags": []
+  },
+  {
+   "n": 40,
+   "start": 98.4,
+   "end": 102.95,
+   "len": 4.55,
+   "family": "W",
+   "who": "all, sleigh",
+   "clue": "sleigh, sack",
+   "section": "BR",
+   "eyeToTarget": 7.409,
+   "fov": 38,
+   "pondFrac": 0.012,
+   "angSpeedDps": 0,
+   "keyOffAxis": 116.565,
+   "cheat": 0,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1"
+   ]
+  },
+  {
+   "n": 41,
+   "start": 102.95,
+   "end": 106.65,
+   "len": 3.7,
+   "family": "T",
+   "who": "S R G B M",
+   "clue": "sleigh",
+   "section": "BR",
+   "eyeToTarget": 5.996,
+   "fov": 34,
+   "pondFrac": 0.03,
+   "angSpeedDps": 1.905,
+   "keyOffAxis": 41.884,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 42,
+   "start": 106.65,
+   "end": 109.05,
+   "len": 2.4,
+   "family": "W",
+   "who": "all",
+   "clue": "fir",
+   "section": "BR",
+   "eyeToTarget": 6.518,
+   "fov": 40,
+   "pondFrac": 0.003,
+   "angSpeedDps": 7.639,
+   "keyOffAxis": 86.158,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 43,
+   "start": 109.05,
+   "end": 111.28,
+   "len": 2.23,
+   "family": "W",
+   "who": "sleigh, R, fir",
+   "clue": "sleigh",
+   "section": "BR",
+   "eyeToTarget": 11.631,
+   "fov": 42,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 174.652,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 44,
+   "start": 111.28,
+   "end": 114.1,
+   "len": 2.82,
+   "family": "T",
+   "who": "G B M",
+   "clue": "fir",
+   "section": "FC",
+   "eyeToTarget": 3.308,
+   "fov": 36,
+   "pondFrac": 0.013,
+   "angSpeedDps": 0,
+   "keyOffAxis": 28.072,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 45,
+   "start": 114.1,
+   "end": 116.26,
+   "len": 2.16,
+   "family": "K",
+   "who": "G, sleigh",
+   "clue": "sleigh >= 3%",
+   "section": "FC",
+   "eyeToTarget": 13.73,
+   "fov": 40,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 126.662,
+   "cheat": 15,
+   "flags": [
+    "KEY 127 deg off axis"
+   ]
+  },
+  {
+   "n": 46,
+   "start": 116.26,
+   "end": 118.24,
+   "len": 1.98,
+   "family": "T",
+   "who": "G B M",
+   "clue": "-",
+   "section": "FC",
+   "eyeToTarget": 3.407,
+   "fov": 34,
+   "pondFrac": 0.02,
+   "angSpeedDps": 0,
+   "keyOffAxis": 60,
+   "cheat": 3.8,
+   "flags": []
+  },
+  {
+   "n": 47,
+   "start": 118.24,
+   "end": 120.8,
+   "len": 2.56,
+   "family": "L",
+   "who": "G B M faces up, sleigh",
+   "clue": "sleigh",
+   "section": "FC",
+   "eyeToTarget": 11.098,
+   "fov": 44,
+   "pondFrac": 0,
+   "angSpeedDps": 0,
+   "keyOffAxis": 128.842,
+   "cheat": 15,
+   "flags": [
+    "KEY 129 deg off axis"
+   ]
+  },
+  {
+   "n": 48,
+   "start": 120.8,
+   "end": 122.48,
+   "len": 1.68,
+   "family": "W",
+   "who": "S, R",
+   "clue": "sleigh",
+   "section": "FC",
+   "eyeToTarget": 3.239,
+   "fov": 34,
+   "pondFrac": 0.155,
+   "angSpeedDps": 0,
+   "keyOffAxis": 111.161,
+   "cheat": 0,
+   "flags": [
+    "CUT not on line/word/beat/accent +-0.1",
+    "(follow: eye/look are estimates)"
+   ]
+  },
+  {
+   "n": 49,
+   "start": 122.48,
+   "end": 127.5,
+   "len": 5.02,
+   "family": "T",
+   "who": "G B M, fir, sleigh",
+   "clue": "fir lights",
+   "section": "FC",
+   "eyeToTarget": 3.002,
+   "fov": 36,
+   "pondFrac": 0.021,
+   "angSpeedDps": 0.123,
+   "keyOffAxis": 25,
+   "cheat": 9.055,
+   "flags": []
+  },
+  {
+   "n": 50,
+   "start": 127.5,
+   "end": 131.2,
+   "len": 3.7,
+   "family": "W",
+   "who": "valley",
+   "clue": "houses",
+   "section": "OUT",
+   "eyeToTarget": 33.045,
+   "fov": 42,
+   "pondFrac": 0.019,
+   "angSpeedDps": 1.73,
+   "keyOffAxis": 51.605,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 51,
+   "start": 131.2,
+   "end": 135.55,
+   "len": 4.35,
+   "family": "K",
+   "who": "G B, fir",
+   "clue": "presents",
+   "section": "OUT",
+   "eyeToTarget": 1.927,
+   "fov": 34,
+   "pondFrac": 0.014,
+   "angSpeedDps": 0,
+   "keyOffAxis": 52.696,
+   "cheat": 0,
+   "flags": []
+  },
+  {
+   "n": 52,
+   "start": 135.55,
+   "end": 140.5,
+   "len": 4.95,
+   "family": "T",
+   "who": "G B M",
+   "clue": "-",
+   "section": "OUT",
+   "eyeToTarget": 3.24,
+   "fov": 36,
+   "pondFrac": 0.011,
+   "angSpeedDps": 0.301,
+   "keyOffAxis": 20.156,
+   "cheat": 15,
+   "flags": [
+    "KEY 20 deg off axis"
+   ]
+  },
+  {
+   "n": 53,
+   "start": 140.5,
+   "end": 144.16,
+   "len": 3.66,
+   "family": "W",
+   "who": "G B M, fir, star",
+   "clue": "star",
+   "section": "OUT",
+   "eyeToTarget": 7.378,
+   "fov": 40,
+   "pondFrac": 0.013,
+   "angSpeedDps": 0,
+   "keyOffAxis": 54.638,
+   "cheat": 0,
+   "flags": []
+  }
+ ]
+}

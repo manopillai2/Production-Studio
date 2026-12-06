@@ -902,3 +902,15 @@ export function mouthOpen(env, t, line, seed = 0) {
   const s = Math.abs(Math.sin(Math.PI * 4.2 * (t - line.start) + seed));
   return edge * (0.25 + 0.6 * s);
 }
+
+/** V7 mouth: the syllable shape (vowel, lips) blended 50/50 with the real vocal loudness, closed when the voice is silent.
+ *  New export so delivered films (which use mouthShape) render the same. Lip-sync gate: tools/checks/check-lipsync.js. */
+export function mouthShapeV7(env, t, line) {
+  const o = mouthShape(env, t, line); if (!line || !env) return o;
+  const at = (x) => (env.env[Math.floor(x * env.rate)] ?? 0);
+  let v = 0; const W = [[0.0, 0.2], [0.03, 0.3], [0.06, 0.3], [0.09, 0.2]]; for (const [dt, w] of W) v += at(t + dt) * w; // lips lead the sound by about 40 ms
+  const loud = clamp01((v - 0.08) / 0.5); const gate = clamp01((v - 0.025) / 0.07);
+  const edge = Math.min(clamp01((t - line.start + 0.04) / 0.08), clamp01((line.end + 0.04 - t) / 0.08));
+  o.open = clamp01((0.5 * o.open + 0.5 * Math.max(loud, 0.0) * 0.95) * gate * edge);
+  return o;
+}

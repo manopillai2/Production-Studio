@@ -56,11 +56,27 @@
     }
   },
   "limits": {
-    "opus_calls_per_day": 6,
+    "opus_calls_per_day": 12,
     "duplicate_window_minutes": 30,
     "max_delegation_depth": 1,
     "max_concurrent_agents": 4,
     "retry_limit": 1
+  },
+  "parallel": {
+    "note": "User rule 6 Dec 2026: ALWAYS multitask by free memory. tools/orchestration/capacity.mjs counts free slots; passes.mjs writes one handoff per specialist pass; agent-guard.mjs refuses a helper when memory is below the reserve or the slots are full. mode: auto | off. opus_calls_per_day was raised from 6 to 12 by the user on 6 Dec 2026 (three passes per production).",
+    "mode": "auto",
+    "reserve_gb": 6,
+    "per_agent_gb": 1.5,
+    "running_window_minutes": 45,
+    "stage2": "After stage 1 returns, run: node tools/orchestration/passes.mjs <projectDir> \"<job>\" --stage 2 --ranges 0-46,46-83,83-124,124-144 --inputs <locked concept file,...>. It writes one SHOT-LIST pass per act range; launch them all in parallel. Every shot pass gets the same locked concept, so quality is not split, only the typing.",
+    "shot_pass_objective": "Write the complete SHOT LIST for the song time range {range} ONLY, strictly inside the locked concept file (do not change the set, clue positions or story): every shot numbered with start-end seconds on lyric words, camera as explicit eye/look/fov keys in set coordinates, who is in frame, the one action, props, the clue fully in frame, light key from pass C. Respect passes B (performance gates) and C (camera and light grammar). Shots >= 1.6 s, cuts within +-0.1 s of a line start or beat, no runs of similar shots. Continue numbering from the shot number given in the handoff.",
+    "passes": {
+      "creative_director": [
+        { "id": "A", "stage": 1, "name": "concept, story and set (the locked concept)", "objective": "You are the CONCEPT OWNER. Deliver ONLY the locked concept, as short as quality allows: evaluate at least five really different concepts and choose one (why it beats earlier versions), story map with times per act, set map with real dimensions and coordinates (every place, prop and clue object with x/y/z, facing and size), where each character starts and ends each act, how and when each reveal happens, the code-built asset list (Meshy only with exact calls and credits), risks and what to cut first, and a split of the song into 3-5 acts at natural section boundaries. Do NOT write the shot list: parallel shot-list passes will do it from your locked concept. Pass A wins conflicts with B and C." },
+        { "id": "B", "name": "performance", "objective": "Per-character arcs and habits, singer map check, chorus choreography with a distinct purpose per chorus pass, the teaching or clue actions with numeric measurable gates (reach in arm lengths, walking speed, hand and face clearance, heads visible on screen). World-agnostic: key everything to lyric lines and times, not to a set. Do NOT design the set or the shot list." },
+        { "id": "C", "name": "camera, light and render tier", "objective": "Camera families and move vocabulary, light story per song section, colour script, and exactly where the high-quality render tier (look.hq: AO, live reflections, light shafts, instanced particles, supersampling) is used, with a preview-size budget for the GPU. World-agnostic: key everything to song sections and lyric lines. Do NOT design the set or write the shot list." }
+      ]
+    }
   },
   "fallback": {
     "opus": "sonnet",

@@ -19,6 +19,7 @@ const active = role.active !== false;
 const lines = [
   `[Model routing] ${r.category}${r.hits?.length ? ` (matched: ${r.hits.slice(0, 3).join(', ')})` : ''} -> ${active ? who : `${who} is switched OFF in settings; do it in the main session`}.`,
   `  ${r.route}`,
+  ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  MULTITASK (standing rule): do NOT send one big director call. Run `node tools/orchestration/passes.mjs <projectDir> "<job>"`: it writes one handoff per specialist pass (concept+shots / performance / camera+light) and says how many to launch in parallel by free memory.'] : []),
   '  Rules: docs/standards/MODEL-ORCHESTRATION.md. Delegate with a handoff from tools/orchestration/context.mjs; the routing is advice, judge the real complexity. Paid Meshy calls only within a budget the user approved.',
 ];
 append(path.join(LOG_DIR, 'routing.jsonl'), { ts: new Date().toISOString(), category: r.category, role: r.role, model, hits: r.hits, prompt_chars: prompt.length, session: input.session_id || null });

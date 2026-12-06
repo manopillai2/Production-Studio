@@ -1,0 +1,2 @@
+(() => { const { E, G, A, V3 } = window.__L; const prints = G.set.spots.prints; const o = [];
+ for (const t of [22.9,23.5,24,24.5,25.3,25.9,26.5,27.5,28.5,29.4]) { E.renderAt(t); const P = A.mommy; for (const b of ['lFoot', 'rFoot']) { const f = P.b[b].getWorldPosition(new V3()); let best = 9, bi = 0; prints.forEach((p, i) => { const d = Math.hypot(f.x - p[0], f.z - p[1]); if (d < best) { best = d; bi = i; } }); o.push({ t, b, f: [f.x, f.y, f.z].map((x) => +x.toFixed(2)), d: +best.toFixed(3), print: prints[bi].map((x) => +x.toFixed(2)) }); } } return o; })()
