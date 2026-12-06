@@ -63,19 +63,20 @@ export default function StageExport() {
       let batch = new FormData(); let n = 0;
       const flush = async () => { if (!n) return; const r = await fetch(`/api/render/${jobId}/frames`, { method: 'POST', body: batch }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || `Upload failed (${r.status})`); batch = new FormData(); n = 0; };
       const upTo = seg ? Math.min(total, seg.to) : total;
+      const jpegQ = scene.look?.hq ? 0.97 : 0.92; // high-quality tier: less JPEG loss before the encode (disk and RAM are plentiful on the GPU PC)
       for (let f = seg?.from || 0; f < upTo; f++) {
         if (stop.current) { engine.dispose(); throw new Error('Cancelled'); }
         engine.renderAt(f / fps);
         ctx.drawImage(canvas, 0, 0, w, h);
         drawOverlay(ctx, w, h, f / fps, { lines: lyricLines, look: scene.look, title: scene.title, channel: scene.channel, duration });
-        const blob = await new Promise((r) => comp.toBlob(r, 'image/jpeg', 0.92));
+        const blob = await new Promise((r) => comp.toBlob(r, 'image/jpeg', jpegQ));
         batch.append('frames', blob, `f${String(f).padStart(6, '0')}.jpg`); n++;
-        if (n >= (w > 2000 ? 6 : 30)) await flush(); // 4K frames are large: send them often so the browser never holds many (a 4K render ran out of memory)
+        if (n >= (w > 2000 ? (seg?.batch || 6) : 30)) await flush(); // 4K frames are large: send them often so the browser never holds many (a 4K render ran out of memory)
         if (f % 5 === 0) setRun({ phase: 'Rendering frames', done: f + 1, total, jobId });
       }
       await flush();
       engine.dispose();
-      if (upTo < total) { window.__segmentDone = jobId; return; }
+      if (upTo < total || seg?.noFinish) { window.__segmentDone = jobId; return; } // noFinish: several browsers upload at once and the tool calls finish
       setRun({ phase: 'Encoding MP4 with the approved audio…', done: total, total, jobId });
       await api.post(`/api/render/${jobId}/finish`);
       for (;;) {

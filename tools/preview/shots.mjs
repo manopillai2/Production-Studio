@@ -8,11 +8,11 @@ import os from 'node:os';
 const [ep = '15', out = 'shots', fr = '0.5'] = process.argv.slice(2);
 const fracs = fr.split(',').map(Number);
 fs.mkdirSync(out, { recursive: true });
-const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+import { CHROME, GL_ARGS } from '../browser-path.mjs';
 const port = 9333 + Math.floor(Math.random() * 500);
 const prof = path.join(os.tmpdir(), `studio-chrome-${port}`);
 const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, '--window-size=1600,1200',
-  ...(process.env.GPU ? ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']), '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
+  ...GL_ARGS, '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let ws; let id = 0; const pending = new Map();
 const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });

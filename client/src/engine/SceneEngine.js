@@ -7,6 +7,7 @@ import { loadGLTF, measureBox } from './three-common.js';
 import { analyseRig, buildClip, MOVES } from './MoveMaker.js';
 import { addFace, vocalEnvelope, mouthOpen, mouthShape } from './FaceRig.js';
 import { buildLandscape, blobShadowTexture, lookOf, SKY } from './Landscape.js';
+import { hqMethods } from './EngineHq.js';
 import { buildEquipment, beachBall } from './Playground.js';
 import { buildHome } from './Home.js';
 import { buildXmas } from './Xmas.js';
@@ -346,10 +347,17 @@ export class SceneEngine {
     // disc; each sample counts only as far as its own blur reaches, so the sharp subject never bleeds into the blur.
     this.dof = { scene: new THREE.Scene(), mat: new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false,
-      uniforms: { tColor: { value: null }, tDepth: { value: null }, near: { value: 0.1 }, far: { value: 700 }, focus: { value: 8 }, focusFar: { value: 8 }, aperture: { value: 0 }, maxR: { value: 10 }, texel: { value: new THREE.Vector2(1 / width, 1 / height) } },
+      uniforms: { tColor: { value: null }, tDepth: { value: null }, near: { value: 0.1 }, far: { value: 700 }, focus: { value: 8 }, focusFar: { value: 8 }, aperture: { value: 0 }, maxR: { value: 10 }, texel: { value: new THREE.Vector2(1 / width, 1 / height) }, aoK: { value: 0 }, aoR: { value: 0.35 }, tanHalf: { value: 0.36 }, aspectR: { value: 1.78 }, pxH: { value: 720 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
       fragmentShader: `#include <packing>
         uniform sampler2D tColor; uniform sampler2D tDepth; uniform float near; uniform float far; uniform float focus; uniform float focusFar; uniform float aperture; uniform float maxR; uniform vec2 texel; varying vec2 vUv;
+        uniform float aoK; uniform float aoR; uniform float tanHalf; uniform float aspectR; uniform float pxH;
+        vec3 vpos(vec2 uv){ float z = -perspectiveDepthToViewZ(texture2D(tDepth, uv).x, near, far); return vec3((uv * 2.0 - 1.0) * vec2(tanHalf * aspectR, tanHalf) * z, -z); }
+        float ambientOcclusion(){ vec3 P = vpos(vUv); if (P.z > -0.05 || P.z < -60.0) return 1.0; vec3 n = normalize(cross(dFdx(P), dFdy(P))); if (dot(n, -P) < 0.0) n = -n;
+          float focalPx = pxH / (2.0 * tanHalf); float rpx = clamp(aoR * focalPx / -P.z, 3.0, pxH * 0.06); float rot = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) * 6.2831853; float occ = 0.0;
+          for (int i = 0; i < 16; i++) { float fi = float(i) + 0.5; float r = sqrt(fi / 16.0); float a = fi * 2.39996 + rot; vec2 uv = vUv + vec2(cos(a), sin(a)) * r * rpx * texel;
+            vec3 S = vpos(uv); vec3 v = S - P; float d = length(v); float h = max(0.0, dot(n, v) / max(d, 1e-4) - 0.12); occ += h * (1.0 - smoothstep(aoR * 0.6, aoR * 2.0, d)); }
+          return 1.0 - clamp(occ / 16.0 * 2.2, 0.0, 1.0) * aoK; }
         float coc(vec2 uv){ float z = -perspectiveDepthToViewZ(texture2D(tDepth, uv).x, near, far);
           float dz = z < focus ? focus - z : (z > focusFar ? z - focusFar : 0.0); // sharp across the whole band where the characters are
           float c = aperture * dz / max(z, 0.01);                         // thin-lens blur, in units of maxR
@@ -366,7 +374,8 @@ export class SceneEngine {
               acc += texture2D(tColor, uv).rgb * w; wsum += w;
             }
           }
-          gl_FragColor = vec4(acc / wsum, 1.0);
+          vec3 outc = acc / wsum; if (aoK > 0.0) outc *= ambientOcclusion();
+          gl_FragColor = vec4(outc, 1.0);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>
         }`,
@@ -378,9 +387,10 @@ export class SceneEngine {
   setSize(w, h) {
     this.renderer.setSize(w, h, false); this.camera.aspect = w / h; this.camera.updateProjectionMatrix();
     const pr = this.renderer.getPixelRatio();
+    this.w = w; this.h = h; const spr = pr * (this.ss || 1); const ms = this.hqSamples || 4;
     this.rt?.dispose(); this.rt = new THREE.WebGLRenderTarget(Math.round(w * pr), Math.round(h * pr), { samples: 4 }); this.rt.texture.colorSpace = THREE.SRGBColorSpace;
-    this.dofRT?.dispose(); this.dofRT = new THREE.WebGLRenderTarget(Math.round(w * pr), Math.round(h * pr), { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(Math.round(w * pr), Math.round(h * pr), THREE.FloatType) });
-    if (this.dof) this.dof.mat.uniforms.texel.value.set(1 / (w * pr), 1 / (h * pr));
+    this.dofRT?.dispose(); this.dofRT = new THREE.WebGLRenderTarget(Math.round(w * spr), Math.round(h * spr), { samples: ms, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(Math.round(w * spr), Math.round(h * spr), THREE.FloatType) });
+    if (this.dof) this.dof.mat.uniforms.texel.value.set(1 / (w * spr), 1 / (h * spr));
     if (this.overlay) this.overlay.mat.uniforms.aspect.value = w / h;
   }
   dispose() { this.post?.dispose(); this.rt?.dispose(); this.dofRT?.dispose(); this.pmrem?.dispose(); for (const e of this.envCache.values()) e.dispose?.(); this.renderer.dispose(); this.renderer.forceContextLoss?.(); }
@@ -403,6 +413,7 @@ export class SceneEngine {
   async load({ shots, assets, timing, duration, audio, look, roles, sections }, onProgress) {
     this.warnings = [];
     this.look = look || {}; this.roles = roles || {}; this.sections = sections || [];
+    this._applyHq(); // opt-in high-quality tier (look.hq)
     // Faces: the song's vocal loudness drives the mouths; lyric timing decides who is singing when.
     this.lines = timing?.lines || [];
     this.env = await vocalEnvelope(audio?.url).catch(() => null);
@@ -791,7 +802,7 @@ export class SceneEngine {
   _renderShot(k, t, target) {
     const g = this.groups[k]; if (!g) return;
     this.groups.forEach((x) => { x.group.visible = false; }); g.group.visible = true;
-    const { start, length: D } = this.times[k]; const u = Math.max(0, t - start);
+    const { start, length: D } = this.times[k]; const u = Math.max(0, t - start); this._u = u; // shot time, for lighting.keys
     if (g.glow) { // camera first: characters may look into it
       const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3)?.solo || null);
     } else {
@@ -805,12 +816,15 @@ export class SceneEngine {
     for (const eq of g.equip || []) eq.onCamera?.(this.camera); // rooms hide wall decorations seen from behind (Project 07)
     this._light(g);
     if (g.glow?.envMap) this.scene.environment = g.glow.envMap; // Version 2: metals and eyes reflect a warm room
+    const lt = this._lt(g); // this shot's light at its time (lighting.keys when present, else the static lighting)
+    const hq = this.hq ? { ...this.hq, ...(lt?.hq || {}) } : null; // high-quality tier: only when look.hq is set
+    if (hq) { this._hqShot(g); if (hq.env) this._liveEnv(g, t, hq); else this._restoreEnv(g); }
     g.land?.update(t);
     const ap = this._aperture(g);
     // A graded shot is drawn into a linear HDR picture first; bloom, colour and vignette are applied on the way out.
-    const grade = g.shot.lighting?.grade; let out = target;
-    if (grade) { this.post ||= new CinePost(); this.post.targets(this.dofRT.width, this.dofRT.height); out = this.post.hdr; }
-    if ((ap > 0 || grade) && this.dofRT) { // scene → colour + depth, then the blur pass to the screen / transition target
+    const grade = lt?.grade; let out = target;
+    if (grade || hq) { this.post ||= new CinePost(); this.post.targets(this.dofRT.width, this.dofRT.height); out = this.post.hdr; }
+    if ((ap > 0 || grade || hq) && this.dofRT) { // scene → colour + depth, then the blur pass to the screen / transition target
       this.renderer.setRenderTarget(this.dofRT); this.renderer.render(this.scene, this.camera);
       const U = this.dof.mat.uniforms; const H = this.dofRT.height;
       Object.assign(U.tColor, { value: this.dofRT.texture }); Object.assign(U.tDepth, { value: this.dofRT.depthTexture });
@@ -821,10 +835,12 @@ export class SceneEngine {
       for (const a of g.actors) { if (a.sky || !a.holder.visible) continue; a.holder.getWorldPosition(wp); wp.y += a.h0 * a.holder.scale.y * 0.5; const d = cam.distanceTo(wp); if (d > fd * 2.5) continue; const r = Math.max(0.25, a.w0 * a.holder.scale.x * 0.6); fn = Math.min(fn, d - r); ff = Math.max(ff, d + r); }
       const focus = g.shot.camera?.focus; // rack focus: [{t, at: point or {a, h}, depth}]
       if (focus?.length) { const [A, B, w] = span(focus, u); const dist = (k) => cam.distanceTo(refPoint(g, k.at)); const mid = dist(A) + (dist(B) - dist(A)) * w; const half = ((A.depth ?? 0.7) + ((B.depth ?? 0.7) - (A.depth ?? 0.7)) * w) / 2; fn = mid - half; ff = mid + half; }
+      if (hq && g.glow?.actors && !focus?.length) ({ fn, ff } = this._glowBand(g, fd, fn, ff)); // glow shots have no actors[]: take the focus band from the glow cast
       U.focus.value = Math.max(0.05, fn); U.focusFar.value = ff;
       U.aperture.value = ap; U.maxR.value = H * 0.0095; // at most ~10 px of blur at 1080p
+      U.aoK.value = hq ? (hq.ao ?? 0.55) : 0; if (hq) { U.aoR.value = hq.aoR ?? 0.35; U.tanHalf.value = Math.tan(this.camera.fov * Math.PI / 360); U.aspectR.value = this.camera.aspect; U.pxH.value = H; }
       this.renderer.setRenderTarget(out); this.renderer.render(this.dof.scene, this.dof.camera);
-      if (grade) this.post.render(this.renderer, this.post.hdr.texture, target, grade);
+      if (grade || hq) this.post.render(this.renderer, this.post.hdr.texture, target, this._gradeFor(grade, hq, g));
     } else {
       this.renderer.setRenderTarget(target);
       this.renderer.render(this.scene, this.camera);
@@ -1289,7 +1305,7 @@ export class SceneEngine {
     // Rim light: from behind the subject, opposite the camera, a little above.
     const back = at.clone().sub(this.camera.position).setY(0).normalize();
     this.rim.position.copy(at).addScaledVector(back, 12).add(new THREE.Vector3(0, 7, 0)); this.rim.target.position.copy(at); this.rim.target.updateMatrixWorld();
-    const cine = g.shot.lighting?.cine;
+    const cine = this._lt(g)?.cine;
     const key = cine ? null : `${g.preset}|${sky.top}|${sky.haze}|${g.land?.groundColor}`;
     if (key && this._lightKey === key) return;
     this._lightKey = key;
@@ -1401,3 +1417,5 @@ export class SceneEngine {
     return issues;
   }
 }
+
+Object.assign(SceneEngine.prototype, hqMethods); // opt-in high-quality render tier (look.hq)

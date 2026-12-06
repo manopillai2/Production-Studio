@@ -21,7 +21,8 @@ A prompt or a written rule never counts as implemented.
 | Foot slide, head speed, copied movement measurement | Implemented (new) | `tools/checks/motion.mjs` |
 | Collision | Partial | `clearance.mjs` skips no-collide items (including every winter set piece): check those by eye |
 | Material library | Partial | per-set materials; no shared library covering all listed classes |
-| Global illumination, area lights, ambient occlusion pass, volumetrics, fur | Not supported | browser renderer on this laptop; Blender not installed |
+| Ambient occlusion, live room reflections, light shafts, supersampling, 4096 shadows | Implemented, opt-in (`look.hq`, 6 Dec 2026, GPU PC) | `client/src/engine/EngineHq.js`; screen-space AO from the depth picture, cube-captured reflections, radial shafts |
+| Global illumination (bounced light), area lights, true volumetrics, fur | Not supported | real-time browser renderer; Blender not installed |
 | Key, fill, rim, soft shadows, contact patches, grade, bloom, depth of field | Implemented | `Cine.js`, per shot |
 | Composition checks | Partial | head-in-frame and first appearance (`quality.mjs`) |
 | Music creation, audio mixing, sound effects | Not supported | the user's finished song is used unchanged |

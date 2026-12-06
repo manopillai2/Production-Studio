@@ -878,6 +878,12 @@ export function registerStudio(app, ctx) {
     for (const k of ['ground', 'hill_tint']) if (k in b) { if (/^#[0-9a-f]{6}$/i.test(b[k] || '')) o[k] = b[k]; else delete o[k]; }
     for (const k of ['title_card', 'end_card', 'karaoke', 'fade_in_out', 'watermark']) if (k in b) o[k] = !!b[k];
     for (const k of ['title_text', 'end_text']) if (k in b) o[k] = String(b[k] || '').slice(0, 120);
+    // High-quality render tier (opt-in, GPU server): true, or numbers within safe limits (client/src/engine/EngineHq.js)
+    if ('hq' in b) {
+      if (b.hq === true) o.hq = true;
+      else if (b.hq && typeof b.hq === 'object') { const q = {}; const lim = { ss: [1, 2], samples: [4, 8], shadow: [2048, 8192], ao: [0, 1], aoR: [0.1, 1], envSize: [64, 512], aniso: [1, 16], maxPx: [2e6, 40e6] }; for (const [k, [lo, hi]] of Object.entries(lim)) { const n = Number(b.hq[k]); if (b.hq[k] != null && Number.isFinite(n)) q[k] = Math.min(hi, Math.max(lo, n)); } if ('env' in b.hq) q.env = !!b.hq.env; o.hq = q; }
+      else delete o.hq;
+    }
     if ('end_seconds' in b) { const n = Number(b.end_seconds); if (n >= 2 && n <= 15) o.end_seconds = n; else delete o.end_seconds; }
     if ('title_seconds' in b) { const n = Number(b.title_seconds); if (n >= 1.2 && n <= 5) o.title_seconds = n; else delete o.title_seconds; }
     return o;
@@ -1423,7 +1429,7 @@ export function registerStudio(app, ctx) {
         fs.mkdirSync(path.join(MEDIA_DIR, relDir), { recursive: true });
         const name = `${slug(ep.title)}-${p.height}p.mp4`;
         await runFfmpeg(['-framerate', String(p.fps), '-i', path.join(dir, 'f%06d.jpg'), '-i', path.join(MEDIA_DIR, audio.file_path),
-          '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', String(p.fps),
+          '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'libx264', '-preset', process.env.X264_PRESET || 'medium', '-crf', process.env.X264_CRF || (p.width > 2000 ? '17' : '19'), '-threads', '0', '-pix_fmt', 'yuv420p', '-r', String(p.fps), // GPU PC: slower preset, lower crf (was veryfast / 20 for the old laptop); the intro step re-encodes, so the intermediate stays high quality
           '-af', 'apad', '-c:a', 'aac', '-b:a', '192k', '-t', p.duration.toFixed(3), '-movflags', '+faststart', path.join(MEDIA_DIR, relDir, name)],
         { totalSeconds: p.duration, onProgress: (x) => run('UPDATE jobs SET progress=? WHERE id=?', 0.82 + 0.17 * x, job.id) });
         const t = JSON.parse(ep.timing || '{}');

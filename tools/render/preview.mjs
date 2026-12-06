@@ -6,6 +6,7 @@
 //   The first DELIVERED preview of an episode needs no flag. Every later one needs the user's recorded feedback (see the guard below).
 //   --shots: render these again; every other shot is taken from the cache WITHOUT checking it.
 import { spawn, execFileSync } from 'node:child_process';
+import { CHROME } from '../browser-path.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -46,7 +47,7 @@ const direction = fingerprint(scene);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const port = 9333 + Math.floor(Math.random() * 500); const prof = path.join(os.tmpdir(), `studio-preview-${port}`);
 const t0 = Date.now();
-const proc = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, '--window-size=1600,1200', '--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
+const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, '--window-size=1600,1200', '--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
 let ws; let id = 0; const pending = new Map();
 const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });
 const js = async (expression) => {

@@ -7,11 +7,11 @@ import os from 'node:os';
 const [out, ...routes] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const W = Number(process.env.W || 1440), H = Number(process.env.H || 900);
-const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+import { CHROME, GL_ARGS } from '../browser-path.mjs';
 const port = 9900 + Math.floor(Math.random() * 500);
 const prof = path.join(os.tmpdir(), `studio-chrome-${port}`);
 const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${prof}`, `--window-size=${W},${H}`,
-  '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
+  ...GL_ARGS, '--mute-audio', 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let ws; let id = 0; const pending = new Map();
 const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });

@@ -84,7 +84,7 @@ The Independent Artistic Reviewer is OFF by default (`config/model-routing.json`
 ## Cost controls
 - Opus helpers: at most `opus_calls_per_day` (6) without asking.
 - No duplicate requests within 30 minutes.
-- One helper per job, never several in parallel for one job.
+- One helper per job, never several in parallel for one job. EXCEPTION (user, 6 Dec 2026, free RAM on the GPU PC): when the user asks for it, run several Opus passes in parallel (up to `limits.max_concurrent_agents`, 4 on the GPU PC: 31 GB RAM, 16 GB VRAM; it was 2 on the old laptop), each with a DIFFERENT deliverable (for example performance / camera and light / concept and shot list) and a separate handoff file; the concept owner wins conflicts. Each pass still counts against `opus_calls_per_day`.
 - No re-planning of settled decisions; reuse validated plans for minor changes.
 - Scripts before models.
 - The app's own Claude calls use the per-task model (direction on Opus, everything else Sonnet), with token totals per month on the Connections page.

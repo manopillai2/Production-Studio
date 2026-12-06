@@ -79,15 +79,17 @@ export class CinePost {
         void main(){ vec3 c = s(0.,0.)*0.25 + (s(-1.,-1.)+s(1.,-1.)+s(-1.,1.)+s(1.,1.))*0.125 + (s(-2.,0.)+s(2.,0.)+s(0.,-2.)+s(0.,2.))*0.0625;
           if (threshold > 0.0) { float l = max(c.r, max(c.g, c.b)); float k = clamp(l - threshold + 0.2, 0.0, 0.4); k = k * k / 0.8; c *= max(k, l - threshold) / max(l, 1e-4); c = min(c, vec3(4.0)); }
           gl_FragColor = vec4(c, 1.0); }` });
-    this.final = new THREE.ShaderMaterial({ ...base, uniforms: { tColor: { value: null }, b1: { value: null }, b2: { value: null }, b3: { value: null }, b4: { value: null }, bloom: { value: 0 }, exposure: { value: 1 }, sat: { value: 1 }, contrast: { value: 1 }, temp: { value: 0 }, shadows: { value: new THREE.Color() }, highlights: { value: new THREE.Color() }, vignette: { value: 0 }, soft: { value: 0 }, toScreen: { value: 1 } },
-      fragmentShader: `uniform sampler2D tColor, b1, b2, b3, b4; uniform float bloom, exposure, sat, contrast, temp, vignette, soft, toScreen; uniform vec3 shadows, highlights; varying vec2 vUv;
+    this.final = new THREE.ShaderMaterial({ ...base, uniforms: { tColor: { value: null }, b1: { value: null }, b2: { value: null }, b3: { value: null }, b4: { value: null }, bloom: { value: 0 }, exposure: { value: 1 }, sat: { value: 1 }, contrast: { value: 1 }, temp: { value: 0 }, shadows: { value: new THREE.Color() }, highlights: { value: new THREE.Color() }, vignette: { value: 0 }, soft: { value: 0 }, toScreen: { value: 1 }, ss: { value: 1 }, outTexel: { value: new THREE.Vector2() }, shaft: { value: 0 }, shaftUv: { value: new THREE.Vector2(0.5, 0.5) }, shaftColor: { value: new THREE.Color('#ffd9a0') } },
+      fragmentShader: `uniform sampler2D tColor, b1, b2, b3, b4; uniform float bloom, exposure, sat, contrast, temp, vignette, soft, toScreen, ss, shaft; uniform vec2 outTexel, shaftUv; uniform vec3 shadows, highlights, shaftColor; varying vec2 vUv;
+        vec3 src(vec2 uv){ if (ss < 1.01) return texture2D(tColor, uv).rgb; vec2 o = outTexel * 0.25; return (texture2D(tColor, uv + vec2(-o.x, -o.y)).rgb + texture2D(tColor, uv + vec2(o.x, -o.y)).rgb + texture2D(tColor, uv + vec2(-o.x, o.y)).rgb + texture2D(tColor, uv + vec2(o.x, o.y)).rgb) * 0.25; }
         vec3 neutral(vec3 c){ float start = 0.76; float x = min(c.r, min(c.g, c.b)); float off = x < 0.08 ? x - 6.25 * x * x : 0.04; c -= off;
           float peak = max(c.r, max(c.g, c.b)); if (peak < start) return c; float d = 1.0 - start; float np = 1.0 - d * d / (peak + d - start); c *= np / peak;
           float g = 1.0 - 1.0 / (0.15 * (peak - np) + 1.0); return mix(c, vec3(np), g); }
         void main(){
-          vec3 c = texture2D(tColor, vUv).rgb;
+          vec3 c = src(vUv);
           vec3 glow = texture2D(b1, vUv).rgb * 0.35 + texture2D(b2, vUv).rgb * 0.3 + texture2D(b3, vUv).rgb * 0.22 + texture2D(b4, vUv).rgb * 0.18;
           if (soft > 0.0) c = mix(c, texture2D(b1, vUv).rgb * 0.0 + c, 0.0);
+          if (shaft > 0.0) { vec2 d = (shaftUv - vUv) / 28.0; vec2 p = vUv; vec3 acc = vec3(0.0); float w = 1.0; for (int i = 0; i < 28; i++) { p += d; acc += texture2D(b1, p).rgb * w; w *= 0.955; } glow += acc * (shaft / 12.0) * shaftColor; } // light shafts: radial smear of the bright parts toward the light
           c = (c + glow * bloom) * exposure;
           c *= vec3(1.0 + 0.10 * temp, 1.0 + 0.01 * temp, 1.0 - 0.12 * temp);   // warmer (+) or cooler (-)
           c = neutral(c);
@@ -118,6 +120,8 @@ export class CinePost {
       this.quad.material = this.down; renderer.setRenderTarget(lv); renderer.render(this.scene, this.camera); prev = lv.texture; pw = lv.width; ph = lv.height; });
     const U = this.final.uniforms; U.tColor.value = src; U.b1.value = this.levels[0].texture; U.b2.value = this.levels[1].texture; U.b3.value = this.levels[2].texture; U.b4.value = this.levels[3].texture;
     for (const k of ['bloom', 'exposure', 'sat', 'contrast', 'temp', 'vignette', 'soft']) U[k].value = G[k];
+    U.ss.value = G.ss || 1; U.outTexel.value.set(1 / (G.outW || this.hdr.width), 1 / (G.outH || this.hdr.height));
+    U.shaft.value = G.shaft || 0; if (G.shaftUv) U.shaftUv.value.set(G.shaftUv[0], G.shaftUv[1]); if (G.shaftColor) U.shaftColor.value.set(G.shaftColor);
     U.shadows.value.set(G.shadows).convertLinearToSRGB(); U.highlights.value.set(G.highlights).convertLinearToSRGB(); U.toScreen.value = target ? 0 : 1;
     this.quad.material = this.final; renderer.setRenderTarget(target); renderer.render(this.scene, this.camera);
   }

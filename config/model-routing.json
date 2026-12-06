@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-06",
   "note": "Single source of truth for model routing. Edit it in the studio (Connections > AI Intelligence and Model Orchestration) or here; saving in the studio rewrites the model lines of .claude/agents/*.md (tools/orchestration/sync-agents.mjs). Git keeps the history for rollback.",
   "auto_select": true,
   "roles": {
@@ -59,7 +59,7 @@
     "opus_calls_per_day": 6,
     "duplicate_window_minutes": 30,
     "max_delegation_depth": 1,
-    "max_concurrent_agents": 2,
+    "max_concurrent_agents": 4,
     "retry_limit": 1
   },
   "fallback": {
