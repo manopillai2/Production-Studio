@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#dfe9f2;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const q = new URLSearchParams(location.search);
+const file = q.get('file'), t = parseFloat(q.get('t') || '0'), view = q.get('view') || 'side', clipName = q.get('clip') || '';
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(innerWidth, innerHeight); r.shadowMap.enabled = true; r.toneMapping = THREE.ACESFilmicToneMapping; document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xdfe9f2);
+sc.add(new THREE.HemisphereLight(0xffffff, 0xb8c4a8, 2.4)); const sun = new THREE.DirectionalLight(0xfff1dc, 2.2); sun.position.set(3, 5, 4); sun.castShadow = true; sc.add(sun);
+const g = new THREE.Mesh(new THREE.PlaneGeometry(20, 20), new THREE.MeshStandardMaterial({ color: 0xa6c48a })); g.rotation.x = -Math.PI / 2; g.receiveShadow = true; sc.add(g);
+const grid = new THREE.GridHelper(4, 40, 0x888888, 0xbbbbbb); grid.position.y = 0.002; sc.add(grid);
+console.log('loading', JSON.stringify(file), location.href); const gltf = await new GLTFLoader().loadAsync(file);
+gltf.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals(); } });
+sc.add(gltf.scene);
+const mixer = new THREE.AnimationMixer(gltf.scene);
+let dur = 0; if (gltf.animations.length) { const a = gltf.animations[0]; dur = a.duration; mixer.clipAction(a).play(); mixer.setTime((t % 1) * dur); }
+gltf.scene.updateMatrixWorld(true);
+const box = new THREE.Box3().setFromObject(gltf.scene); const size = box.getSize(new THREE.Vector3()); const c = box.getCenter(new THREE.Vector3());
+const dist = Math.max(size.x, size.y, size.z) * parseFloat(q.get('z') || '1.7');
+const cam = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.01, 100);
+const dirs = { side: [1, 0.12, 0], front: [0, 0.12, 1], three: [0.8, 0.3, 0.7] }[view];
+cam.position.set(c.x + dirs[0] * dist, c.y + dirs[1] * dist, c.z + dirs[2] * dist); cam.lookAt(c.x, c.y, c.z);
+document.title = JSON.stringify({ anims: gltf.animations.map((a) => [a.name, a.duration, a.tracks.length]), size: size.toArray().map((x) => +x.toFixed(2)), bones: (() => { let n = 0; gltf.scene.traverse((o) => { if (o.isBone) n++; }); return n; })() });
+r.render(sc, cam); document.body.dataset.ready = '1';
+</script>

@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;background:#cfe3f1}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05; document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xbfd9ee); sc.fog = new THREE.Fog(0xbfd9ee, 14, 40);
+const cam = new THREE.PerspectiveCamera(34, W / H, 0.05, 100);
+sc.add(new THREE.HemisphereLight(0xffffff, 0x9db38a, 1.9));
+const sun = new THREE.DirectionalLight(0xfff0d8, 2.6); sun.position.set(-3, 6, 5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -6, right: 6, top: 5, bottom: -5, near: 1, far: 20 }); sc.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: 0x8fb56e, roughness: 1 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; sc.add(ground);
+const path = new THREE.Mesh(new THREE.PlaneGeometry(80, 2.4), new THREE.MeshStandardMaterial({ color: 0xcdb892, roughness: 1 })); path.rotation.x = -Math.PI / 2; path.position.y = 0.005; path.receiveShadow = true; sc.add(path);
+// trees along the back (simple, only for context)
+const trunkM = new THREE.MeshStandardMaterial({ color: 0x6b5238 }), leafM = new THREE.MeshStandardMaterial({ color: 0x4f8a4a, roughness: 1 });
+for (let i = -6; i < 14; i++) { const x = i * 2.4 + (i % 3) * 0.5, z = -3.2 - (i % 2) * 1.6; const t = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.14, 1.6), trunkM); t.position.set(x, 0.8, z); t.castShadow = true; sc.add(t); const l = new THREE.Mesh(new THREE.SphereGeometry(0.95, 14, 10), leafM); l.position.set(x, 2.1, z); l.castShadow = true; sc.add(l); }
+async function actor(file, yaw) {
+  const gltf = await new GLTFLoader().loadAsync(file);
+  gltf.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.frustumCulled = false; if (o.material) { o.material.metalness = 0; o.material.roughness = 0.9; } } });
+  const root = new THREE.Group(); const inner = new THREE.Group(); inner.add(gltf.scene); inner.rotation.y = yaw; root.add(inner); sc.add(root);
+  const mixer = new THREE.AnimationMixer(gltf.scene); const clip = gltf.animations[0]; mixer.clipAction(clip).play();
+  const bone = (n) => { let b = null; gltf.scene.traverse((o) => { if (o.isBone && o.name.toLowerCase() === n.toLowerCase()) b = o; }); return b; };
+  return { root, mixer, dur: clip.duration, bone };
+}
+const boy = await actor('/rig/out/boy-walk.glb', Math.PI / 2), dog = await actor('/rig/out/dog-run.glb', Math.PI / 2);
+const leash = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0x2a4db0 })); leash.frustumCulled = false; sc.add(leash);
+const hand = boy.bone('RightHand'), neck = dog.bone('neck');
+const BOYV = 1.05, x0 = -2.2;
+window.renderAt = (t) => {
+  boy.mixer.setTime(t); dog.mixer.setTime(t);
+  const bx = x0 + BOYV * t;
+  boy.root.position.set(bx, 0, 0);
+  dog.root.position.set(bx + 1.0, 0, 0.62 + Math.sin(t * 1.1) * 0.05);
+  sc.updateMatrixWorld(true);
+  const a = new THREE.Vector3(), b = new THREE.Vector3(); (hand || boy.root).getWorldPosition(a); (neck || dog.root).getWorldPosition(b); b.y -= 0.02;
+  const mid = a.clone().lerp(b, 0.5); mid.y -= 0.1;
+  leash.geometry.setFromPoints(new THREE.QuadraticBezierCurve3(a, mid, b).getPoints(24));
+  cam.position.set(bx + 0.6, 0.85, 5.4); cam.lookAt(bx + 0.55, 0.5, 0);
+  r.render(sc, cam);
+};
+window.renderAt(0); document.body.dataset.ready = '1';
+</script>

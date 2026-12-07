@@ -65,3 +65,11 @@ tools/local-ai/*.mp4
 tools/local-ai/refs/
 tools/local-ai/mamba-dl/
 tools/local-ai/mamba-root/
+
+# Local rigging: generated outputs (regenerate with rig/build.py)
+tools/local-ai/rig/out/
+tools/local-ai/rig/shots/
+tools/local-ai/rig/prev/
+tools/local-ai/rig/__pycache__/
+tools/local-ai/rig/*.png
+tools/local-ai/rig/*.npy

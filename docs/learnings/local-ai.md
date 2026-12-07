@@ -31,3 +31,13 @@ Set up 6 Dec 2026 on the new PC (RTX 5060 Ti 16 GB, Ryzen 7 7700X, 31 GB RAM). C
 - Local text-to-image (e.g. FLUX) for concept images: cards still need a reference image. Realism of the 3D result follows the reference image style.
 - Local auto-rigging: characters and animals that need a skeleton still go through Meshy. The models in the gallery have no skeleton, so they cannot walk yet.
 - PBR materials (roughness/metal) from the texture step.
+
+## Rigging locally with Blender (6 Dec 2026, boy + dog from photo)
+- `tools/local-ai/rig/build.py` (Blender 5.3 headless): skeleton from `skeletons.py` (Mixamo biped / quadruped names the engine's `analyseRig` already maps), distance-based weights, exports `<name>-rig.glb`, `-walk.glb`, `-run.glb`. `publish-to-world.mjs` adds item + model + rig + Walk/Run clips to My World through the studio API; `add-preview.mjs` adds the picture.
+- Skin weights MUST be computed on unique positions: glTF import splits vertices on UV seams; copies with different weights tear (shorts split, hand detached). Smooth weights over mesh edges (18 passes), max 4 influences.
+- Hunyuan meshes have no normals: use smooth shading in Blender and `computeVertexNormals` in the viewer, else render black.
+- Dogs need tail bones (tail0..2) for the engine's tailWag; give them no weights if the mesh has no tail.
+- Export textures as JPEG q88: 10 MB -> ~1.9 MB per glb.
+- Git Bash rewrites `/rig/out/...` paths; use relative paths. Blender/CUDA installs need the user to accept the admin prompt.
+- Test clips with `viewer/analyse.html` (analyseRig + buildClip with default move params); render a check video with `viewer/walk-video.mjs`.
+- Open: walking amplitudes are modest; the boy's thigh cloth stretches at the widest stride (reduce amplitude or add a thigh weight band).
