@@ -23,6 +23,17 @@ export function packGLB(json, rest) {
   return Buffer.concat([header, jh, j, rest]);
 }
 
+/** glTF treats a missing metallicFactor as 1 (full metal), which renders dark and blotchy. Local AI textures never state it, so make them matte. */
+export function matteIfUnset(buf) {
+  const { json, rest } = parseGLB(buf);
+  let changed = false;
+  for (const m of json.materials || []) {
+    const pbr = (m.pbrMetallicRoughness ||= {});
+    if (pbr.metallicFactor === undefined && !pbr.metallicRoughnessTexture) { pbr.metallicFactor = 0; changed = true; }
+  }
+  return changed ? packGLB(json, rest) : buf;
+}
+
 export function listMaterials(buf) {
   const { json } = parseGLB(buf);
   const usedBy = {};

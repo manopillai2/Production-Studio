@@ -17,7 +17,7 @@ const trunkM = new THREE.MeshStandardMaterial({ color: 0x6b5238 }), leafM = new 
 for (let i = -6; i < 14; i++) { const x = i * 2.4 + (i % 3) * 0.5, z = -3.2 - (i % 2) * 1.6; const t = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.14, 1.6), trunkM); t.position.set(x, 0.8, z); t.castShadow = true; sc.add(t); const l = new THREE.Mesh(new THREE.SphereGeometry(0.95, 14, 10), leafM); l.position.set(x, 2.1, z); l.castShadow = true; sc.add(l); }
 async function actor(file, yaw) {
   const gltf = await new GLTFLoader().loadAsync(file);
-  gltf.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.frustumCulled = false; if (o.material) { o.material.metalness = 0; o.material.roughness = 0.9; } } });
+  gltf.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.frustumCulled = false; } }); // no material overrides: a check render must show what the file really says
   const root = new THREE.Group(); const inner = new THREE.Group(); inner.add(gltf.scene); inner.rotation.y = yaw; root.add(inner); sc.add(root);
   const mixer = new THREE.AnimationMixer(gltf.scene); const clip = gltf.animations[0]; mixer.clipAction(clip).play();
   const bone = (n) => { let b = null; gltf.scene.traverse((o) => { if (o.isBone && o.name.toLowerCase() === n.toLowerCase()) b = o; }); return b; };

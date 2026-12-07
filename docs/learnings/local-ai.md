@@ -41,3 +41,12 @@ Set up 6 Dec 2026 on the new PC (RTX 5060 Ti 16 GB, Ryzen 7 7700X, 31 GB RAM). C
 - Git Bash rewrites `/rig/out/...` paths; use relative paths. Blender/CUDA installs need the user to accept the admin prompt.
 - Test clips with `viewer/analyse.html` (analyseRig + buildClip with default move params); render a check video with `viewer/walk-video.mjs`.
 - Open: walking amplitudes are modest; the boy's thigh cloth stretches at the widest stride (reduce amplitude or add a thigh weight band).
+
+## User verdict on the first local characters (7 Dec 2026): "cannot use these"
+User: "standing looks weired, colour of the character is like ghost and do not know what to do next".
+- GHOST COLOUR = metallic. Hunyuan textures state no `metallicFactor`; glTF then means 1 (full metal): dark, blotchy under studio lights. Fixed at both sources: `matteIfUnset` (server/src/glbedit.js, used when a local AI result is saved) and Metallic 0 in `rig/build.py`.
+- A CHECK RENDER THAT OVERRIDES MATERIALS HIDES BUGS: `walkscene.html` forced metalness 0, so our clip looked right while the studio did not. No overrides in check renders.
+- ODD STANDING = the picture's pose. Rigging cannot fix it. Ask for: one subject, full body, standing, facing front, arms slightly out, nothing held, plain background (dog: all four legs visible, standing).
+- Never approve/lock a My World version on the user's behalf (it was done for items 125/126 and undone: they are drafts).
+- Still missing for a production character: picture generation step, other views, mesh clean-up (hands, hair, feet; props fused to the body), face (blink, expressions, lip sync), finger bones, automatic joint placement, in-studio quality gate.
+- A server started before a route was added returns 404 for it (Local gallery stuck on "Loading"): restart the studio server after a server change.

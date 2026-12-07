@@ -27,6 +27,11 @@ v *= scale; Hm = SK['height_m']
 mesh.name = which.capitalize()
 bpy.ops.object.shade_smooth()          # the AI mesh has no normals: smooth shading gives clean lighting in the studio
 for p in mesh.data.polygons: p.use_smooth = True
+# the AI texture states no metallic value and glTF then means 1 (full metal: dark, blotchy in the studio). Skin, cloth and fur are matte.
+for m in bpy.data.materials:
+    if m.use_nodes:
+        for n in m.node_tree.nodes:
+            if n.type == 'BSDF_PRINCIPLED' and not n.inputs['Metallic'].is_linked: n.inputs['Metallic'].default_value = 0.0
 
 # ---- armature ----
 arm_data = bpy.data.armatures.new(which + 'Rig'); arm = bpy.data.objects.new(which + 'Rig', arm_data)

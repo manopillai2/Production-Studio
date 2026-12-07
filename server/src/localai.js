@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { one, all, run } from './db.js';
 import { MEDIA_DIR } from './paths.js';
 import * as pool from './localpool.js';
+import { matteIfUnset } from './glbedit.js';
 
 const URL_ = () => (process.env.LOCAL_AI_URL || 'http://127.0.0.1:8081').replace(/\/$/, '');
 // Texture needs the compiled CUDA extensions (custom_rasterizer, mesh_processor). Managed installs are detected automatically; LOCAL_AI_TEXTURE=true/false overrides.
@@ -146,7 +147,7 @@ async function runJob(jobId) {
       if (s.status === 'completed' && s.model_base64) {
         const rel = `cards/${p.card_id}/localai-${job.type === 'localai-texture' ? 'textured' : 'shape'}-${Date.now()}.glb`;
         fs.mkdirSync(path.dirname(path.join(MEDIA_DIR, rel)), { recursive: true });
-        fs.writeFileSync(path.join(MEDIA_DIR, rel), Buffer.from(s.model_base64, 'base64'));
+        fs.writeFileSync(path.join(MEDIA_DIR, rel), matteIfUnset(Buffer.from(s.model_base64, 'base64')));
         onResult?.(p.card_id, { model_path: rel, method: 'local_ai', note: job.type === 'localai-texture' ? 'Local AI texture refinement' : 'Local AI shape (preview geometry)' });
         setJob(jobId, { status: 'done', progress: 1, message: 'Local AI model ready for review.' });
         return;

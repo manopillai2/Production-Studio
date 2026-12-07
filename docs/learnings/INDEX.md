@@ -4,6 +4,7 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
+- LOCAL CHARACTERS NEED A STANDING REFERENCE AND AN IN-STUDIO CHECK (user, 7 Dec 2026): the model copies the picture's pose (a running photo = a "standing" character mid-run). Show the user the character in the studio, with no viewer overrides, before adding it to My World, and never approve it for them. Details: `local-ai.md`.
 - LOCAL AI IS SCHEDULED BY MEASUREMENT (user, 6 Dec 2026; permanent): never start GPU/local-AI jobs from a fixed count; check free RAM, VRAM, GPU % and CPU % first (`server/src/localpool.js`, `tools/resources.mjs`), size by the measured PEAK, queue the rest. Details and install pins (transformers<5): `local-ai.md`.
 - FACE LAYERS MUST NOT RECEIVE SHADOW (6 Dec 2026): copies of the face (eyelid and mouth layers) must have the same receiveShadow as the face mesh (false), or they are shadowed by their own head: a dark ring around the eye (faces.md, ep 42 eye patch).
 - HIDING IS MEASURED (3 Dec 2026): when a character must not be seen, run the sightline check (every searcher's head cone against 9 body points, real set as occluder) and fix with gaze, heading, crouch or a real occluder before any camera trick; re-measure contact items (pat) after moving the hider (scenes.md, Where Is Santa V5).
