@@ -121,3 +121,7 @@
 
 ## Sleeping is for the kitten only (Christmas Tree V6, 3 Dec 2026)
 - A child who stays awake while the pet sleeps keeps their eyes open: do not use `sleep_from` on the children in the goodnight shots; let the pet sleep. Baby smiles in the final chorus use the `smile` mood (gentle), not `joy` (wide mouth).
+
+## Dark patch around the eye and black scratches at Santa's nose (ep 42, 6 Dec 2026)
+- **Root cause (measured):** `FaceRig.mouthLayer` copies of the face (eyelid layers and the mouth layer) were created with `receiveShadow = true` while the real face mesh has `receiveShadow = false`. The copy lies on the surface of the head that casts the shadow, so it is shadowed by its own head: a dark, polygon-shaped patch around one eye (86 s: 17433 px differed in a 640 px close-up; toggling the layers' receiveShadow off removed it). Same on Mommy, the boy and Santa. Fix: copy the face mesh's `receiveShadow` (Santa8.matchLayerShadow). A diagnosis trick: render the close-up twice with a property toggled and count differing pixels.
+- **Black scratches near Santa's nose:** the eyelid layer also copies the nose side walls (steep triangles) and its pushed copy shows their dark texture edges as thin black lines. Fix: opt-in `FACE_FIX.eyeFacing` leaves out layer triangles turned more than 60 degrees from the lid plane. A depth cut (`eyeZMax`) was tried first and failed: it either left the scratches or emptied the lids of the other characters (13 triangles on the girl at -0.4).

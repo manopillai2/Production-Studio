@@ -1,0 +1,32 @@
+[
+ {
+  "name": "pine-close",
+  "ms": 13.6,
+  "calls": 774,
+  "tris": 1268918
+ },
+ {
+  "name": "birch-close",
+  "ms": 13.9,
+  "calls": 527,
+  "tris": 888326
+ },
+ {
+  "name": "band-close",
+  "ms": 13.3,
+  "calls": 516,
+  "tris": 1169882
+ },
+ {
+  "name": "man-t108",
+  "ms": 14.9,
+  "calls": 1124,
+  "tris": 1972713
+ },
+ {
+  "name": "wide-t100",
+  "ms": 26.7,
+  "calls": 2247,
+  "tris": 3037439
+ }
+]

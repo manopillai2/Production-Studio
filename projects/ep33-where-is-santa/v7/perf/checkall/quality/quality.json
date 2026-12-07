@@ -1,0 +1,41 @@
+{
+ "shots": 62,
+ "firstCharacterAt": null,
+ "out": [
+  {
+   "shot": 5,
+   "title": "Over there! (the dream)",
+   "issues": [
+    "transition dissolve"
+   ]
+  },
+  {
+   "shot": 7,
+   "title": "Santa is here",
+   "issues": [
+    "transition dissolve"
+   ]
+  },
+  {
+   "shot": 18,
+   "title": "Mommy sees him",
+   "issues": [
+    "very short 0.85 s"
+   ]
+  },
+  {
+   "shot": 30,
+   "title": "What does it see?",
+   "issues": [
+    "very short 1.08 s"
+   ]
+  },
+  {
+   "shot": 52,
+   "title": "Oh, it is him!",
+   "issues": [
+    "very short 1.16 s"
+   ]
+  }
+ ]
+}

@@ -465,3 +465,38 @@ User words: "very badly decorated home, no christmas vibes, characters cut in ma
 - "The house looks old": a beige plaster and dark beam farmhouse reads as dated to a viewer even with warm lights. The fix is in colour, materials and dressing (lighter walls, fresher panelling, less brown), judged on a still beside a modern reference; do not rely on warming the grade.
 - The user's speech-to-text feedback gives shot numbers; the contact sheet labels shots by their title, so map each remark to the numbered shot in `projects/ep02-little-by-little-hq/FEEDBACK-v2.md` before fixing.
 - A redesign can be rejected outright; keep the previous delivered shots in the repo (snapshot) so the film can be rebuilt from them in minutes (restore-backup-shots.mjs pattern, remap card ids).
+
+## Ep 5 Orange Peel Prayer v3 (6 Dec 2026, feedback round)
+- Stored shot equipment keys are SHOT-RELATIVE; a patch script must add/subtract the shot start (build-v3.mjs). A comment `//` appended inside a one-line string replace swallowed the rest of the line (`shine is not defined`): use `/* */` in patches.
+- A robin `perch.actor` is an INDEX in the shot's actors list, not a card id: when the actor order differs between shots the robin sits on the wrong head (shots 41-43 perched on Holly).
+- A low window sill (0.6 m) hides a 0.8 m bunny: bigger/lower window (winD, winSill) instead of moving cameras. Characters that face a prop (tree) show their backs to a camera behind them: put the camera on the side and the characters in profile.
+- Snow mounds placed by a hash (oak6wood) can sit under a staged character (shot 8): `clear8` removes mounds near listed points.
+- Mouth: hard on/off word windows read as a snap; sample a 0.12 s window of word lookups (wordMouth7) and reduce the smile when open. Close-ups at 100% are the check; not run through check-lipsync.js.
+- Cold look was cumulative (sky, ground tint, snow emissive, shadow colour, hemisphere): the warm8 flag changes all of them together.
+
+## Ep 34 V4 (Bells5, 6 Dec 2026): interior + gift scene
+- Build a real interior as its own set (room box, door leaf, windows) and keep every interior camera inside it. A door leaf left swinging inward filled the frame with a green wall: open it outward and flat on the facade.
+- Camera placed on a tree/branch or inside a prop (a topiary, a fir) hides the whole shot. Check each new camera with a still before the draft; `tools/stills.mjs` takes `CAM='{from:[..],look:[..],fov:..}'` to override one shot.
+- Dense instanced ornaments on a tree (balls on every tip) read as blobs; use fine twigs and ~1/4 as many small balls.
+- Props must use real model radius for rings on a bell (`radiusAt`), or the rings float away from the body.
+- Adults and pets: keep them in visibility windows and out of the children's walk lines; check them in stills at each camera.
+- Scale the baby in a pram by height (0.5), or it sticks out of the pram.
+
+## Ep 5 v4 (6 Dec 2026): user v3 feedback
+- Procedural stick people/pets read as "not realistic": reuse the studio's approved rigged characters (Glow family, items 119-123, with walking clips) by copying their cards into the episode (`projects/ep05-orange-peel-prayer-hq/add-villagers.mjs`); no new generation. Lane paths run under village houses: walk an open arc instead.
+- A garment must be painted on the skin by bone weights (shader, `dressBunny` in Oak8.js), not a separate cape mesh: a cape looks like a bucket from behind.
+- Never stand a character on a fence/ring line: compute radius from the ring centre (r 5.6 at (0,-1.2)) before placing. Fence post gap near the gate was 0.2 rad; narrowed (`fence8`).
+- Lowering a sill means shifting every robin key y by the same amount, else it hovers.
+- Continuity: snap differences <0.6 m silently at the cut; walk longer ones (speed ~0.9 m/s); walking 0.25 m looks like shuffling.
+
+## Where Is Santa? V7 stage (ep 42, Santa9.js, 6 Dec 2026)
+- A window sill of 0.56 m hides a 1.02 m girl's arm from a level camera: raise the eye (y 1.3) and look down so the sill ledge does not occlude the hand (shot 11).
+- The v6 SPREAD offsets are hard steps at cuts; V7 blocking windows (exits, hug and gifts) switch them off (`NO_SPREAD` in Santa9.js) so hand-placed marks are literal.
+- Optional builders' modules are loaded with `import.meta.glob` so the client builds even before they exist.
+
+## Ep 42 V7 set (santa9 flag), 6 Dec 2026
+- Merge the whole set by material class (matte/glossy/snow/gold/lit/leaf/far): 9 houses + home + 5 tree species + plaza stay at ~+5-20% frame time in real shot cameras (960x540), +55-80% only in wide establishing views (draw calls 1000 -> 2200).
+- Toon-skinned adults work on the Mommy skeleton (dressToon with a new TOONS id); head width must be set per id (headW 0.19-0.21) or heads look oversized.
+- Tree tiers: use petal-scalloped periodic grids with a closed core cone; per-vertex hash noise (not index noise) avoids seam holes.
+- Footprint check by script (SAT boxes + circles vs cast marks) caught tree/house overlaps; run it before stills.
+- Headless harness: a fresh no-watch vite on another port avoids page reloads from HMR while the other session edits.

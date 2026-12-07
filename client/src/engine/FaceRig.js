@@ -548,6 +548,8 @@ function drawLips(ctx, { open, wide, round, teeth }, C, ratio = 0.3) {
 }
 
 /** The eyelid on its layer (lid frame: x across the eye, y = 0 at the top of the eye, -1 at the bottom). */
+/** Opt-in switch (Santa8, ep 42 setting.santa8): eyelid layers leave out triangles further forward than eyeZMax (eye-lid widths) and triangles turned more than acos(eyeFacing) away from the lid plane (nose side walls). null = unchanged. */
+export const FACE_FIX = { eyeZMax: null, eyeFacing: null };
 const EB = { x0: -0.85, x1: 0.85, y0: -1.35, y1: 0.35 }; const EPX = 256;
 function drawLid(ctx, close, C, happy = false) {
   const W = EPX; ctx.clearRect(0, 0, W, W); if (close < 0.02) return;
@@ -591,10 +593,10 @@ function mouthLayer(obj, head, m, canvasTex, { box = MP, smooth = true, push = 0
     best.getVertexPosition(i, v); v.applyMatrix4(best.matrixWorld).applyMatrix4(toMouth); // mouth units: x × width, y × 0.7·width, z × width
     M[i * 3] = v.x; M[i * 3 + 1] = v.y; M[i * 3 + 2] = v.z;
     mu[i * 2] = (v.x - box.x0) / (box.x1 - box.x0); mu[i * 2 + 1] = (v.y - box.y0) / (box.y1 - box.y0);
-    inside[i] = v.x > box.x0 && v.x < box.x1 && v.y > box.y0 && v.y < box.y1 && v.z > -3 && v.z < 1.5 ? 1 : 0; // deep enough for the carved smile's groove walls
+    inside[i] = v.x > box.x0 && v.x < box.x1 && v.y > box.y0 && v.y < box.y1 && v.z > -3 && v.z < (box.zMax ?? 1.5) ? 1 : 0; // deep enough for the carved smile's groove walls
   }
   const tri = []; const count = idx ? idx.count : n;
-  for (let k = 0; k < count; k += 3) { const a = idx ? idx.getX(k) : k, b = idx ? idx.getX(k + 1) : k + 1, c = idx ? idx.getX(k + 2) : k + 2; if (inside[a] && inside[b] && inside[c]) tri.push(a, b, c); } // whole triangles only: one reaching far outside would smear the picture across it
+  for (let k = 0; k < count; k += 3) { const a = idx ? idx.getX(k) : k, b = idx ? idx.getX(k + 1) : k + 1, c = idx ? idx.getX(k + 2) : k + 2; if (inside[a] && inside[b] && inside[c]) { if (box.minFacing != null) { const ux = M[b * 3] - M[a * 3], uy = M[b * 3 + 1] - M[a * 3 + 1], uz = M[b * 3 + 2] - M[a * 3 + 2], wx = M[c * 3] - M[a * 3], wy = M[c * 3 + 1] - M[a * 3 + 1], wz = M[c * 3 + 2] - M[a * 3 + 2]; const nx = uy * wz - uz * wy, ny = uz * wx - ux * wz, nz = ux * wy - uy * wx; if (Math.abs(nz) < box.minFacing * Math.hypot(nx, ny, nz)) continue; } tri.push(a, b, c); } } // whole triangles only: one reaching far outside would smear the picture across it
   if (!tri.length) return null;
   const sub = new THREE.BufferGeometry(); sub.setIndex(tri); // the triangles first: normals are computed from them
   for (const [name, attr] of Object.entries(g.attributes)) sub.setAttribute(name, attr); // shared vertex data, only some triangles
@@ -697,7 +699,7 @@ export function addFace(obj, head, key, seed = 1, { quad = false, style = null, 
   const eyeLayers = L.lids.map((p) => {
     const c = document.createElement('canvas'); c.width = c.height = EPX; const ctx = c.getContext('2d');
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = false; t.minFilter = THREE.LinearFilter;
-    let layer = null; try { layer = mouthLayer(obj, head, p, t, { box: EB, smooth: false, push: 0.3 }); } catch (e) { console.warn('Face: eyelid layer failed:', e.message); }
+    let layer = null; try { layer = mouthLayer(obj, head, p, t, { box: FACE_FIX.eyeZMax != null || FACE_FIX.eyeFacing != null ? { ...EB, zMax: FACE_FIX.eyeZMax ?? undefined, minFacing: FACE_FIX.eyeFacing } : EB, smooth: false, push: 0.3 }); } catch (e) { console.warn('Face: eyelid layer failed:', e.message); }
     if (layer) layer.visible = false;
     return layer ? { layer, ctx, t, last: -1 } : null;
   });
@@ -882,6 +884,7 @@ function shapeTarget(env, t, line) {
   return { open: clamp01(lead ? lead.open * leadW + vopen * (1 - leadW) : vopen), wide: mixv('wide'), round: mixv('round'), teeth: mixv('teeth') };
 }
 
+export const shapeAt7 = shapeTarget; // ep 5 v3: the un-smoothed syllable shape, for wordMouth7
 /** Mouth shape at song time t while a line is sung (syllable shapes timed to the vocals), smoothed like real lips. */
 export function mouthShape(env, t, line) {
   if (!line) return { open: 0, wide: 0.9, round: 0, teeth: 0 };

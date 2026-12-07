@@ -1,0 +1,9 @@
+(async()=>{const e=window.__sceneEngine;e.setSize(160,90);const g=e.glow;const set=g.set;const V=e.camera.position.constructor;const v=new V();
+const BX=[];set.group.children.forEach((c,i)=>{ if(!(c.isGroup||c.isMesh)) return; c.updateMatrixWorld(true); const b=new (Object.getPrototypeOf(e.scene.children[0]).constructor===Object?Object:Object)(); });
+// Box3 via manual vertex bounds
+const boxOf=(root)=>{let n=[1e9,1e9,1e9],x=[-1e9,-1e9,-1e9],cnt=0;root.traverse(o=>{if(o.isMesh&&o.geometry?.attributes?.position){const p=o.geometry.attributes.position;const st=Math.max(1,Math.floor(p.count/300));for(let i=0;i<p.count;i+=st){v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld);cnt++;for(const [k,val] of [[0,v.x],[1,v.y],[2,v.z]]){n[k]=Math.min(n[k],val);x[k]=Math.max(x[k],val);}}}});return cnt?{n,x}:null;};
+const obs=[];set.group.children.forEach((c,i)=>{if(!(c.isGroup))return;const b=boxOf(c);if(!b)return;const sz=b.x.map((q,k)=>q-b.n[k]);if(sz[0]>60||sz[2]>60||sz[1]<0.3)return;obs.push({i,n:c.children.length,b,sz});});
+const sk=(P)=>{const a=[];P.obj.traverse(o=>{if(o.isSkinnedMesh&&!o.userData.mouthLayer){const n=o.geometry.attributes.position.count;const st=Math.max(1,Math.floor(n/300));for(let k=0;k<n;k+=st){o.getVertexPosition(k,v);v.applyMatrix4(o.matrixWorld);a.push([v.x,v.y,v.z]);}}});return a;};
+const hits={};
+for(let t=0;t<=144.001;t+=0.5){e.renderAt(t);for(const nm of ['girl','boy','mommy','santa']){const a=sk(g.actors[nm]);for(const o of obs){const m=0.12;let c=0;for(const p of a){if(p[0]>o.b.n[0]+m&&p[0]<o.b.x[0]-m&&p[1]>o.b.n[1]+0.05&&p[1]<o.b.x[1]-m&&p[2]>o.b.n[2]+m&&p[2]<o.b.x[2]-m)c++;}if(c>3){const k=nm+'|#'+o.i+'|kids'+o.n+'|size'+o.sz.map(q=>q.toFixed(1)).join('x')+'|at'+((o.b.n[0]+o.b.x[0])/2).toFixed(1)+','+((o.b.n[2]+o.b.x[2])/2).toFixed(1);(hits[k]=hits[k]||[]).push(t);}}}}
+return {n:obs.length,hits:Object.fromEntries(Object.entries(hits).map(([k,v])=>[k,[v[0],v[v.length-1],v.length]]))};})()

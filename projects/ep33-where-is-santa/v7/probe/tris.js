@@ -1,0 +1,1 @@
+(async()=>{const e=window.__sceneEngine;const o={};for(const n of ['girl','boy','mommy','santa']){const P=e.glow.actors[n];const l=[];P.obj.traverse(x=>{if(x.userData.mouthLayer)l.push(x.geometry.index.count/3);});o[n]={tris:l,eyelid:P.face?.debug?.eyelid_layers};}return o;})()

@@ -1,0 +1,1 @@
+(()=>{const E=window.__sceneEngine,G=E.glow;const o=[];for(const t of [121.0,121.5,121.96,122.2,122.4,122.6,123.0]){E.renderAt(t);o.push(t+' '+['boy','girl','santa','mommy'].map(n=>n+G.actors[n].rootNow.x.toFixed(2)+','+G.actors[n].rootNow.z.toFixed(2)).join(' '))}const c=E.camera.position;o.push('cam '+c.toArray().map(x=>x.toFixed(2)));return o})()

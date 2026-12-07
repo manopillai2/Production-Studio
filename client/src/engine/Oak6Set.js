@@ -10,6 +10,8 @@
 //   oak6robin (Oak6Robin.js)  oak6notes {from,to}  oak6flakes {box, n, speed:[[u, v]…]}
 import * as THREE from 'three';
 import { boughFir } from './Oak6Fir.js';
+import { W8 } from './Oak6Base.js';
+import { oak6crown8, oak6life8, oak6wear8 } from './Oak8.js';
 import { OAK, surface6, keyed, O6, plankTex, barkTex, snowM, pillows, std, mesh, flat, free, at, glow, glowTex, tex, rnd, ease, clamp01 } from './Oak6Base.js';
 import { buildOak6House } from './Oak6House.js';
 import { buildOak6Robin } from './Oak6Robin.js';
@@ -21,9 +23,13 @@ export { OAK, surface6, keyed } from './Oak6Base.js';
 const { PI, sin, cos, min, max, sqrt, atan2, hypot } = Math;
 // ---------- sky: violet dome, stars, moon, faint aurora ----------
 function oak6sky(p) {
-  const g = new THREE.Group();
+  W8.on = !!p.warm8; const g = new THREE.Group();
   const dome = new THREE.Mesh(new THREE.SphereGeometry(110, 32, 16), new THREE.MeshBasicMaterial({ map: tex('o6sky', 8, 256, (c, w, h) => { const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, '#171346'); l.addColorStop(0.45, '#2E2670'); l.addColorStop(0.75, '#5A4A98'); l.addColorStop(1, '#8E78BC'); c.fillStyle = l; c.fillRect(0, 0, w, h); }), side: THREE.BackSide, toneMapped: false, fog: false, depthWrite: false })); dome.renderOrder = -10; g.add(dome);
-  if (p.rich) { // 3 Dec 2026 (user: no stars in the sky): the stars are painted on the dome (always visible), the old sprites stay as twinkles
+  if (p.warm8) { // ep 5 v3 (6 Dec 2026, user: too cold): a warm dusk sky, rose and gold at the horizon
+    const wm = tex('o6skywarm', 2048, 1024, (c, w, h) => { const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, '#2A1C5E'); l.addColorStop(0.3, '#5A3480'); l.addColorStop(0.46, '#A8587E'); l.addColorStop(0.56, '#E88E7C'); l.addColorStop(0.62, '#F8B884'); l.addColorStop(1, '#F8B884'); c.fillStyle = l; c.fillRect(0, 0, w, h);
+      for (let i = 0; i < (p.stars ?? 900); i++) { const x = rnd(i, 51) * w, y = Math.pow(rnd(i, 52), 0.85) * h * 0.4; const r = 0.8 + 2.0 * Math.pow(rnd(i, 53), 3); c.fillStyle = 'rgba(255,244,220,' + (0.5 + 0.4 * rnd(i, 54)) + ')'; c.beginPath(); c.arc(x, y, r, 0, PI * 2); c.fill(); } });
+    dome.material.map = wm; dome.material.needsUpdate = true;
+  } else if (p.rich) { // 3 Dec 2026 (user: no stars in the sky): the stars are painted on the dome (always visible), the old sprites stay as twinkles
     const st = tex('o6skyrich', 2048, 1024, (c, w, h) => { const l = c.createLinearGradient(0, 0, 0, h); l.addColorStop(0, '#171346'); l.addColorStop(0.35, '#2E2670'); l.addColorStop(0.5, '#5A4A98'); l.addColorStop(0.62, '#8E78BC'); l.addColorStop(1, '#8E78BC'); c.fillStyle = l; c.fillRect(0, 0, w, h);
       for (let i = 0; i < (p.stars ?? 900); i++) { const x = rnd(i, 51) * w, y = Math.pow(rnd(i, 52), 0.8) * h * 0.47; const r = 0.8 + 2.2 * Math.pow(rnd(i, 53), 3); c.fillStyle = `rgba(255,248,225,${0.55 + 0.45 * rnd(i, 54)})`; c.beginPath(); c.arc(x, y, r, 0, PI * 2); c.fill(); if (r > 2) { c.strokeStyle = 'rgba(255,248,225,0.6)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x - r * 3, y); c.lineTo(x + r * 3, y); c.moveTo(x, y - r * 3); c.lineTo(x, y + r * 3); c.stroke(); } } });
     dome.material.map = st; dome.material.needsUpdate = true; }
@@ -44,10 +50,10 @@ function oak6sky(p) {
 }
 
 // ---------- wood: snowy ground, silver birches, boughed firs, the low fence ring, shrubs ----------
-function oak6wood() {
+function oak6wood(p = {}) {
   const g = new THREE.Group();
-  const ground = mesh(new THREE.CircleGeometry(95, 64), std('#E4E0FA', { roughness: 0.95, emissive: '#2C2860', emissiveIntensity: 0.3 }), false); ground.rotation.x = -PI / 2; g.add(ground);
-  for (let i = 0; i < 26; i++) { const a = rnd(i, 1) * PI * 2, r = 5 + 16 * rnd(i, 2); const s = mesh(new THREE.SphereGeometry(1, 14, 9), snowM(), false); s.scale.set(1.2 + 1.4 * rnd(i, 3), 0.28 + 0.25 * rnd(i, 4), 1.0 + 1.0 * rnd(i, 5)); s.position.set(sin(a) * r, 0, cos(a) * r - 2); g.add(s); }
+  const ground = mesh(new THREE.CircleGeometry(95, 64), W8.on ? std('#F4E4D2', { roughness: 0.95, emissive: '#6A4430', emissiveIntensity: 0.3 }) : std('#E4E0FA', { roughness: 0.95, emissive: '#2C2860', emissiveIntensity: 0.3 }), false); ground.rotation.x = -PI / 2; g.add(ground);
+  for (let i = 0; i < 26; i++) { const a = rnd(i, 1) * PI * 2, r = 5 + 16 * rnd(i, 2); const s = mesh(new THREE.SphereGeometry(1, 14, 9), snowM(), false); s.scale.set(1.2 + 1.4 * rnd(i, 3), 0.28 + 0.25 * rnd(i, 4), 1.0 + 1.0 * rnd(i, 5)); s.position.set(sin(a) * r, 0, cos(a) * r - 2); if ((p.clear8 || []).some(([cx, cz]) => hypot(s.position.x - cx, s.position.z - cz) < 1.6)) continue; g.add(s); }
   // birches: 3 shared shapes, instanced
   const bTex = tex('o6birch', 128, 256, (c, w, h) => { c.fillStyle = '#EFEDF6'; c.fillRect(0, 0, w, h); for (let i = 0; i < 26; i++) { c.fillStyle = `rgba(30,28,40,${0.45 + 0.4 * rnd(i, 2)})`; const y = rnd(i, 1) * h; c.fillRect(rnd(i, 3) * w * 0.8, y, 14 + 36 * rnd(i, 4), 3 + 4 * rnd(i, 5)); } });
   const shapes = [[6.4, 0.13, 0.04], [5.2, 0.1, -0.05], [7.4, 0.16, 0.02]].map(([h, r, lean]) => { const geo = new THREE.CylinderGeometry(r * 0.6, r, h, 10, 6); geo.translate(0, h / 2, 0); const P = geo.attributes.position; for (let i = 0; i < P.count; i++) P.setX(i, P.getX(i) + lean * (P.getY(i) / h) * h * 0.3); geo.computeVertexNormals(); return geo; });
@@ -61,11 +67,11 @@ function oak6wood() {
   [[-12, -4, 5.4], [10, -9, 5.8], [-15, -14, 6.2], [14, 2, 4.4]].forEach(([x, z, H], i) => { if (clear(x, z)) return; const t = boughFir({ H, R: H * 0.32, y0: H * 0.1, tiers: 9, most: 14, least: 5, leaf: 0.26, step: 0.2, seed: 40 + i, snow: 1 }); t.group.position.set(x, 0, z); t.group.traverse((m) => { m.userData.noCollide = true; }); g.add(t.group); });
   // the low fence ring
   const [rx, rz, rr] = OAK.ring; const wood = std('#A9835C'); const gapA = OAK.gateAng;
-  const posts = []; for (let a = 0; a < PI * 2; a += 0.075) { const aa = a - PI; const d = Math.abs(((aa - gapA + PI * 3) % (PI * 2)) - PI); if (d < 0.2) continue; posts.push(aa); }
+  const posts = []; for (let a = 0; a < PI * 2; a += 0.075) { const aa = a - PI; const d = Math.abs(((aa - gapA + PI * 3) % (PI * 2)) - PI); if (d < (p.fence8 ? 0.088 : 0.2)) continue; posts.push(aa); }
   const picketG = new THREE.BoxGeometry(0.1, 0.33, 0.045); picketG.translate(0, 0.165, 0); const cap = new THREE.SphereGeometry(0.052, 10, 6); cap.scale(1, 0.55, 0.7); cap.translate(0, 0.35, 0);
   const pk = new THREE.InstancedMesh(picketG, wood, posts.length), pc = new THREE.InstancedMesh(cap, snowM(), posts.length); const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(1, 1, 1);
   posts.forEach((a, j) => { Q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), a); M.compose(new THREE.Vector3(rx + sin(a) * rr, 0, rz + cos(a) * rr), Q, S); pk.setMatrixAt(j, M); pc.setMatrixAt(j, M); }); pk.castShadow = true; g.add(pk, pc);
-  for (const y of [0.1, 0.22]) { const pts = []; for (let i = 0; i <= 90; i++) { const aa = gapA + 0.2 + (PI * 2 - 0.4) * i / 90; pts.push(new THREE.Vector3(rx + sin(aa) * rr, y, rz + cos(aa) * rr)); } g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 120, 0.02, 5), wood, false)); }
+  for (const y of [0.1, 0.22]) { const pts = []; for (let i = 0; i <= 90; i++) { const gp = p.fence8 ? 0.09 : 0.2; const aa = gapA + gp + (PI * 2 - 2 * gp) * i / 90; pts.push(new THREE.Vector3(rx + sin(aa) * rr, y, rz + cos(aa) * rr)); } g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 120, 0.02, 5), wood, false)); }
   // shrubs with snow
   for (let i = 0; i < 12; i++) { const a = rnd(i, 21) * PI * 2, r = rr + 0.5 + 1.6 * rnd(i, 22); if (Math.abs(a - PI - gapA) < 0.5) continue; const s = mesh(new THREE.SphereGeometry(0.34, 12, 8), std('#2F5A48'), false); s.scale.set(1.1, 0.7, 1); s.position.set(rx + sin(a - PI) * r, 0.2, rz + cos(a - PI) * r); g.add(s); const c = mesh(new THREE.SphereGeometry(0.3, 12, 6), snowM(), false); c.scale.set(1.05, 0.34, 0.95); c.position.set(s.position.x, 0.42, s.position.z); g.add(c); }
   free(g); return { group: g, invisible: true, height: 0, pose() {} };
@@ -100,12 +106,15 @@ function oak6gate(p) {
   const hinge = new THREE.Group(); hinge.position.x = -W / 2; g.add(hinge);
   const n = 5; for (let i = 0; i < n; i++) hinge.add(at(mesh(new THREE.BoxGeometry(0.1, 0.33 + 0.04 * sin(PI * i / (n - 1)), 0.045), wood), (i + 0.5) * W / n, 0.17, 0));
   for (const y of [0.1, 0.24]) hinge.add(at(mesh(new THREE.BoxGeometry(W, 0.05, 0.05), dark), W / 2, y, -0.03));
-  const bellG = new THREE.Group(); bellG.position.set(W * 0.85, 0.42, 0); hinge.add(bellG); bellG.add(at(mesh(new THREE.SphereGeometry(0.045, 12, 8), new THREE.MeshStandardMaterial({ color: '#E2B54A', metalness: 0.8, roughness: 0.3 })), 0, -0.05, 0)); bellG.add(at(mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.08, 4), dark), 0, 0, 0));
+  const bellG = new THREE.Group(); bellG.position.set(W * 0.85, 0.42, 0); hinge.add(bellG);
+  if (p.bell8) { const bk = new THREE.Group(); bk.position.set(1.0, 0, 0.5); g.add(bk); const brass = new THREE.MeshStandardMaterial({ color: '#E8B84A', metalness: 0.75, roughness: 0.28 });
+    bk.add(at(mesh(new THREE.BoxGeometry(0.32, 0.03, 0.03), dark), -0.16, 0.92, 0)); const sw = new THREE.Group(); sw.position.set(-0.3, 0.9, 0); bk.add(sw); sw.add(at(mesh(new THREE.CylinderGeometry(0.1, 0.17, 0.2, 16, 1, true), brass), 0, -0.12, 0)); sw.add(at(mesh(new THREE.SphereGeometry(0.1, 14, 8, 0, PI * 2, 0, PI / 2), brass), 0, -0.02, 0)); sw.add(at(mesh(new THREE.SphereGeometry(0.035, 8, 6), brass), 0, -0.24, 0));
+    sw.add(at(mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.36, 5), std('#C9A06A')), 0, -0.35, 0.0)); const bow8 = at(mesh(new THREE.SphereGeometry(0.05, 8, 6), std('#C8323E')), 0, -0.54, 0); sw.add(bow8); bellG.userData.big = sw; } bellG.add(at(mesh(new THREE.SphereGeometry(0.045, 12, 8), new THREE.MeshStandardMaterial({ color: '#E2B54A', metalness: 0.8, roughness: 0.3 })), 0, -0.05, 0)); bellG.add(at(mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.08, 4), dark), 0, 0, 0));
   const post = new THREE.Group(); post.position.set(1.0, 0, 0.5); g.add(post); post.add(at(mesh(new THREE.CylinderGeometry(0.05, 0.07, 1.1, 8), dark), 0, 0.55, 0));
   const lampM = new THREE.MeshStandardMaterial({ color: '#FFE3A0', emissive: '#FFB438', emissiveIntensity: 1 }); const lamp = at(mesh(new THREE.BoxGeometry(0.16, 0.2, 0.16), lampM, false), 0, 1.2, 0); post.add(lamp); post.add(at(mesh(new THREE.ConeGeometry(0.15, 0.12, 4), std('#3A2A24')), 0, 1.36, 0)); post.add(at(mesh(new THREE.SphereGeometry(0.1, 10, 6), snowM(), false), 0, 1.44, 0));
   const lg = glow('#FFC05A', 1.6, 0.5); lg.position.y = 1.2; post.add(lg);
   free(g);
-  return { group: g, fixed: true, height: 0.5, pose(u) { const s = p.swing; const k = s ? ease((u - s.at) / (s.dur ?? 1.2)) : 0; const dec = s ? Math.exp(-max(0, u - s.at - (s.dur ?? 1.2)) * 1.4) : 1; hinge.rotation.y = -(s?.deg ?? 0) * PI / 180 * (k * dec + 0.0); let bell = 0; for (const t of p.bell || []) { const q = u - t; if (q > 0 && q < 1.8) bell += sin(q * 26) * Math.exp(-q * 2.2); } bellG.rotation.z = 0.5 * bell;
+  return { group: g, fixed: true, height: 0.5, pose(u) { const s = p.swing; const k = s ? ease((u - s.at) / (s.dur ?? 1.2)) : 0; const dec = s ? Math.exp(-max(0, u - s.at - (s.dur ?? 1.2)) * 1.4) : 1; hinge.rotation.y = -(s?.deg ?? 0) * PI / 180 * (k * dec + 0.0); let bell = 0; for (const t of p.bell || []) { const q = u - t; if (q > 0 && q < 1.8) bell += sin(q * 26) * Math.exp(-q * 2.2); } bellG.rotation.z = 0.5 * bell; if (bellG.userData.big) bellG.userData.big.rotation.z = 0.5 * bell * 1.6;
     const b = keyed(p.lamp, u, 0.7); lampM.emissiveIntensity = 0.6 + 1.2 * b; lg.material.opacity = 0.25 + 0.4 * b; } };
 }
 
@@ -127,7 +136,7 @@ function oak6notes(p) {
 
 export { oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes };
 /** Builder chain entry (same contract as buildDen): null for a type that is not ours. */
-const BUILD = { oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes, oak6rich, oak6crown, oak6xmas, oak6world7 };
+const BUILD = { oak6crown8, oak6life8, oak6wear8, oak6sky, oak6wood, oak6oak, oak6gate, oak6flakes, oak6notes, oak6rich, oak6crown, oak6xmas, oak6world7 };
 export function buildOak6(e) {
   if (typeof e.type !== 'string' || !e.type.startsWith('oak6')) return null;
   OAK.R = e.v7 ? 2.9 : 2.3; OAK.WH = e.v7 ? 2.3 : 2.1; // v7 (ep 40 v5) cabin size; every v7 item carries v7:true so the floor test and trim follow

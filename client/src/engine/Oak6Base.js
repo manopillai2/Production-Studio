@@ -22,7 +22,9 @@ export const glow = (color, size, opacity = 0.8) => { const s = new THREE.Sprite
 export const O6 = { tex, std, mesh, flat, free, at, glow, rnd, ease, clamp01 };
 export const plankTex = (key, base, line, rep) => tex(key, 256, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); for (let y = 0; y < 8; y++) { g.fillStyle = `rgba(60,30,10,${0.06 + 0.06 * rnd(y, 1)})`; g.fillRect(0, y * 32, w, 32); g.fillStyle = line; g.fillRect(0, y * 32, w, 3); for (let i = 0; i < 10; i++) { g.fillStyle = 'rgba(70,35,12,0.12)'; g.fillRect(rnd(i, y) * w, y * 32 + 6 + rnd(i, y + 3) * 20, 20 + rnd(i, y + 5) * 60, 1.5); } } }, rep);
 export const barkTex = (rep) => tex('o6bark', 256, 512, (g, w, h) => { g.fillStyle = '#8C7E72'; g.fillRect(0, 0, w, h); for (let i = 0; i < 90; i++) { const x = rnd(i, 2) * w, k = rnd(i, 4); g.strokeStyle = k > 0.5 ? 'rgba(60,40,30,0.5)' : 'rgba(190,175,160,0.35)'; g.lineWidth = 2 + 6 * rnd(i, 5); g.beginPath(); g.moveTo(x, 0); for (let y = 0; y <= h; y += 64) g.lineTo(x + (rnd(i, y) - 0.5) * 30, y); g.stroke(); } for (let i = 0; i < 40; i++) { g.fillStyle = 'rgba(96,120,80,0.22)'; g.beginPath(); g.ellipse(rnd(i, 8) * w, h * (0.6 + 0.4 * rnd(i, 9)), 24, 12, 0, 0, 7); g.fill(); } }, rep);
-export const snowM = () => std('#F4F2FF', { roughness: 0.9, emissive: '#2A2A5A', emissiveIntensity: 0.18 });
+// ep 5 v3 (6 Dec 2026): W8.on (set by oak6sky {warm8:true}) makes the snow warm cream instead of lilac; every older film leaves it false.
+export const W8 = { on: false };
+export const snowM = () => (W8.on ? std('#FFF3E6', { roughness: 0.9, emissive: '#7A4A30', emissiveIntensity: 0.26 }) : std('#F4F2FF', { roughness: 0.9, emissive: '#2A2A5A', emissiveIntensity: 0.18 }));
 /** One snow pillow lying along a branch curve. */
 export const pillows = (curve, n, r) => { const g = new THREE.Group(); for (let i = 0; i < n; i++) { const p = curve.getPoint(0.12 + 0.8 * (i + 0.5) / n); const s = mesh(new THREE.SphereGeometry(1, 14, 9), snowM(), false); s.scale.set(r * 1.5, r * 0.6, r * 1.5); s.position.set(p.x, p.y + r * 0.45, p.z); g.add(s); } return g; };
 

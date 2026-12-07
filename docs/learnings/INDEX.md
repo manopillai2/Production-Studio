@@ -150,3 +150,5 @@ Add a new lesson to its topic file and, if it must always apply, one line under 
 - (6 Dec 2026) Hand-through-head is a gate, not an eyeball check: run `tools/checks/check-hand-head.js` (0 events) on every glow production; hands are solved before heads turn, so guard AFTER the looks. See scenes.md "Little by Little V7".
 - (6 Dec 2026, ep 4) Props that hide Santa are waist-high when he is risen and lower than his crouched hat top; verify with skinned-bounds and real-occluder sightline probes, not by eye. Pats: kneel, lower the animal's head, hand arrives and leaves down-and-out, measure forehead gap, ear gap and own-head distance.
 - (6 Dec 2026, ep 5) Patch scripts for stored shots: equipment times are shot-relative; robin perch.actor is an index; a low sill hides a small character.
+
+- (6 Dec 2026, movement.md) Measure contact gaps after the hand blend ends; stagger door queues with waiting marks; hedge ring needs marks >= 3.4 m from trunk.

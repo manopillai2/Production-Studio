@@ -1,0 +1,19 @@
+waiting 0  Home
+Project
+My World
+Standards
+Settings
+Paid on
+SWITCH PROJECT
+#1 Little by Little, Watch It Glow! (Version 5)
+#2 Little by Little, Watch It Glow! (Version 7 - Studio Quality)
+#3 Ring Your Little Bel
+install: ["colliders","spots","info","houses","trees","world","home","occluders","people","doorOpenAt","doorLeafSegment","update"] ms 719.2999999970198
+cmp-wide-a 24.8 ms 1884 calls 2223424 tris
+cmp-wide-b 16.7 ms 2247 calls 3037439 tris
+cmp-shot-45 10.4 ms 1067 calls 1629436 tris
+cmp-shot-86 12.6 ms 1085 calls 1237034 tris
+cmp-shot-115 10.4 ms 581 calls 1127569 tris
+cmp-shot-125 10.4 ms 974 calls 1265228 tris
+ERRORS: console.warning: THREE.WebGLProgram: Program Info Log: (76,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+console.warning: THREE.WebGLProgram: Program Info Log: (91,1): warning X4000: use of potentially uninitialized variable (f_src)

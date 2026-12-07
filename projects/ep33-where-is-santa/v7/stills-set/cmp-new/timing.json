@@ -1,0 +1,38 @@
+[
+ {
+  "name": "cmp-wide-a",
+  "ms": 24.8,
+  "calls": 1884,
+  "tris": 2223424
+ },
+ {
+  "name": "cmp-wide-b",
+  "ms": 16.7,
+  "calls": 2247,
+  "tris": 3037439
+ },
+ {
+  "name": "cmp-shot-45",
+  "ms": 10.4,
+  "calls": 1067,
+  "tris": 1629436
+ },
+ {
+  "name": "cmp-shot-86",
+  "ms": 12.6,
+  "calls": 1085,
+  "tris": 1237034
+ },
+ {
+  "name": "cmp-shot-115",
+  "ms": 10.4,
+  "calls": 581,
+  "tris": 1127569
+ },
+ {
+  "name": "cmp-shot-125",
+  "ms": 10.4,
+  "calls": 974,
+  "tris": 1265228
+ }
+]

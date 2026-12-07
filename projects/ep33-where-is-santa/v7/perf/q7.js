@@ -1,0 +1,1 @@
+(()=>{const E=window.__sceneEngine,G=E.glow;const o=[];for(const t of [4.8,5.4,5.8]){E.renderAt(t);const S=G.actors.santa;o.push([t,S.rootNow.toArray().map(x=>+x.toFixed(2)),S.holder.visible,S.holder.position.toArray().map(x=>+x.toFixed(2)),S.holder.scale.x])}return o})()

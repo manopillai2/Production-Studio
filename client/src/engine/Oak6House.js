@@ -21,6 +21,7 @@ const tube = (pts, r, m, seg = 40) => mesh(new THREE.TubeGeometry(new THREE.Catm
 const arcPts = (cx, y, cz, r, a0, a1, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * i / n; return new THREE.Vector3(cx + sin(a) * r, y, cz + cos(a) * r); });
 
 function oak6house(p) {
+  WIN.D = p.winD ?? 1.1; WIN.sill = p.winSill ?? 0.6; // ep 5 v3: opt-in bigger round window (the robin on the bunny is seen through it)
   const R = p.v7 ? 2.9 : OAK.R, WH = p.v7 ? 2.3 : OAK.WH, AP = R * cos(PI / OAK.N), FW = 2 * R * sin(PI / OAK.N); // v7 (3 Dec 2026, ep 40 v5): a bigger cabin (R 2.9, walls 2.3 m), closed ceiling, no cut walls
   const g = new THREE.Group(); const honeyM = honey(); const dark = std('#5E3F2A'); const iron = std('#2C2A2E', { metalness: 0.5, roughness: 0.5 });
   g.position.y = 0;

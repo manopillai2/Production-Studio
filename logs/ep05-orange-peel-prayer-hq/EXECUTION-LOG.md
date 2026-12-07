@@ -12,3 +12,7 @@ Stills passes x3, direction fixes (CAM/PATCH tables), draft-1 (2m36s), preview-v
 
 ## 6 Dec 2026 v2 (user: "i don't like it, build the preview from previous backup itself..")
 Ep 5 shots replaced by the ep 40 V7 shots from the old-laptop snapshot (restore-backup-shots.mjs; new design saved in shots-peel5-design-backup.json). Preview v2 rendered. Learning: when a redesign is rejected, the delivered backup film is the fallback; keep the replaced shots in a json for undo.
+
+## 6 Dec 2026 v3 (feedback round)
+build-v3.mjs, engine Oak8.js + wordMouth7 + holly7/sunny7, previews via --feedback. See projects/ep05-orange-peel-prayer-hq/V3-REPORT.md.
+- 6 Dec 2026 ep5 v4: villagers from rigged Glow family, skin-weighted sweater, fence/robin/kids fixes; preview-v4 delivered.

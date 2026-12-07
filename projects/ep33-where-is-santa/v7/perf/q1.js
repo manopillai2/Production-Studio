@@ -1,0 +1,2 @@
+(()=>{const G=window.__sceneEngine.glow;const o={};for(const n of ['girl','boy','mommy','santa']){const P=G.actors[n];G.pose(0,{position:new P.holder.position.constructor(0,1,5)},null,true);o[n]={H:P.H,half:P.m.half,headR:P.m.headR,arm:P.m.l.arm,palm:P.m.l.palm,sh:P.b.lArm.getWorldPosition(P.holder.position.clone()).toArray().map(x=>+x.toFixed(2)),head:P.headPoint().toArray().map(x=>+x.toFixed(2)),hips:P.b.hips.getWorldPosition(P.holder.position.clone()).y};}
+return o;})()

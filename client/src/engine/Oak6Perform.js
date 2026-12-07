@@ -3,7 +3,7 @@
 //               actor.hum6 [[from,to]] = closed-mouth hum
 //  post6        after the people are posed: ears (droop, lag), shiver, the ribbon's ends on hands, the robin perched on a body part
 import * as THREE from 'three';
-import { mouthShape } from './FaceRig.js';
+import { mouthShape, shapeAt7 } from './FaceRig.js';
 import DATA from './oak6-data.json';
 import { keyed } from './Oak6Base.js';
 
@@ -15,6 +15,20 @@ export function wordMouth6(env, t, line, scale = 1, hum = false) {
   const w = words.find((x, i) => t >= x.start - 0.05 && t < Math.min(x.end + 0.06, words[i + 1] ? words[i + 1].start - 0.05 : x.end + 0.06));
   if (!w) return SHUT();
   const s = mouthShape(env, t, { start: w.start - 0.05, end: w.end + 0.06, text: w.w }); s.open = Math.min(1, s.open * scale); return s;
+}
+/** ep 5 v3 (user: lips awkward, not opening/closing properly): every sample of a ~0.12 s window looks up the measured word at that moment
+ *  (a gap between words = lips shut), so the lips glide open and shut instead of snapping; the vocal loudness gates the opening so a held
+ *  silence closes the mouth; a larger vowel opening. Opt-in: toons holly7 / sunny7. */
+const W7 = [[0.04, 0.12], [0.015, 0.22], [0, 0.26], [-0.02, 0.22], [-0.045, 0.12], [-0.075, 0.06]];
+export function wordMouth7(env, t, line, scale = 1, hum = false) {
+  if (hum) return { open: 0.04, wide: 0.95, round: 0.3, teeth: 0 };
+  const words = DATA.lines[line?.i]?.words; if (!words?.length) return mouthShape(env, t, line);
+  const o = { open: 0, wide: 0, round: 0, teeth: 0 };
+  for (const [dt, w] of W7) { const tt = t + dt; const i = words.findIndex((x, j) => tt >= x.start - 0.03 && tt < Math.min(x.end + 0.05, words[j + 1] ? words[j + 1].start - 0.01 : x.end + 0.05));
+    const s = i < 0 ? { open: 0, wide: 0.9, round: 0, teeth: 0 } : shapeAt7(env, tt, { start: words[i].start - 0.03, end: words[i].end + 0.05, text: words[i].w });
+    for (const k in o) o[k] += s[k] * w; }
+  if (env) { const at = (x) => (env.env[Math.floor(x * env.rate)] ?? 0); const v = at(t) * 0.5 + at(t + 0.03) * 0.5; o.open *= Math.min(1, 0.35 + 1.4 * Math.max(0, v - 0.04) / 0.5 + 0.35); }
+  o.open = Math.min(1, o.open * scale * 1.15); return o;
 }
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const boneOf = (a, key) => { const B = a?.body; return B?.rig.map[key] ? B.obj.getObjectByName(B.rig.map[key].name) : null; };

@@ -1,0 +1,1 @@
+(()=>{const E=window.__sceneEngine,G=E.glow;const o=[];for(let t=83;t<=126;t+=0.5){E.renderAt(t);const S=G.actors.santa.rootNow;const d=Math.hypot(S.x-9.7,S.z+3.6);if(d<3.7)o.push([t,+S.x.toFixed(2),+S.z.toFixed(2),+d.toFixed(2)])}return [o,G.story.cast.santa.moves.filter(m=>m.t1>83&&m.t0<126).map(m=>JSON.stringify(m))]})()

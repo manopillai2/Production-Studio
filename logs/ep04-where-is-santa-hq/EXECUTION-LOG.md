@@ -14,3 +14,6 @@ Story and camera builders ran in parallel; reframe loop clean 53/53; check-all c
 
 ## 6 Dec 2026 - user rejected the redesign; ep 33 latest version (V6, episode 42) restored and previewed
 User: "i don't like, build the preview from the latest version from the backup folder of ep33-where-is-santa". Imported episode 42 (episodes, song asset 314, lyrics 57, cast, cards 185-189, 62 scene_shots) from the snapshot into the live DB; copied song to storage/media/episode/33/. Rendered storage/media/previews/episode-42/preview-v1.mp4 (960x540, 144.17 s, 62 shots, unchanged V6 engine Santa6). Ep 4 redesign stays in the DB/projects, untouched.
+
+## 6 Dec 2026 - ep 42 V7 round (user feedback on preview-v1, docs/feedback/2026-12-06-ep42-v1.txt)
+Register v7/REGISTER.md; Opus plan v7/PLAN-V7.md; builders in parallel: Santa8 (eye shadow, nose lids, tree clear), Santa9Set (home, 9 houses, 5 trees, villagers, cats, plaza), Santa9Fx (frost dream, reindeer decor), Santa9 (performance, door, hug, cameras). check-all clean except 2 dissolves + 3 short v6 shots. preview-v2 delivered with --feedback. STOP: no 4K, no v3 without the user's words.

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "v1-t40",
+  "ms": 10.6,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "v6-t100",
+  "ms": 10,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "kids-t95",
+  "ms": 13.2,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "cats-t45",
+  "ms": 12,
+  "calls": 1,
+  "tris": 2
+ }
+]

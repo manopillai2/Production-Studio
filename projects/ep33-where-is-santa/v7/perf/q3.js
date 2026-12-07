@@ -1,0 +1,1 @@
+(()=>{const G=window.__sceneEngine.glow;return G.set9.colliders.filter(c=>/H6|H5|firewood|wall|post|porch/i.test(c.id||'')||(c.x>12&&c.x<16)||(c.x>-8&&c.x<-6.5&&c.z>-2.5&&c.z<0.5)).map(c=>JSON.stringify(c));})()

@@ -106,3 +106,10 @@ American Academy of Pediatrics and HealthyChildren.org media guidance; YouTube k
 
 ## Channel package (29 November 2026; final production only, never in previews)
 Every new video and rework carries the channel package (intro, brand lettering, two watermarks, end card). Details: `docs/learnings/export.md`.
+
+## Thumbnails (user decision, 6 Dec 2026; permanent, every new thumbnail of every project)
+- Style = "B5c sticker", built by `node tools/render/thumbnail-style.mjs --in <4K frame> --out <thumb.jpg> --title "<2-4 words>" --sub "<rhyme name>" --crop W:H:X:Y [--boost tree,bowl] [--sparkle] [--soft 0..1]`.
+- Title: Segoe Print Bold, mixed case, red #E3112B, white outline plus an outer navy ring (#14285A), centred horizontally, near the top (not the extreme top, not the middle). Subtitle (rhyme name): same font, white with navy outline, centred under the title. Bunny Meadow wordmark bottom-left, 700 px wide on a 1920 px canvas. No squared/boxy or Bauhaus-type fonts (user dislikes them); curvy rounded fonts only.
+- Frame: a real 4K frame of the film with the baked caption and both corner watermarks cropped out; all characters' faces visible; the key prop of the rhyme enlarged (`--boost`) and the picture colourful but with soft contrast (lifted blacks, bloom), not harsh.
+- Output 1920x1080 JPEG under 2 MB (YouTube limit); check it at 160x90 for readability. Keep candidates in `storage/media/exports/episode-N/final/thumbnails/`; the user picks.
+- Research basis (YouTube help "Thumbnail & title tips", vidIQ 2026 guide): big readable 3-5 words, one clear subject, expressive faces, bright colours that stay distinct at small size, no fine detail, 16:9, test 2-3 variants (YouTube Test & Compare). Search found nothing specific to nursery-rhyme channels.

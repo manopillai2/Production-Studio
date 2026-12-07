@@ -1,0 +1,38 @@
+[
+ {
+  "name": "home-front-t20",
+  "ms": 12.6,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "home-door-t27",
+  "ms": 12.6,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "village-wide-t34",
+  "ms": 15.6,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "village-east-t100",
+  "ms": 12.8,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "interior-t30",
+  "ms": 10.8,
+  "calls": 1,
+  "tris": 2
+ },
+ {
+  "name": "overview-t34",
+  "ms": 14,
+  "calls": 1,
+  "tris": 2
+ }
+]

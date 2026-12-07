@@ -63,7 +63,7 @@ function oak6bow(p) {
   const strap = mesh(new THREE.TorusGeometry(0.045 * s, 0.012 * s, 8, 24), m, false); strap.rotation.x = PI / 2; g.add(strap);
   const loops = [-1, 1].map((d) => { const q = new THREE.Group(); const t = mesh(new THREE.TorusGeometry(0.085 * s, 0.021 * s, 10, 28), m, false); t.scale.set(1, 0.62, 0.5); t.rotation.z = d * 0.25; t.position.x = d * 0.09 * s; q.add(t); g.add(q); return q; });
   const tails = [-1, 1].map((d) => { const q = new THREE.Group(); const t = mesh(new THREE.BoxGeometry(0.045 * s, 0.17 * s, 0.01 * s), m, false); t.position.set(d * 0.04 * s, -0.1 * s, 0.02 * s); t.rotation.z = d * 0.28; q.add(t); g.add(q); return q; });
-  const knot = mesh(new THREE.SphereGeometry(0.04 * s, 12, 8), m, false); g.add(knot); const shine = glow('#FFF0D0', 0.4 * s, 0); shine.position.z = 0.07; g.add(shine);
+  const knot = mesh(new THREE.SphereGeometry(0.04 * s, 12, 8), m, false); g.add(knot); if (p.ball) { const bl = mesh(new THREE.SphereGeometry(p.ball, 18, 14), new THREE.MeshStandardMaterial({ color: '#E8B84A', metalness: 0.7, roughness: 0.22 }), false); bl.position.set(0, -p.ball * 0.2, -0.02); g.add(bl); } /* ep 5 v3: a gold bauble the bow is tied over */ const shine = glow('#FFF0D0', 0.4 * s, 0); shine.position.z = 0.07; g.add(shine);
   free(g);
   return { group: g, invisible: true, height: 0.2, pose(u) { const k = clamp01((u - p.at) / (p.dur ?? 1.26)); const a = ease(k / 0.3), b = ease((k - 0.3) / 0.4), c = ease((k - 0.7) / 0.3);
     strap.visible = knot.visible = a > 0.01; strap.scale.setScalar(max(0.01, a)); knot.scale.setScalar(max(0.01, a)); loops.forEach((q) => { q.visible = b > 0.01; q.scale.setScalar(max(0.01, b)); }); tails.forEach((q) => { q.visible = c > 0.01; q.scale.set(1, max(0.01, c), 1); });
