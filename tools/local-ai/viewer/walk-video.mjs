@@ -12,7 +12,7 @@ const ws = new WebSocket(tabs.find((t) => t.type === 'page').webSocketDebuggerUr
 let id = 0; const pend = new Map(); ws.addEventListener('message', (m) => { const d = JSON.parse(m.data); if (d.id && pend.has(d.id)) { pend.get(d.id)(d); pend.delete(d.id); } });
 const send = (method, params = {}) => new Promise((res) => { const i = ++id; pend.set(i, res); ws.send(JSON.stringify({ id: i, method, params })); });
 await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 720, deviceScaleFactor: 1, mobile: false });
-await send('Page.navigate', { url: `http://127.0.0.1:${port}/` });
+await send('Page.navigate', { url: `http://127.0.0.1:${port}/${process.env.QS ? `?${process.env.QS}` : ''}` });
 for (let k = 0; k < 240; k++) { const r = await send('Runtime.evaluate', { expression: "document.body.dataset.ready==='1'" }); if (r.result?.result?.value === true) break; await new Promise((r2) => setTimeout(r2, 500)); }
 const n = Math.round(Number(secs) * Number(fps));
 for (let i = 0; i < n; i++) {

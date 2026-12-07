@@ -1,14 +1,14 @@
 """Build a rigged, animated GLB from a Local AI model, entirely in Blender (no cloud).
-usage: blender -b -P build.py -- <model.glb> <boy|dog> <outDir>
+usage: blender -b -P build.py -- <model.glb> <name of a skeleton in skeletons.py> <outDir>
 Writes <outDir>/<name>-rig.glb (mesh + skeleton, rest pose), <name>-walk.glb and <name>-run.glb (self-contained clips for the studio:
 mesh + skeleton + one animation), and prints weight/pose diagnostics."""
 import bpy, sys, math, numpy as np
 from mathutils import Vector, Quaternion, Matrix
 sys.path.insert(0, __import__('os').path.dirname(__file__))
-from skeletons import BOY, DOG
+from skeletons import SKELETONS
 
 src, which, outdir = sys.argv[sys.argv.index('--')+1:][:3]
-SK = {'boy': BOY, 'dog': DOG}[which]
+SK = SKELETONS[which]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=src)
 mesh = [o for o in bpy.data.objects if o.type == 'MESH'][0]
@@ -18,6 +18,8 @@ mesh.parent = None
 # bake the import transform into the vertices, then centre (x,y) and put the feet at z=0 (the plot space the joints are given in)
 bpy.context.view_layer.objects.active = mesh; mesh.select_set(True)
 bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+if SK.get('yaw_deg'):                  # turn a model that was generated at an angle so that it faces -y
+    mesh.data.transform(Matrix.Rotation(math.radians(SK['yaw_deg']), 4, 'Z'))
 v = np.array([vv.co[:] for vv in mesh.data.vertices], dtype=np.float64)
 off = np.array([(v[:,0].min()+v[:,0].max())/2, (v[:,1].min()+v[:,1].max())/2, v[:,2].min()]); H = v[:,2].max()-v[:,2].min()
 v -= off
@@ -56,7 +58,7 @@ def seg_dist(pts, a, b):
     ab = b - a; t = np.clip(((pts - a) @ ab) / max(ab @ ab, 1e-9), 0, 1); return np.linalg.norm(pts - (a + t[:, None] * ab), axis=1)
 D = np.stack([seg_dist(U, a, b) for _, a, b in segs], axis=1)                       # (unique verts, bones)
 for gi, (n, _, _) in enumerate(segs):
-    if n.lower().startswith('tail'): D[:, gi] = 1e9                                   # tail bones carry no weights (see skeletons.py)
+    if n.lower().startswith('tail') and not SK.get('tail_weighted'): D[:, gi] = 1e9   # no visible tail: the bones exist only for the engine
 K = 4; sharp = 2.2
 W = np.zeros_like(D)
 for i in range(nu):
@@ -72,6 +74,9 @@ W[W < 0.03] = 0; sums = W.sum(axis=1); sums[sums == 0] = 1; W /= sums[:, None]
 for i in range(nu):                                  # at most 4 influences per vertex (glTF limit for most engines)
     if np.count_nonzero(W[i]) > 4:
         keep = np.argsort(W[i])[-4:]; m = np.zeros(W.shape[1]); m[keep] = W[i, keep]; W[i] = m / m.sum()
+for bone, inside in SK.get('rigid', []):             # parts that move as one piece (e.g. a big head): all weight on one bone
+    gi = [n for n, _, _ in segs].index(bone)
+    m = np.array([inside(*(p / Hm)) for p in U]); W[m] = 0; W[m, gi] = 1
 W = W[inv]                                           # back to every (duplicated) vertex
 for gi, (n, _, _) in enumerate(segs): mesh.vertex_groups.new(name=n)
 for vi in range(len(v)):
@@ -129,9 +134,9 @@ def biped_pose(u, amp, bob, arm_amp):
     for side, off in (('Left', 0.0), ('Right', 0.5)):
         hip = amp * s(off)                              # thigh swing (+ forward)
         knee_bend = max(0.0, -s(off + 0.12)) * amp * 1.5 + 6        # knees bend on the back-swing, soft when planted
-        pose[f'{side}UpLeg'] = hip
-        pose[f'{side}Leg'] = hip - knee_bend
-        pose[f'{side}Foot'] = max(-10, min(14, (hip - knee_bend) * 0.0 + 8 * c(off)))
+        pose[f'{side}UpLeg'] = REST[f'{side}UpLeg'] + hip
+        pose[f'{side}Leg'] = REST[f'{side}Leg'] + hip - knee_bend
+        pose[f'{side}Foot'] = REST[f'{side}Foot'] + 8 * c(off)
     return pose
 def pose_biped(u, amp=26, bob=0.012, arm_amp=14):
     drive({**biped_pose(u, amp, bob, arm_amp)})
@@ -141,29 +146,30 @@ def pose_biped(u, amp=26, bob=0.012, arm_amp=14):
         for bn in (f'{side}Arm',):
             q_extra = Quaternion((1, 0, 0), math.radians(-sw))
             bones[bn].rotation_quaternion = rest_q[bn].inverted() @ q_extra @ rest_q[bn] @ bones[bn].rotation_quaternion
-    bones['Hips'].location = (0, 0, bob * Hm * abs(math.sin(2 * math.pi * u)))
+    bones['Hips'].location = rest_q['Hips'].inverted() @ Vector((0, 0, bob * Hm * abs(math.sin(2 * math.pi * u))))
 
 def pose_quad(u, amp=24, bob=0.01):
     s = lambda off=0.0: math.sin(2 * math.pi * (u + off))
     pose = {}
-    for leg, off in (('FrontLegL', 0.0), ('RearUprR', 0.0), ('FrontLegR', 0.5), ('RearUprL', 0.5)):
-        pass
     for side, off in (('L', 0.0), ('R', 0.5)):
-        pose[f'FrontLeg{side}01'] = amp * s(off)
-        pose[f'FrontLeg{side}02'] = amp * s(off) - max(0, s(off + 0.15)) * amp * 0.9 - 4
-        pose[f'RearUpr{side}'] = -amp * 0.8 * s(off + 0.5) + 8
-        pose[f'RearLwr{side}'] = pose[f'RearUpr{side}'] + max(0, -s(off + 0.65)) * amp * 1.1 - 6
+        front = amp * s(off); rear = -amp * 0.8 * s(off + 0.5)
+        pose[f'FrontLeg{side}01'] = REST[f'FrontLeg{side}01'] + front
+        pose[f'FrontLeg{side}02'] = REST[f'FrontLeg{side}02'] + front - max(0, s(off + 0.15)) * amp * 0.9
+        pose[f'RearUpr{side}'] = REST[f'RearUpr{side}'] + rear
+        pose[f'RearLwr{side}'] = REST[f'RearLwr{side}'] + rear + max(0, -s(off + 0.65)) * amp * 1.1
     drive(pose)
     bones['Head'].rotation_quaternion = Quaternion((1, 0, 0), math.radians(-3 * s(0.25)))
-    bones['Hips'].location = (0, 0, bob * Hm * abs(math.sin(2 * math.pi * u)))
+    bones['Hips'].location = rest_q['Hips'].inverted() @ Vector((0, 0, bob * Hm * abs(math.sin(2 * math.pi * u))))
 
 acts = {}
 if SK['kind'] == 'biped':
-    acts['Walk'] = make_action('Walk', 24, lambda u: pose_biped(u, 15, 0.01, 8))
-    acts['Run'] = make_action('Run', 16, lambda u: pose_biped(u, 25, 0.025, 16))
+    w, r = SK.get('walk', (15, 0.01, 8)), SK.get('run', (25, 0.025, 16))
+    acts['Walk'] = make_action('Walk', 24, lambda u: pose_biped(u, *w))
+    acts['Run'] = make_action('Run', 16, lambda u: pose_biped(u, *r))
 else:
-    acts['Walk'] = make_action('Walk', 24, lambda u: pose_quad(u, 24, 0.01))
-    acts['Run'] = make_action('Run', 14, lambda u: pose_quad(u, 38, 0.03))
+    w, r = SK.get('walk', (24, 0.01)), SK.get('run', (38, 0.03))
+    acts['Walk'] = make_action('Walk', 24, lambda u: pose_quad(u, *w))
+    acts['Run'] = make_action('Run', 14, lambda u: pose_quad(u, *r))
 clear_pose()
 
 # ---- export ----

@@ -3,6 +3,7 @@ export const LIBRARY_TABS = [
   { id: 'world', label: 'World style', icon: 'palette' }, // the rules every creation follows: first, so it is easy to find
   { id: 'characters', label: 'Characters', icon: 'cast' },
   { id: 'localgallery', label: 'Local gallery', icon: 'cast' }, // everything built on this PC (Local AI + Build Locally)
+  { id: 'playground', label: 'Playground', icon: 'sparkle' }, // ask a rigged character to walk, run, jump… and watch
   { id: 'rigged', label: 'Rigged', icon: 'assemble' },
   { id: 'props', label: 'Scenery & props', icon: 'sparkle' },
   { id: 'landscapes', label: 'Landscapes', icon: 'scenery' },

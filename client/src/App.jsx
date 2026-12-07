@@ -9,6 +9,7 @@ import Connections from './pages/Connections.jsx';
 import MotionLibrary from './pages/MotionLibrary.jsx';
 import LocalGallery from './pages/LocalGallery.jsx';
 import AnimationStudio from './pages/AnimationStudio.jsx';
+import Playground from './pages/Playground.jsx';
 import WorldStyle from './pages/WorldStyle.jsx';
 import Standards from './pages/Standards.jsx';
 import Icon, { AppMark } from './icons.jsx';
@@ -97,6 +98,7 @@ export default function App() {
     case 'locations': pageEl = <Library key="location" kind="location" />; break;
     case 'landscapes': pageEl = <Library key="landscape" kind="landscape" />; break;
     case 'localgallery': pageEl = <LocalGallery />; break;
+    case 'playground': pageEl = <Playground />; break;
     case 'motion': pageEl = <MotionLibrary />; break;
     case 'animstudio': pageEl = <AnimationStudio />; break;
     case 'world': pageEl = <WorldStyle />; break;

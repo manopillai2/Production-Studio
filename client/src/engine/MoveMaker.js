@@ -798,11 +798,13 @@ export function moveFromText(text) {
   const count = n ? ({ once: 1, twice: 2, three: 3, four: 4, five: 5 }[n[1]] || Number(n[1])) : null;
   return best ? { move: best, count } : null;
 }
-export const defaultParams = (id) => Object.fromEntries(Object.entries(MOVES[id].params).map(([k, p]) => [k, p.value]));
+/** A move is named by its id; a caller may also pass its own move object ({params, make}), as the Playground's acts do. */
+const moveOf = (id) => (typeof id === 'object' ? id : MOVES[id]);
+export const defaultParams = (id) => Object.fromEntries(Object.entries(moveOf(id).params).map(([k, p]) => [k, p.value]));
 
 /** Build a three.js AnimationClip for `rig` from a move + params. 30 fps, deterministic. */
 export function buildClip(rig, moveId, params, name) {
-  const mv = MOVES[moveId]; const p = { ...defaultParams(moveId), ...params };
+  const mv = moveOf(moveId); const p = { ...defaultParams(mv), ...params };
   const one = mv.make(p); const reps = Math.max(1, Math.round(p.repeats || 1));
   // A base posture under the whole move (kneeling, sitting, lying): every key — the rest keys too — starts from it, so the
   // gesture blends from and back to the posture, never to standing.

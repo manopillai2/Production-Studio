@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;background:#fff}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+// Every Playground expression on one character, close up. ?who=boy|dog&cx=&cy=&span=  (reads toon/playground.json: copy it there first)
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { addFace, FACE_LIST } from '/pages/playgroundFace.js';
+const q = new URLSearchParams(location.search), num = (k, d) => Number(q.get(k) ?? d);
+const def = (await (await fetch('/toon/playground.json')).json()).characters.find((c) => c.id === q.get('who'));
+const list = FACE_LIST.filter(([f]) => f !== 'blink' && (!def.face.only || def.face.only.includes(f)));
+const COLS = 6, S = 210;
+const out = document.createElement('canvas'); out.width = COLS * S; out.height = Math.ceil(list.length / COLS) * S; document.body.appendChild(out); const g2 = out.getContext('2d');
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(S * 2, S * 2);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xdcebf5);
+sc.add(new THREE.HemisphereLight('#ffffff', '#c9d7c4', 1.6)); const key = new THREE.DirectionalLight('#ffffff', 1.8); key.position.set(3, 5, 4); sc.add(key);
+const span = num('span', 0.3), cx = num('cx', 0), cy = num('cy', 0.85);
+const cam = new THREE.OrthographicCamera(-span / 2, span / 2, span / 2, -span / 2, 0.01, 10); cam.position.set(cx, cy, 3); cam.lookAt(cx, cy, 0);
+const gltf = await new GLTFLoader().loadAsync(`/rig/out/toon${def.id}-rig.glb`);
+gltf.scene.traverse((o) => { if (o.isMesh) o.frustumCulled = false; }); sc.add(gltf.scene);
+const face = addFace(gltf.scene, def.face);
+list.forEach(([f, , label], i) => {
+  face.set(f); for (let k = 0; k < 30; k++) face.update(0.033);
+  r.render(sc, cam);
+  const x = (i % COLS) * S, y = Math.floor(i / COLS) * S; g2.drawImage(r.domElement, x, y, S, S);
+  g2.fillStyle = '#000'; g2.font = '15px sans-serif'; g2.fillText(label, x + 6, y + 17);
+});
+document.body.dataset.ready = '1';
+</script>

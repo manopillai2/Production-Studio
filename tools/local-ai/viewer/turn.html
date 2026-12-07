@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+// Four turns of one model (front, left side, back, three-quarter) under the studio viewer's own lights, no material overrides.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const q = new URLSearchParams(location.search);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(innerWidth, innerHeight); document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color('#f2f4f7');
+sc.add(new THREE.HemisphereLight('#ffffff', '#c9d7c4', 1.6));
+const key = new THREE.DirectionalLight('#ffffff', 1.8); key.position.set(3, 5, 4); sc.add(key);
+const rim = new THREE.DirectionalLight('#cfe6ff', 0.6); rim.position.set(-4, 2, -3); sc.add(rim);
+const g = await new GLTFLoader().loadAsync(q.get('file'));
+g.scene.traverse((o) => { if (o.isMesh && !o.geometry.attributes.normal) o.geometry.computeVertexNormals(); });
+const box = new THREE.Box3().setFromObject(g.scene), size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
+const step = Math.max(size.x, size.z) * 1.15;
+[0, -90, 180, 40].forEach((deg, i) => { const m = g.scene.clone(true); m.position.set(-c.x, -c.y, -c.z); const p = new THREE.Group(); p.add(m); p.rotation.y = THREE.MathUtils.degToRad(deg); p.position.x = (i - 1.5) * step; sc.add(p); });
+const half = Math.max(step * 2.05 * innerHeight / innerWidth, size.y * 0.58);
+const cam = new THREE.OrthographicCamera(-half * innerWidth / innerHeight, half * innerWidth / innerHeight, half, -half, 0.01, 100); cam.position.set(0, 0, 10);
+r.render(sc, cam); document.body.dataset.ready = '1';
+</script>

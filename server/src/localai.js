@@ -140,9 +140,11 @@ async function runJob(jobId) {
     if (!r.ok) throw new Error(`Local AI server error ${r.status}`);
     const { uid } = await r.json();
     const started = Date.now();
+    let missed = 0;
     for (;;) {
       await new Promise((res) => setTimeout(res, 3000));
-      const s = await (await fetch(`${base}/status/${uid}`)).json();
+      let s; try { s = await (await fetch(`${base}/status/${uid}`)).json(); missed = 0; }
+      catch (e) { if (++missed >= 20) throw e; continue; } // a busy worker can drop a status request; the job is still running
       if (s.status === 'error') throw new Error(`Local AI failed: ${s.message || 'unknown error'}`);
       if (s.status === 'completed' && s.model_base64) {
         const rel = `cards/${p.card_id}/localai-${job.type === 'localai-texture' ? 'textured' : 'shape'}-${Date.now()}.glb`;

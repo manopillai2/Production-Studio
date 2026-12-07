@@ -50,3 +50,19 @@ User: "standing looks weired, colour of the character is like ghost and do not k
 - Never approve/lock a My World version on the user's behalf (it was done for items 125/126 and undone: they are drafts).
 - Still missing for a production character: picture generation step, other views, mesh clean-up (hands, hair, feet; props fused to the body), face (blink, expressions, lip sync), finger bones, automatic joint placement, in-studio quality gate.
 - A server started before a route was added returns 404 for it (Local gallery stuck on "Loading"): restart the studio server after a server change.
+
+## Second try: the user's standing cartoon pictures (7 Dec 2026, toon boy + dog)
+- Steps: cut out background (rembg, upscale first) -> `make.mjs shape` -> LOOK from the side -> `make.mjs texture` -> measure joints (`rig/dump.py` + `plot.py`) -> add a skeleton in `rig/skeletons.py` -> `rig/build.py` -> check walk/run (`viewer/rigview.html`) and studio moves (`viewer/moves.html`) -> Local gallery. My World only after the user's OK (`publish-to-world.mjs` now creates DRAFTS only).
+- A FLAT CARTOON DRAWING CAN GIVE A CARDBOARD CUT-OUT (depth/height 0.12) while the front view looks perfect. Always check the side. Fix: try variants (`variants.mjs`); guidance 7.5 + 50 steps gave the best boy; guidance 3 stayed flat; one seed gave floating blobs.
+- ARMS DOWN AGAINST THE BODY = sleeves moulded onto the jacket: walk/run/idle/nod clean, wave/clap stretch the jacket. Cutting the sleeves along the crease was tried and was WORSE (ragged, shredded). Ask for a picture with arms held well out from the body (A-pose).
+- Walk code fixed: foot/leg angles are offsets from the rest pose (feet were forced to point down); body bob is converted to the bone's axes (it moved bipeds forward/back); big heads are rigid on the Head bone (`rigid` in the skeleton); a visible tail gets weights (`tail_weighted`); a model facing sideways is turned with `yaw_deg`.
+- RAM: shape/texture need ~18-19 GB free plus the 4 GB margin. With 20 GB free the queue waits forever; for a single job the margin was lowered with LOCAL_AI_RESERVE_RAM_GB=1 (no crash).
+- Boy texture failed 3 times with "fetch failed" then worked; cause not established. Status polling now tolerates missed checks (app and `make.mjs`).
+- Git Bash also rewrites paths inside env vars (QS="boy=/rig/..."): use relative URLs.
+
+## Playground: ask a character to move and make faces (7 Dec 2026)
+- My World > Playground (`client/src/pages/Playground*.jsx/js`): typed requests or buttons; studio moves, walk/run clips, pretend-play acts with props, drawn-on expressions. Characters come from `storage/media/localai/playground/` (`node tools/local-ai/to-playground.mjs`). The command reader is word matching, NOT an AI: only listed actions work.
+- EXPRESSIONS WITHOUT FACE BONES work: draw eyelids, brows, mouth, tears in the material shader at positions measured in the mesh's rest coordinates (`viewer/faceprobe.html` to measure, `viewer/facesheet.html` to check every expression). Boy: clean. Dog: eyes only. This is Playground-only; videos don't have it yet.
+- Test EVERY button, not a sample: one run found jacket "wings" on most raised-arm boy moves, sitting legs through the floor, and (an overloaded variable name) characters vanishing.
+- For this boy: arm moves default to 15% in the Playground (switch to Full to see what a video would do); acts swing arms forward and raise them sideways only a little. The real fix is a picture with arms held out.
+- `buildClip` also accepts a move object ({params, make}), so acts need no entry in the engine's MOVES list.

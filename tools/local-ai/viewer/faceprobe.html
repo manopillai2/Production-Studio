@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;background:#fff}canvas,svg{position:absolute;left:0;top:0}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+// Flat front view of a character's face with a grid in the mesh's own rest coordinates: where are the eyes and mouth?
+// ?file=&cx=&cy=&span=(height shown)&yaw=
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const q = new URLSearchParams(location.search), num = (k, d) => Number(q.get(k) ?? d);
+const W = 720, H = 720, cx = num('cx', 0), cy = num('cy', 0.9), span = num('span', 0.36);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xffffff);
+const g = await new GLTFLoader().loadAsync(q.get('file'));
+let info = '';
+g.scene.traverse((o) => { if (o.isMesh) { o.material = new THREE.MeshBasicMaterial({ map: o.material.map }); o.frustumCulled = false; o.geometry.computeBoundingBox(); const b = o.geometry.boundingBox; info += `verts ${o.geometry.attributes.position.count} map ${o.material.map?.image?.width} min ${b.min.toArray().map((v) => v.toFixed(3))} max ${b.max.toArray().map((v) => v.toFixed(3))}`; } });
+const yaw = num('yaw', 0) * Math.PI / 180;
+const cam = new THREE.OrthographicCamera(-span / 2, span / 2, span / 2, -span / 2, 0.01, 10);
+cam.position.set(cx + Math.sin(yaw) * 3, cy, Math.cos(yaw) * 3); cam.lookAt(cx, cy, 0);
+sc.add(g.scene); r.render(sc, cam);
+const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); document.body.appendChild(svg);
+const el = (t, a, text) => { const e = document.createElementNS(ns, t); for (const k in a) e.setAttribute(k, a[k]); if (text) e.textContent = text; svg.appendChild(e); };
+const step = num('step', 0.02);
+for (let v = Math.ceil((cx - span / 2) / step) * step; v < cx + span / 2; v += step) { const x = (v - cx) / span * W + W / 2; el('line', { x1: x, y1: 0, x2: x, y2: H, stroke: '#00f', 'stroke-opacity': 0.25 }); el('text', { x: x + 2, y: 12, 'font-size': 11, fill: '#00f' }, v.toFixed(2)); }
+for (let v = Math.ceil((cy - span / 2) / step) * step; v < cy + span / 2; v += step) { const y = H / 2 - (v - cy) / span * H; el('line', { x1: 0, y1: y, x2: W, y2: y, stroke: '#00f', 'stroke-opacity': 0.25 }); el('text', { x: 2, y: y - 2, 'font-size': 11, fill: '#00f' }, v.toFixed(2)); }
+el('text', { x: 4, y: H - 6, 'font-size': 12, fill: '#000' }, info);
+document.body.dataset.ready = '1';
+</script>
