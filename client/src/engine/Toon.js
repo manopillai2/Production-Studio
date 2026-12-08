@@ -30,6 +30,9 @@ Object.assign(TOONS, {
 });
 // "The Lantern Tree" (Christmas Tree V5, new work): den outfits, no hats (opt-in ids).
 Object.assign(TOONS, {
+  // ep 39 v7 (7 Dec 2026, user: mouth breaks while singing): mira5 / leo5 without the jaw drop, the ep 5 fix (smaller opening, lips proud of the skin).
+  mira9: fine('mira', { key: 'mira9', eyeShape: [1.0, 1.05], skew: 1, outfit: 'sweater', hat: 'santa', mouth7: true, mouth9: true }),
+  leo9: fine('leo', { key: 'leo9', eyeShape: [1.03, 1.13], skew: -1, outfit: 'pyjamas', hat: 'elf', wideMouth: 1.2, mouth7: true, mouth9: true }),
   mira_den: fine('mira', { key: 'mira_den', eyeShape: [1.0, 1.05], skew: 1, top: '#9C7BC4', trim: '#F6EBD8', legs: '#3E2A4F', shoes: '#8A4A2A', jaw: true }),
   leo_den: fine('leo', { key: 'leo_den', eyeShape: [1.03, 1.13], skew: -1, top: '#6C7FD8', trim: '#F6EBD8', legs: '#2B3A6B', shoes: '#D9A441', jaw: true, wideMouth: 1.2 }),
 });
@@ -37,6 +40,10 @@ Object.assign(TOONS, {
 Object.assign(TOONS, {
   holly7: fine('mira', { key: 'holly7', eyeShape: [1.0, 1.05], skew: 1, top: '#7A4FB4', trim: '#F7EBD3', legs: '#2E8C8A', shoes: '#E6B04A', jaw: true, mouth7: true }),
   sunny7: fine('leo', { key: 'sunny7', eyeShape: [1.03, 1.13], skew: -1, top: '#58C29B', trim: '#F7EBD3', legs: '#3F3A8C', shoes: '#C9773A', jaw: true, wideMouth: 1.2, mouth7: true }),
+  // ep 5 v7 (7 Dec 2026, user: mouth and jawline broken): holly7 / sunny7 without the jaw drop. The drop pushed the chin skin in front of the
+  // lower lip (only the corners showed, like fangs) and notched the jaw outline. mouth9: smaller opening, lips just proud of the skin.
+  holly9: fine('mira', { key: 'holly9', eyeShape: [1.0, 1.05], skew: 1, top: '#7A4FB4', trim: '#F7EBD3', legs: '#2E8C8A', shoes: '#E6B04A', mouth7: true, mouth9: true }),
+  sunny9: fine('leo', { key: 'sunny9', eyeShape: [1.03, 1.13], skew: -1, top: '#58C29B', trim: '#F7EBD3', legs: '#3F3A8C', shoes: '#C9773A', wideMouth: 1.2, mouth7: true, mouth9: true }),
   holly6: fine('mira', { key: 'holly6', eyeShape: [1.0, 1.05], skew: 1, top: '#7A4FB4', trim: '#F7EBD3', legs: '#2E8C8A', shoes: '#E6B04A', jaw: true }),
   sunny6: fine('leo', { key: 'sunny6', eyeShape: [1.03, 1.13], skew: -1, top: '#58C29B', trim: '#F7EBD3', legs: '#3F3A8C', shoes: '#C9773A', jaw: true, wideMouth: 1.2 }),
 });
@@ -159,14 +166,14 @@ function buildHead(W) {
   let lastMouth = '';
   const mouth = (E) => {
     const key = [E.smile, E.open, E.wide, E.round].map((x) => x.toFixed(2)).join(); if (key === lastMouth) return; lastMouth = key;
-    const wHalf = 0.15 * (W.wideMouth || 1) * E.wide * (1 - 0.42 * E.round) * (W.fine ? 1 + 0.08 * max(0, E.smile - 0.5) : 1), open = E.open * (W.mouth7 ? 0.25 : W.fine ? 0.185 : 0.17), sm = W.mouth7 ? E.smile * (1 - 0.6 * min(1, E.open * 2.2)) : E.smile; // mouth7 (ep 5 v3): a sung open mouth is not also a wide smile, bigger opening
+    const wHalf = 0.15 * (W.wideMouth || 1) * E.wide * (1 - 0.42 * E.round) * (W.fine ? 1 + 0.08 * max(0, E.smile - 0.5) : 1), open = E.open * (W.mouth9 ? 0.17 : W.mouth7 ? 0.25 : W.fine ? 0.185 : 0.17), sm = W.mouth7 ? E.smile * (1 - 0.6 * min(1, E.open * 2.2)) : E.smile; // mouth7 (ep 5 v3): a sung open mouth is not also a wide smile, bigger opening
     const upper = (u) => my + sm * 0.062 * (u * u - 0.45) + E.round * open * 0.38 * sqrt(max(0, 1 - u * u)) + (W.fine ? W.skew * 0.0065 * u * max(0, E.smile) : 0);
     const lower = (u) => upper(u) - open * Math.pow(max(0, 1 - u * u), 0.55);
     const isOpen = open > 0.012; inside.x.visible = isOpen; teeth.x.visible = isOpen && E.round < 0.5; tongue.x.visible = open > 0.05;
     if (isOpen) fill(inside, wHalf, upper, lower, 0.006);
     if (teeth.x.visible) fill(teeth, wHalf, upper, (u) => upper(u) - min(0.034, (upper(u) - lower(u)) * 0.45), 0.009, -0.82, 0.82);
     if (tongue.x.visible) fill(tongue, wHalf, (u) => lower(u) + (upper(u) - lower(u)) * 0.42 * (1 - (u / 0.7) ** 2), lower, 0.011, -0.7, 0.7);
-    const line = (m, f, r) => tubeGeo([-1, -0.75, -0.4, 0, 0.4, 0.75, 1].map((u) => surf(u * wHalf, f(u), 0.011)), (t) => 0.004 + r * sin(PI * t), { seg: 32, sides: 10, geo: m.geometry });
+    const line = (m, f, r) => tubeGeo([-1, -0.75, -0.4, 0, 0.4, 0.75, 1].map((u) => surf(u * wHalf, f(u), W.mouth9 ? 0.014 : 0.011)), (t) => 0.004 + r * sin(PI * t), { seg: 32, sides: 10, geo: m.geometry });
     line(lips[0], upper, W.fine ? 0.01 : 0.009); line(lips[1], isOpen ? lower : (u) => upper(u) - (W.fine ? 0.017 : 0.012) * (1 - u * u), isOpen ? (W.fine ? 0.016 : 0.013) : (W.fine ? 0.01 : 0.007));
   };
   const dimples = W.fine ? [-1, 1].map((s) => { const p = surf(s * 0.205, my + 0.012, 0.004); const d = tube([[-s * 0.004, 0.022, 0], [s * 0.008, 0, 0.002], [-s * 0.002, -0.02, 0]], (t) => 0.0035 * sin(PI * t) + 0.001, mat(col(W.skin).lerp(col(W.lip), 0.55)), { seg: 10, sides: 8 }); d.position.copy(p); H.add(d); return d; }) : [];
@@ -363,6 +370,8 @@ export function dressToon(obj, id, seed = 1) {
         const q = ((t + seed * 1.7) % 5.3) / 0.3; if (q < 1) blink = max(blink, 0.45 * sin(PI * q)); }
       if (shut != null) { E.lid = max(E.lid, shut); E.lidR = max(E.lidR, shut); E.open *= 1 - shut; E.happy = 0; }
       if (globalThis.__forceBlink != null) blink = globalThis.__forceBlink;
+      // ep 5 v7 (opt-in actor.eyes9): eyes stay open (no laughing shut arcs, lids low) except in the shot seconds of actor.close9
+      if (actor?.eyes9 && shut == null && !(actor.close9 || []).some(([a, b]) => u >= a && u < b)) { E.happy = 0; E.lid = min(E.lid, 0.1); E.lidR = min(E.lidR, 0.1); }
       tiltG.rotation.z = E.tilt * 0.8 + 0.012 * sin(t * 0.9 + seed);
       apply(E, blink);
     },

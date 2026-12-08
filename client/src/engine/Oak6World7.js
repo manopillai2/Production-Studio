@@ -37,11 +37,11 @@ const hillY = (x, z) => { let y = 0; for (const h of HILLS) { const dx = x - h.x
 const curve = new THREE.CatmullRomCurve3(LANE.map(([x, z]) => new THREE.Vector3(x, 0, z)));
 const lanePts = curve.getSpacedPoints(60);
 const laneDist = (x, z) => { let d = 1e9; for (const p of lanePts) d = min(d, hypot(p.x - x, p.z - z)); return d; };
-function lane(g) {
+function lane(g, nine = false) { // nine (ep 5 v5): warm trodden snow that starts as a narrow soft end, not a purple slab
   const N = 48, pos = [], idx = [];
-  for (let i = 0; i <= N; i++) { const t = i / N, p = curve.getPoint(t), tg = curve.getTangent(t), nx = -tg.z * 0.8, nz = tg.x * 0.8; pos.push(p.x + nx, 0.02, p.z + nz, p.x - nx, 0.02, p.z - nz); if (i < N) { const k = i * 2; idx.push(k, k + 2, k + 1, k + 1, k + 2, k + 3); } }
+  for (let i = 0; i <= N; i++) { const t = i / N, p = curve.getPoint(t), tg = curve.getTangent(t), wd = nine ? 0.62 * min(1, 0.08 + t * 7) : 0.8, nx = -tg.z * wd, nz = tg.x * wd; pos.push(p.x + nx, 0.02, p.z + nz, p.x - nx, 0.02, p.z - nz); if (i < N) { const k = i * 2; idx.push(k, k + 2, k + 1, k + 1, k + 2, k + 3); } }
   const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx); geo.computeVertexNormals();
-  g.add(mesh(geo, std('#CDC4EE', { roughness: 0.95, side: THREE.DoubleSide, emissive: '#2A2A5A', emissiveIntensity: 0.12, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }), false));
+  g.add(mesh(geo, std(nine ? '#E8CFC0' : '#CDC4EE', { roughness: 0.95, side: THREE.DoubleSide, emissive: nine ? '#6A4030' : '#2A2A5A', emissiveIntensity: nine ? 0.18 : 0.12, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }), false));
   const pole = std('#2A2630'), lant = new THREE.MeshBasicMaterial({ color: '#FFD890', toneMapped: false });
   for (let i = 0; i < 6; i++) {
     const t = 0.1 + i * 0.155, p = curve.getPoint(t), tg = curve.getTangent(t), s = i % 2 ? 1 : -1, x = p.x - tg.z * 1.2 * s, z = p.z + tg.x * 1.2 * s;
@@ -147,7 +147,7 @@ function forest(g, houses) {
 }
 
 // props -----------------------------------------------------------------------------------------------------
-function props(g) {
+function props(g, nine = false) {
   const wood = std('#8A5A3A'), bsn = snowM();
   const bf = new THREE.Group(); bf.position.set(0.25, 3.0, 2.15);
   bf.add(box(0.3, 0.03, 0.2, wood, 0, 0, 0)); bf.add(box(0.02, 0.1, 0.22, wood, -0.14, 0.035, 0)); bf.add(box(0.02, 0.1, 0.22, wood, 0.14, 0.035, 0));
@@ -169,7 +169,7 @@ function props(g) {
   [[-0.2, 0.1], [0.0, 0.1], [0.2, 0.1], [-0.1, 0.27], [0.1, 0.27], [0, 0.44]].forEach(([lx, ly], i) => { const l = mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.7, 10), std(i % 2 ? '#6B4A32' : '#7A5A3C'), false); l.rotation.x = PI / 2; l.position.set(lx, ly, 0); lg.add(l); lg.add(at(mesh(new THREE.CircleGeometry(0.085, 10), std('#C9A06A'), false), lx, ly, 0.351)); });
   lg.add(box(0.7, 0.05, 0.5, bsn, 0, 0.5, 0)); g.add(lg);
   // two gifts on the deck
-  [[1.6, 2.4, 1.6, 0.36, 0.3, '#D8504A', '#F3E6CC', 0.3], [1.95, 2.4, 1.3, 0.3, 0.24, '#5F86CC', '#EDA83A', -0.5]].forEach(([x, y, z, w, hh, col, rib, ry]) => {
+  (nine ? [[0.3, 2.4, 2.95, 0.34, 0.28, '#D8504A', '#F3E6CC', 0.3], [0.7, 2.4, 3.3, 0.26, 0.2, '#5F86CC', '#EDA83A', -0.5]] : [[1.6, 2.4, 1.6, 0.36, 0.3, '#D8504A', '#F3E6CC', 0.3], [1.95, 2.4, 1.3, 0.3, 0.24, '#5F86CC', '#EDA83A', -0.5]]).forEach(([x, y, z, w, hh, col, rib, ry]) => {
     const b = new THREE.Group(); b.position.set(x, y, z); b.rotation.y = ry; const rm = std(rib);
     b.add(box(w, hh, w, std(col, { roughness: 0.6 }), 0, hh / 2, 0, true)); b.add(box(w + 0.01, hh + 0.01, w * 0.16, rm, 0, hh / 2, 0)); b.add(box(w * 0.16, hh + 0.01, w + 0.01, rm, 0, hh / 2, 0));
     for (const s of [-1, 1]) { const lo = at(mesh(new THREE.TorusGeometry(w * 0.13, w * 0.035, 6, 12), rm, false), s * w * 0.12, hh + w * 0.08, 0); lo.rotation.y = PI / 2; b.add(lo); }
@@ -181,9 +181,9 @@ export function oak6world7(p = {}) {
   const group = new THREE.Group(); const info = {};
   if (p.hills !== false) hills(group);
   let nF = 0;
-  if (p.village !== false) { lane(group); village(group, info); }
+  if (p.village !== false) { lane(group, !!p.gifts9); village(group, info); }
   if (p.forest !== false) nF = forest(group, info.houses || []);
-  if (p.props !== false) props(group);
+  if (p.props !== false) props(group, !!p.gifts9);
   const sprites = info.sprites || [];
   const ph = (v) => ((v % 1) + 1) % 1;
   const pose = (u) => {

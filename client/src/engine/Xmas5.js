@@ -166,8 +166,10 @@ function xroom5(p) {
       for (let i = 0; i <= 90; i++) { const k = i / 90; const x = -1.0 + 2.0 * k, y = 1.24 - 0.13 * sin(PI * k) ** 1.2 + 0.03 * sin(i * 3); P.set(x + 0.02 * rnd(i, 1), y + 0.06 * rnd(i, 2), 0.32 + 0.04 * rnd(i, 3)); Q.setFromEuler(new THREE.Euler(-0.4 + 0.3 * rnd(i, 4), (rnd(i, 5) - 0.5) * 2.4, PI / 2 + (rnd(i, 6) - 0.5))); S.setScalar(0.8 + 0.5 * rnd(i, 7)); M.compose(P, Q, S); list.push(M.clone()); }
       const inst = new THREE.InstancedMesh(geo, mats[2], list.length); list.forEach((m, j) => inst.setMatrixAt(j, m)); inst.castShadow = false; inst.computeBoundingSphere(); fp.add(inst);
       for (let i = 0; i < 9; i++) { const k = (i + 0.5) / 9; fp.add(at(ball(0.026, new THREE.MeshPhysicalMaterial({ color: ['#B3202E', '#E8B23A'][i % 2], metalness: 0.5, roughness: 0.15, clearcoat: 1 }), 12), -1.0 + 2.0 * k, 1.24 - 0.13 * sin(PI * k) ** 1.2 - 0.01, 0.38)); } } }
+  if (p.white) g.traverse((o) => { if (o.isPointLight) { o.color.set('#FFF3E6'); o.intensity *= 0.6; } }); // opt-in (ep 39 v7): warm-white lamps; flames stay orange
   noCollide(g);
-  return { group: g, pose: (u) => base.pose(u), onCamera: base.onCamera };
+  const hearth = []; if (p.white) g.traverse((o) => { if (o.isPointLight) hearth.push([o, o.intensity]); });
+  return { group: g, pose: (u) => { base.pose(u); for (const [l, i] of hearth) l.intensity = i; }, onCamera: base.onCamera };
 }
 
 // ---------------------------------------------------------------------------------------------- presents

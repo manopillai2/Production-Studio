@@ -72,7 +72,7 @@ function warm(a, u, k) {
 // ---------- arms: put a wrist at a point (two bones, the elbow down and out) ----------
 function armOf(a, s) { const arm = bone(a, `${s}Arm`), fore = bone(a, `${s}Fore`), hand = bone(a, `${s}Hand`); return arm && fore && hand ? { arm, fore, hand } : null; }
 function aim(B, b, from, to) { turnWorld(B, b, new THREE.Quaternion().setFromUnitVectors(from.clone().normalize(), to.clone().normalize())); }
-function reach(a, s, target, w = 1) {
+export function reach(a, s, target, w = 1) {
   const R = armOf(a, s); if (!R || w <= 0) return;
   const S = at(R.arm), E = at(R.fore), W = at(R.hand); const la = S.distanceTo(E), lb = E.distanceTo(W);
   const T = W.clone().lerp(target, w); const to = T.clone().sub(S); const d = clamp(to.length(), Math.abs(la - lb) + 1e-3, (la + lb) * 0.995); to.normalize();
@@ -185,6 +185,8 @@ function touch(g, a, u) {
 // ---------- lean to a side on the word (Christmas rhyme): actor.lean [{t, a}] ----------
 // a > 0 leans toward the VIEWER's right (+x), a < 0 toward the viewer's left, like a teacher facing children.
 function lean(a, u) {
+  if (a.actor.peek9) { const { left } = facing(a); const v = a.actor.peek9 * Math.PI / 180 * smooth((u + 0.4) / 0.6); // opt-in (ep 5 v5): bend forward to look over a railing
+    for (const [key, share] of [['spine', 0.45], ['spine1', 0.35], ['spine2', 0.2]]) { const b = bone(a, key); if (b) turnWorld(a.body, b, new THREE.Quaternion().setFromAxisAngle(left, v * share)); } }
   const k = a.actor.lean; if (!k?.length) return;
   let i = 0; while (i < k.length - 1 && u >= k[i + 1].t) i++;
   if (u < k[0].t) return;

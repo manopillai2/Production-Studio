@@ -1,0 +1,64 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;font:13px sans-serif}span{position:absolute;color:#333}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","three/examples/jsm/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+// Character acceptance sheet: turnaround, studio moves (engine/MoveMaker.js) and face shapes, one image.
+// PAGE=acceptance.html QS="&file=/bin/humans/<name>.glb" node shoot.mjs x <outDir> 1 24
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { clone } from 'three/addons/utils/SkeletonUtils.js';
+import { analyseRig, buildClip, defaultParams, MOVES } from '/engine/MoveMaker.js';
+const q = new URLSearchParams(location.search);
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); document.body.appendChild(r.domElement);
+r.setScissorTest(true);
+const g = await new GLTFLoader().loadAsync(q.get('file'));
+const missing = [];
+
+function cell(col, row, cols, rows, label, { yaw = 0, move, at = 0.5, face, close = false } = {}) {
+  const sc = new THREE.Scene(); sc.background = new THREE.Color((col + row) % 2 ? '#e9edf2' : '#f4f6f9');
+  sc.add(new THREE.HemisphereLight('#ffffff', '#d9c7b4', 1.7));
+  const key = new THREE.DirectionalLight('#fff4e6', 1.6); key.position.set(2, 4, 5); sc.add(key);
+  const m = clone(g.scene); sc.add(m);
+  m.traverse((o) => {
+    if (!o.isMesh) return;
+    o.frustumCulled = false;
+    if (face && o.morphTargetDictionary) {
+      o.morphTargetInfluences = o.morphTargetInfluences.slice();
+      for (const [name, v] of Object.entries(face)) if (name in o.morphTargetDictionary) o.morphTargetInfluences[o.morphTargetDictionary[name]] = v;
+    }
+  });
+  if (face) for (const name of Object.keys(face)) { let found = false; g.scene.traverse((o) => { if (o.morphTargetDictionary && name in o.morphTargetDictionary) found = true; }); if (!found) missing.push(name); }
+  const box = new THREE.Box3().setFromObject(m), size = box.getSize(new THREE.Vector3());
+  if (move) {
+    if (!MOVES[move]) missing.push('move ' + move);
+    else {
+      const clip = buildClip(analyseRig(m), move, defaultParams(move), move);
+      const mixer = new THREE.AnimationMixer(m); mixer.clipAction(clip).play(); mixer.setTime(clip.duration * at); m.updateMatrixWorld(true);
+    }
+  }
+  const cw = W / cols, ch = H / rows;
+  const cam = new THREE.PerspectiveCamera(22, cw / ch, 0.01, 100);
+  const target = new THREE.Vector3(0, close ? box.max.y - size.y * 0.15 : size.y * 0.5, 0);
+  const span = close ? size.y * 0.34 : size.y * 1.12;
+  const d = span / 2 / Math.tan(THREE.MathUtils.degToRad(11));
+  const a = THREE.MathUtils.degToRad(yaw);
+  cam.position.set(Math.sin(a) * d, target.y, Math.cos(a) * d); cam.lookAt(target);
+  r.setViewport(col * cw, H - (row + 1) * ch, cw, ch); r.setScissor(col * cw, H - (row + 1) * ch, cw, ch); r.render(sc, cam);
+  const t = document.createElement('span'); t.textContent = label; t.style.left = col * cw + 6 + 'px'; t.style.top = row * ch + 4 + 'px'; document.body.appendChild(t);
+}
+
+const moves = (q.get('moves') || 'wave,clap,sit,walk,point,jump').split(',');
+[['front', 0], ['three-quarter', 35], ['side', 90], ['back', 180]].forEach(([n, yaw], i) => cell(i, 0, 6, 3, n, { yaw }));
+moves.slice(0, 2).forEach((m, i) => cell(4 + i, 0, 6, 3, m, { move: m, yaw: 15 }));
+moves.slice(2, 6).forEach((m, i) => cell(i, 1, 6, 3, m, { move: m, yaw: 30, at: 0.4 }));
+const faces = {
+  neutral: {}, smile: { mouthSmileLeft: 1, mouthSmileRight: 1, cheekSquintLeft: 0.5, cheekSquintRight: 0.5 },
+  surprised: { jawOpen: 0.55, eyeWideLeft: 1, eyeWideRight: 1, browInnerUp: 1 }, sad: { mouthFrownLeft: 1, mouthFrownRight: 1, browInnerUp: 0.8 },
+  blink: { eyeBlinkLeft: 1, eyeBlinkRight: 1 }, 'viseme O': { viseme_O: 1 }, 'viseme aa': { viseme_aa: 1 }, 'viseme PP': { viseme_PP: 1 },
+};
+const list = Object.entries(faces);
+list.slice(0, 2).forEach(([n, f], i) => cell(4 + i, 1, 6, 3, n, { face: f, close: true }));
+list.slice(2).forEach(([n, f], i) => cell(i, 2, 6, 3, n, { face: f, close: true }));
+if (missing.length) { const t = document.createElement('span'); t.textContent = 'MISSING: ' + [...new Set(missing)].join(', '); t.style.cssText = 'left:6px;bottom:4px;color:#c00'; document.body.appendChild(t); }
+document.body.dataset.ready = '1';
+</script>

@@ -500,3 +500,50 @@ User words: "very badly decorated home, no christmas vibes, characters cut in ma
 - Tree tiers: use petal-scalloped periodic grids with a closed core cone; per-vertex hash noise (not index noise) avoids seam holes.
 - Footprint check by script (SAT boxes + circles vs cast marks) caught tree/house overlaps; run it before stills.
 - Headless harness: a fresh no-watch vite on another port avoids page reloads from HMR while the other session edits.
+
+## Ep 5 v5 (7 Dec 2026): staging
+- Window moments: film from outside looking in, so faces show; keep the lens near the window axis (a side lens hides the person behind the frame) and put the bird at the sill edge, turned to the lens.
+- Looking down from a railing: bend only about 8 degrees and aim the gaze out and gently down, or the camera sees only hair.
+- Background families walk in separate pairs and opposite directions; drop any walker within 2.6 m of the lens path.
+
+## Ep 43 v2 (7 Dec 2026): user feedback on the toy shop
+- Bystanders with prams or carts never share the children walking line or a bridge; gate it by distance (0.9 m).
+- A red blink at a door was coplanar faces: move jambs 1 cm into the opening, split base strips around the door, line the reveals.
+- Hats are fitted from the measured head vertices, never from a guessed radius; check a seated baby hat against the pram hood.
+- Trees stay off every lens-to-cast line; centre the landmark tree on the cast axis.
+- Painted lathe bells: the outer surface is the back face (use DoubleSide) and the brass inner shell hides the paint.
+- Garment shell over a character: skinned copy, hem cut in the shader (clean edges), hair excluded by texture colour or locks turn into cloth.
+- Toys read as toys by silhouette (teddy, doll, train, duck), not coloured boxes.
+
+## Where Is Santa V8 (ep 42, user's v2 feedback, 7 Dec 2026)
+- A character must never be unhidden, hidden or jumped while on screen inside a shot: gate `projects/ep33-where-is-santa/v8/probe/gates.js` (0 pops). Entrances are walks that start outside the frame.
+- Legs and hands through props are found by ray test (pelvis to feet, neck to hands against set meshes: `v8/probe/pierce.js`), not by collider lists: old set bushes had no collider and stood on the walking paths.
+- A hug: the one with open arms faces the lens; the children walk in from the front between the arms, turn, and then the arms close. Never walk anyone through spread arms.
+- After turning an actor, re-check every world-anchored hand cue (glass, rail): the girl reached behind her back for the shop window.
+- Remove background people rather than show them popping in and out (user).
+
+## Ep 42 final (7 Dec 2026)
+- Imagination frame: soft cloud puffs (Santa11Fx.js) were what the user asked for in place of a frost oval.
+- A glow in front of the tree-top star hides its shape: put the blaze BEHIND the star and enlarge the gold star itself.
+- Thumbnail frame: render the engine canvas directly (no captions or watermarks to crop) and pick a time with every eye open.
+
+## Ep 5 4K v2 (7 Dec 2026, feedback on the first 4K)
+- **"The floor shatters" = two floors at the same height** (cabin floor and deck both top y 2.40, overlapping in the doorway). Probe overlapping surfaces by height; opt-in `oak6house.floor9` drops the deck 5 mm.
+- **"All orange" was stacked warmth:** warm sun, hemisphere, rim, grade temp +0.28 AND honey-orange plank paint. Fix both layers: near-white lights, temp 0, and paler paint (`pale9`). Compare each new film with a recent approved one side by side before delivery.
+- **A perch must be probed:** the robin's key height 2.68 was inside the side table (top 2.985). Check perch points against the surfaces under and above them.
+- **A ribbon that wraps itself reads as magic,** and a 10 cm bow disappears in a fir. Use a ready-tied, large prop that is carried, handed over and placed by hand (`oak6bow {v9, carry9, place9}`).
+- **Carried flat props:** a side-on holder's arms go through a camera-facing prop. Offset the prop from the hands toward the camera (`carry9.off`), keep both hand targets behind it, and check the near/far hand is not swapped. `check-hand-world.js` finds this; stills do not.
+
+## White light (ep 43 preview 5, 7 Dec 2026; after the same complaint on ep 5)
+- User: "make the entire video white light, now its dull or bit orangish". Second film with this complaint, so near-white is the default, not a per-film choice. A story's time of day is told by the SKY colour (day blue, evening lavender, dusk deep blue with stars), not by tinting the light or the horizon orange.
+- Measured on engine stills: red/blue 1.35-3.04 before, 0.84-1.29 after (neutral = 1.0). 3.0 was the toy shop (cream walls, honey floor, three orange pendants). No frame clipped to white.
+- Orange comes from stacked layers; fix ALL of them: shot sun/sky fill/rim colours; grade temp and highlight tint; practical point lights (pendants, stove, windows, tree); snow emissive (a brown #3a2a24 greys the snow); sky dome horizons; sun disc and halo; environment reflection map; additive glow sprites; lit window texture; cream/honey paint and floor boards.
+- Changing only the shot lighting is not enough. Opt-in recipe: client/src/engine/Bells6White.js (camera.bells6.white) with v4/direction-v4.mjs (hemi #F0F4FF, sun #FFFAF5, rim #EAF0FF, temp 0, highlights #ffffff, exposure 1.06, sat 1.12).
+- For a new set: build it with near-white lamps and neutral snow from the start; "warm late afternoon / golden / sunset light" in a direction plan means soft shadows and sky colour only.
+
+## White light, ep 42 final v2 (user, 7 Dec 2026)
+- "White light" = shot lights AND grade AND in-world point lamps AND reflections AND warm paint (vertex colours and textures) AND skies; reference ep 5 4K v2. `Santa11White.js`.
+- With white lights, drop exposure to about 1.0 or snow washes out.
+- THIRD film in one day with the same note: make white, neutral light the DEFAULT for every new film.
+- Measured on the delivered ep 42 v2 (48 frames, one every 3 s): red/blue median 1.01, range 0.61-1.61, 14 outside 0.85-1.3. Low values go with wide blue-sky frames and high ones with red-filled frames (inference from the content, not checked frame by frame), so read the ratio together with what is in the picture, and run it BEFORE the 4K.
+- Warm paint can be paled without repainting a set: remap hue 0.045-0.125 in vertex colours and picture textures on the SET group only (skin lives outside it).

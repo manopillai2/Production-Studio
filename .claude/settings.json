@@ -2,6 +2,10 @@
   "model": "sonnet",
   "autoContinueAtUsageLimit": true,
   "permissions": {
+    "ask": [
+      "Edit(./registry/**)",
+      "Write(./registry/**)"
+    ],
     "deny": [
       "Read(./storage/secrets.json)",
       "Read(./server/.env)",

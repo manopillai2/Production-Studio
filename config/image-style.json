@@ -1,0 +1,9 @@
+{
+ "style": "original children's 3D animated cartoon style, soft rounded shapes, large expressive eyes, bright pastel colours, soft warm even lighting, smooth clean surfaces, no text, no logo, no watermark",
+ "jobs": [
+  { "name": "toddler-boy-front", "prompt": "full body character reference of a cute toddler boy with short curly brown hair, yellow t-shirt, blue dungarees, red sneakers, standing straight facing the camera in an A-pose with arms slightly away from the body, empty hands, plain white background", "seed": 101, "width": 832, "height": 1216 },
+  { "name": "bunny-front", "prompt": "full body character reference of a friendly little white bunny with long ears and a blue scarf, standing upright facing the camera, arms away from the body, empty paws, plain white background", "seed": 102, "width": 832, "height": 1216 },
+  { "name": "puppy-front", "prompt": "full body character reference of a playful golden puppy standing on four legs, three-quarter front view, tail visible, plain white background", "seed": 103, "width": 1024, "height": 1024 },
+  { "name": "living-room-concept", "prompt": "environment concept of a cosy colourful living room for a nursery rhyme, sofa, rug, window with sunlight, toy box, wide shot, clear open floor space, no characters", "seed": 104, "width": 1344, "height": 768 }
+ ]
+}

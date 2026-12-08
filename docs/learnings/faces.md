@@ -125,3 +125,16 @@
 ## Dark patch around the eye and black scratches at Santa's nose (ep 42, 6 Dec 2026)
 - **Root cause (measured):** `FaceRig.mouthLayer` copies of the face (eyelid layers and the mouth layer) were created with `receiveShadow = true` while the real face mesh has `receiveShadow = false`. The copy lies on the surface of the head that casts the shadow, so it is shadowed by its own head: a dark, polygon-shaped patch around one eye (86 s: 17433 px differed in a 640 px close-up; toggling the layers' receiveShadow off removed it). Same on Mommy, the boy and Santa. Fix: copy the face mesh's `receiveShadow` (Santa8.matchLayerShadow). A diagnosis trick: render the close-up twice with a property toggled and count differing pixels.
 - **Black scratches near Santa's nose:** the eyelid layer also copies the nose side walls (steep triangles) and its pushed copy shows their dark texture edges as thin black lines. Fix: opt-in `FACE_FIX.eyeFacing` leaves out layer triangles turned more than 60 degrees from the lid plane. A depth cut (`eyeZMax`) was tried first and failed: it either left the scratches or emptied the lids of the other characters (13 triangles on the girl at -0.4).
+
+## Ep 42 V8 (7 Dec 2026)
+- A black stripe by a big nose in profile = the mouth overlay copy seen side-on; prove it by switching layers off one at a time, then show the overlay only in front views.
+- A "joy" mood that only opens the mouth for 1 s reads as no emotion; hold a smile and add happy squints for non-singers.
+- The Santa2 `attachScarf` on Mommy reads as a white bar at her neck from the front: check scarves close-up.
+
+## Ep 5 4K v2 (7 Dec 2026, user: "eyes closed most of the time", "mouth and jawline completely messed up")
+- **The toon jaw drop broke the mouth.** `cheeks()` moved lower-face vertices straight down (z unchanged), so the chin skin came in FRONT of the lower lip and dark inside: only the mouth corners showed (red "fangs") and the jaw outline notched. Rule: never move the skin under a drawn mouth unless the mouth layers move with it. New ids `holly9` / `sunny9` (no jaw, smaller opening, lips 14 mm proud). `holly7`-type ids with `jaw: true` still carry the fault: check them before reuse.
+- **Closed eyes came from moods.** `joy` = `laugh` draws shut arcs for the whole mood (`dur: 60`). Opt-in `actor.eyes9` keeps eyes open; `actor.close9 [[from,to]]` allows a chosen moment.
+- **Earlier rounds missed both** because faces were judged on full frames and contact sheets. For every singer, render head crops at several singing moments (zoom the engine frame on the head bone) and look at the mouth at 100%.
+- (ep 42 final) Thumbnail "all eyes open": do not hunt for a blink-free second; render the engine frame with `face.pose(..., forceClose = 0)` on every character (film unchanged). A `forceClose` value also skips the mood eyelids.
+- (ep 42) Switching a character's lids off to hide a defect removes blinking: fix the real layer and restore the lids.
+- (ep 42) A "bye" the song does not sing can be mouthed silently; say it is silent.

@@ -1,0 +1,22 @@
+diff --git a/hy3dgen/rembg.py b/hy3dgen/rembg.py
+index 6247f06..262c315 100644
+--- a/hy3dgen/rembg.py
++++ b/hy3dgen/rembg.py
+@@ -12,13 +12,16 @@
+ # fine-tuning enabling code and other elements of the foregoing made publicly available
+ # by Tencent in accordance with TENCENT HUNYUAN COMMUNITY LICENSE AGREEMENT.
+ 
++import os
++
+ from PIL import Image
+ from rembg import remove, new_session
+ 
+ 
+ class BackgroundRemover():
+     def __init__(self):
+-        self.session = new_session()
++        # Studio patch: rembg's default is BRIA RMBG (non-commercial). BiRefNet is MIT. See tools/local-ai/patches.
++        self.session = new_session(os.environ.get('REMBG_MODEL', 'birefnet-general'))
+ 
+     def __call__(self, image: Image.Image):
+         output = remove(image, session=self.session, bgcolor=[255, 255, 255, 0])

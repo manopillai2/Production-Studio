@@ -1,0 +1,3 @@
+(() => { const E = window.__sceneEngine; const T = window.__T; const W = 480, H = 270, C = 4; const c = document.createElement('canvas'); c.width = W * C; c.height = H * Math.ceil(T.length / C); const x = c.getContext('2d');
+  T.forEach((t, i) => { E.renderAt(t); const X = (i % C) * W, Y = Math.floor(i / C) * H; x.drawImage(E.renderer.domElement, X, Y, W, H); x.fillStyle = '#000'; x.fillRect(X, Y, 52, 18); x.fillStyle = '#fff'; x.font = '14px sans-serif'; x.fillText(t.toFixed(1), X + 4, Y + 14); });
+  return { has10: E.glow.constructor.name, pictures: { g: c.toDataURL('image/jpeg', 0.9) } }; })()

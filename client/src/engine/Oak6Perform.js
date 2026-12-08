@@ -20,9 +20,11 @@ export function wordMouth6(env, t, line, scale = 1, hum = false) {
  *  (a gap between words = lips shut), so the lips glide open and shut instead of snapping; the vocal loudness gates the opening so a held
  *  silence closes the mouth; a larger vowel opening. Opt-in: toons holly7 / sunny7. */
 const W7 = [[0.04, 0.12], [0.015, 0.22], [0, 0.26], [-0.02, 0.22], [-0.045, 0.12], [-0.075, 0.06]];
-export function wordMouth7(env, t, line, scale = 1, hum = false) {
+// fill (opt-in, actor.fill9): a word the aligner gave no time ('cosy', 'robin' in ep 5) takes the gap between its neighbours
+const filled = (w) => w.map((x, j) => (x.start != null && x.end != null ? x : { ...x, start: w[j - 1]?.end ?? x.start ?? 0, end: w[j + 1]?.start ?? x.end ?? (w[j - 1]?.end ?? 0) + 0.5 }));
+export function wordMouth7(env, t, line, scale = 1, hum = false, fill = false) {
   if (hum) return { open: 0.04, wide: 0.95, round: 0.3, teeth: 0 };
-  const words = DATA.lines[line?.i]?.words; if (!words?.length) return mouthShape(env, t, line);
+  let words = DATA.lines[line?.i]?.words; if (fill && words) words = filled(words); if (!words?.length) return mouthShape(env, t, line);
   const o = { open: 0, wide: 0, round: 0, teeth: 0 };
   for (const [dt, w] of W7) { const tt = t + dt; const i = words.findIndex((x, j) => tt >= x.start - 0.03 && tt < Math.min(x.end + 0.05, words[j + 1] ? words[j + 1].start - 0.01 : x.end + 0.05));
     const s = i < 0 ? { open: 0, wide: 0.9, round: 0, teeth: 0 } : shapeAt7(env, tt, { start: words[i].start - 0.03, end: words[i].end + 0.05, text: words[i].w });

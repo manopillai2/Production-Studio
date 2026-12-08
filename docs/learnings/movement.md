@@ -221,3 +221,35 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 - Mommy's look at the lens: use the exact head angles for that window (the stage's 8% undershoot + wobble gave 3-5 deg); measured 0.6 deg, head yaw <= 17 deg.
 - 6 Dec 2026 (ep42 V7): easing makes peak speed ~1.5x average, so pair gaps at doors must be measured, not planned; shot-48 mark moved to (12.2,-0.8) to clear shop collider H6; Santa9 hide measured: invisible to camera/kids from 45.8 s.
 - 6 Dec 2026 (ep42 V7 round 2): (1) A gesture contact gap must be measured after the blend finished (hand key time + its duration), else the ramp-in looks like a 22 cm miss. (2) Door queues: two walkers 0.6 m apart on a smoothstep path pass at 0.45 m; stagger by waiting marks, not by speed. (3) Hedge ring r 2.95 + half width 0.18 + body radius 0.2 means marks need >= 3.4 m from the trunk; a route "behind Santa" hits it, so send kids round the FRONT (check sack >= 0.45 m). (4) A stage with no `line(t)` cannot run check-lipsync; Santa9Stage.line(t) now exists but the mouth is a decal shape (shape.open), and the gate script must read it (v7/perf/lip.js).
+
+## Ep 5 v5 (7 Dec 2026): user feedback on gliding, doors, hands
+- A full-body action (wave, point, cheer) overrides the walk clip: the character glides. Start actions after arrival; to wave while walking use an arm-only touch {self}.
+- A straight path clips a door jamb: walk through the door centre with motion.via; one behind the other.
+- A hand target on the other side of the body sends the arm through the torso (ep 5, 43 s): use the hand on the target side; guard9 (Oak9.js) keeps hands outside trunk and head; gate: tools/checks/check-hand-body.js (0 samples over 1 cm).
+- Getting into a basket or seat is a jump (actor.hop9: crouch, arc, tucked legs, landing squash), never a walk.
+- Walkers keep their travel heading at the end (backs to the work): set actor.endYaw9.
+- motion.end is ignored by the engine; the walk length follows distance and pace.
+
+## Ep 43 v2 (7 Dec 2026)
+- Shared poses on several children read as robots: give each child its own move schedule.
+- Raised hands stretch knit tops: cap children hands near shoulder height (judged by eye, not measured).
+- A giver sliding a box across a table steps to stand square to it and shifts the hips with it; gate palm-to-box gap (reach must stay under arm length).
+- New joy or gift moves: run check-hand-head.js BEFORE the delivered preview (in v2 it ran after and found 5 hand-in-head events).
+
+## Ep 43 final (7 Dec 2026): hands snapped into heads
+- `target.copy(c).add(target.clone().sub(c).setLength(n))` is WRONG: target is overwritten before the argument is read, so the offset is zero and the hand goes to the head centre. Compute the offset first. The same line is still in Bells.js to Bells5.js (left unchanged: delivered videos); never copy it into a new engine.
+- A lifted gift lid moves up and away from the face, never toward the child.
+
+## Ep 5 final (7 Dec 2026): measured movement faults and fixes
+- Short walks that go away from the work and turn back snapped heads at 1200-1500 deg/s (motion.mjs). Do not walk a character a few steps for blocking: stand them on the new mark across the cut. actor.turn9 slows turns.
+- A gaze target behind a walking character flips the head: start the gaze after arrival.
+- Small walkers slid 25-32 cm with the shared pace 1.1*scale: actor.pace9 (boy 0.52, girl 0.75, mother 0.85) cut it to about 13-19 cm. Not zero; keep such walkers far from the lens.
+- check-hand-world.js (hands in other characters or solid meshes) found arms in the fir, trunk and railing that check-hand-body could not see. Held things (ribbon, cord handle) show as hits: read the list, do not gate on zero.
+
+## Ep 43 final v2 (7 Dec 2026): "the shopkeeper looks very robotic and artificial" (Bells6Toy2.js, opt-in camera.bells6.toy2)
+- ROBOTIC IS MEASURABLE: v1 hands jumped up to 9.1 m/s (poses switched on if-windows with no blend) and the head flipped at 1225 deg/s (gaze target switched by `t < x ? a : b`). v2: 3.8 m/s and 255 deg/s. Gate on a new adult performance: step 30 fps, record palm speed and head angular speed; a gaze or pose chosen by a time condition must be blended.
+- One keyed hand track per hand with minimum-jerk easing, a curved path, one hand leading by 0.07 s; never separate if-windows that each overwrite o.r/o.l. A key placed after the next key silently cancels it (right hand 52 cm off the box): measure palm-to-prop after every timing change.
+- Giving to a child over a low bench: bow from the hips (spine ~0.9 rad total, hips down ~0.2 m, one foot back), eyes up to the child, LIFT the box in a small arc and set it down, then an open palm and a nod. The v1 deep squat with both arms shoving read as a machine.
+- Wave: hand above shoulder (0.5 arm lengths up, 0.6 out) swinging with elbow pole out; at 0.2 up it read as a pointing hand. Arrive first, then wave.
+- Judge the acting with a close camera on the performer before judging it in the shot. A camera that sees the giver's back makes any hand-over look stiff: show giver and receivers in three-quarter side view.
+- A character who waves goodbye must be wholly in frame (v1: cut by the picture edge); re-mark across the cut.

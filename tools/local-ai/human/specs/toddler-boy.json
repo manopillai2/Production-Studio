@@ -1,0 +1,35 @@
+{
+ "name": "toddler-boy",
+ "macro": {
+  "gender": 1.0,
+  "age": 0.07,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.55,
+  "proportions": 0.6,
+  "race": {
+   "asian": 0.34,
+   "caucasian": 0.33,
+   "african": 0.33
+  }
+ },
+ "headScale": 1.22,
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "hair": "short02/short02.mhclo",
+ "clothes": [
+  "male_casualsuit05/male_casualsuit05.mhclo",
+  "shoes05/shoes05.mhclo"
+ ],
+ "targets": {
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "cheek/l-cheek-volume-incr": 0.5,
+  "cheek/r-cheek-volume-incr": 0.5,
+  "nose/nose-scale-vert-decr": 0.3
+ },
+ "eyes": "low-poly/low-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo"
+}

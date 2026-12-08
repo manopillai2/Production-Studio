@@ -207,3 +207,51 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 - ffmpeg filter pitfalls: a crop region that starts above the crop (negative y) fails the whole graph, so clamp region coordinates to the canvas; give drawtext a textfile for symbols (U+2726 sparkles from seguisym.ttf).
 - (6 Dec 2026) User rejected both the 2D-enlarged tree (D1: doubled edges, curtain ghost) and the natural tighter crop (D1b); "use a different tree for the thumbnail alone". `tools/render/thumbnail-tree.mjs` draws a transparent cartoon tree (star, bead garlands, lights, baubles, bows, gifts) and `thumbnail-style.mjs --tree` lays it over the frame with a wall patch. A replacement tree must be WIDER than the old one at every height (the old cone peeks out otherwise, mostly over the red curtain) and its star should sit below the title outline; this makes it a fat, right-cropped tree. A cleaner solution is to render the real engine scene with a thumbnail-only tree instead of painting over the frame.
 - (6 Dec 2026, correction) The painted replacement tree (E1) was rejected as "very artificial". What works: render the real engine shot (`tools/preview/thumbnail-engine-frame.js`: scene time 120.6 of ep 1, tree group scaled 1.25 in x/z about its base, `camera.setViewOffset` shifts the picture down 105 px so the star clears the title), then add the B5c title with `thumbnail-style.mjs --crop 1920:1080:0:0`. The engine frame has no caption or watermark, so no cropping is needed. Never paint or composite a fake prop over a film frame; change the 3D scene for the thumbnail instead. (`thumbnail-tree.mjs` and `--tree` stay in the repo but are not used.)
+
+## Memory-reaped 4K export (ep 42, 7 Dec 2026)
+- Auto mode started 4 browsers (planner assumed 2.5 GB RAM each; the log measured about 5.7 GB each, 4 x 5.7 = 23 GB with 16 GB free) and Claude Code stopped the whole task for low memory. For a heavy village film run `MAX_WORKERS=2 node tools/render/export-segments.mjs <ep> 4k 600`, and check other sessions and apps first.
+
+## Ep 43 4K (7 Dec 2026)
+- Scratch-storage episodes export with STUDIO_URL=http://localhost:5176 (export-segments, quality, release-gate now accept it). 4191 4K frames took 488 s with up to 4 browsers.
+- Take turns with other sessions: message before builds and exports, and again when done.
+- A killed export leaves its job "running", which disables the Export button: the next run stalls at "" (5 min per retry, no error). First `POST /api/render/<job>/fail` {"message":..} for your own dead job.
+
+## Thumbnail from a shot the user picks, and renaming after 4K (7 Dec 2026, ep 5)
+- A time the user gives is a time in the final video (song time = final time - 5 s intro). Render that moment clean at 2560x1440 (twice), not from the mp4, which has lyrics and watermarks.
+- `thumbnail-style.mjs`: long titles need `--size` (26 characters fit at 108); `--logo-right` when a character stands bottom-left.
+- The title is also drawn inside the video at the start (brand lettering). Agree the title before the 4K render; a later rename needs a new render.
+- A title must match the song. "Orange Peel Prayer" has no orange, peel or prayer in its lyrics and the user asked what it meant after two 4K renders. Check the title against the lyrics at planning and offer titles naming what the child sees.
+- Renaming only: change `look.title_text` (keep the old look in a backup), render one overlay frame to check the two-line split (it splits at a comma; `window.__drawOverlay` in the preview), then prove nothing else changed: the render-gate fingerprint with the old title put back must equal the last approval's fingerprint.
+- Keep old versions: new file names (`-v3`), never overwrite an earlier final.
+
+## Reworking only the look (ep 43, 7 Dec 2026)
+- A look-only change still needs a full re-render (no shot can be reused), delivered as a new version with an opt-in flag; the earlier 4K files stay. Thumbnails taken from the old film no longer match: remake them with the next 4K.
+- To prove earlier versions are untouched, render the old direction on the new build and compare stills with the delivered file's raw render.
+
+## Ep 43 final v3 (7 Dec 2026): 4K and thumbnail
+- The export's finish makes the 4K about 8% darker than the 640p preview (luma 123-160 against 132-173); colour (red/blue) is the same. Judge colour on the preview, brightness on the 4K.
+- A thumbnail time given as "2:05" is ambiguous: the preview has no intro, the 4K starts with a 5 s intro. Show both frames and say which was used.
+- Thumbnail logo covering a character's legs: pass --logo with a copy of the wordmark padded with transparency on the left (draws it smaller), with --logo-right.
+
+## YouTube text for a finished video (7 Dec 2026, ep 5)
+- Give the publishing text with the final, using the final title: check the saved `youtube_title` and `youtube_description` first (ep 5 still named the old title and had #tamilrhymes on an English song).
+- Tags: 500 characters; multi-word tags count about 2 extra. Fill close to the limit the first time (the user came back with 93 unused).
+- Description: first two lines say what happens; then full lyrics from the final .srt, a subscribe line, 3-5 hashtags. It helps search a little; thumbnail, title and watch time matter more.
+- Suggest: upload the .srt as English subtitles, Christmas playlist, audience "made for kids".
+
+## Progress updates during a 4K render (7 Dec 2026)
+- "Every 10%": a Monitor on the export log's `PROGRESS n/N` lines works. The last PROGRESS line is about 98%, never 100%, so also end the watch on `finished in` (otherwise stop it by hand).
+
+## YouTube publishing text (ep 43, 7 Dec 2026; user asked for title, detailed description, tags, then: "only 461 out of 500 characters in tag, fill it")
+- Fill the tags to the 500 limit. YouTube counts: every tag, plus 2 for each tag containing a space (quotes), plus 1 per comma. Not the length of the pasted string (440 pasted was 461 on YouTube).
+- Count with: sum(len) + 2 x multi-word tags + (tags - 1); aim 495-500 and never over. YouTube showed 2 fewer than this formula once.
+- Deliver PUBLISHING.txt with every final without being asked: title (max 100 chars), description with a story summary, actions, lyrics, chapters (from 0:00, each 10 s or more, times include the 5 s intro), 3 hashtags; tags; captions, thumbnail, made-for-kids.
+- Tags describe only what is in the video: no other channel names, no other songs (for example Jingle Bells).
+
+## Ep 42 final and v2 (7 Dec 2026)
+- Another session exporting: wait with a DETACHED script (`while any export-segments process runs; then render`), which a low-memory reap of the session's background tasks cannot kill. `MAX_WORKERS=2` took 905-988 s for 4,325 frames.
+- Never leave a bare `cat > file` in a script: it waits for input until the timeout.
+- Tag count that matched the user's YouTube figure (395): characters of each tag + 2 for every multi-word tag + one comma between tags. Print this number and fill to about 498.
+- Do not add tags naming songs that are not in the video.
+- A new direction folder needs a copy of `state.json` before its direction script runs.
+- Rebuilding an episode missing from the live database (7 Dec 2026, ep 39): `VACUUM INTO` a copy of `storage/studio.branch-full.sqlite`, copy `media-full-original` plus `storage/media/{cards,world}`, run the server with its own `STORAGE_DIR`, `PORT`, `CLIENT_DIST`, and give preview and checks `STUDIO_URL`. 37 shots rendered in 125 s; the live studio is untouched.

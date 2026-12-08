@@ -30,3 +30,27 @@ STOPPED: usage limit. Next: v2/direction.mjs (38 shots, camera.bells2, setting.b
 3. Measurements: v3/check-v3.js, check-frame.js, audio-check.mjs. Audio: 10/10 instrumental strikes on onsets, 74/111 sung strikes with a bell onset, 44/44 vocals present.
 4. Previews v1-v4 (preview.mjs 41; unchanged shots reused). Opus artistic review (stills): blockers (camera in characters, rails across faces, backs to camera, cut heads, weak high/low) fixed in one round; chorus 2 camera moved three times (snowman, fence).
 5. Meshy: 0. Learnings: faces.md, movement.md, scenes.md, music.md and INDEX. Report: v3/V3-REPORT.md. Status: preview awaiting review (no 4K by rule).
+
+## 7 Dec 2026: episode 43 preview v2 (user feedback on v1)
+Bells6 engine copies; direction-v2.mjs; draft-1 then preview-v2. Sonnet 5.5, no helpers, Meshy 0. Learnings: scenes.md, movement.md, INDEX. Report v4/REPORT-V2.md. Open: hand-head events in shots 5-6.
+
+## 7 Dec 2026: episode 43 final 4K
+Fixes (hand guard bug, lid path, 4 cameras), preview v3, approval recorded, 4K job 183, intro and end card, thumbnails, release gate. Sonnet 5.5, no helpers, Meshy 0. Learnings: movement.md, export.md, INDEX.
+
+## 7 Dec 2026: ep 43 final v2 (user feedback on the 4K: shopkeeper robotic)
+- New client/src/engine/Bells6Toy2.js (opt-in camera.bells6.toy2), small hooks in Bells6.js; direction-v3.mjs; cameras of shots 4-6 changed.
+- Built to a private dist (CLIENT_DIST, port 5178) because ep 42 was exporting from client/dist.
+- preview-v4, approval recorded from the user's message, 4K (480 s), intro + end card -> final-v2/. Release gate 9/9. v1 untouched. Not published, not committed.
+- Learnings: movement.md "Ep 43 final v2", INDEX "Always true". Model: Claude Sonnet 5.5.
+
+## 7 Dec 2026: ep 43 white light (user feedback after final v2) - preview v5
+- User: "make the entire video white light, now its dull or bit orangish" (reference: ep 5 4K v2).
+- New client/src/engine/Bells6White.js (opt-in camera.bells6.white); small hooks in Bells6.js, Bells6Set.js, floor name in Bells6Shop.js; v4/direction-v4.mjs. Episode 43 in storage-ep41 now holds the v4 direction (v3 = final v2).
+- Private build and server (port 5178). preview-v5 (139.71 s, audio mean -17.9 dB, peak -2.5, no black frames). No 4K: waiting for the user.
+- Learnings: scenes.md "White light", INDEX "Always true", story.md, export.md. Claude Sonnet 5.5, no helpers, Meshy 0.
+
+## 7 Dec 2026: ep 43 final 4K v3 (white light), on the user's "yes good, proceed with 4k v3"
+- Approval recorded (99f84fcbd289d183abe1). check-all: clearance and motion clean; quality note shot 44 framing (intentional). 4K 4191 frames, intro + end card -> storage/media/exports/episode-43/final-v3/ (149.68 s). Release gate 9/9.
+- Thumbnail from the 2:05 shot the user named (song 125.25 s) + alternative (song 120 s); PUBLISHING.txt (title, description, tags). final/ and final-v2/ untouched. Not published, not committed.
+- Learnings: export.md. Claude Sonnet 5.5, no helpers, Meshy 0.
+- Tags filled to YouTube limit on user request; learnings updated (export.md, INDEX).

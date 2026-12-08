@@ -10,7 +10,8 @@ import { OAK, keyed, std, mesh, flat, free, at, glow, tex, plankTex, snowM, rnd,
 const { PI, sin, cos, min, max, sqrt, atan2, hypot, abs } = Math;
 const { WIN, DOOR } = OAK; const [CX, CZ] = OAK.C; const WH = OAK.WH; const FL = OAK.floor;
 const ph = (i) => OAK.theta0 + (i * 2 * PI) / OAK.N; const AP = OAK.R * cos(PI / OAK.N); const FW = 2 * OAK.R * sin(PI / OAK.N);
-const honey = () => new THREE.MeshStandardMaterial({ map: plankTex('o6plank', '#D39A58', 'rgba(70,35,12,0.55)', [0.5, 0.5]), roughness: 0.8, side: THREE.DoubleSide });
+let PALE = false; // pale9 (ep 5 v7, user: the picture is all orange): pale birch walls and floor instead of honey
+const honey = () => new THREE.MeshStandardMaterial({ map: plankTex(PALE ? 'o6plank9' : 'o6plank', PALE ? '#DEC3A0' : '#D39A58', 'rgba(70,35,12,0.55)', [0.5, 0.5]), roughness: 0.8, side: THREE.DoubleSide });
 const roofTex = () => tex('o6shingle', 256, 256, (g, w, h) => { g.fillStyle = '#7C4B3E'; g.fillRect(0, 0, w, h); for (let r = 0; r < 8; r++) for (let c = -1; c < 8; c++) { const x = c * 36 + (r % 2) * 18, y = r * 32; g.fillStyle = ['#8A5546', '#74443A', '#93604E'][(r + c + 9) % 3]; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 34, y); g.lineTo(x + 34, y + 20); g.quadraticCurveTo(x + 17, y + 44, x, y + 20); g.closePath(); g.fill(); g.strokeStyle = 'rgba(40,18,10,0.5)'; g.lineWidth = 2; g.stroke(); } }, [3, 2]);
 const arch = (w, h) => { const s = new THREE.Shape(); s.moveTo(-w / 2, 0); s.lineTo(w / 2, 0); s.lineTo(w / 2, h - w / 2); s.absarc(0, h - w / 2, w / 2, 0, PI, false); s.lineTo(-w / 2, 0); return s; };
 const panel = (hole, FW = 2 * OAK.R * sin(PI / OAK.N), WH = OAK.WH) => { const s = new THREE.Shape(); s.moveTo(-FW / 2 - 0.01, 0); s.lineTo(FW / 2 + 0.01, 0); s.lineTo(FW / 2 + 0.01, WH); s.lineTo(-FW / 2 - 0.01, WH); s.lineTo(-FW / 2 - 0.01, 0);
@@ -21,12 +22,13 @@ const tube = (pts, r, m, seg = 40) => mesh(new THREE.TubeGeometry(new THREE.Catm
 const arcPts = (cx, y, cz, r, a0, a1, n = 28) => Array.from({ length: n + 1 }, (_, i) => { const a = a0 + (a1 - a0) * i / n; return new THREE.Vector3(cx + sin(a) * r, y, cz + cos(a) * r); });
 
 function oak6house(p) {
+  PALE = !!p.pale9;
   WIN.D = p.winD ?? 1.1; WIN.sill = p.winSill ?? 0.6; // ep 5 v3: opt-in bigger round window (the robin on the bunny is seen through it)
   const R = p.v7 ? 2.9 : OAK.R, WH = p.v7 ? 2.3 : OAK.WH, AP = R * cos(PI / OAK.N), FW = 2 * R * sin(PI / OAK.N); // v7 (3 Dec 2026, ep 40 v5): a bigger cabin (R 2.9, walls 2.3 m), closed ceiling, no cut walls
   const g = new THREE.Group(); const honeyM = honey(); const dark = std('#5E3F2A'); const iron = std('#2C2A2E', { metalness: 0.5, roughness: 0.5 });
   g.position.y = 0;
   // floor, trim
-  const floor = mesh(new THREE.CylinderGeometry(R, R, 0.3, 10), new THREE.MeshStandardMaterial({ map: plankTex('o6floor', '#C48C52', 'rgba(70,35,12,0.6)', [2, 2]), roughness: 0.7 }), false); floor.rotation.y = OAK.theta0 + PI / OAK.N; floor.position.set(CX, FL - 0.15, CZ); g.add(floor);
+  const floor = mesh(new THREE.CylinderGeometry(R, R, 0.3, 10), new THREE.MeshStandardMaterial({ map: plankTex(p.pale9 ? 'o6floor9' : 'o6floor', p.pale9 ? '#CCA984' : '#C48C52', 'rgba(70,35,12,0.6)', [2, 2]), roughness: 0.7 }), false); floor.rotation.y = OAK.theta0 + PI / OAK.N; floor.position.set(CX, FL - 0.15, CZ); g.add(floor);
   // wall panels
   const facets = []; const win = new THREE.Group(); const doorG = new THREE.Group();
   for (let i = 0; i < OAK.N; i++) {
@@ -68,7 +70,7 @@ function oak6house(p) {
     const ceilM = honeyM.clone(); ceilM.side = THREE.DoubleSide; const ceil = new THREE.Mesh(new THREE.ConeGeometry(R * 1.02, 0.9, 10, 1, true), ceilM); ceil.rotation.y = OAK.theta0 + PI / OAK.N; ceil.position.set(CX, FL + WH + 0.45, CZ); ceil.userData.noCast = true; g.add(ceil);
     for (let i = 0; i < 10; i++) { const a = OAK.theta0 + i * 2 * PI / 10; g.add(tube([new THREE.Vector3(CX + sin(a) * R * 0.98, FL + WH, CZ + cos(a) * R * 0.98), new THREE.Vector3(CX, FL + WH + 0.9, CZ)], 0.04, dark, 6)); } }
   // deck, solid railing wall, posts
-  const [dx, dz, dr] = OAK.deck; const deck = mesh(new THREE.CylinderGeometry(dr, dr, 0.14, 30), new THREE.MeshStandardMaterial({ map: plankTex('o6deck', '#BF8A50', 'rgba(60,30,10,0.6)', [2, 2]), roughness: 0.8 }), false); deck.position.set(dx, FL - 0.07, dz); g.add(deck);
+  const [dx, dz, dr] = OAK.deck; const deck = mesh(new THREE.CylinderGeometry(dr, dr, 0.14, 30), new THREE.MeshStandardMaterial({ map: plankTex(p.pale9 ? 'o6deck9' : 'o6deck', p.pale9 ? '#C4A07C' : '#BF8A50', 'rgba(60,30,10,0.6)', [2, 2]), roughness: 0.8 }), false); deck.position.set(dx, FL - 0.07 - (p.floor9 ? 0.005 : 0), dz); g.add(deck); // floor9 (ep 5 v7): deck 5 mm under the room floor where they overlap; same height flickered in the doorway
   const dopen = atan2(CX - dx, CZ - dz); const arcLen = 2 * PI - (p.railGap ?? 1.0); const a0 = dopen + 0.5;
   const railSegs = []; const NS = 14; // the railing is built in segments: a cutaway shot hides the segments between the camera and the room (like the walls)
   for (let k = 0; k < NS; k++) { const s0 = a0 + (arcLen * k) / NS, s1 = a0 + (arcLen * (k + 1)) / NS; const sg = new THREE.Group();

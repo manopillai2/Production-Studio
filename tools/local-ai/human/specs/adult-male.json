@@ -1,0 +1,32 @@
+{
+ "name": "adult-male",
+ "macro": {
+  "gender": 1.0,
+  "age": 0.55,
+  "height": 0.55,
+  "muscle": 0.4,
+  "weight": 0.55,
+  "proportions": 0.6,
+  "race": {
+   "asian": 0.34,
+   "caucasian": 0.33,
+   "african": 0.33
+  }
+ },
+ "headScale": 1.08,
+ "skin": "young_african_male/young_african_male.mhmat",
+ "hair": "short03/short03.mhclo",
+ "clothes": [
+  "male_casualsuit02/male_casualsuit02.mhclo",
+  "shoes03/shoes03.mhclo"
+ ],
+ "targets": {
+  "eyes/l-eye-scale-incr": 0.5,
+  "eyes/r-eye-scale-incr": 0.5
+ },
+ "eyes": "low-poly/low-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo"
+}

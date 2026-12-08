@@ -1,0 +1,32 @@
+{
+ "name": "adult-female",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.5,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.55,
+  "proportions": 0.6,
+  "race": {
+   "asian": 0.34,
+   "caucasian": 0.33,
+   "african": 0.33
+  }
+ },
+ "headScale": 1.1,
+ "skin": "young_asian_female/young_asian_female.mhmat",
+ "hair": "ponytail01/ponytail01.mhclo",
+ "clothes": [
+  "female_casualsuit02/female_casualsuit02.mhclo",
+  "shoes02/shoes02.mhclo"
+ ],
+ "targets": {
+  "eyes/l-eye-scale-incr": 0.5,
+  "eyes/r-eye-scale-incr": 0.5
+ },
+ "eyes": "low-poly/low-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo"
+}

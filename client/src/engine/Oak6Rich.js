@@ -7,6 +7,7 @@
 //   crown   : leafy, snow-dusted evergreen clusters with fairy lights on the oak's boughs and a star at the top (no more bare wood)
 import * as THREE from 'three';
 import { OAK, std, mesh, free, at, glow, rnd } from './Oak6Base.js';
+import { snowman9, stocking9 } from './Oak9.js';
 
 const { PI, sin, cos, atan2, hypot } = Math;
 const [CX, CZ] = OAK.C; const FL = OAK.floor; const WH = OAK.WH;
@@ -58,12 +59,13 @@ function forest(g, spots, n) {
   });
 }
 
-function props(g, keepOnly = false) { // keepOnly (v5): only the snowman and the sled stay (the world module places the rest)
+function props(g, keepOnly = false, nine = false) { // keepOnly (v5): only the snowman and the sled stay (the world module places the rest)
   const gift = (x, z, w, h, col, rib, ry = 0) => { const b = new THREE.Group(); b.position.set(x, 0, z); b.rotation.y = ry; b.add(at(mesh(new THREE.BoxGeometry(w, h, w), std(col, { roughness: 0.6 })), 0, h / 2, 0)); b.add(at(mesh(new THREE.BoxGeometry(w + 0.02, h + 0.02, w * 0.18), std(rib), false), 0, h / 2, 0)); b.add(at(mesh(new THREE.BoxGeometry(w * 0.18, h + 0.02, w + 0.02), std(rib), false), 0, h / 2, 0)); b.add(at(mesh(new THREE.TorusGeometry(w * 0.16, w * 0.05, 6, 12), std(rib), false), 0, h + w * 0.1, 0)); g.add(b); };
   if (!keepOnly) [[-3.4, -0.6, 0.5, 0.4, '#D8504A', '#F3E6CC', 0.3], [-3.0, 0.3, 0.38, 0.3, '#3F9C94', '#EDA83A', -0.4], [-3.9, -1.5, 0.45, 0.5, '#5F86CC', '#F3E6CC', 0.9], [-2.7, -2.4, 0.55, 0.42, '#EDA83A', '#D8504A', 0.2],
     [3.6, -2.4, 0.5, 0.4, '#DE78A4', '#F3E6CC', -0.5], [4.2, -1.3, 0.4, 0.34, '#86B45E', '#D8504A', 0.6], [3.2, -3.5, 0.45, 0.46, '#9A78C8', '#EDA83A', 0.1]].forEach((q) => gift(...q));
   // snowman with a scarf, a carrot and a hat
-  const sn = new THREE.Group(); sn.position.set(-4.3, 0, 1.4); sn.rotation.y = 0.9; const white = std('#F8F6FF', { roughness: 0.9, emissive: '#2A2A5A', emissiveIntensity: 0.15 });
+  if (nine) { const s9 = snowman9(); s9.position.set(-4.3, 0, 1.4); s9.rotation.y = 0.75; s9.scale.setScalar(1.08); g.add(s9); }
+  const sn = new THREE.Group(); sn.visible = !nine; sn.position.set(-4.3, 0, 1.4); sn.rotation.y = 0.9; const white = std('#F8F6FF', { roughness: 0.9, emissive: '#2A2A5A', emissiveIntensity: 0.15 });
   sn.add(at(mesh(new THREE.SphereGeometry(0.5, 16, 12), white), 0, 0.46, 0)); sn.add(at(mesh(new THREE.SphereGeometry(0.38, 16, 12), white), 0, 1.15, 0)); sn.add(at(mesh(new THREE.SphereGeometry(0.28, 16, 12), white), 0, 1.7, 0));
   sn.add(at(mesh(new THREE.TorusGeometry(0.27, 0.07, 8, 16), std('#D8504A'), false), 0, 1.45, 0)); sn.children.at(-1).rotation.x = PI / 2;
   const carrot = at(mesh(new THREE.ConeGeometry(0.05, 0.28, 8), std('#F08A2E'), false), 0, 1.7, 0.3); carrot.rotation.x = PI / 2; sn.add(carrot);
@@ -115,7 +117,7 @@ export function oak6rich(p) {
   const g = new THREE.Group(); let spots = [];
   if (p.village !== false) spots = village(g, p.houses ?? 11);
   if (p.forest !== false) forest(g, spots, p.trees ?? 46);
-  if (p.props !== false) props(g, !!p.keepOnly);
+  if (p.props !== false) props(g, !!p.keepOnly, !!p.snowman9);
   if (p.decor) decor(g);
   if (p.crown !== false) crown(g);
   free(g);
@@ -161,7 +163,8 @@ export function oak6xmas(p) {
   }
   { const ang = a(8); const base = P(ang, AP + 0.02, FL + 1.28); const rail = new THREE.Group(); rail.position.copy(base); rail.rotation.y = ang + PI; // three stockings on a peg rail
     rail.add(mesh(new THREE.BoxGeometry(1.0, 0.04, 0.05), std('#6A4A32'), false));
-    [-0.34, 0, 0.34].forEach((x, k) => { const st = new THREE.Group(); st.position.set(x, 0, 0.05); st.add(at(mesh(new THREE.BoxGeometry(0.16, 0.3, 0.05), std(['#D8504A', '#2F7A4F', '#D8504A'][k]), false), 0, -0.17, 0)); st.add(at(mesh(new THREE.BoxGeometry(0.2, 0.07, 0.06), std('#F4F2FF'), false), 0, -0.03, 0)); st.add(at(mesh(new THREE.BoxGeometry(0.2, 0.08, 0.05), std(['#D8504A', '#2F7A4F', '#D8504A'][k]), false), 0.04, -0.34, 0)); rail.add(st); }); g.add(rail); }
+    if (p.stock9) [-0.34, 0, 0.34].forEach((x, k) => { const st = stocking9(['#C93A38', '#2F7A4F', '#C93A38'][k], ['#2F7A4F', '#C93A38', '#E8B040'][k]); st.position.set(x - 0.02, 0.01, 0.035); st.rotation.z = (k - 1) * -0.05; rail.add(st); });
+    else [-0.34, 0, 0.34].forEach((x, k) => { const st = new THREE.Group(); st.position.set(x, 0, 0.05); st.add(at(mesh(new THREE.BoxGeometry(0.16, 0.3, 0.05), std(['#D8504A', '#2F7A4F', '#D8504A'][k]), false), 0, -0.17, 0)); st.add(at(mesh(new THREE.BoxGeometry(0.2, 0.07, 0.06), std('#F4F2FF'), false), 0, -0.03, 0)); st.add(at(mesh(new THREE.BoxGeometry(0.2, 0.08, 0.05), std(['#D8504A', '#2F7A4F', '#D8504A'][k]), false), 0.04, -0.34, 0)); rail.add(st); }); g.add(rail); }
   const gift = (x, z, w, h, c, rb, ry) => { const b = new THREE.Group(); b.position.set(x, FL, z); b.rotation.y = ry; b.add(at(mesh(new THREE.BoxGeometry(w, h, w), std(c), false), 0, h / 2, 0)); b.add(at(mesh(new THREE.BoxGeometry(w * 1.04, h * 1.04, w * 0.16), std(rb), false), 0, h / 2, 0)); b.add(at(mesh(new THREE.BoxGeometry(w * 0.16, h * 1.04, w * 1.04), std(rb), false), 0, h / 2, 0)); b.add(at(mesh(new THREE.SphereGeometry(w * 0.16, 8, 6), std(rb), false), 0, h + w * 0.08, 0)); g.add(b); };
   gift(-1.95, -2.05, 0.3, 0.24, '#3F9C94', '#F4F2FF', 0.3); gift(-1.55, -2.35, 0.24, 0.3, '#D8504A', '#E8B040', -0.4); gift(-0.95, -2.3, 0.28, 0.2, '#5F86CC', '#F4F2FF', 0.2); gift(-1.85, -1.1, 0.22, 0.2, '#E8B040', '#D8504A', 0.5);
   for (let i = 0; i < 7; i++) { const ang = i * 0.9 + 0.3, r = 0.6 + 1.1 * rnd(i, 71); const q = P(ang, r, FL + 1.85 + 0.12 * rnd(i, 72)); const st = new THREE.Mesh(new THREE.OctahedronGeometry(0.075), new THREE.MeshBasicMaterial({ color: '#FFD86A', toneMapped: false })); st.scale.set(1, 1, 0.35); st.position.copy(q); g.add(st); g.add(at(mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.3, 4), std('#C8A860'), false), q.x, q.y + 0.15, q.z)); }

@@ -34,3 +34,15 @@ App episode 33.
 6. User asked to restart: render resumed from frame 2800 (809 s), finish.mjs done (154.17 s, decode clean, -16.2 LUFS), release gate 9/9. Sleigh fault gone. Hiding re-measured: unseen 48.8-76.7 s, shoulder visible 76.7-84. Anatomy, check-all, check-v3, check-front rerun. Screenshots, V2 comparison and V3-REPORT.md completed. Awaiting user review.
 
 7. Preview-first workflow added (user instruction, 1 Dec): tools/render/preview.mjs and approve.mjs, server/src/render-gate.js (server, export-segments, finish refuse final sizes without approval); rules, skills, standards, notes and memory updated. Tested: gate on a storage copy (refuse, allow after approval, refuse after change) and on the live server (4K refused); preview of ep37 v1 382 s, unchanged rerun 73 s (57/57 reused), simulated app change 112 s (54 reused, 3 re-rendered).
+
+## 7 Dec 2026: V8 round (user v2 feedback)
+Sonnet 5.5 main session only, no helpers (corrections to a directed production). preview-v3 delivered 960x540. A first 640x360 v3 render was moved to the scratchpad before delivery and re-rendered at 960x540 (feedback.jsonl therefore has two entries for this round). Learnings: scenes.md, faces.md, INDEX.md.
+
+## 7 Dec 2026: final 4K (user approved: "directly proceed with 4k including intro and outro")
+Sonnet 5.5 only, no helpers. Job 185 stopped for low memory (4 browsers); job 187 with MAX_WORKERS=2 finished in 905 s. A retry before 187 stalled because dead job 185 still said running. Intro + end card added; release gate 9/9. Other sessions exported ep 43 and ep 5 the same day. Learnings: export.md (memory, dead job), scenes.md (cloud frame, star).
+
+## 7 Dec 2026: final v2 white light
+Sonnet 5.5, no helpers. 4K directly on the user instruction (no preview). Waited for the ep 43 export; MAX_WORKERS=2, 988 s. Release gate 9/9. v1 kept.
+
+## 7 Dec 2026: publishing text and learnings
+Title, description, tags written to final/PUBLISHING.txt. Learnings: scenes.md, faces.md, export.md, process.md; removed a duplicate white-light line from INDEX.md.

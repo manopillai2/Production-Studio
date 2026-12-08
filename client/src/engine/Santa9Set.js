@@ -75,15 +75,19 @@ function plaza(world, out) {
     for (let i = 1; i < 14; i += 2) B.sph('lit', ['#FFD45A', '#FF8B6B', '#FFE9A0'][i % 3], 0.025, pts[i].x, pts[i].y, pts[i].z, 1, 1, 1, 6); B.add(new THREE.TorusGeometry(0.1, 0.03, 8, 18), 'matte', '#1F7A48', lx, h - 0.2, lz + 0.05); B.sph('matte', '#D9283F', 0.04, lx, h - 0.3, lz + 0.1, 1.5, 0.8, 0.6, 6);
     out.colliders.push({ kind: 'circle', x: lx, z: lz, r: 0.15, id: 'lanternPost' }); world.add(pool(lx, lz + 0.4, 2.8, 2.2, '#FFB45C', 0.26)); out.spots.lanternPost = [lx, 0, lz]; }
   // snowman (5.6,2.4) + T5 bush (5.0,3.0) crane foreground (the bush comes from the tree list)
-  { const sx = 5.6, sz = 2.4; B.sph('snow', '#F4F8FF', 0.36, sx, 0.33, sz); B.sph('snow', '#F4F8FF', 0.27, sx, 0.85, sz); B.sph('snow', '#F4F8FF', 0.2, sx, 1.24, sz); B.sph('matte', '#1A1A1E', 0.026, sx - 0.07, 1.28, sz + 0.17, 1, 1, 1, 6); B.sph('matte', '#1A1A1E', 0.026, sx + 0.07, 1.28, sz + 0.17, 1, 1, 1, 6);
+  if (OPT.snowman) { const sx = 5.6, sz = 2.4; B.sph('snow', '#F4F8FF', 0.36, sx, 0.33, sz); B.sph('snow', '#F4F8FF', 0.27, sx, 0.85, sz); B.sph('snow', '#F4F8FF', 0.2, sx, 1.24, sz); B.sph('matte', '#1A1A1E', 0.026, sx - 0.07, 1.28, sz + 0.17, 1, 1, 1, 6); B.sph('matte', '#1A1A1E', 0.026, sx + 0.07, 1.28, sz + 0.17, 1, 1, 1, 6);
     B.add(new THREE.ConeGeometry(0.028, 0.22, 8), 'glossy', '#F08A24', sx, 1.23, sz + 0.28, PI / 2, 0, 0); for (const k of [0, 1, 2]) B.sph('matte', '#1A1A1E', 0.024, sx, 0.72 - k * 0.15, sz + 0.26, 1, 1, 1, 6);
     B.cyl('matte', '#D9283F', 0.17, 0.18, 0.18, sx, 1.47, sz, 12); B.cyl('matte', '#F6EBD8', 0.19, 0.19, 0.05, sx, 1.37, sz, 12); B.sph('snow', '#EAF1FF', 0.05, sx, 1.62, sz); B.add(new THREE.TorusGeometry(0.2, 0.05, 8, 18), 'matte', '#2F8F57', sx, 1.07, sz, PI / 2, 0, 0); for (const s of [-1, 1]) B.cyl('matte', '#5A3826', 0.013, 0.013, 0.55, sx + s * 0.38, 0.95, sz, 5, 0, 0, s * 0.9);
     out.colliders.push({ kind: 'circle', x: sx, z: sz, r: 0.42, id: 'plazaSnowman' }); }
+  if (!OPT.snowman) out.colliders.push({ kind: 'circle', x: 5.6, z: 2.4, r: 0.45, id: 'plazaSnowman' });
   // brass switch post for shot 41 (Santa's TREE_FIX mark ~(8.26,-6.90)): post at (8.45,-6.45) h 1.2, plate, lever, bulb
   { const sx = 8.45, sz = -6.45; B.cyl('gold', '#C9A04A', 0.05, 0.07, 1.2, sx, 0.6, sz, 12); B.cyl('gold', '#C9A04A', 0.1, 0.12, 0.08, sx, 0.04, sz, 12); B.box('gold', '#D6B25A', 0.2, 0.28, 0.07, sx, 1.15, sz + 0.0); B.box('matte', '#2A2438', 0.09, 0.16, 0.02, sx, 1.15, sz + 0.045); B.box('gold', '#F2C250', 0.02, 0.1, 0.02, sx, 1.17, sz + 0.07, 0, 0, 0.35); B.sph('gold', '#F2C250', 0.025, sx - 0.036, 1.215, sz + 0.07, 1, 1, 1, 8); B.sph('lit', '#FFE08A', 0.03, sx, 1.34, sz, 1, 1, 1, 8);
     out.colliders.push({ kind: 'circle', x: sx, z: sz, r: 0.12, id: 'switchPost' }); out.spots.switchPost = [sx, 1.15, sz]; out.spots.switchLook = [sx, 1.2, sz - 0.15]; }
   world.add(B.build());
 }
+
+/** opt-in switches for later versions (default = the V9 set unchanged) */
+export const OPT = { snowman: true };
 
 /** Hide the old village objects this set replaces (by position, since the Santa2/3 set exposes only one flat group). */
 function retire(set) {

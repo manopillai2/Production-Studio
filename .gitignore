@@ -74,3 +74,7 @@ tools/local-ai/rig/__pycache__/
 tools/local-ai/rig/*.png
 tools/local-ai/rig/*.npy
 tools/local-ai/toon/
+
+# Local image generation (ComfyUI portable + FLUX.1 schnell) and standalone binaries: installed by script, never committed
+tools/local-ai/comfy/
+tools/local-ai/bin/

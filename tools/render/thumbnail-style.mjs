@@ -7,6 +7,8 @@
 //   [--boost tree,star,bowl]    enlarge props with a feathered 2D blow-up (regions are in source px, Christmas-room frame of episode 1; edit REGIONS for other shots)
 //   [--sparkle]                 gold sparkles around the star      [--soft 0..1] bloom + low-contrast colourful grade (default 0.6)
 //   [--tree tree.png]           lay a thumbnail-only tree (tools/render/thumbnail-tree.mjs) over the old one; a wall patch hides the old tree top (--patch x:y:w:h:srcx in output px, default 1380:175:450:535:1850)
+//   [--size px]                 title font size (default 135; smaller for long titles)
+//   [--logo-right]              wordmark bottom-right, when the bottom-left holds a character
 //   [--logo path]               default client/public/brand/wordmark-candy.png
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
@@ -55,9 +57,9 @@ if (sparkle) {
     g.push(`[${cur}]drawtext=${sym}:textfile='${tf('sp' + i + '.txt', '✦')}':fontsize=${s}:fontcolor=${col}:shadowcolor=0xFFC84A@0.9:shadowx=0:shadowy=0:borderw=3:bordercolor=0xFFC84A@0.8:x=${x}-text_w/2:y=${y}-text_h/2[v${n}]`); cur = 'v' + n; });
 }
 // the B5c sticker title
-const title = (extra, y) => `drawtext=${font}:textfile='${tf('t.txt', TITLE)}':fontsize=135:fontcolor=0xE3112B:${extra}x=(w-text_w)/2:y=${y}`;
+const title = (extra, y) => `drawtext=${font}:textfile='${tf('t.txt', TITLE)}':fontsize=${Number(opt('size', 135))}:fontcolor=0xE3112B:${extra}x=(w-text_w)/2:y=${y}`;
 n++; g.push(`[${cur}]${title('bordercolor=0x14285A:borderw=34:', 70)},${title('bordercolor=white:borderw=20:', 70)},${title('', 70)}${SUB ? `,drawtext=${font}:textfile='${tf('s.txt', SUB)}':fontsize=54:fontcolor=white:bordercolor=0x14285A:borderw=9:x=(w-text_w)/2:y=250` : ''}[b${n}]`,
-  `[1:v]scale=700:-1[lg]`, `[b${n}][lg]overlay=14:H-h-6[out]`);
+  `[1:v]scale=700:-1[lg]`, `[b${n}][lg]overlay=${opt('logo-right', false) ? 'W-w-14' : 14}:H-h-6[out]`);
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', IN, '-i', LOGO, ...(TREE ? ['-i', TREE] : []), '-filter_complex', g.join(';'), '-map', '[out]', '-frames:v', '1', '-q:v', '2', OUT], { stdio: 'inherit' });
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log('wrote', OUT, Math.round(fs.statSync(OUT).size / 1024), 'KB');

@@ -26,10 +26,13 @@ import { GlowStage as Glow7Stage } from './Glow7.js'; // Little by Little Versio
 import { GlowStage as Glow6Stage } from './Glow6.js'; // Little by Little Version 6 "The Lantern House" (opt-in: setting.glow6)
 import { GlowStage as Glow5Stage } from './Glow5.js'; // Little by Little Version 5 (opt-in: setting.glow5)
 import { Santa7Stage } from './Santa7.js'; // Where Is Santa? V5 "Peekaboo Valley" (episode 4, opt-in: setting.santa7)
+import { Bells6Stage } from './Bells6.js'; // episode 43 preview v2 (opt-in: setting.bells6)
 import { Bells5Stage } from './Bells5.js'; // Ring Your Little Bells V4 rework (episode 41 toy shop, opt-in: setting.bells5)
 import { Bells4Stage } from './Bells4.js'; // Ring Your Little Bells V4 (episode 3, opt-in: setting.bells4)
 import { Bells3Stage } from './Bells3.js'; // Ring Your Little Bells Version 3 (opt-in: setting.bells3)
 import { Santa5Stage } from './Santa5.js'; // "Where Is Santa?" Version 5 (opt-in: setting.santa5)
+import { Santa11Stage } from './Santa11.js'; // ep 42 V9: last corrections before 4K (opt-in: setting.santa11)
+import { Santa10Stage } from './Santa10.js'; // ep 42 V8: the user's v2 feedback (opt-in: setting.santa10, extends Santa9)
 import { Santa9Stage } from './Santa9.js'; // ep 42 V7 corrections (opt-in: setting.santa9, extends Santa8)
 import { Santa8Stage } from './Santa8.js'; // ep 42 technical fixes (opt-in: setting.santa8, extends Santa6)
 import { Santa6Stage } from './Santa6.js'; // "Where Is Santa?" Version 6 (opt-in: setting.santa6)
@@ -40,6 +43,7 @@ import { buildXmas5 } from './Xmas5.js'; // Christmas Tree Version 5 set pieces 
 import { buildOak6, surface6 } from './Oak6Set.js'; // Bunny and Robin V2 'The House in the Old Oak' (opt-in: setting.oak6, equipment oak6*)
 import { post6, wordMouth6, wordMouth7 } from './Oak6Perform.js';
 import { postWear8 } from './Oak8.js';
+import { post9 } from './Oak9.js';
 import { buildPeel5 } from './Peel5Set.js'; // Orange Peel Prayer V3 (ep 5): opt-in setting.peel5, equipment peel5*
 import { postPeel } from './Peel5Perform.js';
 import { post5, wordMouth5 } from './Xmas5Perform.js'; // Version 5: word-timed mouths (toon mira5 / leo5) and the kitten layer (actor.kitten5)
@@ -201,6 +205,10 @@ function walkable(H, W, maxStep) {
   return out;
 }
 
+/** Opt-in motion.via (ep 5 v5, a walk through a door): the point at share k of the length of the poly line. */
+const viaLength = (pts) => pts.slice(1).reduce((s, p, i) => s + Math.hypot(p[0] - pts[i][0], p[2] - pts[i][2]), 0);
+function alongVia(pts, k) { let r = viaLength(pts) * Math.min(1, Math.max(0, k)); for (let i = 1; i < pts.length; i++) { const a = pts[i - 1], b = pts[i]; const l = Math.hypot(b[0] - a[0], b[2] - a[2]); if (r <= l || i === pts.length - 1) { const f = l ? Math.min(1, r / l) : 1; return [0, 1, 2].map((j) => a[j] + (b[j] - a[j]) * f); } r -= l; } return [...pts.at(-1)]; }
+
 /** Position/rotation/scale of an actor at local shot time u (seconds) for a shot of length D. */
 export function motionAt(actor, u, D) {
   const m = actor.motion || { type: 'none' };
@@ -251,7 +259,7 @@ export function motionAt(actor, u, D) {
     case 'twinkle': s *= 1 + (m.amount ?? 0.12) * Math.sin(u * (m.speed ?? 3) * Math.PI * 2); break;
     case 'spin': rot[1] += (m.speed ?? 1) * u; break;
     case 'sway': rot[2] += Math.sin(u * (m.speed ?? 1.5) * Math.PI) * (m.amount ?? 0.08); break;
-    case 'path': { const k = travelK(u / D, D); const to = m.to || base; for (let i = 0; i < 3; i++) pos[i] = lerp(base[i], to[i], k); break; }
+    case 'path': { const k = travelK(u / D, D); const to = m.to || base; if (m.via?.length) { const p = alongVia([base, ...m.via, to], k); pos[0] = p[0]; pos[1] = p[1]; pos[2] = p[2]; break; } for (let i = 0; i < 3; i++) pos[i] = lerp(base[i], to[i], k); break; }
     case 'circle': { // walk around a centre point, facing the way it goes (counter-clockwise seen from above)
       const c = m.center || [base[0] + 1.5, 0, base[2]]; const r = Math.hypot(base[0] - c[0], base[2] - c[2]) || 1.5;
       const a0 = Math.atan2(base[0] - c[0], base[2] - c[2]); const ang = a0 + 2 * Math.PI * Number(m.turns ?? 1) * Math.min(1, Math.max(0, u / D));
@@ -275,7 +283,15 @@ function faceTravel(a, m, u, D) {
   const baseYaw = Number(a.actor.rot?.[1] || 0);
   const end = motionAt(a.motionActor, D, D); const p0 = a.actor.pos || [0, 0, 0];
   const tx = end.pos[0] - p0[0], tz = end.pos[2] - p0[2];
-  if (Math.hypot(tx, tz) > 0.2) { let d = Math.atan2(tx, tz) - baseYaw; d = Math.atan2(Math.sin(d), Math.cos(d)); m.rot[1] = baseYaw + d * ease(u / 0.6); }
+  if (a.motionActor.motion.via?.length) { // face along the way, not toward the end point
+    const t = Math.min(D - 0.1, Math.max(0, u)); const p = motionAt(a.motionActor, t, D).pos, q = motionAt(a.motionActor, t + 0.22, D).pos; const last = a.motionActor.motion.via.at(-1);
+    const vx = q[0] - p[0], vz = q[2] - p[2]; const yaw = Math.hypot(vx, vz) > 0.03 ? Math.atan2(vx, vz) : (u < D / 2 ? Math.atan2(a.motionActor.motion.via[0][0] - p0[0], a.motionActor.motion.via[0][2] - p0[2]) : Math.atan2(a.motionActor.motion.to[0] - last[0], a.motionActor.motion.to[2] - last[2]));
+    m.rot[1] = yaw;
+  } else if (Math.hypot(tx, tz) > 0.2) { let d = Math.atan2(tx, tz) - baseYaw; d = Math.atan2(Math.sin(d), Math.cos(d)); m.rot[1] = baseYaw + d * ease(u / (0.6 * Number(a.actor.turn9 || 1))); } // turn9: opt-in slower turns
+  if (a.actor.endYaw9 != null) { // opt-in: once arrived, turn to what the character is doing
+    const st = Number(a.motionActor.motion.start || 0); const arrive = Math.min(D - 0.5, st + (a.motionActor.travel || D - st));
+    let d = a.actor.endYaw9 - m.rot[1]; d = Math.atan2(Math.sin(d), Math.cos(d)); m.rot[1] += d * ease((u - arrive + 0.15) / (0.5 * Number(a.actor.turn9 || 1)));
+  }
 }
 
 function life(a, m, u, D, seed) {
@@ -437,10 +453,10 @@ export class SceneEngine {
     await Promise.all([...urls].map((u) => loadGLTF(u).catch((e) => this.warnings.push(`Could not load ${u}: ${e.message}`)).finally(() => onProgress?.(++done / urls.size))));
     const fields = new Map(); // height maps are reused by shots that place the same setting the same way
     // One continuous performance on one set (opt-in: setting.glow): every shot shares the stage; only the camera differs.
-    const glow = shots.some((s) => s.setting?.santa9) ? await Santa9Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells5) ? await Bells5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa8) ? await Santa8Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa7) ? await Santa7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells4) ? await Bells4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow7) ? await Glow7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow6) ? await Glow6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow5) ? await Glow5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.bells3) ? await Bells3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa6) ? await Santa6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa5) ? await Santa5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa4) ? await Santa4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
+    const glow = shots.some((s) => s.setting?.santa11) ? await Santa11Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa10) ? await Santa10Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa9) ? await Santa9Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells6) ? await Bells6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells5) ? await Bells5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa8) ? await Santa8Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa7) ? await Santa7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells4) ? await Bells4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow7) ? await Glow7Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow6) ? await Glow6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.glow5) ? await Glow5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: true }) : shots.some((s) => s.setting?.bells3) ? await Bells3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa6) ? await Santa6Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa5) ? await Santa5Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa4) ? await Santa4Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa3) ? await Santa3Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa2) ? await Santa2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells2) ? await Bells2Stage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.santa) ? await SantaStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.bells) ? await BellsStage.create(Object.fromEntries(assets.map((a) => [a.name, a]))) : shots.some((s) => s.setting?.glow) ? await (shots.some((s) => s.setting?.version >= 4) ? GlowStage : shots.some((s) => s.setting?.version === 3) ? GlowStage3 : shots.some((s) => s.setting?.version === 2) ? GlowStage2 : GlowStage1).create(Object.fromEntries(assets.map((a) => [a.name, a])), { pet: shots.some((s) => s.setting?.pet) }) : null;
     if (glow) { glow.renderer = this.renderer; this.scene.add(glow.group); this.glow = glow; glow.environment?.(this.pmrem); }
     for (const s of shots) {
-      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2 || s.setting?.bells3 || s.setting?.bells4 || s.setting?.bells5)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
+      if (glow && (s.setting?.glow || s.setting?.bells || s.setting?.bells2 || s.setting?.bells3 || s.setting?.bells4 || s.setting?.bells5 || s.setting?.bells6)) { this.groups.push({ glow, group: glow.group, actors: [], equip: [], shot: s, surface: () => 0, focusY: 0, land: null, preset: s.lighting?.preset || 'day', camAdjust: { dy: 0, toward: 0, yaw: 0 } }); continue; }
       const group = new THREE.Group(); group.visible = false;
       const setting = byCard[s.setting?.card_id];
       let surface = () => 0; let settingObj = null; if (s.setting?.oak6) surface = surface6;
@@ -552,7 +568,7 @@ export class SceneEngine {
     const end = motionAt(a, D, D); const p0 = a.pos || [0, 0, 0];
     // Distance walked: straight line for path/drift/bounce, the arc length for circle.
     const dist = m.type === 'circle' ? 2 * Math.PI * Math.hypot(p0[0] - (m.center?.[0] ?? p0[0] + 1.5), p0[2] - (m.center?.[2] ?? p0[2])) * Number(m.turns ?? 1)
-      : Math.hypot(end.pos[0] - p0[0], end.pos[2] - p0[2]);
+      : m.via?.length ? viaLength([p0, ...m.via, m.to || p0]) : Math.hypot(end.pos[0] - p0[0], end.pos[2] - p0[2]);
     const speed = dist / avail;
     let src = null; let walkClip = null; let walkLabel = ''; let running = false;
     if (TRAVEL_MOTIONS.includes(m.type) && dist > 0.3) {
@@ -584,7 +600,7 @@ export class SceneEngine {
     }
     const labels = [];
     if (walkClip) {
-      const pace = (running ? 2.6 : 1.1) * Number(a.scale || 1) * (0.94 + 0.12 * rnd(2)); // each character walks at its own pace
+      const pace = (running ? 2.6 : 1.1) * Number(a.scale || 1) * (0.94 + 0.12 * rnd(2)) * Number(a.pace9 || 1); // each character walks at its own pace (pace9: opt-in stride fit)
       let clipSpeed = Math.min(2.2, Math.max(0.5, speed / pace)); let travel = avail;
       if (speed < pace * 0.7) { travel = dist / pace; clipSpeed = 1; } // natural pace, then stop
       body.walk = { action: mixer.clipAction(walkClip), dur: walkClip.duration || 1, speed: clipSpeed * (0.96 + 0.08 * rnd(3)) };
@@ -813,11 +829,11 @@ export class SceneEngine {
     this.groups.forEach((x) => { x.group.visible = false; }); g.group.visible = true;
     const { start, length: D } = this.times[k]; const u = Math.max(0, t - start); this._u = u; // shot time, for lighting.keys
     if (g.glow) { // camera first: characters may look into it
-      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3 || g.shot.camera?.bells4 || g.shot.camera?.bells5)?.solo || null);
+      const r = g.glow.camera(this.camera, g.shot, u, D); this._lookAt = r.look; this._frameV = Math.max(4, r.d * 0.9); g.glow.pose(t, this.camera, (g.shot.camera?.glow || g.shot.camera?.bells || g.shot.camera?.bells2 || g.shot.camera?.bells3 || g.shot.camera?.bells4 || g.shot.camera?.bells5 || g.shot.camera?.bells6)?.solo || null);
     } else {
     this._poseActors(g, u, D);
     this._alive(g, t);
-    perform(g, u); post5(g, u); post6(g, u); postPeel(g, u); postWear8(g); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
+    perform(g, u); post5(g, u); post6(g, u); postPeel(g, u); postWear8(g); post9(g, u); // cinematic performance: eye contact, weight shift, touch, the cup in both hands (opt-in)
     this._camera(g, u, D, g.camAdjust);
     this._poseFaces(g, t); // after the camera: studio-built characters look at it
     this._skyInFrame(g);
@@ -997,7 +1013,7 @@ export class SceneEngine {
     const singers = new Set(own.length ? own : withFace);
     const at = this.times?.find((x) => t >= x.start && t < x.end); const u = at ? t - at.start : 0;
     withFace.forEach((a) => { const mood = moodAt(a.actor.mood, u); const sf = a.actor.sleep_from; const shut = sf != null && t >= sf ? Math.min(1, (t - sf) / 0.5) : null; // falling asleep: eyes close and stay closed, mouth rests
-      let shape = shut == null && line && singers.has(a) && a.actor.sing5 !== false ? (a.actor.toon === 'holly7' || a.actor.toon === 'sunny7' ? wordMouth7(this.env, t, line, a.actor.open6 ?? 1, (a.actor.hum6 || []).some((q) => u >= q[0] && u < q[1])) : a.actor.toon === 'holly6' || a.actor.toon === 'sunny6' ? wordMouth6(this.env, t, line, a.actor.open6 ?? 1, (a.actor.hum6 || []).some((q) => u >= q[0] && u < q[1])) : a.actor.toon === 'mira5' || a.actor.toon === 'leo5' || a.actor.toon === 'mira_den' || a.actor.toon === 'leo_den' ? wordMouth5(this.env, t, line, (a.actor.open5 || []).find((q) => u >= q[0] && u < q[1])?.[2] ?? 1) : mouthShape(this.env, t, line)) : 0;
+      let shape = shut == null && line && singers.has(a) && a.actor.sing5 !== false ? (/^(holly|sunny)[79]$/.test(a.actor.toon) ? wordMouth7(this.env, t, line, a.actor.open6 ?? 1, (a.actor.hum6 || []).some((q) => u >= q[0] && u < q[1]), !!a.actor.fill9) : a.actor.toon === 'holly6' || a.actor.toon === 'sunny6' ? wordMouth6(this.env, t, line, a.actor.open6 ?? 1, (a.actor.hum6 || []).some((q) => u >= q[0] && u < q[1])) : a.actor.toon === 'mira5' || a.actor.toon === 'leo5' || a.actor.toon === 'mira9' || a.actor.toon === 'leo9' || a.actor.toon === 'mira_den' || a.actor.toon === 'leo_den' ? wordMouth5(this.env, t, line, (a.actor.open5 || []).find((q) => u >= q[0] && u < q[1])?.[2] ?? 1) : mouthShape(this.env, t, line)) : 0;
       // listening (a.actor.listen): while the other one sings, an excited little open smile as the word lands
       if (shape === 0 && shut == null && line && a.actor.listen && !singers.has(a)) { const k = (t - line.start) / Math.max(0.5, line.end - line.start); const s = ease((k - 0.45) / 0.15) * ease((1 - k) / 0.12); if (s > 0.05) shape = { open: 0.1 + 0.28 * s, wide: 1.1, round: 0, teeth: 0.9 }; }
       // a mood shapes the resting mouth; singing keeps its own lip shapes

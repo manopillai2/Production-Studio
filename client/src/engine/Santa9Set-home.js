@@ -13,6 +13,9 @@ export const DOOR_RAMP = [26.0, 26.7];
 export const doorOpenAt = (t) => ease((t - DOOR_RAMP[0]) / (DOOR_RAMP[1] - DOOR_RAMP[0]));
 
 const CREAM = '#F6E7CC';
+/** opt-in switch for later versions (default = the V9 home unchanged) */
+export const HOME_OPT = { candleX: -9.6 };
+
 function snowflakeTexture() {
   const c = document.createElement('canvas'); c.width = 256; c.height = 128; const g = c.getContext('2d'); g.strokeStyle = 'rgba(255,255,255,0.95)'; g.fillStyle = 'rgba(255,255,255,0.95)'; g.lineCap = 'round';
   const flake = (x, y, r, k) => { g.lineWidth = 2; for (let i = 0; i < 6; i++) { const a = i * PI / 3 + k; g.beginPath(); g.moveTo(x, y); g.lineTo(x + cos(a) * r, y + sin(a) * r); g.stroke(); for (const f of [0.55, 0.8]) for (const s of [-1, 1]) { g.beginPath(); g.moveTo(x + cos(a) * r * f, y + sin(a) * r * f); g.lineTo(x + cos(a + s * 0.7) * (r * f + r * 0.22), y + sin(a + s * 0.7) * (r * f + r * 0.22)); g.stroke(); } } };
@@ -105,7 +108,7 @@ export function buildHome(world) {
     { const F = new Frame(I, ix1, -2.2, -PI / 2); F.cyl('matte', '#6E4A30', 0.2, 0.2, 0.06, 0, 1.9, 0.03, 20, PI / 2); F.cyl('matte', '#FFF6E8', 0.17, 0.17, 0.02, 0, 1.9, 0.07, 20, PI / 2); F.box('matte', '#2A1A14', 0.012, 0.13, 0.01, 0, 1.94, 0.09); F.box('matte', '#2A1A14', 0.1, 0.012, 0.01, 0.04, 1.9, 0.09); }
     I.box('matte', '#6E4A30', 0.7, 0.55, 0.05, -9.2, 1.7, iz0 + 0.04); // picture frame (art plane added as a textured quad below)
     // sill candle + paper chain garland on the picture rail
-    I.cyl('matte', '#F6EBD8', 0.025, 0.025, 0.12, -9.6, 0.66, iz1 - 0.06, 10); I.sph('lit', '#FFC060', 0.025, -9.6, 0.74, iz1 - 0.06, 1, 1.5, 1, 6);
+    I.cyl('matte', '#F6EBD8', 0.025, 0.025, 0.12, HOME_OPT.candleX, 0.66, iz1 - 0.06, 10); I.sph('lit', '#FFC060', 0.025, HOME_OPT.candleX, 0.74, iz1 - 0.06, 1, 1.5, 1, 6);
     out.spots.candle = [-9.6, 0.76, iz1 - 0.06];
     add(I.build({ shadow: false })); out.parts.interior = I;
   }
@@ -115,7 +118,7 @@ export function buildHome(world) {
   // ---- window glass with frost, paper snowflakes (inside) ----
   const frost = new THREE.Mesh(new THREE.PlaneGeometry(ww, wh), new THREE.MeshBasicMaterial({ map: frostTexture(512, 460, 3, { clear: 0.62 }), transparent: true, depthWrite: false, color: '#DDE8FF', toneMapped: false }));
   frost.position.set(wx, wy, zf - 0.04); frost.renderOrder = 4; frost.userData.noOccluder = true; frost.name = 'frostGlass'; add(frost); out.frost = frost;
-  const flakes = new THREE.Mesh(new THREE.PlaneGeometry(ww * 0.98, wh * 0.98), new THREE.MeshBasicMaterial({ map: snowflakeTexture(), transparent: true, depthWrite: false, toneMapped: false })); flakes.position.set(wx, wy, zf - 0.06); flakes.userData.noOccluder = true; flakes.renderOrder = 5; add(flakes);
+  const flakes = new THREE.Mesh(new THREE.PlaneGeometry(ww * 0.98, wh * 0.98), new THREE.MeshBasicMaterial({ map: snowflakeTexture(), transparent: true, depthWrite: false, toneMapped: false })); flakes.position.set(wx, wy, zf - 0.06); flakes.userData.noOccluder = true; flakes.renderOrder = 5; flakes.name = 'windowFlakes'; add(flakes);
   const wreathSill = new Frame(B, -9.5, zf + 0.16, 0); wreathSill.add(new THREE.TorusGeometry(0.12, 0.035, 8, 20), 'matte', '#1F7A48', 0, W.lo + 0.15, 0.0); for (let i = 0; i < 6; i++) { const a = i / 6 * PI * 2; wreathSill.sph('glossy', i % 3 ? '#D9283F' : '#F4C04A', 0.02, cos(a) * 0.12, W.lo + 0.15 + sin(a) * 0.12, 0.03, 1, 1, 1, 6); }
   B.cyl('matte', '#F6EBD8', 0.028, 0.028, 0.14, -9.9, W.lo + 0.07, zf + 0.12, 10); B.sph('lit', '#FFC060', 0.028, -9.9, W.lo + 0.17, zf + 0.12, 1, 1.5, 1, 6);
   // ---- the door leaf: its own group, hinge (-9.1, -1.0), local x = along the leaf, z = thickness (inside = negative) ----

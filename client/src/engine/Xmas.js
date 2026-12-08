@@ -334,7 +334,7 @@ function treelights(p) {
   for (let i = 0; i < n; i++) { const k = (i + 0.5) / n; const a = i * 2.39996; const rr = R * (1 - k * 0.86) + 0.035; const col = ['#FFD27A', '#FFF0C0', '#FF9C80', '#FFE08A'][i % 4];
     const s = at(glow(col, p.size ?? 0.13, 0.9), Math.sin(a) * rr, y0 + (y1 - y0) * k, Math.abs(Math.cos(a)) * rr); g.add(s); set.push(s); }
   const star = at(glow('#FFE9A0', 0.55, 0.7), 0, p.star ?? 1.82, 0.12); g.add(star);
-  const l = new THREE.PointLight('#FFC978', p.light ?? 1.6, 4, 1.5); l.position.set(0, 1.0, R + 0.35); g.add(l);
+  const l = new THREE.PointLight(p.white ? '#FFF3E6' : '#FFC978', p.light ?? 1.6, 4, 1.5); l.position.set(0, 1.0, R + 0.35); g.add(l);
   // p.baubles: glossy ornaments among the lights
   for (let i = 0; i < (p.baubles || 0); i++) { const k = (i + 0.3) / p.baubles; const a = i * 2.39996 + 1.3; const rr = (R * (1 - k * 0.86) + 0.035) * 0.97; const c = ['#E0243A', '#F2B62E', '#2F7FD0', '#E9EEF5'][i % 4];
     const b = at(mesh(new THREE.SphereGeometry(0.036, 24, 18), new THREE.MeshStandardMaterial({ color: c, metalness: 0.75, roughness: 0.18, emissive: c, emissiveIntensity: 0.18 })), Math.sin(a) * rr, y0 + (y1 - y0) * k - 0.05, Math.abs(Math.cos(a)) * rr); b.castShadow = false; g.add(b); g.add(at(glow('#FFFFFF', 0.025, 0.9), b.position.x - 0.012, b.position.y + 0.013, b.position.z + 0.036)); }

@@ -24,7 +24,7 @@ const iDur = Number(probe(INTRO).format.duration), eDur = Number(probe(END).form
 const pi = same(final, Math.min(2.0, iDur - 0.5), INTRO, Math.min(2.0, iDur - 0.5)); ok('intro card present (approved Bunny Meadow intro v2)', pi > 22, `PSNR ${pi.toFixed(1)} dB`);
 const pe = same(final, dur - eDur + 2.5, END, 2.5); ok('end card present (approved end card B, subscribe line)', pe > 22, `PSNR ${pe.toFixed(1)} dB`);
 try {
-  const e = await (await fetch(`http://localhost:5175/api/episodes/${ep}`)).json(); const look = typeof e.look === 'string' ? JSON.parse(e.look) : e.look || {};
+  const e = await (await fetch(`${process.env.STUDIO_URL || 'http://localhost:5175'}/api/episodes/${ep}`)).json(); const look = typeof e.look === 'string' ? JSON.parse(e.look) : e.look || {};
   ok('channel look: watermarks and brand lettering', look.watermark === true && look.lettering === 'brand', JSON.stringify({ watermark: look.watermark, lettering: look.lettering }));
 } catch (err) { ok('channel look readable (server on 5175)', false, String(err.message)); }
 const docs = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => [f, fs.readFileSync(path.join(dir, f), 'utf8')]);

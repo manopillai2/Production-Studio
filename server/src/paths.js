@@ -8,4 +8,5 @@ export const MEDIA_DIR = path.join(STORAGE_DIR, 'media');
 export const EXPORT_DIR = path.join(MEDIA_DIR, 'exports');
 export const TMP_DIR = path.join(STORAGE_DIR, 'tmp');
 export const DB_PATH = path.join(STORAGE_DIR, 'studio.sqlite');
-export const CLIENT_DIST = path.join(ROOT_DIR, 'client', 'dist');
+// CLIENT_DIST can point a test server at a private build, so tests never replace the build other servers are serving.
+export const CLIENT_DIST = process.env.CLIENT_DIST ? path.resolve(process.env.CLIENT_DIST) : path.join(ROOT_DIR, 'client', 'dist');

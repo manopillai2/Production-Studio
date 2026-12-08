@@ -42,3 +42,9 @@ version4.mjs; segmented render 7,293 s (low memory); delivered. See projects/ep2
 7. Dome measured from the built tips (check-den.js): underside tips at r 2.0 = 1.48 m, r 2.5 = 0.0 m, r 1.5 = 3.9 m (the planned 0.97 m at r 2.0 was not reached; cameras and children stay at r <= 2.3). Contact sheets looked at 4 times; cameras clamped inside the den, tree scaled R 3.4.
 8. Preview: storage/media/previews/episode-39/preview-v3.mp4 (final); v2 and v1 earlier. Meshy 0. Episode 30 frame proof (3 frames identical) was done on the polish engine before Den.js; not repeated for Den.js or for episode 23.
 9. Opus stills review fix round done: clipping plane for needles, riders seated, act 3 restaged, lantern glow and act grades, preview-v4. Open faults in V5-REPORT.md. Gates, check-all and ep23 proof not run.
+
+## 7 Dec 2026: episode 39 preview rebuilt (user request; the 3 Dec 4K file was not found on this PC)
+- Delivered `storage/media/previews/episode-39/preview-v1.mp4` (640x360, 24 fps, 117.58 s, 37 shots). It is the 3 Dec final's saved shot data on today's engine; earlier previews v1-v6 are not on disk, so numbering restarted.
+- Built in an isolated copy: database from `storage/studio.branch-full.sqlite` (ep 39 shots identical in `storage-ep41` and the old-laptop snapshot), media from `media-full-original` plus `storage/media`, own port and client build. Live database not changed. No shot or engine edits. No 4K, no paid calls.
+- check-all, nothing fixed: quality 5 (repeated framing 8, 18, 31, 32; short shot 29), clearance 5 cm hand contacts (28, 32, 33), motion 8 shots (foot slides on the train ride 20-23 and 28, head turns up to 276 deg/s, copy motion 4).
+- Not verified: frame-for-frame match with the 3 Dec 4K; full watch with sound. Warm light is as originally made (predates the near-white rule).

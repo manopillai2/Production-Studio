@@ -10,7 +10,7 @@
   - **colour around the play area**, such as colourful houses and flowers.
 
   These are now landscape options (section 6). Turn them on by default for outdoor songs.
-- **Colour.** Rhymes channels use saturated pastels with bright accents: rainbow props, pastel walls with bright red, blue and purple roofs, and pink or orange skies at sunset. If an asset looks dull next to the characters, regenerate it more colourful rather than trying to fix it with lighting.
+- **Colour.** Rhymes channels use saturated pastels with bright accents: rainbow props, pastel walls with bright red, blue and purple roofs, and pink or orange skies at sunset. (User, 7 Dec 2026: keep the LIGHT near white in every scene; an orange cast reads as dull. See scenes.md "White light".) If an asset looks dull next to the characters, regenerate it more colourful rather than trying to fix it with lighting.
 - **Never reuse a previous project's props or sceneries unless the user asks.** The user wants each video to look new. Characters can be reused when the user says so (Mira and Mango were). Check Stage 2 for cards matched from My World by name: a "Sunny Meadow" card silently reused an old model.
 - **Repetition reads as "copy-paste".** If the same gesture, framing or close-up repeats in every chorus, viewers notice. Vary the following:
   - the shot size (wide → full → medium → close-up);

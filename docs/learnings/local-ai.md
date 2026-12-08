@@ -66,3 +66,11 @@ User: "standing looks weired, colour of the character is like ghost and do not k
 - Test EVERY button, not a sample: one run found jacket "wings" on most raised-arm boy moves, sitting legs through the floor, and (an overloaded variable name) characters vanishing.
 - For this boy: arm moves default to 15% in the Playground (switch to Full to see what a video would do); acts swing arms forward and raise them sideways only a little. The real fix is a picture with arms held out.
 - `buildClip` also accepts a move object ({params, make}), so acts need no entry in the engine's MOVES list.
+
+## 7 Dec 2026 (evening): local studio foundation (docs/local-studio/)
+- **Licences first.** Hunyuan3D outputs may not be shown in the EU, UK or South Korea: not usable for public YouTube. rembg's default model is BRIA RMBG (non-commercial): always pass a model name (`birefnet-general`, patch in `tools/local-ai/patches/`).
+- **MPFB works headless on Blender 5.3** (`tools/local-ai/install-mpfb.sh`, `human/build_human.py`): rig with fingers, 52 ARKit shapes + visemes. Looks semi-realistic, not our cartoon style yet.
+- Three export faults that every automated check passed and only a picture showed: (1) MPFB materials export as alpha BLEND, so teeth and sockets draw over the face; (2) three.js turns `mixamorig:LeftArm` into `mixamorigLeftArm`, which `analyseRig` does not match, so only the hips move; (3) eyes, teeth, lashes are stored with head weight 0.2 of 0.2: scale by the SHARE of bone weight, not the raw weight. Rule: render `viewer/acceptance.html` and look before calling a character working.
+- Git Bash rewrites `/bin/...` inside env vars for node: use `MSYS_NO_PATHCONV=1` with `viewer/shoot.mjs`.
+- The engine is not bit-exact between renders (ep 43: up to 7 of 48 shot hashes differ, worst SSIM 0.984). Regression = `tools/studio/regression.mjs` (SSIM >= 0.98), not hashes.
+- Tests must not rebuild `client/dist` (other sessions and servers use it): build to a private folder and set `CLIENT_DIST`.

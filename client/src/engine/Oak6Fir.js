@@ -64,6 +64,12 @@ function oak6bow(p) {
   const loops = [-1, 1].map((d) => { const q = new THREE.Group(); const t = mesh(new THREE.TorusGeometry(0.085 * s, 0.021 * s, 10, 28), m, false); t.scale.set(1, 0.62, 0.5); t.rotation.z = d * 0.25; t.position.x = d * 0.09 * s; q.add(t); g.add(q); return q; });
   const tails = [-1, 1].map((d) => { const q = new THREE.Group(); const t = mesh(new THREE.BoxGeometry(0.045 * s, 0.17 * s, 0.01 * s), m, false); t.position.set(d * 0.04 * s, -0.1 * s, 0.02 * s); t.rotation.z = d * 0.28; q.add(t); g.add(q); return q; });
   const knot = mesh(new THREE.SphereGeometry(0.04 * s, 12, 8), m, false); g.add(knot); if (p.ball) { const bl = mesh(new THREE.SphereGeometry(p.ball, 18, 14), new THREE.MeshStandardMaterial({ color: '#E8B84A', metalness: 0.7, roughness: 0.22 }), false); bl.position.set(0, -p.ball * 0.2, -0.02); g.add(bl); } /* ep 5 v3: a gold bauble the bow is tied over */ const shine = glow('#FFF0D0', 0.4 * s, 0); shine.position.z = 0.07; g.add(shine);
+  if (p.v9) { // ep 5 v7: a big, easy-to-see bow that is carried and placed by hand (Oak9 post9): rounder loops, long soft tails, gold edges
+    const gold = std('#F4C45A', { roughness: 0.35, emissive: '#6A4A10' });
+    loops.forEach((q, i) => { const t = q.children[0]; t.geometry = new THREE.TorusGeometry(0.1 * s, 0.032 * s, 12, 32); t.scale.set(1.05, 0.72, 0.6); t.position.x = (i ? 1 : -1) * 0.115 * s; const e = mesh(new THREE.TorusGeometry(0.1 * s, 0.006 * s, 6, 32), gold, false); e.position.copy(t.position); e.position.z = 0.022 * s; e.rotation.copy(t.rotation); e.scale.set(1.05, 0.72, 1); q.add(e); });
+    tails.forEach((q, i) => { const d = i ? 1 : -1; const t = q.children[0]; t.geometry = new THREE.BoxGeometry(0.065 * s, 0.3 * s, 0.012 * s); t.position.set(d * 0.075 * s, -0.17 * s, 0.02 * s); t.rotation.z = d * 0.3; const e = mesh(new THREE.BoxGeometry(0.066 * s, 0.022 * s, 0.014 * s), gold, false); e.position.set(0, -0.13 * s, 0); t.add(e); });
+    knot.geometry = new THREE.SphereGeometry(0.055 * s, 16, 12); knot.position.z = 0.015 * s; strap.visible = false;
+  }
   free(g);
   return { group: g, invisible: true, height: 0.2, pose(u) { const k = clamp01((u - p.at) / (p.dur ?? 1.26)); const a = ease(k / 0.3), b = ease((k - 0.3) / 0.4), c = ease((k - 0.7) / 0.3);
     strap.visible = knot.visible = a > 0.01; strap.scale.setScalar(max(0.01, a)); knot.scale.setScalar(max(0.01, a)); loops.forEach((q) => { q.visible = b > 0.01; q.scale.setScalar(max(0.01, b)); }); tails.forEach((q) => { q.visible = c > 0.01; q.scale.set(1, max(0.01, c), 1); });

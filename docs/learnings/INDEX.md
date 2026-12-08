@@ -4,6 +4,17 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
+- PUBLISHING TEXT WITH EVERY FINAL (user, 7 Dec 2026): title, detailed description, tags filled to YouTube's 500 (count +2 per multi-word tag, +1 per comma), in PUBLISHING.txt beside the video (export.md, "YouTube publishing text").
+- WHITE LIGHT, NOT ORANGE (user, 7 Dec 2026, on ep 5 and again on ep 43): every film is lit near white with a neutral grade, also afternoon, indoor, sunset and dusk scenes; warmth only on small objects (lamps, bulbs, gold). Measure the frames' red/blue ratio before delivery: about 0.85-1.3, never 1.5+ (scenes.md, "White light").
+- ADULTS MUST NOT ACT LIKE MACHINES (user, 7 Dec 2026): no pose or gaze switched by a time test without a blend; measure palm speed and head turn rate; show giver and receiver faces (movement.md, Ep 43 final v2).
+- FACES UP CLOSE (ep 5, 7 Dec 2026): zoom on every singer's face while singing before delivery (broken jaw and shut eyes passed full-frame sheets); eyes open unless the moment needs them shut. faces.md.
+- TITLE BEFORE 4K (ep 5, 7 Dec 2026): confirm the title with the user before the final render; it is drawn inside the opening (`look.title_text`), so a rename costs a whole new 4K. export.md.
+- RUN EVERY CHECK BEFORE HANDING OVER (user, 7 Dec 2026): quality, clearance, motion, camera obstruction, both hand checks, lip movement; write a missing check; fix visible faults instead of listing them (process.md, Ep 5 final).
+- A new Bells engine copy must not reuse the old hand-away-from-face line: it snaps hands into heads (movement.md, Ep 43 final).
+- NOBODY APPEARS FROM NOWHERE (user, 7 Dec 2026): no hide/unhide/jump on screen inside a shot, entrances are walks from outside the frame; hugs are approached from the front (scenes.md, Where Is Santa V8).
+- ALL GATES RUN BEFORE THE DELIVERED PREVIEW (7 Dec 2026): hand-head, hand-body, hiding and framing checks run on the draft; after delivery nothing may be fixed without new feedback. Prams and bystanders never on the children path (movement.md, scenes.md, Ep 43 v2).
+- NOBODY GLIDES, NOTHING PASSES THROUGH (user, 7 Dec 2026): no full-body action while walking, doors are walked through their centre, hands use the side of their target; run check-hand-body.js (movement.md, Ep 5 v5).
+- PUBLIC VIDEOS USE ONLY CLEARED SOURCES (7 Dec 2026): check `docs/local-studio/COMMERCIAL-LICENSING-REGISTER.md` before using a model or asset; Hunyuan3D outputs and BRIA RMBG are not usable.
 - LOCAL CHARACTERS NEED A STANDING REFERENCE AND AN IN-STUDIO CHECK (user, 7 Dec 2026): the model copies the picture's pose (a running photo = a "standing" character mid-run). Show the user the character in the studio, with no viewer overrides, before adding it to My World, and never approve it for them. Details: `local-ai.md`.
 - LOCAL AI IS SCHEDULED BY MEASUREMENT (user, 6 Dec 2026; permanent): never start GPU/local-AI jobs from a fixed count; check free RAM, VRAM, GPU % and CPU % first (`server/src/localpool.js`, `tools/resources.mjs`), size by the measured PEAK, queue the rest. Details and install pins (transformers<5): `local-ai.md`.
 - FACE LAYERS MUST NOT RECEIVE SHADOW (6 Dec 2026): copies of the face (eyelid and mouth layers) must have the same receiveShadow as the face mesh (false), or they are shadowed by their own head: a dark ring around the eye (faces.md, ep 42 eye patch).

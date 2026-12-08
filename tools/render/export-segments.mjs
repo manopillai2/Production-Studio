@@ -14,7 +14,7 @@ import { CHROME, GL_ARGS } from '../browser-path.mjs';
 import { refusal } from '../../server/src/render-gate.js';
 import { plan, freeGB, gpu } from '../resources.mjs';
 
-const [ep, res = '4k', per = '600', resumeJob, resumeFrom] = process.argv.slice(2); const SEG = Number(per); const B = 'http://localhost:5175';
+const [ep, res = '4k', per = '600', resumeJob, resumeFrom] = process.argv.slice(2); const SEG = Number(per); const B = process.env.STUDIO_URL || 'http://localhost:5175';
 if (!ep) throw new Error('usage: export-segments.mjs <episodeId> [4k] [framesPerBrowser]');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const api = async (u, opt) => (await fetch(B + u, opt)).json();

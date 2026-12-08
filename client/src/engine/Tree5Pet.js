@@ -41,6 +41,20 @@ export class Kitten5 {
     const q = this.holder.getWorldQuaternion(Q()); const wd = q.clone().multiply(Q().setFromEuler(new THREE.Euler(x, y, z, 'YXZ'))).multiply(q.clone().invert()); const pq = bone.parent.getWorldQuaternion(Q());
     bone.quaternion.premultiply(pq.clone().invert().multiply(wd).multiply(pq)); bone.updateMatrixWorld(true);
   }
+  /** small, uneven, cat-like life: curious head tilts that move and then hold, kneading paws while purring, a travelling tail wave, weight shifts */
+  alive(S, u, { wake, lay, purr }) {
+    const T = u + (S.t0 || 0); const rnd = (i, k) => { const x = sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x) - 0.5; };
+    const held = (every, k, move) => { const n = Math.floor(T / every); const w = ease((T - n * every) / move); return rnd(n - 1, k) * (1 - w) + rnd(n, k) * w; };
+    const roll = held(2.3, 1, 0.55) * 30 * RAD * wake, yaw = held(1.7, 2, 0.4) * 26 * RAD * wake, nod = held(2.9, 3, 0.6) * 14 * RAD * wake;
+    this.turn(BONE.head, nod, yaw, roll); this.turn(BONE.neck, nod * 0.4, yaw * 0.3, roll * 0.25);
+    this.turn(BONE.body, 0, held(4.1, 4, 1.2) * 5 * RAD * wake, held(3.7, 5, 1.1) * 6 * RAD * wake);
+    this.turn(BONE.chest, sin(T * 2.3) * 2.2 * RAD, 0, 0);
+    // kneading: the front paws press in turn while it purrs; awake and quiet, one paw lifts now and then
+    const knead = purr * wake * (1 - lay); const n = Math.floor(T / 3.1); const lift = n % 2 ? pulse(T, n * 3.1 + 0.4, 0.9) * wake * (1 - lay) : 0;
+    for (const [k, ph] of [['fl', 0], ['fr', PI]]) this.turn(this.legs[k].bone.name, -max(0, sin(T * 6.5 + ph)) * 20 * RAD * knead - (k === 'fl' ? lift * 38 * RAD : 0));
+    BONE.tail.forEach((name, i) => this.turn(name, sin(T * 1.9 - i * 1.1) * (4 + i * 3) * RAD * wake, sin(T * 1.3 - i * 0.9) * (6 + i * 5) * RAD * wake + (i === 3 ? pulse(T, Math.floor(T / 2.6) * 2.6, 0.5) * sin(T * 14) * 22 * RAD * wake : 0), 0));
+    this.turn(BONE.ear, 0, 0, pulse(T, Math.floor(T / 1.9) * 1.9 + 0.3, 0.35) * sin(T * 40) * 0.32 * wake);
+  }
   /** where a look target is, in world space */
   point(at) { if (Array.isArray(at)) return V(...at).applyMatrix4(this.g.group.matrixWorld); const o = this.g.actors[at]; if (!o) return null; const hn = o.body?.rig.map.head?.name; const h = hn ? o.body.obj.getObjectByName(hn) : null; return h ? h.getWorldPosition(V()) : o.holder.getWorldPosition(V()).add(V(0, 0.8, 0)); }
   pose(S, u) {
@@ -70,6 +84,7 @@ export class Kitten5 {
     // tail: curls round when asleep; flicks twice in a tail event; sways gently otherwise
     BONE.tail.forEach((n, i) => this.turn(n, (tail * -14 + lay * 6) * RAD, (sin(u * 1.5 - i * 0.8) * 9 * wake * (1 - lay * 0.7) + tail * sin(u * 16 - i * 0.7) * 24 + lay * 28 * (1 + i * 0.2)) * RAD, 0));
     this.holder.position.y = (S.y0 ?? this.holder.position.y) + hop * 0.05;
+    if (S.alive9) this.alive(S, u, { wake, lay, sit, purr });
     // contact: lean the head into a hand (the hand's palm is the target), then keep the hand and the fur together
     this.gap = null;
     for (const c of S.contact || []) {
@@ -80,6 +95,7 @@ export class Kitten5 {
       this.holder.position.x += dir.x * step; this.holder.position.z += dir.z * step; // the kitten shifts toward the hand
       const q = this.holder.getWorldQuaternion(Q()).invert(); const loc = dir.clone().applyQuaternion(q); const yawIn = atan2(loc.x, loc.z);
       this.turn(BONE.neck, 6 * RAD * wgt, max(-0.6, min(0.6, yawIn)) * 0.4 * wgt, 0); this.turn(BONE.head, 8 * RAD * wgt, max(-0.6, min(0.6, yawIn)) * 0.4 * wgt, (sin(u * 3.5) * 8 * wgt) * RAD);
+      if (S.alive9) { const rub = sin((u - c.from) * 2.4); this.turn(BONE.neck, -10 * RAD * wgt * max(0, rub), 0, 0); this.turn(BONE.head, -14 * RAD * wgt * max(0, rub), 0, 22 * RAD * wgt * rub); } // pushes up and rubs its head into the hand
     }
     // paws follow their legs (they hang from a different joint in this rig)
     this.holder.updateMatrixWorld(true);

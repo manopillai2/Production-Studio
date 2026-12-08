@@ -11,6 +11,7 @@
     "reset-sample": "npm run reset-sample --prefix server"
   },
   "devDependencies": {
-    "concurrently": "^9.2.5"
+    "concurrently": "^9.2.5",
+    "gltf-validator": "^2.0.0-dev.3.10"
   }
 }
