@@ -1,0 +1,20 @@
+{
+ "name": "santa",
+ "seed": 11,
+ "macro": { "gender": 1.0, "age": 0.86, "height": 0.62, "muscle": 0.55, "weight": 1.0, "proportions": 0.45, "race": { "caucasian": 1.0, "asian": 0.0, "african": 0.0 } },
+ "targets": {
+  "nose/nose-volume-incr": 0.6, "nose/nose-point-width-incr": 0.7, "nose/nose-width3-incr": 0.3,
+  "cheek/l-cheek-volume-incr": 0.6, "cheek/r-cheek-volume-incr": 0.6,
+  "head/head-round": 0.4, "head/head-fat-incr": 0.35,
+  "mouth/mouth-angles-up": 0.35, "torso/measure-waist-circ-incr": 0.8
+ },
+ "skin": "old_caucasian_male/old_caucasian_male.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "santa": { "glasses": true },
+ "beard": { "length": 0.17, "count": 2800 },
+ "headHair": { "length": 0.12, "count": 1500 },
+ "whiteBrows": {}
+}

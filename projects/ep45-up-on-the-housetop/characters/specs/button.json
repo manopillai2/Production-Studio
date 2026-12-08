@@ -1,0 +1,28 @@
+{
+ "name": "button",
+ "label": "Button",
+ "animal": "pony",
+ "body": "quad",
+ "reindeer": true,
+ "buds": true,
+ "spots": true,
+ "collar": true,
+ "height": 0.7,
+ "headRatio": 0.48,
+ "legRatio": 0.29,
+ "build": 0.95,
+ "colors": {
+  "skin": "#c89b72",
+  "muzzle": "#fff0de",
+  "ears": "#c89b72",
+  "earInner": "#ffbfb0",
+  "shoes": "#5a463c",
+  "hair": "#9a7050",
+  "eyes": "#3d2414",
+  "brow": "#8a5a3a",
+  "nose": "#5a3428",
+  "cheek": "#ff9d8a",
+  "accent": "#5fcfae",
+  "horn": "#f3e7cf"
+ }
+}

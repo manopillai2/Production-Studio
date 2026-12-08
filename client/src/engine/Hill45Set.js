@@ -1,0 +1,530 @@
+// Episode 45 v2 "The House in the Hill": a fjord hamlet at night. No two buildings and no two trees alike.
+// Axes: x east, y up, z south (toward the fjord). Plan: projects/ep45-up-on-the-housetop/v2/PLAN-V2.md.
+import * as THREE from 'three';
+import { limb } from './Hill45Deer.js';
+
+const { PI, sin, cos, min, max, abs, floor, hypot } = Math;
+const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
+export const TOP = 3.55;
+const rnd = (seed) => { let s = seed; return () => { s = (s * 16807) % 2147483647; return s / 2147483647; }; };
+
+// ------------------------------------------------------------------ procedural textures
+function canvas(w, h, draw, repeat = [1, 1], srgb = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...repeat); t.anisotropy = 8;
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const grain = (g, w, h, n, r, a) => { for (let i = 0; i < n; i++) { g.strokeStyle = `rgba(${r() > 0.5 ? '255,255,255' : '0,0,0'},${a * r()})`; const x = r() * w; const y = r() * h; g.lineWidth = 0.5 + r(); g.beginPath(); g.moveTo(x, y); g.lineTo(x + 10 + r() * 60, y + (r() - 0.5) * 2); g.stroke(); } };
+/** courses of boards, logs or stones: horizontal (or vertical) with shaded joints */
+const courses = (base, joint, rows, seed, vertical = false) => canvas(256, 256, (g, w, h) => {
+  const r = rnd(seed); g.fillStyle = base; g.fillRect(0, 0, w, h);
+  const d = w / rows;
+  for (let i = 0; i < rows; i++) {
+    g.fillStyle = `rgba(${r() > 0.5 ? '255,255,255' : '0,0,0'},${0.07 * r()})`;
+    if (vertical) g.fillRect(i * d, 0, d, h); else g.fillRect(0, i * d, w, d);
+    const grd = vertical ? g.createLinearGradient(i * d, 0, i * d + d, 0) : g.createLinearGradient(0, i * d, 0, i * d + d);
+    grd.addColorStop(0, joint); grd.addColorStop(0.18, 'rgba(0,0,0,0)'); grd.addColorStop(0.45, 'rgba(255,255,255,0.07)'); grd.addColorStop(0.9, 'rgba(0,0,0,0.12)'); grd.addColorStop(1, joint);
+    g.fillStyle = grd; if (vertical) g.fillRect(i * d, 0, d, h); else g.fillRect(0, i * d, w, d);
+  }
+  if (!vertical) grain(g, w, h, 240, r, 0.14);
+});
+const stones = (base, seed) => canvas(256, 256, (g, w, h) => {
+  const r = rnd(seed); g.fillStyle = '#4b4a47'; g.fillRect(0, 0, w, h);
+  for (let y = 0; y < 8; y++) for (let x = -1; x < 6; x++) {
+    const px = x * 48 + (y % 2) * 24 + r() * 6; const py = y * 32 + r() * 4;
+    g.fillStyle = base; g.beginPath(); g.roundRect(px, py, 38 + r() * 10, 24 + r() * 6, 10); g.fill();
+    g.fillStyle = `rgba(${r() > 0.5 ? '255,255,255' : '0,0,0'},${0.18 * r()})`; g.fill();
+  }
+});
+const speckle = (seed, a) => canvas(256, 256, (g, w, h) => { const r = rnd(seed); g.fillStyle = '#8080ff'; g.fillRect(0, 0, w, h); for (let i = 0; i < 5000; i++) { g.fillStyle = `rgba(${108 + r() * 40},${108 + r() * 40},255,${a})`; g.beginPath(); g.arc(r() * w, r() * h, 0.6 + r() * 2.4, 0, PI * 2); g.fill(); } }, [1, 1], false);
+
+// ------------------------------------------------------------------ small builders
+const std = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, ...o });
+const glowMat = (color, intensity = 1.5) => new THREE.MeshStandardMaterial({ color: '#222', emissive: color, emissiveIntensity: intensity });
+function put(parent, mesh, pos, cast = true) { mesh.position.set(...pos); mesh.castShadow = cast; mesh.receiveShadow = true; parent.add(mesh); return mesh; }
+const box = (parent, mat, size, pos, cast) => {
+  const g = new THREE.BoxGeometry(...size);
+  // textures in metres: one tile per metre on every face
+  const uv = g.attributes.uv; const dims = [[size[2], size[1]], [size[2], size[1]], [size[0], size[2]], [size[0], size[2]], [size[0], size[1]], [size[0], size[1]]];
+  for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) { const i = f * 4 + k; uv.setXY(i, uv.getX(i) * dims[f][0], uv.getY(i) * dims[f][1]); }
+  return put(parent, new THREE.Mesh(g, mat), pos, cast);
+};
+const cyl = (parent, mat, r1, r2, h, pos, sides = 16) => put(parent, new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, sides), mat), pos);
+const ball = (parent, mat, r, pos, scale = [1, 1, 1]) => { const m = put(parent, new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), mat), pos); m.scale.set(...scale); return m; };
+const group = (parent, pos = [0, 0, 0], ry = 0) => { const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = ry; parent.add(g); return g; };
+
+function lumpy(radius, seed, detail = 3) {
+  const g = new THREE.IcosahedronGeometry(radius, detail); const p = g.attributes.position; const r = rnd(seed);
+  const a = r() * 9; const b = r() * 9;
+  for (let i = 0; i < p.count; i++) { const v = V().fromBufferAttribute(p, i); const k = 1 + 0.16 * sin(v.x / radius * 3.1 + a) * sin(v.z / radius * 2.7 + b) + 0.07 * sin(v.y / radius * 5 + a + v.x / radius * 4); p.setXYZ(i, v.x * k, v.y * k, v.z * k); }
+  g.computeVertexNormals(); return g;
+}
+
+/** gable roof along the local x axis, with snow */
+function gable(parent, mats, w, d, eave, ridge, over = 0.4, snow = true) {
+  const half = d / 2 + over; const rise = ridge - eave; const len = hypot(half, rise); const ang = Math.atan2(rise, d / 2);
+  for (const s of [1, -1]) {
+    const slope = group(parent, [0, ridge, 0]); slope.rotation.x = s * ang;
+    box(slope, mats.roof, [w + over * 2, 0.09, len + 0.1], [0, 0, s * (len / 2)]);
+    if (snow) box(slope, mats.snow, [w + over * 2 - 0.12, 0.13, len - 0.05], [0, 0.11, s * (len / 2 - 0.05)]);
+  }
+  const tri = new THREE.Shape(); tri.moveTo(-d / 2, 0); tri.lineTo(d / 2, 0); tri.lineTo(0, rise - 0.04); tri.closePath();
+  for (const x of [-w / 2 + 0.06, w / 2 - 0.06]) { const m = put(parent, new THREE.Mesh(new THREE.ExtrudeGeometry(tri, { depth: 0.1, bevelEnabled: false }), mats.wall), [x - 0.05, eave, 0]); m.rotation.y = PI / 2; }
+  if (snow) cyl(parent, mats.snow, 0.13, 0.13, w + over * 2 - 0.2, [0, ridge + 0.1, 0], 10).rotation.z = PI / 2;
+}
+function windowAt(parent, mats, pos, w, h, ry = 0, lit = '#fff0d8', k = 0.9) {
+  const g = group(parent, pos, ry);
+  box(g, glowMat(lit, k), [w, h, 0.02], [0, 0, 0], false);
+  for (const x of [-w / 2, 0, w / 2]) box(g, mats.trim, [x ? 0.08 : 0.04, h + 0.1, 0.06], [x, 0, 0.02], false);
+  for (const y of [-h / 2, 0, h / 2]) box(g, mats.trim, [w + 0.1, y ? 0.08 : 0.04, 0.06], [0, y, 0.02], false);
+  return g;
+}
+
+// ------------------------------------------------------------------ trees, each its own
+function spruce(parent, mats, pos, h, seed, load = 1) {
+  const g = group(parent, pos); const r = rnd(seed);
+  cyl(g, mats.bark, 0.04 * h / 5, 0.1 * h / 5, h * 0.3, [0, h * 0.15, 0], 8);
+  const tiers = Math.round(h * 1.6);
+  for (let i = 0; i < tiers; i++) {
+    const f = i / tiers; const rr = h * 0.24 * (1 - f * 0.86) * (0.85 + r() * 0.3); const y = h * (0.16 + 0.82 * f);
+    const cone = new THREE.ConeGeometry(rr, h * 0.2 * (1 - f * 0.4), 11, 2, true);
+    const p = cone.attributes.position;
+    for (let k = 0; k < p.count; k++) { const v = V().fromBufferAttribute(p, k); if (v.y < 0) { const j = 0.72 + 0.5 * r(); p.setXYZ(k, v.x * j, v.y - r() * h * 0.03, v.z * j); } }
+    cone.computeVertexNormals();
+    const m = put(g, new THREE.Mesh(cone, mats.needle), [(r() - 0.5) * 0.06, y, (r() - 0.5) * 0.06]); m.rotation.y = r() * 6;
+    if (load > 0.2) { const s = put(g, new THREE.Mesh(new THREE.ConeGeometry(rr * 0.7 * load, h * 0.09, 11, 1, true), mats.snow), [m.position.x, y + h * 0.055, m.position.z], false); s.rotation.y = r() * 6; }
+  }
+  return g;
+}
+function trunkTree(parent, mats, pos, segs, mat) { const g = group(parent, pos); for (const s of segs) g.add(limb(s, mat, 8, 4)); return g; }
+function pine(parent, mats, pos, h, lean, seed) {
+  const g = group(parent, pos); const r = rnd(seed);
+  const tip = [lean * h * 0.25, h * 0.82, (r() - 0.5) * h * 0.1];
+  g.add(limb([[0, 0, 0, h * 0.025], [tip[0] * 0.3, h * 0.42, tip[2] * 0.2, h * 0.018], [...tip, h * 0.009]], mats.pineBark, 8, 6));
+  for (let i = 0; i < 5; i++) {
+    const a = r() * 6.3; const rr = h * (0.07 + r() * 0.07);
+    const c = [tip[0] + cos(a) * h * 0.11 * r(), tip[1] + (r() - 0.35) * h * 0.18, tip[2] + sin(a) * h * 0.11 * r()];
+    const m = put(g, new THREE.Mesh(lumpy(rr, seed + i, 3), mats.needle), c); m.scale.set(1.15, 0.68, 1.05); m.rotation.set(r() * 0.5, r() * 6, r() * 0.5);
+    const s = put(g, new THREE.Mesh(lumpy(rr * 0.8, seed + i, 2), mats.snow), [c[0], c[1] + rr * 0.34, c[2]], false); s.scale.set(1.1, 0.2, 1.0);
+    g.add(limb([[tip[0] * 0.8, c[1] - h * 0.06, tip[2] * 0.8, h * 0.006], [...c, h * 0.003]], mats.pineBark, 5, 2));
+  }
+  return g;
+}
+function bareTree(parent, mats, pos, h, seed, { spread = 0.5, stems = 1, bark, lean = 0, fruit = null, load = true } = {}) {
+  const g = group(parent, pos); const r = rnd(seed);
+  const branch = (p, dir, len, rad, depth) => {
+    const mid = p.clone().addScaledVector(dir, len * 0.5).add(V((r() - 0.5) * len * 0.22, (r() - 0.3) * len * 0.12, (r() - 0.5) * len * 0.22));
+    const end = p.clone().addScaledVector(dir, len).add(V((r() - 0.5) * len * 0.25, 0, (r() - 0.5) * len * 0.25));
+    g.add(limb([[p.x, p.y, p.z, rad], [mid.x, mid.y, mid.z, rad * 0.8], [end.x, end.y, end.z, rad * 0.55]], bark, 6, 3));
+    if (load && depth < 3 && abs(dir.y) < 0.8) { const s = put(g, new THREE.Mesh(lumpy(rad * 1.5, seed, 1), mats.snow), [mid.x, mid.y + rad, mid.z], false); s.scale.set(2.2, 0.45, 1.4); s.rotation.y = -Math.atan2(dir.z, dir.x); }
+    if (depth <= 0) {
+      if (fruit && r() > 0.45) for (let i = 0; i < (fruit.cluster || 1); i++) ball(g, fruit.mat, fruit.r, [end.x + (r() - 0.5) * 0.09, end.y - 0.04 + (r() - 0.5) * 0.06, end.z + (r() - 0.5) * 0.09]);
+      return;
+    }
+    const n = 2 + (r() > 0.6 ? 1 : 0);
+    for (let i = 0; i < n; i++) branch(end, dir.clone().add(V((r() - 0.5) * 2 * spread, 0.25 + r() * 0.4, (r() - 0.5) * 2 * spread)).normalize(), len * (0.65 + r() * 0.2), rad * 0.55, depth - 1);
+  };
+  for (let s = 0; s < stems; s++) branch(V((r() - 0.5) * 0.2 * (stems - 1), 0, (r() - 0.5) * 0.2 * (stems - 1)), V(lean + (s - (stems - 1) / 2) * 0.22, 1, (r() - 0.5) * 0.2).normalize(), h * 0.38, h * 0.028, 3);
+  return g;
+}
+
+export function buildHill45() {
+  const root = new THREE.Group();
+  const snowN = speckle(11, 0.55); snowN.repeat.set(3, 3);
+  const M = {
+    snow: new THREE.MeshPhysicalMaterial({ color: '#e9eef5', roughness: 0.88, clearcoat: 0.25, clearcoatRoughness: 0.3, normalMap: snowN, normalScale: new THREE.Vector2(0.35, 0.35), emissive: '#0a0d12' }),
+    tar: new THREE.MeshPhysicalMaterial({ map: courses('#2a2623', 'rgba(0,0,0,0.75)', 5, 3), roughness: 0.75, clearcoat: 0.18, clearcoatRoughness: 0.5 }),
+    trim: std('#edeff0', { roughness: 0.65 }),
+    granite: std('#8a8984', { map: stones('#8a8984', 21), roughness: 0.9 }),
+    dry: std('#ffffff', { map: stones('#918e86', 33), roughness: 0.95 }),
+    clap: std('#ffffff', { map: courses('#dfe2e4', 'rgba(60,70,80,0.55)', 7, 4) }),
+    ochreRed: std('#ffffff', { map: courses('#8e2f24', 'rgba(20,0,0,0.6)', 8, 5, true) }),
+    ochre: std('#ffffff', { map: courses('#b99655', 'rgba(60,40,10,0.65)', 5, 6) }),
+    weathered: std('#ffffff', { map: courses('#8b8983', 'rgba(20,20,20,0.6)', 8, 7, true) }),
+    brick: std('#7a3e34', { map: stones('#a96a5c', 9) }),
+    slate: std('#3b3f45', { roughness: 0.6 }), roofDark: std('#262c31', { roughness: 0.7 }),
+    limewash: std('#ffffff', { map: courses('#dcd9d2', 'rgba(90,80,60,0.45)', 4, 8), side: THREE.FrontSide }),
+    floor: std('#ffffff', { map: courses('#b1a793', 'rgba(50,40,25,0.6)', 6, 12), roughness: 0.8 }),
+    pale: std('#ffffff', { map: courses('#c2b7a3', 'rgba(70,55,35,0.4)', 3, 13), roughness: 0.75 }),
+    beam: std('#6d655b'), rail: std('#8a8a84'), iron: std('#555a60', { roughness: 0.45, metalness: 1 }),
+    brass: std('#c9a764', { roughness: 0.3, metalness: 1 }),
+    bark: std('#4a3c30'), pineBark: std('#7a5a48'), appleBark: std('#55493e'), rowanBark: std('#77706a'), alderBark: std('#4f4943'),
+    needle: std('#24382b', { roughness: 0.95, side: THREE.DoubleSide }), needle2: std('#31473a', { roughness: 0.95, side: THREE.DoubleSide }),
+    berry: std('#a02726', { roughness: 0.5 }), apple: std('#5a2722', { roughness: 0.5 }),
+    straw: std('#c9ae6c'), green: std('#2f5a48'), blue: std('#3e5c7a'), red: std('#b3262e'), white: std('#eae7df'), wool: std('#d8d2c4', { roughness: 1 }),
+    leather: std('#5a3e2e', { roughness: 0.55 }), black: std('#161412'), sack: std('#7b6a4e', { roughness: 1 }),
+  };
+  const S = { warm: [] };
+
+  // ================================================================ ground, hill, fjord, mountains
+  const ground = group(root);
+  box(ground, M.snow, [60, 1, 21.2], [0, -0.5, 7.4], false);
+  // the terrace behind the house: its top is the hill path, level with the roof
+  box(ground, M.snow, [17, TOP, 6], [0.2, TOP / 2, -6.45], false);
+  box(ground, M.granite, [16.6, 0.5, 0.12], [0.2, 0.25, -3.38], false);
+  const mound = (pos, r, scale, seed, mat = M.snow) => { const m = put(ground, new THREE.Mesh(lumpy(r, seed, 4), mat), pos, false); m.scale.set(...scale); return m; };
+  mound([-14, 0, -12], 7, [1.4, 0.85, 1.1], 41); mound([14, 0, -11], 7, [1.2, 0.62, 1.0], 42); mound([0, 1.2, -20], 10, [2.4, 0.85, 0.9], 43);
+  mound([11.5, 0, -3.5], 4, [1.2, 0.72, 1.3], 44); mound([-11, 0, -4], 3.6, [1.0, 0.8, 1.2], 45); mound([22, 0, 2], 6, [1.2, 0.7, 1.4], 46); mound([-22, 0, 0], 7, [1.2, 0.8, 1.4], 47);
+  mound([0, -2, -34], 18, [2.6, 0.9, 1], 48);
+  // rocks along the shore and the chapel headland
+  const r = rnd(77);
+  for (let i = 0; i < 38; i++) { const x = -28 + i * 1.55 + r(); const m = put(ground, new THREE.Mesh(lumpy(0.3 + r() * 0.7, 100 + i, 2), M.granite), [x, -0.35, 17.6 + r() * 1.2]); m.scale.y = 0.55; if (r() > 0.4) mound([x, -0.1, 17.5], 0.35, [1.3, 0.4, 1], 200 + i); }
+  mound([44, -1, 32], 7, [1.3, 0.75, 1], 51, M.granite); mound([44, 1.2, 32], 5.6, [1.3, 0.6, 1], 52);
+  // dark fjord water with the moon's broken path across it
+  const water = put(root, new THREE.Mesh(new THREE.PlaneGeometry(900, 600), new THREE.MeshBasicMaterial({ color: '#111f36' })), [0, -0.62, 318], false);
+  water.rotation.x = -PI / 2;
+  const gq = rnd(66); const glint = new THREE.MeshBasicMaterial({ color: '#8ea6d4', transparent: true, opacity: 0.35, depthWrite: false, blending: THREE.AdditiveBlending });
+  const dash = new THREE.PlaneGeometry(1, 1); dash.rotateX(-PI / 2);
+  for (let k = 0; k < 520; k++) {
+    const d = 22 + gq() ** 1.3 * 230; const spread = (gq() - 0.5) * (3 + d * 0.16);
+    const m = new THREE.Mesh(dash, glint); m.position.set(d * 0.707 + spread * 0.707, -0.6, d * 0.707 - spread * 0.707); if (m.position.z < 21) continue;
+    m.scale.set(0.5 + gq() * (1 + d * 0.012), 1, 0.05 + gq() * 0.09); root.add(m);
+  }
+  const ice = put(root, new THREE.Mesh(new THREE.PlaneGeometry(60, 2.6), std('#c2d0dc', { roughness: 0.35, transparent: true, opacity: 0.85 })), [0, -0.56, 19.4], false); ice.rotation.x = -PI / 2;
+  // distant ridges: one continuous craggy wall each, snow above a ragged line, haze at the foot
+  const ridge = (z, x0, x1, hMin, hMax, seed) => {
+    const q = rnd(seed); const a = q() * 9; const b = q() * 9; const c = q() * 9;
+    const noise = (x, k) => 0.5 + 0.26 * sin(x * 0.043 * k + a) + 0.16 * sin(x * 0.111 * k + b) + 0.08 * sin(x * 0.29 * k + c);
+    const NX = floor((x1 - x0) / 3.2); const NY = 14; const pos = []; const col = []; const idx = [];
+    const haze = new THREE.Color('#243656'); const dark = new THREE.Color('#1d2a45'); const lit = new THREE.Color('#31436a'); const snowHi = new THREE.Color('#93a5c8'); const snowLo = new THREE.Color('#5a6d95');
+    const toward = z > 0 ? -1 : 1;
+    for (let i = 0; i <= NX; i++) {
+      const x = x0 + (x1 - x0) * i / NX; const edge = min(1, i / 8, (NX - i) / 8);
+      const H = (hMin + (hMax - hMin) * noise(x, 1) + 3.5 * abs(sin(x * 0.17 + b))) * (0.25 + 0.75 * edge);
+      for (let j = 0; j <= NY; j++) {
+        const v = j / NY; const crag = sin(x * 0.21 + j * 1.7 + a) * sin(x * 0.067 - j * 0.9 + c);
+        pos.push(x + crag * 2.2, -2 + H * v ** 1.15 + crag * 2.4 * v * (1 - v), z + toward * ((1 - v) * H * 0.9 + crag * 6 * (1 - v)));
+        const gully = sin(x * 0.38 + sin(j * 0.8 + a) * 2.1);
+        const line = 0.5 + 0.2 * sin(x * 0.09 + c) + 0.12 * gully;
+        const k = new THREE.Color().copy(v > line ? snowLo.clone().lerp(snowHi, max(0, min(1, 0.5 + crag + 0.4 * gully))) : dark.clone().lerp(lit, max(0, min(1, 0.5 + crag))));
+        k.lerp(haze, max(0, 0.75 - v * 1.6));
+        col.push(k.r, k.g, k.b);
+      }
+    }
+    for (let i = 0; i < NX; i++) for (let j = 0; j < NY; j++) { const p = i * (NY + 1) + j; const r2 = p + NY + 1; idx.push(p, r2, p + 1, r2, r2 + 1, p + 1); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx);
+    const mesh = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, fog: false, side: THREE.DoubleSide })); root.add(mesh); return mesh;
+  };
+  ridge(285, -300, 320, 22, 58, 3); ridge(-185, -280, 290, 36, 66, 8); ridge(70, -300, -150, 18, 48, 12); ridge(70, 160, 310, 18, 48, 14);
+  ridge(305, -310, 310, 20, 46, 21).rotation.y = PI / 2; ridge(-305, -310, 310, 20, 46, 33).rotation.y = PI / 2;
+
+  // ================================================================ sky
+  const sky = put(root, new THREE.Mesh(new THREE.SphereGeometry(430, 32, 20), new THREE.ShaderMaterial({
+    side: THREE.BackSide, fog: false, depthWrite: false,
+    uniforms: { uT: { value: 0 }, uA: { value: 0 } },
+    vertexShader: 'varying vec3 d; void main(){ d = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: `varying vec3 d; uniform float uT; uniform float uA;
+      vec3 lin(vec3 c){ return pow(c, vec3(2.2)); }
+      void main(){
+        float h = max(d.y, 0.0);
+        vec3 c = mix(lin(vec3(.17,.25,.37)), lin(vec3(.09,.14,.25)), smoothstep(0.0, 0.22, h));
+        c = mix(c, lin(vec3(.045,.08,.15)), smoothstep(0.22, 0.8, h));
+        // a faint aurora in the north-west
+        float a = atan(d.x, -d.z);
+        float wave = 0.24 + 0.06 * sin(a * 4.0 + uT * 0.11) + 0.025 * sin(a * 11.0 - uT * 0.17);
+        float band = exp(-pow((d.y - wave) / 0.055, 2.0)) * smoothstep(1.5, 0.3, abs(a + 0.55));
+        float rays = 0.65 + 0.35 * sin(a * 55.0 + sin(a * 13.0 + uT * 0.4) * 3.0);
+        c += lin(vec3(.50,.85,.69)) * band * rays * uA;
+        gl_FragColor = vec4(c, 1.0);
+        #include <colorspace_fragment>
+      }`,
+  })), [0, 0, 0], false);
+  sky.renderOrder = -10;
+  const starGeo = new THREE.BufferGeometry(); const sp = []; const q = rnd(9);
+  for (let i = 0; i < 900; i++) { const a = q() * PI * 2; const e = 0.04 + q() ** 1.4 * 1.45; sp.push(cos(e) * cos(a) * 410, sin(e) * 410, cos(e) * sin(a) * 410); }
+  starGeo.setAttribute('position', new THREE.Float32BufferAttribute(sp, 3));
+  root.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: '#e6eeff', size: 1.4, sizeAttenuation: false, fog: false, transparent: true, opacity: 0.85 })));
+  const halo = (color, size, pos, op) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: canvas(128, 128, (g) => { const gr = g.createRadialGradient(64, 64, 2, 64, 64, 64); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,0.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); }), color, transparent: true, depthWrite: false, opacity: op, fog: false, blending: THREE.AdditiveBlending })); s.scale.setScalar(size); s.position.set(...pos); root.add(s); return s; };
+  const moonDir = V(0.58, 0.45, 0.58).normalize().multiplyScalar(380);
+  const moon = put(root, new THREE.Mesh(new THREE.SphereGeometry(6, 24, 16), new THREE.MeshBasicMaterial({ color: '#f6f8ff', fog: false })), moonDir.toArray(), false);
+  halo('#c9d4ee', 46, moon.position.toArray(), 0.45);
+
+  // ================================================================ Mormor's house
+  const house = group(root);
+  const FRONT = 3.2; const wallH = 2.62;
+  // front wall pieces around the door and two windows (outer tar, inner limewash)
+  const spans = [[-4.5, -2.325, 0, wallH], [-2.325, -1.375, 2.0, wallH], [-1.375, 0.15, 0, wallH], [0.15, 1.05, 0, 0.56], [0.15, 1.05, 1.77, wallH], [1.05, 2.35, 0, wallH], [2.35, 3.25, 0, 0.72], [2.35, 3.25, 1.77, wallH], [3.25, 4.5, 0, wallH]];
+  for (const [x0, x1, y0, y1] of spans) {
+    box(house, M.tar, [x1 - x0, y1 - y0, 0.12], [(x0 + x1) / 2, (y0 + y1) / 2, FRONT + 0.03]);
+    box(house, M.limewash, [x1 - x0, y1 - y0, 0.1], [(x0 + x1) / 2, (y0 + y1) / 2, FRONT - 0.08]);
+  }
+  for (const [x, sill] of [[0.6, 0.56], [2.8, 0.72]]) {
+    const wh = 1.77 - sill; const wy = sill + wh / 2;
+    for (const [sx, sy, px, py] of [[1.06, 0.09, 0, 1.815], [1.06, 0.09, 0, sill - 0.045], [0.08, wh + 0.15, -0.49, wy], [0.08, wh + 0.15, 0.49, wy], [0.035, wh, x < 1 ? 0.2 : 0, wy]]) box(house, M.trim, [sx, sy, 0.1], [x + px, py, FRONT + 0.08]);
+    box(house, M.pale, [0.94, 0.05, 0.36], [x, sill - 0.02, FRONT - 0.22]);
+    const glass = put(house, new THREE.Mesh(new THREE.PlaneGeometry(0.9, wh), new THREE.MeshStandardMaterial({ color: '#cfe0ff', roughness: 0.05, transparent: true, opacity: 0.08, depthWrite: false })), [x, wy, FRONT + 0.02], false); glass.castShadow = false;
+    box(house, M.snow, [1.1, 0.05, 0.14], [x, sill - 0.01, FRONT + 0.14], false);
+  }
+  for (const [x, w] of [[-2.38, 0.11], [-1.32, 0.11]]) box(house, M.trim, [w, 2.1, 0.14], [x, 1.05, FRONT + 0.05]);
+  box(house, M.trim, [1.18, 0.12, 0.14], [-1.85, 2.07, FRONT + 0.05]);
+  const door = group(house, [-2.325, 0, FRONT - 0.02]);
+  box(door, std('#ffffff', { map: courses('#2f5a48', 'rgba(0,20,10,0.7)', 6, 15, true) }), [0.95, 2.0, 0.07], [0.475, 1.0, 0]);
+  ball(door, M.iron, 0.035, [0.84, 1.02, 0.06]); ball(door, M.iron, 0.035, [0.84, 1.02, -0.06]);
+  const wreath = put(door, new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.045, 8, 24), M.needle2), [0.475, 1.52, 0.07]); ball(door, M.red, 0.03, [0.475, 1.35, 0.11]); void wreath;
+  box(house, M.granite, [1.3, 0.1, 0.5], [-1.85, 0.05, FRONT + 0.3], false);
+  // gables, back wall, corner logs
+  for (const x of [-4.5, 4.5]) { box(house, M.tar, [0.14, 3.3, 6.4], [x, 1.65, 0]); for (const z of [-3.15, 3.2]) for (let y = 0.18; y < 2.6; y += 0.22) cyl(house, M.tar, 0.1, 0.1, 0.36, [x, y, z], 8).rotation.z = PI / 2; }
+  box(house, M.tar, [9, 2.45, 0.1], [0, 1.22, -3.28]);
+  // roof: flat deep snow level with the hill path, rolling down to the front eave
+  box(house, M.beam, [9.4, 0.16, 3.7], [0, TOP - 0.38, -1.45]);
+  box(house, M.snow, [9.5, 0.32, 3.85], [0, TOP - 0.16, -1.52]);
+  const slope = group(house, [0, TOP - 0.16, 0.4]); slope.rotation.x = Math.atan2(0.6, 3.1);
+  box(slope, M.snow, [9.5, 0.3, 3.16], [0, 0, 1.58]); box(slope, std('#4a3a26', { roughness: 1 }), [9.55, 0.12, 3.18], [0, -0.2, 1.58]);
+  cyl(house, M.snow, 0.16, 0.16, 9.45, [0, 2.8, 3.5], 12).rotation.z = PI / 2;
+  cyl(house, M.snow, 0.16, 0.16, 9.5, [0, TOP - 0.15, 0.42], 12).rotation.z = PI / 2;
+  for (let i = 0; i < 26; i++) { const x = -4.4 + i * 0.35; const len = 0.08 + 0.18 * rnd(31 + i)(); const ic = put(house, new THREE.Mesh(new THREE.ConeGeometry(0.022, len, 6), std('#dcebff', { roughness: 0.1, transparent: true, opacity: 0.8 })), [x, 2.72 - len / 2, 3.56], false); ic.rotation.x = PI; }
+  // chimney: rough granite round a real flue, with a step block on the south face
+  const ch = group(house, [2.3, 0, -2.6]);
+  for (const [w, d, x, z] of [[1.15, 0.2, 0, 0.425], [1.15, 0.2, 0, -0.425], [0.2, 0.65, 0.475, 0], [0.2, 0.65, -0.475, 0]]) {
+    box(ch, M.granite, [w, 1.2, d], [x, TOP + 0.6, z]); box(ch, M.snow, [w + 0.04, 0.07, d + 0.02], [x, TOP + 1.22, z], false);
+  }
+  box(ch, M.black, [0.75, 0.02, 0.65], [0, TOP + 0.02, 0], false);
+  box(ch, M.granite, [0.6, 0.45, 0.5], [0, TOP + 0.225, 0.78]); box(ch, M.snow, [0.56, 0.03, 0.46], [0, TOP + 0.455, 0.78], false);
+
+  // ---------------- the room
+  const room = group(house);
+  box(room, M.floor, [8.9, 0.06, 6.2], [0, -0.025, 0], false);
+  box(room, M.limewash, [8.9, 2.4, 0.08], [0, 1.2, -3.06], false);
+  box(room, M.limewash, [0.08, 2.4, 6.0], [4.34, 1.2, 0], false);
+  box(room, M.pale, [6.8, 0.06, 6.1], [0.95, 2.43, 0], false);
+  for (const z of [-1.9, -0.2, 1.5]) box(room, M.beam, [6.8, 0.15, 0.16], [0.95, 2.33, z], false);
+  // partition with a doorway into the dim side room
+  for (const [z0, z1, y0] of [[-3.0, -2.03, 0], [-1.18, 3.0, 0], [-2.03, -1.18, 1.9]]) box(room, M.limewash, [0.1, 2.4 - y0, z1 - z0], [-2.45, y0 + (2.4 - y0) / 2, (z0 + z1) / 2]);
+  box(room, M.blue, [0.8, 0.5, 1.9], [-3.9, 0.25, -1.4]); box(room, M.red, [0.7, 0.12, 1.2], [-3.9, 0.55, -1.1]); box(room, M.white, [0.6, 0.14, 0.4], [-3.9, 0.57, -2.1]);
+  // open hearth
+  const hearth = group(room, [2.3, 0, -3.0]);
+  for (const x of [-0.725, 0.725]) box(hearth, M.granite, [0.25, 1.55, 0.55], [x, 0.775, 0.28]);
+  box(hearth, M.granite, [1.7, 0.4, 0.55], [0, 1.35, 0.28]);
+  box(hearth, M.limewash, [1.45, 0.9, 0.5], [0, 2.0, 0.25]);
+  box(hearth, std('#17130f', { roughness: 1 }), [1.2, 1.15, 0.04], [0, 0.575, 0.01], false);
+  box(hearth, M.granite, [1.75, 0.12, 0.92], [0, 0.06, 0.46], false);
+  for (let i = 0; i < 3; i++) cyl(hearth, M.bark, 0.06, 0.06, 0.4, [-0.38, 0.18 + (i === 2 ? 0.11 : 0), 0.18 + (i === 1 ? 0.14 : i === 2 ? 0.07 : 0)], 10).rotation.z = PI / 2;
+  box(hearth, M.pale, [1.9, 0.07, 0.24], [0, 1.59, 0.5]);
+  for (const [x, m] of [[-0.55, M.red], [-0.1, M.green], [0.5, M.blue]]) { box(hearth, m, [0.13, 0.24, 0.05], [x, 1.4, 0.6]); box(hearth, m, [0.2, 0.09, 0.05], [x + 0.045, 1.25, 0.6]); box(hearth, M.white, [0.15, 0.05, 0.06], [x, 1.53, 0.6]); }
+  // table, bench, food
+  const table = group(room, [0.6, 0, -0.6]);
+  box(table, M.pale, [2.0, 0.07, 0.85], [0, 0.705, 0]);
+  for (const x of [-0.88, 0.88]) for (const z of [-0.32, 0.32]) box(table, M.pale, [0.09, 0.68, 0.09], [x, 0.34, z]);
+  box(table, M.pale, [1.9, 0.06, 0.3], [0, 0.4, -0.72]); for (const x of [-0.8, 0.8]) box(table, M.pale, [0.07, 0.38, 0.26], [x, 0.19, -0.72]);
+  box(table, M.red, [0.7, 0.006, 0.87], [-0.25, 0.745, 0]);
+  const bowl = group(table, [0.4, 0.74, 0.15]); cyl(bowl, M.blue, 0.11, 0.06, 0.09, [0, 0.045, 0]); cyl(bowl, M.white, 0.095, 0.095, 0.01, [0, 0.092, 0]); box(bowl, M.leather, [0.2, 0.015, 0.03], [0.08, 0.11, 0]).rotation.z = 0.35;
+  cyl(table, M.white, 0.055, 0.07, 0.2, [0.7, 0.84, -0.1]); const hd = put(table, new THREE.Mesh(new THREE.TorusGeometry(0.05, 0.012, 8, 16, PI), M.white), [0.765, 0.86, -0.1]); hd.rotation.z = -PI / 2;
+  // rocking chair with a sheepskin, basket
+  const chair = group(room, [1.15, 0, -2.2], 0.5);
+  box(chair, M.beam, [0.55, 0.05, 0.5], [0, 0.42, 0]); box(chair, M.beam, [0.55, 0.7, 0.05], [0, 0.8, -0.26]).rotation.x = -0.18; box(chair, M.wool, [0.44, 0.62, 0.05], [0, 0.76, -0.22]).rotation.x = -0.18;
+  for (const x of [-0.25, 0.25]) { const rk = put(chair, new THREE.Mesh(new THREE.TorusGeometry(0.7, 0.025, 6, 24, 1.0), M.beam), [x, 0.72, 0]); rk.rotation.set(0, PI / 2, 0); rk.rotateZ(-PI / 2 - 0.5); for (const z of [-0.2, 0.2]) box(chair, M.beam, [0.05, 0.38, 0.05], [x, 0.22, z]); }
+  const basket = group(room, [0.72, 0, -2.68]); cyl(basket, M.straw, 0.24, 0.18, 0.3, [0, 0.15, 0]); for (let i = 0; i < 4; i++) cyl(basket, M.bark, 0.05, 0.05, 0.34, [(i - 1.5) * 0.09, 0.32 + (i % 2) * 0.05, 0], 8).rotation.x = PI / 2 - 0.3;
+  // painted cupboard with rose painting
+  const cup = group(room, [-2.15, 0, 1.3], PI / 2);
+  box(cup, M.blue, [1.0, 1.9, 0.45], [0, 0.95, 0]); box(cup, M.red, [1.08, 0.1, 0.52], [0, 1.93, 0]);
+  for (const x of [-0.23, 0.23]) { box(cup, M.green, [0.38, 0.72, 0.02], [x, 1.32, 0.23]); box(cup, M.green, [0.38, 0.6, 0.02], [x, 0.48, 0.23]); for (let k = 0; k < 6; k++) { ball(cup, k % 2 ? M.red : M.white, 0.035 - k * 0.003, [x + cos(k * 1.1) * 0.09 * (k ? 1 : 0), 1.32 + sin(k * 1.1) * 0.13 * (k ? 1 : 0), 0.245], [1, 1, 0.3]); } ball(cup, M.brass, 0.022, [x * 0.3, 1.0, 0.25]); }
+  // rag rug in coloured stripes
+  const rug = canvas(256, 170, (g, w, h) => { const k = rnd(4); let y = 0; const cols = ['#8d3b3b', '#d9d2c2', '#3e5c7a', '#6d7a56', '#b7a074', '#d9d2c2']; while (y < h) { const t = 5 + k() * 12; g.fillStyle = cols[floor(k() * cols.length)]; g.fillRect(0, y, w, t); y += t; } grain(g, w, h, 500, k, 0.2); });
+  const rugM = put(room, new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.6), std('#fff', { map: rug, roughness: 1 })), [0.9, 0.012, 1.0], false); rugM.rotation.x = -PI / 2;
+  // pendant oil lamp, star in the window, pictures, shelf with plates
+  cyl(room, M.iron, 0.006, 0.006, 0.45, [0.6, 2.2, -0.6], 6); cyl(room, M.brass, 0.03, 0.16, 0.1, [0.6, 1.99, -0.6]); ball(room, glowMat('#fff1dc', 2.2), 0.05, [0.6, 1.9, -0.6]);
+  const star = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = PI / 2 + i * PI / 5; const k = i % 2 ? 0.065 : 0.17; star[i ? 'lineTo' : 'moveTo'](cos(a) * k, sin(a) * k); } star.closePath();
+  put(room, new THREE.Mesh(new THREE.ShapeGeometry(star), new THREE.MeshStandardMaterial({ color: '#fff', emissive: '#fff6ea', emissiveIntensity: 1.1, side: THREE.DoubleSide })), [0.6, 1.9, 3.0], false);
+  box(room, M.pale, [1.4, 0.04, 0.2], [-0.9, 1.55, -2.92]); for (let i = 0; i < 4; i++) { const pl = cyl(room, i % 2 ? M.blue : M.white, 0.13, 0.13, 0.02, [-1.4 + i * 0.34, 1.72, -2.97], 20); pl.rotation.x = PI / 2; }
+  box(room, M.beam, [0.06, 0.62, 0.82], [4.28, 1.45, 0.6]); box(room, std('#7f9ab5'), [0.02, 0.5, 0.7], [4.25, 1.45, 0.6]); box(room, M.white, [0.02, 0.14, 0.7], [4.245, 1.3, 0.6]);
+  box(room, M.iron, [0.03, 0.03, 0.18], [-1.2, 1.5, 3.04]);
+  // Christmas tree with paper hearts, straw stars and small lights
+  const tree = group(room, [3.6, 0, -1.2]);
+  cyl(tree, M.beam, 0.2, 0.17, 0.3, [0, 0.15, 0]);
+  spruce(tree, { ...M, needle: M.needle2 }, [0, 0.12, 0], 2.05, 61, 0);
+  const tq = rnd(62); const bulbs = glowMat('#fff0d6', 2.4);
+  for (let i = 0; i < 46; i++) {
+    const f = tq(); const y = 0.52 + f * 1.45; const rr = 0.5 * (1 - f * 0.82); const a = i * 2.4;
+    const at = [cos(a) * rr, y, sin(a) * rr];
+    if (i % 3 === 0) ball(tree, bulbs, 0.014, at);
+    else if (i % 3 === 1) { const h = group(tree, at, -a + PI / 2); const col = i % 2 ? M.red : M.white; for (const sx of [-1, 1]) ball(h, col, 0.03, [sx * 0.022, 0.012, 0], [1, 1, 0.25]); box(h, col, [0.048, 0.048, 0.012], [0, -0.008, 0]).rotation.z = PI / 4; }
+    else { const s = group(tree, at, -a + PI / 2); for (let k = 0; k < 3; k++) box(s, M.straw, [0.085, 0.008, 0.008], [0, 0, 0]).rotation.z = k * PI / 3; }
+  }
+  const topStar = put(tree, new THREE.Mesh(new THREE.ShapeGeometry(star), new THREE.MeshStandardMaterial({ color: '#d8c48a', side: THREE.DoubleSide, metalness: 0.4, roughness: 0.4 })), [0, 2.2, 0]); topStar.scale.setScalar(0.65); topStar.rotation.y = -0.9;
+
+  // ---------------- front yard
+  const rack = group(root, [1.55, 0, 3.7]);
+  for (const x of [-0.36, 0.36]) box(rack, M.beam, [0.06, 0.9, 0.4], [x, 0.45, 0]);
+  const log = (parent, pos, seed) => { const g = group(parent, pos); const rr = 0.055 + rnd(seed)() * 0.02; cyl(g, std('#d9d6cd'), rr, rr, 0.38, [0, 0, 0], 9).rotation.x = PI / 2; for (const s of [-1, 1]) cyl(g, M.pale, rr * 0.86, rr * 0.86, 0.012, [0, 0, s * 0.19], 9).rotation.x = PI / 2; return g; };
+  for (let row = 0; row < 3; row++) for (let i = 0; i < 5; i++) log(rack, [-0.27 + i * 0.135 + (row % 2) * 0.03, 0.08 + row * 0.115, 0], row * 9 + i);
+  const armful = group(root); for (let i = 0; i < 4; i++) { const l = log(armful, [0, (i > 1 ? 0.1 : 0), (i % 2) * 0.11], i + 3); l.rotation.y = PI / 2; }
+  const sled = group(root, [-3.1, 0, 3.58], 0.05); for (const x of [-0.2, 0.2]) { box(sled, M.iron, [0.025, 0.02, 1.3], [x, 0.02, 0.2]); box(sled, M.beam, [0.045, 0.95, 0.045], [x, 0.47, -0.15]).rotation.x = -0.1; } box(sled, M.beam, [0.46, 0.04, 0.3], [0, 0.42, 0.1]); box(sled, M.beam, [0.5, 0.04, 0.04], [0, 0.93, -0.2]);
+  const sheaf = group(root, [-3.0, 0, 6.0]); cyl(sheaf, M.beam, 0.03, 0.04, 1.8, [0, 0.9, 0], 8); const sq = rnd(5);
+  for (let i = 0; i < 120; i++) { const a = sq() * 6.3; const s = box(sheaf, M.straw, [0.008, 0.42, 0.008], [cos(a) * 0.06, 1.8 + sq() * 0.1, sin(a) * 0.06]); s.rotation.set(sin(a) * (0.35 + sq() * 0.5), 0, -cos(a) * (0.35 + sq() * 0.5)); }
+  cyl(sheaf, M.red, 0.07, 0.07, 0.06, [0, 1.72, 0], 12);
+  // woodshed, open at the front
+  const shed = group(root, [6.2, 0, 1.5], -0.5);
+  for (const x of [-1.45, 1.45]) box(shed, M.weathered, [0.1, 2.0, 2.0], [x, 1.0, 0]);
+  box(shed, M.weathered, [3.0, 1.8, 0.1], [0, 0.9, -1.0]);
+  const sr = group(shed, [0, 2.15, 0]); sr.rotation.x = -0.16; box(sr, M.roofDark, [3.4, 0.08, 2.5], [0, 0, 0]); box(sr, M.snow, [3.3, 0.16, 2.4], [0, 0.12, 0]);
+  for (let row = 0; row < 8; row++) for (let i = 0; i < 15; i++) log(shed, [-1.3 + i * 0.175, 0.09 + row * 0.14, -0.7], row * 31 + i);
+  for (const x of [1.75, 1.95]) { const s = box(shed, M.red, [0.07, 1.8, 0.025], [x - 0.3, 0.9, 1.05]); s.rotation.z = 0.08; }
+
+  // ---------------- the hamlet: six more buildings, none alike
+  const wm = (wall, roof) => ({ wall, roof, snow: M.snow, trim: M.trim });
+  // store house: two storeys of white clapboard, low roof, brick chimney, shop window
+  const store = group(root, [9, 0, 14]);
+  box(store, M.clap, [7, 5.6, 5.2], [0, 2.8, 0]);
+  gable(store, wm(M.clap, M.roofDark), 7, 5.2, 5.6, 6.4, 0.35);
+  for (const x of [-2.2, 0, 2.2]) windowAt(store, M, [x, 4.2, -2.63], 0.9, 1.1, PI, x ? '#2b3444' : '#fff0d8', x ? 1 : 0.8);
+  windowAt(store, M, [-1.5, 1.35, -2.63], 2.3, 1.3, PI); for (let i = 0; i < 5; i++) ball(store, std('#c79a62'), 0.14, [-2.4 + i * 0.45, 0.85, -2.72], [1.4, 0.8, 0.8]);
+  box(store, M.green, [1.0, 2.15, 0.08], [1.9, 1.08, -2.64]); box(store, M.green, [2.6, 0.34, 0.1], [-1.5, 2.35, -2.68]);
+  for (const z of [-1.4, 1.2]) windowAt(store, M, [-3.53, 4.2, z], 0.8, 1.0, -PI / 2, '#2b3444', 1);
+  box(store, M.brick, [0.8, 1.7, 0.8], [1.5, 6.55, 0]); box(store, M.snow, [0.86, 0.09, 0.86], [1.5, 7.44, 0], false); box(store, M.black, [0.45, 0.02, 0.45], [1.5, 7.5, 0], false);
+  // boathouse: red ochre boards, steep slate roof, doors to the water, jetty and rowboat
+  const boat = group(root, [-9.5, 0, 15.6], PI / 2);
+  box(boat, M.ochreRed, [5.4, 2.4, 3.6], [0, 1.2, 0]);
+  gable(boat, wm(M.ochreRed, M.slate), 5.4, 3.6, 2.4, 5.0, 0.3);
+  for (const z of [-0.62, 0.62]) { box(boat, M.weathered, [0.08, 2.0, 1.2], [-2.74, 1.0, z]); box(boat, M.trim, [0.1, 0.08, 1.2], [-2.76, 1.6, z]); }
+  windowAt(boat, M, [0.6, 1.4, 1.83], 0.55, 0.55, 0, '#2b3444', 1);
+  for (let i = 0; i < 10; i++) box(root, M.weathered, [1.3, 0.07, 0.38], [-9.5, -0.12, 18.6 + i * 0.42]);
+  for (let i = 0; i < 4; i++) for (const x of [-10.1, -8.9]) cyl(root, M.bark, 0.07, 0.07, 0.8, [x, -0.45, 18.7 + i * 1.25], 8);
+  const rowboat = group(root, [-6.6, 0.55, 16.6], 0.25);
+  const hull = put(rowboat, new THREE.Mesh(new THREE.SphereGeometry(0.5, 24, 12, 0, PI * 2, 0, PI / 2), std('#ffffff', { map: courses('#3c5e57', 'rgba(0,0,0,0.6)', 6, 22) })), [0, 0, 0]); hull.scale.set(3.0, 0.75, 1.1);
+  box(rowboat, M.trim, [2.8, 0.05, 0.07], [0, 0.38, 0]); for (const x of [-0.8, 0.8]) box(rowboat, M.beam, [0.08, 0.55, 1.1], [x, -0.28, 0]);
+  // farmhouse up the hill: ochre logs, tiled roof, glassed porch
+  const farm = group(root, [-15, 5.5, -11], 0.35);
+  box(farm, M.ochre, [9, 4.6, 5.6], [0, 1.9, 0]);
+  gable(farm, wm(M.ochre, std('#6a3b34')), 9, 5.6, 4.2, 6.6, 0.45);
+  for (const x of [-3.2, -1.2, 1.2, 3.2]) for (const y of [1.1, 3.1]) windowAt(farm, M, [x, y, 2.83], 0.8, 1.0, 0, (x < 0) === (y > 2) ? '#fff0d8' : '#2b3444', 0.9);
+  const porch = group(farm, [0.2, 0, 3.55]); box(porch, M.trim, [2.0, 0.5, 1.4], [0, 0.25, 0]); windowAt(porch, M, [0, 1.25, 0.7], 1.85, 1.5); for (const s of [-1, 1]) windowAt(porch, M, [s, 1.25, 0], 1.3, 1.5, s * PI / 2); box(porch, M.roofDark, [2.4, 0.1, 1.8], [0, 2.12, 0]).rotation.x = 0.14; box(porch, M.snow, [2.3, 0.12, 1.7], [0, 2.22, 0], false).rotation.x = 0.14;
+  box(farm, M.brick, [0.6, 1.2, 0.6], [-2, 6.6, 0]);
+  // goat barn: dry stone and turf
+  const barn = group(root, [9.5, 3.2, -7.5], -0.4);
+  box(barn, M.dry, [5, 2.4, 3.6], [0, 0.9, 0]);
+  gable(barn, wm(M.dry, std('#4a3a26', { roughness: 1 })), 5, 3.6, 2.1, 3.0, 0.3);
+  box(barn, M.weathered, [0.9, 1.5, 0.08], [-1.2, 0.75, 1.84]); box(barn, M.black, [0.4, 0.4, 0.06], [1.3, 1.2, 1.83], false);
+  // chapel on the headland: white wood, dark roof, steep tower
+  const chapel = group(root, [43, 4, 31], -0.7);
+  box(chapel, M.clap, [7, 4, 4.4], [0, 2, 0]); gable(chapel, wm(M.clap, M.roofDark), 7, 4.4, 4, 6.4, 0.3);
+  box(chapel, M.clap, [2.2, 7.4, 2.2], [-4.2, 3.7, 0]); put(chapel, new THREE.Mesh(new THREE.ConeGeometry(1.7, 6.2, 4), M.roofDark), [-4.2, 10.5, 0]).rotation.y = PI / 4; ball(chapel, M.brass, 0.18, [-4.2, 13.8, 0]);
+  for (const x of [-1.8, 0.2, 2.2]) windowAt(chapel, M, [x, 2.0, 2.23], 0.7, 1.8, 0, '#fff0d8', 1.4);
+  windowAt(chapel, M, [-5.33, 5.6, 0], 0.7, 1.2, -PI / 2, '#fff0d8', 1.8); windowAt(chapel, M, [-4.2, 5.6, 1.13], 0.7, 1.2, 0, '#fff0d8', 1.8);
+
+  // ---------------- trees: every one its own
+  spruce(root, M, [7.4, 1.7, -1.6], 9.0, 101, 1.15);
+  bareTree(root, M, [5.0, 0, 5.6], 3.4, 102, { spread: 0.85, bark: M.appleBark, lean: 0.12, fruit: { mat: M.apple, r: 0.045 } });
+  bareTree(root, M, [-4.4, 0, 6.8], 4.2, 103, { spread: 0.45, bark: M.rowanBark, fruit: { mat: M.berry, r: 0.03, cluster: 7 } });
+  pine(root, M, [10.2, 3.2, -4.8], 10, 0.12, 104);
+  const juniper = (pos, rr, seed) => { for (let i = 0; i < 7; i++) { const k = rnd(seed + i); const m = put(root, new THREE.Mesh(lumpy(rr * (0.35 + k() * 0.25), seed + i, 2), M.needle2), [pos[0] + (k() - 0.5) * rr, pos[1] + rr * 0.3 + k() * rr * 0.7, pos[2] + (k() - 0.5) * rr * 0.8]); m.scale.y = 1.5; } const s = put(root, new THREE.Mesh(lumpy(rr * 0.4, seed, 2), M.snow), [pos[0], pos[1] + rr * 1.4, pos[2]], false); s.scale.y = 0.35; };
+  juniper([4.4, TOP, -6.4], 0.8, 105); juniper([-9.5, 2.4, -7.5], 1.0, 130); juniper([13, 3.6, -4], 1.2, 140); juniper([-17, 4.5, -4], 1.4, 150);
+  for (const [x, z, h, ln, s] of [[-18, 16.4, 6, -0.25, 106], [-13.6, 17, 7, 0.1, 107], [-5.4, 17.2, 5.4, 0.3, 108]]) bareTree(root, M, [x, -0.1, z], h, s, { spread: 0.3, bark: M.alderBark, lean: ln, load: false });
+  const hillY = (x, z) => (z < -17 ? 7.8 : x < -9 ? 4.4 : x > 9 ? 3.4 : 3.4);
+  const fq = rnd(200);
+  for (let i = 0; i < 46; i++) {
+    const side = fq(); let x; let z;
+    if (side < 0.5) { x = -22 + fq() * 44; z = -13 - fq() * 14; } else if (side < 0.75) { x = -30 + fq() * 12; z = -10 + fq() * 18; } else { x = 14 + fq() * 14; z = -9 + fq() * 16; }
+    if (x < -9 && x > -21 && z > -17) { z -= 8; }
+    const h = 3 + fq() * 4.5;
+    if (i % 3 === 2) spruce(root, M, [x, hillY(x, z) - 0.8, z], h * 0.8, 300 + i, 0.6 + fq() * 0.5).rotation.z = (fq() - 0.5) * 0.08; else pine(root, M, [x, hillY(x, z) - 0.9, z], h, (fq() - 0.5) * 0.7, 300 + i);
+  }
+
+  // ---------------- fence, gate, switchback path
+  const fence = group(root, [0, TOP, -3.45]);
+  const GX0 = 0.75; const GX1 = 1.65;
+  for (const x of [-5.0, -4.15, -3.05, -2.0, -1.0, -0.1, 2.5, 3.7, 5.0]) { cyl(fence, M.rail, 0.04, 0.05, 0.84, [x, 0.42, 0], 8); ball(fence, M.snow, 0.055, [x, 0.86, 0], [1, 0.6, 1]); }
+  for (const x of [GX0, GX1]) cyl(fence, M.rail, 0.045, 0.055, 0.86, [x, 0.43, 0], 8);
+  for (const y of [0.34, 0.72]) { for (const [a, b] of [[-5.0, GX0], [GX1, 5.0]]) { cyl(fence, M.rail, 0.027, 0.027, b - a, [(a + b) / 2, y, 0], 7).rotation.z = PI / 2; } }
+  const gate = group(fence, [GX0, 0, 0]);
+  for (const y of [0.34, 0.72]) box(gate, M.rail, [0.86, 0.05, 0.04], [0.45, y, 0]); for (const x of [0.06, 0.45, 0.84]) box(gate, M.rail, [0.05, 0.66, 0.04], [x, 0.46, 0]); box(gate, M.iron, [0.1, 0.03, 0.06], [0.82, 0.75, 0.03]);
+  const path = [[-5.2, 0, 4.0], [-6.4, 0.3, 2.2], [-6.2, 1.2, -0.8], [-5.2, 1.9, -2.6], [-6.4, 2.7, -3.8], [-7.4, TOP, -5.0]];
+  const pathCurve = new THREE.CatmullRomCurve3(path.map((p) => V(...p)));
+  for (let i = 0; i <= 44; i++) {
+    const p = pathCurve.getPoint(i / 44); const t = pathCurve.getTangent(i / 44);
+    const s = box(root, M.snow, [1.0, 0.5, 0.46], [p.x, p.y - 0.22, p.z], false); s.rotation.y = Math.atan2(t.x, t.z);
+    if (i % 5 === 0) { const side = V(-t.z, 0, t.x).normalize().multiplyScalar(-0.62); cyl(root, M.rail, 0.04, 0.045, 0.9, [p.x + side.x, p.y + 0.4, p.z + side.z], 7); }
+    if (i % 11 === 3) ball(root, M.granite, 0.16, [p.x + 0.7, p.y + 0.05, p.z], [1, 0.7, 1]);
+  }
+  box(root, M.snow, [3.4, 0.04, 1.2], [-3.6, 0.01, 4.0], false);
+
+  // sleigh tracks that stay on the roof after the landing
+  const tracks = group(root);
+  const trackMat = std('#b9c4d6', { roughness: 0.95 });
+  const skid = new THREE.CatmullRomCurve3([V(0.9, TOP, 0.35), V(0.45, TOP, -0.9), V(0.1, TOP, -1.75), V(-0.6, TOP, -2.1)]);
+  const marks = [];
+  for (let i = 0; i <= 40; i++) {
+    const u = i / 40; const p = skid.getPoint(u); const t = skid.getTangent(u); const side = V(-t.z, 0, t.x).normalize();
+    for (const s of [-0.46, 0.46]) { const m = box(tracks, trackMat, [0.07, 0.006, 0.1], [p.x + side.x * s, TOP + 0.004, p.z + side.z * s], false); m.rotation.y = Math.atan2(t.x, t.z); marks.push([m, u]); }
+    if (i % 4 === 1) { const h = ball(tracks, trackMat, 0.055, [p.x + t.x * 1.6 + side.x * 0.2 * (i % 8 === 1 ? 1 : -1), TOP + 0.003, p.z + t.z * 1.6 + side.z * 0.2], [1, 0.08, 1.2]); marks.push([h, u]); }
+  }
+
+  // ================================================================ the sleigh (local: +z forward, floor 0.38)
+  const sleigh = group(root);
+  const paint = new THREE.MeshPhysicalMaterial({ color: '#6e1e22', roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.25 });
+  const cream = std('#e8dfc8'); const scrollBlue = std('#3f5f86');
+  box(sleigh, paint, [1.1, 0.07, 1.9], [0, 0.345, -0.1]);
+  const side = new THREE.Shape(); side.moveTo(-1.1, 0); side.lineTo(0.75, 0); side.quadraticCurveTo(1.08, 0.05, 1.12, 0.58); side.quadraticCurveTo(1.0, 0.42, 0.72, 0.3); side.quadraticCurveTo(0.2, 0.18, -0.2, 0.26); side.quadraticCurveTo(-0.62, 0.34, -0.72, 0.66); side.quadraticCurveTo(-0.86, 0.9, -1.12, 0.86); side.quadraticCurveTo(-1.0, 0.5, -1.1, 0);
+  for (const s of [-1, 1]) {
+    const w = put(sleigh, new THREE.Mesh(new THREE.ExtrudeGeometry(side, { depth: 0.055, bevelEnabled: false, curveSegments: 20 }), paint), [s * 0.55 + 0.028, 0.36, 0]); w.rotation.y = -PI / 2;
+    for (const [z, y, rr, m] of [[-0.8, 0.72, 0.13, cream], [-0.45, 0.55, 0.08, scrollBlue], [0.8, 0.52, 0.1, cream]]) { const sc = put(sleigh, new THREE.Mesh(new THREE.TorusGeometry(rr, 0.014, 6, 28, PI * 1.55), m), [s * 0.585, y, z]); sc.rotation.y = PI / 2; sc.rotation.z = 0.6; }
+    // iron runner with its bentwood curl
+    sleigh.add(limb([[s * 0.5, 0.035, -1.2, 0.022], [s * 0.5, 0.03, 0.6, 0.022], [s * 0.5, 0.12, 1.12, 0.022], [s * 0.5, 0.42, 1.28, 0.022], [s * 0.5, 0.58, 1.1, 0.018], [s * 0.5, 0.47, 0.98, 0.014]], M.iron, 8, 8));
+    for (const z of [-0.75, 0.0, 0.65]) cyl(sleigh, M.iron, 0.018, 0.018, 0.33, [s * 0.5, 0.19, z], 8);
+  }
+  box(sleigh, paint, [1.1, 0.5, 0.055], [0, 0.62, -1.08]).rotation.x = -0.12;
+  box(sleigh, paint, [1.1, 0.3, 0.055], [0, 0.53, 0.85]).rotation.x = 0.3;
+  box(sleigh, paint, [1.1, 0.045, 0.045], [0, 1.05, 0.92]);
+  for (const x of [-0.5, 0.5]) box(sleigh, paint, [0.04, 0.4, 0.04], [x, 0.85, 0.92]);
+  box(sleigh, paint, [1.02, 0.34, 0.46], [0, 0.55, -0.78]);
+  box(sleigh, M.wool, [0.96, 0.09, 0.44], [0, 0.755, -0.76]); box(sleigh, M.wool, [0.9, 0.42, 0.07], [0, 1.0, -1.02]).rotation.x = -0.14;
+  box(sleigh, std('#41527a', { roughness: 1 }), [0.5, 0.2, 0.4], [-0.25, 0.5, -0.3]);
+  box(sleigh, paint, [0.1, 0.04, 0.62], [0.62, 0.22, 0]); box(sleigh, paint, [0.1, 0.04, 0.62], [-0.62, 0.22, 0]);
+  const lanternAt = (parent) => { const g = group(parent); cyl(g, M.iron, 0.05, 0.06, 0.02, [0, -0.07, 0]); cyl(g, M.iron, 0.02, 0.065, 0.045, [0, 0.085, 0]); ball(g, glowMat('#ffe9c9', 2.6), 0.042, [0, 0, 0], [1, 1.3, 1]); for (let i = 0; i < 4; i++) box(g, M.iron, [0.008, 0.15, 0.008], [cos(i * PI / 2) * 0.052, 0.005, sin(i * PI / 2) * 0.052], false); const h = put(g, new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.006, 6, 16, PI), M.iron), [0, 0.11, 0]); void h; return g; };
+  const sleighLantern = lanternAt(sleigh); sleighLantern.position.set(-0.45, 1.17, 0.92);
+  const lantern = lanternAt(root);
+  // reins and traces
+  const rope = (len, rr, mat) => { const m = put(root, new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, 1, 6), mat), [0, 0, 0], false); return m; };
+  const lines = [rope(1, 0.012, M.leather), rope(1, 0.012, M.leather), rope(1, 0.012, M.leather), rope(1, 0.012, M.leather)];
+
+  // ================================================================ hand props
+  const sack = group(root);
+  const sg = lumpy(0.27, 81, 3); const body = put(sack, new THREE.Mesh(sg, M.sack), [0, 0.27, 0]); body.scale.set(0.95, 1.1, 0.9);
+  cyl(sack, M.sack, 0.1, 0.16, 0.14, [0, 0.58, 0]); const knot = put(sack, new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.018, 8, 20), M.red), [0, 0.57, 0]); knot.rotation.x = PI / 2;
+  const gifts = group(root);
+  for (const [x, z, w, h, d, m, rib, a] of [[0, 0, 0.28, 0.2, 0.24, M.blue, M.white, 0.2], [0.3, 0.12, 0.18, 0.3, 0.18, M.red, M.straw, -0.4], [-0.28, 0.16, 0.22, 0.13, 0.3, M.green, M.red, 0.7]]) { const g = group(gifts, [x, 0, z], a); box(g, m, [w, h, d], [0, h / 2, 0]); box(g, rib, [w + 0.006, h + 0.006, 0.035], [0, h / 2, 0]); box(g, rib, [0.035, h + 0.008, d + 0.006], [0, h / 2, 0]); }
+  const toySled = group(gifts, [0.05, 0, 0.42], 0.6); for (const x of [-0.08, 0.08]) box(toySled, M.red, [0.018, 0.03, 0.34], [x, 0.02, 0]); box(toySled, M.pale, [0.2, 0.02, 0.26], [0, 0.07, 0]);
+  const toyDeer = group(root);
+  const wood = std('#b9926a', { roughness: 0.6 });
+  toyDeer.add(limb([[0, 0.075, -0.05, 0.026], [0, 0.078, 0.045, 0.03]], wood, 10, 3));
+  for (const x of [-0.018, 0.018]) for (const z of [-0.045, 0.04]) cyl(toyDeer, wood, 0.008, 0.008, 0.065, [x, 0.032, z], 8);
+  toyDeer.add(limb([[0, 0.09, 0.045, 0.016], [0, 0.135, 0.07, 0.013]], wood, 8, 3)); toyDeer.add(limb([[0, 0.14, 0.065, 0.018], [0, 0.132, 0.11, 0.01]], wood, 8, 3));
+  for (const s of [-1, 1]) toyDeer.add(limb([[s * 0.008, 0.155, 0.065, 0.004], [s * 0.032, 0.185, 0.05, 0.004], [s * 0.034, 0.21, 0.072, 0.003]], M.beam, 6, 3));
+  const scarf = put(toyDeer, new THREE.Mesh(new THREE.TorusGeometry(0.02, 0.006, 6, 16), M.red), [0, 0.108, 0.055], false); scarf.rotation.x = PI / 2 - 0.4;
+  const carrot = group(root);
+  const cr = put(carrot, new THREE.Mesh(new THREE.ConeGeometry(0.026, 0.19, 12), std('#d9701f', { roughness: 0.6 })), [0, 0, 0.095]); cr.rotation.x = PI / 2;
+  for (let i = 0; i < 5; i++) { const l = box(carrot, std('#4f7a35'), [0.007, 0.007, 0.09], [(i - 2) * 0.009, 0.008 * (i % 2), -0.04]); l.rotation.set(0.12 * (i % 3), (i - 2) * 0.2, 0); }
+  const bell = group(root); const bb = put(bell, new THREE.Mesh(new THREE.SphereGeometry(0.045, 20, 14), M.brass), [0, 0, 0]); void bb; const loop = put(bell, new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.006, 8, 18), M.leather), [0, 0.065, 0]); box(bell, M.black, [0.06, 0.007, 0.008], [0, -0.02, 0.042], false); void loop;
+
+  // ================================================================ light, snow, puffs
+  const lamp = (color, intensity, dist, pos, parent = root) => { const l = new THREE.PointLight(color, intensity, dist, 1.6); l.position.set(...pos); parent.add(l); return l; };
+  const L = {
+    pendant: lamp('#ffe6c8', 1.4, 5.5, [0.6, 1.82, -0.6]), tree: lamp('#ffebd2', 0.9, 3.0, [3.1, 1.2, -0.8]), star: lamp('#fff0e0', 0.6, 2.2, [0.6, 1.75, 2.75]),
+    window: lamp('#f2f2f0', 0, 3.4, [0.2, 1.55, 1.7]), door: lamp('#f0eeea', 0, 4.0, [-1.85, 1.5, 2.2]), shop: lamp('#f2eee6', 2.0, 7, [7.5, 1.6, 10.6]),
+    hand: lamp('#ffe2c0', 0.8, 3.5, [0, 0, 0]), sleigh: lamp('#ffe2c0', 0.8, 3.5, [-0.45, 1.2, 1.0], sleigh),
+  };
+  const N = 3200; const flakes = new THREE.InstancedMesh(new THREE.SphereGeometry(0.012, 5, 4), new THREE.MeshBasicMaterial({ color: '#e4ecfb', transparent: true, opacity: 0.85 }), N);
+  flakes.frustumCulled = false; root.add(flakes);
+  const seeds = Array.from({ length: N }, (_, i) => { const k = rnd(1000 + i * 13); k(); return [k() * 26 - 13, k() * 11, k() * 26 - 11, k() * 6.3]; });
+  const puffTex = canvas(64, 64, (g) => { const gr = g.createRadialGradient(32, 32, 1, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,0.9)'); gr.addColorStop(0.5, 'rgba(255,255,255,0.4)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); });
+  const puffs = Array.from({ length: 48 }, () => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: puffTex, color: '#e8f0ff', transparent: true, depthWrite: false })); s.visible = false; root.add(s); return s; });
+
+  const m4 = new THREE.Matrix4(); const P = V();
+  const indoors = (x, y, z) => x > -4.8 && x < 4.8 && z > -3.5 && z < 3.7 && y < TOP + 0.05;
+  const update = (t, st) => {
+    sky.material.uniforms.uT.value = t; sky.material.uniforms.uA.value = st.aurora;
+    const n = floor(st.snow * N);
+    for (let i = 0; i < N; i++) {
+      const s = seeds[i];
+      const x = s[0] + sin(t * 0.5 + s[3]) * 0.25 + 0.15 * sin(t * 0.11 + s[3] * 3); const y = ((s[1] - t * 0.42) % 11 + 11) % 11; const z = s[2] + cos(t * 0.4 + s[3]) * 0.2;
+      const hide = i >= n || indoors(x, y, z) || (st.eye && st.eye.distanceToSquared(P.set(x, y, z)) < 7);
+      m4.makeScale(hide ? 0 : 1, hide ? 0 : 1, hide ? 0 : 1); m4.setPosition(x, y, z); flakes.setMatrixAt(i, m4);
+    }
+    flakes.instanceMatrix.needsUpdate = true;
+    puffs.forEach((s, i) => { const p = st.puffs[i]; s.visible = !!p; if (p) { s.position.copy(p.p); s.scale.setScalar(p.s); s.material.opacity = p.k; } });
+    for (const [m, u] of marks) m.visible = u <= st.tracks;
+    door.rotation.y = st.door * 1.55; gate.rotation.y = st.gate * 1.65;
+  };
+
+  return { group: root, update, sleigh, sleighLantern, lantern, lines, sack, gifts, toyDeer, carrot, bell, armful, lights: L };
+}

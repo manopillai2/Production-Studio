@@ -1,0 +1,63 @@
+{
+ "name": "aksel",
+ "seed": 19,
+ "macro": {
+  "gender": 1,
+  "age": 0.17,
+  "height": 0.65,
+  "muscle": 0.35,
+  "weight": 0.3,
+  "proportions": 0.65,
+  "race": {
+   "caucasian": 0.4,
+   "asian": 0,
+   "african": 0.6
+  }
+ },
+ "targets": {
+  "head/head-oval": 0.35,
+  "mouth/mouth-angles-up": 0.25
+ },
+ "skin": "young_african_male/young_african_male.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow006/eyebrow006.mhclo",
+ "tints": {
+  "eyebrows": "#241611"
+ },
+ "outfit": {
+  "top": {
+   "colour": "#3a3a3e",
+   "kind": "knit",
+   "band": "#a4532e",
+   "thick": 0.02
+  },
+  "trousers": {
+   "colour": "#55585c",
+   "thick": 0.018
+  },
+  "boots": {
+   "colour": "#16181a",
+   "rough": 0.25,
+   "height": 0.75
+  },
+  "hair": {
+   "type": "curls",
+   "colours": [
+    "#1d120c",
+    "#2a1a10"
+   ],
+   "length": 0.032,
+   "count": 2600,
+   "hairline": 0.018
+  },
+  "scarf": {
+   "colours": [
+    "#a4532e",
+    "#e8dfc9"
+   ]
+  }
+ }
+}

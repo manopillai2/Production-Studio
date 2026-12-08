@@ -48,3 +48,13 @@ version4.mjs; segmented render 7,293 s (low memory); delivered. See projects/ep2
 - Built in an isolated copy: database from `storage/studio.branch-full.sqlite` (ep 39 shots identical in `storage-ep41` and the old-laptop snapshot), media from `media-full-original` plus `storage/media`, own port and client build. Live database not changed. No shot or engine edits. No 4K, no paid calls.
 - check-all, nothing fixed: quality 5 (repeated framing 8, 18, 31, 32; short shot 29), clearance 5 cm hand contacts (28, 32, 33), motion 8 shots (foot slides on the train ride 20-23 and 28, head turns up to 276 deg/s, copy motion 4).
 - Not verified: frame-for-frame match with the 3 Dec 4K; full watch with sound. Warm light is as originally made (predates the near-white rule).
+
+## 7 Dec 2026: preview v2 from the user's feedback on v1 (Sonnet only; no helpers, no paid calls, no 4K)
+- Register: 1 mouth (new ids mira9/leo9, singer faces lens) 2 continuity (three standing places, two shown walks) 3 cat (alive9) 4 tree (felt tree of v1-v4, card 178) 5 warm-white light 6 full review including train.
+- Direction: v7/make-direction.cjs builds v7/direction.mjs from v6. Engine (all opt-in): Toon.js, SceneEngine.js (one line), Tree5Pet.js, Xmas5.js, Xmas.js, patch-v7-engine.cjs.
+- Delivered storage/media/previews/episode-39/preview-v2.mp4 (117.58 s). Built in a temporary copy of storage (port 5190); the live database does not hold episode 39.
+- Checks (draft 7; final differs only in shot 1 gaze): clearance clean; quality 1 (shot 29 short, 1.06 s); motion 3 (Leo "foot slide" 7/52/43 cm while seated in the moving train); camera: Leo's head hidden 20.87-21.04 s; lip sync median 0.60, 4 of 34 lines under 0.5 (Mommy lines 1, 9, 21, 23); light R/B median 1.24. Hand-world list: Leo's arms cross the bell and box he holds (not re-judged).
+- Not verified: full watch with sound; the stroking hand may still show a very small gap; no older episode re-rendered after the engine edits (all gated by new flags or ids).
+
+## 8 Dec 2026: ep 39 4K final
+User asked for 4K with updated intro and outro cards. Approval 26796f21c7d8852e357b; 2 browsers, 320 s; release gate 9/9. Report: projects/ep21-23-christmas-tree/v7/FINAL-REPORT.md. Not published, not committed.

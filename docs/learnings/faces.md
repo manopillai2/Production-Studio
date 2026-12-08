@@ -138,3 +138,19 @@
 - (ep 42 final) Thumbnail "all eyes open": do not hunt for a blink-free second; render the engine frame with `face.pose(..., forceClose = 0)` on every character (film unchanged). A `forceClose` value also skips the mood eyelids.
 - (ep 42) Switching a character's lids off to hide a defect removes blinking: fix the real layer and restore the lids.
 - (ep 42) A "bye" the song does not sing can be mouthed silently; say it is silent.
+
+## Ep 39 v7 (7 Dec 2026, user: "mouth is breaking" again, same character family as ep 5)
+- Every toon id with `jaw: true` carries the broken mouth: mira5 / leo5 did. New ids `mira9` / `leo9` (no jaw, mouth7 + mouth9) plus `eyes9`. Still to check before any reuse: mira_den, leo_den, holly6, sunny6, holly7, sunny7.
+- Fixing a fault on one film means checking every other id that shares the code at that time, not waiting for the user to see it again.
+- The studio mouth also looks broken seen side-on. A singer turns to the lens for sung lines: scale the body yaw down and move the gaze to 'front' just after the line starts (ease about 1.1 s, 0.7 s snapped the head).
+- An upward gaze with eyes9 low lids reads as smug: keep gaze targets near eye height in close shots.
+
+## Ep 44 Jingle Bells (7 Dec 2026): lip-sync on our local characters
+- **Word times alone are not lip-sync.** Visemes timed only from faster-whisper words on the full mix measured lead-singer correlation median 0.32, lags up to 0.2 s. Blending in the vocal-band loudness (about half word shape, half loudness on `viseme_aa`, lips read 0-90 ms ahead, closed when the voice is silent, lips-together shapes kept) gave median 0.77, worst full line 0.54. Check: `projects/ep44-jingle-bells/checks/lips-contacts.js`.
+- A transcriber can place a whole line 0.4 s early (line "Jingle all the way", third chorus). Find it with the per-line correlation, then read the real entry from the loudness and override it in `music/engine-data.mjs`.
+- A lip check must read the mesh that has the `viseme_*` keys; the first morph mesh of these characters is not the mouth and the check silently passed.
+- Children sing only once they are aboard and not while walking to a task; a line they join late will measure low for them and that is expected.
+
+## Singing mouth on MakeHuman faces (ep 45 v2, 8 Dec 2026)
+- Visemes and jawOpen add up: at viseme 0.96 plus jaw 0.84 the tongue stuck out. Scale visemes by 0.6, keep jawOpen at 0.34 or less, darken the tongue material. Checked on close crops, not correlated to loudness.
+- A bearded singer under a hat reads stern: raise the inner brows (about 0.3), open the eyes a little (0.2) and keep some smile while singing.

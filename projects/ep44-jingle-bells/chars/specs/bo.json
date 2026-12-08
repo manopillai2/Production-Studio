@@ -1,0 +1,29 @@
+{
+ "name": "bo",
+ "label": "bo",
+ "height": 1.08,
+ "headRatio": 0.38,
+ "hipRatio": 0.27,
+ "hair": "curly",
+ "sleeves": "long",
+ "legs": "long",
+ "accessories": [
+  "cap",
+  "scarf"
+ ],
+ "colors": {
+  "skin": "#9a6242",
+  "noseSkin": "#8e5738",
+  "hair": "#1a100a",
+  "brow": "#1a100a",
+  "eyes": "#2b180c",
+  "top": "#ef8a3a",
+  "bottom": "#2f8f6b",
+  "shoes": "#f5f1e8",
+  "accent": "#c8323c",
+  "lips": "#8a3d3c",
+  "cheek": "#c96e5c",
+  "scarf": "#2f5fc0",
+  "mittens": "#2f5fc0"
+ }
+}

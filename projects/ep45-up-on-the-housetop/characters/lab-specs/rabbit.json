@@ -1,0 +1,20 @@
+{
+ "name": "rabbit",
+ "label": "Rabbit (four legs)",
+ "animal": "bunny",
+ "body": "quad",
+ "height": 0.56,
+ "headRatio": 0.5,
+ "legRatio": 0.17,
+ "colors": {
+  "skin": "#e9ddd2",
+  "muzzle": "#ffffff",
+  "ears": "#e9ddd2",
+  "earInner": "#ffb3c1",
+  "shoes": "#ffffff",
+  "eyes": "#5b3a8a",
+  "brow": "#b9a597",
+  "nose": "#ff8fa3",
+  "cheek": "#ffb0b8"
+ }
+}

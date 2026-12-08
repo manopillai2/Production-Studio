@@ -1,0 +1,23 @@
+{
+ "name": "bunny",
+ "label": "Bunny",
+ "animal": "bunny",
+ "height": 0.92,
+ "headRatio": 0.43,
+ "legs": "long",
+ "collar": true,
+ "colors": {
+  "skin": "#f6eee6",
+  "muzzle": "#ffffff",
+  "ears": "#f6eee6",
+  "earInner": "#ffb3c1",
+  "top": "#f6eee6",
+  "bottom": "#f6eee6",
+  "shoes": "#f6eee6",
+  "eyes": "#5b3a8a",
+  "brow": "#b9a597",
+  "nose": "#ff8fa3",
+  "accent": "#3e8bf0",
+  "cheek": "#ffb0b8"
+ }
+}

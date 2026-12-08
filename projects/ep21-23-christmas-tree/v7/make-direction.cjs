@@ -86,3 +86,41 @@ ed('[B[0], 0.42, B[2] + 0.3], s: 0.65', '[B[0] + 0.05, 0.2, B[2] + 0.45], s: 0.5
 block('Leo hurries to the blue box', chain(['yaw: 0.0, elev: 0.08, fov: 42', 'yaw: 0.75, elev: 0.12, fov: 42'], ['yaw: 0.0, elev: 0.1, fov: 42', 'yaw: 0.7, elev: 0.14, fov: 42']));
 fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
 console.log('corner and train adjusted');
+// draft 3 review: Leo hidden behind Mommy on the walk -> she passes BEHIND him; blue box in front of the kitten -> moved right of the tree;
+// stroking hand short of the fur; walk-shot camera showed the room corner
+t = t.split('[-1.45, 0, -2.25]').join('[-1.38, 0, -1.95]').split('[-2.1, 0, -1.75]').join('[-2.05, 0, -2.35]');
+ed('to: [-1.45, 0.025, -2.25]', 'to: [-1.38, 0.025, -1.95]'); ed('to: [-2.1, 0.025, -1.75]', 'to: [-2.05, 0.025, -2.35]');
+ed('const BASK = [-0.85, 0, -2.5];', 'const BASK = [-0.82, 0, -2.3];');
+t = t.split('BASK2[0] - 0.12, 0.3').join('BASK2[0] - 0.06, 0.28').split('BK[0] - 0.12, 0.3').join('BK[0] - 0.06, 0.28');
+block('Leo hurries to the blue box', chain(['yaw: 0.75, elev: 0.12', 'yaw: 0.4, elev: 0.12'], ['yaw: 0.7, elev: 0.14', 'yaw: 0.36, elev: 0.14']));
+// kitten act: the blue box stands right of the tree; singers: Mommy turns to the lens for her sung lines (side-on lips looked broken)
+ed('for (const s of shots) for (const a of s.actors) if (a.kitten5) a.kitten5.t0 = s.start_override;', `for (const s of shots) for (const a of s.actors) if (a.kitten5) a.kitten5.t0 = s.start_override;
+shots.forEach((s, i) => { if (i >= 24) for (const e of s.setting.equipment) if (e.type === 'gift5' && e.color === '#2E5FA8') e.pos = [0.45, 0.03, -2.0]; });
+for (const s of shots) {
+  const D = s.end_override - s.start_override; const sung = L.reduce((n, l) => n + Math.max(0, Math.min(l.end, s.end_override) - Math.max(l.start, s.start_override)), 0);
+  const m = s.actors.find((a) => a.toon === 'mira9'); if (!m || m.sing5 === false || m.motion || sung < D * 0.4) continue;
+  m.rot = [0, r2((m.rot?.[1] ?? 0) * 0.45), 0];
+  const first = m.gaze?.[0]?.to ?? 'front'; const first_t = Math.max(0, L.find((l) => l.end > s.start_override + 0.2).start - s.start_override);
+  m.gaze = first === 'front' ? [{ t: 0, to: 'front', ease: 0.75 }] : [{ t: 0, to: first, ease: 0.75 }, { t: r2(first_t + 0.35), to: 'front', ease: 0.7 }];
+}`);
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
+console.log('draft 3 fixes in');
+// draft 4 review: the stroke stopped short of the fur
+t = t.split('[-1.38, 0, -1.95]').join('[-1.25, 0, -1.98]').split('[-2.05, 0, -2.35]').join('[-1.95, 0, -2.38]');
+ed('to: [-1.38, 0.025, -1.95]', 'to: [-1.25, 0.025, -1.98]'); ed('to: [-2.05, 0.025, -2.35]', 'to: [-1.95, 0.025, -2.38]');
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
+// draft 5 checks: Mommy walked through the basket (her line now runs in front of it); her head snapped in shot 19; the stroking hand was held back by `short`
+t = t.split('[-1.95, 0, -2.38]').join('[-1.95, 0, -1.55]'); ed('to: [-1.95, 0.025, -2.38]', 'to: [-1.95, 0.025, -1.55]');
+ed("{ t: r2(first_t + 0.35), to: 'front', ease: 0.7 }", "{ t: r2(first_t + 0.35), to: 'front', ease: 1.15 }");
+t = t.split("hz: 0.6 }, short: 0.7").join("hz: 0.6 }, short: 0.05").split("hz: 0.4 }, short: 0.7").join("hz: 0.4 }, short: 0.05");
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
+// draft 6: Leo a little closer for the stroke; Mommy looks forward through the 1.6 s toy-train shot (head snapped)
+t = t.split('[-1.25, 0, -1.98]').join('[-1.18, 0, -1.98]'); ed('to: [-1.25, 0.025, -1.98]', 'to: [-1.18, 0.025, -1.98]');
+ed("if (shots.length !== 37)", "{ const m = shots[18].actors.find((a) => a.toon === 'mira9'); m.gaze = [{ t: 0, to: 'front', ease: 0.75 }]; }\nif (shots.length !== 37)");
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
+// draft 7: the opening upward look made Leo's lids read as smug
+ed('[[0.1, 1.2, -2.6], 0.9]', '[[0.1, 0.6, -2.6], 0.9]');
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);
+// 4K: the title card covered Leo's eyes in shot 1 -> the camera leaves the top of the frame free for the title
+ed("if (shots.length !== 37)", "for (const k of shots[0].camera.keys) { k.top = 0.1; k.bottom = 0.1; k.zoom = 1; k.look = { a: 0, h: 0.68 }; k.zoom = 1.12; }\nif (shots.length !== 37)");
+fs.writeFileSync(path.join(__dirname, 'direction.mjs'), t);

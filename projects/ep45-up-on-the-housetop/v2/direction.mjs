@@ -1,0 +1,61 @@
+// Shot list of "Up on the Housetop" version 2, "The House in the Hill": cameras and light only; the performance is client/src/engine/Hill45.js.
+// usage: STUDIO_URL=http://localhost:5191 node projects/ep45-up-on-the-housetop/v2/direction.mjs   (v1 shots: ../direction.mjs)
+import fs from 'node:fs';
+const B = process.env.STUDIO_URL || 'http://localhost:5175'; const EP = 45;
+const T = JSON.parse(fs.readFileSync(new URL('../music/timing.json', import.meta.url)));
+const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${u}: ${j.error}`); return j; };
+const grade = (o) => ({ exposure: 1.0, sat: 1.05, contrast: 1.05, temp: 0, shadows: '#06080c', highlights: '#ffffff', vignette: 0.24, bloom: 0.28, threshold: 0.9, ...o });
+const HQ = { ss: 2, samples: 8, shadow: 4096, ao: 0.45, aoR: 0.35, env: false, aniso: 16 };
+const OUT = { preset: 'day', cine: { hemi: { sky: '#d3d8e4', ground: '#e8e6e4', i: 0.6 }, sun: { color: '#fffaf3', i: 1.85, pos: [0.58, 0.57, 0.58] }, rim: { color: '#eef2fb', i: 0.75 }, env: 0.32, bg: '#1e2b45' }, grade: grade({ temp: 0.05 }), hq: HQ };
+const IN = { preset: 'day', cine: { hemi: { sky: '#eef1f7', ground: '#cfcbc4', i: 0.8 }, sun: { color: '#f4f7ff', i: 0.5, pos: [0.4, 0.7, 0.6] }, rim: { color: '#e6eeff', i: 0.3 }, env: 0.3, bg: '#1e2b45' }, grade: grade({ vignette: 0.18 }), hq: HQ };
+const S = [];
+const sh = (t, title, from, look, o = {}) => { const { light = OUT, transition = 'cut', ...cam } = o; S.push({ t, title, cam: { from, look, ...cam }, light, transition }); };
+sh(0.0, '1 The hamlet across the fjord', [-3, 7.5, 48], [0, 3.0, 0], { fov: 29, to: [-2.8, 7.3, 45.6] });
+sh(4.0, '2 A little girl at the window', [-0.3, 1.1, 7.2], [0.5, 1.0, 3.2], { fov: 42, to: [-0.15, 1.1, 6.5] });
+sh(8.18, '3 Ho ho ho: Santa sails in', [1.25, 2.05, 1.55], [0, 1.55, -0.7], { frame: 'sleigh', fov: 40, to: [0.95, 1.95, 1.45] });
+sh(12.72, '4 Along the shore', [-4, 2.5, 30], [0, 0.6, 0], { frame: 'pan', fov: 30 });
+sh(17.0, '5 Click, click, click on the store roof', [3.4, 7.9, 20.4], [7.6, 7.0, 14.2], { fov: 40 });
+sh(21.16, '6 Down the store chimney, seen from her window', [2.6, 9.0, 5.6], [10.0, 7.05, 14.2], { fov: 24, to: [2.9, 9.0, 5.9] });
+sh(25.4, '7 Three faces follow the sleigh', [0.6, 1.2, 5.6], [0.6, 1.1, 3.0], { fov: 36, to: [0.6, 1.2, 5.3] });
+sh(27.46, '8 The reindeer pause', [-6.0, 6.2, 4.5], [-1.4, 4.2, -1.7], { fov: 38 });
+sh(32.08, '9 Out jumps Santa', [0.3, 4.65, 2.9], [0, 4.5, 0], { frame: 'santa', x0: 0.1, fov: 40 });
+sh(36.34, '10 Into the chimney', [2.9, 5.35, -6.4], [2.3, 4.7, -2.3], { fov: 32, to: [2.8, 5.3, -6.0] });
+sh(40.6, '11 Out of the hearth', [2.75, 1.05, 0.45], [2.3, 0.85, -2.3], { fov: 44, light: IN });
+sh(43.1, '12 Christmas joys', [3.4, 1.25, 2.0], [2.7, 1.1, -1.0], { fov: 42, light: IN });
+sh(45.08, '13 They see each other', [3.95, 1.42, 2.9], [1.2, 1.02, 0.85], { fov: 52, light: IN });
+sh(49.44, '14 He walks to her and kneels', [3.1, 1.22, 3.0], [1.1, 0.85, 0.75], { fov: 50, light: IN });
+sh(54.28, '15 Click, click, click on his knee', [2.2, 0.98, 2.2], [1.0, 0.76, 0.75], { fov: 40, light: IN });
+sh(58.18, '16 A present from Saint Nick', [2.05, 1.1, 2.0], [1.0, 0.84, 0.78], { fov: 38, light: IN, to: [1.9, 1.08, 1.88] });
+sh(62.46, '17 Her own idea: the carrot', [-1.55, 1.15, 0.85], [0.9, 0.75, 0.2], { fov: 42, light: IN });
+sh(66.4, '18 Aksel opens the door', [0.0, 1.55, -1.65], [-0.35, 0.9, 2.0], { fov: 52, light: IN });
+sh(70.8, '19 Out into the night', [1.6, 1.55, 9.0], [-2.8, 0.9, 3.9], { fov: 40, to: [1.2, 1.55, 8.7] });
+sh(78.0, '20 Up the hill to the team', [-6.2, 5.6, -0.4], [-3.5, 4.3, -3.9], { fov: 44, transition: 'dissolve' });
+sh(81.0, '21 Silence: Lyng lifts her head', [-5.45, 4.62, -2.55], [-3.55, 4.4, -3.4], { fov: 36, to: [-5.3, 4.6, -2.62] });
+sh(83.0, '22 The carrot through the rails', [-5.55, 4.55, -2.75], [-3.6, 4.25, -3.35], { fov: 34 });
+sh(87.2, '23 Everyone at the fence', [-8.5, 7.5, 4.0], [-2.7, 4.1, -3.4], { fov: 34, to: [-8.1, 7.3, 3.6] });
+sh(91.08, '24 Lyng takes the carrot', [-5.3, 4.55, -2.5], [-3.5, 4.28, -3.35], { fov: 36 });
+sh(95.62, '25 Aksel strokes her neck', [-5.0, 5.2, -1.9], [-2.9, 4.4, -3.45], { fov: 38 });
+sh(100.4, '26 Three paws, three stamps', [-5.6, 4.1, -0.9], [-3.4, 4.15, -2.9], { fov: 46 });
+sh(104.06, '27 The sleigh bell', [-2.1, 5.05, -6.3], [-2.3, 4.45, -3.9], { fov: 34 });
+sh(108.3, '28 To the gate', [3.6, 4.9, -6.8], [-0.6, 4.3, -3.9], { fov: 42 });
+sh(112.0, '29 Through the gate', [0.1, 4.95, -0.3], [1.15, 4.35, -3.4], { fov: 42 });
+sh(114.98, '30 Up into the sleigh', [1.9, 4.95, 2.2], [-0.4, 4.7, -1.7], { fov: 40 });
+sh(121.4, '31 Lift off', [-7.4, 6.0, 2.4], [-2.6, 4.7, -2.4], { fov: 46 });
+sh(123.5, '32 Over their heads', [-1.6, 5.9, 4.6], [-3.5, 4.6, -3.9], { fov: 25 });
+sh(127.98, '33 Once past the chapel', [-4, 2.2, 17.5], [30, 10.5, 40], { fov: 40 });
+sh(132.34, '34 One slow wave', [-1.25, 1.95, 1.5], [0, 1.55, -0.7], { frame: 'sleigh', fov: 40 });
+sh(137.18, '35 The bell calls after him', [-2.4, 4.6, -1.2], [-3.4, 4.5, -3.9], { fov: 44 });
+sh(141.08, '36 Home', [-1.2, 4.9, -6.9], [-5.0, 4.3, -4.2], { fov: 42 });
+sh(145.36, '37 Round the corner and in', [1.8, 1.55, 8.8], [-2.6, 0.95, 4.0], { fov: 40, transition: 'dissolve' });
+sh(152.0, '38 Her toy from the table', [2.35, 1.3, -1.55], [0.2, 0.8, 0.35], { fov: 48, light: IN });
+sh(159.5, '39 To the window', [1.3, 1.12, 3.02], [0.35, 0.72, 1.0], { fov: 50, light: IN, look2: [0.5, 0.68, 2.4] });
+sh(164.5, '40 The house in the hill', [0.6, 1.1, 5.2], [0.6, 1.0, 3.2], { fov: 38, to: [3.5, 10, 33], look2: [0, 3.0, 0], fov2: 36, crane: 1.0 });
+
+const lineAt = (t) => { let k = 0; T.lines.forEach((l, i) => { if (l.start <= t + 0.5) k = i; }); return k; };
+const r2 = (x) => Math.round(x * 1000) / 1000;
+const shots = S.map((v, k) => { const end = S[k + 1]?.t ?? T.duration; if (end - v.t < 1.2) throw new Error(`short shot ${v.title}`); const i = lineAt(v.t);
+  return { title: v.title, line_from: i, line_to: i, start_override: r2(v.t), end_override: r2(end), setting: { hill: true }, actors: [], camera: { hill: v.cam, dof: 'off', transition: v.transition }, lighting: v.light }; });
+if (process.env.DRY) { console.log(shots.length, 'shots'); process.exit(0); }
+for (const o of (await call('GET', `/api/episodes/${EP}`)).scene_shots || []) await call('DELETE', `/api/scene-shots/${o.id}`);
+for (const s of shots) { const c = await call('POST', `/api/episodes/${EP}/scene-shots`, { title: s.title }); await call('PUT', `/api/scene-shots/${c.id}`, s); }
+console.log('shots', shots.length, 'episode', EP);

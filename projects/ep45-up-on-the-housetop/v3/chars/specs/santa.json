@@ -1,0 +1,106 @@
+{
+ "name": "santa",
+ "seed": 41,
+ "macro": {
+  "gender": 1,
+  "age": 0.84,
+  "height": 0.75,
+  "muscle": 0.7,
+  "weight": 0.68,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "nose/nose-volume-incr": 0.35,
+  "nose/nose-point-width-incr": 0.8,
+  "head/head-oval": 0.4,
+  "cheek/l-cheek-bones-incr": 0.5,
+  "cheek/r-cheek-bones-incr": 0.5,
+  "mouth/mouth-angles-up": 1,
+  "cheek/l-cheek-volume-incr": 0.55,
+  "cheek/r-cheek-volume-incr": 0.55,
+  "head/head-round": 0.8
+ },
+ "skin": "old_caucasian_male/old_caucasian_male.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "fur": "#f7f4ee",
+ "outfit": {
+  "top": {
+   "colour": "#c8242e",
+   "kind": "weave",
+   "thick": 0.026,
+   "smooth": 24,
+   "belly": 0.04,
+   "trim": true,
+   "collar": 0.022
+  },
+  "trousers": {
+   "colour": "#5d5249",
+   "thick": 0.026
+  },
+  "skirt": {
+   "colour": "#c8242e",
+   "hem": 0.4,
+   "grow": 0.05,
+   "flare": 0.22,
+   "follow": 0.62,
+   "trim": true,
+   "trimR": 0.024
+  },
+  "boots": {
+   "colour": "#4a2d1b",
+   "height": 0.85,
+   "trim": true
+  },
+  "gloves": {
+   "colour": "#53331f"
+  },
+  "frontTrim": true,
+  "belt": {
+   "colour": "#3a2415",
+   "bell": true
+  },
+  "hood": {
+   "colour": "#c8242e"
+  },
+  "hat": {
+   "type": "softcap",
+   "colour": "#c8242e"
+  },
+  "lapels": true
+ },
+ "beard": {
+  "length": 0.25,
+  "count": 3600,
+  "colours": [
+   "#eeece8",
+   "#dedbd3",
+   "#cfcbc2",
+   "#f6f4f0"
+  ]
+ },
+ "headHair": {
+  "length": 0.13,
+  "count": 1500,
+  "hairline": 0.075,
+  "colours": [
+   "#e9e6e0",
+   "#d6d2c9"
+  ]
+ },
+ "whiteBrows": {
+  "colours": [
+   "#f2f0ec",
+   "#e4e1da"
+  ]
+ },
+ "toon": {
+  "eyes": 1.3
+ }
+}

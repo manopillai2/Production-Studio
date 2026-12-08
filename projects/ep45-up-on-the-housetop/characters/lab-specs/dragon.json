@@ -1,0 +1,26 @@
+{
+ "name": "dragon",
+ "label": "Baby dragon",
+ "animal": "dragon",
+ "height": 0.9,
+ "headRatio": 0.44,
+ "legs": "long",
+ "wings": true,
+ "colors": {
+  "skin": "#59c98a",
+  "muzzle": "#fff2b8",
+  "ears": "#59c98a",
+  "earInner": "#ffd37a",
+  "top": "#59c98a",
+  "bottom": "#59c98a",
+  "shoes": "#3fae72",
+  "tail": "#59c98a",
+  "eyes": "#7a3fb0",
+  "brow": "#2f8a57",
+  "nose": "#2f8a57",
+  "accent": "#ffb23f",
+  "horn": "#ffe9b0",
+  "wing": "#ffc766",
+  "cheek": "#ff9d8a"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "name": "jingle",
+ "label": "jingle",
+ "height": 1.55,
+ "headRatio": 0.31,
+ "hipRatio": 0.33,
+ "hair": "tidy",
+ "sleeves": "long",
+ "eyeSize": 0.92,
+ "build": 1.04,
+ "accessories": [
+  "bobblehat",
+  "glasses",
+  "yoke"
+ ],
+ "colors": {
+  "skin": "#f4bd96",
+  "noseSkin": "#eda486",
+  "hair": "#7a5236",
+  "brow": "#5c3a24",
+  "eyes": "#4f2f1c",
+  "top": "#2f6f73",
+  "bottom": "#2e3a55",
+  "shoes": "#6b4a35",
+  "accent": "#f3ead8",
+  "lips": "#b4534f",
+  "cheek": "#f08e86",
+  "hat": "#c8323c",
+  "hatband": "#f3ead8",
+  "trim": "#f3ead8",
+  "glasses": "#6b4a35",
+  "mittens": "#c8323c"
+ }
+}

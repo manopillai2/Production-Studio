@@ -9,3 +9,14 @@
 ## Ep 42 feedback rounds (7 Dec 2026)
 - What worked: numbered register of the user's points, one cause per point found by measurement, honest list of what is still weak; the user then asked for only two changes and went to 4K.
 - The user may order "directly 4K, no preview" for a round: record their words in approve.mjs, check stills yourself first, keep the earlier final and name the new one -v2.
+
+## Ep 44 Jingle Bells (7 Dec 2026)
+- Before creating an episode, check that the next id does not already own media folders (id 43 did, from a scratch storage copy): set `sqlite_sequence` past it.
+- Several sessions share `client/dist` and the GPU: message them before builds and renders, make targeted edits in shared engine files, and add a new stage's import only after its file exists.
+- `preview.mjs` renders do not draw the title and end cards (the export does); do not go looking for a fault when a draft has none.
+
+## Three versions of one rhyme, with other sessions in the same folder (ep 44, 7-8 Dec 2026)
+- Each user-ordered version got its own episode, engine files (`Jingle*`, `Jingle2*`, `Jingle3*`), assets folder and one opt-in branch in SceneEngine.js, so earlier versions stay untouched and comparable. Keep doing this.
+- Before building, tell the other sessions which files you own; the same feedback may reach two sessions (it did), so agree who does it before either starts.
+- A shared engine file imports every session's work in progress: before committing, build to a private folder, commit only if it builds, and say whose unfinished work is in the commit.
+- The git working tree showed 570 deleted `storage/media` files and a changed database that this production did not make: never stage `storage/` with a blanket add; report it to the user.

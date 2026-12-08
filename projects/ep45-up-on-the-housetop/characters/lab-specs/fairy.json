@@ -1,0 +1,25 @@
+{
+ "name": "fairy",
+ "label": "Fairy",
+ "height": 0.9,
+ "headRatio": 0.41,
+ "hair": "long",
+ "outfit": "dress",
+ "wings": true,
+ "accessories": [
+  "crown"
+ ],
+ "colors": {
+  "skin": "#ffd8bd",
+  "noseSkin": "#f9c0a2",
+  "hair": "#e8a33d",
+  "brow": "#a8711f",
+  "eyes": "#2f7fb5",
+  "top": "#9b7bff",
+  "bottom": "#c9b4ff",
+  "shoes": "#ff9ad0",
+  "accent": "#ffd23f",
+  "wing": "#c6f0ff",
+  "lips": "#c4545c"
+ }
+}

@@ -253,3 +253,23 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 - Wave: hand above shoulder (0.5 arm lengths up, 0.6 out) swinging with elbow pole out; at 0.2 up it read as a pointing hand. Arrive first, then wave.
 - Judge the acting with a close camera on the performer before judging it in the shot. A camera that sees the giver's back makes any hand-over look stiff: show giver and receivers in three-quarter side view.
 - A character who waves goodbye must be wholly in frame (v1: cut by the picture edge); re-mark across the cut.
+
+## Ep 39 v7: a living kitten and a stroke that lands (7 Dec 2026)
+- User: "the cat is robotic". Posture plus breathing is not enough. Opt-in `kitten5.alive9` (Tree5Pet.js): head tilts and turns that move then HOLD (uneven periods 1.7 / 2.3 / 2.9 s), weight shift, kneading paws while purring, travelling tail wave, ear flicks, head rub into the hand; `actor.alive` adds blinks. `kitten5.t0` = shot start keeps idle motion running across cuts. Judged on frame strips, not by the user yet.
+- A touch with `short: 0.7` stops the hand 0.7 of a hand length before its target: use about 0.05 for a stroke, and place the child within arm's reach.
+
+## Gaze and turns on built characters (ep 45, 8 Dec 2026)
+- Blend a gaze change as an angle from the head, not as a straight line between two points (the line can pass through the head and flip it).
+- Fade the look-at out when the target is behind, or nearly overhead or touching (horizontal distance under about 0.5 m): the yaw there is not steady and pops.
+- Cap turner speed (105 deg/s average) in the helper itself, so no schedule entry can ask for a snap.
+- Keep snow and other particles out of about 2.6 m in front of the lens (sprites there read as big white blobs).
+
+## Horse on uneven snow (ep 46, 8 Dec 2026)
+- Pitching an animal from two ground samples jumps when a sample crosses a sharp bank edge (neck moved 0.22 m in one frame): average the ground over the body length. Blend, never switch, between road-following and flight. The 30 fps jump check (relative to the vehicle) found both.
+
+## Natural walking and climbing (ep 45 v2, 8 Dec 2026)
+- User: "make the walking more natural" and "characters are like jumping, not getting over". Plan footfalls from distance walked; the standing foot stays where it landed. Put prints at (step index + 0.4) step lengths so the standing foot is under the hips; without the offset a walk looks like lunges.
+- Gate stance-foot slip on every build (`projects/ep45-up-on-the-housetop/checks/gates2.js`). It found Santa and Mia skating at a median 1.09 and 0.67 m/s because an optional foot hook (a stamp, a swing over a rim) replaced the footfalls. Extra foot moves are added on top of the walk, never instead of it. After the fix: median 0.000.
+- Climb in stages with a hand or seat on something: step up, sit on the rim, swing the legs over, lower away. A single arc over the obstacle reads as a jump.
+- Heading: turn time grows with the angle (110 deg/s), walks that run on from each other keep one heading across the join, steps under 0.45 m do not turn the body, and a re-mark hidden by a cut happens exactly at the cut with an instant heading.
+- Gaze: compose every earlier gaze change in order, so a new target that arrives before the last blend finished cannot snap the head.

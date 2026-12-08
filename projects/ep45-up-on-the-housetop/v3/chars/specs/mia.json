@@ -1,0 +1,78 @@
+{
+ "name": "mia",
+ "seed": 23,
+ "macro": {
+  "gender": 0,
+  "age": 0.07,
+  "height": 0.5,
+  "muscle": 0.5,
+  "weight": 0.66,
+  "proportions": 0.5,
+  "race": {
+   "caucasian": 0.4,
+   "asian": 0,
+   "african": 0.6
+  }
+ },
+ "targets": {
+  "head/head-round": 0.9,
+  "cheek/l-cheek-volume-incr": 0.8,
+  "cheek/r-cheek-volume-incr": 0.8,
+  "mouth/mouth-angles-up": 1,
+  "nose/nose-scale-horiz-decr": 0.3,
+  "nose/nose-scale-depth-decr": 0.5
+ },
+ "skin": "young_african_female/young_african_female.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "tints": {
+  "eyebrows": "#5a4030"
+ },
+ "fur": "#eceae4",
+ "outfit": {
+  "top": {
+   "colour": "#f2645a",
+   "kind": "knit",
+   "thick": 0.017,
+   "chest": 0.012
+  },
+  "trousers": {
+   "colour": "#7a3f9a",
+   "kind": "knit",
+   "thick": 0.008
+  },
+  "skirt": {
+   "colour": "#f2645a",
+   "hem": 0.46,
+   "grow": 0.028,
+   "flare": 0.6,
+   "follow": 0.4
+  },
+  "boots": {
+   "colour": "#7d7a76",
+   "kind": "weave",
+   "rough": 0.9,
+   "height": 0.28
+  },
+  "gloves": {
+   "colour": "#eceae4",
+   "kind": "knit",
+   "thick": 0.011
+  },
+  "hair": {
+   "type": "puffs",
+   "colours": [
+    "#1b110b",
+    "#291a10"
+   ],
+   "length": 0.024,
+   "count": 1900
+  }
+ },
+ "toon": {
+  "eyes": 1.45
+ }
+}

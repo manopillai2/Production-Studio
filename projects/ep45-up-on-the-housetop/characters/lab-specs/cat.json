@@ -1,0 +1,22 @@
+{
+ "name": "cat",
+ "label": "Cat (four legs)",
+ "animal": "kitten",
+ "body": "quad",
+ "height": 0.6,
+ "headRatio": 0.5,
+ "collar": true,
+ "colors": {
+  "skin": "#f2a24e",
+  "muzzle": "#fff3e2",
+  "ears": "#f2a24e",
+  "earInner": "#ffb3c1",
+  "shoes": "#fff3e2",
+  "tail": "#e58a35",
+  "eyes": "#2f8f5e",
+  "brow": "#b36a28",
+  "nose": "#e8708a",
+  "accent": "#21c7c4",
+  "cheek": "#ffadb6"
+ }
+}

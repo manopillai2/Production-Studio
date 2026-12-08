@@ -1,0 +1,83 @@
+{
+ "name": "arlo",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "seed": 5,
+ "macro": {
+  "gender": 1,
+  "age": 0.078,
+  "height": 0.68,
+  "muscle": 0.55,
+  "weight": 0.38,
+  "proportions": 0.45,
+  "race": {
+   "african": 0.82,
+   "caucasian": 0.12,
+   "asian": 0.06
+  }
+ },
+ "targets": {
+  "head/head-triangular": 0.4,
+  "chin/chin-triangle": 0.4,
+  "ears/l-ear-scale-incr": 0.5,
+  "ears/r-ear-scale-incr": 0.5,
+  "mouth/mouth-scale-horiz-incr": 0.35
+ },
+ "skin": "young_african_male/young_african_male.mhmat",
+ "hair": "short04/short04.mhclo",
+ "tints": {
+  "hair": "#1c1512",
+  "eyebrows": "#1c1512"
+ },
+ "wardrobe": {
+  "coat": {
+   "colour": "#2F5A45",
+   "kind": "weave",
+   "sheen": 0.4,
+   "sheenColour": "#8fbfa4"
+  },
+  "trousers": {
+   "colour": "#28324f",
+   "kind": "weave"
+  },
+  "skirt": {
+   "drop": 0.3,
+   "flare": 0.065
+  },
+  "buttons": {
+   "colour": "#a8763f",
+   "rough": 0.5,
+   "sheen": 0,
+   "columns": [
+    0
+   ],
+   "count": 3,
+   "toggle": 0.018
+  },
+  "boots": {
+   "colour": "#b3202a",
+   "rough": 0.28,
+   "sheen": 0
+  },
+  "bootTop": 0.72,
+  "mittens": {
+   "colour": "#c4343c",
+   "kind": "knit"
+  },
+  "cuffs": {
+   "colour": "#e9e4da",
+   "kind": "knit"
+  },
+  "hat": {
+   "colour": "#8a8e96",
+   "kind": "knit"
+  },
+  "hatTrim": {
+   "colour": "#eee6d4",
+   "sheen": 0.6
+  },
+  "flaps": true
+ }
+}

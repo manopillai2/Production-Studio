@@ -1,0 +1,24 @@
+{
+ "name": "kitten",
+ "label": "Kitten",
+ "animal": "kitten",
+ "height": 0.82,
+ "headRatio": 0.46,
+ "legs": "long",
+ "collar": true,
+ "colors": {
+  "skin": "#b9bcc9",
+  "muzzle": "#ffffff",
+  "ears": "#b9bcc9",
+  "earInner": "#ffb3c1",
+  "top": "#b9bcc9",
+  "bottom": "#b9bcc9",
+  "shoes": "#ffffff",
+  "tail": "#9fa3b3",
+  "eyes": "#3f9d6b",
+  "brow": "#8d91a3",
+  "nose": "#ef7f93",
+  "accent": "#8a5cf0",
+  "cheek": "#ffadb6"
+ }
+}

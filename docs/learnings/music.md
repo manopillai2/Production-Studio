@@ -25,3 +25,7 @@
 
 ## Ring Your Little Bells rework (ep 41, 2 Dec 2026): solo windows ring on every heard onset
 - Pitch bands cannot say which friend a heard bell tone belongs to. In a solo shot (one friend on screen) only that friend's own band rang, so most heard tones had no visible ring. Rule: in a solo window the friend on screen rings on EVERY heard onset of the window (rhythm-based) and the others listen; keep a pitch map only for wide shots. Implemented as `SOLOS` in `Bells3.js`.
+
+## Ep 45: a song with a long wordless second half (8 Dec 2026)
+- Speech recognition invented "Thanks for watching!" over instrumental parts. Confirm voice or no voice on a spectrogram before planning lip sync (ep 45: no voice after 62.5 s of 170).
+- A second instrumental play-through may not mirror the first (chroma correlation only 0.42). Do not assume an offset; key actions to the beat grid.

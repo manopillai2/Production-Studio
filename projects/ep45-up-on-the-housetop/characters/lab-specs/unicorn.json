@@ -1,0 +1,22 @@
+{
+ "name": "unicorn",
+ "label": "Unicorn",
+ "animal": "unicorn",
+ "body": "quad",
+ "height": 1,
+ "headRatio": 0.42,
+ "legRatio": 0.28,
+ "colors": {
+  "skin": "#fbf7ff",
+  "muzzle": "#ffe3f1",
+  "ears": "#fbf7ff",
+  "earInner": "#ffb3dc",
+  "shoes": "#c9a6ff",
+  "hair": "#ff8fd0",
+  "eyes": "#6a4fd0",
+  "brow": "#c7a9d8",
+  "nose": "#d977a8",
+  "horn": "#ffd23f",
+  "cheek": "#ffb0c8"
+ }
+}

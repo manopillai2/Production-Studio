@@ -1,0 +1,21 @@
+{
+ "name": "dog",
+ "label": "Dog (four legs)",
+ "animal": "puppy",
+ "body": "quad",
+ "height": 0.66,
+ "headRatio": 0.5,
+ "collar": true,
+ "colors": {
+  "skin": "#f0d6a8",
+  "muzzle": "#fff6e6",
+  "ears": "#a86a37",
+  "shoes": "#fff6e6",
+  "tail": "#f0d6a8",
+  "eyes": "#4d2c14",
+  "brow": "#a5764a",
+  "nose": "#33201c",
+  "accent": "#3e8bf0",
+  "cheek": "#f4947a"
+ }
+}

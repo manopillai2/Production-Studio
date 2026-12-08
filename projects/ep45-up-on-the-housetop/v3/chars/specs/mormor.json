@@ -1,0 +1,75 @@
+{
+ "name": "mormor",
+ "seed": 7,
+ "macro": {
+  "gender": 0,
+  "age": 0.9,
+  "height": 0.34,
+  "muscle": 0.3,
+  "weight": 0.36,
+  "proportions": 0.5,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "head/head-oval": 0.5,
+  "nose/nose-scale-depth-incr": 0.1,
+  "mouth/mouth-angles-up": 1,
+  "cheek/l-cheek-volume-incr": 0.5,
+  "cheek/r-cheek-volume-incr": 0.5,
+  "head/head-round": 0.7
+ },
+ "skin": "old_caucasian_female/old_caucasian_female.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "tongue": "tongue01/tongue01.mhclo",
+ "fur": "#d8d2c6",
+ "outfit": {
+  "top": {
+   "colour": "#e6dfcd",
+   "kind": "knit",
+   "band": "#5b2e33",
+   "thick": 0.016,
+   "chest": 0.022
+  },
+  "trousers": {
+   "colour": "#3b3d3c"
+  },
+  "skirt": {
+   "colour": "#2f8a5e",
+   "hem": 0.12,
+   "grow": 0.025,
+   "flare": 0.55,
+   "follow": 0.22
+  },
+  "boots": {
+   "colour": "#76726d",
+   "kind": "weave",
+   "rough": 0.9,
+   "height": 0.3
+  },
+  "shawl": {
+   "colour": "#9fb3cf"
+  },
+  "hair": {
+   "type": "knot",
+   "colours": [
+    "#bbb8b3"
+   ]
+  }
+ },
+ "whiteBrows": {
+  "colours": [
+   "#8f8a84",
+   "#a8a39c"
+  ]
+ },
+ "hair": "ponytail01/ponytail01.mhclo",
+ "hairColour": "#c4c1bc",
+ "toon": {
+  "eyes": 1.34
+ }
+}

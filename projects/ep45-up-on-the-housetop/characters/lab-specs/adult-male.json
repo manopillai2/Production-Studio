@@ -1,0 +1,24 @@
+{
+ "name": "adult-male",
+ "label": "Adult man (dad)",
+ "height": 1.62,
+ "headRatio": 0.29,
+ "hipRatio": 0.35,
+ "hair": "tidy",
+ "sleeves": "long",
+ "eyeSize": 0.82,
+ "build": 0.92,
+ "collar": true,
+ "colors": {
+  "skin": "#d99b72",
+  "noseSkin": "#cc8a62",
+  "hair": "#241712",
+  "eyes": "#3f2616",
+  "top": "#4cc35a",
+  "bottom": "#4b5563",
+  "shoes": "#5b3a29",
+  "accent": "#fff8f0",
+  "lips": "#a34b45",
+  "cheek": "#e88478"
+ }
+}

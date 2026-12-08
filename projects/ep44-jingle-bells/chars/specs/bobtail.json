@@ -1,0 +1,25 @@
+{
+ "name": "bobtail",
+ "label": "bobtail",
+ "animal": "pony",
+ "body": "quad",
+ "height": 1.1,
+ "headRatio": 0.37,
+ "headWide": 0.94,
+ "legRatio": 0.29,
+ "build": 1.08,
+ "tailLength": 0.45,
+ "eyeSize": 1.05,
+ "colors": {
+  "skin": "#a8683a",
+  "muzzle": "#e8cdb0",
+  "ears": "#a8683a",
+  "earInner": "#e9b08c",
+  "shoes": "#3a2618",
+  "hair": "#2b1a12",
+  "eyes": "#2e1a0e",
+  "brow": "#5a3320",
+  "nose": "#5a3524",
+  "cheek": "#d98068"
+ }
+}

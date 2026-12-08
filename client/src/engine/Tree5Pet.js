@@ -91,7 +91,7 @@ export class Kitten5 {
       const wgt = ease((u - c.from) / 0.6) * ease((c.to - u) / 0.5); if (wgt <= 0) continue;
       const o = this.g.actors[c.who]; const hb = o?.body?.rig.map[c.hand === 'left' ? 'lHand' : 'rHand']; const hand = hb && o.body.obj.getObjectByName(hb.name); if (!hand) continue;
       this.holder.updateMatrixWorld(true); const head = this.b[BONE.head].getWorldPosition(V()); const palm = hand.getWorldPosition(V()); const d = palm.clone().sub(head); d.y = 0;
-      const reach = max(0, d.length() - 0.05) * wgt; const dir = d.normalize(); const step = min(reach, 0.06);
+      const reach = max(0, d.length() - 0.05) * wgt; const dir = d.normalize(); const step = min(reach, S.alive9 ? 0.13 : 0.06);
       this.holder.position.x += dir.x * step; this.holder.position.z += dir.z * step; // the kitten shifts toward the hand
       const q = this.holder.getWorldQuaternion(Q()).invert(); const loc = dir.clone().applyQuaternion(q); const yawIn = atan2(loc.x, loc.z);
       this.turn(BONE.neck, 6 * RAD * wgt, max(-0.6, min(0.6, yawIn)) * 0.4 * wgt, 0); this.turn(BONE.head, 8 * RAD * wgt, max(-0.6, min(0.6, yawIn)) * 0.4 * wgt, (sin(u * 3.5) * 8 * wgt) * RAD);

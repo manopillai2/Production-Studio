@@ -1,0 +1,21 @@
+{
+ "name": "pony",
+ "label": "Pony",
+ "animal": "pony",
+ "body": "quad",
+ "height": 1,
+ "headRatio": 0.4,
+ "legRatio": 0.29,
+ "colors": {
+  "skin": "#c98a52",
+  "muzzle": "#f3d9bd",
+  "ears": "#c98a52",
+  "earInner": "#e9b08c",
+  "shoes": "#4a3022",
+  "hair": "#5a3320",
+  "eyes": "#3d2414",
+  "brow": "#7a4a2a",
+  "nose": "#6b3f2c",
+  "cheek": "#e88f78"
+ }
+}

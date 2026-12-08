@@ -1,0 +1,27 @@
+{
+ "name": "clover",
+ "label": "Clover",
+ "animal": "pony",
+ "body": "quad",
+ "reindeer": true,
+ "harness": true,
+ "collar": true,
+ "height": 1.15,
+ "headRatio": 0.4,
+ "legRatio": 0.31,
+ "build": 0.9,
+ "colors": {
+  "skin": "#b98a64",
+  "muzzle": "#f4e6d4",
+  "ears": "#b98a64",
+  "earInner": "#f2b7a6",
+  "shoes": "#4a3a33",
+  "hair": "#8a6244",
+  "eyes": "#3d2414",
+  "brow": "#7a4a2a",
+  "nose": "#6b3f2c",
+  "cheek": "#e88f78",
+  "accent": "#d8344a",
+  "horn": "#f3e7cf"
+ }
+}

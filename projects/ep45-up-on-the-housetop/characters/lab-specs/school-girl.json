@@ -1,0 +1,27 @@
+{
+ "name": "school-girl",
+ "label": "Girl with glasses",
+ "height": 1.1,
+ "headRatio": 0.38,
+ "hipRatio": 0.27,
+ "hair": "ponytail",
+ "outfit": "overalls",
+ "legs": "long",
+ "accessories": [
+  "glasses",
+  "bow"
+ ],
+ "colors": {
+  "skin": "#c98d63",
+  "noseSkin": "#bd7f57",
+  "hair": "#1f140e",
+  "brow": "#1f140e",
+  "eyes": "#3a2112",
+  "top": "#ffd23f",
+  "bottom": "#3e7bd0",
+  "shoes": "#e8483f",
+  "accent": "#ff5fa2",
+  "lips": "#a84c4a",
+  "cheek": "#e8806e"
+ }
+}

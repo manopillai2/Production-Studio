@@ -1,0 +1,66 @@
+// Shot list of "Up on the Housetop" (episode 45): cameras and light only; the performance lives in client/src/engine/Roof45.js.
+// usage: STUDIO_URL=http://localhost:5191 node projects/ep45-up-on-the-housetop/direction.mjs
+import fs from 'node:fs';
+const B = process.env.STUDIO_URL || 'http://localhost:5175'; const EP = 45;
+const T = JSON.parse(fs.readFileSync(new URL('music/timing.json', import.meta.url)));
+const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${u}: ${j.error}`); return j; };
+const grade = (o) => ({ exposure: 1.04, sat: 1.12, contrast: 1.05, temp: 0, shadows: '#2a2c3a', highlights: '#ffffff', vignette: 0.2, bloom: 0.3, threshold: 0.88, ...o });
+const light = (hemi, sun, pos, rim, env, o = {}) => ({ preset: 'day', cine: { hemi: { sky: '#f6f4f4', ground: '#cbc6c8', i: hemi }, sun: { color: '#fffaf5', i: sun, pos }, rim: { color: '#f3f4fa', i: rim }, env }, grade: grade(o) });
+const OUT = light(0.8, 1.7, [3.2, 4.2, 3.6], 0.9, 0.4, {});
+const ROOM = light(0.85, 0.8, [5, 2.2, 1.2], 0.4, 0.38, { bloom: 0.2 });
+const QUIET = light(0.55, 1.05, [3.2, 4.2, 3.6], 1.0, 0.3, { exposure: 1.0 });
+const PLAY = light(0.95, 1.85, [2.6, 4.0, 4.2], 1.0, 0.45, { bloom: 0.34 });
+const S = [];
+const sh = (t, title, from, look, o = {}) => { const { light: L = OUT, hq, ...cam } = o; S.push({ t, title, cam: { from, look, ...cam }, light: hq ? { ...L, hq } : L }); };
+const IN = { light: ROOM, hq: { ao: 0.5 } };
+sh(0.0, '1 The music box wakes', [0, 7.2, 21.5], [0, 0.6, 0], { fov: 40, to: [0.6, 5.6, 17.5], look2: [0, 0.9, 0] });
+sh(4.0, '2 The key turns; a little girl at the window', [3.9, 1.25, 4.6], [1.35, 0.85, -0.2], { fov: 36, to: [3.2, 1.15, 3.8] });
+sh(8.2, '3 Ho ho ho: Santa sails in', [2.0, 0.9, 3.4], [0, 0.65, 0.5], { fov: 42, follow: true, to: [2.4, 0.8, 2.9] });
+sh(12.7, '4 The sleigh lands on the housetop', [5.4, 2.2, 6.6], [0.2, 3.3, -1.6], { fov: 50, to: [4.6, 2.5, 5.8], look2: [0.4, 2.8, -2.2] });
+sh(16.9, '5 Click, click, click', [4.9, 4.7, 0.3], [1.1, 3.8, -3.0], { fov: 40, to: [4.6, 4.5, 0.0] });
+sh(21.2, '6 Down through the chimney (roof and room together)', [8.9, 3.2, 1.7], [-0.4, 2.1, -2.8], { fov: 44, light: ROOM });
+sh(25.4, '7 Quick, into bed', [2.7, 1.2, -2.6], [-0.25, 0.55, -1.5], { fov: 42, ...IN });
+sh(27.5, '8 Reindeer pause', [2.1, 4.5, 1.6], [0.5, 3.85, -3.0], { fov: 42, to: [1.8, 4.4, 1.3] });
+sh(32.1, '9 Out jumps Santa', [1.5, 4.3, 1.9], [-0.35, 4.05, -2.6], { fov: 46 });
+sh(36.3, '10 Into the chimney', [0.9, 5.7, 1.6], [-1.55, 4.55, -2.7], { fov: 44, to: [0.6, 5.8, 1.1], look2: [-1.7, 4.2, -2.9] });
+sh(38.85, '11 Out of the hearth with toys', [2.7, 1.35, -1.55], [-1.0, 0.9, -3.0], { fov: 50, ...IN });
+sh(41.0, '12 Toys for the little ones', [2.9, 1.35, -1.35], [0.35, 0.6, -2.1], { fov: 46, to: [2.75, 1.25, -1.4], ...IN });
+sh(45.1, '13 They see each other', [2.75, 1.2, -1.75], [0.05, 0.75, -1.95], { fov: 44, ...IN });
+sh(49.45, '14 Ho ho ho together', [2.3, 1.1, -1.6], [-0.12, 0.7, -1.75], { fov: 42, to: [2.1, 1.05, -1.55], ...IN });
+sh(54.2, '15 Click, click, click on the bed rail', [2.4, 1.25, -1.55], [-0.2, 0.68, -1.6], { fov: 40, ...IN });
+sh(58.2, '16 A present from Saint Nick', [2.15, 1.2, -1.55], [-0.1, 0.68, -1.68], { fov: 38, to: [1.9, 1.12, -1.55], ...IN });
+sh(62.5, '17 Come and see', [6.4, 1.9, -0.4], [-0.5, 0.85, -2.3], { fov: 44, light: ROOM });
+sh(66.0, '18 Out of the front door', [0.9, 1.15, 4.7], [-1.45, 1.0, -0.4], { fov: 42 });
+sh(70.0, '19 The sleigh hops down', [3.0, 2.6, 9.0], [-1.6, 2.1, 0.0], { fov: 48, to: [2.6, 2.2, 8.4], look2: [-2.0, 1.3, 1.0] });
+sh(74.9, '20 The key stumbles', [3.6, 1.5, 6.2], [-0.4, 0.8, 1.6], { fov: 46, light: QUIET });
+sh(77.8, '21 Running down', [4.1, 1.7, 6.0], [-0.5, 0.75, 1.7], { fov: 46, to: [3.6, 1.45, 5.2], light: QUIET });
+sh(80.85, '22 Pip winds the key', [1.7, 1.0, 3.9], [1.1, 0.66, 1.45], { fov: 32, to: [1.6, 0.95, 3.45], light: QUIET });
+sh(83.0, '23 The music is back', [2.7, 0.8, 3.4], [0.7, 0.8, 1.2], { fov: 46, to: [3.4, 2.9, 7.6], look2: [-0.5, 0.9, 1.0], light: PLAY });
+sh(87.2, '24 Everyone gathers', [0.2, 1.55, 9.2], [-0.4, 0.75, 2.3], { fov: 36, light: PLAY });
+sh(90.7, '25 Ho ho ho: follow Santa', [0.2, 1.15, 6.7], [-0.4, 0.72, 2.5], { fov: 37, to: [0.1, 1.05, 6.1], light: PLAY });
+sh(95.8, '26 Ho ho ho: follow Pip', [1.9, 0.9, 5.7], [-0.25, 0.65, 2.55], { fov: 40, light: PLAY });
+sh(100.6, '27 Up on tiptoe, three stamps', [1.5, 0.95, 5.9], [-0.1, 0.7, 2.6], { fov: 40, light: PLAY });
+sh(104.2, '28 Down low and up again', [-2.2, 1.8, 6.9], [-0.35, 0.6, 2.5], { fov: 36, light: PLAY });
+sh(108.5, '29 Walk and stop', [0.4, 0.95, 7.0], [0.0, 0.62, 3.3], { fov: 38, to: [-0.2, 0.95, 7.0], look2: [-0.4, 0.62, 3.3], light: PLAY });
+sh(113.9, '30 Everybody jumps', [0.2, 1.25, 8.0], [-0.35, 0.75, 2.8], { fov: 35, light: PLAY });
+sh(117.4, '31 Open arms', [0.0, 1.25, 5.9], [-0.76, 0.75, 2.7], { fov: 36, light: PLAY });
+sh(121.2, '32 The hug', [-0.2, 1.2, 5.4], [-0.75, 0.82, 2.55], { fov: 31, to: [-0.4, 1.15, 4.75], light: PLAY });
+sh(126.6, '33 Time to go', [0.2, 1.4, 7.2], [-0.8, 0.75, 2.8], { fov: 36, light: PLAY });
+sh(128.7, '34 To the sleigh', [-1.0, 1.7, 8.8], [-2.1, 0.7, 3.2], { fov: 36, to: [-2.0, 1.55, 8.4], look2: [-2.7, 0.75, 3.0], light: PLAY });
+sh(133.0, '35 Ho ho ho from the sleigh', [-1.9, 1.35, 7.4], [-2.8, 0.82, 3.2], { fov: 35, light: PLAY });
+sh(137.4, '36 Clicks: call and answer', [-0.3, 0.9, 6.6], [-1.9, 0.55, 3.2], { fov: 44, light: PLAY });
+sh(141.6, '37 Lift off', [1.1, 1.0, 8.4], [-2.6, 1.1, 2.8], { fov: 50, to: [0.8, 0.9, 8.8], look2: [-1.8, 3.6, 3.0], light: PLAY });
+sh(145.5, '38 Once around the music box', [0, 8.5, 24.0], [0, 2.4, 0], { fov: 46, to: [1.0, 8.0, 23.0] });
+sh(151.2, '39 A new star', [1.2, 0.95, 9.0], [-4.4, 4.8, -6.0], { fov: 48, to: [0.6, 0.85, 8.6], look2: [-6.0, 6.6, -12.0] });
+sh(156.2, '40 Home through the door', [1.6, 1.3, 5.4], [-1.45, 0.75, 0.2], { fov: 42 });
+sh(160.6, '41 Back to bed', [4.7, 1.5, -1.5], [-0.5, 0.65, -1.85], { fov: 42, to: [3.4, 1.25, -1.35], look2: [-0.35, 0.6, -1.5], ...IN });
+sh(166.0, '42 Goodnight, little box', [3.4, 1.25, -1.35], [-0.35, 0.6, -1.5], { fov: 42, path: [[3.4, 1.25, -1.35], [6.2, 2.0, -0.4], [8.0, 5.0, 8.0], [3.0, 7.5, 20.0]], look2: [0, 0.8, -0.8], light: ROOM });
+
+const lineAt = (t) => { let k = 0; T.lines.forEach((l, i) => { if (l.start <= t + 0.5) k = i; }); return k; };
+const r2 = (x) => Math.round(x * 1000) / 1000;
+const shots = S.map((v, k) => { const end = S[k + 1]?.t ?? T.duration; if (end - v.t < 1.2) throw new Error(`short shot ${v.title}`); const i = lineAt(v.t);
+  return { title: v.title, line_from: i, line_to: i, start_override: r2(v.t), end_override: r2(end), setting: { roof: true }, actors: [], camera: { roof: v.cam, dof: 'off', transition: 'cut' }, lighting: v.light }; });
+if (process.env.DRY) { console.log(shots.length, 'shots'); process.exit(0); }
+for (const o of (await call('GET', `/api/episodes/${EP}`)).scene_shots || []) await call('DELETE', `/api/scene-shots/${o.id}`);
+for (const s of shots) { const c = await call('POST', `/api/episodes/${EP}/scene-shots`, { title: s.title }); await call('PUT', `/api/scene-shots/${c.id}`, s); }
+console.log('shots', shots.length, 'episode', EP);

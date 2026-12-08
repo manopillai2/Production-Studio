@@ -1,0 +1,23 @@
+{
+ "name": "adult-female",
+ "label": "Adult woman (mum)",
+ "height": 1.5,
+ "headRatio": 0.31,
+ "hipRatio": 0.34,
+ "hair": "bun",
+ "sleeves": "long",
+ "eyeSize": 0.88,
+ "build": 0.82,
+ "collar": true,
+ "colors": {
+  "skin": "#f2b992",
+  "noseSkin": "#e6a67e",
+  "hair": "#3a2118",
+  "eyes": "#4f2f1c",
+  "top": "#21c7c4",
+  "bottom": "#6a5acd",
+  "shoes": "#c2456b",
+  "accent": "#fff1d6",
+  "lips": "#c0504e"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "toddler-boy",
+ "label": "Toddler boy",
+ "height": 0.95,
+ "headRatio": 0.42,
+ "hair": "short",
+ "legs": "shorts",
+ "collar": true,
+ "colors": {
+  "skin": "#ffcba4",
+  "noseSkin": "#f9b48d",
+  "hair": "#6b3f22",
+  "brow": "#59331b",
+  "eyes": "#6a3d1f",
+  "top": "#3e8bf0",
+  "bottom": "#2f5da8",
+  "shoes": "#e8483f",
+  "accent": "#ffffff"
+ }
+}

@@ -31,7 +31,7 @@ const BOXR = (more) => ({ type: 'gift5', size: [0.23, 0.18, 0.2], color: '#B3202
 const BOXB = (more) => ({ type: 'gift5', size: [0.27, 0.2, 0.21], color: '#2E5FA8', ribbon: '#F3E6CC', ...more });
 const redRest = () => BOXR({ pos: RED, rot_y: 0.3 }); const blueRest = () => BOXB({ pos: BLUE, rot_y: -0.3 });
 const openBox = (B, pos, rot_y = 0) => B({ pos, rot_y, open: { at: -3, dur: 0.5 } });
-const BASK = [-0.85, 0, -2.5]; // 3 Dec: the kitten's basket stands beside the tree on the left, clear of the boughs (drip line 0.9 m), from the first clue on; it was inside the foliage
+const BASK = [-0.82, 0, -2.3]; // 3 Dec: the kitten's basket stands beside the tree on the left, clear of the boughs (drip line 0.9 m), from the first clue on; it was inside the foliage
 const basket = (p = BASK) => ({ type: 'basket5', pos: p, rx: 0.27, rz: 0.22, h: 0.15, cushion: 0.07 });
 const BASK2 = BASK; // the basket out beside the tree on the left, for the discovery
 const BK = BASK; // the lullaby stays beside the tree, where the kitten was found (v1 fix: no unexplained jump to the rug)
@@ -93,7 +93,7 @@ const whiskers = (from, to) => [T_('left', from, to, ['r', 1.0, -0.2, 0.7], { sh
 const AL = [-0.5, 0, -1.3], AM = [0.55, 0, -1.3], BL = [-0.6, 0, -1.7], BM = [0.45, 0, -1.7], RIDE = [1.2, 0, -1.55];
 { const s0 = 0, s1 = 3.4;
   shot('Leo peers under the boughs', s0, s1, [redRest(), blueRest()], {
-    leo: leo(AL, { rot: [0, 0.4, 0], actions: kneel(0.9), gaze: look([[BLUE[0], 0.28, BLUE[2]], 0], [[0.1, 1.2, -2.6], 0.9], [[0.3, 0.3, -2.4], 1.7], [[BLUE[0], 0.28, BLUE[2]], 2.3]), mood: mood(['wonder', 0, 2.0], ['curious', 1.0, 1.4], ['delight', 2.4, 1.2]), sing5: false }),
+    leo: leo(AL, { rot: [0, 0.4, 0], actions: kneel(0.9), gaze: look([[BLUE[0], 0.28, BLUE[2]], 0], [[0.1, 0.6, -2.6], 0.9], [[0.3, 0.3, -2.4], 1.7], [[BLUE[0], 0.28, BLUE[2]], 2.3]), mood: mood(['wonder', 0, 2.0], ['curious', 1.0, 1.4], ['delight', 2.4, 1.2]), sing5: false }),
   }, cam([K(0, [...face('leo'), [0.0, 0.3, -2.4]], { yaw: -0.15, elev: 0.0, fov: 40 }), K(s1 - s0, [...face('leo'), [0.0, 0.3, -2.4]], { yaw: -0.05, elev: 0.0, fov: 40, zoom: 0.9 })], { float: 0.25, dof: 1.2 })); }
 { const s0 = 3.4, s1 = 6.9;
   shot('Mira says shh', s0, s1, [redRest(), blueRest()], {
@@ -164,7 +164,7 @@ const swayCast = (i, s0, o = {}) => ({
   shot('Leo hurries to the blue box', s0, s1, [openBox(BOXR, [-1.1, 0.03, -2.2], 0.3), blueRest()], {
     leo: leo([AL[0], 0.025, AL[2]], { rot: [0, -2.9, 0], motion: { type: 'path', to: [BL[0], 0.025, BL[2]], start: 0.1, end: s1 - s0 - 0.3 }, gaze: look([[BLUE[0], 0.2, BLUE[2]], 0]), mood: mood(['wonder', 0.1, 3]), sing5: false }),
     mira: mira([AM[0], 0.025, AM[2]], { rot: [0, -2.9, 0], motion: { type: 'path', to: [BM[0], 0.025, BM[2]], start: 0.5, end: s1 - s0 - 0.1 }, gaze: look(['leo', 0]), mood: mood(['joy', 0, 3]), sing5: false }),
-  }, cam([K(0, [...full('leo'), ...full('mira'), BLUE], { yaw: 0.75, elev: 0.12, fov: 42 }), K(s1 - s0, [...full('leo'), ...full('mira'), BLUE], { yaw: 0.7, elev: 0.14, fov: 42 })], { dof: 0.9, float: 0.2 })); }
+  }, cam([K(0, [...full('leo'), ...full('mira'), BLUE], { yaw: 0.4, elev: 0.12, fov: 42 }), K(s1 - s0, [...full('leo'), ...full('mira'), BLUE], { yaw: 0.36, elev: 0.14, fov: 42 })], { dof: 0.9, float: 0.2 })); }
 { const s0 = 40.32, s1 = 43.92; const be = rel(wt(8, 1), s0), tr = rel(wt(8, 4), s0);
   shot('What’s beneath the tree? (the blue box)', s0, s1, [openBox(BOXR, [-1.1, 0.03, -2.2], 0.3), blueRest()], {
     leo: leo(BL, { rot: [0, 0.35, 0], actions: [...kneel(0.9), A('point', tr - 0.25, { hand: HF(BL, 0.35, [0.1, 0.4, -2.6]), points: 1, seconds: 1.8 })], gaze: look(['mira', 0], [BLUE, be], [[0.1, 0.4, -2.6], tr - 0.4]), mood: mood(['curious', 0.2, 3.4]), sing5: false }),
@@ -239,16 +239,16 @@ const S_KIT = (events, extra = {}) => ({ modes: [{ t: 0, d: 0, m: 'sit' }], look
 { const s0 = 77.94, s1 = 79.9;
   shot('Peek around the back (tiptoe)', s0, s1, [redRest(), blueRest(), basket()], {
     kit: kit([BASK[0], BASK[1], BASK[2]], { rot: [0, 0.2, 0], kitten5: S_KIT([], { idleEar: false }) }),
-    leo: leo([BL[0], 0.025, BL[2]], { rot: [0, -2.3, 0], motion: { type: 'path', to: [-1.45, 0.025, -2.25], start: 0.0, end: s1 - s0 - 0.6 }, gaze: look([[BASK[0], 0.3, BASK[2]], 0]), mood: mood(['curious', 0, 3]), sing5: false }),
-    mira: mira([BM[0], 0.025, BM[2]], { rot: [0, -1.85, 0], motion: { type: 'path', to: [-2.1, 0.025, -1.75], start: 0.15, end: s1 - s0 }, gaze: look(['front', 0]), mood: mood(['curious', 0, 3]) }),
+    leo: leo([BL[0], 0.025, BL[2]], { rot: [0, -2.3, 0], motion: { type: 'path', to: [-1.18, 0.025, -1.98], start: 0.0, end: s1 - s0 - 0.6 }, gaze: look([[BASK[0], 0.3, BASK[2]], 0]), mood: mood(['curious', 0, 3]), sing5: false }),
+    mira: mira([BM[0], 0.025, BM[2]], { rot: [0, -1.85, 0], motion: { type: 'path', to: [-1.95, 0.025, -1.55], start: 0.15, end: s1 - s0 }, gaze: look(['front', 0]), mood: mood(['curious', 0, 3]) }),
   }, cam([K(0, [...full('leo'), ...full('mira')], { yaw: 0.35, elev: 0.1, fov: 44 }), K(s1 - s0, [...full('leo'), ...full('mira')], { yaw: 0.3, elev: 0.1, fov: 44, zoom: 0.97 })], { float: 0.25, dof: 0.9 })); }
 { const s0 = 79.9, s1 = 80.96; // the basket is now out beside the tree on the left (it moved across the cut)
   shot('The kitten lifts its head (from the basket)', s0, s1, [basket(BASK2)], {
     kit: kit([BASK2[0], BASK2[1], BASK2[2]], { rot: [0, 0.2, 0], kitten5: S_KIT([{ t: 0.1, ev: 'lift', d: 0.9 }], { looks: [{ t: 0, d: 0, to: 'leo' }] }) }),
-    leo: leo([-1.45, 0, -2.25], { rot: [0, 0.35, 0], actions: kneel(0.9), gaze: look([[BASK2[0], 0.25, BASK2[2]], 0]), mood: mood(['wonder', 0, 3]), sing5: false }),
-    mira: mira([-2.1, 0, -1.75], { rot: [0, 0.65, 0], actions: kneel(), gaze: look(['leo', 0]), mood: mood(['wonder', 0.3, 3]) }),
+    leo: leo([-1.18, 0, -1.98], { rot: [0, 0.35, 0], actions: kneel(0.9), gaze: look([[BASK2[0], 0.25, BASK2[2]], 0]), mood: mood(['wonder', 0, 3]), sing5: false }),
+    mira: mira([-1.95, 0, -1.55], { rot: [0, 0.65, 0], actions: kneel(), gaze: look(['leo', 0]), mood: mood(['wonder', 0.3, 3]) }),
   }, cam([K(0, [{ a: 'leo', h: 0.5 }, { a: 'leo', h: 1.1 }, { a: 'kit', h: 0.3 }, ...face('mira')], { yaw: 0.0, elev: 0.05, fov: 34, min: 1.1 }), K(s1 - s0, [{ a: 'leo', h: 0.5 }, { a: 'leo', h: 1.1 }, { a: 'kit', h: 0.3 }, ...face('mira')], { yaw: 0.0, elev: 0.05, fov: 34, min: 1.1 })], { dof: 1.4, float: 0.2 })); }
-const LEO3 = [-1.45, 0, -2.25], MIRA3 = [-2.1, 0, -1.75]; const kit3 = (events, extra = {}) => kit([BASK2[0], BASK2[1], BASK2[2]], { rot: [0, 0.2, 0], kitten5: S_KIT(events, { looks: [{ t: 0, d: 0, to: 'leo' }], ...extra }) });
+const LEO3 = [-1.18, 0, -1.98], MIRA3 = [-1.95, 0, -1.55]; const kit3 = (events, extra = {}) => kit([BASK2[0], BASK2[1], BASK2[2]], { rot: [0, 0.2, 0], kitten5: S_KIT(events, { looks: [{ t: 0, d: 0, to: 'leo' }], ...extra }) });
 { const s0 = 80.96, s1 = 83.0; const wh = rel(wt(18, 2), s0);
   shot('See those whiskers?', s0, s1, [basket(BASK2)], {
     kit: kit3([{ t: wh - 0.1, ev: 'ear', d: 1.0 }, { t: 0, ev: 'lift', d: 2.0 }]),
@@ -264,12 +264,12 @@ const LEO3 = [-1.45, 0, -2.25], MIRA3 = [-2.1, 0, -1.75]; const kit3 = (events, 
 { const s0 = 85.08, s1 = 88.26; const sk = rel(wt(19, 0), s0);
   shot('Stroke the kitten’s silky fur', s0, s1, [basket(BASK2)], {
     kit: kit3([{ t: 0, ev: 'purr', d: 3.2 }], { contact: [{ from: sk, to: s1 - s0 - 0.1, who: 'leo', hand: 'left' }] }),
-    leo: leo(LEO3, { rot: [0, 0.4, 0], actions: kneel(0.9), gaze: look(['kit', 0], ['front', rel(wt(19, 3), s0) + 0.3]), mood: mood(['calm', 0.3, 1.2], ['joy', rel(wt(19, 3), s0), 1.6]), touch: [{ from: sk - 0.1, hand: 'left', p: [BASK2[0] - 0.12, 0.3, BASK2[2] + 0.02], wob: { axis: [0.0, 0.0, 0.05], hz: 0.6 }, short: 0.7 }], sing5: false }),
+    leo: leo(LEO3, { rot: [0, 0.4, 0], actions: kneel(0.9), gaze: look(['kit', 0], ['front', rel(wt(19, 3), s0) + 0.3]), mood: mood(['calm', 0.3, 1.2], ['joy', rel(wt(19, 3), s0), 1.6]), touch: [{ from: sk - 0.1, hand: 'left', p: [BASK2[0] - 0.06, 0.28, BASK2[2] + 0.02], wob: { axis: [0.0, 0.0, 0.05], hz: 0.6 }, short: 0.05 }], sing5: false }),
     mira: mira(MIRA3, { rot: [0, 0.65, 0], actions: kneel(), gaze: look(['kit', 0], ['leo', sk + 1]), mood: mood(['joy', 0, 3]) }),
   }, cam([K(0, [{ a: 'kit', h: 0.2 }, ...face('leo'), ...face('mira')], { yaw: 0.34, elev: 0.1, fov: 30 }), K(s1 - s0, [{ a: 'kit', h: 0.2 }, ...face('leo'), ...face('mira')], { yaw: 0.38, elev: 0.1, fov: 30, zoom: 0.97 })], { dof: 1.4, float: 0.3 })); }
 
 // ======================= LAST REFRAIN · ROCK AND SLEEP (night) =======================
-const LL = [-1.45, 0, -2.25], ML = [-2.1, 0, -1.75]; // the lullaby stays where the kitten was found (same spots as the stroking shot)
+const LL = [-1.18, 0, -1.98], ML = [-1.95, 0, -1.55]; // the lullaby stays where the kitten was found (same spots as the stroking shot)
 const kitSleep = (sleepAt, curl = true) => S_KIT([{ t: 0, ev: 'purr', d: 60 }], { modes: [{ t: 0, d: 0, m: curl ? 'curl' : 'sit' }], looks: [{ t: 0, d: 0, to: 'leo' }], ...(sleepAt != null ? { sleep: sleepAt } : {}) });
 { const s0 = 88.26, s1 = 92.14; const i = 20;
   shot('Rock to the left, rock to the right (to copy)', s0, s1, [basket(BK)], {
@@ -280,7 +280,7 @@ const kitSleep = (sleepAt, curl = true) => S_KIT([{ t: 0, ev: 'purr', d: 60 }], 
 { const s0 = 92.14, s1 = 95.62; const sl = rel(wt(21, 0), s0), nt = rel(wt(21, 3), s0);
   shot('Sleepy kitten (the kitten curls up)', s0, s1, [basket(BK), stars([BK[0], 0.7, BK[2]], [nt], { radius: 0.4, size: 0.035 })], {
     kit: kit([BK[0], BK[1], BK[2]], { rot: [0, 0.05, 0], eyes_closed: { from: nt }, kitten5: S_KIT([{ t: 0.3, ev: 'yawn', d: 1.3 }, { t: 1.2, ev: 'purr', d: 6 }], { modes: [{ t: 0, d: 0, m: 'sit' }, { t: sl + 0.2, d: 1.4, m: 'curl' }], looks: [{ t: 0, d: 0, to: 'leo' }] }) }),
-    leo: leo(LL, { rot: [0, 0.5, 0], actions: kneel(0.9), gaze: look(['kit', 0]), mood: mood(['calm', 0.2, 6]), open5: [[0, 99, 1]], sing5: false, touch: [{ from: 0.7, hand: 'left', p: [BK[0] - 0.12, 0.3, BK[2] + 0.02], wob: { axis: [0, 0.01, 0.05], hz: 0.4 }, short: 0.7 }] }),
+    leo: leo(LL, { rot: [0, 0.5, 0], actions: kneel(0.9), gaze: look(['kit', 0]), mood: mood(['calm', 0.2, 6]), open5: [[0, 99, 1]], sing5: false, touch: [{ from: 0.7, hand: 'left', p: [BK[0] - 0.06, 0.28, BK[2] + 0.02], wob: { axis: [0, 0.01, 0.05], hz: 0.4 }, short: 0.05 }] }),
     mira: mira(ML, { rot: [0, 0.5, 0], actions: kneel(), gaze: look(['kit', 0], ['front', rel(wt(21, 2), s0)]), mood: mood(['calm', 0.2, 6]) }),
   }, cam([K(0, [{ a: 'kit', h: 0 }, ...face('leo'), ...face('mira')], { yaw: 0.05, elev: 0.1, fov: 32 }), K(s1 - s0, [{ a: 'kit', h: 0 }, ...face('leo'), ...face('mira')], { yaw: 0.05, elev: 0.08, fov: 32, zoom: 0.96 })], { dof: 1.3, float: 0.3 })); }
 { const s0 = 95.62, s1 = 101.9; const i = 22; const rt = rel(wt(i, 7), s0);
@@ -314,8 +314,18 @@ const LOOSEN = { 1: 0.2, 2: 0.2, 3: 0.17, 4: 0.17, 5: 0.17, 6: 0.17, 7: 0.17, 8:
 const ZOOM = { 1: 1.3, 2: 1.3 }; shots.forEach((s, i) => { const z = ZOOM[i + 1]; if (z) for (const k of s.camera.keys) k.zoom = r2((k.zoom ?? 1) * z); });
 shots.forEach((s, i) => { const d = LOOSEN[i + 1]; if (!d) return; for (const k of s.camera.keys) { k.top = r2((k.top ?? 0.07) + d); k.bottom = r2((k.bottom ?? 0.2) + d * 1.3); k.side = r2((k.side ?? 0.05) + d * 1.2); } });
 for (const s of shots) for (const a of s.actors) if (a.kitten5) a.kitten5.t0 = s.start_override;
+shots.forEach((s, i) => { if (i >= 24) for (const e of s.setting.equipment) if (e.type === 'gift5' && e.color === '#2E5FA8') e.pos = [0.45, 0.03, -2.0]; });
+for (const s of shots) {
+  const D = s.end_override - s.start_override; const sung = L.reduce((n, l) => n + Math.max(0, Math.min(l.end, s.end_override) - Math.max(l.start, s.start_override)), 0);
+  const m = s.actors.find((a) => a.toon === 'mira9'); if (!m || m.sing5 === false || m.motion || sung < D * 0.4) continue;
+  m.rot = [0, r2((m.rot?.[1] ?? 0) * 0.45), 0];
+  const first = m.gaze?.[0]?.to ?? 'front'; const first_t = Math.max(0, L.find((l) => l.end > s.start_override + 0.2).start - s.start_override);
+  m.gaze = first === 'front' ? [{ t: 0, to: 'front', ease: 0.75 }] : [{ t: 0, to: first, ease: 0.75 }, { t: r2(first_t + 0.35), to: 'front', ease: 1.15 }];
+}
 shots.forEach((s, i) => { const n = shots[i + 1]; if (n && Math.abs(n.start_override - s.end_override) > 0.011) throw new Error(`gap or overlap after "${s.title}": ${s.end_override} -> ${n.start_override}`); });
 for (const s of shots) for (const a of s.actors) for (const k of a.gaze || []) if (typeof k.to === 'string' && k.to !== 'front') throw new Error(`gaze target "${k.to}" in ${s.title}`);
+{ const m = shots[18].actors.find((a) => a.toon === 'mira9'); m.gaze = [{ t: 0, to: 'front', ease: 0.75 }]; }
+for (const k of shots[0].camera.keys) { k.top = 0.1; k.bottom = 0.1; k.zoom = 1; k.look = { a: 0, h: 0.68 }; k.zoom = 1.12; }
 if (shots.length !== 37) throw new Error(`expected 37 shots, got ${shots.length}`);
 if (process.argv[2] === '--dry') console.log(shots.map((s, i) => `${i + 1} ${s.start_override}-${s.end_override} ${s.title}`).join('\n'));
 else {

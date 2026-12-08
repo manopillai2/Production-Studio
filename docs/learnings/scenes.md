@@ -547,3 +547,30 @@ User words: "very badly decorated home, no christmas vibes, characters cut in ma
 - THIRD film in one day with the same note: make white, neutral light the DEFAULT for every new film.
 - Measured on the delivered ep 42 v2 (48 frames, one every 3 s): red/blue median 1.01, range 0.61-1.61, 14 outside 0.85-1.3. Low values go with wide blue-sky frames and high ones with red-filled frames (inference from the content, not checked frame by frame), so read the ratio together with what is in the picture, and run it BEFORE the 4K.
 - Warm paint can be paled without repainting a set: remap hue 0.045-0.125 in vertex colours and picture textures on the SET group only (skin lives outside it).
+
+## Ep 39 v7: continuity of standing places (user, 7 Dec 2026)
+- User: a shot ends with a character here and the next starts somewhere else. Rule: name 2-3 standing places per film, keep them across cuts, and show every change of place as a walk inside a shot. Moving props (train) start the next shot near where they ended. A few jumps are fine only where the direction needs them (kitten inserts, getting on the train).
+- Walks: check the line against props (Mommy walked through the basket; clearance caught it) and look at stills every 0.5 s for a child hidden behind the adult.
+- The user prefers the felt tree model of versions 1-4 (item 117, with `treelights` baubles) over the code-built bough tree.
+- Warm-white on ep 39: median red/blue 1.34 -> about 1.24, frames at 1.5+ 16 of 39 -> 1. Opt-in `white: true` on xroom5 and treelights.
+- A big armchair at the side of a set hides a character as soon as the staging moves near it: check the corner on stills before writing the rest of the act.
+
+## Ep 44 Jingle Bells (7 Dec 2026): one stage, a moving sleigh, our own cast
+- **Seats must suit short legs.** A bench higher than the character's leg length reads as standing. Seat top above the floor must be well under hip height minus ankle (adult 1.55 m: 0.20; toddler: 0.12). Judge from the front as well as the side.
+- **Climbing out of a tipped vehicle:** keep the lean until the person has stepped out; switching to upright at the first frame jumped the head 0.4 m (12.8 m/s). Walk headings are smoothed round path corners, or the hands snap there.
+- **Reins and straps run low** (below the children's chins) or they draw lines across faces in every front shot.
+- **Camera planning for a moving vehicle:** sleigh-frame cameras (position and heading, never roll) kept every shot list usable; world-frame shots needed re-aiming where the build's curved road differed from the plan.
+- **Shared checks that look at `shot.actors` or `g.group` measure nothing on a one-stage film.** Write stage versions (`projects/ep44-jingle-bells/checks/`: motion, vis, obstruct, light, lips-contacts) and say which shared checks did not apply.
+- A feeding or giving beat reads only when the faces can be seen: place the person on the side that turns their face to the lens, and bring the watching adult close enough that one medium frame holds all three.
+
+## A varied world, built in code (ep 45 v2, 8 Dec 2026)
+- User: "not all the trees look same, not all the houses should look same... redefine the props". Give every building its own material, shape, roof pitch and detail, and every foreground tree its own species or growth; do not clone one with a different colour.
+- Set window sills and fence rails from the shortest character (sill 0.56 m and top rail 0.72 m for a 1.04 m child); place fence posts between the standing marks, not on a fixed spacing.
+- Distant mountains: one continuous ridge mesh with a ragged snow line; separate cones read as paper triangles.
+- Night water: a reflective standard material picks up the white studio environment and turns grey. Use a flat dark material plus a drawn moon path.
+- Keep the stage opt-in (`setting.hill`) so the retained version 1 (`setting.roof`) still renders from its own shot script.
+
+## Toddler framing and dressing (ep 44 version 3, 8 Dec 2026)
+- Camera at the children's eye height, mid lens close to the face (close-up fov 28-31 at 1.5-1.9 m, group fov 33 at about 3 m) instead of long lenses from above; horse shots become head close-ups with the eye.
+- Saturated materials (not grade saturation) and Christmas dressing along the whole route (canes, lanterns, decorated trees, snowmen, garlands, bows, a goal tree that lights up) removed the empty white frames.
+- A prop at face height near the lens (the dash lantern) covers faces once the camera comes close: shrink or lower it. A gaze target behind the lens side shows the back of a head: aim the gaze at the camera on arrival shots.

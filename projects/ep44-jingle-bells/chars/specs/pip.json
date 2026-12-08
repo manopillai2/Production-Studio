@@ -1,0 +1,30 @@
+{
+ "name": "pip",
+ "label": "pip",
+ "height": 0.93,
+ "headRatio": 0.42,
+ "hair": "pigtails",
+ "outfit": "dress",
+ "sleeves": "long",
+ "eyeSize": 1.06,
+ "accessories": [
+  "earmuffs",
+  "coattrim"
+ ],
+ "colors": {
+  "skin": "#ffd0ae",
+  "noseSkin": "#f9b795",
+  "hair": "#5a321e",
+  "brow": "#4a2a18",
+  "eyes": "#5a3420",
+  "top": "#e8718f",
+  "bottom": "#e8718f",
+  "legs": "#f3ead8",
+  "shoes": "#7b4fa8",
+  "accent": "#ffd23f",
+  "lips": "#c4545c",
+  "muffs": "#fff3e0",
+  "trim": "#fff3e0",
+  "mittens": "#fff3e0"
+ }
+}

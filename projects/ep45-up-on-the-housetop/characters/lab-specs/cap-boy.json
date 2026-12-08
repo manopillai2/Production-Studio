@@ -1,0 +1,26 @@
+{
+ "name": "cap-boy",
+ "label": "Boy with cap",
+ "height": 1.08,
+ "headRatio": 0.38,
+ "hipRatio": 0.27,
+ "hair": "curly",
+ "legs": "shorts",
+ "accessories": [
+  "cap"
+ ],
+ "collar": true,
+ "colors": {
+  "skin": "#8f5a3a",
+  "noseSkin": "#855132",
+  "hair": "#1a100a",
+  "brow": "#1a100a",
+  "eyes": "#2b180c",
+  "top": "#ff8a3d",
+  "bottom": "#2f8f6b",
+  "shoes": "#f5f5f5",
+  "accent": "#e8483f",
+  "lips": "#8a3d3c",
+  "cheek": "#c46a58"
+ }
+}

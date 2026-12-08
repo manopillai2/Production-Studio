@@ -255,3 +255,7 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 - Do not add tags naming songs that are not in the video.
 - A new direction folder needs a copy of `state.json` before its direction script runs.
 - Rebuilding an episode missing from the live database (7 Dec 2026, ep 39): `VACUUM INTO` a copy of `storage/studio.branch-full.sqlite`, copy `media-full-original` plus `storage/media/{cards,world}`, run the server with its own `STORAGE_DIR`, `PORT`, `CLIENT_DIST`, and give preview and checks `STUDIO_URL`. 37 shots rendered in 125 s; the live studio is untouched.
+
+## Cards added after the preview (ep 39, 8 Dec 2026)
+- A preview without cards can hide that the brand title lands on a face: in the opening close shot the title covered Leo's eyes. Render overlay stills (window.__drawOverlay) at 0.8, 1.8, 3.4 s and at the greeting before approve.mjs. Fixed with the camera key `look` height plus `zoom`; raising `top` alone did not move a close fit.
+- Thumbnail frames with faces near the top: `camera.setViewOffset` before `renderAt` gives headroom for the sticker title and shifts the cast clear of the bottom-left wordmark.

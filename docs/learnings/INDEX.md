@@ -4,6 +4,11 @@ Read this page, then open **only the topic file you need**. Search all topics wi
 Add a new lesson to its topic file and, if it must always apply, one line under "Always true".
 
 ## Always true
+- TODDLER SWEET SPOT (user, 8 Dec 2026, ep 44 v3): even in a more realistic style, faces are big, close, bright and at child eye height; compare with the liked toddler films before delivery (local-ai.md, scenes.md).
+- WALKS ARE CHECKED FOR FOOT SLIP, and getting over something is a staged climb, never an arc (user, 8 Dec 2026, ep 45; movement.md). Houses, trees and props differ from each other, not only in colour (scenes.md).
+- UNIQUE CAST (user, 8 Dec 2026, ep 44): characters must differ in age, build, face, hair and silhouette, never only in colours; check children's clothes front-on and close (local-ai.md, Natural people).
+- LIP-SYNC NEEDS THE VOICE, NOT ONLY WORD TIMES (ep 44, 7 Dec 2026): blend vocal loudness into the visemes and measure every line before delivery (faces.md).
+- CONTINUITY ACROSS CUTS (user, 7 Dec 2026, ep 39): characters keep their standing places from shot to shot; a change of place is shown as a walk. Singers face the lens on their lines; every `jaw: true` toon id has the broken mouth (faces.md, scenes.md).
 - PUBLISHING TEXT WITH EVERY FINAL (user, 7 Dec 2026): title, detailed description, tags filled to YouTube's 500 (count +2 per multi-word tag, +1 per comma), in PUBLISHING.txt beside the video (export.md, "YouTube publishing text").
 - WHITE LIGHT, NOT ORANGE (user, 7 Dec 2026, on ep 5 and again on ep 43): every film is lit near white with a neutral grade, also afternoon, indoor, sunset and dusk scenes; warmth only on small objects (lamps, bulbs, gold). Measure the frames' red/blue ratio before delivery: about 0.85-1.3, never 1.5+ (scenes.md, "White light").
 - ADULTS MUST NOT ACT LIKE MACHINES (user, 7 Dec 2026): no pose or gaze switched by a time test without a blend; measure palm speed and head turn rate; show giver and receiver faces (movement.md, Ep 43 final v2).

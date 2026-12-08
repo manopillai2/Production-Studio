@@ -1,0 +1,33 @@
+{
+ "name": "bright",
+ "label": "bright",
+ "height": 1.1,
+ "headRatio": 0.38,
+ "hipRatio": 0.27,
+ "hair": "ponytail",
+ "sleeves": "long",
+ "legs": "long",
+ "accessories": [
+  "glasses",
+  "bow",
+  "coattrim",
+  "scarf"
+ ],
+ "colors": {
+  "skin": "#d39a70",
+  "noseSkin": "#c68b62",
+  "hair": "#2a1a10",
+  "brow": "#241610",
+  "eyes": "#3a2112",
+  "top": "#f6c945",
+  "bottom": "#3e6fb5",
+  "shoes": "#d8403a",
+  "accent": "#ff5fa2",
+  "lips": "#a84c4a",
+  "cheek": "#e8806e",
+  "trim": "#fff6e0",
+  "scarf": "#b9a4ee",
+  "button": "#3e6fb5",
+  "mittens": "#b9a4ee"
+ }
+}

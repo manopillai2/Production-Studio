@@ -74,3 +74,28 @@ User: "standing looks weired, colour of the character is like ghost and do not k
 - Git Bash rewrites `/bin/...` inside env vars for node: use `MSYS_NO_PATHCONV=1` with `viewer/shoot.mjs`.
 - The engine is not bit-exact between renders (ep 43: up to 7 of 48 shot hashes differ, worst SSIM 0.984). Regression = `tools/studio/regression.mjs` (SSIM >= 0.98), not hashes.
 - Tests must not rebuild `client/dist` (other sessions and servers use it): build to a private folder and set `CLIENT_DIST`.
+
+## Ep 44 Jingle Bells (7 Dec 2026): first film cast from our local builder
+- Five characters (adult, three children, pony) built by `projects/ep44-jingle-bells/chars/build_jingle.py` (copy of the Studio-Next builder plus bobble hat, earmuffs, mittens, tights, trims): 53-62k triangles, 28 morphs, seconds each, publishable (our own geometry). They are NOT in My World until the user approves them.
+- Rims or rings made from short cones look toothed in close-ups: build one smooth tube. A hat over a hair style with a quiff or tuft shows the tuft through the hat: skip the tuft when the hat is on.
+- The engine can pose them with no clips: two-bone IK for arms and legs, shape keys for faces, every frame a function of song time (`client/src/engine/JingleActors.js`). A quadruped is scaled on its holder, with `toLocal`/`toWorld` dividing by that scale.
+
+## Dressing up the local cartoon builder (ep 45, 8 Dec 2026)
+- Our own Blender builder takes costume and animal parts as spec flags (beard, hat, coat, mittens, antlers, puff tail): Santa and reindeer came out publishable with no external model. Copy the builder into the project before extending it.
+
+## Natural people from MPFB (ep 44 version 2 "Moonrise Hill", episode 46, 8 Dec 2026)
+- User feedback on version 1: the cast looked the same apart from dress colour and hair; wanted unique, natural (not cartoon) characters and a Santa-like lead. MPFB (CC0) with different macros per person, our own garments, beard and hats gives that: `projects/ep44-jingle-bells/v2/chars/build_cast.py` + one spec per person. Rule: a cast differs in age, build, face, skin, hair and silhouette, not in colours.
+- SHAPE KEYS ON ADDED MESHES (beard, moustache): they exported with weight 1, every face shape on (distorted beard, hidden mouth). Use `shape_key_add(name, from_mix=False)`, set `value = 0`, check the glb mesh `weights` are all 0, and zero them on load too.
+- CHILDREN'S CLOTHES MUST HIDE THE BODY: garments shaped from the body surface kept chest bumps through several softening passes (they only showed in close renders). What worked: rebuild the front of the finished coat mesh as one even rounded wall (`plain_front`), sleeves excluded by bone weight. Check every child front-on, close, before any scene render.
+- MPFB `height` macro is strongly nonlinear: tune it per person. The tongue asset sticks out through the lips: leave it off. Bare boots show toes: add convex-hull toe caps. A beard needs a cleared oval round the lips. A toddler needs less jaw (0.52).
+- MPFB rests in an A-pose with a bent elbow: upper and lower arm need their own rest directions in IK.
+
+## Wardrobe and hair on the local builder (ep 45 v2, 8 Dec 2026)
+- A hood ring hides a beard: open it at the front and drop it. Head hair over the eyes: raise the hairline (0.075).
+- Painting a pattern on a garment must copy the material first, or every garment sharing it changes (collars turned white).
+- Code-made strand or shell hair on an old woman looked spiky; a builder hair asset recoloured silver plus a bun worked.
+- Added shape keys exported with weight 1: create them with `from_mix=False` and set `value = 0.0`.
+
+## Sweet spot between natural and toddler (ep 44 version 3, episode 47, 8 Dec 2026)
+- User on version 2: liked the ideas, style and move toward realism, but our films are for babies and toddlers: sit between version 2 and "What's Beneath the Christmas Tree" / "Little Bunny, Little Robin".
+- What did it on MPFB people: head BONE scale in the engine (Santa 1.10, 9y 1.16, 5y 1.22, 2y 1.24; update head centre and radius), MPFB eye-scale and eye-height targets, a repainted eye texture (iris 1.5x plus two catchlights), vertex-colour blush multiplied into the skin, glasses off and a shorter beard so the mouth shows, held smiles (.55) and a little eyeWide.
