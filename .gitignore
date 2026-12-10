@@ -78,3 +78,4 @@ tools/local-ai/toon/
 # Local image generation (ComfyUI portable + FLUX.1 schnell) and standalone binaries: installed by script, never committed
 tools/local-ai/comfy/
 tools/local-ai/bin/
+tools/dashboard/claude-limits.json

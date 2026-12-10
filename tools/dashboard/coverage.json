@@ -1,0 +1,46 @@
+{
+  "_note": "Maps every production folder and episode number to its rhyme # in registry/RHYME-STATUS.md. The dashboard flags any folder or episode that is NOT listed here as UNTRACKED. Add a line here whenever a production is created (skill: track-production).",
+  "folders": {
+    "ep02-little-by-little-hq": 4,
+    "ep25-27-little-by-little": 4,
+    "ep03-ring-your-little-bells-hq": 3,
+    "ep34-ring-your-little-bells": 3,
+    "ep04-where-is-santa-hq": 2,
+    "ep33-where-is-santa": 2,
+    "ep05-orange-peel-prayer-hq": 1,
+    "ep24-orange-peel-prayer": 1,
+    "ep16-up-and-down": 10,
+    "ep17-playground-party": 7,
+    "ep18-20-my-little-home": 6,
+    "ep21-23-christmas-tree": 5,
+    "ep44-jingle-bells": 9,
+    "ep45-up-on-the-housetop": 8,
+    "ep50-jolly-old-saint-nicholas": 11,
+    "ep50-deck-the-halls": 12,
+    "ep51-twelve-days": 13
+  },
+  "episodes": {
+    "1": 4,
+    "2": 4,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "39": 5,
+    "41": 3,
+    "42": 2,
+    "43": 3,
+    "44": 9,
+    "45": 8,
+    "46": 9,
+    "47": 9,
+    "48": 9,
+    "49": 9,
+    "50": 12,
+    "51": 13,
+    "52": 11
+  },
+  "ignore": [
+    "brand-logo",
+    "brand-endcard-test"
+  ]
+}

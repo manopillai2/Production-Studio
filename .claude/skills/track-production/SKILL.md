@@ -1,0 +1,19 @@
+---
+name: track-production
+description: Keep the status dashboard truthful - register every new production, map its folders/episodes, and verify the dashboard shows no UNTRACKED work. Use when a production starts, changes episode id, or is delivered, and before reporting status.
+---
+The dashboard (`node tools/dashboard/server.mjs`, http://localhost:5180) reads `registry/RHYME-STATUS.md` and scans the disk. It shows a red UNTRACKED banner for any `projects/` folder or `storage/media/previews|exports/episode-N` that `tools/dashboard/coverage.json` does not map to a rhyme. A hand-kept log (`docs/WORK-IN-PROGRESS.md`) can be stale; the disk cannot. Never report status from the log alone.
+
+**When a production starts (right after `new-rhyme` creates the folders):**
+1. Add its project folder (and every later episode id it uses) to `tools/dashboard/coverage.json` (`folders`, `episodes`), mapped to the rhyme's # in the register.
+2. Register row: `registry/RHYME-STATUS.md` belongs to the user (CLAUDE.md rule 9). Do NOT edit it on your own. Tell the user the exact row you propose (title, episode, version, location; Status and My remarks blank) and add it only when they say so in their own message.
+3. Add the entry to `docs/WORK-IN-PROGRESS.md` (new-rhyme step 8).
+
+**When a new version, episode id, preview or 4K is delivered (`deliver` skill):** add the new episode id to `coverage.json`, update WORK-IN-PROGRESS, and propose the register "Latest version" and "Location" change to the user.
+
+**Before any status report or "what is ongoing?" answer:**
+1. Open http://localhost:5180/api/register (start the server if it is down). Read `untracked` and each row's `_active` and `_last`; list `projects/` and `storage/media/previews/` by newest file as a second check.
+2. Anything untracked or active but missing from the register: tell the user first, with the folder name and last activity time.
+3. Never say "nothing is ongoing" from the log. Only from the disk check, and name what you checked.
+
+**Verification:** `untracked` is `[]`; every `_active` rhyme is in the register.
