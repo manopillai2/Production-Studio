@@ -1,0 +1,262 @@
+{
+  "film": "jingle-bells",
+  "source": "storage/media/exports/episode-49/final/jingle-bells-v5-FINAL-4k.mp4",
+  "shorts": [
+    {
+      "id": 1,
+      "slug": "dashing-through-the-snow",
+      "title": "Dashing Through the Snow",
+      "start": 17.5,
+      "end": 30.95,
+      "hook": "Dashing through the snow! ❄️",
+      "keys": [
+        [
+          17.6,
+          0.45
+        ],
+        [
+          19,
+          0.46
+        ],
+        [
+          20.5,
+          0.43
+        ],
+        [
+          22,
+          0.33
+        ],
+        [
+          23.5,
+          0.3
+        ],
+        [
+          25,
+          0.51
+        ],
+        [
+          26.5,
+          0.51
+        ],
+        [
+          28,
+          0.55
+        ],
+        [
+          29.5,
+          0.54
+        ],
+        [
+          30.95,
+          0.54
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bells-on-bobtail-ring",
+      "title": "Bells on Bobtail Ring",
+      "start": 30.95,
+      "end": 43.2,
+      "hook": "Hear the bells ring! 🔔",
+      "keys": [
+        [
+          31,
+          0.56
+        ],
+        [
+          32.5,
+          0.55
+        ],
+        [
+          34,
+          0.42
+        ],
+        [
+          35.5,
+          0.42
+        ],
+        [
+          37,
+          0.42
+        ],
+        [
+          38.5,
+          0.45
+        ],
+        [
+          40,
+          0.52
+        ],
+        [
+          41.5,
+          0.43
+        ],
+        [
+          43.2,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "jingle-bells-sing-along",
+      "title": "Jingle Bells Sing-Along",
+      "start": 43.9,
+      "end": 55.4,
+      "hook": "Sing along! Jingle bells! 🎶",
+      "keys": [
+        [
+          44,
+          0.4
+        ],
+        [
+          45.5,
+          0.4
+        ],
+        [
+          47,
+          0.4
+        ],
+        [
+          48.5,
+          0.52
+        ],
+        [
+          50,
+          0.47
+        ],
+        [
+          51.5,
+          0.57
+        ],
+        [
+          53,
+          0.57
+        ],
+        [
+          54.5,
+          0.42
+        ],
+        [
+          55.4,
+          0.42
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "oops-the-sleigh-tipped-over",
+      "title": "Oops! The Sleigh Tipped Over",
+      "start": 85.5,
+      "end": 105,
+      "hook": "Uh-oh! Sleigh tipped over! 😲",
+      "keys": [
+        [
+          85.5,
+          0.58
+        ],
+        [
+          88,
+          0.58
+        ],
+        [
+          89.5,
+          0.55
+        ],
+        [
+          91,
+          0.55
+        ],
+        [
+          92.5,
+          0.42
+        ],
+        [
+          94,
+          0.34
+        ],
+        [
+          95.5,
+          0.5
+        ],
+        [
+          97,
+          0.58
+        ],
+        [
+          98.5,
+          0.46
+        ],
+        [
+          100,
+          0.55
+        ],
+        [
+          101.5,
+          0.6
+        ],
+        [
+          103,
+          0.68
+        ],
+        [
+          105,
+          0.74
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "merry-christmas-night",
+      "title": "A Magical Christmas Night",
+      "start": 137.2,
+      "end": 149,
+      "hook": "A magical Christmas night 🌙",
+      "extraCaption": {
+        "text": "Merry Christmas, everyone! 🎄",
+        "from": 145.2,
+        "to": 149
+      },
+      "outroExtra": "Merry Christmas! 🎄",
+      "keys": [
+        [
+          137.2,
+          0.3
+        ],
+        [
+          139,
+          0.65
+        ],
+        [
+          140.5,
+          0.5
+        ],
+        [
+          142,
+          0.45
+        ],
+        [
+          143.5,
+          0.5
+        ],
+        [
+          145,
+          0.46
+        ],
+        [
+          146.5,
+          0.46
+        ],
+        [
+          148,
+          0.5
+        ],
+        [
+          149,
+          0.5
+        ]
+      ]
+    }
+  ]
+}

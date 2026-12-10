@@ -128,6 +128,17 @@ body{padding-bottom:58px}
 .chip.on{background:var(--c,var(--lem));color:#0a0a02;box-shadow:0 0 16px var(--c,var(--lem))}.chip.on b{color:#0a0a02}
 .kpi{cursor:pointer}.kpi:hover{background:rgba(var(--lr),.12)}
 .empty{grid-column:1/-1;padding:30px;text-align:center;color:var(--mut);letter-spacing:.2em;border:1px dashed var(--line)}
+.tk{cursor:pointer}.tk:hover{background:rgba(var(--lr),.12)}
+.pf{display:none;position:fixed;right:18px;bottom:62px;z-index:60;width:320px;max-height:calc(100vh - 90px);overflow:auto;background:rgba(var(--bgr),.98);border:1px solid var(--lem);box-shadow:0 0 30px rgba(var(--lr),.35),0 14px 40px rgba(0,0,0,.7)}
+.pf.open{display:block}
+.pf .hd{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:rgba(var(--lr),.12);border-bottom:1px solid var(--line);cursor:move;user-select:none;font-size:11px;letter-spacing:.2em;color:var(--lem)}
+.pf .hd .live{color:var(--mut);font-size:10px;margin-left:8px;letter-spacing:.1em}
+.pf .x{font:inherit;font-size:16px;line-height:1;color:var(--ink);background:none;border:1px solid var(--line);width:26px;height:26px;cursor:pointer}.pf .x:hover{background:var(--red);color:#0a0a02;border-color:var(--red)}
+.pf .sc{padding:10px 14px;border-bottom:1px dashed var(--line)}.pf .sc.sel{background:rgba(var(--lr),.08);box-shadow:inset 3px 0 var(--lem)}
+.pf .r1 span{white-space:nowrap}.pf .ell{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.pf .r1{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;letter-spacing:.18em;color:var(--mut)}.pf .r1 b{font-size:22px;letter-spacing:0;color:var(--c);text-shadow:0 0 10px var(--c)}
+.pf .bar{height:6px;background:rgba(255,255,255,.08);margin:5px 0}.pf .bar i{display:block;height:100%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.pf svg{display:block;width:100%;height:34px}.pf .m{font-size:11px;color:var(--mut)}
+.pf .cores{display:grid;grid-template-columns:repeat(16,1fr);gap:2px;margin:4px 0}.pf .cores i{display:block;height:20px;background:rgba(255,255,255,.07);position:relative}.pf .cores i b{position:absolute;left:0;right:0;bottom:0;background:var(--c)}
 .btm{position:fixed;left:0;right:0;bottom:0;z-index:40;height:46px;overflow:hidden;background:rgba(var(--bgr),.97);border-top:1px solid var(--lem);box-shadow:0 -6px 30px rgba(var(--lr),.18);display:flex;align-items:center}
 .btm .lab{flex:none;z-index:2;padding:0 16px;height:100%;display:flex;align-items:center;background:var(--lem);color:#0a0a02;font-weight:800;font-size:11px;letter-spacing:.2em;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
 .btm .trk{display:flex;width:max-content;animation:mq 60s linear infinite}.btm:hover .trk{animation-play-state:paused}
@@ -155,6 +166,7 @@ body{padding-bottom:58px}
  <div class="sec">RHYME ARCHIVE <span id="cardn" style="color:var(--mut)"></span></div><div class="cards" id="cards"></div>
  <footer id="foot"></footer>
 </div>
+<div class="pf" id="pf"><div class="hd" id="pfh"><span>◉ <span id="pft">SYSTEM MONITOR</span><span class="live" id="pfl">● LIVE · 2 s</span></span><button class="x" onclick="closePf()" title="Close (Esc)">✕</button></div><div id="pfb"></div></div>
 <div class="btm"><div class="lab">LIVE RESOURCES</div><div class="trk" id="trk"></div></div>
 <script>
 const THEMES=[
@@ -248,20 +260,49 @@ function colLeft(p){return p<15?TH.c[3]:p<35?TH.c[2]:p<60?TH.c[1]:TH.c[0]}
 function buildTrack(){const one=BT.map(b=>'<div class="tk" data-k="'+b[0]+'"><span class="k">'+b[1]+'</span><span class="v">…</span><span class="b"><i style="width:0"></i></span><span class="m"></span></div>').join('');$('trk').innerHTML=one+one}
 function setT(k,v,pct,meta,c){document.querySelectorAll('.tk[data-k="'+k+'"]').forEach(e=>{e.style.setProperty('--c',c||colr(pct||0));e.querySelector('.v').textContent=v;e.querySelector('.b i').style.width=(pct==null?0:pct)+'%';e.querySelector('.m').textContent=meta||''})}
 function until(t){if(!t)return'';const ms=(typeof t==='number'?(t<1e12?t*1000:t):Date.parse(t))-Date.now();if(ms<=0)return'resetting';const m=Math.round(ms/6e4);return 'resets in '+(m<90?m+' min':m<2880?Math.round(m/60)+' h':Math.round(m/1440)+' d')}
-async function loadSys(){try{const d=await (await fetch('/api/system')).json();
+const HI={cpu:[],mem:[],gpu:[],vram:[]};let LS=null,LC=null,LL=null,PFSEL=null,PFMODE='sys';
+function psp(a,c){if(a.length<2)return'';const w=200,hh=34,p=a.map((v,i)=>(i/(a.length-1)*w).toFixed(1)+','+(hh-2-Math.min(100,v)/100*(hh-4)).toFixed(1));return '<svg viewBox="0 0 '+w+' '+hh+'" preserveAspectRatio="none"><polygon points="0,'+hh+' '+p.join(' ')+' '+w+','+hh+'" fill="'+c+'" fill-opacity=".15"/><polyline points="'+p.join(' ')+'" fill="none" stroke="'+c+'" stroke-width="1.6"/></svg>'}
+function sec(id,title,val,pct,meta,hist,extra){const c=colr(pct);return '<div class="sc '+(PFSEL===id?'sel':'')+'" style="--c:'+c+'"><div class="r1"><span>'+title+'</span><b>'+val+'</b></div><div class="bar"><i style="width:'+pct+'%"></i></div>'+(extra||'')+psp(hist,c)+'<div class="m">'+meta+'</div></div>'}
+function renderPf(){if(!$('pf').classList.contains('open'))return;if(PFMODE==='claude')return renderClaudePf();if(!LS)return;const d=LS,g=d.gpu;let h=sec('cpu','CPU · '+d.cpu.threads+' THREADS',d.cpu.pct+'%',d.cpu.pct,esc(d.cpu.model)+' · '+d.cpu.speedMhz+' MHz',HI.cpu,'<div class="cores">'+d.cpu.perCore.map(p=>'<i style="--c:'+colr(p)+'"><b style="height:'+p+'%"></b></i>').join('')+'</div>');
+ h+=sec('mem','MEMORY',d.mem.usedGb+' / '+d.mem.totalGb+' GB',d.mem.pct,d.mem.pct+'% in use · '+(d.mem.totalGb-d.mem.usedGb).toFixed(1)+' GB free · up '+d.uptimeH+' h',HI.mem);
+ if(g){const vp=Math.round(g.memUsedMb/g.memTotalMb*100);h+=sec('gpu','GPU · '+esc(g.name),g.util+'%',g.util,g.tempC+'°C · '+g.powerW.toFixed(0)+' / '+g.powerLimitW.toFixed(0)+' W · '+g.clockMhz+' MHz',HI.gpu);h+=sec('vram','GPU MEMORY (VRAM)',(g.memUsedMb/1024).toFixed(1)+' / '+(g.memTotalMb/1024).toFixed(1)+' GB',vp,vp+'% in use',HI.vram)}
+ else h+='<div class="sc"><div class="r1"><span>GPU</span><b>OFFLINE</b></div><div class="m">nvidia-smi not available</div></div>';
+ if(LC){const o=LC.totals.opus.runs;h+='<div class="sc '+(PFSEL==='help'||PFSEL==='c5'||PFSEL==='cw'?'sel':'')+'" style="--c:'+colr(Math.round(o/LC.limit*100))+'"><div class="r1"><span>CLAUDE HELPERS TODAY</span><b>'+o+' / '+LC.limit+'</b></div><div class="bar"><i style="width:'+Math.round(o/LC.limit*100)+'%"></i></div><div class="m">'+LC.activeSessions+' active session'+(LC.activeSessions===1?'':'s')+' · up to '+LC.maxAgents+' helpers at once</div></div>'}
+ $('pfb').innerHTML=h;$('pfl').textContent='● LIVE · '+new Date(d.at).toLocaleTimeString()}
+const kfmt=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'K':String(n);
+const MCOL={opus:'var(--red)',sonnet:'var(--lem)',haiku:'var(--amb)'};
+function cbar(id,title,L,note){const has=L&&typeof L.usedPct==='number',left=has?Math.max(0,Math.round(100-L.usedPct)):0,c=has?colLeft(left):TH.mut;return '<div class="sc '+(PFSEL===id?'sel':'')+'" style="--c:'+c+'"><div class="r1"><span>'+title+'</span><b>'+(has?left+'%':'WAITING')+'</b></div><div class="bar"><i style="width:'+left+'%"></i></div><div class="m">'+(has?until(L.resetsAt):note)+'</div></div>'}
+function renderClaudePf(){const d=LC;if(!d){$('pfb').innerHTML='<div class="sc"><div class="m">loading…</div></div>';return}
+ const T=d.totals,lim=LL&&LL.state==='ok'?LL:{},note='needs the status-line setup',mx=Math.max(1,...Object.values(T).map(x=>x.runs));
+ let h=cbar('c5','5-HOUR USAGE LEFT',lim.fiveHour,note)+cbar('cw','WEEKLY USAGE LEFT',lim.sevenDay,note);
+ h+='<div class="sc '+(PFSEL==='help'?'sel':'')+'"><div class="r1"><span>SESSIONS · 15 MIN</span><b style="color:var(--lem)">'+d.activeSessions+' ACTIVE</b></div>'+d.sessions.slice(0,4).map(x=>'<div class="m" style="display:flex;justify-content:space-between;padding:3px 0;color:'+(x.active?'var(--lem)':'var(--mut)')+'"><span>'+(x.active?'● ':'○ ')+esc(x.id)+' · '+esc(x.model)+'</span><span>'+x.prompts+' prompts · '+ago(x.last)+'</span></div>').join('')+'</div>';
+ h+='<div class="sc" style="--c:'+colr(Math.round(T.opus.runs/d.limit*100))+'"><div class="r1"><span>HELPERS TODAY</span><b>'+T.opus.runs+' / '+d.limit+'</b></div><div class="bar"><i style="width:'+Math.min(100,Math.round(T.opus.runs/d.limit*100))+'%"></i></div>'+['opus','sonnet','haiku'].map(k=>'<div class="m" style="display:flex;justify-content:space-between;padding:2px 0"><span style="color:'+MCOL[k]+'">'+k.toUpperCase()+'</span><span>'+T[k].runs+' runs · '+kfmt(T[k].out)+' tok · '+Math.round(T[k].sec)+' s</span></div>').join('')+'<div class="m">up to '+d.maxAgents+' helpers at once</div></div>';
+ h+='<div class="sc"><div class="r1"><span>RECENT HELPER RUNS</span><b style="font-size:12px;color:var(--mut)">'+(d.lastRun?ago(d.lastRun):'none')+'</b></div>'+d.recent.slice(0,3).map(r=>'<div class="m" style="display:flex;justify-content:space-between;gap:8px;padding:2px 0"><span class="ell" style="color:'+MCOL[r.model]+'">'+r.model.toUpperCase()+' · '+esc(r.desc||r.agent)+'</span><span style="white-space:nowrap">'+kfmt(r.out||0)+' · '+ago(r.ts)+'</span></div>').join('')+'</div>';
+ $('pfb').innerHTML=h;$('pfl').textContent='● LIVE · '+new Date().toLocaleTimeString()}
+function openPf(k){PFMODE=(k==='c5'||k==='cw'||k==='help')?'claude':'sys';$('pft').textContent=PFMODE==='claude'?'CLAUDE MONITOR':'SYSTEM MONITOR';if(PFMODE==='claude')loadClaude();PFSEL=k;$('pf').classList.add('open');renderPf();const e=$('pfb').querySelector('.sel');if(e)e.scrollIntoView({block:'nearest'})}
+function closePf(){$('pf').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePf()});
+document.addEventListener('click',e=>{const t=e.target.closest('.tk');if(t)openPf(t.dataset.k)});
+(()=>{const p=$('pf'),h=$('pfh');let dx,dy,on=0;h.addEventListener('mousedown',e=>{if(e.target.closest('.x'))return;on=1;const r=p.getBoundingClientRect();dx=e.clientX-r.left;dy=e.clientY-r.top;e.preventDefault()});
+ addEventListener('mousemove',e=>{if(!on)return;p.style.left=Math.max(0,Math.min(innerWidth-120,e.clientX-dx))+'px';p.style.top=Math.max(0,Math.min(innerHeight-60,e.clientY-dy))+'px';p.style.right='auto';p.style.bottom='auto'});
+ addEventListener('mouseup',()=>on=0)})();
+async function loadSys(){try{const d=await (await fetch('/api/system')).json();LS=d;
+ const hp=(k,v)=>{HI[k].push(v);if(HI[k].length>90)HI[k].shift()};hp('cpu',d.cpu.pct);hp('mem',d.mem.pct);if(d.gpu){hp('gpu',d.gpu.util);hp('vram',Math.round(d.gpu.memUsedMb/d.gpu.memTotalMb*100))}
+ setTimeout(renderPf,0);
  setT('cpu',d.cpu.pct+'%',d.cpu.pct,d.cpu.threads+' threads');setT('mem',d.mem.usedGb+' / '+d.mem.totalGb+' GB',d.mem.pct,(d.mem.totalGb-d.mem.usedGb).toFixed(1)+' GB free');
  if(d.gpu){const g=d.gpu,vp=Math.round(g.memUsedMb/g.memTotalMb*100);setT('gpu',g.util+'%',g.util,g.tempC+'°C · '+g.powerW.toFixed(0)+' W');setT('vram',(g.memUsedMb/1024).toFixed(1)+' / '+(g.memTotalMb/1024).toFixed(1)+' GB',vp,vp+'% used')}else{setT('gpu','OFFLINE',0,'no nvidia-smi');setT('vram','—',0,'')}}catch{}}
 async function loadClaude(){try{
- const L=await (await fetch('/api/claude-limits')).json();
+ const L=await (await fetch('/api/claude-limits')).json();LL=L;
  if(L.state==='ok'&&L.fiveHour){const l=Math.max(0,Math.round(100-L.fiveHour.usedPct));setT('c5',l+'%',l,until(L.fiveHour.resetsAt),colLeft(l))}else setT('c5','WAITING',0,'run the setup step',TH.mut);
  if(L.state==='ok'&&L.sevenDay){const l=Math.max(0,Math.round(100-L.sevenDay.usedPct));setT('cw',l+'%',l,until(L.sevenDay.resetsAt),colLeft(l))}else setT('cw','WAITING',0,'run the setup step',TH.mut);
- const d=await (await fetch('/api/claude')).json(),o=d.totals.opus.runs;setT('help',o+' / '+d.limit,Math.round(o/d.limit*100),d.activeSessions+' active session'+(d.activeSessions===1?'':'s'))}catch{}}
+ const d=await (await fetch('/api/claude')).json(),o=d.totals.opus.runs;LC=d;renderPf();setT('help',o+' / '+d.limit,Math.round(o/d.limit*100),d.activeSessions+' active session'+(d.activeSessions===1?'':'s'))}catch{}}
 function connect(){const es=new EventSource('/events');es.onopen=()=>{$('led').className='led on';load()};es.onmessage=load;es.onerror=()=>{$('led').className='led';$('live').textContent='LINK LOST · RETRYING'}}
 document.querySelector('#thm .menu').innerHTML=THEMES.map((t,i)=>'<div class="opt" data-id="'+t.id+'"><span class="sw">'+t.c.map(c=>'<i style="background:'+c+'"></i>').join('')+'</span>'+(i+1)+'. '+t.name+'</div>').join('');
 document.querySelectorAll('#thm .opt').forEach(o=>o.onclick=()=>{applyTheme(THEMES.find(t=>t.id===o.dataset.id),true);document.getElementById('thm').classList.remove('open')});
 document.addEventListener('click',e=>{if(!e.target.closest('#thm'))document.getElementById('thm').classList.remove('open')});
 buildTrack();applyTheme(TH,false);
-if(STATIC){load().then(()=>{loadSys();loadClaude()})}else{connect();setInterval(load,15000);loadSys();setInterval(loadSys,2000);loadClaude();setInterval(loadClaude,10000)}
+if(STATIC){load().then(async()=>{await loadSys();await loadClaude();const m=/open=(\w+)/.exec(location.search);if(m)openPf(m[1])})}else{connect();setInterval(load,15000);loadSys();setInterval(loadSys,2000);loadClaude();setInterval(loadClaude,10000)}
+setInterval(()=>{if(PFMODE==='claude'&&$('pf').classList.contains('open'))loadClaude()},3000);
 setInterval(()=>{$('clock').textContent=new Date().toLocaleTimeString()},1000);
 const bc=$('burst'),bx=bc.getContext('2d');let P=[];
 function boom(){bc.width=innerWidth;bc.height=innerHeight;P=Array.from({length:180},()=>({x:innerWidth/2,y:innerHeight/3,vx:(Math.random()-.5)*18,vy:Math.random()*-15-2,c:TH.c[Math.random()*4|0],a:1}));

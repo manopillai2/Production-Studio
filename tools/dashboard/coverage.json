@@ -17,7 +17,8 @@
     "ep45-up-on-the-housetop": 8,
     "ep50-jolly-old-saint-nicholas": 11,
     "ep50-deck-the-halls": 12,
-    "ep51-twelve-days": 13
+    "ep51-twelve-days": 13,
+    "ep52-jolly-old-saint-nicholas": 11
   },
   "episodes": {
     "1": 4,
@@ -41,6 +42,7 @@
   },
   "ignore": [
     "brand-logo",
-    "brand-endcard-test"
+    "brand-endcard-test",
+    "shorts-bunny-meadow"
   ]
 }
