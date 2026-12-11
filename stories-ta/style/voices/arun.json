@@ -1,0 +1,17 @@
+{
+  "name": "Arun",
+  "decided": "2026-12-10",
+  "description": "The final narrator for every Tamil story project (author's decision, 10 Dec 2026: 'finalize this voice for all tamil story projects'). Indic-Speak library voice 'Arun' (male), native, no voice conversion.",
+  "engine": "indic-speak (config/tts.json), pinned revision 76e0814f, local GPU, offline",
+  "settings": {
+    "temperature": 0.45,
+    "top_p": 0.9,
+    "top_k": 50,
+    "feeling_tags": "light: SAD on painful memories, humiliation, disappointment; HAPPY on happy moments and a warm greeting; nothing on ordinary narration",
+    "quality_gate": "on, 2 retries"
+  },
+  "approved_take": "style/voices/arun-v5-approved.mp3 (Scene 1, seven passages; the take the author approved by ear)",
+  "typical_pitch_hz": "108 to 135",
+  "scope": "Typed-text stories. The author's own recordings still use profile b2.",
+  "rights": "Indic Open Model License v1.0: commercial use free below 500M monthly users or $250M yearly revenue; voices recorded by consenting contracted artists; not exclusive; disclose synthetic speech; never present as a real named person. Not legal advice."
+}

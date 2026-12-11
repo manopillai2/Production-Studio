@@ -1,0 +1,24 @@
+{
+  "name": "B2",
+  "description": "The author's OWN recording, same words/timing/slang/emotion, converted to a deeper bold male timbre (Seed-VC, voice 2 reference, 2 semitones lower, bold EQ). Chosen by the author on 2026-12-10 as the standard narration voice for every Tamil story.",
+  "reference": "style/voices/b2-reference.wav",
+  "semitone": -2,
+  "steps": 40,
+  "f0": true,
+  "tempo": 1.06,
+  "chain": "highpass=f=70,equalizer=f=150:t=q:w=0.9:g=3.5,equalizer=f=280:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1:g=2.5,deesser=i=0.3:m=0.5:f=0.5,dynaudnorm=f=400:g=11:p=0.9:m=15:s=6,acompressor=threshold=0.10:ratio=3:attack=8:release=140:makeup=2,asoftclip=type=tanh:threshold=0.8,alimiter=limit=0.89:level=disabled",
+  "gap": {
+    "scale": 0.4,
+    "min": 0.25,
+    "max": 2.0
+  },
+  "inner": {
+    "longer_than": 0.5,
+    "to": 0.32
+  },
+  "denoise": {
+    "prop_decrease": 0.95
+  },
+  "tts_target_f0": 125,
+  "chain_dynamic": "highpass=f=70,equalizer=f=150:t=q:w=0.9:g=3.5,equalizer=f=280:t=q:w=1:g=-1.5,equalizer=f=3000:t=q:w=1:g=2.5,deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=0.2:ratio=1.8:attack=15:release=250:makeup=1.2,asoftclip=type=tanh:threshold=0.85,alimiter=limit=0.9:level=disabled"
+}

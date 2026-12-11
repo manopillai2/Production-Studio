@@ -1,0 +1,1 @@
+Reference copies of the v2 (stage-based, many short pieces) director and renderer that made Scene 1 Version 3. Not wired into the engine; kept so Version 3 can be understood and compared. 10 Dec 2026.

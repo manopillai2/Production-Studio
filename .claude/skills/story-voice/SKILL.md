@@ -4,6 +4,8 @@ description: Tamil stories workspace (stories-ta/) only - direct HOW the narrato
 ---
 Scope: `stories-ta/` only. Not for rhymes.
 
+**UPDATE 10 Dec 2026 (final narrator): typed-text stories are narrated by Indic-Speak "Arun" in native mode (`voiceMode: "native"`), directed by `engine/flow.mjs` (passages, silences, a few real moments). The per-line `plan.voice` directions below are only for older stories that still use the edge voice. Rule: `stories-ta/RULES.md` rules 9 and 14.**
+
 **UPDATE 10 Dec 2026: stories with `"voiceMode": "performance"` use the Voice Director (Text-to-Performance), not the 3-word categories below.** `engine/direct.mjs` holds the director's full instructions and output schema (`DIRECTOR_SYSTEM`) and writes the exact request to `work/direction-request.md`. Give that file to ONE Opus helper, save its JSON reply as `work/performance.json` (it is validated into the engine's ranges), then run `--stage voice`. Same for the API (`ANTHROPIC_API_KEY`) and the rule-based fallback. See stories-ta/README.md "Voice Director". The older rules below still apply to stories without voiceMode.
 
 **Who runs it:** Opus (one read-only helper call per story; creative judgement about the emotional arc is the one place a stronger model clearly pays off). Sonnet builds and runs the engine. With an `ANTHROPIC_API_KEY` in `stories-ta/.env` the engine's director makes the same output itself (`plan.voice`).

@@ -1,0 +1,19 @@
+.env
+.venv/
+.venv-install.log
+stories/*/input/*
+!stories/*/input/story.txt
+stories/*/work/
+stories/*/out/
+
+vendor/
+.venv-parler/
+.venv-svc/
+
+# local model environments, install logs, experiments and audio stay on this machine
+.venv-indicspeak/
+.venv-*-install.log
+tests/
+style/voices/*.wav
+style/voices/*.mp3
+__pycache__/

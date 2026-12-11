@@ -1,0 +1,28 @@
+{
+  "provider": "claude-cli",
+  "_help": "provider: auto | anthropic | openai | claude-cli | rules. auto = Claude API if ANTHROPIC_API_KEY is set, else a local OpenAI-compatible server (needs \"model\"), else the Claude Code you are logged in to, else the built-in rules. No key is ever stored here: keys come from environment variables or stories-ta/.env.",
+  "_examples": {
+    "claude_api": {
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "apiKeyEnv": "ANTHROPIC_API_KEY"
+    },
+    "local_ollama": {
+      "provider": "openai",
+      "baseUrl": "http://localhost:11434/v1",
+      "model": "qwen3:32b"
+    },
+    "cloud_openai_compatible": {
+      "provider": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "model": "<model name>",
+      "apiKeyEnv": "OPENAI_API_KEY"
+    },
+    "claude_code_login": {
+      "provider": "claude-cli",
+      "model": "opus"
+    }
+  },
+  "model": "opus",
+  "_policy": "User rule (10 Dec 2026): the director runs through the Claude Code login (no separately billed Claude API). Do not switch to 'anthropic' or a cloud 'openai' provider without the user's explicit approval. 'auto' no longer picks a paid API by itself."
+}

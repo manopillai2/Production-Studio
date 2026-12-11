@@ -1,0 +1,115 @@
+{
+  "_help": "Interchangeable speech engines (adapters) for the Voice Director. A story picks one with \"voiceMode\": \"native\" and \"ttsEngine\": \"<name>\" in story.json. FINAL NARRATOR (author, 10 Dec 2026): Indic-Speak \"Arun\", native voice, settings below (\"Arun v5\"); every new story is created with it (cli new). Profile note: style/voices/arun.json. Keys and tokens are NEVER written here: put HF_TOKEN, GEMINI_API_KEY, ELEVENLABS_API_KEY, SARVAM_API_KEY in stories-ta/.env (gitignored) or in the environment. Check readiness any time: node stories-ta/engine/cli.mjs tts-status",
+  "default": "indic-speak",
+  "engines": {
+    "edge-plain": {
+      "label": "Microsoft neural voice read plainly through the native pipeline (control: proves the pipeline, ignores the director's emotion words)",
+      "kind": "local-online",
+      "script": "edgeplain.py",
+      "venv": ".venv",
+      "voice": "ta-IN-ValluvarNeural",
+      "rate": "+6%",
+      "pitch": "-24Hz"
+    },
+    "parler": {
+      "label": "Indic Parler-TTS (ai4bharat, Apache-2.0, local GPU, emotion described in English)",
+      "kind": "local",
+      "script": "parler.py",
+      "venv": ".venv-parler",
+      "repo": "ai4bharat/indic-parler-tts",
+      "gated": true,
+      "speaker": "Jaya",
+      "descriptionTail": "Very clear audio, a very close-sounding recording with no background noise.",
+      "maxSeconds": 28,
+      "voices": {
+        "jaya": {
+          "speaker": "Jaya"
+        },
+        "kavitha": {
+          "speaker": "Kavitha"
+        },
+        "male": {
+          "speaker": "",
+          "lead": "A male speaker with a deep, warm voice."
+        }
+      },
+      "generative": true,
+      "gateRetries": 2
+    },
+    "indic-speak": {
+      "label": "Indic-Speak (Bodhan AI, Indic Open Model License, local GPU, style tags such as ANGER or free text)",
+      "kind": "local",
+      "script": "indicspeak.py",
+      "venv": ".venv-indicspeak",
+      "repo": "bodhan-ai/indic-speak",
+      "gated": true,
+      "speaker": "Arun",
+      "temperature": 0.45,
+      "top_p": 0.9,
+      "top_k": 50,
+      "max_new_tokens": 2520,
+      "needsRepoCode": true,
+      "voices": {
+        "arun": {
+          "speaker": "Arun"
+        },
+        "anitha": {
+          "speaker": "Anitha"
+        }
+      },
+      "localDir": "vendor/indic-speak",
+      "snacDir": "vendor/snac_24khz",
+      "revision": "76e0814f189321efe550011850cd288dae366aad",
+      "snacRevision": "d73ad176a12188fcf4f360ba3bf2c2fbbe8f58ec",
+      "max_new_tokens_cap": 4600,
+      "styleMinIntensity": 0.4,
+      "styleMap": {
+        "painful_memory": "SAD",
+        "humiliation": "SAD",
+        "disappointment": "SAD",
+        "happiness": "HAPPY",
+        "affection": "HAPPY"
+      },
+      "_security": "Runs offline from vendor/ at the pinned revisions; credentials are removed from the process, sockets disabled, vocos/best.pt and SNAC loaded with weights_only=True, LM from safetensors. No unsafe fallback.",
+      "generative": true,
+      "gateRetries": 2,
+      "seedBase": 4040,
+      "styleMin": {
+        "affection": 0.25
+      },
+      "_final": "Author-approved narrator for all Tamil stories (10 Dec 2026): speaker Arun, temperature 0.45, light feeling tags only (SAD on painful memories, humiliation, disappointment; HAPPY on happy moments and a warm greeting), no voice conversion, quality gate on. Do not change these values without the author hearing a sample."
+    },
+    "gemini": {
+      "label": "Gemini TTS (Google, cloud, style by plain-language prompt)",
+      "kind": "cloud",
+      "keyEnv": "GEMINI_API_KEY",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "maxBytes": 4000,
+      "paid": true,
+      "enabled": false
+    },
+    "elevenlabs": {
+      "label": "ElevenLabs (cloud, audio tags)",
+      "kind": "cloud",
+      "keyEnv": "ELEVENLABS_API_KEY",
+      "model": "eleven_v4",
+      "voiceId": "",
+      "tagMode": "words",
+      "maxChars": 5000,
+      "paid": true,
+      "enabled": false
+    },
+    "sarvam": {
+      "label": "Sarvam Bulbul (cloud, pace and loudness only: no documented emotion control)",
+      "kind": "cloud",
+      "keyEnv": "SARVAM_API_KEY",
+      "model": "bulbul:v3",
+      "speaker": "",
+      "maxChars": 2500,
+      "paid": true,
+      "enabled": false
+    }
+  },
+  "_paid": "Paid external services (gemini, elevenlabs, sarvam, and any other hosted voice service) are switched OFF. The user's rule (10 Dec 2026): never use, subscribe, enable billing or spend credits without their explicit approval. Set \"enabled\": true only on their instruction, after giving them the cost per 20-minute story and per month."
+}

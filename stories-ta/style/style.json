@@ -1,0 +1,51 @@
+{
+  "name": "Bunny Meadow Stories (Tamil)",
+  "note": "Our own original look: flat 2D cartoon, bold outlines, warm Tamil Nadu settings. Inspired by the feel of the reference stills (expressive faces, still pictures that carry emotion), but with our own cast and designs. Never copy another channel's characters.",
+  "image": {
+    "width": 1344,
+    "height": 768,
+    "prefix": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting",
+    "suffix": "cinematic framing, rich warm colours, richly detailed lived-in background with fine props and textures, no text, no letters, no captions, no watermark",
+    "shots": {
+      "extreme-close-up": "extreme close-up on the eyes and brow",
+      "close-up": "close-up of the face and shoulders",
+      "medium": "medium shot from the waist up",
+      "wide": "wide establishing shot, people small within the environment",
+      "insert": "tight insert shot of hands and an object",
+      "over-shoulder": "over-the-shoulder shot",
+      "low-angle": "low camera angle looking up",
+      "high-angle": "high camera angle looking down"
+    }
+  },
+  "camera": {
+    "moves": [
+      "push-in",
+      "pull-out",
+      "pan-left",
+      "pan-right",
+      "drift-up",
+      "drift-down",
+      "hold"
+    ],
+    "strength": 0.12
+  },
+  "captions": {
+    "tamilFont": "Nirmala UI",
+    "latinFont": "Arial Black",
+    "fontsDir": "C:/Windows/Fonts",
+    "tamilSize": 62,
+    "latinSize": 70,
+    "maxWords": 6,
+    "colors": {
+      "base": "FFFFFF",
+      "yellow": "00E6FF",
+      "red": "3C3CFF",
+      "outline": "000000"
+    },
+    "note": "colors are ASS BGR hex (yellow = FFE600, red = FF3C3C)"
+  },
+  "audio": {
+    "loudness": -16,
+    "musicDb": -24
+  }
+}
