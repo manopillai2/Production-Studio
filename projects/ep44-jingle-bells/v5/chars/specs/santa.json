@@ -1,0 +1,80 @@
+{
+ "name": "santa",
+ "seed": 11,
+ "macro": {
+  "gender": 1,
+  "age": 0.7,
+  "height": 0.4,
+  "muscle": 0.5,
+  "weight": 1,
+  "proportions": 0.2,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "nose/nose-volume-incr": 0.6,
+  "nose/nose-point-width-incr": 0.5,
+  "nose/nose-width3-incr": 0.3,
+  "cheek/l-cheek-volume-incr": 1,
+  "cheek/r-cheek-volume-incr": 1,
+  "head/head-round": 0.75,
+  "head/head-fat-incr": 0.65,
+  "mouth/mouth-angles-up": 0.75,
+  "torso/measure-waist-circ-incr": 1,
+  "eyes/l-eye-scale-incr": 0.75,
+  "eyes/r-eye-scale-incr": 0.75,
+  "eyebrows/eyebrows-trans-up": 0.3,
+  "eyes/l-eye-height2-incr": 0.2,
+  "eyes/r-eye-height2-incr": 0.2,
+  "torso/measure-hips-circ-incr": 0.8,
+  "torso/measure-underbust-circ-incr": 0.6,
+  "torso/torso-scale-horiz-incr": 1,
+  "torso/torso-scale-depth-incr": 1,
+  "stomach/stomach-pregnant-incr": 0.3,
+  "stomach/stomach-tone-decr": 1,
+  "head/head-age-decr": 0.3,
+  "neck/neck-scale-horiz-incr": 0.6,
+  "nose/nose-scale-vert-decr": 0.3
+ },
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "santa": {
+  "glasses": false,
+  "red": "#C8102E",
+  "pomScale": 1.3,
+  "belly": 0.11,
+  "round": 0.12,
+  "puff": 0.034,
+  "chest": 0.014,
+  "coatSmooth": 70,
+  "legs": 0.058,
+  "bell": 0.035,
+  "iron": 60,
+  "skirtFit": 0.4
+ },
+ "beard": {
+  "soft": true
+ },
+ "headHair": {
+  "length": 0.075,
+  "count": 1800,
+  "curl": 0.011
+ },
+ "whiteBrows": {
+  "soft": true
+ },
+ "fur": "#F7F5F0",
+ "blush": {
+  "colour": "#ff948c",
+  "amount": 0.8,
+  "nose": true
+ },
+ "toon": {
+  "eyes": 1.36
+ }
+}

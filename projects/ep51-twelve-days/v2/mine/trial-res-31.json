@@ -1,0 +1,1413 @@
+{
+ "1": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "ENTRY"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 135 deg away at 9 samples (first t=92.41)",
+    "w": 23,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.7218629837079524
+  }
+ },
+ "2": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "ENTRY",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=91.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 91.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=92.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=92.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=93.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=93.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=94.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=94.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=95.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=95.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 17% of the frame at t=96.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 96.16
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 138 deg away at 9 samples (first t=92.41)",
+    "w": 23,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6277176759596728
+  }
+ },
+ "3": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "ENTRY",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 133 deg away at 9 samples (first t=92.41)",
+    "w": 23,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.8028433856778723
+  }
+ },
+ "4": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "ENTRY",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=91.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 91.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=92.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=92.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=93.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=93.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=94.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=94.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=95.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=95.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 19% of the frame at t=96.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 96.16
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 136 deg away at 9 samples (first t=92.41)",
+    "w": 23,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6774926080282977
+  }
+ },
+ "5": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "ENTRY",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 139 deg away at 9 samples (first t=92.41)",
+    "w": 23,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6397381387341594
+  }
+ },
+ "6": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "ENTRY",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=91.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 91.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=92.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=92.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 92.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=93.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=93.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 93.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=94.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=94.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 94.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=95.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.16
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=95.66 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 95.66
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 12% of the frame at t=96.16 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 96.16
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 93.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 94.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.36",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 95.86",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 96.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+    "w": 26,
+    "soft": false,
+    "t": 91.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.11",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 92.61",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 1 not fully in frame at t=95.072",
+    "w": 12,
+    "soft": true,
+    "t": 95.072
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 141 deg away at 10 samples (first t=92.41)",
+    "w": 24,
+    "soft": false,
+    "t": 92.41
+   },
+   {
+    "w": 30,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+    "t": 93
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 26,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.612233350886647
+  }
+ },
+ "_owners": {
+  "animals(soft)": [
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 1 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 1 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 1 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 1 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 1 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 2 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 2 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 2 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 2 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 2 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 3 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 3 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 3 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 3 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 4 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 4 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 4 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 4 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 4 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 5 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 5 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 5 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 5 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 5 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 92.11",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 92.61",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 93.11",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 93.36",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 93.61",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 93.86",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 94.11",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 94.36",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 94.61",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 94.86",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 95.11",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 95.36",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 95.61",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 95.86",
+   "shot 6 G-COUNT t= partridge: 0/1 visible (module) at 96.11",
+   "shot 6 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 6 G-COUNT t= partridge face: 0/1 visible (module) at 92.11",
+   "shot 6 G-COUNT t= partridge face: 0/1 visible (module) at 92.61",
+   "shot 6 G-COUNT t= partridge face: 1 members not visible (module) in the window"
+  ],
+  "world(soft)": [
+   "shot 1 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072",
+   "shot 2 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072",
+   "shot 3 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072",
+   "shot 4 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072",
+   "shot 5 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072",
+   "shot 6 G-COUNT t=95.072 sign 1 not fully in frame at t=95.072"
+  ],
+  "animals": [
+   "shot 1 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 2 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 3 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 4 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 5 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 6 G-OCCLUDE t=91.86 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=91.86)",
+   "shot 1 G-FACE t=92.41 back view: dove1 head 135 deg away at 9 samples (first t=92.41)",
+   "shot 2 G-FACE t=92.41 back view: dove1 head 138 deg away at 9 samples (first t=92.41)",
+   "shot 3 G-FACE t=92.41 back view: dove1 head 133 deg away at 9 samples (first t=92.41)",
+   "shot 4 G-FACE t=92.41 back view: dove1 head 136 deg away at 9 samples (first t=92.41)",
+   "shot 5 G-FACE t=92.41 back view: dove1 head 139 deg away at 9 samples (first t=92.41)",
+   "shot 6 G-FACE t=92.41 back view: dove1 head 141 deg away at 10 samples (first t=92.41)",
+   "shot 1 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+   "shot 2 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+   "shot 3 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+   "shot 4 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+   "shot 5 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)",
+   "shot 6 G-ENTRY t=93 swan0 (group 7) appears at t=93.00 inside the frame (no edge entry)"
+  ],
+  "world": [
+   "shot 2 G-FG t=91.66 pear-trunk covers 17% of the frame at t=91.66 (max 12%)",
+   "shot 2 G-FG t=92.16 pear-trunk covers 17% of the frame at t=92.16 (max 12%)",
+   "shot 2 G-FG t=92.66 pear-trunk covers 17% of the frame at t=92.66 (max 12%)",
+   "shot 2 G-FG t=93.16 pear-trunk covers 17% of the frame at t=93.16 (max 12%)",
+   "shot 2 G-FG t=93.66 pear-trunk covers 17% of the frame at t=93.66 (max 12%)",
+   "shot 2 G-FG t=94.16 pear-trunk covers 17% of the frame at t=94.16 (max 12%)",
+   "shot 2 G-FG t=94.66 pear-trunk covers 17% of the frame at t=94.66 (max 12%)",
+   "shot 2 G-FG t=95.16 pear-trunk covers 17% of the frame at t=95.16 (max 12%)",
+   "shot 2 G-FG t=95.66 pear-trunk covers 17% of the frame at t=95.66 (max 12%)",
+   "shot 2 G-FG t=96.16 pear-trunk covers 17% of the frame at t=96.16 (max 12%)",
+   "shot 4 G-FG t=91.66 pear-trunk covers 19% of the frame at t=91.66 (max 12%)",
+   "shot 4 G-FG t=92.16 pear-trunk covers 19% of the frame at t=92.16 (max 12%)",
+   "shot 4 G-FG t=92.66 pear-trunk covers 19% of the frame at t=92.66 (max 12%)",
+   "shot 4 G-FG t=93.16 pear-trunk covers 19% of the frame at t=93.16 (max 12%)",
+   "shot 4 G-FG t=93.66 pear-trunk covers 19% of the frame at t=93.66 (max 12%)",
+   "shot 4 G-FG t=94.16 pear-trunk covers 19% of the frame at t=94.16 (max 12%)",
+   "shot 4 G-FG t=94.66 pear-trunk covers 19% of the frame at t=94.66 (max 12%)",
+   "shot 4 G-FG t=95.16 pear-trunk covers 19% of the frame at t=95.16 (max 12%)",
+   "shot 4 G-FG t=95.66 pear-trunk covers 19% of the frame at t=95.66 (max 12%)",
+   "shot 4 G-FG t=96.16 pear-trunk covers 19% of the frame at t=96.16 (max 12%)",
+   "shot 6 G-FG t=91.66 pear-trunk covers 12% of the frame at t=91.66 (max 12%)",
+   "shot 6 G-FG t=92.16 pear-trunk covers 12% of the frame at t=92.16 (max 12%)",
+   "shot 6 G-FG t=92.66 pear-trunk covers 12% of the frame at t=92.66 (max 12%)",
+   "shot 6 G-FG t=93.16 pear-trunk covers 12% of the frame at t=93.16 (max 12%)",
+   "shot 6 G-FG t=93.66 pear-trunk covers 12% of the frame at t=93.66 (max 12%)",
+   "shot 6 G-FG t=94.16 pear-trunk covers 12% of the frame at t=94.16 (max 12%)",
+   "shot 6 G-FG t=94.66 pear-trunk covers 12% of the frame at t=94.66 (max 12%)",
+   "shot 6 G-FG t=95.16 pear-trunk covers 12% of the frame at t=95.16 (max 12%)",
+   "shot 6 G-FG t=95.66 pear-trunk covers 12% of the frame at t=95.66 (max 12%)",
+   "shot 6 G-FG t=96.16 pear-trunk covers 12% of the frame at t=96.16 (max 12%)"
+  ],
+  "direction": [
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (Pb/close/Lhi vs Pb/close/Lhi)"
+  ]
+ }
+}

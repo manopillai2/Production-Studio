@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const f = new URL('../../shotfix2/cam3.json', import.meta.url); const j = JSON.parse(fs.readFileSync(f, 'utf8'));
+const S = (c) => ({ toy: { from: c.slice(0, 3), look: c.slice(3, 6), fov: c[6] } });
+j[63] = S([6.0, 6.9, -16.5, 7.8, 5.3, -21.4, 36]);
+j[73] = S([9.4, 6.3, -26.2, 9.9, 5.8, -33, 34]);
+const t55 = j[55].toy.track;
+t55.from[0] = [160.96, -4.5, 1.5, 0.4]; t55.from[1] = [162.7, -4.5, 1.5, 0.4]; t55.look[0] = [160.96, -7.1, 1.2, -3.7]; t55.look[1] = [162.7, -7.1, 1.2, -3.7]; t55.fov = [33, 31];
+const t75 = j[75].toy.track; const n = t75.from.length;
+t75.from[n - 2] = [224.0, 6.0, 6.9, -16.5]; t75.from[n - 1] = [224.8, 6.0, 6.9, -16.5]; t75.look[n - 2] = [224.0, 7.8, 5.3, -21.4]; t75.look[n - 1] = [224.8, 7.8, 5.3, -21.4]; t75.fov = [38, 34];
+fs.writeFileSync(f, JSON.stringify(j)); console.log('ok', JSON.stringify(t75.from));

@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;font:13px sans-serif}span{position:absolute;color:#333}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","three/examples/jsm/":"/three/examples/jsm/"}}</script>
+<body><script type="module">
+// Close check of the v3 cast (bin/jingle5), with the engine head scale applied.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { clone } from 'three/addons/utils/SkeletonUtils.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const files = (q.get('files') || 'santa').split(',');
+const W = innerWidth, H = innerHeight;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H); document.body.appendChild(r.domElement);
+r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.setScissorTest(true);
+const env = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+const models = [];
+for (const f of files) models.push((await new GLTFLoader().loadAsync(`/bin/jingle5/${f}.glb`)).scene);
+
+function cell(x, y, w, h, label, m0, { yaw = 0, face, head = false, full = false } = {}) {
+  const sc = new THREE.Scene(); sc.background = new THREE.Color('#9fb0c4'); sc.environment = env; sc.environmentIntensity = 0.28;
+  sc.add(new THREE.HemisphereLight('#f0f4ff', '#c9cdd6', 0.45));
+  const key = new THREE.DirectionalLight('#fffaf5', 1.5); key.position.set(1.5, 3, 3); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -1.5, right: 1.5, top: 2.5, bottom: -0.5 }); key.shadow.bias = -0.0005; sc.add(key);
+  const rim = new THREE.DirectionalLight('#eaf0ff', 1.0); rim.position.set(-2, 2.5, -2); sc.add(rim);
+  const m = clone(m0); sc.add(m);
+  const K = { santa: 1.18, fanny: 1.16, arlo: 1.22, tilly: 1.24 }[files[models.indexOf(m0)]] || 1; m.traverse((o) => { if (o.isBone && o.name === 'Head') o.scale.setScalar(K); }); m.updateMatrixWorld(true);
+  m.traverse((o) => {
+    if (!o.isMesh) return; o.frustumCulled = false; o.castShadow = true; o.receiveShadow = true;
+    if (face && o.morphTargetDictionary) { o.morphTargetInfluences = o.morphTargetInfluences.slice(); for (const [n, v] of Object.entries(face)) if (n in o.morphTargetDictionary) o.morphTargetInfluences[o.morphTargetDictionary[n]] = v; }
+  });
+  const box = new THREE.Box3().setFromObject(m);
+  const top = box.max.y;
+  const cam = new THREE.PerspectiveCamera(22, w / h, 0.01, 100);
+  let headY = top - 0.2; m.traverse((o) => { if (o.isBone && o.name === 'Head') { o.updateWorldMatrix(true, false); headY = o.getWorldPosition(new THREE.Vector3()).y + 0.04; } });
+  const target = new THREE.Vector3(0, head ? headY : top / 2, 0);
+  const span = head ? 0.5 : top * 1.1;
+  const d = span / 2 / Math.tan(THREE.MathUtils.degToRad(11));
+  const a = THREE.MathUtils.degToRad(yaw);
+  cam.position.set(Math.sin(a) * d, target.y, Math.cos(a) * d); cam.lookAt(target);
+  r.setViewport(x, H - y - h, w, h); r.setScissor(x, H - y - h, w, h); r.render(sc, cam);
+  const t = document.createElement('span'); t.textContent = label; t.style.left = x + 6 + 'px'; t.style.top = y + 4 + 'px'; document.body.appendChild(t);
+}
+
+if (files.length === 1) {
+  const m = models[0];
+  [['front', 0], ['three-quarter', 35], ['side', 90], ['back', 180]].forEach(([n, yaw], i) => cell(i * W / 4, 0, W / 4, H / 2, n, m, { yaw }));
+  const faces = [['neutral', {}, 0], ['smile', { mouthSmileLeft: 1, mouthSmileRight: 1, cheekSquintLeft: 0.6, cheekSquintRight: 0.6 }, 0], ['sing aa', { viseme_aa: 1, jawOpen: 0.3 }, 20], ['sing O', { viseme_O: 1, jawOpen: 0.2 }, 60]];
+  faces.forEach(([n, face, yaw], i) => cell(i * W / 4, H / 2, W / 4, H / 2, n, m, { head: true, face, yaw }));
+} else {
+  models.forEach((m, i) => cell(i * W / models.length, 0, W / models.length, H * 0.6, files[i], m, { yaw: 15 }));
+  models.forEach((m, i) => cell(i * W / models.length, H * 0.6, W / models.length, H * 0.4, '', m, { head: true, yaw: 15, face: { mouthSmileLeft: 0.55, mouthSmileRight: 0.55, eyeWideLeft: 0.2, eyeWideRight: 0.2 } }));
+}
+document.body.dataset.ready = '1';
+</script>

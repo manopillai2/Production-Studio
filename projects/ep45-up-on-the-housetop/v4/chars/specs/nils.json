@@ -1,0 +1,30 @@
+{
+ "name": "nils",
+ "label": "nils",
+ "height": 1.06,
+ "headRatio": 0.38,
+ "hair": "curly",
+ "sleeves": "long",
+ "eyeSize": 1.12,
+ "colors": {
+  "skin": "#ffd3b4",
+  "noseSkin": "#f9b79a",
+  "hair": "#d9963f",
+  "brow": "#b2782c",
+  "eyes": "#3f6f8f",
+  "top": "#2f9a62",
+  "bottom": "#8f2f3a",
+  "shoes": "#5a3a26",
+  "accent": "#ffd23f",
+  "lips": "#d0606a",
+  "cheek": "#ff9d9d"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "hat": "#d4202f",
+  "band": true,
+  "trimColour": "#f7f4ee"
+ }
+}

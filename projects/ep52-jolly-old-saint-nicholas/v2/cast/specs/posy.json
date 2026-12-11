@@ -1,0 +1,37 @@
+{
+ "name": "posy",
+ "label": "posy",
+ "height": 0.86,
+ "headRatio": 0.44,
+ "build": 1.12,
+ "hair": "short",
+ "bowX": 0.62,
+ "bowLift": 0.04,
+ "bowScale": 1.35,
+ "accessories": [
+  "bow"
+ ],
+ "sleeves": "long",
+ "eyeSize": 1.2,
+ "dots": true,
+ "colors": {
+  "skin": "#f6d2bd",
+  "noseSkin": "#f2bba5",
+  "hair": "#e0b25a",
+  "brow": "#c9964a",
+  "eyes": "#4a7fb0",
+  "top": "#79c2ef",
+  "bottom": "#79c2ef",
+  "shoes": "#79c2ef",
+  "accent": "#d4202f",
+  "lips": "#d9857c",
+  "cheek": "#ff9d9d"
+ },
+ "xmas": {
+  "cuffs": true,
+  "trimColour": "#ffffff"
+ },
+ "v2": {
+  "kind": "posy"
+ }
+}

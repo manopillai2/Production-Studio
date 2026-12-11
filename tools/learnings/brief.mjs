@@ -1,0 +1,34 @@
+// The rules for ONE stage of the work (a few hundred tokens instead of the whole learnings folder).
+// usage: node tools/learnings/brief.mjs <stage[,stage]> [--ep <episodeId>] [--topic faces]
+//   stages: plan, assets, build, check, rework, final, shorts (the "always" rules are added)
+//   --ep: records that the rules were loaded for this episode and writes the applied-file template the gate reads
+//         (tools/render/preview.mjs refuses a delivered preview without it; release-gate.mjs the same for a final).
+import fs from 'node:fs';
+import path from 'node:path';
+import { load, pick, fmt, STAGES, BRIEFS, append, previews, appliedFile, required, template, rel, ROOT } from './lib.mjs';
+
+const args = process.argv.slice(2);
+const opt = (n) => { const i = args.indexOf(n); return i < 0 ? null : args[i + 1]; };
+const stages = (args[0] || '').split(',').filter(Boolean);
+if (!stages.length || stages.some((s) => !STAGES[s])) {
+  console.error(`usage: brief.mjs <stage[,stage]> [--ep <id>] [--topic <topic>]\nstages:\n${Object.entries(STAGES).map(([k, v]) => `  ${k}: ${v}`).join('\n')}`); process.exit(2);
+}
+const { rules, problems } = load();
+let list = pick(rules, [...new Set(['always', ...stages])]);
+const topic = opt('--topic'); if (topic) list = list.filter((r) => r.topic === topic || r.stages.includes('always'));
+console.log(`LEARNINGS BRIEF (${stages.join(', ')}): ${list.length} rules. Follow each one. Detail on a rule: node tools/learnings/find.mjs <words>`);
+for (const r of list) console.log(fmt(r));
+for (const p of problems) console.log(`INDEX FORMAT PROBLEM (fix it, the gate fails on it): ${p}`);
+
+const ep = opt('--ep');
+if (ep) {
+  if (!/^\d+$/.test(ep)) { console.error('--ep takes the episode number'); process.exit(2); }
+  append(BRIEFS, { at: new Date().toISOString(), ep: Number(ep), stages, rules: list.length });
+  let previewsDir = path.join(ROOT, 'storage/media/previews', `episode-${ep}`);
+  try { const { MEDIA_DIR } = await import('../../server/src/paths.js'); previewsDir = path.join(MEDIA_DIR, 'previews', `episode-${ep}`); } catch {}
+  const final = stages.includes('final'); const prior = previews(previewsDir).n;
+  const round = final ? 'final' : `v${prior + 1}`;
+  const file = appliedFile(ep, round); const need = required(rules, round, prior > 0);
+  if (!fs.existsSync(file)) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, template(ep, round, need)); }
+  console.log(`\nENFORCED: before the ${final ? 'release gate' : `delivered preview ${round}`}, fill ${rel(file)} (${need.length} rules: evidence or "n/a: why", and the NEW line). Check it: node tools/learnings/gate.mjs ${ep}${final ? ' --final' : ''}`);
+}

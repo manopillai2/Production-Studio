@@ -1,0 +1,77 @@
+{
+ "name": "tilly",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "seed": 9,
+ "macro": {
+  "gender": 0,
+  "age": 0.045,
+  "height": 0.65,
+  "muscle": 0.4,
+  "weight": 0.68,
+  "proportions": 0.3,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.8,
+  "cheek/l-cheek-volume-incr": 0.55,
+  "cheek/r-cheek-volume-incr": 0.55,
+  "nose/nose-point-up": 0.45,
+  "eyes/l-eye-scale-incr": 1.35,
+  "eyes/r-eye-scale-incr": 1.35,
+  "mouth/mouth-angles-up": 0.6,
+  "eyes/l-eye-trans-up": 0,
+  "eyes/l-eye-height2-incr": 0.55,
+  "eyes/r-eye-height2-incr": 0.55,
+  "head/head-age-decr": 0.1,
+  "nose/nose-scale-vert-decr": 0.2,
+  "nose/nose-scale-horiz-decr": 0.12,
+  "chin/chin-height-decr": 0.15,
+  "chin/chin-prominent-decr": 0.15,
+  "mouth/mouth-scale-horiz-decr": 0.06,
+  "forehead/forehead-scale-vert-incr": 0.2
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "wisps": {},
+ "wardrobe": {
+  "coat": {
+   "colour": "#FFC928",
+   "kind": "weave",
+   "sheen": 0.5,
+   "sheenColour": "#fff1c0",
+   "rough": 0.7
+  },
+  "suit": true,
+  "puff": 0.016,
+  "boots": {
+   "colour": "#F4F1EA",
+   "kind": "leather",
+   "rough": 0.6,
+   "sheen": 0
+  },
+  "bootTop": 0.55,
+  "mittens": {
+   "colour": "#d8323a",
+   "kind": "knit"
+  },
+  "hood": {
+   "colour": "#FFC928",
+   "kind": "weave",
+   "sheen": 0.5,
+   "rough": 0.7
+  },
+  "skirt": {
+   "drop": 0.5,
+   "flare": 0.03
+  }
+ },
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.5
+ }
+}

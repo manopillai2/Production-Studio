@@ -1,0 +1,283 @@
+{
+ "_note": "Ep 52 v4 bedrooms (Nick9House.js buildBedrooms). World coords: x east, y up, z south. bedYaw = rotation.y of a group whose local -z points at the pillow end (headDir = [-sin(yaw), -cos(yaw)]). bedTop = mattress top y. Beds are 0.8-0.9 wide; lie on the mattress centre line with the head at pillowAt; climb in from sideMark (about 0.45 m from the bed edge, floor y 0). The new wing is north of the house: ENTRY door in the living-room north wall x -2.36..-1.50 (centre -1.93, z -3.0..-3.33), then a corridor z -3.33..-4.43 running east-west (centre line z -3.88), then one door per bedroom in the corridor's north wall z -4.49. Susy's room is unchanged. Rocking horse + toy chest + photo frames moved out of the entry (see set-notes-v4.md). Routes start in the living room at (0.9,-0.8) (free floor, clear of armchair 0.75,-1.95 and nest 1.0,0.7).",
+ "entry": {
+  "doorMark": [
+   -1.93,
+   -3.0
+  ],
+  "livingSide": [
+   -1.93,
+   -2.4
+  ],
+  "corridorPoint": [
+   -1.93,
+   -3.88
+  ],
+  "doorWidth": 0.86
+ },
+ "posy": {
+  "bedTop": 0.36,
+  "bedCentre": [
+   2.45,
+   -5.85
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   2.45,
+   0.4,
+   -6.4
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   1.3,
+   -4.49
+  ],
+  "insideMark": [
+   1.3,
+   -4.95
+  ],
+  "sideMark": [
+   1.6,
+   -5.45
+  ],
+  "roomBox": [
+   0.56,
+   -6.95,
+   2.96,
+   -4.55
+  ],
+  "bedSize": [
+   0.8,
+   1.55
+  ],
+  "cotRail": "west side, z -6.62..-5.9 only (open gap z -5.9..-5.07 to climb in)",
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    1.3,
+    -3.88
+   ],
+   [
+    1.3,
+    -4.49
+   ]
+  ]
+ },
+ "nelly": {
+  "bedTop": 0.5,
+  "bedCentre": [
+   -1.53,
+   -5.93
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   -1.53,
+   0.55,
+   -6.55
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   -0.25,
+   -4.49
+  ],
+  "insideMark": [
+   -0.25,
+   -4.95
+  ],
+  "sideMark": [
+   -0.7,
+   -5.7
+  ],
+  "roomBox": [
+   -1.96,
+   -6.95,
+   0.44,
+   -4.55
+  ],
+  "bedSize": [
+   0.8,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    -0.25,
+    -3.88
+   ],
+   [
+    -0.25,
+    -4.49
+   ]
+  ]
+ },
+ "johnny": {
+  "bedTop": 0.5,
+  "bedCentre": [
+   -3.98,
+   -5.9
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   -3.98,
+   0.55,
+   -6.55
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   -2.75,
+   -4.49
+  ],
+  "insideMark": [
+   -2.9,
+   -4.95
+  ],
+  "sideMark": [
+   -3.08,
+   -5.7
+  ],
+  "roomBox": [
+   -4.48,
+   -6.95,
+   -2.08,
+   -4.55
+  ],
+  "bedSize": [
+   0.9,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    -2.75,
+    -3.88
+   ],
+   [
+    -2.75,
+    -4.49
+   ]
+  ]
+ },
+ "susy": {
+  "bedTop": 0.61,
+  "bedCentre": [
+   -3.9,
+   -1.4
+  ],
+  "bedYaw": 3.14159,
+  "pillowAt": [
+   -3.9,
+   0.62,
+   -0.68
+  ],
+  "headDir": [
+   0,
+   1
+  ],
+  "doorMark": [
+   -2.45,
+   -1.6
+  ],
+  "insideMark": [
+   -3.0,
+   -1.6
+  ],
+  "sideMark": [
+   -3.05,
+   -1.4
+  ],
+  "roomBox": [
+   -4.5,
+   -3.0,
+   -2.45,
+   0.6
+  ],
+  "bedSize": [
+   0.8,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.1
+   ],
+   [
+    -1.8,
+    -1.6
+   ],
+   [
+    -2.45,
+    -1.6
+   ]
+  ]
+ }
+}

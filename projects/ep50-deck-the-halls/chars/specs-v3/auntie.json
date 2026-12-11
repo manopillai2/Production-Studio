@@ -1,0 +1,60 @@
+{
+ "name": "auntie",
+ "label": "Auntie Lu",
+ "height": 1.5,
+ "headRatio": 0.32,
+ "hair": "afro",
+ "sleeves": "long",
+ "eyeSize": 1.0,
+ "build": 1.62,
+ "outfit": "overalls",
+ "colors": {
+  "skin": "#7d5036",
+  "noseSkin": "#6c4630",
+  "hair": "#2a1a12",
+  "brow": "#2a1a12",
+  "eyes": "#2e1a0e",
+  "top": "#f39ab5",
+  "bottom": "#7a3f8f",
+  "shoes": "#f3ead8",
+  "accent": "#d8323c",
+  "lips": "#a8505a",
+  "cheek": "#c0584c"
+ },
+ "xmas": {
+  "collar": true,
+  "cuffs": true,
+  "buttons": "#e8c35a",
+  "scarf": "#d8323c"
+ },
+ "hipRatio": 0.31,
+ "torsoD": 0.82,
+ "waistK": 0.92,
+ "hipK": 1.14,
+ "shoulderK": 0.95,
+ "limbT": 1.12,
+ "legT": 1.1,
+ "neckLen": 0.012,
+ "neckR": 1.05,
+ "headWide": 0.92,
+ "headDepth": 1.0,
+ "cheekFull": 0.04,
+ "belly": 0.1,
+ "handK": 1.05,
+ "eyeY": -0.02,
+ "noseY": -0.3,
+ "noseS": [
+  1.25,
+  1.15,
+  1.1
+ ],
+ "mouthW": 1.12,
+ "earS": [
+  0.95,
+  1.0
+ ],
+ "eyeW": 1.05,
+ "eyeH": 0.95,
+ "browThick": 0.026,
+ "browArch": 0.045
+}

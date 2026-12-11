@@ -17,4 +17,5 @@ else {
   all[ep] = { fingerprint: fingerprint(await res.json()), approved_at: new Date().toISOString(), words, preview: opt('--preview') };
 }
 fs.writeFileSync(APPROVALS, JSON.stringify(all, null, 1) + '\n');
+if (!args.includes('--revoke')) console.log(`Learnings (enforced by the release gate): run  node tools/learnings/brief.mjs final --ep ${ep}  now and fill the applied file it names.`);
 console.log(args.includes('--revoke') ? `approval removed for episode ${ep}` : `final render approved for episode ${ep}: ${all[ep].fingerprint}`);

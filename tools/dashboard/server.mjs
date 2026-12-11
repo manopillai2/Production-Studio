@@ -4,7 +4,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
-import { execFile } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -167,6 +167,185 @@ function parse() {
   return { updated: fs.statSync(REG).mtime.toISOString(), sections, wip: wip(), untracked: d.untracked.map((u) => ({ ...u, last: u.last ? new Date(u.last).toISOString() : null })) };
 }
 
+// ---- workspaces: Tamil stories (stories-ta/) and YouTube Shorts (projects/shorts-bunny-meadow/), read-only ----
+const STO = path.join(ROOT, 'stories-ta');
+const SHP = path.join(ROOT, 'projects/shorts-bunny-meadow');
+const SHM = path.join(ROOT, 'storage/media/shorts');
+const rj = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
+const rt = (p) => { try { return fs.readFileSync(p, 'utf8'); } catch { return ''; } };
+const ex = (p) => fs.existsSync(p);
+const dirs = (p) => { try { return fs.readdirSync(p, { withFileTypes: true }); } catch { return []; } };
+const iso = (t) => (t ? new Date(t).toISOString() : null);
+const relp = (p) => path.relative(ROOT, p).split(path.sep).join('/');
+const probeCache = {};
+function probe(p) {
+  const st = fs.statSync(p), k = p + '|' + st.mtimeMs;
+  if (probeCache[k] !== undefined) return probeCache[k];
+  let out = null;
+  try {
+    const j = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type,width,height,r_frame_rate:format=duration', '-of', 'json', p], { timeout: 8000, windowsHide: true }).toString());
+    const v = (j.streams || []).find((x) => x.codec_type === 'video');
+    const [a, b] = (v?.r_frame_rate || '0/1').split('/').map(Number);
+    out = { w: v?.width || null, h: v?.height || null, fps: b ? Math.round((a / b) * 10) / 10 : null, dur: j.format?.duration ? +(+j.format.duration).toFixed(1) : null };
+  } catch { out = { w: null, h: null, fps: null, dur: null }; }
+  return (probeCache[k] = out);
+}
+function fileInfo(p) {
+  const st = fs.statSync(p);
+  return { name: path.basename(p), rel: relp(p), mb: +(st.size / 1048576).toFixed(1), mtime: iso(st.mtimeMs), ...(/\.mp4$/i.test(p) ? probe(p) : {}) };
+}
+function mdTables(text) {
+  const out = []; let head = '', cur = null;
+  for (const line of text.split(/\r?\n/)) {
+    if (/^#{1,4} /.test(line)) { head = line.replace(/^#+\s*/, ''); cur = null; continue; }
+    if (!line.startsWith('|')) { cur = null; continue; }
+    if (/^\|[\s-|:]+\|$/.test(line)) continue;
+    const c = cells(line);
+    if (!cur) { cur = { heading: head, headers: c, rows: [] }; out.push(cur); } else cur.rows.push(c);
+  }
+  return out;
+}
+function storiesData() {
+  const root = path.join(STO, 'stories');
+  if (!ex(root)) return { present: false, groups: [], rules: [], last: null };
+  const vers = [];
+  for (const d of dirs(root)) {
+    if (!d.isDirectory()) continue;
+    const dir = path.join(root, d.name), W = path.join(dir, 'work'), O = path.join(dir, 'out'), I = path.join(dir, 'input');
+    const sj = rj(path.join(dir, 'story.json')) || {}, plan = rj(path.join(W, 'plan.json')), seg = rj(path.join(W, 'segments.json'));
+    const inputs = dirs(I).filter((e) => e.isFile()).map((e) => e.name);
+    const inputKind = inputs.some((n) => /\.(m4a|wav|mp3|ogg|flac|aac)$/i.test(n)) ? 'own recording' : inputs.includes('story.txt') ? 'typed text' : 'none';
+    const imgs = dirs(path.join(W, 'images')).map((e) => e.name);
+    const latest = {};
+    for (const n of imgs) { const m = n.match(/^beat-(\d+)-v(\d+)\.png$/); if (m && (!latest[+m[1]] || +m[2] > latest[+m[1]].v)) latest[+m[1]] = { v: +m[2], n }; }
+    const segs = seg?.segments || [];
+    const beats = (plan?.beats || []).map((b, i) => {
+      const id = b.id || i + 1, f = b.image || latest[id]?.n;
+      const text = segs.filter((x) => x.id >= b.from && x.id <= b.to).map((x) => x.text).join(' ');
+      return { id, place: b.place, shot: b.shot, emotion: b.emotion, camera: b.camera, expression: b.expression, text: text.slice(0, 200), img: f && ex(path.join(W, 'images', f)) ? relp(path.join(W, 'images', f)) : null, variants: imgs.filter((n) => n.startsWith('beat-' + String(id).padStart(2, '0') + '-v') && n.endsWith('.png')).length };
+    });
+    const picsDone = beats.filter((b) => b.img).length;
+    const videos = dirs(O).filter((e) => e.isFile() && /\.mp4$/i.test(e.name)).map((e) => fileInfo(path.join(O, e.name))).sort((a, b) => (b.mtime > a.mtime ? 1 : -1));
+    const subs = dirs(O).filter((e) => /\.srt$/i.test(e.name)).map((e) => e.name);
+    const tl = rj(path.join(W, 'timeline.json'));
+    const narrDur = tl?.beats?.length ? +tl.beats[tl.beats.length - 1].end.toFixed(1) : (segs.length ? +segs[segs.length - 1].end.toFixed(1) : null);
+    const stages = [inputKind !== 'none' || ex(I), !!seg, !!plan, !!plan && picsDone === beats.length && beats.length > 0, videos.length > 0];
+    vers.push({
+      name: d.name, title: sj.title || d.name, notes: sj.notes || '', captions: sj.captions || null, voice: sj.voiceBackend ? sj.voiceBackend + (sj.voice ? ' · ' + sj.voice : '') : (sj.voice || null), inputKind, hasStoryJson: ex(path.join(dir, 'story.json')),
+      lines: segs.length, narrDur, beatCount: beats.length, picsDone, cast: (plan?.characters || []).map((c) => c.name || c.id), places: (plan?.places || []).map((c) => c.id), voiceBy: plan?.voice_by || null,
+      beats, videos, subs, stages, stage: stages.filter(Boolean).length, last: iso(newest(dir)),
+      thumb: beats.find((b) => b.img)?.img || null,
+    });
+  }
+  const g = {};
+  for (const v of vers) (g[v.title] ||= []).push(v);
+  const groups = Object.entries(g).map(([title, vs]) => {
+    vs.sort((a, b) => (b.last > a.last ? 1 : -1));
+    return { title, notes: vs.find((v) => v.notes)?.notes || '', versions: vs, last: vs[0].last, thumb: vs.find((v) => v.thumb)?.thumb || null };
+  }).sort((a, b) => (b.last > a.last ? 1 : -1));
+  const lt = rt(path.join(STO, 'LEARNINGS.md'));
+  const rules = [...lt.matchAll(/^(\d+)\. \*\*(.+?)\*\*/gm)].map((m) => ({ n: +m[1], t: m[2].replace(/[:.]$/, '') }));
+  const last = Math.max(0, ...groups.map((x) => Date.parse(x.last)), ex(path.join(STO, 'LEARNINGS.md')) ? fs.statSync(path.join(STO, 'LEARNINGS.md')).mtimeMs : 0);
+  return { present: true, groups, rules, rulesFile: ex(path.join(STO, 'RULES.md')), last: iso(last), totalVersions: vers.length, totalVideos: vers.reduce((a, v) => a + v.videos.length, 0), totalPics: vers.reduce((a, v) => a + v.picsDone, 0) };
+}
+// register rows of the "YouTube Shorts" section: | S1 | <rhyme>: Short 1, ... | from | version | location | Status | remarks |
+function shortsRegister() {
+  const out = [];
+  for (const line of rt(REG).split(/\r?\n/)) {
+    const m = line.match(/^\|\s*S(\d+)\s*\|/); if (!m) continue;
+    const c = cells(line); out.push({ id: +m[1], rhyme: (c[1] || '').split(':')[0].trim().toLowerCase(), version: c[3] || '', status: c[5] || '', remarks: c[6] || '' });
+  }
+  return out;
+}
+// upload package folder: storage/media/shorts/<Rhyme name>/Short N - <name>/ (video + thumbnail + upload details notepad)
+function uploadPack(film, id) {
+  const pretty = film.replace(/-/g, ' ').toLowerCase();
+  const rd = dirs(SHM).find((e) => e.isDirectory() && e.name !== film && e.name.toLowerCase() === pretty); if (!rd) return null;
+  const sd = dirs(path.join(SHM, rd.name)).find((e) => e.isDirectory() && new RegExp('^Short ' + id + ' - ').test(e.name)); if (!sd) return null;
+  const dir = path.join(SHM, rd.name, sd.name), fl = dirs(dir).filter((e) => e.isFile());
+  const pick = (re) => fl.find((e) => re.test(e.name)); const vid = pick(/\.mp4$/i), th = pick(/thumbnail\.jpe?g$/i), tx = pick(/upload details\.txt$/i);
+  const txt = tx ? rt(path.join(dir, tx.name)).replace(/\r/g, '') : '';
+  const blk = (h) => (txt.match(new RegExp('^' + h + '[^\\n]*\\n-+\\n([\\s\\S]*?)\\n-{10,}', 'm')) || [])[1]?.trim() || '';
+  return { folder: relp(dir), video: vid ? fileInfo(path.join(dir, vid.name)) : null, thumb: th ? relp(path.join(dir, th.name)) : null, notepad: tx ? relp(path.join(dir, tx.name)) : null,
+    order: (txt.match(/PUBLISH ORDER:\s*(.+)/) || [])[1] || '', title: blk('TITLE'), tags: blk('TAGS'), description: blk('DESCRIPTION').slice(0, 1400) };
+}
+function shortsData() {
+  if (!ex(SHP)) return { present: false, films: [] };
+  const specs = dirs(SHP).filter((e) => e.isFile() && /^shorts(-v\d+)?\.json$/.test(e.name)).map((e) => ({ v: +(e.name.match(/-v(\d+)/)?.[1] || 1), spec: rj(path.join(SHP, e.name)), file: e.name })).filter((x) => x.spec).sort((a, b) => a.v - b.v);
+  const filmsSet = [...new Set(specs.map((x) => x.spec.film))];
+  const films = filmsSet.map((film) => {
+    const sp = specs.filter((x) => x.spec.film === film), latest = sp[sp.length - 1].spec;
+    const fdir = path.join(SHM, film), wd = path.join(SHP, film);
+    const versions = [];
+    const vdirs = [{ key: 'v1', label: 'v1 (crop, legacy)', dir: fdir, root: true }].concat(dirs(fdir).filter((e) => e.isDirectory()).map((e) => ({ key: e.name, label: e.name, dir: path.join(fdir, e.name) })));
+    for (const vd of vdirs) {
+      const files = dirs(vd.dir).filter((e) => e.isFile() && /\.mp4$/i.test(e.name)).map((e) => { const p = path.join(vd.dir, e.name), f = fileInfo(p); f.id = +(e.name.match(/^short-(\d+)/)?.[1] || 0); f.partial = f.dur == null; const cv = p.replace(/\.mp4$/i, '-cover.jpg'); f.cover = ex(cv) ? relp(cv) : null; return f; }).sort((a, b) => a.id - b.id);
+      if (!files.length) continue;
+      const ok = files.find((f) => f.w); const w = ok?.w, h = ok?.h;
+      versions.push({ key: vd.key, label: vd.label, size: w ? w + 'x' + h : null, files, mb: +files.reduce((a, f) => a + f.mb, 0).toFixed(1), last: files.map((f) => f.mtime).sort().pop() });
+    }
+    const vnum = (k) => +(k.match(/\d+/)?.[0] || 0);
+    versions.sort((a, b) => vnum(a.key) - vnum(b.key));
+    const ver = (k) => versions.find((v) => v.key === k);
+    const shorts = latest.shorts.map((s) => {
+      const per = {};
+      for (const v of versions) { const f = v.files.find((x) => x.id === s.id); if (f) per[v.key] = f; }
+      const keys = Object.keys(per).sort((a, b) => vnum(a) - vnum(b));
+      const cover = [...keys].reverse().map((k) => per[k].cover).find(Boolean) || null;
+      const k2 = keys.filter((k) => k !== 'v1'), lk = k2[k2.length - 1] || null;
+      const stage = lk ? (((per[lk].w || 0) >= 1080 && !per[lk].partial) ? 3 : 2) : 1;
+      const pack = uploadPack(film, s.id), rg = shortsRegister().find((r) => r.id === s.id && (r.rhyme === film.replace(/-/g, ' ').toLowerCase()));
+      return { id: s.id, slug: s.slug, title: s.title, from: s.film_start, to: s.film_end, len: +(s.film_end - s.film_start).toFixed(1), per, cover: pack?.thumb || cover, stage, latestKey: lk || keys[keys.length - 1] || null, pack, status: rg?.status || '', regVersion: rg?.version || '', remarks: rg?.remarks || '' };
+    });
+    const meta = rt(path.join(wd, 'METADATA.md')), seo = {};
+    for (const blk of meta.split(/^## /m).slice(1)) {
+      const m = blk.match(/^(\d+)\.\s+(.+)/); if (!m || /^Short \d+: publish/.test(m[2])) continue;
+      const g = (k) => (blk.match(new RegExp('- \\*\\*' + k + ':\\*\\*\\s*(.+)')) || [])[1] || '';
+      seo[+m[1]] = { title: g('Title'), hashtags: g('Hashtags'), description: g('Description'), cover: g('Cover frame'), tags: g('Tags') };
+    }
+    const qaFiles = dirs(wd).filter((e) => /^QA-v\d+\.md$/.test(e.name)).map((e) => e.name).sort((a, b) => vnum(a) - vnum(b));
+    const qaName = qaFiles[qaFiles.length - 1], qaText = qaName ? rt(path.join(wd, qaName)) : '';
+    const plan = rt(path.join(wd, 'PUBLISHING-PLAN.md'));
+    const logTxt = rt(path.join(ROOT, 'logs/shorts-bunny-meadow/EXECUTION-LOG.md'));
+    const appr = rt(path.join(ROOT, 'logs/shorts-bunny-meadow/approvals.jsonl')).split(/\r?\n/).filter(Boolean).map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean);
+    return {
+      film, episode: latest.episode, specs: sp.map((x) => x.file), versions, shorts,
+      seo, qa: qaName ? { file: qaName, title: (qaText.match(/^# (.+)/) || [])[1] || qaName, tables: mdTables(qaText), body: qaText.split(/\r?\n/).filter((l) => /^\d+\.\s/.test(l)).slice(0, 8) } : null,
+      plan: { title: (plan.match(/^# (.+)/) || [])[1] || '', tables: mdTables(plan) },
+      published: /nothing is (scheduled|published)/i.test(plan) ? 0 : null,
+      log: logTxt.split(/\r?\n\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith('# ')).slice(-4).reverse().map((x) => x.replace(/\*\*/g, '').replace(/`/g, '').slice(0, 520)),
+      approvals: { count: appr.length, last: appr.length ? appr[appr.length - 1].at : null, words: appr.length ? String(appr[appr.length - 1].words || '').slice(0, 300) : '', size: appr.length ? appr[appr.length - 1].size : null },
+      last: iso(Math.max(newest(wd), newest(fdir))),
+    };
+  });
+  const readme = rt(path.join(SHP, 'README.md')).split(/\r?\n/).filter((l) => /^- \*\*v\d/.test(l)).map((l) => l.replace(/\*\*/g, '').replace(/`/g, '').slice(0, 300));
+  return { present: true, films, readme, last: iso(Math.max(0, ...films.map((f) => Date.parse(f.last)))) };
+}
+const FILE_ROOTS = [path.join(STO, 'stories'), SHM];
+function serveFile(req, res, rel) {
+  const p = path.resolve(ROOT, rel);
+  if (!FILE_ROOTS.some((r) => p.startsWith(r + path.sep)) || !/\.(mp4|jpe?g|png|srt)$/i.test(p) || !ex(p)) { res.writeHead(404); return res.end('not found'); }
+  const size = fs.statSync(p).size, ext = path.extname(p).toLowerCase();
+  const type = { '.mp4': 'video/mp4', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.srt': 'text/plain; charset=utf-8' }[ext];
+  const m = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
+  if (m) {
+    let a = m[1] ? +m[1] : 0, b = m[2] ? +m[2] : size - 1;
+    if (!m[1] && m[2]) { a = size - +m[2]; b = size - 1; }
+    if (a > b || a >= size) { res.writeHead(416, { 'content-range': 'bytes */' + size }); return res.end(); }
+    b = Math.min(b, size - 1);
+    res.writeHead(206, { 'content-type': type, 'accept-ranges': 'bytes', 'content-range': `bytes ${a}-${b}/${size}`, 'content-length': b - a + 1 });
+    return fs.createReadStream(p, { start: a, end: b }).pipe(res);
+  }
+  res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': size, 'cache-control': 'max-age=30' });
+  fs.createReadStream(p).pipe(res);
+}
+let wsCache = null, wsAt = 0;
+function workspaces() {
+  if (wsCache && Date.now() - wsAt < 8000) return wsCache;
+  wsCache = { at: Date.now(), stories: storiesData(), shorts: shortsData() }; wsAt = Date.now();
+  return wsCache;
+}
+
 const clients = new Set();
 let timer;
 fs.watch(path.dirname(REG), (_e, f) => {
@@ -193,6 +372,12 @@ http.createServer((req, res) => {
       out = { state: 'ok', at: j.at, fiveHour: pick(j.rate_limits?.five_hour), sevenDay: pick(j.rate_limits?.seven_day), raw: j.rate_limits ? undefined : 'no rate_limits in last status line (API-key login has none)' };
     } catch {}
     res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(out));
+  } else if (req.url === '/api/workspaces') {
+    try { res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(workspaces())); }
+    catch (e) { res.writeHead(500); res.end(String(e)); }
+  } else if (req.url.startsWith('/f/')) {
+    let rel; try { rel = decodeURIComponent(req.url.slice(3).split('?')[0]); } catch { res.writeHead(400); return res.end('bad'); }
+    serveFile(req, res, rel);
   } else if (req.url === '/events') {
     res.writeHead(200, { 'content-type': 'text/event-stream', 'cache-control': 'no-store', connection: 'keep-alive' });
     res.write('retry: 2000\n\n'); clients.add(res); req.on('close', () => clients.delete(res));

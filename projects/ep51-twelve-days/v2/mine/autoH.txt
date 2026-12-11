@@ -1,0 +1,40 @@
+shot 1 H azf -171 ext 1.4
+  a-141 d2.1 f34 42.2 {"FG":58,"FACE":3,"OCCLUDE":1,"SAME":1}
+  a-171 d2.1 f34 42.7 {"FG":58,"FACE":3,"OCCLUDE":2,"SAME":1}
+  a-156 d2.1 f34 42.7 {"FG":58,"FACE":3,"OCCLUDE":2,"SAME":1}
+  a-201 d2.1 f34 45.1 {"FG":29,"COUNT":1,"FACE":2,"OCCLUDE":2}
+shot 4 H azf -122 ext 3.2
+  a-92 d4.9 f34 19.8 {"COUNT":1,"OCCLUDE":2,"BOARD":7,"SAME":1}
+  a-122 d4.9 f34 28.8 {"FG":35,"COUNT":1,"BOARD":7,"SAME":1}
+  a-152 d4.9 f34 31.4 {"COUNT":1,"FACE":2,"OCCLUDE":1,"BOARD":14}
+  a-152 d6.8 f34 32.2 {"COUNT":1,"FACE":2,"OCCLUDE":2,"BOARD":14,"SAME":1}
+shot 12 H azf 21 ext 4.6
+  a-9 d6.9 f34 14.2 {"COUNT":1,"FACE":2}
+  a-9 d13.0 f34 30.8 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":8,"SAME":1}
+  a51 d9.6 f34 33.4 {"COUNT":3,"OCCLUDE":3,"FACE":2,"BOARD":16,"SAME":1}
+  a36 d13.0 f34 34.4 {"COUNT":3,"OCCLUDE":4,"ENCLOSURE":3,"BOARD":16,"SAME":1}
+shot 17 H azf -56 ext 2.0
+  a-26 d3.0 f34 14.0 {"COUNT":2,"FACE":1,"SAME":1}
+  a-41 d3.0 f34 24.9 {"COUNT":1,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-41 d4.2 f34 24.9 {"COUNT":1,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-56 d5.7 f34 30.3 {"COUNT":1,"FACE":2,"OCCLUDE":1,"BOARD":7,"SAME":1}
+shot 24 H azf -51 ext 6.5
+  a-51 d9.8 f34 9.1 {"COUNT":3,"BOARD":7,"SAME":1}
+  a-51 d13.6 f34 29.1 {"FG":28,"COUNT":3,"BOARD":7,"SAME":1}
+  a-51 d14.0 f34 29.1 {"FG":28,"COUNT":3,"BOARD":7,"SAME":1}
+  a-66 d9.8 f34 31.5 {"COUNT":3,"FACE":1,"OCCLUDE":1,"BOARD":14,"SAME":1}
+shot 32 H azf 28 ext 3.2
+  a13 d4.9 f34 13.9 {"COUNT":1,"OCCLUDE":1,"SAME":1}
+  a13 d6.8 f34 13.9 {"COUNT":1,"OCCLUDE":1,"SAME":1}
+  a13 d9.2 f34 14.2 {"COUNT":3,"OCCLUDE":1,"SAME":1}
+  a28 d4.9 f34 14.4 {"COUNT":1,"OCCLUDE":2,"SAME":1}
+shot 41 H azf -60 ext 3.9
+  a-45 d5.9 f34 14.4 {"COUNT":1,"OCCLUDE":2,"SAME":1}
+  a-45 d8.2 f34 14.4 {"COUNT":1,"OCCLUDE":2,"SAME":1}
+  a-60 d5.9 f34 19.8 {"COUNT":1,"OCCLUDE":2,"BOARD":7,"SAME":1}
+  a-60 d8.2 f34 19.8 {"COUNT":1,"OCCLUDE":2,"BOARD":7,"SAME":1}
+shot 50 H azf 62 ext 3.5
+  a47 d5.3 f34 3.4 {"COUNT":1,"SAME":1}
+  a47 d7.3 f34 3.4 {"COUNT":1,"SAME":1}
+  a32 d7.3 f34 13.9 {"COUNT":1,"FACE":1,"SAME":1}
+  a62 d7.3 f34 13.9 {"COUNT":1,"OCCLUDE":1,"SAME":1}

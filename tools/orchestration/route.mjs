@@ -22,5 +22,8 @@ const lines = [
   ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  MULTITASK (standing rule): do NOT send one big director call. Run `node tools/orchestration/passes.mjs <projectDir> "<job>"`: it writes one handoff per specialist pass (concept+shots / performance / camera+light) and says how many to launch in parallel by free memory.'] : []),
   '  Rules: docs/standards/MODEL-ORCHESTRATION.md. Delegate with a handoff from tools/orchestration/context.mjs; the routing is advice, judge the real complexity. Paid Meshy calls only within a budget the user approved.',
 ];
+// Learnings are enforced by tools (10 Dec 2026): name the stage brief on every production request, so it is loaded even after /clear.
+const STAGE = { 'new-production': 'plan', 'major-creative-rework': 'rework,build', 'minor-revision': 'rework,build', 'quality-checks': 'check', 'meshy-paid': 'assets', 'technical-escalation': 'build' }[r.category] ?? (['log-search', 'metadata', 'artistic-review'].includes(r.category) ? null : 'build');
+if (STAGE) lines.push(`[Learnings, enforced] For production work, first run: node tools/learnings/brief.mjs ${STAGE} --ep <episodeId> (stages: plan, assets, build, check, rework, final, shorts) and follow it; before the delivered preview run it with "check" and fill the applied file it names, or preview.mjs refuses. Detail: node tools/learnings/find.mjs <words>.`);
 append(path.join(LOG_DIR, 'routing.jsonl'), { ts: new Date().toISOString(), category: r.category, role: r.role, model, hits: r.hits, prompt_chars: prompt.length, session: input.session_id || null });
 console.log(lines.join('\n'));

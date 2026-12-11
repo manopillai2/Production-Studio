@@ -1,0 +1,125 @@
+{
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "name": "bo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "seed": 9,
+ "macro": {
+  "gender": 0.35,
+  "age": 0.052,
+  "height": 0.62,
+  "muscle": 0.3,
+  "weight": 0.48,
+  "proportions": 0.3,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.8,
+  "cheek/l-cheek-volume-incr": 0.5,
+  "cheek/r-cheek-volume-incr": 0.5,
+  "nose/nose-point-up": 0.45,
+  "eyes/l-eye-scale-incr": 1.35,
+  "eyes/r-eye-scale-incr": 1.35,
+  "mouth/mouth-angles-up": 0.6,
+  "eyes/l-eye-height2-incr": 0.55,
+  "eyes/r-eye-height2-incr": 0.55,
+  "head/head-age-decr": 0.1,
+  "nose/nose-scale-vert-decr": 0.2,
+  "nose/nose-scale-horiz-decr": 0.12,
+  "chin/chin-height-decr": 0.15,
+  "chin/chin-prominent-decr": 0.15,
+  "mouth/mouth-scale-horiz-decr": 0.06,
+  "forehead/forehead-scale-vert-incr": 0.2,
+  "legs/upperlegs-height-decr": 0.45,
+  "legs/lowerlegs-height-decr": 0.4
+ },
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "skinTint": "#f7cdb6",
+ "stage": {
+  "height": 0.84,
+  "headScale": 1.24
+ },
+ "eyes4": {
+  "colour": "blue"
+ },
+ "handCurl": 1.0,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.4
+ },
+ "w4": {
+  "dyes": {
+   "eyebrows": "#C99A4A"
+  },
+  "top": {
+   "colour": "#4FA6E3",
+   "kind": "knit",
+   "sheen": 0.5,
+   "sheenColour": "#cfe8fb",
+   "thick": 0.0065,
+   "smooth": 18,
+   "lo": 0.0,
+   "cuff": {
+    "colour": "#ffffff",
+    "kind": "knit"
+   },
+   "collar": {
+    "colour": "#ffffff",
+    "kind": "knit"
+   },
+   "hemR": 0.006,
+   "cuffR": 0.0055,
+   "collarR": 0.008
+  },
+  "dungarees": {
+   "colour": "#DB6A2B",
+   "kind": "cord",
+   "sheen": 0.3,
+   "sheenColour": "#ffc9a0",
+   "bibW": 0.085,
+   "bibH": 0.165,
+   "strapX": 0.05,
+   "buttons": true,
+   "thick": 0.0105,
+   "bibThick": 0.0135,
+   "waist": 0.045,
+   "bibSmooth": 18,
+   "turnup": {
+    "colour": "#ECA06A",
+    "kind": "cord"
+   },
+   "loose": 0.011,
+   "overBoot": 0.02
+  },
+  "boots": {
+   "colour": "#5C3A21",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "bootTop": 0.4,
+   "thick": 0.012,
+   "soleR": 0.011,
+   "soleGrow": 0.012
+  },
+  "curls": {
+   "colour": "#DDB060",
+   "rough": 0.8,
+   "sheen": 0.15,
+   "sheenColour": "#fff0c0",
+   "off": 0.017,
+   "r": 0.0092,
+   "count": 560,
+   "hairline": 0.052,
+   "voxel": 0.003,
+   "fluff": 0.002,
+   "sideLow": 0.0,
+   "napeLow": 0.07,
+   "kind": "curl"
+  }
+ }
+}

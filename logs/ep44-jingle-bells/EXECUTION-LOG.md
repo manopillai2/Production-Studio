@@ -33,3 +33,27 @@
 - Measured: no hand/head overlaps; no non-finite poses; lip-sync Santa median 0.77, worst 0.50; Arlo 0.72, Fanny 0.73; bright neutrals red/blue 0.83-0.94 (night whole frames 0.59-0.73, close shots against red cushions up to 1.38), 0% clipped. Light, obstruction and framing checks ran before the last camera and gaze edits.
 - Known limits: Tilly's lips weak on four chorus lines; Santa off screen on verse lines in horse and Fanny shots; some singers side or back on in the snow, pushing and flight-wide shots; Arlo feet slide on one walk; horse, trees, haystacks and mountains smooth and simple; fur tinsel-like; the wink at 146 s is too far away to see.
 - Learnings applied: unique cast, white light, faces up close, children's clothes, continuity. New: local-ai.md, scenes.md, INDEX.
+
+## 8 Dec 2026: version 4 DELIVERED (episode 48)
+- Deliverable: `storage/media/previews/episode-48/preview-v1.mp4` (640x360, 24 fps, 147.6 s, 48 shots). v1-v3 kept; their files untouched. No 4K, not published, not committed, characters not in My World. No paid generation.
+- Feedback: v4/USER-FEEDBACK.txt. Opus 5.5 Creative Director corrections in 3 parallel passes (v4/PLAN*.md); build Sonnet 5.5. Artistic Reviewer not run (off unless asked); review was my own.
+- Done: round Santa; younger softer faces; Rosa, Milo, Benji; puppy riding, bunny, ducks; pond, well, pink/red/gold trees, leaves, grass, mushrooms, pumpkins; sleigh doorways, steps, handrails and staged climbs; new gait; softer dancing.
+- Engine: new Jingle4.js, Jingle4Set.js, Jingle4Ride.js, Jingle4World.js; opt-in `setting.jingle4` branch in SceneEngine.js. Assets storage/media/localai/jingle4/.
+- Found: v3 iris repaint never applied (v3 report was wrong on this); hood fur over Tilly's eyes/mouth since v2.
+- Measured: no hand/head overlaps; no non-finite poses; standing knee 16 deg average; foot slip median 0, 80th pct .07 m/s, 95th .28 (Fanny); lips Santa median .77 worst .50 (Tilly low on 4 lines). Light check ran before the last camera, eye and hand edits.
+- Limits: new children ring and wave but do not sing and appear only at the pond and gate; climbing is simple (seen partly from behind for Santa); trees and horse are stylised; Arlo/Tilly hidden at times behind sleigh sides.
+
+## 8 Dec 2026: version 5 DELIVERED (episode 49)
+- Deliverable: `storage/media/previews/episode-49/preview-v1.mp4` (640x360, 24 fps, 147.6 s, 51 shots). v1-v4 kept untouched. No 4K, not published, not committed, nothing added to My World. No paid generation.
+- Feedback: v5/USER-FEEDBACK.txt. Opus 5.5 director in 3 parallel passes (v5/PLAN.md); build Sonnet 5.5. Artistic Reviewer not run (off unless asked).
+- Done: new Santa face and all-over round body; new puppy; tip with warning, gravity fall, aboard reactions, 4 new shots (89.3-94.4).
+- Files: Jingle5.js, Jingle5Ride.js (copies), setting.jingle5, v5/chars/{build_cast.py,build_puppy.py}, storage/media/localai/jingle5/.
+- Measured: no non-finite poses, no hand/head overlaps; fall speeds now gravity-like (peak hand 7.1 m/s at 91.6); standing foot slip median 0; lips Santa median .77 worst .50, Tilly low on 4 lines; light check of the first 24 shots 0% clipped.
+- Limits: the puppy's pose is half sitting; gate bunny and the three pond/gate children unchanged from v4; the fall is seen small in a wide shot; motion is built by code, not captured. Obstruction/visibility checks not re-run.
+
+## 8 Dec 2026: version 5 4K FINAL rendered (episode 49)
+- User's words: "proceed with 4k" (recorded with approve.mjs).
+- Final: `storage/media/exports/episode-49/final/jingle-bells-v5-FINAL-4k.mp4` (3840x2160, 30 fps, 157.6 s = intro + 147.6 s + end card) and .srt. Raw render: exports/episode-49/2026-12-08T18-56-01-2160p/.
+- Checks: check-all (1 note: shot 39 uses a dissolve, intended), release gate 9/9 PASS, full decode clean, no black stretches, 29 frames looked at. Not watched with sound.
+- Render: job 191, 4428 frames, up to 3 browsers, 527 s. Log: logs/ep44-jingle-bells/export-4k-ep49.log.
+- Thumbnails: made by a separate session in final/thumbnails/ (not made or checked here). Not published, not version-locked (waits for the user's final approval), not committed.

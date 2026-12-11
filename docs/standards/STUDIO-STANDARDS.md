@@ -14,7 +14,7 @@ Applies to every ongoing project, rework, new project and later revision. Defaul
 Enforced by: `server/src/render-gate.js` (the studio server, `export-segments.mjs` and `finish.mjs` refuse final sizes without a recorded approval).
 
 ## Learnings are updated every time (added 1 December 2026 on the user's instruction; permanent)
-For every new production, rework and round of user feedback: (1) read `docs/learnings/INDEX.md` and the needed topic files first; (2) when the round finishes, add every new lesson to the right topic file (and the section list in `INDEX.md`; one line under "Always true" if it must always apply); (3) the round report and execution log name the lessons added, or say "no new learnings". A round is not reported complete without this. Learnings go in git with the code.
+For every new production, rework and round of user feedback: (1) load the stage rules first with `node tools/learnings/brief.mjs <stage> --ep <ep>` and follow them (detail: `node tools/learnings/find.mjs <words>`); (2) before the delivered preview, fill the applied file the brief names (evidence per rule) and add every new lesson to the right topic file (one rule line under "Always true" in `INDEX.md`, in its format, if it must always apply); the preview tool and the release gate refuse until `node tools/learnings/gate.mjs <ep>` passes; (3) the round report and execution log name the rule ids applied and the lessons added, or say "no new learnings". A round is not reported complete without this. Learnings go in git with the code.
 
 ## Philosophy
 Premium cinematic quality + low overstimulation + educational value + meaningful engagement + parent trust + originality.

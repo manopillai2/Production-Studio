@@ -1,0 +1,847 @@
+{
+ "1": {
+  "toy": {
+   "from": [
+    3.717,
+    0.92,
+    11.238
+   ],
+   "look": [
+    -1.648,
+    0.846,
+    12.005
+   ],
+   "fov": 38
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "2": {
+  "toy": {
+   "from": [
+    0.928,
+    0.9,
+    13.599
+   ],
+   "look": [
+    -1.443,
+    0.752,
+    12.214
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "3": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "4": {
+  "toy": {
+   "from": [
+    -2.283,
+    0.85,
+    14.725
+   ],
+   "look": [
+    0.302,
+    0.537,
+    11.377
+   ],
+   "fov": 35
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "5": {
+  "toy": {
+   "from": [
+    -1.702,
+    0.9,
+    14.903
+   ],
+   "look": [
+    0.454,
+    0.922,
+    10.753
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "6": {
+  "toy": {
+   "from": [
+    -0.096,
+    1.68,
+    11.837
+   ],
+   "look": [
+    0.2,
+    1.6,
+    8.45
+   ],
+   "fov": 28
+  },
+  "note": "G2 doves: lens on the apron side of the dovecote, ledge doves in front of the house at 4.2 m (house 6% of the frame)"
+ },
+ "7": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "8": {
+  "toy": {
+   "from": [
+    9.814,
+    1.358,
+    2.208
+   ],
+   "look": [
+    1.469,
+    -0.019,
+    12.453
+   ],
+   "fov": 36,
+   "to": [
+    8.854,
+    1.2,
+    3.386
+   ]
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "9": {
+  "toy": {
+   "from": [
+    5.341,
+    0.393,
+    8.927
+   ],
+   "look": [
+    5.084,
+    0.019,
+    11.355
+   ],
+   "fov": 43,
+   "to": [
+    5.312,
+    0.35,
+    9.207
+   ]
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "10": {
+  "toy": {
+   "from": [
+    -0.096,
+    1.68,
+    11.837
+   ],
+   "look": [
+    0.2,
+    1.6,
+    8.45
+   ],
+   "fov": 28
+  },
+  "note": "G2 doves: lens on the apron side of the dovecote, ledge doves in front of the house at 4.2 m (house 6% of the frame)"
+ },
+ "11": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "12": {
+  "toy": {
+   "from": [
+    4.3,
+    0.9,
+    10.877
+   ],
+   "look": [
+    3.146,
+    0.301,
+    7.94
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "13": {
+  "toy": {
+   "from": [
+    1.892,
+    0.9,
+    13.119
+   ],
+   "look": [
+    4.505,
+    1.158,
+    6.587
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "14": {
+  "toy": {
+   "from": [
+    4.888,
+    1.049,
+    9.01
+   ],
+   "look": [
+    5.649,
+    1.133,
+    6.713
+   ],
+   "fov": 36
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "15": {
+  "toy": {
+   "track": {
+    "t0": 46.1026,
+    "t1": 50.5,
+    "from": [
+     [
+      46.103,
+      0.495,
+      1.018,
+      12.423
+     ],
+     [
+      50.5,
+      -0.171,
+      1.204,
+      12.038
+     ]
+    ],
+    "look": [
+     [
+      46.103,
+      5.3,
+      0.188,
+      11.4
+     ],
+     [
+      48.4,
+      5.3,
+      0.188,
+      11.4
+     ],
+     [
+      49.2,
+      0.2,
+      1.615,
+      8.45
+     ],
+     [
+      50.5,
+      0.2,
+      1.615,
+      8.45
+     ]
+    ],
+    "fov": 36,
+    "step": 0.25
+   }
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "16": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "17": {
+  "toy": {
+   "from": [
+    0.827,
+    0.919,
+    4.744
+   ],
+   "look": [
+    2.347,
+    0.48,
+    3.008
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "18": {
+  "toy": {
+   "from": [
+    0.09,
+    0.956,
+    5.869
+   ],
+   "look": [
+    0.978,
+    0.346,
+    2.972
+   ],
+   "fov": 34
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "19": {
+  "toy": {
+   "from": [
+    0.396,
+    0.45,
+    5.938
+   ],
+   "look": [
+    0.396,
+    0.59,
+    2.221
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "20": {
+  "toy": {
+   "from": [
+    5.155,
+    1.107,
+    8.74
+   ],
+   "look": [
+    5.624,
+    0.957,
+    6.813
+   ],
+   "fov": 33
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "21": {
+  "toy": {
+   "from": [
+    3.415,
+    0.5,
+    9.58
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "22": {
+  "toy": {
+   "from": [
+    -0.096,
+    1.68,
+    11.837
+   ],
+   "look": [
+    0.2,
+    1.6,
+    8.45
+   ],
+   "fov": 28
+  },
+  "note": "G2 doves: lens on the apron side of the dovecote, ledge doves in front of the house at 4.2 m (house 6% of the frame)"
+ },
+ "23": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "24": {
+  "toy": {
+   "from": [
+    -6.988,
+    1.205,
+    0.8
+   ],
+   "look": [
+    -2.872,
+    0.893,
+    -1.016
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "25": {
+  "toy": {
+   "from": [
+    -10.228,
+    0.93,
+    4.435
+   ],
+   "look": [
+    -5.748,
+    1.137,
+    -2.943
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "26": {
+  "toy": {
+   "from": [
+    -5.79,
+    1.61,
+    1.421
+   ],
+   "look": [
+    -6.898,
+    1.323,
+    -3.677
+   ],
+   "fov": 31
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "27": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.655,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "28": {
+  "toy": {
+   "from": [
+    4.894,
+    0.4,
+    8.91
+   ],
+   "look": [
+    5.588,
+    0.912,
+    6.822
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "29": {
+  "toy": {
+   "from": [
+    3.12,
+    0.5,
+    9.947
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "30": {
+  "toy": {
+   "from": [
+    6.923,
+    2.992,
+    13.352
+   ],
+   "look": [
+    -1.155,
+    1.731,
+    9.599
+   ],
+   "fov": 36
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "31": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "32": {
+  "toy": {
+   "from": [
+    2.863,
+    1.808,
+    -3.374
+   ],
+   "look": [
+    2.005,
+    2.08,
+    -7.005
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "33": {
+  "toy": {
+   "from": [
+    1.049,
+    2.58,
+    -2.951
+   ],
+   "look": [
+    4.135,
+    2.068,
+    -8.187
+   ],
+   "fov": 38
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "34": {
+  "toy": {
+   "from": [
+    4.742,
+    2.478,
+    -1.305
+   ],
+   "look": [
+    6.752,
+    2.204,
+    -8.207
+   ],
+   "fov": 34
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "35": {
+  "toy": {
+   "from": [
+    -3.971,
+    1.02,
+    -0.161
+   ],
+   "look": [
+    -7.025,
+    1.231,
+    -3.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "36": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.65,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "37": {
+  "toy": {
+   "from": [
+    4.925,
+    0.4,
+    8.928
+   ],
+   "look": [
+    5.607,
+    0.909,
+    6.837
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "38": {
+  "toy": {
+   "from": [
+    2.747,
+    0.5,
+    9.348
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "39": {
+  "toy": {
+   "from": [
+    -0.096,
+    1.68,
+    11.837
+   ],
+   "look": [
+    0.2,
+    1.6,
+    8.45
+   ],
+   "fov": 28
+  },
+  "note": "G2 doves: lens on the apron side of the dovecote, ledge doves in front of the house at 4.2 m (house 6% of the frame)"
+ },
+ "40": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "41": {
+  "toy": {
+   "from": [
+    -3.354,
+    3.432,
+    -11.254
+   ],
+   "look": [
+    -1.513,
+    3.66,
+    -14.381
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "42": {
+  "toy": {
+   "from": [
+    -13.694,
+    4.714,
+    -4.748
+   ],
+   "look": [
+    -9.079,
+    4.147,
+    -15.735
+   ],
+   "fov": 40
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "43": {
+  "toy": {
+   "from": [
+    -20.147,
+    2.99,
+    -8.385
+   ],
+   "look": [
+    -8.087,
+    3.907,
+    -15.496
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "44": {
+  "toy": {
+   "from": [
+    9.766,
+    2.55,
+    -6.515
+   ],
+   "look": [
+    7,
+    2.165,
+    -8.8
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "45": {
+  "toy": {
+   "from": [
+    -3.986,
+    1.019,
+    -0.147
+   ],
+   "look": [
+    -7.025,
+    1.233,
+    -3.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "46": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.648,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "47": {
+  "toy": {
+   "from": [
+    13.887,
+    0.4,
+    11.519
+   ],
+   "look": [
+    1.33,
+    1.177,
+    17.711
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "48": {
+  "toy": {
+   "from": [
+    -0.096,
+    1.68,
+    11.837
+   ],
+   "look": [
+    0.2,
+    1.6,
+    8.45
+   ],
+   "fov": 28
+  },
+  "note": "G2 doves: lens on the apron side of the dovecote, ledge doves in front of the house at 4.2 m (house 6% of the frame)"
+ },
+ "49": {
+  "toy": {
+   "from": [
+    -1.505,
+    1.88,
+    13.433
+   ],
+   "look": [
+    -1.401,
+    1.7,
+    10.435
+   ],
+   "fov": 28
+  },
+  "note": "P: partridge from the open south-east, bird on the right third, pear trunk off axis"
+ },
+ "50": {
+  "toy": {
+   "from": [
+    4.311,
+    4.575,
+    -16.422
+   ],
+   "look": [
+    2.596,
+    4.518,
+    -19.134
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ }
+}

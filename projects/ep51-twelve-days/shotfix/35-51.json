@@ -1,0 +1,372 @@
+{
+ "35": {
+  "toy": {
+   "from": [
+    7.2,
+    2.9,
+    -2.0
+   ],
+   "look": [
+    7.0,
+    2.55,
+    -8.2
+   ],
+   "fov": 34
+  },
+  "note": "swans from the south at pond-rim eye height, all 7 countable, kids/sign out of frame"
+ },
+ "36": {
+  "toy": {
+   "from": [
+    -9.235,
+    3.21,
+    0.887
+   ],
+   "look": [
+    -7.174,
+    1.683,
+    -3.339
+   ],
+   "fov": 36,
+   "to": [
+    -8.517,
+    3.21,
+    1.237
+   ],
+   "look2": [
+    -6.456,
+    1.683,
+    -2.988
+   ]
+  },
+  "note": "solver camera confirmed (6 geese + sign 6, ~24 deg)"
+ },
+ "37": {
+  "toy": {
+   "from": [
+    0.1,
+    2.3,
+    5.3
+   ],
+   "look": [
+    0.7,
+    0.7,
+    1.6
+   ],
+   "fov": 33.5
+  },
+  "note": "rings from south-east/high 3/4 (~25deg), 5 rings + sign 5 face in frame, fence only at the bottom"
+ },
+ "38": {
+  "toy": {
+   "from": [
+    5.0,
+    1.2,
+    10.2
+   ],
+   "look": [
+    5.7,
+    0.95,
+    6.7
+   ],
+   "fov": 26,
+   "to": [
+    5.2,
+    1.2,
+    9.7
+   ]
+  },
+  "note": "4 colly birds on the table from the SSE at bird height, sign 4 only at the left edge"
+ },
+ "39": {
+  "toy": {
+   "from": [
+    2.1,
+    0.7,
+    11.5
+   ],
+   "look": [
+    5.3,
+    0.45,
+    11.4
+   ],
+   "fov": 31
+  },
+  "note": "3 hens close from the west at hen height, faces seen, coop behind"
+ },
+ "40": {
+  "toy": {
+   "from": [
+    -0.5,
+    1.85,
+    10.8
+   ],
+   "look": [
+    0.2,
+    1.5,
+    8.45
+   ],
+   "fov": 29,
+   "to": [
+    -0.1,
+    1.85,
+    10.5
+   ]
+  },
+  "note": "2 doves close from SSW slightly above the perch lip, sign 2 out of frame"
+ },
+ "41": {
+  "toy": {
+   "from": [
+    -2.9,
+    1.9,
+    12.2
+   ],
+   "look": [
+    -2.5,
+    1.8,
+    10.4
+   ],
+   "fov": 28,
+   "to": [
+    -3.3,
+    2.0,
+    12.9
+   ]
+  },
+  "note": "partridge on its branch from SSW, trunk/sign 1 kept out of the centre, gentle pull-back"
+ },
+ "42": {
+  "toy": {
+   "from": [
+    1.0,
+    3.7,
+    -10.9
+   ],
+   "look": [
+    -2.0,
+    4.2,
+    -14.3
+   ],
+   "fov": 30
+  },
+  "note": "header V8 from ESE: sign 8 front + kids; narrow lens so the maid row stays mostly out"
+ },
+ "43": {
+  "toy": {
+   "from": [
+    -5.5,
+    4.3,
+    -9.6
+   ],
+   "look": [
+    -4.0,
+    3.9,
+    -15.0
+   ],
+   "fov": 33
+  },
+  "note": "maids arriving beside the kids, side view with faces, sign 8 in frame"
+ },
+ "44": {
+  "toy": {
+   "from": [
+    -9.0,
+    3.7,
+    -7.3
+   ],
+   "look": [
+    -9.0,
+    3.55,
+    -15.8
+   ],
+   "fov": 45
+  },
+  "note": "all 8 maids + cows from the south at 7 m, fov 45 (people ~55 px)"
+ },
+ "45": {
+  "toy": {
+   "from": [
+    11.0,
+    2.9,
+    -3.2
+   ],
+   "look": [
+    7.0,
+    2.2,
+    -8.3
+   ],
+   "fov": 36,
+   "to": [
+    9.2,
+    2.9,
+    -2.4
+   ]
+  },
+  "note": "7 swans from the SE, arc to the south, nothing cut at the right edge"
+ },
+ "46": {
+  "toy": {
+   "from": [
+    -7.0,
+    1.6,
+    1.4
+   ],
+   "look": [
+    -6.8,
+    1.2,
+    -3.6
+   ],
+   "fov": 34
+  },
+  "note": "6 geese low from the south (60 px), sign 6 just outside"
+ },
+ "47": {
+  "toy": {
+   "from": [
+    -2.3,
+    1.2,
+    3.7
+   ],
+   "look": [
+    0.5,
+    0.5,
+    1.6
+   ],
+   "fov": 33,
+   "to": [
+    -1.9,
+    1.7,
+    4.0
+   ]
+  },
+  "note": "5 rings from the SW low, crane up gently, fence out of the way"
+ },
+ "48": {
+  "toy": {
+   "keys": [
+    {
+     "t": 136.658,
+     "from": [
+      3.4,
+      2.1,
+      10.2
+     ],
+     "look": [
+      5.5,
+      0.95,
+      6.7
+     ],
+     "fov": 29
+    },
+    {
+     "t": 138.4,
+     "from": [
+      3.4,
+      2.1,
+      10.2
+     ],
+     "look": [
+      5.5,
+      0.95,
+      6.7
+     ],
+     "fov": 29
+    },
+    {
+     "t": 139.9,
+     "from": [
+      3.0,
+      1.8,
+      10.0
+     ],
+     "look": [
+      5.3,
+      0.35,
+      11.4
+     ],
+     "fov": 38
+    },
+    {
+     "t": 141.22,
+     "from": [
+      2.2,
+      1.5,
+      9.0
+     ],
+     "look": [
+      5.3,
+      0.35,
+      11.4
+     ],
+     "fov": 38
+    }
+   ]
+  },
+  "note": "keys: 4 colly birds from the WSW, pan to the 3 hens (the sign 4 blocks any single wide)"
+ },
+ "49": {
+  "toy": {
+   "from": [
+    2.4,
+    2.2,
+    10.2
+   ],
+   "look": [
+    0.15,
+    1.5,
+    8.45
+   ],
+   "fov": 27,
+   "to": [
+    2.2,
+    2.1,
+    9.9
+   ]
+  },
+  "note": "2 doves from ESE, lifted slightly above the garland, gentle push"
+ },
+ "50": {
+  "toy": {
+   "from": [
+    -0.4,
+    1.9,
+    9.8
+   ],
+   "look": [
+    -2.4,
+    1.7,
+    10.4
+   ],
+   "fov": 28,
+   "to": [
+    0.9,
+    2.3,
+    10.6
+   ],
+   "fov2": 31
+  },
+  "note": "partridge from the east side (faces camera), pull back and up toward the end"
+ },
+ "51": {
+  "toy": {
+   "from": [
+    5.8,
+    4.6,
+    -13.6
+   ],
+   "look": [
+    3.0,
+    4.5,
+    -18.6
+   ],
+   "fov": 29,
+   "to": [
+    5.4,
+    4.5,
+    -14.1
+   ]
+  },
+  "note": "header V9: kids + sign 9 front from the SE, ladies out of frame except one hair edge at right"
+ }
+}

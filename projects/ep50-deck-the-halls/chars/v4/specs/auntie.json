@@ -1,0 +1,128 @@
+{
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "name": "auntie",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "seed": 11,
+ "macro": {
+  "gender": 0,
+  "age": 0.56,
+  "height": 0.5,
+  "muscle": 0.35,
+  "weight": 0.58,
+  "proportions": 0.55,
+  "race": {
+   "african": 0.95,
+   "caucasian": 0.03,
+   "asian": 0.02
+  }
+ },
+ "targets": {
+  "head/head-round": 0.6,
+  "cheek/l-cheek-volume-incr": 0.5,
+  "cheek/r-cheek-volume-incr": 0.5,
+  "nose/nose-point-up": 0.3,
+  "nose/nose-scale-vert-decr": 0.2,
+  "eyes/l-eye-scale-incr": 1.25,
+  "eyes/r-eye-scale-incr": 1.25,
+  "eyes/l-eye-height2-incr": 0.4,
+  "eyes/r-eye-height2-incr": 0.4,
+  "mouth/mouth-angles-up": 0.6,
+  "chin/chin-prominent-decr": 0.1,
+  "forehead/forehead-scale-vert-incr": 0.1
+ },
+ "skin": "young_african_female/young_african_female.mhmat",
+ "stage": {
+  "height": 1.5,
+  "headScale": 1.09
+ },
+ "eyes4": {
+  "colour": "brown",
+  "tint": "#c08a62"
+ },
+ "handCurl": 1.0,
+ "blush": {
+  "colour": "#e0705f",
+  "amount": 0.3
+ },
+ "w4": {
+  "dyes": {
+   "eyebrows": "#1c1512"
+  },
+  "top": {
+   "colour": "#F27AA3",
+   "kind": "knit",
+   "sheen": 0.5,
+   "sheenColour": "#ffd1e0",
+   "thick": 0.012,
+   "smooth": 26,
+   "lo": 0.0,
+   "cuff": {
+    "colour": "#E55D8C",
+    "kind": "knit"
+   },
+   "collar": {
+    "colour": "#F7A1BD",
+    "kind": "knit"
+   },
+   "collarR": 0.015
+  },
+  "dungarees": {
+   "colour": "#6B2A5E",
+   "kind": "cord",
+   "sheen": 0.35,
+   "sheenColour": "#c58bb8",
+   "bibW": 0.085,
+   "bibH": 0.2,
+   "strapX": 0.056,
+   "buttons": true,
+   "pocket": {
+    "w": 0.034,
+    "h": 0.028,
+    "z": 0.085
+   },
+   "turnup": {
+    "colour": "#9C4A8C",
+    "kind": "cord"
+   },
+   "thick": 0.018,
+   "bibThick": 0.019,
+   "waist": 0.05,
+   "loose": 0.013,
+   "overBoot": 0.03
+  },
+  "boots": {
+   "colour": "#C58B4E",
+   "kind": "leather",
+   "rough": 0.5,
+   "sheen": 0,
+   "bootTop": 0.55,
+   "thick": 0.017,
+   "soleMat": {
+    "colour": "#efe3cb",
+    "rough": 0.7,
+    "sheen": 0
+   }
+  },
+  "accessories": {
+   "hoops": {
+    "r": 0.021
+   }
+  },
+  "curls": {
+   "colour": "#241611",
+   "rough": 0.55,
+   "sheen": 0.3,
+   "sheenColour": "#7a5a48",
+   "off": 0.055,
+   "r": 0.0125,
+   "count": 700,
+   "hairline": 0.05,
+   "fluff": 0.0013,
+   "voxel": 0.0042,
+   "sideLow": 0.035,
+   "kind": "curl"
+  }
+ }
+}

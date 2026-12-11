@@ -1,0 +1,6 @@
+globalThis.__A2_NO_CAST = true;
+// timeline of angle-to-lens for one member in one window: node tools/twelve/a2face1.mjs <id> <t0 of window> [step]
+import { pathToFileURL } from 'node:url'; import path from 'node:path'; import fs from 'node:fs';
+const root = path.resolve(import.meta.dirname, '../..'); const A = await import(pathToFileURL(path.join(root, 'client/src/engine/TwelveAnimals2.js')).href); const m = A.buildAnimals({}); await m.ready;
+const L = JSON.parse(fs.readFileSync(path.join(root, 'tools/twelve/a2shots/lens.json'), 'utf8')); const id = process.argv[2]; const T0 = Number(process.argv[3]); const step = Number(process.argv[4] || 0.5); const w = L.find((x) => Math.abs(x[1] - T0) < 0.2);
+for (let t = w[1] - 1; t <= w[2] + 0.5; t += step) { const k = Math.min(1, Math.max(0, (t - w[1]) / (w[2] - w[1]))); const c = w[3].map((v, i) => v + (w[4][i] - v) * k); const mem = m.probe(t).members.find((x) => x.id === id); const v = [c[0] - mem.head[0], c[1] - mem.head[1], c[2] - mem.head[2]]; const n = Math.hypot(...v); const f = mem.headFwd; console.log(t.toFixed(2), (Math.acos((v[0] * f[0] + v[1] * f[1] + v[2] * f[2]) / n) * 180 / Math.PI).toFixed(0), mem.pos.map((q) => q.toFixed(2)).join(','), mem.contacts.fly ? 'fly' : '', mem.contacts.moving ? 'moving' : ''); }

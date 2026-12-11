@@ -149,11 +149,81 @@ body{padding-bottom:58px}
 .tk .m{color:var(--mut);font-size:11px}
 .card .stale{color:var(--red)}
 @media(max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.main{grid-template-columns:1fr}}
+/* ---- workspaces ---- */
+.nav{position:sticky;top:0;z-index:35;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:0 -2.2vw;padding:7px 2.2vw;background:rgba(var(--bgr),.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--lem);box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.nav .brand{font-size:12px;letter-spacing:.2em;color:var(--mut);white-space:nowrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.tab{font-size:11px;letter-spacing:.16em;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);background:rgba(var(--lr),.04)}
+.tab:hover{background:rgba(var(--lr),.14)}.tab.on{background:var(--lem);color:#0a0a02;font-weight:800;box-shadow:0 0 14px rgba(var(--lr),.5)}
+.nav .rt{font-size:12px;color:var(--mut);letter-spacing:.14em}
+.hud{top:50px}html{scroll-padding-top:200px}
+.view{display:none;padding-top:6px}
+.ptitle{margin:22px 0 4px;font-size:30px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);text-shadow:2px 0 var(--org)}
+.psub{color:var(--mut);max-width:820px;margin-bottom:14px}
+.wsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin:14px 0 18px}
+a.wsc{display:block;text-decoration:none;color:var(--ink);padding:22px 24px;transition:transform .25s,filter .25s;border-top:3px solid var(--c)}
+a.wsc:hover{transform:translateY(-5px);filter:drop-shadow(0 0 18px var(--c))}
+.wsc .ic{font-size:11px;letter-spacing:.24em;color:var(--c)}
+.wsc h3{margin:6px 0 4px;font-size:26px;letter-spacing:.03em;color:#fff;text-transform:uppercase}
+.wsc .d{color:var(--mut);font-size:12px;min-height:34px;margin-bottom:14px}
+.sts{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
+.st{padding:8px 10px;border:1px solid var(--line);border-left:3px solid var(--c,var(--lem));background:rgba(var(--lr),.04)}
+.st .l{font-size:9.5px;letter-spacing:.16em;color:var(--mut)}.st b{display:block;font-size:30px;line-height:1.1;color:var(--c,var(--lem));text-shadow:0 0 10px var(--c,var(--lem))}.st .s{font-size:10.5px;color:var(--mut)}
+.wsc .go{margin-top:16px;font-size:12px;letter-spacing:.2em;color:var(--c);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wsc .nd{color:var(--red)}
+a.bigbtn{display:flex;align-items:center;justify-content:center;gap:14px;text-decoration:none;padding:20px;margin:6px 0 10px;border:1px solid var(--lem);background:rgba(var(--lr),.08);color:var(--lem);font-size:17px;letter-spacing:.3em;font-weight:800}
+a.bigbtn:hover{background:var(--lem);color:#0a0a02;box-shadow:0 0 30px rgba(var(--lr),.5)}
+.wsb{display:inline-block;font-size:9px;letter-spacing:.14em;padding:1px 7px;margin-right:8px;border:1px solid var(--c);color:var(--c);vertical-align:middle}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px;align-items:start}
+.wcol{padding:16px 18px;border-top:3px solid var(--c)}
+.wcol h3{margin:0 0 2px;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:#fff;display:flex;justify-content:space-between;align-items:baseline}
+.wcol h3 a{font-size:11px;letter-spacing:.2em;color:var(--c);text-decoration:none}
+.wcol .sub2{font-size:11px;color:var(--mut);margin-bottom:10px}
+.wcol .sts{margin-bottom:12px}.wcol .h2{margin:14px 0 6px;font-size:10px;letter-spacing:.24em;color:var(--mut)}
+.mini{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:6px 0;border-bottom:1px dashed rgba(var(--lr),.12);font-size:12px;align-items:center}
+.mini .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff;min-width:0}.mini .m{color:var(--mut);font-size:10.5px;text-align:right;white-space:nowrap}
+.mini .b{grid-column:1/-1;height:4px;background:rgba(255,255,255,.08)}.mini .b i{display:block;height:100%;background:var(--c);box-shadow:0 0 6px var(--c)}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0 4px}
+.tbl th{font-weight:400;text-align:left;color:var(--mut);font-size:10px;letter-spacing:.14em;padding:6px 10px;border-bottom:1px solid var(--line)}
+.tbl td{padding:7px 10px;border-bottom:1px dashed rgba(var(--lr),.12);vertical-align:top}
+.tbl tr.sel td{background:rgba(var(--lr),.1)}.tbl tr[data-sel]{cursor:pointer}.tbl tr[data-sel]:hover td{background:rgba(var(--lr),.14)}
+.chp{display:inline-block;font-size:10px;letter-spacing:.1em;padding:2px 8px;margin:0 4px 3px 0;border:1px solid var(--c,var(--line));color:var(--c,var(--ink));background:rgba(var(--lr),.04)}
+.chp.fill{background:var(--c);color:#0a0a02;font-weight:800}
+button.play{font:inherit;font-size:11px;letter-spacing:.1em;color:var(--lem);background:rgba(var(--lr),.06);border:1px solid var(--lem);padding:3px 10px;margin:0 6px 4px 0;cursor:pointer}
+button.play:hover{background:var(--lem);color:#0a0a02}button.play.dim{color:var(--mut);border-color:var(--line)}
+.wp{padding:18px 22px;margin-bottom:16px}
+.wp h3{margin:0 0 4px;font-size:19px;color:#fff;letter-spacing:.02em}
+.wp .nt{font-size:12px;color:var(--mut);margin:4px 0 8px}
+.wp details summary{cursor:pointer;color:var(--lem);font-size:11px;letter-spacing:.16em;margin:6px 0}
+.wp .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 20px;margin:10px 0;font-size:12px}.kv span{color:var(--mut);font-size:10px;letter-spacing:.14em;display:block}
+.beats{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:10px}
+.bt{border:1px solid var(--line);background:rgba(var(--lr),.03);font-size:11px}
+.bt img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}.bt .noim{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mut);font-size:10px;background:repeating-linear-gradient(45deg,rgba(var(--lr),.06) 0 8px,transparent 8px 16px)}
+.bt div.x{padding:5px 8px}.bt .tx{color:#fff;margin-top:3px;line-height:1.35}.bt .mt{color:var(--mut);font-size:10px}
+.sh{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:10px}
+.sc2{border:1px solid var(--line);border-left:3px solid var(--c);background:rgba(var(--lr),.03);display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px}
+.sc2 .cv{aspect-ratio:9/16;background:#000 center/cover;border:1px solid var(--line);cursor:pointer;display:grid;place-items:center;color:var(--mut);font-size:10px}
+.sc2 h4{margin:0 0 3px;font-size:14px;color:#fff;font-weight:600}.sc2 .m{font-size:11px;color:var(--mut)}
+.seo{font-size:11.5px;color:var(--ink);line-height:1.5}.seo b{color:var(--lem);font-weight:400;font-size:10px;letter-spacing:.14em}
+.lg{font-size:12px;color:var(--ink);padding:8px 0;border-bottom:1px dashed rgba(var(--lr),.12);line-height:1.5}
+.say{padding:10px 14px;border-left:3px solid var(--org);background:rgba(var(--or),.08);font-size:12px;margin:8px 0;color:#ffe0b0}
+.hh{margin-top:14px;color:var(--lem);letter-spacing:.2em;font-size:11px}
+#plr{display:none;position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.88);align-items:center;justify-content:center;flex-direction:column;gap:10px}
+#plr.open{display:flex}#plr video{max-height:86vh;max-width:92vw;border:1px solid var(--lem);box-shadow:0 0 40px rgba(var(--lr),.4);background:#000}
+#plr .cap{color:var(--lem);font-size:12px;letter-spacing:.14em}
+#plr button{position:absolute;top:16px;right:20px;font:inherit;font-size:20px;color:var(--ink);background:none;border:1px solid var(--line);width:38px;height:38px;cursor:pointer}
+.six{grid-template-columns:repeat(6,1fr)}
+@media(max-width:1300px){.tri{grid-template-columns:1fr}.six{grid-template-columns:repeat(3,1fr)}}
 </style>
 <canvas id="burst"></canvas>
 <div class="wrap">
+ <nav class="nav"><div class="brand">// BUNNY MEADOW · PRODUCTION CORE</div><div class="tabs" id="tabs"></div><div class="rt"><span id="led" class="led"></span><span id="live">LINKING…</span> · <span id="clock"></span> <div id="thm" class="thm"><button class="cur" onclick="this.parentNode.classList.toggle('open')"></button><div class="menu"></div></div></div></nav>
+ <section class="view" id="v-home"></section>
+ <section class="view" id="v-all"></section>
+ <section class="view" id="v-stories"></section>
+ <section class="view" id="v-shorts"></section>
+ <section class="view" id="v-rhymes">
  <div class="hud">
-  <div class="top"><div>// BUNNY MEADOW · PRODUCTION CORE</div><div class="rt"><span id="led" class="led"></span><span id="live">LINKING…</span> · <span id="clock"></span> <div id="thm" class="thm"><button class="cur" onclick="this.parentNode.classList.toggle('open')"></button><div class="menu"></div></div></div></div>
   <div class="kpis" id="kpis"></div>
  </div>
  <div class="main">
@@ -165,7 +235,9 @@ body{padding-bottom:58px}
  <div class="sec">ACTIVE OPERATIONS <span id="opsn" style="color:var(--mut)"></span></div><div class="ops" id="ops"></div>
  <div class="sec">RHYME ARCHIVE <span id="cardn" style="color:var(--mut)"></span></div><div class="cards" id="cards"></div>
  <footer id="foot"></footer>
+ </section>
 </div>
+<div id="plr"><button onclick="closeVid()" title="Close (Esc)">✕</button><video controls playsinline></video><div class="cap"></div></div>
 <div class="pf" id="pf"><div class="hd" id="pfh"><span>◉ <span id="pft">SYSTEM MONITOR</span><span class="live" id="pfl">● LIVE · 2 s</span></span><button class="x" onclick="closePf()" title="Close (Esc)">✕</button></div><div id="pfb"></div></div>
 <div class="btm"><div class="lab">LIVE RESOURCES</div><div class="trk" id="trk"></div></div>
 <script>
@@ -190,7 +262,7 @@ function applyTheme(t,re){TH=t;const r=document.documentElement.style,s=(k,v)=>r
  localStorage.setItem('bm-theme',t.id);
  const m=document.getElementById('thm');if(m){m.querySelector('.cur').innerHTML='<span class="sw">'+t.c.slice(0,3).map(c=>'<i style="background:'+c+'"></i>').join('')+'</span>'+t.name+' ▾';
   m.querySelectorAll('.opt').forEach(o=>o.classList.toggle('sel',o.dataset.id===t.id))}
- if(re){load();loadSys()}}
+ if(re){load();loadSys();renderViews()}}
 const ST=['PLAN','DIRECTION','PREVIEW','4K FINAL','COMPLETE'];
 const NM={0:'STANDBY',1:'PLANNING',2:'IN DIRECTION',3:'PREVIEW READY',4:'4K IN REVIEW',5:'COMPLETE'};
 const CL={};
@@ -231,7 +303,7 @@ function needsOf(rh,untracked){
   return N.sort((a,b)=>b.w-a.w||days(b.age)-days(a.age));
 }
 async function load(){
-  const d=await (await fetch('/api/register')).json();const rh=d.sections[0].rows;
+  const d=await (await fetch('/api/register')).json();const rh=d.sections[0].rows;UNT=d.untracked||[];
   const n=rh.length,done=rh.filter(r=>r._stage===5).length,act=rh.filter(r=>r._active&&r._stage<5).length;
   const inprog=rh.filter(r=>r._stage>=1&&r._stage<=2&&(r._active||days(r._last)<=3)).length;
   const N=needsOf(rh,d.untracked),d7=rh.filter(r=>r._delivered&&days(r._delivered)<=7).length;
@@ -252,7 +324,119 @@ async function load(){
   $('live').textContent='LINK ACTIVE · REGISTER '+new Date(d.updated).toLocaleTimeString();
   $('foot').textContent='STAGES READ FROM FILES ON DISK · "COMPLETE" IS SET ONLY BY YOU IN THE REGISTER · '+n+' RHYMES TRACKED';
   if(!first&&done>lastDone)boom();lastDone=done;first=false;
+  renderViews();
 }
+
+/* ---------- workspaces: home, all-on-one-screen, Tamil stories, Shorts ---------- */
+let WS=null,UNT=[],SELV=localStorage.getItem('bm-selv')||'';
+const VIEWS=['home','all','rhymes','stories','shorts'];
+const TABS=[['home','◈ HOME'],['all','▦ ALL ON ONE SCREEN'],['rhymes','♫ RHYMES'],['stories','☰ TAMIL STORIES'],['shorts','▶ SHORTS']];
+const WNAME={rhymes:'RHYMES',stories:'TAMIL STORIES',shorts:'SHORTS'};
+const fu=rel=>'/f/'+String(rel).split('/').map(encodeURIComponent).join('/');
+const mdx=t=>esc(String(t??'').replace(/\*\*|`/g,''));
+const mm=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+const stat=(l,v,c,s)=>'<div class="st" style="--c:'+c+'"><div class="l">'+l+'</div><b>'+v+'</b>'+(s?'<div class="s">'+s+'</div>':'')+'</div>';
+const pipeH=(n,labels,c)=>'<div style="--ac:'+c+'"><div class="pipe">'+labels.map((_,i)=>'<i class="'+(i<n?'on':'')+' '+(i===n-1&&n<labels.length?'cur':'')+'"></i>').join('')+'</div><div class="pl">'+labels.map(l=>'<span>'+l+'</span>').join('')+'</div></div>';
+function curView(){const h=(location.hash||'#home').slice(1);return VIEWS.includes(h)?h:'home'}
+function route(){const v=curView();VIEWS.forEach(k=>$('v-'+k).style.display=k===v?'block':'none');
+ $('tabs').innerHTML=TABS.map(t=>'<a class="tab '+(t[0]===v?'on':'')+'" href="#'+t[0]+'">'+t[1]+'</a>').join('');renderViews();scrollTo(0,0)}
+addEventListener('hashchange',route);
+const WCOL=()=>({rhymes:TH.c[0],stories:TH.c[1],shorts:TH.c[2]});
+/* summaries */
+function rhSum(){const rh=ROWS||[],st=[1,2,3,4,5].map(s=>rh.filter(r=>r._stage===s).length);
+ return {n:rh.length,done:st[4],stages:st,inprog:rh.filter(CATS[2][2]).length,review:rh.filter(CATS[4][2]).length,active:rh.filter(CATS[3][2]).length,idle:rh.filter(CATS[5][2]).length,
+  last:rh.map(r=>r._last).filter(Boolean).sort().pop()||null,needs:rh.length?needsOf(rh,UNT).map(x=>({...x,ws:'rhymes'})):[]}}
+function stSum(){const s=WS&&WS.stories;if(!s||!s.present)return null;const needs=[];let act=0;
+ s.groups.forEach(g=>{const vv=g.versions.filter(x=>x.videos.length),v=vv[0];
+  if(v&&v.hasStoryJson)needs.push({ws:'stories',pri:'REVIEW',c:TH.c[1],t:g.title,why:vv.length+' draft video'+(vv.length>1?'s':'')+' rendered, newest '+v.name+'. Watch it and send feedback.',age:v.videos[0].mtime,w:2});
+  g.versions.forEach(x=>{if(days(x.last)<.5)act++})});
+ return {s,groups:s.groups.length,versions:s.totalVersions,videos:s.totalVideos,pics:s.totalPics,rules:s.rules.length,active:act,last:s.last,needs}}
+function shSum(){const s=WS&&WS.shorts;if(!s||!s.present)return null;const needs=[];let planned=0,ready=0,prev=0,partial=0,pub=0,compl=0;
+ s.films.forEach(f=>{planned+=f.shorts.length;compl+=f.shorts.filter(x=>/^completed$/i.test(x.status||'')).length;const allDone=f.shorts.length>0&&f.shorts.every(x=>/^completed$/i.test(x.status||''));ready+=f.shorts.filter(x=>x.stage===3).length;prev+=f.shorts.filter(x=>x.stage>=2).length;partial+=f.versions.reduce((a,v)=>a+v.files.filter(x=>x.partial).length,0);pub+=f.published||0;
+  const fin=f.versions.filter(v=>v.key!=='v1'&&v.files.some(x=>(x.w||0)>=1080&&!x.partial)).pop();
+  if(allDone){}
+  else if(fin)needs.push({ws:'shorts',pri:'REVIEW',c:TH.c[2],t:f.film+' Shorts',why:f.shorts.filter(x=>x.stage===3).length+' of '+f.shorts.length+' upload-size Shorts ready ('+fin.key+'). Watch them, then approve upload or send feedback. Nothing is published.',age:fin.last,w:2});
+  else if(prev)needs.push({ws:'shorts',pri:'REVIEW',c:TH.c[2],t:f.film+' Shorts',why:'Preview Shorts are ready: give feedback.',age:f.last,w:2})});
+ return {s,films:s.films.length,planned,ready,prev,partial,pub,compl,last:s.last,needs}}
+function allNeeds(){const a=[].concat(rhSum().needs,(stSum()||{needs:[]}).needs,(shSum()||{needs:[]}).needs);return a.sort((x,y)=>(y.w||0)-(x.w||0)||days(y.age)-days(x.age))}
+function needRow(x){const C=WCOL();return '<div class="need-i" style="--c:'+x.c+'"><span class="pri">'+x.pri+'</span><div><b><span class="wsb" style="--c:'+C[x.ws]+'">'+WNAME[x.ws]+'</span>'+esc(x.t)+'</b><div class="why">'+esc(x.why)+'</div></div><div class="age">'+(x.age?'waiting '+ago(x.age).replace(' ago',''):'')+'</div></div>'}
+const needsH=a=>a.length?a.map(needRow).join(''):'<div class="clear">✔ NOTHING WAITING ON YOU</div>';
+const missing=(c,name,what)=>'<div class="panel wsc" style="--c:'+c+'"><h3>'+name+'</h3><div class="d">'+(WSERR?'server restart needed':WS?what+' not found on disk.':'loading…')+'</div></div>';
+/* home */
+function renderHome(){const R=rhSum(),S=stSum(),H=shSum(),C=WCOL(),nA=allNeeds().length;
+ const card=(id,ic,name,desc,c,stats,last,need)=>'<a class="panel wsc" href="#'+id+'" style="--c:'+c+'"><div class="ic">'+ic+'</div><h3>'+name+'</h3><div class="d">'+desc+'</div><div class="sts">'+stats+'</div><div class="go"><span>OPEN WORKSPACE →</span><span>'+(need?'<span class="nd">'+need+' WAITING ON YOU</span> · ':'')+'LAST ACTIVITY '+ago(last).toUpperCase()+'</span></div></a>';
+ $('v-home').innerHTML='<div class="ptitle">Choose a workspace</div><div class="psub">Three separate workspaces share this studio. Open one for full detail, or see all of them together on a single screen.</div>'
+  +'<a class="bigbtn" href="#all">▦ SEE ALL WORKSPACES ON ONE SCREEN</a>'
+  +'<div class="wsgrid">'
+  +card('rhymes','WORKSPACE 1 · NURSERY-RHYME FILMS','Rhymes','3D animated rhyme films: plan, direction, preview, 4K final.',C.rhymes,stat('RHYMES',R.n,C.rhymes)+stat('COMPLETED',R.done,C.rhymes)+stat('IN PROGRESS',R.inprog,TH.c[2])+stat('TO REVIEW',R.review,TH.c[1]),R.last,R.needs.length)
+  +(S?card('stories','WORKSPACE 2 · NARRATED STORIES','Tamil Stories','Narrated Tamil stories with still cartoon pictures, timed captions and your own voice.',C.stories,stat('STORIES',S.groups,C.stories)+stat('DRAFT VERSIONS',S.versions,TH.c[2])+stat('VIDEOS',S.videos,C.stories)+stat('PICTURES',S.pics,TH.c[1]),S.last,S.needs.length):missing(C.stories,'Tamil Stories','stories-ta/'))
+  +(H?card('shorts','WORKSPACE 3 · YOUTUBE SHORTS','Shorts','Vertical Shorts cut from finished films: lyrics, loop, SEO, QA, publishing plan.',C.shorts,stat('COMPLETED',H.compl+'/'+H.planned,TH.c[0])+stat('SHORTS PLANNED',H.planned,TH.c[2])+stat('UPLOAD-SIZE',H.ready+'/'+H.planned,TH.c[0])+stat('PUBLISHED',H.pub,TH.c[3]),H.last,H.needs.length):missing(C.shorts,'Shorts','projects/shorts-bunny-meadow/'))
+  +'</div><div class="panel act"><h4>▌ NEEDS YOUR ACTION · ALL WORKSPACES <span style="color:var(--mut)">'+(nA?'· '+nA:'')+'</span></h4>'+needsH(allNeeds())+'</div>'}
+/* all on one screen */
+function renderAll(){const R=rhSum(),S=stSum(),H=shSum(),C=WCOL();
+ const col=(id,name,c,sub,stats,needs,body)=>'<div class="panel wcol" style="--c:'+c+'"><h3>'+name+' <a href="#'+id+'">DETAIL →</a></h3><div class="sub2">'+sub+'</div><div class="sts">'+stats+'</div><div class="h2">NEEDS YOUR ACTION'+(needs.length?' · '+needs.length:'')+'</div>'+(needs.length?needs.slice(0,3).map(needRow).join(''):'<div class="clear" style="padding:8px">✔ NOTHING WAITING</div>')+body+'</div>';
+ const mini=(t,m,pct,c)=>'<div class="mini" style="--c:'+c+'"><span class="t">'+t+'</span><span class="m">'+m+'</span><div class="b"><i style="width:'+pct+'%"></i></div></div>';
+ const none='<div style="color:var(--mut);font-size:12px">none</div>';
+ const rb='<div class="h2">PIPELINE</div>'+ST.map((s,i)=>mini(s,R.stages[i]+' rhyme'+(R.stages[i]===1?'':'s'),Math.round(R.stages[i]/Math.max(1,R.n)*100),CL[i+1]||C.rhymes)).join('')
+  +'<div class="h2">ACTIVE OPERATIONS (12 H)</div>'+((ROWS||[]).filter(r=>r._active&&r._stage<5).sort((a,b)=>b._stage-a._stage).slice(0,6).map(r=>mini(esc(r['Rhyme title']),NM[r._stage],r._stage/5*100,CL[r._stage])).join('')||none);
+ const sb=S?'<div class="h2">STORIES</div>'+S.s.groups.map(g=>mini(esc(g.title),g.versions.length+' version'+(g.versions.length>1?'s':'')+' · '+ago(g.last),Math.max(...g.versions.map(x=>x.stage))/5*100,C.stories)).join('')
+  +'<div class="h2">NEWEST VERSIONS</div>'+S.s.groups.flatMap(g=>g.versions).sort((a,b)=>b.last>a.last?1:-1).slice(0,5).map(v=>mini(esc(v.name),v.picsDone+'/'+v.beatCount+' pics · '+(v.videos.length?'video':'no video'),v.stage/5*100,C.stories)).join(''):'';
+ const hb=H?H.s.films.map(f=>'<div class="h2">'+esc(f.film.toUpperCase())+' · EP '+esc(f.episode)+'</div>'+f.shorts.map(x=>mini(x.id+'. '+esc(x.title),['PLANNED','PREVIEW','UPLOAD-SIZE'][x.stage-1],x.stage/4*100,C.shorts)).join('')+'<div style="color:var(--mut);font-size:11px;margin-top:6px">'+f.versions.map(v=>esc(v.key)+' '+(v.size||'?')+' ×'+v.files.length).join(' · ')+'</div>').join(''):'';
+ $('v-all').innerHTML='<div class="ptitle">All workspaces</div><div class="psub">Everything at a glance. Use a column’s DETAIL link for the full page of that workspace.</div><div class="tri">'
+  +col('rhymes','Rhymes',C.rhymes,R.n+' rhymes · last activity '+ago(R.last),stat('COMPLETED',R.done,C.rhymes)+stat('IN PROGRESS',R.inprog,TH.c[2])+stat('TO REVIEW',R.review,TH.c[1])+stat('IDLE >3 D',R.idle,TH.c[3]),R.needs,rb)
+  +(S?col('stories','Tamil Stories',C.stories,S.groups+' stories · '+S.versions+' draft versions · last activity '+ago(S.last),stat('VIDEOS',S.videos,C.stories)+stat('PICTURES',S.pics,TH.c[1])+stat('ACTIVE 12 H',S.active,TH.c[2])+stat('RULES',S.rules,TH.c[0]),S.needs,sb):missing(C.stories,'Tamil Stories','stories-ta/'))
+  +(H?col('shorts','Shorts',C.shorts,H.films+' film · '+H.planned+' Shorts planned · last activity '+ago(H.last),stat('UPLOAD-SIZE',H.ready+'/'+H.planned,TH.c[0])+stat('PREVIEWS',H.prev,TH.c[1])+stat('RENDERING',H.partial,TH.c[2])+stat('PUBLISHED',H.pub,TH.c[3]),H.needs,hb):missing(C.shorts,'Shorts','projects/shorts-bunny-meadow/'))
+  +'</div>'}
+/* video player */
+function openVid(rel,t){const p=$('plr'),v=p.querySelector('video');v.src=fu(rel);p.querySelector('.cap').textContent=t||'';p.classList.add('open');v.play().catch(()=>{})}
+function closeVid(){const p=$('plr'),v=p.querySelector('video');v.pause();v.removeAttribute('src');v.load();p.classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVid()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-play]');if(a){openVid(a.dataset.play,a.dataset.t);return}
+ const s=e.target.closest('[data-sel]');if(s&&!e.target.closest('button')){SELV=s.dataset.sel;localStorage.setItem('bm-selv',SELV);renderStories()}});
+const playB=(f,t,lab)=>'<button class="play '+(f.partial?'dim':'')+'" data-play="'+esc(f.rel)+'" data-t="'+esc(t)+'">▶ '+lab+(f.partial?' (incomplete)':'')+'</button>';
+/* Tamil stories */
+const SSTG=['INPUT','NARRATE','PLAN','PICTURES','VIDEO'];
+function renderStories(){const S=stSum(),C=WCOL(),c=C.stories;
+ if(!S){$('v-stories').innerHTML='<div class="ptitle">Tamil Stories</div><div class="empty">'+(WSERR?'The dashboard server is an old version without workspace data. Restart it: stop the node process on port 5180, then run  node tools/dashboard/server.mjs':WS?'stories-ta/ not found on disk.':'loading…')+'</div>';return}
+ const all=S.s.groups.flatMap(g=>g.versions);if(!all.find(v=>v.name===SELV))SELV=(all.filter(v=>v.beatCount).sort((a,b)=>b.last>a.last?1:-1)[0]||all[0]||{}).name;
+ const K=[stat('STORIES',S.groups,c,'distinct titles'),stat('DRAFT VERSIONS',S.versions,TH.c[2],'one per feedback round'),stat('VIDEOS RENDERED',S.videos,c,'drafts at 1280x720'),stat('PICTURES DRAWN',S.pics,TH.c[1],'latest per beat'),stat('ACTIVE · 12 H',S.active,TH.c[1],'versions changed'),stat('RULES LEARNED',S.rules,TH.c[0],'stories-ta/LEARNINGS.md')];
+ let h='<div class="ptitle">Tamil Stories</div><div class="psub">Narrated Tamil stories told with still cartoon pictures, timed to your own voice, with Tamil + Tanglish captions. Separate from the rhyme engine. Last activity '+ago(S.last)+'.</div><div class="sts six">'+K.join('')+'</div>';
+ h+='<div class="sec">NEEDS YOUR ACTION</div><div class="panel act">'+needsH(S.needs)+'</div>';
+ S.s.groups.forEach(g=>{const sel=g.versions.find(v=>v.name===SELV);
+  h+='<div class="sec">STORY</div><div class="panel wp" style="--c:'+c+'"><h3>'+esc(g.title)+' <span class="chp" style="--c:'+c+'">'+g.versions.length+' VERSION'+(g.versions.length>1?'S':'')+'</span></h3>'
+   +(g.notes?'<details><summary>AUTHOR BRIEF</summary><div class="nt">'+esc(g.notes)+'</div></details>':'')
+   +'<table class="tbl"><tr><th>VERSION (CLICK TO OPEN)</th><th>PIPELINE</th><th>INPUT / VOICE</th><th>PICTURES</th><th>VIDEO</th><th>LAST ACTIVITY</th></tr>'
+   +g.versions.map(v=>'<tr data-sel="'+esc(v.name)+'" class="'+(v.name===SELV?'sel':'')+'"><td><b style="color:#fff">'+esc(v.name)+'</b>'+(v.name===SELV?' <span class="chp fill" style="--c:'+c+'">SHOWN BELOW</span>':'')+'</td><td style="min-width:200px">'+pipeH(v.stage,SSTG,c)+'</td><td>'+esc(v.inputKind)+'<div style="color:var(--mut);font-size:10.5px">'+esc(v.voice||'')+'</div></td><td>'+v.picsDone+' / '+v.beatCount+'</td><td>'+(v.videos.length?v.videos.map(x=>playB(x,v.name,(x.dur?mm(x.dur)+' · ':'')+x.mb+' MB')).join(''):'<span style="color:var(--mut)">none</span>')+'</td><td>'+ago(v.last)+'</td></tr>').join('')+'</table>';
+  if(sel){const v=sel;h+='<div class="hh">▌ '+esc(v.name.toUpperCase())+' · DETAIL</div>'
+   +'<div class="kv"><div><span>INPUT</span>'+esc(v.inputKind)+'</div><div><span>VOICE</span>'+esc(v.voice||'—')+'</div><div><span>CAPTIONS</span>'+esc(v.captions||'—')+'</div><div><span>SPOKEN LINES</span>'+v.lines+(v.narrDur?' · '+mm(v.narrDur)+' narration':'')+'</div><div><span>PICTURES</span>'+v.picsDone+' of '+v.beatCount+' drawn</div><div><span>CAST</span>'+esc(v.cast.join(', ')||'—')+'</div><div><span>PLACES</span>'+esc(v.places.join(', ')||'—')+'</div><div><span>SUBTITLE FILES</span>'+(v.subs.length?esc(v.subs.join(', ')):'—')+'</div></div>'
+   +(v.voiceBy?'<div class="nt">Voice direction: '+esc(v.voiceBy)+'</div>':'')
+   +(v.beats.length?'<div class="beats">'+v.beats.map(b=>'<div class="bt">'+(b.img?'<img loading="lazy" src="'+fu(b.img)+'" alt="">':'<div class="noim">NOT DRAWN YET</div>')+'<div class="x"><div class="mt">BEAT '+b.id+' · '+esc(b.shot||'')+' · '+esc(b.camera||'')+' · '+esc(b.emotion||'')+(b.variants>1?' · '+b.variants+' tries':'')+'</div><div class="tx">'+esc(b.text||b.expression||'')+'</div><div class="mt">'+esc(b.place||'')+'</div></div></div>').join('')+'</div>':'<div class="nt">No plan yet: this version has no pictures to show.</div>')}
+  h+='</div>'});
+ h+='<div class="sec">STANDING RULES (ALWAYS TRUE)</div><div class="panel wp"><div class="nt">From stories-ta/LEARNINGS.md'+(S.s.rulesFile?' · full rules in stories-ta/RULES.md':'')+'</div>'+S.s.rules.map(r=>'<div class="lg"><b style="color:var(--lem)">'+r.n+'.</b> '+esc(r.t)+'</div>').join('')+'</div>';
+ $('v-stories').innerHTML=h}
+/* Shorts */
+const HSTG=['PLANNED','PREVIEW','UPLOAD-SIZE','PUBLISHED'];
+function tblH(t){return '<table class="tbl"><tr>'+t.headers.map(x=>'<th>'+mdx(x)+'</th>').join('')+'</tr>'+t.rows.map(r=>'<tr>'+r.map(x=>'<td>'+mdx(x)+'</td>').join('')+'</tr>').join('')+'</table>'}
+function renderShorts(){const H=shSum(),C=WCOL(),c=C.shorts;
+ if(!H){$('v-shorts').innerHTML='<div class="ptitle">Shorts</div><div class="empty">'+(WSERR?'The dashboard server is an old version without workspace data. Restart it: stop the node process on port 5180, then run  node tools/dashboard/server.mjs':WS?'projects/shorts-bunny-meadow/ not found.':'loading…')+'</div>';return}
+ const K=[stat('COMPLETED',H.compl+'/'+H.planned,TH.c[0],'marked by you in the register'),stat('SHORTS PLANNED',H.planned,TH.c[2],'3-5 per film'),stat('UPLOAD-SIZE READY',H.ready+'/'+H.planned,TH.c[0],'1080x1920 renders'),stat('PREVIEWS',H.prev,TH.c[1],'any vertical render'),stat('STILL RENDERING',H.partial,TH.c[2],'incomplete files'),stat('PUBLISHED',H.pub,TH.c[3],'needs your approval')];
+ let h='<div class="ptitle">YouTube Shorts</div><div class="psub">Native vertical re-renders of finished films: karaoke lyrics, seamless loop, small logo, own SEO, QA and a ranked publishing plan. Previews first; the final render and any publishing wait for your approval. Last activity '+ago(H.last)+'.</div><div class="sts six">'+K.join('')+'</div>';
+ h+='<div class="sec">NEEDS YOUR ACTION</div><div class="panel act">'+needsH(H.needs)+'</div>';
+ H.s.films.forEach(f=>{
+  h+='<div class="sec">FILM · '+esc(f.film.toUpperCase())+' · EPISODE '+esc(f.episode)+'</div><div class="panel wp" style="--c:'+c+'"><h3>'+esc(f.film)+' <span class="chp" style="--c:'+c+'">'+f.shorts.length+' SHORTS</span></h3><div class="nt">Specs: '+esc(f.specs.join(', '))+' · last activity '+ago(f.last)+'</div>'
+  +'<div class="hh">▌ RENDER VERSIONS</div><table class="tbl"><tr><th>VERSION</th><th>SIZE</th><th>FILES</th><th>TOTAL</th><th>STATE</th><th>LAST</th></tr>'
+  +f.versions.map(v=>{const part=v.files.filter(x=>x.partial).length,okf=v.files.find(x=>x.w)||{},hi=(okf.w||0)>=1080,leg=v.key==='v1',sup=/superseded/i.test(v.key),shr=/share/i.test(v.key);return '<tr><td><b style="color:#fff">'+esc(v.label)+'</b></td><td>'+esc(v.size||'?')+(okf.fps?' · '+okf.fps+' fps':'')+'</td><td>'+v.files.length+'</td><td>'+v.mb+' MB</td><td>'+(part?'<span class="chp fill" style="--c:'+TH.c[2]+'">RENDERING · '+part+' INCOMPLETE</span>':sup?'<span class="chp">SUPERSEDED (KEPT)</span>':shr?'<span class="chp" style="--c:'+TH.c[1]+'">SMALL SHARE COPIES</span>':leg?'<span class="chp">LEGACY (KEPT)</span>':hi?'<span class="chp fill" style="--c:'+TH.c[0]+'">UPLOAD-SIZE</span>':'<span class="chp" style="--c:'+TH.c[1]+'">PREVIEW</span>')+'</td><td>'+ago(v.last)+'</td></tr>'}).join('')+'</table>'
+  +'<div class="hh">▌ THE SHORTS</div><div class="sh">'
+  +f.shorts.map(x=>{const keys=Object.keys(x.per),sc=x.stage===3?TH.c[0]:TH.c[2];return '<div class="sc2" style="--c:'+sc+'"><div class="cv" '+(x.cover?'style="background-image:url(\''+fu(x.cover)+'\')"':'')+(x.latestKey?' data-play="'+esc(x.per[x.latestKey].rel)+'" data-t="'+esc(x.title+' · '+x.latestKey)+'"':'')+'>'+(x.cover?'':'NO COVER')+'</div><div><h4>'+x.id+'. '+esc(x.title)+(/^completed$/i.test(x.status||'')?' <span class="chp fill" style="--c:'+TH.c[0]+'">✔ COMPLETED</span>':'')+'</h4><div class="m">film '+mm(x.from)+' – '+mm(x.to)+' · '+x.len+' s</div>'+pipeH(x.stage,HSTG,sc)
+   +'<div style="margin-top:8px">'+keys.map(k=>{const q=x.per[k];return playB(q,x.title+' · '+k,esc(k)+(q.w?' '+q.w+'×'+q.h:'')+(q.dur?' · '+q.dur+' s':'')+' · '+q.mb+' MB')}).join('')+'</div>'+(x.pack?'<div class="hh" style="font-size:11px;margin-top:10px">▌ UPLOAD PACKAGE'+(x.pack.order?' · '+esc(x.pack.order):'')+'</div><div class="lg"><b>FOLDER</b> '+esc(x.pack.folder)+'<br><b>FILES</b> '+(x.pack.video?'video '+esc(x.pack.video.w+'×'+x.pack.video.h)+' · '+x.pack.video.mb+' MB':'<u>no video</u>')+' · '+(x.pack.thumb?'thumbnail ✔':'<u>no thumbnail</u>')+' · '+(x.pack.notepad?'notepad ✔':'<u>no notepad</u>')+(x.regVersion?'<br><b>VERSION</b> '+esc(x.regVersion):'')+(x.remarks?'<br><b>YOUR REMARKS</b> '+esc(x.remarks):'')+(x.pack.title?'<br><b>TITLE</b> '+esc(x.pack.title):'')+'</div>'+(x.pack.tags?'<details style="margin-top:6px"><summary>DESCRIPTION &amp; TAGS</summary><div class="lg seo"><b>DESCRIPTION</b><br>'+esc(x.pack.description).replace(/\n/g,'<br>')+'<br><br><b>TAGS</b> '+esc(x.pack.tags)+'</div></details>':''):'')+'</div></div>'}).join('')+'</div>'
+  +(Object.keys(f.seo).length?'<details style="margin-top:12px"><summary>SEO · TITLES, HASHTAGS, DESCRIPTIONS, TAGS (draft for your approval)</summary>'+f.shorts.filter(x=>f.seo[x.id]).map(x=>{const q=f.seo[x.id];return '<div class="lg seo"><b>SHORT '+x.id+' TITLE</b> '+mdx(q.title)+'<br><b>HASHTAGS</b> '+mdx(q.hashtags)+'<br><b>DESCRIPTION</b> '+mdx(q.description)+'<br><b>COVER FRAME</b> '+mdx(q.cover)+'<br><b>TAGS</b> '+mdx(q.tags)+'</div>'}).join('')+'</details>':'')
+  +'</div>';
+  if(f.plan&&f.plan.tables.length)h+='<div class="panel wp"><h3>Publishing plan</h3><div class="nt">'+mdx(f.plan.title)+'</div>'+f.plan.tables.map(t=>'<div class="hh" style="font-size:11px">'+mdx(t.heading)+'</div>'+tblH(t)).join('')+'</div>';
+  if(f.qa)h+='<div class="panel wp"><h3>Quality check</h3><div class="nt">'+mdx(f.qa.title)+' · '+esc(f.qa.file)+'</div>'+f.qa.tables.map(tblH).join('')+(f.qa.body.length?'<div class="hh" style="font-size:11px">KNOWN EDGE CASES</div>'+f.qa.body.map(l=>'<div class="lg">'+mdx(l)+'</div>').join(''):'')+'</div>';
+  h+='<div class="panel wp"><h3>Your feedback &amp; approvals</h3><div class="nt">'+f.approvals.count+' render approval'+(f.approvals.count===1?'':'s')+' recorded'+(f.approvals.last?' · last '+ago(f.approvals.last)+(f.approvals.size?' · '+esc(f.approvals.size):''):'')+'</div>'+(f.approvals.words?'<div class="say">“'+esc(f.approvals.words)+'”</div>':'')+'<div class="hh" style="font-size:11px">EXECUTION LOG (NEWEST FIRST)</div>'+f.log.map(l=>'<div class="lg">'+esc(l)+'</div>').join('')+'</div>'});
+ $('v-shorts').innerHTML=h}
+function renderViews(){const v=curView();if(v==='home')renderHome();else if(v==='all')renderAll();else if(v==='stories')renderStories();else if(v==='shorts')renderShorts()}
+let WSERR=false;async function loadWs(){try{const r=await fetch('/api/workspaces');if(!r.ok)throw 0;WS=await r.json();WSERR=false}catch{WSERR=true}renderViews()}
 /* ---------- bottom moving bar: Claude limits + machine ---------- */
 const BT=[['c5','CLAUDE 5-HOUR LEFT'],['cw','CLAUDE WEEK LEFT'],['cpu','CPU'],['mem','MEMORY'],['gpu','GPU'],['vram','VRAM'],['help','OPUS HELPERS TODAY']];
 function colr(p){return p>85?TH.c[3]:p>60?TH.c[2]:p>35?TH.c[1]:TH.c[0]}
@@ -300,8 +484,8 @@ function connect(){const es=new EventSource('/events');es.onopen=()=>{$('led').c
 document.querySelector('#thm .menu').innerHTML=THEMES.map((t,i)=>'<div class="opt" data-id="'+t.id+'"><span class="sw">'+t.c.map(c=>'<i style="background:'+c+'"></i>').join('')+'</span>'+(i+1)+'. '+t.name+'</div>').join('');
 document.querySelectorAll('#thm .opt').forEach(o=>o.onclick=()=>{applyTheme(THEMES.find(t=>t.id===o.dataset.id),true);document.getElementById('thm').classList.remove('open')});
 document.addEventListener('click',e=>{if(!e.target.closest('#thm'))document.getElementById('thm').classList.remove('open')});
-buildTrack();applyTheme(TH,false);
-if(STATIC){load().then(async()=>{await loadSys();await loadClaude();const m=/open=(\w+)/.exec(location.search);if(m)openPf(m[1])})}else{connect();setInterval(load,15000);loadSys();setInterval(loadSys,2000);loadClaude();setInterval(loadClaude,10000)}
+buildTrack();applyTheme(TH,false);route();
+if(STATIC){load().then(async()=>{await loadWs();await loadSys();await loadClaude();const m=/open=(\w+)/.exec(location.search);if(m)openPf(m[1])})}else{connect();loadWs();setInterval(loadWs,15000);setInterval(load,15000);loadSys();setInterval(loadSys,2000);loadClaude();setInterval(loadClaude,10000)}
 setInterval(()=>{if(PFMODE==='claude'&&$('pf').classList.contains('open'))loadClaude()},3000);
 setInterval(()=>{$('clock').textContent=new Date().toLocaleTimeString()},1000);
 const bc=$('burst'),bx=bc.getContext('2d');let P=[];

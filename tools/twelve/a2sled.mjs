@@ -1,0 +1,3 @@
+import { pathToFileURL } from 'node:url'; import path from 'node:path';
+const root = path.resolve(import.meta.dirname, '../..'); const C = await import(pathToFileURL(path.join(root, 'client/src/engine/TwelveCast2.js')).href).catch(() => import(pathToFileURL(path.join(root, 'client/src/engine/TwelveCast.js')).href)); const D = await import(pathToFileURL(path.join(root, 'client/src/engine/TwelveData2.js')).href);
+const t = Number(process.argv[2]); const fr = {}; C.sledFrame(t, fr); console.log(JSON.stringify(fr)); const o = {}; for (const [u, v, w] of [[0.285, 0.0, 0.07], [-0.285, 0, 0.07], [0.3, -0.12, 0.1]]) { const q = C.sledPoint(fr, u, v, w, []); console.log(u, v, w, JSON.stringify(q)); } console.log(JSON.stringify(D.biscuitAt(t)));

@@ -1,0 +1,32 @@
+{
+ "name": "mrbun",
+ "label": "mrbun",
+ "height": 1.45,
+ "headRatio": 0.33,
+ "build": 1.55,
+ "hipRatio": 0.27,
+ "sleeves": "long",
+ "eyeSize": 0.95,
+ "colors": {
+  "skin": "#dc9f72",
+  "noseSkin": "#cf8458",
+  "hair": "#8d7a66",
+  "brow": "#6d5a4a",
+  "eyes": "#4a3020",
+  "top": "#f1e8d4",
+  "bottom": "#6a4a35",
+  "shoes": "#5a3a26",
+  "accent": "#ffffff",
+  "lips": "#b86a5c",
+  "cheek": "#ee8f78",
+  "lash": "#4a3226"
+ },
+ "v2": {
+  "kind": "mrbun",
+  "freckles": []
+ },
+ "belly": [
+  1.12,
+  1.1
+ ]
+}

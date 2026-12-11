@@ -1,0 +1,376 @@
+{
+"52": {
+"toy": {
+"from": [
+3.0,
+5.7,
+-14.2
+],
+"look": [
+8.0,
+5.3,
+-21.4
+],
+"fov": 40,
+"to": [
+4.2,
+5.65,
+-15.2
+]
+},
+"note": "Ladies row + children + sign 9 seen from the south-west at deck eye level (solver view was from above the deck, ladies cut off). Ladies arrive from the north; start of shot they are within ~1 m of marks (builder timing)."
+},
+"53": {
+"toy": {
+"from": [
+7.4,
+6.5,
+-11.9
+],
+"look": [
+7.5,
+5.3,
+-20.4
+],
+"fov": 34,
+"to": [
+7.5,
+6.4,
+-11.0
+]
+},
+"note": "Frontal oblique at deck eye level: all nine ladies, sign 9 and the children in frame; solver pole sat on a lady."
+},
+"54": {
+"toy": {
+"from": [
+-5.5,
+4.7,
+-6.0
+],
+"look": [
+-8.7,
+4.6,
+-15.7
+],
+"fov": 42,
+"to": [
+-6.0,
+4.7,
+-6.8
+]
+},
+"note": "Maids+cows from the south-south-east, all eight maids in frame (solver view was a far low-res wide). Maids still only ~40 px (11.6 m wide group)."
+},
+"55": {
+"toy": {
+"from": [
+6.6,
+2.7,
+-2.8
+],
+"look": [
+6.95,
+2.15,
+-8.2
+],
+"fov": 34,
+"to": [
+6.9,
+2.7,
+-3.2
+]
+},
+"note": "Low eye-level shot over the pond rim from the south: all seven swans facing the lens, ~45 px (solver was a 19 m high top-down)."
+},
+"56": {
+"toy": {
+"keys": [
+{
+"t": 160.96,
+"from": [
+-5.5,
+1.8,
+2.0
+],
+"look": [
+-7.0,
+1.4,
+-3.6
+],
+"fov": 34
+},
+{
+"t": 162.5,
+"from": [
+-5.3,
+1.8,
+2.2
+],
+"look": [
+-7.0,
+1.4,
+-3.6
+],
+"fov": 34
+},
+{
+"t": 164.3,
+"from": [
+-2.9,
+1.6,
+4.2
+],
+"look": [
+0.4,
+1.0,
+1.6
+],
+"fov": 34
+},
+{
+"t": 166,
+"from": [
+-2.6,
+1.6,
+4.5
+],
+"look": [
+0.4,
+1.0,
+1.6
+],
+"fov": 34
+}
+]
+},
+"note": "Dolly/pan: geese on the nests with sign 6 for the geese line, travels to the five rings for 'five gold rings' (solver framed a sign 5 back and tiny geese). Pan midpoint passes empty lane."
+},
+"57": {
+"toy": {
+"from": [
+4.9,
+1.3,
+9.6
+],
+"look": [
+5.5,
+1.0,
+6.8
+],
+"fov": 31,
+"to": [
+5.2,
+1.3,
+9.0
+]
+},
+"note": "Four colly birds on the table facing the lens, sign 4 face at left (solver camera was inside the sign plane, blank)."
+},
+"58": {
+"toy": {
+"from": [
+2.2,
+0.5,
+11.2
+],
+"look": [
+5.3,
+0.55,
+11.4
+],
+"fov": 33,
+"to": [
+2.4,
+0.5,
+11.6
+],
+"look2": [
+5.3,
+0.55,
+11.4
+]
+},
+"note": "Three hens close at eye level facing the lens in front of the coop (hens were 40 px on the lower edge, sign 3 filled the right)."
+},
+"59": {
+"toy": {
+"from": [
+-0.6,
+1.65,
+10.6
+],
+"look": [
+0.2,
+1.5,
+8.4
+],
+"fov": 30,
+"to": [
+-1.1,
+1.7,
+11.0
+]
+},
+"note": "Two doves on the ledge, close, eye level from the south-west of the dovecote (sign 2 blocked the bottom)."
+},
+"60": {
+"toy": {
+"from": [
+0.6,
+1.75,
+10.9
+],
+"look": [
+-2.4,
+1.7,
+10.35
+],
+"fov": 23,
+"to": [
+3.0,
+2.2,
+12.5
+],
+"look2": [
+-2.4,
+1.75,
+10.3
+],
+"fov2": 30
+},
+"note": "Partridge on the perch seen from the south-east at eye level, pulls back and up (V9 closer); sign 1 numeral in lower frame, canopy overhead."
+},
+"61": {
+"toy": {
+"from": [
+-0.4,
+5.9,
+-21.6
+],
+"look": [
+-3.0,
+5.8,
+-25.4
+],
+"fov": 30
+},
+"note": "Header: over-the-shoulder from the south-east so sign 10 shows its face (solver camera stood behind the sign and showed its blank back). Children are seen from behind (they face the sign) and lords are visible walking in at the back (arrival is not off-frame: lords start 3.4 m behind the sign, any camera that sees the sign face sees them)."
+},
+"62": {
+"toy": {
+"from": [
+0.6,
+6.4,
+-21.0
+],
+"look": [
+-8.5,
+6.0,
+-28.4
+],
+"fov": 38
+},
+"note": "Reverse arrival from the south-east beside the children: all ten lords on the green field walking in (solver camera was inside the barn roof)."
+},
+"63": {
+"toy": {
+"from": [
+-1.4,
+6.2,
+-22.4
+],
+"look": [
+-8.6,
+6.0,
+-28.4
+],
+"fov": 42,
+"to": [
+-2.2,
+6.25,
+-23.0
+]
+},
+"note": "Lords close from the south-east, 3/4 faces, all ten in frame, star leaps (solver view had a lane post and the field edge)."
+},
+"64": {
+"toy": {
+"from": [
+11.0,
+6.3,
+-13.0
+],
+"look": [
+7.4,
+5.4,
+-21.2
+],
+"fov": 38
+},
+"note": "Nine ladies from the east-south-east at deck eye level, all in frame (solver was top-down)."
+},
+"66": {
+"toy": {
+"from": [
+-0.5,
+3.3,
+6.8
+],
+"look": [
+-0.5,
+2.7,
+-5.8
+],
+"fov": 50,
+"to": [
+-0.5,
+3.6,
+5.8
+],
+"look2": [
+-0.5,
+2.7,
+-5.8
+]
+},
+"note": "Recap wide of both groups (six geese left, seven swans right); birds only ~15 px, a single frame cannot hold both groups bigger. Needs a split into two shots (timing) to improve."
+},
+"67": {
+"toy": {
+"from": [
+0.4,
+1.5,
+5.2
+],
+"look": [
+0.4,
+0.85,
+1.6
+],
+"fov": 30,
+"to": [
+0.4,
+1.9,
+5.0
+]
+},
+"note": "Five rings from the south-west over the garden fence, all five in frame (sign 5 and fence posts filled the solver frame)."
+},
+"68": {
+"toy": {
+"from": [
+4.6,
+1.3,
+9.5
+],
+"look": [
+5.5,
+1.0,
+6.8
+],
+"fov": 31.5
+},
+"note": "Four colly birds on the table facing the lens with sign 4 face at left, tilt-up feel via fov (solver sign filled 40%)."
+}
+}

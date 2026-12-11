@@ -1,0 +1,7 @@
+// Body yaw of Poppy/Juno vs the lens direction in every FACELENS window (node only, no browser) + max body yaw rate. usage: node tools/twelve/cast2-facelens-check.mjs [--off]
+if (process.argv.includes('--off')) globalThis.__NOFL = true;
+const C = await import('../../client/src/engine/TwelveCast2Choreo.js'); const { PI, atan2, abs, hypot } = Math; const w = (a) => { while (a > PI) a -= 2 * PI; while (a < -PI) a += 2 * PI; return a; };
+const o = { x: 0, z: 0, h: 0 }; let bad = 0;
+for (const r of C.FACELENS) { const [no, kind, v, t0, t1, ax, az, bx, bz] = r; const out = {};
+  for (const [n, f] of [['Poppy', C.poppyRoot], ['Juno', C.junoRootFn]]) { let worst = 0, wt = 0, rate = 0, prev = null, ws = 0, wst = 0, walk = 0, px = null, pz = null; for (let t = t0 + 0.05; t < t1 - 0.05; t += 0.1) { f(t, o); const u = (t - t0) / (t1 - t0), lx = ax + (bx - ax) * u, lz = az + (bz - az) * u; const d = abs(w(atan2(lx - o.x, lz - o.z) - o.h)) * 180 / PI; const sp = px == null ? 0 : hypot(o.x - px, o.z - pz) / 0.1; px = o.x; pz = o.z; const moving = sp > 0.12; if (moving) walk += 0.1; if (d > worst) { worst = d; wt = t; } if (!moving && d > ws) { ws = d; wst = t; } if (prev != null) rate = Math.max(rate, abs(w(o.h - prev)) / 0.1); prev = o.h; } out[n] = `${worst.toFixed(0)}@${wt.toFixed(1)} stand ${ws.toFixed(0)}@${wst.toFixed(1)} walk${walk.toFixed(1)}s r${rate.toFixed(2)}`; }
+  console.log(String(no).padStart(3), kind.padEnd(2), 'v' + v, t0.toFixed(1) + '-' + t1.toFixed(1), 'Poppy', out.Poppy, ' Juno', out.Juno); }

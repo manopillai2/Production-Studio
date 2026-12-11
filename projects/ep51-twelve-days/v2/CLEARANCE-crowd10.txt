@@ -1,0 +1,443 @@
+EP51 CLEARANCE GATE (crowd10)  2026-12-10T15:36  step 0.2s  0-305s  222 static obstacle volumes  figures mapped 36392/36400 samples
+RESULT: FAIL  gate classes (a,b,c,e): 92 intervals; hand-behind (d) 6; sled-riders 3; 249 exempt
+UNMATCHED MEMBERS (no skinned rig within 0.35 m of the member head; skipped): bo (cast child) x7 82-194s d0.51; juno (cast child) x1 288-288s d0.37
+
+COUNTS BY CLASS (intervals = merged runs; samples at the step; seconds = time in violation summed over pairs):
+  body-obstacle     50 intervals    1927 samples    385.4 s
+  actor-actor       26 intervals     153 samples     30.6 s
+  seat-and-cow       9 intervals     121 samples     24.2 s
+  sled-riders        3 intervals       8 samples      1.6 s
+  hand-behind        6 intervals      18 samples      3.6 s
+  held-prop          7 intervals      15 samples        3 s
+
+BY ACTOR GROUP (intervals; for actor-actor the first actor group of the pair):
+  class            village     kids     Nana   pipers drummers    maids   ladies    lords  animals
+  body-obstacle          2        7        2       19        0       12        3        5        0
+  actor-actor            0       18        0        4        2        1        0        0        1
+  seat-and-cow           0        9        0        0        0        0        0        0        0
+  sled-riders            0        3        0        0        0        0        0        0        0
+  hand-behind            0        4        2        0        0        0        0        0        0
+  held-prop              0        7        0        0        0        0        0        0        0
+
+BODY-OBSTACLE AND SEAT BY OBSTACLE CATEGORY:
+  building        23 intervals    106 samples  worst 37.8 cm
+  prop            22 intervals   1809 samples  worst 14.0 cm
+  sled            13 intervals    119 samples  worst 14.2 cm
+  cow              1 intervals     14 samples  worst 9.7 cm
+
+WORST 40 EVENTS (all classes; hand-behind ranked at 0.4 x its percentage, only those above 8% of height):
+  1.  209.4 -  210.6 s  body-obstacle Piper4     band-shell-wall-10     worst 37.8 cm    @210.0s  head [building]
+  2.  210.4 -  211.4 s  body-obstacle Piper5     band-shell-wall-10     worst 36.4 cm    @211.0s  head [building]
+  3.  212.0 -  213.2 s  body-obstacle Piper7     band-shell-wall-10     worst 35.0 cm    @212.6s  head [building]
+  4.  213.8 -  214.8 s  body-obstacle Piper9     band-shell-wall-10     worst 34.6 cm    @214.2s  head [building]
+  5.  161.4 -  161.6 s  held-prop     Juno       stick R                worst 34.5 cm    @161.4s  drum stick 37.5178 cm from its hand
+  6.  208.0 -  208.8 s  body-obstacle Piper2     band-shell-wall-10     worst 33.1 cm    @208.4s  head [building]
+  7.  209.0 -  209.8 s  body-obstacle Piper3     band-shell-wall-10     worst 32.6 cm    @209.4s  head [building]
+  8.  214.4 -  215.4 s  body-obstacle Piper10    band-shell-wall-10     worst 32.4 cm    @214.8s  head [building]
+  9.  211.6 -  212.8 s  body-obstacle Piper6     band-shell-wall-9      worst 31.7 cm    @212.0s  head [building]
+ 10.  161.4 -  161.6 s  held-prop     Juno       stick L                worst 31.4 cm    @161.6s  drum stick 34.3854 cm from its hand
+ 11.  288.0 -  288.0 s  held-prop     Juno       stick R                worst 31.1 cm    @288.0s  drum stick 34.1031 cm from its hand
+ 12.  213.0 -  214.0 s  body-obstacle Piper8     band-shell-wall-10     worst 30.5 cm    @213.4s  head [building]
+ 13.  215.2 -  216.2 s  body-obstacle Piper11    band-shell-wall-10     worst 29.9 cm    @215.6s  head [building]
+ 14.  207.0 -  208.0 s  body-obstacle Piper1     band-shell-wall-10     worst 29.4 cm    @207.6s  torso [building]
+ 15.   18.2 -   19.8 s  actor-actor   Juno       Poppy                  worst 27.2 cm    @19.4s  head x head 27cm; LThigh x torso 17cm; LShin x torso 16cm
+ 16.  193.6 -  193.8 s  held-prop     Juno       stick L                worst 26.8 cm    @193.6s  drum stick 29.8185 cm from its hand
+ 17.  211.4 -  212.2 s  body-obstacle Piper6     band-shell-wall-10     worst 26.6 cm    @211.8s  head [building]
+ 18.   82.4 -   82.8 s  held-prop     Juno       stick R                worst 26.6 cm    @82.4s  drum stick 29.5686 cm from its hand
+ 19.  164.2 -  165.6 s  actor-actor   Piper1     Mrs Melody             worst 25.3 cm    @164.8s  head x torso 25cm; head x head 21cm; torso x torso 20cm
+ 20.  210.8 -  211.6 s  body-obstacle Piper5     band-shell-wall-9      worst 25.1 cm    @211.2s  head [building]
+ 21.   81.8 -   82.2 s  actor-actor   Juno       Bo                     worst 25.1 cm    @82.2s  LForearm x torso 25cm; LHand x torso 22cm; LUpperArm x torso 21cm
+ 22.  194.0 -  194.2 s  actor-actor   Juno       Bo                     worst 24.0 cm    @194.0s  torso x torso 24cm; torso x head 22cm; LThigh x torso 15cm
+ 23.  260.0 -  260.6 s  actor-actor   Poppy      Bo                     worst 24.0 cm    @260.4s  RHand x torso 24cm; RForearm x torso 24cm; RUpperArm x torso 23cm
+ 24.  193.6 -  193.8 s  held-prop     Juno       stick R                worst 21.6 cm    @193.8s  drum stick 24.591 cm from its hand
+ 25.  213.4 -  214.2 s  body-obstacle Piper8     band-shell-wall-9      worst 21.4 cm    @213.6s  head [building]
+ 26.  160.6 -  161.2 s  actor-actor   Juno       Bo                     worst 21.3 cm    @161.2s  torso x torso 21cm; torso x head 20cm; LShin x torso 19cm
+ 27.  214.0 -  214.8 s  body-obstacle Piper9     band-shell-wall-9      worst 21.2 cm    @214.4s  head [building]
+ 28.   62.6 -   64.2 s  actor-actor   Juno       Poppy                  worst 20.9 cm    @64.0s  RForearm x torso 21cm; RHand x torso 20cm; head x head 16cm
+ 29.  209.2 -  210.0 s  body-obstacle Piper3     band-shell-wall-9      worst 20.0 cm    @209.6s  head [building]
+ 30.  288.4 -  288.6 s  actor-actor   Juno       Nana                   worst 19.1 cm    @288.4s  head x head 19cm; head x torso 12cm; torso x torso 6cm
+ 31.  161.8 -  161.8 s  actor-actor   Juno       Bo                     worst 19.1 cm    @161.8s  torso x torso 19cm; torso x head 15cm; RThigh x torso 10cm
+ 32.  212.6 -  213.4 s  body-obstacle Piper7     band-shell-wall-9      worst 18.1 cm    @212.8s  head [building]
+ 33.  193.0 -  193.4 s  actor-actor   Juno       Bo                     worst 17.5 cm    @193.4s  torso x torso 18cm; torso x head 15cm; LForearm x torso 15cm
+ 34.  137.4 -  138.0 s  actor-actor   Juno       Poppy                  worst 16.9 cm    @137.8s  RForearm x torso 17cm; RUpperArm x torso 17cm; head x head 12cm
+ 35.   83.0 -   83.0 s  actor-actor   Juno       Bo                     worst 15.1 cm    @83.0s  torso x torso 15cm; torso x head 12cm; head x head 8cm
+ 36.  288.6 -  289.8 s  seat-and-cow  Bo         toboggan curl          worst 14.2 cm    @288.6s  torso [sled]
+ 37.    0.0 -   12.4 s  body-obstacle Nana       biscuit-bed            worst 14.0 cm    @2.0s  RShin [prop]
+ 38.   82.4 -   82.8 s  held-prop     Juno       stick L                worst 13.5 cm    @82.4s  drum stick 16.543 cm from its hand
+ 39.  210.2 -  210.6 s  body-obstacle Piper4     band-shell-wall-9      worst 12.7 cm    @210.4s  head [building]
+ 40.   49.0 -   49.4 s  actor-actor   Bo         hen0                   worst 11.9 cm    @49.2s  torso x body 12cm; LForearm x body 4cm; LUpperArm x body 4cm
+
+== (a) BODY THROUGH SOLID OBSTACLE (cm of capsule inside the volume)   [50 intervals]
+      0.0 -   12.4 s  body-obstacle Nana       biscuit-bed            worst 14.0 cm    @2.0s  RShin [prop]
+    120.6 -  120.6 s  body-obstacle maid3      barn                   worst 2.9 cm     @120.6s  LShin [building]
+    127.6 -  159.0 s  body-obstacle maid3      pail 3                 worst 2.6 cm     @127.6s  LShin [prop]
+    127.8 -  228.4 s  body-obstacle maid6      pail 6                 worst 3.8 cm     @128.0s  LShin [prop]
+    127.8 -  156.0 s  body-obstacle maid5      pail 5                 worst 2.6 cm     @156.0s  torso [prop]
+    128.0 -  192.4 s  body-obstacle maid8      pail 8                 worst 5.2 cm     @187.8s  torso [prop]
+    137.8 -  137.8 s  body-obstacle W4 shopper shop-crates            worst 4.2 cm     @137.8s  RightHand [building]
+    138.8 -  138.8 s  body-obstacle W4 shopper shop-crates            worst 4.1 cm     @138.8s  LeftHand [building]
+    144.6 -  144.6 s  body-obstacle Nana       cottage                worst 3.9 cm     @144.6s  RForearm [building]
+    148.0 -  148.2 s  body-obstacle lady8      deck-pole-8            worst 7.8 cm     @148.0s  RForearm [prop]
+    148.0 -  148.4 s  body-obstacle lady7      deck-pole-8            worst 7.8 cm     @148.4s  LHand [prop]
+    148.0 -  148.4 s  body-obstacle lady2      deck-pole-6            worst 6.3 cm     @148.0s  RUpperArm [prop]
+    153.8 -  153.8 s  body-obstacle Poppy      deck-pole-4            worst 7.9 cm     @153.8s  LHand [prop]
+    156.4 -  191.0 s  body-obstacle maid5      pail 5                 worst 2.9 cm     @187.8s  torso [prop]
+    156.6 -  156.6 s  body-obstacle Poppy      deck-pole-4            worst 9.8 cm     @156.6s  RHand [prop]
+    178.8 -  227.4 s  body-obstacle maid3      pail 3                 worst 2.6 cm     @224.8s  LShin [prop]
+    187.8 -  187.8 s  body-obstacle maid1      pail 1                 worst 2.1 cm     @187.8s  torso [prop]
+    207.0 -  208.0 s  body-obstacle Piper1     band-shell-wall-10     worst 29.4 cm    @207.6s  torso [building]
+    208.0 -  208.8 s  body-obstacle Piper2     band-shell-wall-10     worst 33.1 cm    @208.4s  head [building]
+    208.6 -  208.8 s  body-obstacle Piper2     band-shell-wall-9      worst 10.5 cm    @208.6s  LHand [building]
+    209.0 -  209.8 s  body-obstacle Piper3     band-shell-wall-10     worst 32.6 cm    @209.4s  head [building]
+    209.2 -  210.0 s  body-obstacle Piper3     band-shell-wall-9      worst 20.0 cm    @209.6s  head [building]
+    209.4 -  210.6 s  body-obstacle Piper4     band-shell-wall-10     worst 37.8 cm    @210.0s  head [building]
+    209.6 -  224.6 s  body-obstacle maid5      pail 5                 worst 2.7 cm     @224.6s  torso [prop]
+    210.2 -  210.6 s  body-obstacle Piper4     band-shell-wall-9      worst 12.7 cm    @210.4s  head [building]
+    210.4 -  211.4 s  body-obstacle Piper5     band-shell-wall-10     worst 36.4 cm    @211.0s  head [building]
+    210.8 -  211.6 s  body-obstacle Piper5     band-shell-wall-9      worst 25.1 cm    @211.2s  head [building]
+    210.8 -  228.8 s  body-obstacle maid8      pail 8                 worst 4.9 cm     @224.6s  torso [prop]
+    211.4 -  212.2 s  body-obstacle Piper6     band-shell-wall-10     worst 26.6 cm    @211.8s  head [building]
+    211.6 -  212.8 s  body-obstacle Piper6     band-shell-wall-9      worst 31.7 cm    @212.0s  head [building]
+    212.0 -  213.2 s  body-obstacle Piper7     band-shell-wall-10     worst 35.0 cm    @212.6s  head [building]
+    212.6 -  213.4 s  body-obstacle Piper7     band-shell-wall-9      worst 18.1 cm    @212.8s  head [building]
+    213.0 -  214.0 s  body-obstacle Piper8     band-shell-wall-10     worst 30.5 cm    @213.4s  head [building]
+    213.4 -  214.2 s  body-obstacle Piper8     band-shell-wall-9      worst 21.4 cm    @213.6s  head [building]
+    213.8 -  214.8 s  body-obstacle Piper9     band-shell-wall-10     worst 34.6 cm    @214.2s  head [building]
+    214.0 -  214.8 s  body-obstacle Piper9     band-shell-wall-9      worst 21.2 cm    @214.4s  head [building]
+    214.4 -  215.4 s  body-obstacle Piper10    band-shell-wall-10     worst 32.4 cm    @214.8s  head [building]
+    215.2 -  216.2 s  body-obstacle Piper11    band-shell-wall-10     worst 29.9 cm    @215.6s  head [building]
+    225.0 -  228.0 s  body-obstacle maid5      pail 5                 worst 2.5 cm     @225.0s  torso [prop]
+    232.6 -  232.8 s  body-obstacle maid8      hay-bale               worst 6.2 cm     @232.8s  LHand [prop]
+    236.4 -  236.4 s  body-obstacle lord10     lord-lantern-post-5    worst 8.8 cm     @236.4s  LHand [prop]
+    241.4 -  241.4 s  body-obstacle lord5      lord-lantern-post-5    worst 4.7 cm     @241.4s  LUpperArm [prop]
+    243.8 -  243.8 s  body-obstacle lord4      lord-lantern-post-5    worst 4.5 cm     @243.8s  LForearm [prop]
+    246.2 -  246.2 s  body-obstacle lord3      lord-lantern-post-5    worst 4.9 cm     @246.2s  LHand [prop]
+    248.6 -  248.6 s  body-obstacle lord2      lord-lantern-post-5    worst 4.1 cm     @248.6s  LHand [prop]
+    288.4 -  288.4 s  body-obstacle Bo         toboggan curl          worst 10.4 cm    @288.4s  head [sled]
+    288.4 -  288.6 s  body-obstacle Bo         toboggan deck          worst 5.0 cm     @288.6s  RForearm [sled]
+    289.2 -  289.2 s  body-obstacle Poppy      toboggan deck          worst 6.8 cm     @289.2s  RHand [sled]
+    290.0 -  291.2 s  body-obstacle Bo         toboggan curl          worst 7.7 cm     @290.6s  RForearm [sled]
+    294.0 -  294.0 s  body-obstacle Bo         toboggan curl          worst 2.1 cm     @294.0s  head [sled]
+
+== (b) ACTOR THROUGH ACTOR (capsule overlap, declared contacts excluded)   [26 intervals]
+     15.8 -   15.8 s  actor-actor   Juno       Poppy                  worst 8.5 cm     @15.8s  head x head 9cm
+     18.2 -   19.8 s  actor-actor   Juno       Poppy                  worst 27.2 cm    @19.4s  head x head 27cm; LThigh x torso 17cm; LShin x torso 16cm
+     49.0 -   49.4 s  actor-actor   Bo         hen0                   worst 11.9 cm    @49.2s  torso x body 12cm; LForearm x body 4cm; LUpperArm x body 4cm
+     62.6 -   64.2 s  actor-actor   Juno       Poppy                  worst 20.9 cm    @64.0s  RForearm x torso 21cm; RHand x torso 20cm; head x head 16cm
+     69.4 -   71.2 s  actor-actor   Juno       Poppy                  worst 11.1 cm    @70.4s  RForearm x torso 11cm; RHand x torso 11cm; RForearm x RForearm 6cm
+     81.8 -   82.2 s  actor-actor   Juno       Bo                     worst 25.1 cm    @82.2s  LForearm x torso 25cm; LHand x torso 22cm; LUpperArm x torso 21cm
+     83.0 -   83.0 s  actor-actor   Juno       Bo                     worst 15.1 cm    @83.0s  torso x torso 15cm; torso x head 12cm; head x head 8cm
+    104.2 -  105.0 s  actor-actor   Juno       Bo                     worst 11.7 cm    @104.4s  RForearm x torso 12cm; RUpperArm x torso 12cm; RUpperArm x head 7cm
+    121.4 -  121.6 s  actor-actor   maid2      maid3                  worst 4.6 cm     @121.6s  LHand x torso 5cm; LForearm x torso 3cm
+    137.4 -  138.0 s  actor-actor   Juno       Poppy                  worst 16.9 cm    @137.8s  RForearm x torso 17cm; RUpperArm x torso 17cm; head x head 12cm
+    160.6 -  161.2 s  actor-actor   Juno       Bo                     worst 21.3 cm    @161.2s  torso x torso 21cm; torso x head 20cm; LShin x torso 19cm
+    161.8 -  161.8 s  actor-actor   Juno       Bo                     worst 19.1 cm    @161.8s  torso x torso 19cm; torso x head 15cm; RThigh x torso 10cm
+    164.2 -  165.6 s  actor-actor   Piper1     Mrs Melody             worst 25.3 cm    @164.8s  head x torso 25cm; head x head 21cm; torso x torso 20cm
+    167.4 -  170.6 s  actor-actor   Juno       Poppy                  worst 6.5 cm     @169.2s  head x head 6cm
+    170.8 -  170.8 s  actor-actor   Piper3     Piper4                 worst 5.3 cm     @170.8s  torso x LHand 5cm; torso x LForearm 4cm
+    173.2 -  173.4 s  actor-actor   Piper6     Piper7                 worst 5.7 cm     @173.4s  torso x LHand 6cm; torso x LForearm 4cm
+    193.0 -  193.4 s  actor-actor   Juno       Bo                     worst 17.5 cm    @193.4s  torso x torso 18cm; torso x head 15cm; LForearm x torso 15cm
+    194.0 -  194.2 s  actor-actor   Juno       Bo                     worst 24.0 cm    @194.0s  torso x torso 24cm; torso x head 22cm; LThigh x torso 15cm
+    209.4 -  209.6 s  actor-actor   Piper4     Piper5                 worst 2.2 cm     @209.4s  head x head 2cm
+    247.0 -  247.0 s  actor-actor   Drummer3   Drummer4               worst 2.1 cm     @247.0s  head x head 2cm
+    247.8 -  253.0 s  actor-actor   Drummer3   Drummer4               worst 2.8 cm     @252.0s  head x head 3cm
+    259.0 -  260.0 s  actor-actor   Juno       Poppy                  worst 9.5 cm     @259.4s  head x head 10cm; torso x LForearm 4cm; torso x LUpperArm 4cm
+    260.0 -  260.6 s  actor-actor   Poppy      Bo                     worst 24.0 cm    @260.4s  RHand x torso 24cm; RForearm x torso 24cm; RUpperArm x torso 23cm
+    265.6 -  265.6 s  actor-actor   swan0      swan4                  worst 3.0 cm     @265.6s  body x body 3cm
+    288.4 -  288.6 s  actor-actor   Juno       Nana                   worst 19.1 cm    @288.4s  head x head 19cm; head x torso 12cm; torso x torso 6cm
+    300.0 -  304.8 s  actor-actor   Poppy      biscuit                worst 9.2 cm     @300.2s  LForearm x body 9cm; LHand x body 9cm; LUpperArm x body 4cm
+
+== (c) LEGS/TORSO THROUGH SEAT OR COW (stools, toboggan, cows)   [9 intervals]
+    126.2 -  128.8 s  seat-and-cow  Juno       cow 8 head             worst 9.7 cm     @128.0s  torso [cow]
+    288.6 -  289.8 s  seat-and-cow  Bo         toboggan curl          worst 14.2 cm    @288.6s  torso [sled]
+    288.8 -  288.8 s  seat-and-cow  Bo         toboggan deck          worst 2.9 cm     @288.8s  RThigh [sled]
+    291.4 -  292.8 s  seat-and-cow  Bo         toboggan curl          worst 4.6 cm     @291.4s  RFoot [sled]
+    292.4 -  297.0 s  seat-and-cow  Bo         toboggan deck          worst 10.1 cm    @297.0s  LShin [sled]
+    292.6 -  297.0 s  seat-and-cow  Poppy      toboggan deck          worst 8.1 cm     @293.6s  LFoot [sled]
+    297.2 -  304.8 s  seat-and-cow  Bo         toboggan curl          worst 4.7 cm     @297.4s  RFoot [sled]
+    297.4 -  297.8 s  seat-and-cow  Bo         toboggan deck          worst 7.1 cm     @297.6s  LFoot [sled]
+    297.6 -  297.8 s  seat-and-cow  Poppy      toboggan deck          worst 4.4 cm     @297.8s  LFoot [sled]
+
+== (b2) RIDERS THROUGH EACH OTHER ON THE TOBOGGAN (reported apart: the brief lists seated-on-sled as a declared contact, the user feedback complains about it)   [3 intervals]
+    289.6 -  290.0 s  sled-riders   Juno       Poppy                  worst 9.9 cm     @290.0s  head x head 10cm
+    299.2 -  299.6 s  sled-riders   Poppy      Bo                     worst 2.3 cm     @299.6s  head x head 2cm
+    300.2 -  300.4 s  sled-riders   Poppy      Bo                     worst 3.1 cm     @300.2s  head x head 3cm
+
+== (d) HAND BEHIND THE SHOULDER PLANE by more than 3% of height   [6 intervals]
+    161.4 -  161.6 s  hand-behind   Juno       RightHand              worst +13.3% H   @161.4s  palm centre 16.2503% of height behind the shoulder plane
+    193.6 -  193.8 s  hand-behind   Juno       LeftHand               worst +8.2% H    @193.6s  palm centre 11.2172% of height behind the shoulder plane
+    288.0 -  288.2 s  hand-behind   Nana       LeftHand               worst +21.6% H   @288.2s  palm centre 24.6214% of height behind the shoulder plane
+    288.0 -  288.0 s  hand-behind   Juno       RightHand              worst +3.0% H    @288.0s  palm centre 5.9815% of height behind the shoulder plane
+    290.2 -  291.2 s  hand-behind   Poppy      RightHand              worst +16.6% H   @290.4s  palm centre 19.612% of height behind the shoulder plane
+    290.2 -  291.0 s  hand-behind   Nana       RightHand              worst +14.1% H   @290.8s  palm centre 17.0849% of height behind the shoulder plane
+
+== (e) HELD PROP MORE THAN 3 CM FROM ITS HAND (floating)   [7 intervals]
+     82.4 -   82.8 s  held-prop     Juno       stick R                worst 26.6 cm    @82.4s  drum stick 29.5686 cm from its hand
+     82.4 -   82.8 s  held-prop     Juno       stick L                worst 13.5 cm    @82.4s  drum stick 16.543 cm from its hand
+    161.4 -  161.6 s  held-prop     Juno       stick R                worst 34.5 cm    @161.4s  drum stick 37.5178 cm from its hand
+    161.4 -  161.6 s  held-prop     Juno       stick L                worst 31.4 cm    @161.6s  drum stick 34.3854 cm from its hand
+    193.6 -  193.8 s  held-prop     Juno       stick L                worst 26.8 cm    @193.6s  drum stick 29.8185 cm from its hand
+    193.6 -  193.8 s  held-prop     Juno       stick R                worst 21.6 cm    @193.8s  drum stick 24.591 cm from its hand
+    288.0 -  288.0 s  held-prop     Juno       stick R                worst 31.1 cm    @288.0s  drum stick 34.1031 cm from its hand
+
+== EXEMPT (documented intentional contacts, twelve-clearance-exempt.json)
+      0.0 -   58.0 s  body-obstacle biscuit    biscuit-bed            worst 18.0 cm    @0.0s  body [prop]  [ALLOW2 (declared contact)]
+     77.4 -   91.4 s  body-obstacle biscuit    biscuit-bed            worst 18.0 cm    @77.8s  body [prop]  [ALLOW2 (declared contact)]
+    102.8 -  119.8 s  body-obstacle biscuit    biscuit-bed            worst 18.0 cm    @103.0s  body [prop]  [ALLOW2 (declared contact)]
+    206.6 -  209.8 s  body-obstacle biscuit    biscuit-bed            worst 18.0 cm    @206.8s  body [prop]  [ALLOW2 (declared contact)]
+     16.4 -   17.4 s  body-obstacle Nana       heart-basket           worst 16.2 cm    @17.2s  torso [prop]  [ALLOW2 (declared contact)]
+     33.6 -   34.4 s  body-obstacle Nana       heart-basket           worst 13.0 cm    @33.8s  LThigh [prop]  [ALLOW2 (declared contact)]
+     50.4 -   51.2 s  body-obstacle Nana       heart-basket           worst 11.5 cm    @50.8s  torso [prop]  [ALLOW2 (declared contact)]
+     70.0 -   70.6 s  body-obstacle Nana       heart-basket           worst 13.0 cm    @70.2s  LThigh [prop]  [ALLOW2 (declared contact)]
+     91.6 -   92.2 s  body-obstacle Nana       heart-basket           worst 11.4 cm    @92.0s  torso [prop]  [ALLOW2 (declared contact)]
+     94.6 -   95.6 s  body-obstacle Nana       heart-basket           worst 27.2 cm    @95.0s  torso [prop]  [ALLOW2 (declared contact)]
+    116.0 -  116.8 s  body-obstacle Nana       heart-basket           worst 12.7 cm    @116.4s  LThigh [prop]  [ALLOW2 (declared contact)]
+    143.0 -  143.8 s  body-obstacle Nana       heart-basket           worst 11.3 cm    @143.6s  torso [prop]  [ALLOW2 (declared contact)]
+    145.8 -  149.0 s  body-obstacle Nana       heart-basket           worst 18.6 cm    @148.2s  RShin [prop]  [ALLOW2 (declared contact)]
+     25.6 -   27.6 s  body-obstacle hen1       coop-ramp              worst 16.1 cm    @26.6s  body [building]  [ALLOW2 (declared contact)]
+    133.4 -  133.4 s  body-obstacle hen1       coop-ramp              worst 2.1 cm     @133.4s  body [building]  [ALLOW2 (declared contact)]
+    133.8 -  144.6 s  body-obstacle hen1       coop-ramp              worst 13.8 cm    @135.2s  body [building]  [ALLOW2 (declared contact)]
+    100.6 -  103.6 s  body-obstacle Nana       baton-pot              worst 7.8 cm     @103.4s  RForearm [prop]  [ALLOW2 (declared contact)]
+    129.0 -  129.4 s  body-obstacle Juno       cow 8 head             worst 11.9 cm    @129.4s  LForearm [cow]  [ALLOW2 (declared contact)]
+    131.6 -  146.4 s  body-obstacle hen0       coop-ramp              worst 22.1 cm    @133.2s  body [building]  [ALLOW2 (declared contact)]
+    144.6 -  144.6 s  body-obstacle Nana       day-board              worst 5.9 cm     @144.6s  RForearm [prop]  [ALLOW2 (declared contact)]
+    148.4 -  148.6 s  actor-actor   lady2      lady3                  worst 3.6 cm     @148.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    149.8 -  149.8 s  actor-actor   lady2      lady3                  worst 3.9 cm     @149.8s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    151.2 -  151.2 s  actor-actor   lady2      lady3                  worst 3.2 cm     @151.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    153.4 -  153.4 s  actor-actor   lady2      lady3                  worst 6.8 cm     @153.4s  LUpperArm x RForearm 7cm; LUpperArm x RHand 5cm; LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    154.8 -  154.8 s  actor-actor   lady2      lady3                  worst 6.5 cm     @154.8s  LUpperArm x RHand 7cm; LUpperArm x RForearm 5cm; LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    155.6 -  155.8 s  actor-actor   lady2      lady3                  worst 5.3 cm     @155.8s  LUpperArm x RForearm 5cm; LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    157.4 -  157.6 s  actor-actor   lady2      lady3                  worst 5.0 cm     @157.4s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    158.0 -  158.0 s  actor-actor   lady2      lady3                  worst 4.5 cm     @158.0s  LHand x RUpperArm 5cm; LForearm x RUpperArm 3cm  [ALLOW2 (declared contact)]
+    244.8 -  244.8 s  actor-actor   lady2      lady3                  worst 4.2 cm     @244.8s  LUpperArm x RHand 4cm; LUpperArm x RForearm 3cm  [ALLOW2 (declared contact)]
+    148.4 -  148.6 s  actor-actor   lady4      lady5                  worst 3.7 cm     @148.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    149.8 -  149.8 s  actor-actor   lady4      lady5                  worst 4.1 cm     @149.8s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    151.2 -  151.2 s  actor-actor   lady4      lady5                  worst 3.3 cm     @151.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    155.6 -  155.6 s  actor-actor   lady4      lady5                  worst 5.7 cm     @155.6s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    244.8 -  244.8 s  actor-actor   lady4      lady5                  worst 9.8 cm     @244.8s  LUpperArm x RHand 10cm; LUpperArm x RForearm 9cm; LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    263.2 -  263.2 s  actor-actor   lady4      lady5                  worst 5.3 cm     @263.2s  RForearm x LForearm 5cm; RUpperArm x LHand 4cm; RUpperArm x LForearm 4cm  [ALLOW2 (declared contact)]
+    149.0 -  149.0 s  actor-actor   lady5      lady6                  worst 3.2 cm     @149.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    150.2 -  150.2 s  actor-actor   lady5      lady6                  worst 3.3 cm     @150.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    151.4 -  151.4 s  actor-actor   lady5      lady6                  worst 3.2 cm     @151.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    154.6 -  155.0 s  actor-actor   lady5      lady6                  worst 6.5 cm     @155.0s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm  [ALLOW2 (declared contact)]
+    157.2 -  157.6 s  actor-actor   lady5      lady6                  worst 4.3 cm     @157.4s  LHand x RUpperArm 4cm; LForearm x RForearm 4cm; LForearm x RUpperArm 3cm  [ALLOW2 (declared contact)]
+    149.0 -  149.2 s  actor-actor   lady6      lady7                  worst 4.0 cm     @149.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    150.4 -  150.4 s  actor-actor   lady6      lady7                  worst 3.1 cm     @150.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    149.0 -  149.2 s  actor-actor   lady8      lady9                  worst 4.6 cm     @149.0s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    150.4 -  150.4 s  actor-actor   lady8      lady9                  worst 4.0 cm     @150.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    153.4 -  153.8 s  actor-actor   lady8      lady9                  worst 6.6 cm     @153.4s  LHand x RUpperArm 7cm; LForearm x RUpperArm 6cm  [ALLOW2 (declared contact)]
+    154.8 -  155.0 s  actor-actor   lady8      lady9                  worst 8.8 cm     @155.0s  LForearm x RUpperArm 9cm; LForearm x RForearm 7cm; LHand x RUpperArm 6cm  [ALLOW2 (declared contact)]
+    156.0 -  158.0 s  actor-actor   lady8      lady9                  worst 9.6 cm     @157.8s  LForearm x RUpperArm 10cm; LForearm x RForearm 9cm; LHand x RUpperArm 8cm  [ALLOW2 (declared contact)]
+    159.6 -  160.8 s  actor-actor   lady8      lady9                  worst 6.9 cm     @160.0s  LUpperArm x RUpperArm 7cm; LForearm x RUpperArm 5cm; LUpperArm x RForearm 5cm  [ALLOW2 (declared contact)]
+    174.6 -  174.6 s  actor-actor   lady8      lady9                  worst 3.0 cm     @174.6s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    175.2 -  175.2 s  actor-actor   lady8      lady9                  worst 3.2 cm     @175.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    175.8 -  175.8 s  actor-actor   lady8      lady9                  worst 3.1 cm     @175.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    178.2 -  178.4 s  actor-actor   lady8      lady9                  worst 3.0 cm     @178.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    178.8 -  179.0 s  actor-actor   lady8      lady9                  worst 3.0 cm     @178.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    181.4 -  181.4 s  actor-actor   lady8      lady9                  worst 3.1 cm     @181.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    182.0 -  182.0 s  actor-actor   lady8      lady9                  worst 3.1 cm     @182.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    182.6 -  182.6 s  actor-actor   lady8      lady9                  worst 3.4 cm     @182.6s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    183.0 -  183.2 s  actor-actor   lady8      lady9                  worst 4.0 cm     @183.2s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    183.6 -  184.4 s  actor-actor   lady8      lady9                  worst 4.1 cm     @184.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    184.8 -  184.8 s  actor-actor   lady8      lady9                  worst 3.1 cm     @184.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    186.8 -  186.8 s  actor-actor   lady8      lady9                  worst 3.5 cm     @186.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    187.2 -  187.4 s  actor-actor   lady8      lady9                  worst 4.8 cm     @187.4s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    188.0 -  188.0 s  actor-actor   lady8      lady9                  worst 3.3 cm     @188.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    188.6 -  188.6 s  actor-actor   lady8      lady9                  worst 3.3 cm     @188.6s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    189.2 -  189.2 s  actor-actor   lady8      lady9                  worst 3.1 cm     @189.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    189.8 -  189.8 s  actor-actor   lady8      lady9                  worst 3.0 cm     @189.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    190.4 -  190.4 s  actor-actor   lady8      lady9                  worst 3.1 cm     @190.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    191.0 -  191.0 s  actor-actor   lady8      lady9                  worst 3.3 cm     @191.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    191.6 -  191.6 s  actor-actor   lady8      lady9                  worst 3.3 cm     @191.6s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    192.2 -  192.2 s  actor-actor   lady8      lady9                  worst 3.2 cm     @192.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    192.8 -  192.8 s  actor-actor   lady8      lady9                  worst 3.1 cm     @192.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    201.8 -  202.0 s  actor-actor   lady8      lady9                  worst 4.0 cm     @201.8s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    202.4 -  202.6 s  actor-actor   lady8      lady9                  worst 4.0 cm     @202.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    203.0 -  203.2 s  actor-actor   lady8      lady9                  worst 3.9 cm     @203.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    203.6 -  203.8 s  actor-actor   lady8      lady9                  worst 4.0 cm     @203.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    204.2 -  204.2 s  actor-actor   lady8      lady9                  worst 3.2 cm     @204.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    204.8 -  204.8 s  actor-actor   lady8      lady9                  worst 3.2 cm     @204.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    205.4 -  205.4 s  actor-actor   lady8      lady9                  worst 3.0 cm     @205.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    207.2 -  207.2 s  actor-actor   lady8      lady9                  worst 3.1 cm     @207.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    207.8 -  207.8 s  actor-actor   lady8      lady9                  worst 3.2 cm     @207.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    208.4 -  208.4 s  actor-actor   lady8      lady9                  worst 3.0 cm     @208.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    210.8 -  211.0 s  actor-actor   lady8      lady9                  worst 3.1 cm     @210.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    213.4 -  213.4 s  actor-actor   lady8      lady9                  worst 3.0 cm     @213.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    214.0 -  214.0 s  actor-actor   lady8      lady9                  worst 3.1 cm     @214.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    150.8 -  150.8 s  actor-actor   lady3      lady4                  worst 3.5 cm     @150.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    152.0 -  152.2 s  actor-actor   lady3      lady4                  worst 3.8 cm     @152.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    153.4 -  153.4 s  actor-actor   lady3      lady4                  worst 3.3 cm     @153.4s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    154.2 -  154.4 s  actor-actor   lady3      lady4                  worst 10.7 cm    @154.4s  LUpperArm x RHand 11cm; LUpperArm x RForearm 10cm; LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    242.0 -  242.0 s  actor-actor   lady3      lady4                  worst 5.9 cm     @242.0s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    264.6 -  264.6 s  actor-actor   lady3      lady4                  worst 6.3 cm     @264.6s  RHand x LUpperArm 6cm; RForearm x LUpperArm 5cm; RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    151.4 -  151.4 s  actor-actor   lady7      lady8                  worst 3.6 cm     @151.4s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    152.6 -  152.6 s  actor-actor   lady7      lady8                  worst 3.8 cm     @152.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    155.4 -  155.4 s  actor-actor   lady7      lady8                  worst 6.4 cm     @155.4s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    152.0 -  152.2 s  actor-actor   lady1      lady2                  worst 3.3 cm     @152.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    242.0 -  242.0 s  actor-actor   lady1      lady2                  worst 6.0 cm     @242.0s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    264.6 -  264.6 s  actor-actor   lady1      lady2                  worst 6.2 cm     @264.6s  RHand x LUpperArm 6cm; RForearm x LUpperArm 5cm; RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    153.2 -  153.4 s  body-obstacle Poppy      sign-post-9            worst 6.4 cm     @153.2s  LForearm [sign]  [ALLOW2 (declared contact)]
+    156.0 -  156.2 s  body-obstacle Poppy      sign-post-9            worst 5.6 cm     @156.0s  RForearm [sign]  [ALLOW2 (declared contact)]
+    166.2 -  166.6 s  actor-actor   lady2      lady4                  worst 7.1 cm     @166.2s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    173.0 -  173.0 s  actor-actor   lady2      lady4                  worst 3.8 cm     @173.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    174.0 -  185.6 s  actor-actor   lady2      lady4                  worst 7.6 cm     @174.6s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    186.0 -  186.0 s  actor-actor   lady2      lady4                  worst 7.2 cm     @186.0s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    186.8 -  186.8 s  actor-actor   lady2      lady4                  worst 7.5 cm     @186.8s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    189.4 -  189.4 s  actor-actor   lady2      lady4                  worst 3.9 cm     @189.4s  RForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    195.8 -  214.0 s  actor-actor   lady2      lady4                  worst 8.4 cm     @203.6s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    240.4 -  240.6 s  actor-actor   lady2      lady4                  worst 4.3 cm     @240.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady2      lady4                  worst 8.4 cm     @243.4s  RForearm x LForearm 8cm; RUpperArm x LForearm 5cm; RUpperArm x LHand 4cm  [ALLOW2 (declared contact)]
+    246.2 -  246.4 s  actor-actor   lady2      lady4                  worst 7.8 cm     @246.2s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    261.0 -  261.2 s  actor-actor   lady2      lady4                  worst 9.5 cm     @261.0s  LForearm x RForearm 10cm  [ALLOW2 (declared contact)]
+    266.6 -  266.8 s  actor-actor   lady2      lady4                  worst 8.7 cm     @266.8s  LForearm x RForearm 9cm  [ALLOW2 (declared contact)]
+    288.8 -  288.8 s  actor-actor   lady2      lady4                  worst 6.0 cm     @288.8s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    294.8 -  294.8 s  actor-actor   lady2      lady4                  worst 3.0 cm     @294.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    297.2 -  297.2 s  actor-actor   lady2      lady4                  worst 3.1 cm     @297.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    301.0 -  301.0 s  actor-actor   lady2      lady4                  worst 4.1 cm     @301.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    166.2 -  166.6 s  actor-actor   lady3      lady5                  worst 4.7 cm     @166.4s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    173.0 -  173.0 s  actor-actor   lady3      lady5                  worst 5.4 cm     @173.0s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    174.0 -  185.6 s  actor-actor   lady3      lady5                  worst 5.8 cm     @185.6s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    186.0 -  187.2 s  actor-actor   lady3      lady5                  worst 6.0 cm     @186.8s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    193.2 -  193.2 s  actor-actor   lady3      lady5                  worst 3.1 cm     @193.2s  RForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    197.0 -  214.0 s  actor-actor   lady3      lady5                  worst 5.1 cm     @213.4s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    240.4 -  240.6 s  actor-actor   lady3      lady5                  worst 6.1 cm     @240.6s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady3      lady5                  worst 6.5 cm     @243.4s  RForearm x LForearm 6cm; RHand x LUpperArm 5cm; RForearm x LUpperArm 4cm  [ALLOW2 (declared contact)]
+    261.2 -  261.2 s  actor-actor   lady3      lady5                  worst 7.5 cm     @261.2s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    266.8 -  266.8 s  actor-actor   lady3      lady5                  worst 4.9 cm     @266.8s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    289.8 -  289.8 s  actor-actor   lady3      lady5                  worst 3.2 cm     @289.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    300.8 -  301.0 s  actor-actor   lady3      lady5                  worst 6.2 cm     @301.0s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    166.2 -  166.6 s  actor-actor   lady4      lady6                  worst 4.8 cm     @166.2s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    174.0 -  183.2 s  actor-actor   lady4      lady6                  worst 5.1 cm     @174.0s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    183.6 -  183.8 s  actor-actor   lady4      lady6                  worst 3.6 cm     @183.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    184.2 -  184.4 s  actor-actor   lady4      lady6                  worst 3.4 cm     @184.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    184.8 -  185.6 s  actor-actor   lady4      lady6                  worst 7.5 cm     @185.6s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    186.0 -  188.4 s  actor-actor   lady4      lady6                  worst 7.4 cm     @186.2s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    198.2 -  214.0 s  actor-actor   lady4      lady6                  worst 5.2 cm     @206.0s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady4      lady6                  worst 5.5 cm     @243.4s  RForearm x LForearm 6cm; RUpperArm x LHand 5cm; RUpperArm x LForearm 4cm  [ALLOW2 (declared contact)]
+    246.2 -  246.2 s  actor-actor   lady4      lady6                  worst 3.2 cm     @246.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    261.0 -  261.0 s  actor-actor   lady4      lady6                  worst 4.3 cm     @261.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    264.0 -  264.0 s  actor-actor   lady4      lady6                  worst 4.5 cm     @264.0s  RUpperArm x LHand 5cm; RUpperArm x LForearm 3cm  [ALLOW2 (declared contact)]
+    266.6 -  266.6 s  actor-actor   lady4      lady6                  worst 5.3 cm     @266.6s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    166.2 -  166.6 s  actor-actor   lady5      lady7                  worst 3.8 cm     @166.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    174.0 -  174.2 s  actor-actor   lady5      lady7                  worst 3.9 cm     @174.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    174.6 -  174.8 s  actor-actor   lady5      lady7                  worst 3.8 cm     @174.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    175.2 -  176.6 s  actor-actor   lady5      lady7                  worst 4.1 cm     @176.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    177.0 -  177.2 s  actor-actor   lady5      lady7                  worst 3.9 cm     @177.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    177.6 -  177.8 s  actor-actor   lady5      lady7                  worst 3.8 cm     @177.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    178.2 -  178.4 s  actor-actor   lady5      lady7                  worst 3.8 cm     @178.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    178.8 -  180.2 s  actor-actor   lady5      lady7                  worst 4.0 cm     @179.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    180.6 -  180.8 s  actor-actor   lady5      lady7                  worst 3.7 cm     @180.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    181.2 -  181.4 s  actor-actor   lady5      lady7                  worst 3.7 cm     @181.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    181.8 -  182.0 s  actor-actor   lady5      lady7                  worst 3.8 cm     @181.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    182.4 -  182.6 s  actor-actor   lady5      lady7                  worst 3.9 cm     @182.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    183.0 -  183.0 s  actor-actor   lady5      lady7                  worst 3.0 cm     @183.0s  RForearm x LForearm 3cm  [ALLOW2 (declared contact)]
+    185.0 -  185.0 s  actor-actor   lady5      lady7                  worst 3.3 cm     @185.0s  RForearm x LForearm 3cm  [ALLOW2 (declared contact)]
+    185.4 -  185.6 s  actor-actor   lady5      lady7                  worst 6.6 cm     @185.6s  RForearm x LForearm 7cm  [ALLOW2 (declared contact)]
+    186.0 -  186.2 s  actor-actor   lady5      lady7                  worst 4.9 cm     @186.2s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    186.6 -  186.8 s  actor-actor   lady5      lady7                  worst 4.9 cm     @186.8s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    187.2 -  187.4 s  actor-actor   lady5      lady7                  worst 5.1 cm     @187.4s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    187.8 -  188.0 s  actor-actor   lady5      lady7                  worst 3.8 cm     @188.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    188.4 -  189.6 s  actor-actor   lady5      lady7                  worst 4.0 cm     @189.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    199.4 -  206.2 s  actor-actor   lady5      lady7                  worst 4.8 cm     @201.8s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    206.6 -  206.8 s  actor-actor   lady5      lady7                  worst 3.9 cm     @206.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    207.2 -  207.4 s  actor-actor   lady5      lady7                  worst 3.9 cm     @207.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    207.8 -  209.2 s  actor-actor   lady5      lady7                  worst 4.1 cm     @208.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    209.6 -  209.8 s  actor-actor   lady5      lady7                  worst 3.8 cm     @209.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    210.2 -  210.4 s  actor-actor   lady5      lady7                  worst 3.8 cm     @210.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    210.8 -  211.0 s  actor-actor   lady5      lady7                  worst 3.9 cm     @210.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    211.4 -  212.2 s  actor-actor   lady5      lady7                  worst 4.0 cm     @211.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    212.6 -  212.8 s  actor-actor   lady5      lady7                  worst 5.6 cm     @212.8s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    213.2 -  213.4 s  actor-actor   lady5      lady7                  worst 5.8 cm     @213.4s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    213.8 -  214.0 s  actor-actor   lady5      lady7                  worst 5.9 cm     @214.0s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    240.4 -  240.6 s  actor-actor   lady5      lady7                  worst 6.3 cm     @240.6s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady5      lady7                  worst 8.0 cm     @243.4s  RForearm x LForearm 8cm  [ALLOW2 (declared contact)]
+    246.2 -  246.2 s  actor-actor   lady5      lady7                  worst 3.6 cm     @246.2s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    300.8 -  301.0 s  actor-actor   lady5      lady7                  worst 6.9 cm     @301.0s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    166.2 -  166.2 s  actor-actor   lady7      lady9                  worst 3.7 cm     @166.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    166.6 -  166.6 s  actor-actor   lady7      lady9                  worst 3.0 cm     @166.6s  RForearm x LForearm 3cm  [ALLOW2 (declared contact)]
+    174.0 -  174.2 s  actor-actor   lady7      lady9                  worst 4.0 cm     @174.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    174.6 -  174.8 s  actor-actor   lady7      lady9                  worst 4.1 cm     @174.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    175.2 -  175.4 s  actor-actor   lady7      lady9                  worst 4.0 cm     @175.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    175.8 -  176.0 s  actor-actor   lady7      lady9                  worst 3.8 cm     @175.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    176.4 -  176.6 s  actor-actor   lady7      lady9                  worst 3.7 cm     @176.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    177.0 -  177.2 s  actor-actor   lady7      lady9                  worst 3.8 cm     @177.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    177.6 -  177.8 s  actor-actor   lady7      lady9                  worst 3.9 cm     @177.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    178.2 -  178.4 s  actor-actor   lady7      lady9                  worst 3.9 cm     @178.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    178.8 -  179.0 s  actor-actor   lady7      lady9                  worst 3.8 cm     @178.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    179.4 -  179.6 s  actor-actor   lady7      lady9                  worst 3.6 cm     @179.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    180.0 -  180.2 s  actor-actor   lady7      lady9                  worst 3.7 cm     @180.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    180.6 -  180.8 s  actor-actor   lady7      lady9                  worst 3.9 cm     @180.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    181.2 -  181.4 s  actor-actor   lady7      lady9                  worst 4.0 cm     @181.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    181.8 -  182.0 s  actor-actor   lady7      lady9                  worst 3.9 cm     @182.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    182.4 -  182.6 s  actor-actor   lady7      lady9                  worst 3.9 cm     @182.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    183.0 -  185.0 s  actor-actor   lady7      lady9                  worst 4.5 cm     @184.4s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    185.6 -  185.6 s  actor-actor   lady7      lady9                  worst 5.6 cm     @185.6s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    186.2 -  186.2 s  actor-actor   lady7      lady9                  worst 3.4 cm     @186.2s  RForearm x LForearm 3cm  [ALLOW2 (declared contact)]
+    186.8 -  186.8 s  actor-actor   lady7      lady9                  worst 4.8 cm     @186.8s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    187.2 -  187.4 s  actor-actor   lady7      lady9                  worst 6.3 cm     @187.4s  RForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    187.8 -  188.0 s  actor-actor   lady7      lady9                  worst 4.2 cm     @188.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    188.4 -  188.6 s  actor-actor   lady7      lady9                  worst 4.0 cm     @188.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    189.0 -  189.2 s  actor-actor   lady7      lady9                  worst 3.9 cm     @189.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    189.6 -  189.8 s  actor-actor   lady7      lady9                  worst 4.0 cm     @189.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    190.2 -  190.4 s  actor-actor   lady7      lady9                  worst 4.2 cm     @190.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    190.8 -  191.0 s  actor-actor   lady7      lady9                  worst 4.2 cm     @191.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    191.4 -  191.6 s  actor-actor   lady7      lady9                  worst 4.1 cm     @191.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    192.0 -  192.0 s  actor-actor   lady7      lady9                  worst 3.1 cm     @192.0s  RForearm x LForearm 3cm  [ALLOW2 (declared contact)]
+    200.6 -  200.8 s  actor-actor   lady7      lady9                  worst 4.3 cm     @200.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    201.8 -  204.4 s  actor-actor   lady7      lady9                  worst 4.9 cm     @203.6s  RForearm x LForearm 5cm  [ALLOW2 (declared contact)]
+    204.8 -  205.0 s  actor-actor   lady7      lady9                  worst 4.0 cm     @204.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    205.4 -  205.6 s  actor-actor   lady7      lady9                  worst 3.9 cm     @205.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    206.0 -  206.2 s  actor-actor   lady7      lady9                  worst 3.9 cm     @206.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    206.6 -  206.8 s  actor-actor   lady7      lady9                  worst 4.1 cm     @206.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    207.2 -  207.4 s  actor-actor   lady7      lady9                  worst 4.1 cm     @207.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    207.8 -  208.0 s  actor-actor   lady7      lady9                  worst 3.9 cm     @207.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    208.4 -  208.6 s  actor-actor   lady7      lady9                  worst 3.8 cm     @208.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    209.0 -  209.2 s  actor-actor   lady7      lady9                  worst 3.8 cm     @209.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    209.6 -  209.8 s  actor-actor   lady7      lady9                  worst 3.9 cm     @209.6s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    210.2 -  210.4 s  actor-actor   lady7      lady9                  worst 4.0 cm     @210.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    210.8 -  211.0 s  actor-actor   lady7      lady9                  worst 3.9 cm     @210.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    211.4 -  211.6 s  actor-actor   lady7      lady9                  worst 3.7 cm     @211.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    212.0 -  212.2 s  actor-actor   lady7      lady9                  worst 3.6 cm     @212.2s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    212.6 -  212.8 s  actor-actor   lady7      lady9                  worst 3.8 cm     @212.8s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    213.2 -  213.4 s  actor-actor   lady7      lady9                  worst 3.9 cm     @213.4s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    213.8 -  214.0 s  actor-actor   lady7      lady9                  worst 3.9 cm     @214.0s  RForearm x LForearm 4cm  [ALLOW2 (declared contact)]
+    240.4 -  240.6 s  actor-actor   lady7      lady9                  worst 7.7 cm     @240.6s  LForearm x RForearm 8cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady7      lady9                  worst 7.1 cm     @243.4s  RForearm x LForearm 7cm; RForearm x LUpperArm 3cm  [ALLOW2 (declared contact)]
+    246.2 -  246.2 s  actor-actor   lady7      lady9                  worst 3.4 cm     @246.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    261.4 -  262.6 s  actor-actor   lady7      lady9                  worst 18.8 cm    @262.2s  LHand x torso 19cm; LForearm x torso 18cm; head x head 12cm  [ALLOW2 (declared contact)]
+    265.0 -  265.0 s  actor-actor   lady7      lady9                  worst 5.2 cm     @265.0s  RForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    267.6 -  267.6 s  actor-actor   lady7      lady9                  worst 6.9 cm     @267.6s  LForearm x LUpperArm 7cm; LForearm x LForearm 7cm  [ALLOW2 (declared contact)]
+    288.6 -  288.6 s  actor-actor   lady7      lady9                  worst 3.8 cm     @288.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    289.8 -  289.8 s  actor-actor   lady7      lady9                  worst 5.4 cm     @289.8s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    300.8 -  301.0 s  actor-actor   lady7      lady9                  worst 6.3 cm     @301.0s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    166.8 -  167.6 s  body-obstacle maid3      maid-churn-0           worst 14.6 cm    @167.2s  LHand [prop]  [ALLOW2 (declared contact)]
+    168.4 -  169.2 s  body-obstacle maid4      maid-churn-1           worst 13.4 cm    @168.4s  RHand [prop]  [ALLOW2 (declared contact)]
+    185.6 -  185.6 s  actor-actor   lady6      lady8                  worst 4.1 cm     @185.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    240.6 -  240.6 s  actor-actor   lady6      lady8                  worst 4.0 cm     @240.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady6      lady8                  worst 8.0 cm     @243.4s  RForearm x LForearm 8cm  [ALLOW2 (declared contact)]
+    246.2 -  246.2 s  actor-actor   lady6      lady8                  worst 3.9 cm     @246.2s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    263.8 -  263.8 s  actor-actor   lady6      lady8                  worst 6.4 cm     @263.8s  RForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    266.4 -  266.4 s  actor-actor   lady6      lady8                  worst 5.7 cm     @266.4s  LForearm x LForearm 6cm  [ALLOW2 (declared contact)]
+    269.4 -  269.6 s  actor-actor   lady6      lady8                  worst 5.4 cm     @269.6s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    301.0 -  301.0 s  actor-actor   lady6      lady8                  worst 3.2 cm     @301.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    223.2 -  226.0 s  actor-actor   lady1      lady3                  worst 15.4 cm    @223.6s  head x head 15cm  [ALLOW2 (declared contact)]
+    229.8 -  230.6 s  actor-actor   lady1      lady3                  worst 10.4 cm    @230.0s  head x head 10cm  [ALLOW2 (declared contact)]
+    243.4 -  243.4 s  actor-actor   lady1      lady3                  worst 7.5 cm     @243.4s  RForearm x LForearm 7cm  [ALLOW2 (declared contact)]
+    246.2 -  246.2 s  actor-actor   lady1      lady3                  worst 4.7 cm     @246.2s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    266.6 -  266.8 s  actor-actor   lady1      lady3                  worst 4.3 cm     @266.8s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    254.0 -  256.8 s  actor-actor   Poppy      Nana                   worst 7.7 cm     @256.4s  head x head 8cm; head x torso 5cm  [ALLOW2 (declared contact)]
+    258.0 -  258.8 s  actor-actor   Poppy      Nana                   worst 15.9 cm    @258.6s  LForearm x torso 16cm; LUpperArm x torso 16cm; head x torso 14cm  [ALLOW2 (declared contact)]
+    254.2 -  256.8 s  actor-actor   Juno       Nana                   worst 6.3 cm     @256.4s  head x head 6cm  [ALLOW2 (declared contact)]
+    287.2 -  288.0 s  actor-actor   Juno       Nana                   worst 32.6 cm    @288.0s  head x head 33cm; torso x head 30cm; torso x torso 23cm  [ALLOW2 (declared contact)]
+    283.0 -  284.0 s  actor-actor   Bo         Nana                   worst 20.3 cm    @283.4s  torso x LForearm 20cm; torso x LHand 20cm; torso x LUpperArm 15cm  [ALLOW2 (declared contact)]
+
+MEASURES (max over the film per group): value @time (who)
+  kids     hand behind shoulder plane (frac of H) 0.1961@290.4 (Poppy) | stick to its hand (m) 0.3752@161.4 (Juno) | seated skinned mesh into the deck volume (m) 0.07@288.8 (Bo) | seated torso capsule (uncorrected) into the deck volume (m) 0.3169@294.2 (Bo) | seated torso capsule (corrected) into the deck volume (m) 0.0914@295.2 (Bo)
+  Nana     hand behind shoulder plane (frac of H) 0.2462@288.2 (Nana) | stick to its hand (m) 0.0008@150 (Nana) | seated skinned mesh into the deck volume (m) 0.0417@290.2 (Nana) | seated torso capsule (uncorrected) into the deck volume (m) 0.1599@290.2 (Nana) | seated torso capsule (corrected) into the deck volume (m) 0@0 ()
+  maids    hand behind shoulder plane (frac of H) 0.0001@225 (maid4)
+  ladies   hand behind shoulder plane (frac of H) 0.0008@153 (lady6)
+  pipers   hand behind shoulder plane (frac of H) 0@0 () | fife to nearest hand (m) 0.0142@239.8 (Piper4)
+  lords    hand behind shoulder plane (frac of H) 0@0 ()
+  drummers hand behind shoulder plane (frac of H) 0@0 () | stick to its hand (m) 0.0008@304.2 (Drummer9)
+
+LIMITS: bodies are capsules/spheres built from the real skeleton bones (radii = 70-80th percentile of the skinned vertices around each bone in the bind pose), not the skinned mesh: cloth (skirts, capes), hair, hats, fingers and toes are not measured. The head sphere is the mean of the head/hair vertices. Crowd figures expose no ankle/toe bone: the shin ends at the probe foot point. Obstacles are boxes/cylinders/capsules/ellipsoids read from TwelveWorld.js (see the obstacle list at the top of pageMain); scatter trees (woods), the background village, roof overhangs, snow drifts, fairy lights and bunting are not modelled. Lane posts replicate buildLane() (laneSamples is not exported). Pond rim stones are approximated (RNG sizes). Hand-held props measured: fife and drum sticks only (other props are not parented to a figure or are not exposed). No camera data: every violation is counted, on-camera or not. Hands are the probe hand points, not palm centres.

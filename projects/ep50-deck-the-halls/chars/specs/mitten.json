@@ -1,0 +1,24 @@
+{
+ "name": "mitten",
+ "label": "Mitten",
+ "animal": "kitten",
+ "height": 0.46,
+ "headRatio": 0.46,
+ "collar": true,
+ "colors": {
+  "skin": "#a4abb8",
+  "muzzle": "#ffffff",
+  "ears": "#8a92a2",
+  "earInner": "#ffb3c1",
+  "top": "#a4abb8",
+  "bottom": "#a4abb8",
+  "shoes": "#ffffff",
+  "tail": "#a4abb8",
+  "eyes": "#3f9d6b",
+  "brow": "#8d91a3",
+  "nose": "#ef7f93",
+  "accent": "#3f7fd8",
+  "cheek": "#ffadb6"
+ },
+ "body": "quad"
+}

@@ -12,8 +12,8 @@ Start by reading the handoff file you are given (made by `tools/orchestration/co
 
 Method:
 1. Understand the approved lyrics and the measured music (timing, who really sings).
-2. Read My World, the earlier feedback on this project, its latest report (open items) and the permanent learnings. Learnings are mandatory, not optional: read `docs/learnings/INDEX.md`, then the topic files listed in the handoff (story, scenes, movement, faces) by their headings, and always the newest sections (for example the latest Where Is Santa and Ring Your Little Bells versions). Do not re-propose what a learning says failed; carry its fixes into the plan.
-   In your reply, under Evidence, list the learnings you read and the ones the plan applies (file and heading).
+2. Read My World, the earlier feedback on this project, its latest report (open items) and the permanent learnings. Learnings are mandatory, not optional: the handoff carries the rules of your stages with their ids (`docs/learnings/INDEX.md`); for the detail behind a rule Grep `docs/learnings/` for its words and read only the matching sections, newest first. Do not re-propose what a learning says failed; carry its fixes into the plan.
+   In your reply, under Evidence, list the rule ids the plan applies and how (and any topic section you read).
 3. Check the available assets and what the engine can really do (`docs/guides/PRODUCTION-CAPABILITIES.md`).
 4. Develop at least four genuinely different directions, including at least one of your own. Score each on story, learning, emotion, beauty, feasibility and asset cost.
 5. Challenge your favourite and pick the strongest; combining options is allowed.

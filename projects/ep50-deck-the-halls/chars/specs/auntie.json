@@ -1,0 +1,30 @@
+{
+ "name": "auntie",
+ "label": "Auntie Lu",
+ "height": 1.5,
+ "headRatio": 0.32,
+ "hair": "afro",
+ "sleeves": "long",
+ "eyeSize": 1.1,
+ "build": 1.3,
+ "outfit": "overalls",
+ "colors": {
+  "skin": "#6e4429",
+  "noseSkin": "#613a28",
+  "hair": "#2a1a12",
+  "brow": "#2a1a12",
+  "eyes": "#2e1a0e",
+  "top": "#f39ab5",
+  "bottom": "#7a3f8f",
+  "shoes": "#f3ead8",
+  "accent": "#d8323c",
+  "lips": "#a8505a",
+  "cheek": "#c0584c"
+ },
+ "xmas": {
+  "collar": true,
+  "cuffs": true,
+  "buttons": "#e8c35a",
+  "scarf": "#d8323c"
+ }
+}

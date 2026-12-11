@@ -1,0 +1,107 @@
+{
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "name": "pia",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "hair": "ponytail01/ponytail01.mhclo",
+ "seed": 13,
+ "macro": {
+  "gender": 0,
+  "age": 0.085,
+  "height": 0.66,
+  "muscle": 0.3,
+  "weight": 0.34,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.5,
+   "asian": 0.2,
+   "african": 0.3
+  }
+ },
+ "targets": {
+  "head/head-round": 0.7,
+  "cheek/l-cheek-volume-incr": 0.45,
+  "cheek/r-cheek-volume-incr": 0.45,
+  "nose/nose-point-up": 0.45,
+  "nose/nose-scale-vert-decr": 0.25,
+  "eyes/l-eye-scale-incr": 1.3,
+  "eyes/r-eye-scale-incr": 1.3,
+  "eyes/l-eye-height2-incr": 0.5,
+  "eyes/r-eye-height2-incr": 0.5,
+  "mouth/mouth-angles-up": 0.6,
+  "head/head-age-decr": 0.2,
+  "chin/chin-height-decr": 0.15,
+  "chin/chin-prominent-decr": 0.15,
+  "forehead/forehead-scale-vert-incr": 0.15
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "skinTint": "#e8c39a",
+ "stage": {
+  "height": 1.05,
+  "headScale": 1.2
+ },
+ "eyes4": {
+  "colour": "brown",
+  "tint": "#bb7f58"
+ },
+ "handCurl": 1.0,
+ "blush": {
+  "colour": "#ff9a94",
+  "amount": 0.45
+ },
+ "fur": "#f7f4ec",
+ "w4": {
+  "dyes": {
+   "hair": "#15110f",
+   "eyebrows": "#15110f"
+  },
+  "dress": {
+   "colour": "#C4122E",
+   "kind": "weave",
+   "sheen": 0.7,
+   "sheenColour": "#ff8a86",
+   "thick": 0.0125,
+   "drop": 0.72,
+   "flare": 0.07,
+   "trim": {
+    "colour": "#f7f4ec",
+    "fluff": 0.012,
+    "rough": 0.95,
+    "sheen": 0.5
+   },
+   "belt": {
+    "colour": "#15110f",
+    "rough": 0.3,
+    "sheen": 0
+   },
+   "plain": false
+  },
+  "tights": {
+   "colour": "#EFE4CC",
+   "kind": "knit",
+   "sheen": 0.2
+  },
+  "shoes": {
+   "colour": "#17110e",
+   "rough": 0.22,
+   "sheen": 0,
+   "up": 0.032,
+   "thick": 0.014,
+   "strap": {
+    "colour": "#17110e",
+    "rough": 0.3,
+    "sheen": 0
+   },
+   "soleGrow": 0.012
+  },
+  "accessories": {
+   "scrunchie": {
+    "colour": "#D4102F",
+    "kind": "weave",
+    "sheen": 0.7,
+    "sheenColour": "#ff8a86"
+   }
+  }
+ }
+}

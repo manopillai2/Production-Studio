@@ -1,0 +1,30 @@
+{
+ "name": "pia",
+ "label": "Pia",
+ "height": 1.05,
+ "headRatio": 0.4,
+ "hair": "ponytail",
+ "sleeves": "long",
+ "eyeSize": 1.12,
+ "build": 0.95,
+ "outfit": "dress",
+ "colors": {
+  "skin": "#c68b5e",
+  "noseSkin": "#b77a50",
+  "hair": "#14100e",
+  "brow": "#14100e",
+  "eyes": "#3a2412",
+  "top": "#e0353f",
+  "bottom": "#e0353f",
+  "shoes": "#f3ead8",
+  "accent": "#f7f4ee",
+  "lips": "#b0545a",
+  "cheek": "#e08068"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "buttons": "#f8e08e"
+ }
+}

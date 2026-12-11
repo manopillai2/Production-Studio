@@ -1,17 +1,12 @@
-# Bunny Meadow Shorts workspace
+# Bunny Meadow Shorts workspace (Stage 6)
+Standards (permanent): `docs/standards/SHORTS-STANDARDS.md`. Skill: `.claude/skills/make-shorts/SKILL.md`. Learnings: `docs/learnings/shorts.md`.
 
-Cuts YouTube Shorts (1080x1920, 30 fps) from finished Bunny Meadow films. Read-only on the source film; nothing is published.
+## Versions
+- **v1** (kept, do not edit): `build.mjs` + `shorts.json`; crop of the 4K film over a blurred backdrop, 2.8 s subscribe outro. Output `storage/media/shorts/jingle-bells/short-N-*.mp4`.
+- **v2 preview** (10 Dec 2026, awaiting the user's review): `build-v2.mjs` + `shorts-v2.json` + `tools/render/shorts-vertical.mjs`; native vertical engine re-render at 540x960, karaoke lyrics, no intro/outro/fades, loop, logo + series badge + Pip teaser. Output `storage/media/shorts/jingle-bells/v2-preview/`.
+- `jingle-bells/`: `QA-v2.md`, `METADATA.md` (titles, descriptions, hashtags, tags), `PUBLISHING-PLAN.md` (ranking and order).
 
-- `shorts.json`: per film, the list of shorts (id, slug, start/end in the source, hook text, pan keyframes, optional extra caption/outro line).
-- `build.mjs`: `node projects/shorts-bunny-meadow/build.mjs [id|all]`. Renders caption/hook/logo/outro PNGs in headless Edge (Fredoka brand font), then ffmpeg: 4K window pan-and-scan, blurred backdrop, overlays, 2.8 s branded outro ("Check our YouTube channel for more!" + Subscribe pill + signature sound), loudnorm -14 LUFS.
-- Output: `storage/media/shorts/<film>/short-N-<slug>.mp4` + `-cover.jpg`.
-- `RESEARCH.md`: the Shorts rules this workspace follows.
-
-## Jingle Bells (ep 49 v5 4K) - 5 shorts
-| # | Title | Source time | Length | Lyric |
-|---|---|---|---|---|
-| 1 | Dashing Through the Snow | 17.5-30.95 s | 16.3 s | verse 1, lines 1-4 |
-| 2 | Bells on Bobtail Ring | 30.95-43.2 s | 15.1 s | verse 1, lines 5-8 |
-| 3 | Jingle Bells Sing-Along | 43.9-55.4 s | 14.3 s | chorus |
-| 4 | Oops! The Sleigh Tipped Over | 85.5-105.0 s | 22.3 s | verse 2 + chorus |
-| 5 | A Magical Christmas Night | 137.2-149.0 s | 14.6 s | final chorus, moon, "Merry Christmas" |
+## Run v2
+1. `npm start --prefix server` (API :5175) and `npm run dev --prefix client` (:5173).
+2. `STUDIO_URL=http://localhost:5173 node projects/shorts-bunny-meadow/build-v2.mjs [id|all]`
+Final high-quality renders need the user's approval first.

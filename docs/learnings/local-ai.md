@@ -99,3 +99,28 @@ User: "standing looks weired, colour of the character is like ghost and do not k
 ## Sweet spot between natural and toddler (ep 44 version 3, episode 47, 8 Dec 2026)
 - User on version 2: liked the ideas, style and move toward realism, but our films are for babies and toddlers: sit between version 2 and "What's Beneath the Christmas Tree" / "Little Bunny, Little Robin".
 - What did it on MPFB people: head BONE scale in the engine (Santa 1.10, 9y 1.16, 5y 1.22, 2y 1.24; update head centre and radius), MPFB eye-scale and eye-height targets, a repainted eye texture (iris 1.5x plus two catchlights), vertex-colour blush multiplied into the skin, glasses off and a shorter beard so the mouth shows, held smiles (.55) and a little eyeWide.
+
+## Cartoon builder as a whole-film cast (ep 45 v4)
+- A jumper built as a capsule over the hips reads as a bodysuit: flatten its lower edge to a straight hem (opt-in with the `xmas` spec block, `projects/ep45-up-on-the-housetop/v4/chars/build_cartoon.py`).
+- Scale from the spec height, not the bounding box (hats and hair inflate it).
+- Quadruped pets from the same builder pose well in code: diagonal-pair walk, sit and lie by folding the legs.
+
+## A rounder Santa and pets (ep 44 v4)
+- build_cast santa(): "belly" is metres of extra cloth (.19), "round" widens the coat all round (.05). Hands must then be pushed forward onto the tummy and elbows held out; cast the belt rays from the centre outward or they hit the sleeves.
+- Pets without Meshy: projects/ep45-up-on-the-housetop/characters/build_cartoon.py (quadruped puppy works with the Quad class).
+
+## Big body and a matching pet (ep 44 v5)
+- "Fat only in the stomach": pad arms, chest, legs and boots too (puff, legs, chest), fit the skirt to the coat, and iron MPFB chest shapes out of the cloth. The armslegs fat targets I tried do not exist: check missingTargets.
+- A pet must share the cast's making: build_puppy.py (fused forms like the horse, painted coat, fur tufts, glossy eyes with catchlights) replaced the flat cartoon puppy.
+
+## Pets that do not look artificial (ep 52 v2)
+- Markings are thin shell patches over the body mesh (not recoloured faces); eyes lift in strict layer order (sclera, iris, pupil, highlight); the collar radius is taken from the neck mesh, never a guess; roughness ~0.9, metallic 0 (names containing gold/brass/bell get metalness 0.8 in the engine, so name materials safely). Floppy ears and a patched coat read as "real puppy"; a bell and green eyes read as kitten.
+- Village folk (round bellies, spectacles, scarf, satchel) reuse the same builder with a `belly` spec key and freckle strength; give each a different silhouette, skin tone and hair so no two background people look alike.
+
+## Ep 50 v4: realistic colourful people and pets (MPFB builder reused)
+- The Deck the Halls cast (Auntie, Teddy, Pia, Bo, Noor) was rebuilt with the Jingle Bells MPFB builder (`projects/ep50-deck-the-halls/chars/v4/build_cast.py`, specs in `specs/`). The 26-bone rig and 28 morphs match the older Mixamo-style cast, so the stage loaded them unchanged except the head calibration (`hr` per person, `headHalf` and `headPoint` from `<name>.head.json`).
+- A rig with fewer bones can be baked by merging bone weights (MPFB's 52 bones -> 26). The head scale and the repainted eyes can be baked into the glb instead of left to the engine. Leg-length targets lift the feet off z=0: shift the whole figure back to the ground.
+- Procedural curly hair (fused spheres) beats the MPFB hair assets for afro/curls. A Fair-Isle pattern can be painted as a 6 cm tile through the box UVs. Render check stills with the Standard view transform (the default washes colours out).
+- A toddler must not look fat: snug long-sleeve top + small-bib dungarees (Bo), not a chunky jumper with a big bib.
+- **bmesh colour layers**: tuft colours written through a bmesh vertex layer exported as a white COLOR_0 (real colours in COLOR_1), so the fur showed as white flecks. Attach the colours to the mesh after conversion. Fur is now only tufts at chest, ears and tail (about 1,950), not all-over clumps.
+- Weak points still open: neutral faces depend on the engine's held smile; hair and fur trims are shapes, not strands; pet eyes are still stylised.

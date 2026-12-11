@@ -1,0 +1,66 @@
+{
+ "name": "santa",
+ "seed": 11,
+ "macro": {
+  "gender": 1,
+  "age": 0.86,
+  "height": 0.55,
+  "muscle": 0.35,
+  "weight": 1,
+  "proportions": 0.45,
+  "race": {
+   "caucasian": 1,
+   "asian": 0,
+   "african": 0
+  }
+ },
+ "targets": {
+  "nose/nose-volume-incr": 0.6,
+  "nose/nose-point-width-incr": 0.7,
+  "nose/nose-width3-incr": 0.3,
+  "cheek/l-cheek-volume-incr": 1,
+  "cheek/r-cheek-volume-incr": 1,
+  "head/head-round": 0.75,
+  "head/head-fat-incr": 0.65,
+  "mouth/mouth-angles-up": 0.75,
+  "torso/measure-waist-circ-incr": 1,
+  "eyes/l-eye-scale-incr": 0.75,
+  "eyes/r-eye-scale-incr": 0.75,
+  "eyebrows/eyebrows-trans-up": 0.3,
+  "eyes/l-eye-height2-incr": 0.2,
+  "eyes/r-eye-height2-incr": 0.2,
+  "torso/measure-hips-circ-incr": 0.8,
+  "torso/measure-underbust-circ-incr": 0.6,
+  "torso/torso-scale-horiz-incr": 0.5,
+  "torso/torso-scale-depth-incr": 0.7,
+  "stomach/stomach-pregnant-incr": 0.6,
+  "stomach/stomach-tone-decr": 1,
+  "head/head-age-decr": 0.3
+ },
+ "skin": "old_caucasian_male/old_caucasian_male.mhmat",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "santa": {
+  "glasses": false,
+  "red": "#C8102E",
+  "pomScale": 1.3,
+  "belly": 0.19,
+  "round": 0.05
+ },
+ "beard": {
+  "length": 0.12,
+  "count": 3600
+ },
+ "headHair": {
+  "length": 0.12,
+  "count": 1500
+ },
+ "whiteBrows": {},
+ "fur": "#F7F5F0",
+ "blush": {
+  "colour": "#ff8f86",
+  "amount": 0.8,
+  "nose": true
+ }
+}

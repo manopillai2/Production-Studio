@@ -1,0 +1,31 @@
+{
+ "name": "johnny",
+ "label": "johnny",
+ "height": 1.24,
+ "headRatio": 0.37,
+ "build": 0.92,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 1.05,
+ "colors": {
+  "skin": "#f1cbb4",
+  "noseSkin": "#ebb5a0",
+  "hair": "#c4622d",
+  "brow": "#a8501f",
+  "eyes": "#3f6f8f",
+  "top": "#2f9a62",
+  "bottom": "#2b3f7a",
+  "shoes": "#5a3a26",
+  "accent": "#f3ead8",
+  "lips": "#cf766c",
+  "cheek": "#f59a8c"
+ },
+ "xmas": {
+  "scarf": "#3f78c4",
+  "hem": true,
+  "trimColour": "#2f9a62"
+ },
+ "v2": {
+  "kind": "johnny"
+ }
+}

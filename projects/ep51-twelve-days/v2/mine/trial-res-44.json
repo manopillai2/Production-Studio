@@ -1,0 +1,3972 @@
+{
+ "1": {
+  "fails": [
+   "FACE"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 131 deg off the lens at t=129.03 (cone 70)",
+    "w": 36.29378540785157,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 131 deg off the lens at t=129.03 (cone 45)",
+    "w": 48.79378540785157,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 142 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 152 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6357048647067294
+  }
+ },
+ "2": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=128.88 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=129.13 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=129.38 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=129.63 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=129.88 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=130.13 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=130.38 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=130.63 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=130.88 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=131.13 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.25 m from sign-board-7 at t=131.204 (min 1.5)",
+    "w": 29.91504386546028,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan2 head 132 deg off the lens at t=129.03 (cone 70)",
+    "w": 36.923626063103,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan0 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 8/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan2 head 132 deg off the lens at t=129.03 (cone 45)",
+    "w": 49.423626063103,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 145 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 153 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.254247806726986
+  }
+ },
+ "3": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=128.88 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=129.13 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=129.38 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=129.63 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=129.88 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=130.13 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=130.38 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=130.63 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=130.88 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=131.13 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-7 at t=131.204 (min 1.5)",
+    "w": 27.70904379896683,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan2 head 133 deg off the lens at t=129.03 (cone 70)",
+    "w": 37.26547411468583,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan0 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 7/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 30,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan2 head 133 deg off the lens at t=129.03 (cone 45)",
+    "w": 49.76547411468583,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 146 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.3645478100516584
+  }
+ },
+ "4": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 121 deg off the lens at t=129.03 (cone 70)",
+    "w": 31.576763629405548,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 121 deg off the lens at t=129.03 (cone 45)",
+    "w": 44.07676362940555,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 130 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 142 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.280707435863529
+  }
+ },
+ "5": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 120 deg off the lens at t=129.03 (cone 70)",
+    "w": 30.96360597926764,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 120 deg off the lens at t=129.03 (cone 45)",
+    "w": 43.46360597926764,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 132 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 142 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.2019429944164712
+  }
+ },
+ "6": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan2 head 119 deg off the lens at t=129.03 (cone 70)",
+    "w": 30.507750555016493,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 24,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 22,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 7/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 30,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan2 head 119 deg off the lens at t=129.03 (cone 45)",
+    "w": 43.00775055501649,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan2 head 133 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.521037621326186
+  }
+ },
+ "7": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 111 deg off the lens at t=129.03 (cone 70)",
+    "w": 26.535506102689013,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 111 deg off the lens at t=129.03 (cone 45)",
+    "w": 39.03550610268901,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 132 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (P/group/Clo vs P/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.0231200475801945
+  }
+ },
+ "8": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 109 deg off the lens at t=129.03 (cone 70)",
+    "w": 25.32354305115758,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 2/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 20,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 8/9 points blocked by animals:swan4 at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 109 deg off the lens at t=129.03 (cone 45)",
+    "w": 37.82354305115758,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan3 head 130 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.1530867074272018
+  }
+ },
+ "9": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan2 head 107 deg off the lens at t=129.03 (cone 70)",
+    "w": 24.457957236633483,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 8/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 22,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan2 head 107 deg off the lens at t=129.03 (cone 45)",
+    "w": 36.95795723663348,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.5509826384436156
+  }
+ },
+ "10": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 101 deg off the lens at t=129.03 (cone 70)",
+    "w": 21.460559265936837,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 101 deg off the lens at t=129.03 (cone 45)",
+    "w": 33.96055926593684,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.767148675038916
+  }
+ },
+ "11": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 98 deg off the lens at t=129.03 (cone 70)",
+    "w": 19.91566071542789,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 6/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 28,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 98 deg off the lens at t=129.03 (cone 45)",
+    "w": 32.41566071542789,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.03514510011545
+  }
+ },
+ "12": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 96 deg off the lens at t=129.03 (cone 70)",
+    "w": 18.812064818146126,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 24,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by mesh,animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 7/9 points blocked by mesh,animals:swan6 at 2 samples (first t=129.03)",
+    "w": 30,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 24,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 96 deg off the lens at t=129.03 (cone 45)",
+    "w": 31.312064818146126,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.528940031291106
+  }
+ },
+ "13": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 91 deg off the lens at t=129.03 (cone 70)",
+    "w": 16.363513136400307,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 91 deg off the lens at t=129.03 (cone 45)",
+    "w": 28.863513136400307,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (P/group/Rlo vs P/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.4759703681130536
+  }
+ },
+ "14": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=128.88",
+    "w": 25,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.13",
+    "w": 25,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.38",
+    "w": 25,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.63",
+    "w": 25,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=129.88",
+    "w": 25,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.13",
+    "w": 25,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.38",
+    "w": 25,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.63",
+    "w": 25,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=130.88",
+    "w": 25,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.13",
+    "w": 25,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.204",
+    "w": 25,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan3 head 87 deg off the lens at t=129.03 (cone 70)",
+    "w": 14.655883760564983,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 22,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan3 head 87 deg off the lens at t=129.03 (cone 45)",
+    "w": 27.155883760564983,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.438268895825339
+  }
+ },
+ "15": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 86 deg off the lens at t=129.03 (cone 70)",
+    "w": 13.861328016932198,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan4 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 22,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by animals:swan6,mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 86 deg off the lens at t=129.03 (cone 45)",
+    "w": 26.361328016932198,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.6056608392206204
+  }
+ },
+ "16": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 96 deg off the lens at t=129.03 (cone 70)",
+    "w": 19.20031999602775,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 96 deg off the lens at t=129.03 (cone 45)",
+    "w": 31.70031999602775,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.7657311872269874
+  }
+ },
+ "17": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 99 deg off the lens at t=129.03 (cone 70)",
+    "w": 20.685407536183604,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 8/9 points blocked by animals:swan4 at 2 samples (first t=129.03)",
+    "w": 32,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 99 deg off the lens at t=129.03 (cone 45)",
+    "w": 33.185407536183604,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.505228532489601
+  }
+ },
+ "18": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 100 deg off the lens at t=129.03 (cone 70)",
+    "w": 21.104562906287512,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan0 5/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 26,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan3 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan6 5/9 points blocked by mesh at 2 samples (first t=129.03)",
+    "w": 26,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 100 deg off the lens at t=129.03 (cone 45)",
+    "w": 33.60456290628751,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.4504958547939073
+  }
+ },
+ "19": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 111 deg off the lens at t=129.03 (cone 70)",
+    "w": 26.36158843753271,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G7: swan1 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+    "w": 34,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 111 deg off the lens at t=129.03 (cone 45)",
+    "w": 38.86158843753271,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan5 head 119 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.197
+  }
+ },
+ "20": {
+  "fails": [
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 114 deg off the lens at t=129.03 (cone 70)",
+    "w": 28.026718013648143,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 114 deg off the lens at t=129.03 (cone 45)",
+    "w": 40.52671801364814,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan5 head 123 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6685206022102326
+  }
+ },
+ "21": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=128.88 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=129.13 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 129.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=129.38 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 129.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=129.63 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 129.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=129.88 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 129.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=130.13 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 130.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=130.38 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 130.38
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=130.63 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 130.63
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=130.88 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 130.88
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=131.13 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 131.13
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.28 m from road-bridge-rail--1 at t=131.204 (min 1.5)",
+    "w": 29.395000488185914,
+    "soft": false,
+    "t": 131.204
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.53",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 130.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 0/7 visible (module) at 131.03",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7: swan5 head 116 deg off the lens at t=129.03 (cone 70)",
+    "w": 29.229418877655867,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.28",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 0/7 visible (module) at 129.78",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G7 number word: 7 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G7 number word: swan5 head 116 deg off the lens at t=129.03 (cone 45)",
+    "w": 41.72941887765587,
+    "soft": false,
+    "t": 129.03
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: swan5 head 126 deg away at 2 samples (first t=128.88)",
+    "w": 16,
+    "soft": false,
+    "t": 128.88
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.2802499755907042
+  }
+ },
+ "_owners": {
+  "direction(soft)": [
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 1 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 1 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 1 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 1 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 1 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 2 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 2 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 2 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 2 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 3 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 3 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 3 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 3 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 4 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 4 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 4 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 4 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 5 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 5 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 5 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 5 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 6 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 6 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 6 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 6 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 7 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 7 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 7 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 7 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 8 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 8 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 8 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 8 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 9 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 9 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 9 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 9 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 10 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 10 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 10 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 10 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 11 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 11 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 11 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 11 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 12 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 12 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 12 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 12 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 13 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 13 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 13 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 13 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 14 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 14 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 14 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 14 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 15 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 15 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 15 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 15 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 16 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 16 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 16 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 16 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 17 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 17 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 17 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 17 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 18 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 18 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 18 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 18 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 19 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 19 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 19 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 19 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 20 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 20 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 20 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 20 G-COUNT t= G7 number word: 7 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 129.28",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 129.78",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 130.03",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 130.28",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 130.53",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 130.78",
+   "shot 21 G-COUNT t= G7: 0/7 visible (module) at 131.03",
+   "shot 21 G-COUNT t= G7: 7 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G7 number word: 0/7 visible (module) at 129.28",
+   "shot 21 G-COUNT t= G7 number word: 0/7 visible (module) at 129.78",
+   "shot 21 G-COUNT t= G7 number word: 7 members not visible (module) in the window"
+  ],
+  "animals": [
+   "shot 1 G-FACE t=129.03 G7: swan3 head 131 deg off the lens at t=129.03 (cone 70)",
+   "shot 1 G-FACE t=129.03 G7 number word: swan3 head 131 deg off the lens at t=129.03 (cone 45)",
+   "shot 1 G-FACE t=128.88 back view: swan2 head 142 deg away at 2 samples (first t=128.88)",
+   "shot 1 G-FACE t=128.88 back view: swan3 head 152 deg away at 2 samples (first t=128.88)",
+   "shot 2 G-FACE t=129.03 G7: swan2 head 132 deg off the lens at t=129.03 (cone 70)",
+   "shot 2 G-FACE t=129.03 G7 number word: swan2 head 132 deg off the lens at t=129.03 (cone 45)",
+   "shot 2 G-FACE t=128.88 back view: swan2 head 145 deg away at 2 samples (first t=128.88)",
+   "shot 2 G-FACE t=128.88 back view: swan3 head 153 deg away at 2 samples (first t=128.88)",
+   "shot 3 G-FACE t=129.03 G7: swan2 head 133 deg off the lens at t=129.03 (cone 70)",
+   "shot 3 G-FACE t=129.03 G7 number word: swan2 head 133 deg off the lens at t=129.03 (cone 45)",
+   "shot 3 G-FACE t=128.88 back view: swan2 head 146 deg away at 2 samples (first t=128.88)",
+   "shot 4 G-FACE t=129.03 G7: swan3 head 121 deg off the lens at t=129.03 (cone 70)",
+   "shot 4 G-FACE t=129.03 G7 number word: swan3 head 121 deg off the lens at t=129.03 (cone 45)",
+   "shot 4 G-FACE t=128.88 back view: swan2 head 130 deg away at 2 samples (first t=128.88)",
+   "shot 4 G-FACE t=128.88 back view: swan3 head 142 deg away at 2 samples (first t=128.88)",
+   "shot 5 G-FACE t=129.03 G7: swan3 head 120 deg off the lens at t=129.03 (cone 70)",
+   "shot 5 G-FACE t=129.03 G7 number word: swan3 head 120 deg off the lens at t=129.03 (cone 45)",
+   "shot 5 G-FACE t=128.88 back view: swan2 head 132 deg away at 2 samples (first t=128.88)",
+   "shot 5 G-FACE t=128.88 back view: swan3 head 142 deg away at 2 samples (first t=128.88)",
+   "shot 6 G-FACE t=129.03 G7: swan2 head 119 deg off the lens at t=129.03 (cone 70)",
+   "shot 6 G-FACE t=129.03 G7 number word: swan2 head 119 deg off the lens at t=129.03 (cone 45)",
+   "shot 6 G-FACE t=128.88 back view: swan2 head 133 deg away at 2 samples (first t=128.88)",
+   "shot 7 G-FACE t=129.03 G7: swan3 head 111 deg off the lens at t=129.03 (cone 70)",
+   "shot 7 G-FACE t=129.03 G7 number word: swan3 head 111 deg off the lens at t=129.03 (cone 45)",
+   "shot 7 G-FACE t=128.88 back view: swan3 head 132 deg away at 2 samples (first t=128.88)",
+   "shot 8 G-FACE t=129.03 G7: swan3 head 109 deg off the lens at t=129.03 (cone 70)",
+   "shot 8 G-FACE t=129.03 G7 number word: swan3 head 109 deg off the lens at t=129.03 (cone 45)",
+   "shot 8 G-FACE t=128.88 back view: swan3 head 130 deg away at 2 samples (first t=128.88)",
+   "shot 9 G-FACE t=129.03 G7: swan2 head 107 deg off the lens at t=129.03 (cone 70)",
+   "shot 9 G-FACE t=129.03 G7 number word: swan2 head 107 deg off the lens at t=129.03 (cone 45)",
+   "shot 10 G-FACE t=129.03 G7: swan3 head 101 deg off the lens at t=129.03 (cone 70)",
+   "shot 10 G-FACE t=129.03 G7 number word: swan3 head 101 deg off the lens at t=129.03 (cone 45)",
+   "shot 11 G-FACE t=129.03 G7: swan3 head 98 deg off the lens at t=129.03 (cone 70)",
+   "shot 11 G-FACE t=129.03 G7 number word: swan3 head 98 deg off the lens at t=129.03 (cone 45)",
+   "shot 12 G-FACE t=129.03 G7: swan3 head 96 deg off the lens at t=129.03 (cone 70)",
+   "shot 12 G-FACE t=129.03 G7 number word: swan3 head 96 deg off the lens at t=129.03 (cone 45)",
+   "shot 13 G-FACE t=129.03 G7: swan3 head 91 deg off the lens at t=129.03 (cone 70)",
+   "shot 13 G-FACE t=129.03 G7 number word: swan3 head 91 deg off the lens at t=129.03 (cone 45)",
+   "shot 14 G-FACE t=129.03 G7: swan3 head 87 deg off the lens at t=129.03 (cone 70)",
+   "shot 14 G-FACE t=129.03 G7 number word: swan3 head 87 deg off the lens at t=129.03 (cone 45)",
+   "shot 15 G-FACE t=129.03 G7: swan5 head 86 deg off the lens at t=129.03 (cone 70)",
+   "shot 15 G-FACE t=129.03 G7 number word: swan5 head 86 deg off the lens at t=129.03 (cone 45)",
+   "shot 16 G-FACE t=129.03 G7: swan5 head 96 deg off the lens at t=129.03 (cone 70)",
+   "shot 16 G-FACE t=129.03 G7 number word: swan5 head 96 deg off the lens at t=129.03 (cone 45)",
+   "shot 17 G-FACE t=129.03 G7: swan5 head 99 deg off the lens at t=129.03 (cone 70)",
+   "shot 17 G-FACE t=129.03 G7 number word: swan5 head 99 deg off the lens at t=129.03 (cone 45)",
+   "shot 18 G-FACE t=129.03 G7: swan5 head 100 deg off the lens at t=129.03 (cone 70)",
+   "shot 18 G-FACE t=129.03 G7 number word: swan5 head 100 deg off the lens at t=129.03 (cone 45)",
+   "shot 19 G-FACE t=129.03 G7: swan5 head 111 deg off the lens at t=129.03 (cone 70)",
+   "shot 19 G-FACE t=129.03 G7 number word: swan5 head 111 deg off the lens at t=129.03 (cone 45)",
+   "shot 19 G-FACE t=128.88 back view: swan5 head 119 deg away at 2 samples (first t=128.88)",
+   "shot 20 G-FACE t=129.03 G7: swan5 head 114 deg off the lens at t=129.03 (cone 70)",
+   "shot 20 G-FACE t=129.03 G7 number word: swan5 head 114 deg off the lens at t=129.03 (cone 45)",
+   "shot 20 G-FACE t=128.88 back view: swan5 head 123 deg away at 2 samples (first t=128.88)",
+   "shot 21 G-FACE t=129.03 G7: swan5 head 116 deg off the lens at t=129.03 (cone 70)",
+   "shot 21 G-FACE t=129.03 G7 number word: swan5 head 116 deg off the lens at t=129.03 (cone 45)",
+   "shot 21 G-FACE t=128.88 back view: swan5 head 126 deg away at 2 samples (first t=128.88)",
+   "shot 2 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan0 at 3 samples (first t=129.03)",
+   "shot 2 G-OCCLUDE t=129.03 G7: swan6 8/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan0 at 3 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan3 7/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 3 G-OCCLUDE t=129.03 G7: swan6 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 4 G-OCCLUDE t=129.03 G7: swan6 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan0 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan1 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan2 7/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan3 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 6 G-OCCLUDE t=129.03 G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 7 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 8 G-OCCLUDE t=129.03 G7: swan0 2/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 8 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+   "shot 8 G-OCCLUDE t=129.03 G7: swan5 8/9 points blocked by animals:swan4 at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan0 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan3 8/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan4 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 9 G-OCCLUDE t=129.03 G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 10 G-OCCLUDE t=129.03 G7: swan0 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+   "shot 10 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan0 9/9 points blocked by animals:swan1 at 3 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 11 G-OCCLUDE t=129.03 G7: swan6 6/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan0 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan1 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by mesh,animals:swan4 at 3 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan4 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan5 7/9 points blocked by mesh,animals:swan6 at 2 samples (first t=129.03)",
+   "shot 12 G-OCCLUDE t=129.03 G7: swan6 4/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 13 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 13 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+   "shot 14 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 14 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+   "shot 14 G-OCCLUDE t=129.03 G7: swan6 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan0 8/9 points blocked by mesh,animals:swan1 at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan2 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan4 3/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by animals:swan6,mesh at 2 samples (first t=129.03)",
+   "shot 15 G-OCCLUDE t=129.03 G7: swan6 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 16 G-OCCLUDE t=129.03 G7: swan0 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)",
+   "shot 17 G-OCCLUDE t=129.03 G7: swan0 8/9 points blocked by animals:swan4 at 2 samples (first t=129.03)",
+   "shot 17 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+   "shot 18 G-OCCLUDE t=129.03 G7: swan0 5/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 18 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 18 G-OCCLUDE t=129.03 G7: swan3 9/9 points blocked by animals:swan6 at 3 samples (first t=129.03)",
+   "shot 18 G-OCCLUDE t=129.03 G7: swan5 9/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 18 G-OCCLUDE t=129.03 G7: swan6 5/9 points blocked by mesh at 2 samples (first t=129.03)",
+   "shot 19 G-OCCLUDE t=129.03 G7: swan1 9/9 points blocked by animals:swan4 at 3 samples (first t=129.03)"
+  ],
+  "world": [
+   "shot 2 G-FG t=128.88 lens 1.25 m from sign-board-7 at t=128.88 (min 1.5)",
+   "shot 2 G-FG t=128.88 lens 1.20 m from mesh statics at t=128.88",
+   "shot 2 G-FG t=129.13 lens 1.25 m from sign-board-7 at t=129.13 (min 1.5)",
+   "shot 2 G-FG t=129.13 lens 1.20 m from mesh statics at t=129.13",
+   "shot 2 G-FG t=129.38 lens 1.25 m from sign-board-7 at t=129.38 (min 1.5)",
+   "shot 2 G-FG t=129.38 lens 1.20 m from mesh statics at t=129.38",
+   "shot 2 G-FG t=129.63 lens 1.25 m from sign-board-7 at t=129.63 (min 1.5)",
+   "shot 2 G-FG t=129.63 lens 1.20 m from mesh statics at t=129.63",
+   "shot 2 G-FG t=129.88 lens 1.25 m from sign-board-7 at t=129.88 (min 1.5)",
+   "shot 2 G-FG t=129.88 lens 1.20 m from mesh statics at t=129.88",
+   "shot 2 G-FG t=130.13 lens 1.25 m from sign-board-7 at t=130.13 (min 1.5)",
+   "shot 2 G-FG t=130.13 lens 1.20 m from mesh statics at t=130.13",
+   "shot 2 G-FG t=130.38 lens 1.25 m from sign-board-7 at t=130.38 (min 1.5)",
+   "shot 2 G-FG t=130.38 lens 1.20 m from mesh statics at t=130.38",
+   "shot 2 G-FG t=130.63 lens 1.25 m from sign-board-7 at t=130.63 (min 1.5)",
+   "shot 2 G-FG t=130.63 lens 1.20 m from mesh statics at t=130.63",
+   "shot 2 G-FG t=130.88 lens 1.25 m from sign-board-7 at t=130.88 (min 1.5)",
+   "shot 2 G-FG t=130.88 lens 1.20 m from mesh statics at t=130.88",
+   "shot 2 G-FG t=131.13 lens 1.25 m from sign-board-7 at t=131.13 (min 1.5)",
+   "shot 2 G-FG t=131.13 lens 1.20 m from mesh statics at t=131.13",
+   "shot 2 G-FG t=131.204 lens 1.25 m from sign-board-7 at t=131.204 (min 1.5)",
+   "shot 2 G-FG t=131.204 lens 1.20 m from mesh statics at t=131.204",
+   "shot 3 G-FG t=128.88 lens 1.36 m from sign-board-7 at t=128.88 (min 1.5)",
+   "shot 3 G-FG t=128.88 lens 1.20 m from mesh statics at t=128.88",
+   "shot 3 G-FG t=129.13 lens 1.36 m from sign-board-7 at t=129.13 (min 1.5)",
+   "shot 3 G-FG t=129.13 lens 1.20 m from mesh statics at t=129.13",
+   "shot 3 G-FG t=129.38 lens 1.36 m from sign-board-7 at t=129.38 (min 1.5)",
+   "shot 3 G-FG t=129.38 lens 1.20 m from mesh statics at t=129.38",
+   "shot 3 G-FG t=129.63 lens 1.36 m from sign-board-7 at t=129.63 (min 1.5)",
+   "shot 3 G-FG t=129.63 lens 1.20 m from mesh statics at t=129.63",
+   "shot 3 G-FG t=129.88 lens 1.36 m from sign-board-7 at t=129.88 (min 1.5)",
+   "shot 3 G-FG t=129.88 lens 1.20 m from mesh statics at t=129.88",
+   "shot 3 G-FG t=130.13 lens 1.36 m from sign-board-7 at t=130.13 (min 1.5)",
+   "shot 3 G-FG t=130.13 lens 1.20 m from mesh statics at t=130.13",
+   "shot 3 G-FG t=130.38 lens 1.36 m from sign-board-7 at t=130.38 (min 1.5)",
+   "shot 3 G-FG t=130.38 lens 1.20 m from mesh statics at t=130.38",
+   "shot 3 G-FG t=130.63 lens 1.36 m from sign-board-7 at t=130.63 (min 1.5)",
+   "shot 3 G-FG t=130.63 lens 1.20 m from mesh statics at t=130.63",
+   "shot 3 G-FG t=130.88 lens 1.36 m from sign-board-7 at t=130.88 (min 1.5)",
+   "shot 3 G-FG t=130.88 lens 1.20 m from mesh statics at t=130.88",
+   "shot 3 G-FG t=131.13 lens 1.36 m from sign-board-7 at t=131.13 (min 1.5)",
+   "shot 3 G-FG t=131.13 lens 1.20 m from mesh statics at t=131.13",
+   "shot 3 G-FG t=131.204 lens 1.36 m from sign-board-7 at t=131.204 (min 1.5)",
+   "shot 3 G-FG t=131.204 lens 1.20 m from mesh statics at t=131.204",
+   "shot 5 G-FG t=128.88 lens 0.80 m from mesh statics at t=128.88",
+   "shot 5 G-FG t=129.13 lens 0.80 m from mesh statics at t=129.13",
+   "shot 5 G-FG t=129.38 lens 0.80 m from mesh statics at t=129.38",
+   "shot 5 G-FG t=129.63 lens 0.80 m from mesh statics at t=129.63",
+   "shot 5 G-FG t=129.88 lens 0.80 m from mesh statics at t=129.88",
+   "shot 5 G-FG t=130.13 lens 0.80 m from mesh statics at t=130.13",
+   "shot 5 G-FG t=130.38 lens 0.80 m from mesh statics at t=130.38",
+   "shot 5 G-FG t=130.63 lens 0.80 m from mesh statics at t=130.63",
+   "shot 5 G-FG t=130.88 lens 0.80 m from mesh statics at t=130.88",
+   "shot 5 G-FG t=131.13 lens 0.80 m from mesh statics at t=131.13",
+   "shot 5 G-FG t=131.204 lens 0.80 m from mesh statics at t=131.204",
+   "shot 8 G-FG t=128.88 lens 0.80 m from mesh statics at t=128.88",
+   "shot 8 G-FG t=129.13 lens 0.80 m from mesh statics at t=129.13",
+   "shot 8 G-FG t=129.38 lens 0.80 m from mesh statics at t=129.38",
+   "shot 8 G-FG t=129.63 lens 0.80 m from mesh statics at t=129.63",
+   "shot 8 G-FG t=129.88 lens 0.80 m from mesh statics at t=129.88",
+   "shot 8 G-FG t=130.13 lens 0.80 m from mesh statics at t=130.13",
+   "shot 8 G-FG t=130.38 lens 0.80 m from mesh statics at t=130.38",
+   "shot 8 G-FG t=130.63 lens 0.80 m from mesh statics at t=130.63",
+   "shot 8 G-FG t=130.88 lens 0.80 m from mesh statics at t=130.88",
+   "shot 8 G-FG t=131.13 lens 0.80 m from mesh statics at t=131.13",
+   "shot 8 G-FG t=131.204 lens 0.80 m from mesh statics at t=131.204",
+   "shot 11 G-FG t=128.88 lens 0.80 m from mesh statics at t=128.88",
+   "shot 11 G-FG t=129.13 lens 0.80 m from mesh statics at t=129.13",
+   "shot 11 G-FG t=129.38 lens 0.80 m from mesh statics at t=129.38",
+   "shot 11 G-FG t=129.63 lens 0.80 m from mesh statics at t=129.63",
+   "shot 11 G-FG t=129.88 lens 0.80 m from mesh statics at t=129.88",
+   "shot 11 G-FG t=130.13 lens 0.80 m from mesh statics at t=130.13",
+   "shot 11 G-FG t=130.38 lens 0.80 m from mesh statics at t=130.38",
+   "shot 11 G-FG t=130.63 lens 0.80 m from mesh statics at t=130.63",
+   "shot 11 G-FG t=130.88 lens 0.80 m from mesh statics at t=130.88",
+   "shot 11 G-FG t=131.13 lens 0.80 m from mesh statics at t=131.13",
+   "shot 11 G-FG t=131.204 lens 0.80 m from mesh statics at t=131.204",
+   "shot 14 G-FG t=128.88 lens 0.80 m from mesh statics at t=128.88",
+   "shot 14 G-FG t=129.13 lens 0.80 m from mesh statics at t=129.13",
+   "shot 14 G-FG t=129.38 lens 0.80 m from mesh statics at t=129.38",
+   "shot 14 G-FG t=129.63 lens 0.80 m from mesh statics at t=129.63",
+   "shot 14 G-FG t=129.88 lens 0.80 m from mesh statics at t=129.88",
+   "shot 14 G-FG t=130.13 lens 0.80 m from mesh statics at t=130.13",
+   "shot 14 G-FG t=130.38 lens 0.80 m from mesh statics at t=130.38",
+   "shot 14 G-FG t=130.63 lens 0.80 m from mesh statics at t=130.63",
+   "shot 14 G-FG t=130.88 lens 0.80 m from mesh statics at t=130.88",
+   "shot 14 G-FG t=131.13 lens 0.80 m from mesh statics at t=131.13",
+   "shot 14 G-FG t=131.204 lens 0.80 m from mesh statics at t=131.204",
+   "shot 21 G-FG t=128.88 lens 1.28 m from road-bridge-rail--1 at t=128.88 (min 1.5)",
+   "shot 21 G-FG t=129.13 lens 1.28 m from road-bridge-rail--1 at t=129.13 (min 1.5)",
+   "shot 21 G-FG t=129.38 lens 1.28 m from road-bridge-rail--1 at t=129.38 (min 1.5)",
+   "shot 21 G-FG t=129.63 lens 1.28 m from road-bridge-rail--1 at t=129.63 (min 1.5)",
+   "shot 21 G-FG t=129.88 lens 1.28 m from road-bridge-rail--1 at t=129.88 (min 1.5)",
+   "shot 21 G-FG t=130.13 lens 1.28 m from road-bridge-rail--1 at t=130.13 (min 1.5)",
+   "shot 21 G-FG t=130.38 lens 1.28 m from road-bridge-rail--1 at t=130.38 (min 1.5)",
+   "shot 21 G-FG t=130.63 lens 1.28 m from road-bridge-rail--1 at t=130.63 (min 1.5)",
+   "shot 21 G-FG t=130.88 lens 1.28 m from road-bridge-rail--1 at t=130.88 (min 1.5)",
+   "shot 21 G-FG t=131.13 lens 1.28 m from road-bridge-rail--1 at t=131.13 (min 1.5)",
+   "shot 21 G-FG t=131.204 lens 1.28 m from road-bridge-rail--1 at t=131.204 (min 1.5)"
+  ],
+  "direction": [
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Llo vs P/group/Llo)",
+   "shot 7 G-SAME t= like the previous shot in 2 of family/size/side (P/group/Clo vs P/group/Llo)",
+   "shot 8 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+   "shot 9 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+   "shot 10 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+   "shot 11 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+   "shot 12 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Clo vs P/group/Clo)",
+   "shot 13 G-SAME t= like the previous shot in 2 of family/size/side (P/group/Rlo vs P/group/Clo)",
+   "shot 14 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 15 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 16 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 17 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 18 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 19 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 20 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)",
+   "shot 21 G-SAME t= like the previous shot in 3 of family/size/side (P/group/Rlo vs P/group/Rlo)"
+  ]
+ }
+}

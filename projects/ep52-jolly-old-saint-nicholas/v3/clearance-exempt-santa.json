@@ -1,0 +1,82 @@
+[
+ [
+  "santa",
+  "hearth breast",
+  1.1,
+  2.05,
+  "Santa descends the flue straight down at x 2.3, z -2.85 (back of the hearth) inside the chimney breast; the flue is not modelled as a hole",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  1.1,
+  2.05,
+  "flue descent: lintel/mantel boxes are crossed by the vertical flue only; he is below them (crouched) before he moves forward",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  1.1,
+  2.05,
+  "flue descent (same)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "ceiling",
+  1.1,
+  2.05,
+  "flue descent above the ceiling plane",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "back wall",
+  1.1,
+  2.05,
+  "flue descent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth breast",
+  143.1,
+  144.9,
+  "Santa climbs back up the flue",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  143.1,
+  144.9,
+  "flue ascent (same flue slot at the back of the hearth)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "ceiling",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "back wall",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ]
+]

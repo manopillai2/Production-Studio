@@ -1,0 +1,60 @@
+shot 47 GG azf 131 ext 13.5
+  a116 d14.0 f34 52.8 {"COUNT":7,"FACE":4,"OCCLUDE":6,"ENCLOSURE":3,"BOARD":20,"SAME":1}
+  a116 d14.0 f34 52.8 {"COUNT":7,"FACE":4,"OCCLUDE":6,"ENCLOSURE":3,"BOARD":20,"SAME":1}
+  a116 d14.0 f34 52.8 {"COUNT":7,"FACE":4,"OCCLUDE":6,"ENCLOSURE":3,"BOARD":20,"SAME":1}
+  a131 d14.0 f34 54.3 {"COUNT":7,"FACE":4,"OCCLUDE":9,"ENCLOSURE":3,"BOARD":20,"SAME":1}
+shot 46 G azf 0 ext 1.9
+  a0 d3.7 f34 0.2 {"SAME":1}
+  a-30 d3.7 f34 5.8 {"BOARD":8,"SAME":1}
+  a-15 d3.7 f34 5.8 {"BOARD":8,"SAME":1}
+  a-30 d2.4 f34 14.2 {"FG":8,"SAME":1}
+shot 45 G azf 26 ext 3.8
+  a41 d4.6 f34 0.2 {"SAME":1}
+  a41 d5.7 f34 0.2 {"SAME":1}
+  a-19 d4.6 f34 10.5 {"FACE":1}
+  a11 d4.6 f34 10.7 {"OCCLUDE":1,"SAME":1}
+shot 44 G azf 5 ext 2.3
+  a50 d3.6 f34 11.7 {"FACE":3,"SAME":1}
+  a-40 d2.9 f34 12.0 {"FACE":4}
+  a35 d2.9 f34 21.7 {"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-10 d2.9 f34 22.2 {"FACE":3,"OCCLUDE":1,"SAME":1}
+shot 43 G azf -14 ext 14.5
+  a-59 d14.0 f34 28.8 {"COUNT":8,"OCCLUDE":8,"BOARD":12}
+  a-59 d14.0 f34 29.0 {"COUNT":8,"OCCLUDE":8,"BOARD":12,"SAME":1}
+  a-59 d14.0 f34 29.0 {"COUNT":8,"OCCLUDE":8,"BOARD":12,"SAME":1}
+  a-14 d14.0 f34 33.1 {"COUNT":8,"OCCLUDE":8,"FACE":1,"SAME":1}
+shot 38 G azf -114 ext 1.7
+  a-129 d3.3 f34 0.2 {"SAME":1}
+  a-129 d2.6 f34 10.7 {"FACE":1,"SAME":1}
+  a-144 d3.3 f34 11.2 {"FACE":2,"SAME":1}
+  a-99 d2.1 f34 11.2 {"FACE":2,"SAME":1}
+shot 37 G azf -63 ext 1.0
+  a-18 d2.2 f34 11.2 {"FACE":2,"SAME":1}
+  a-18 d2.8 f34 23.7 {"FG":5,"FACE":2,"SAME":1}
+  a-33 d2.2 f34 25.7 {"FG":9,"FACE":2,"SAME":1}
+  a-18 d1.8 f34 25.7 {"FG":9,"FACE":2,"SAME":1}
+shot 36 G azf 0 ext 1.9
+  a0 d3.7 f34 0.2 {"SAME":1}
+  a-30 d3.7 f34 5.6 {"BOARD":7,"SAME":1}
+  a-15 d3.7 f34 5.6 {"BOARD":7,"SAME":1}
+  a-30 d2.9 f34 13.7 {"FG":7,"SAME":1}
+shot 35 G azf 27 ext 3.8
+  a42 d4.6 f34 0.2 {"SAME":1}
+  a42 d5.7 f34 0.2 {"SAME":1}
+  a-18 d4.6 f34 10.5 {"FACE":1}
+  a27 d4.6 f34 10.7 {"OCCLUDE":1,"SAME":1}
+shot 34 G azf -5 ext 8.3
+  a10 d10.2 f34 27.0 {"COUNT":7,"OCCLUDE":7,"BOARD":6,"SAME":1}
+  a-35 d14.0 f34 32.3 {"COUNT":7,"OCCLUDE":7,"FACE":1,"SAME":1}
+  a-20 d14.0 f34 32.3 {"COUNT":7,"OCCLUDE":7,"FACE":1,"SAME":1}
+  a-50 d10.2 f34 32.6 {"COUNT":7,"FACE":2,"OCCLUDE":7}
+shot 29 G azf -109 ext 1.7
+  a-124 d2.6 f34 0.2 {"SAME":1}
+  a-94 d2.1 f34 0.2 {"SAME":1}
+  a-79 d2.1 f34 10.7 {"FACE":1,"SAME":1}
+  a-124 d2.1 f34 13.2 {"FG":6,"SAME":1}
+shot 28 G azf -63 ext 1.0
+  a-18 d2.2 f34 11.2 {"FACE":2,"SAME":1}
+  a-63 d2.8 f34 23.7 {"FG":5,"OCCLUDE":2,"SAME":1}
+  a-18 d2.8 f34 23.7 {"FG":5,"FACE":2,"SAME":1}
+  a-48 d2.8 f34 25.7 {"FG":10,"OCCLUDE":1,"SAME":1}

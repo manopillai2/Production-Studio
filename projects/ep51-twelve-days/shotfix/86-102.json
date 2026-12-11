@@ -1,0 +1,697 @@
+{
+ "86": {
+  "toy": {
+   "from": [
+    8,
+    6.3,
+    -25
+   ],
+   "look": [
+    8,
+    6.5,
+    -33.2
+   ],
+   "fov": 38,
+   "to": [
+    8.9,
+    6.3,
+    -24.4
+   ],
+   "look2": [
+    8.4,
+    6.5,
+    -33.2
+   ]
+  },
+  "note": "pipers in front of their dome with sign 11 at the left; lower third; slow pull-back"
+ },
+ "87": {
+  "toy": {
+   "from": [
+    5,
+    7.4,
+    -18
+   ],
+   "look": [
+    -8.2,
+    5.9,
+    -27.5
+   ],
+   "fov": 29
+  },
+  "note": "barn blocks the south; SE long lens clears its corner and shows all 10 lords on the green field with sign 10 and kids at the right"
+ },
+ "88": {
+  "toy": {
+   "from": [
+    7.5,
+    9.8,
+    -12.3
+   ],
+   "look": [
+    7.5,
+    5.2,
+    -21
+   ],
+   "fov": 32
+  },
+  "note": "high 3/4 (T) over the front dance poles; all 9 ladies and faces, bunting below the lens line"
+ },
+ "89": {
+  "toy": {
+   "from": [
+    -9.1,
+    4.6,
+    -6.3
+   ],
+   "look": [
+    -9.1,
+    4.15,
+    -15.8
+   ],
+   "fov": 42
+  },
+  "note": "8 maids + 8 cows full row at adult eye height, barn as backdrop"
+ },
+ "90": {
+  "toy": {
+   "from": [
+    6.3,
+    3.3,
+    -2.8
+   ],
+   "look": [
+    7.3,
+    2,
+    -8.2
+   ],
+   "fov": 44
+  },
+  "note": "7 swans fully on the pond, closer, sign 7 edge"
+ },
+ "91": {
+  "toy": {
+   "from": [
+    -6.2,
+    1.6,
+    1.4
+   ],
+   "look": [
+    -6.2,
+    1,
+    -3.6
+   ],
+   "fov": 36
+  },
+  "note": "6 geese + sign 6 (face) lower, less empty ground"
+ },
+ "92": {
+  "toy": {
+   "from": [
+    0.6,
+    2.1,
+    5.4
+   ],
+   "look": [
+    0.8,
+    1,
+    1.6
+   ],
+   "fov": 34,
+   "to": [
+    0.4,
+    2.1,
+    4.7
+   ],
+   "look2": [
+    0.7,
+    1,
+    1.6
+   ]
+  },
+  "note": "camera lifted over the north fence pickets; 5 rings clear with sign 5"
+ },
+ "93": {
+  "toy": {
+   "from": [
+    5.7,
+    1.25,
+    11
+   ],
+   "look": [
+    5,
+    0.95,
+    6.8
+   ],
+   "fov": 33
+  },
+  "note": "from the south: 4 colly birds facing the lens, sign 4 beside (was a giant sign filling the frame)"
+ },
+ "94": {
+  "toy": {
+   "from": [
+    1.8,
+    0.85,
+    12.6
+   ],
+   "look": [
+    5.3,
+    0.4,
+    11.4
+   ],
+   "fov": 33,
+   "to": [
+    2.4,
+    0.85,
+    12.3
+   ],
+   "look2": [
+    5.5,
+    0.4,
+    11.4
+   ]
+  },
+  "note": "3 hens facing west toward the lens at hen height, coop behind"
+ },
+ "95": {
+  "toy": {
+   "from": [
+    -0.3,
+    1.75,
+    10.9
+   ],
+   "look": [
+    0.2,
+    1.55,
+    8.45
+   ],
+   "fov": 30
+  },
+  "note": "2 doves close on the dovecote, sign 2 out of the way"
+ },
+ "96": {
+  "toy": {
+   "from": [
+    0.8,
+    1.9,
+    10
+   ],
+   "look": [
+    -2.4,
+    1.7,
+    10.4
+   ],
+   "fov": 30,
+   "to": [
+    1.9,
+    2.5,
+    10.8
+   ],
+   "look2": [
+    -2.2,
+    1.55,
+    10.2
+   ],
+   "fov2": 31
+  },
+  "note": "partridge on its branch seen from the east, sign 1 lantern no longer in front (it sat on the SE line of sight); slow pull-back"
+ },
+ "97": {
+  "toy": {
+   "from": [
+    16,
+    24,
+    40
+   ],
+   "look": [
+    -2,
+    0,
+    -6
+   ],
+   "fov": 45,
+   "to": [
+    4,
+    50,
+    40
+   ],
+   "look2": [
+    -1.5,
+    0,
+    -8
+   ],
+   "fov2": 46
+  },
+  "note": "review crane from SE so the partridge stays visible beside the canopy"
+ },
+ "98": {
+  "toy": {
+   "from": [
+    0.6,
+    7.2,
+    -23.8
+   ],
+   "look": [
+    0.6,
+    6.1,
+    -33
+   ],
+   "fov": 38
+  },
+  "note": "12 drummers on the stage, field pole moved out of frame; sled small at the right (boarding is far away)"
+ },
+ "99": {
+  "toy": {
+   "keys": [
+    {
+     "t": 290,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 290.2,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 290.4,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 290.6,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 290.8,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 291,
+     "from": [
+      0.052,
+      6.153,
+      -24.435
+     ],
+     "look": [
+      2.6,
+      6.15,
+      -30.6
+     ],
+     "fov": 36
+    },
+    {
+     "t": 291.2,
+     "from": [
+      0.095,
+      6.154,
+      -24.444
+     ],
+     "look": [
+      2.586,
+      6.15,
+      -30.518
+     ],
+     "fov": 36
+    },
+    {
+     "t": 291.4,
+     "from": [
+      0.203,
+      6.153,
+      -24.437
+     ],
+     "look": [
+      2.545,
+      6.15,
+      -30.272
+     ],
+     "fov": 36
+    },
+    {
+     "t": 291.6,
+     "from": [
+      0.345,
+      6.145,
+      -24.365
+     ],
+     "look": [
+      2.477,
+      6.15,
+      -29.862
+     ],
+     "fov": 36
+    },
+    {
+     "t": 291.8,
+     "from": [
+      0.491,
+      6.122,
+      -24.179
+     ],
+     "look": [
+      2.381,
+      6.144,
+      -29.288
+     ],
+     "fov": 36
+    },
+    {
+     "t": 292,
+     "from": [
+      0.617,
+      6.074,
+      -23.793
+     ],
+     "look": [
+      2.258,
+      6.124,
+      -28.55
+     ],
+     "fov": 36
+    },
+    {
+     "t": 292.2,
+     "from": [
+      0.7,
+      5.999,
+      -23.232
+     ],
+     "look": [
+      2.108,
+      6.084,
+      -27.648
+     ],
+     "fov": 36
+    },
+    {
+     "t": 292.4,
+     "from": [
+      0.705,
+      5.88,
+      -22.405
+     ],
+     "look": [
+      1.93,
+      6.013,
+      -26.582
+     ],
+     "fov": 36
+    },
+    {
+     "t": 292.6,
+     "from": [
+      0.604,
+      5.701,
+      -21.266
+     ],
+     "look": [
+      1.726,
+      5.904,
+      -25.357
+     ],
+     "fov": 36
+    }
+   ]
+  },
+  "note": "cam waits 6.5 m ahead of the sled (west of the path), then eases to the 4.2 m lead of shot 100 as it pushes off; drummers and dome behind"
+ },
+ "100": {
+  "toy": {
+   "keys": [
+    {
+     "t": 292.6,
+     "from": [
+      0.604,
+      5.701,
+      -21.266
+     ],
+     "look": [
+      1.726,
+      5.904,
+      -25.357
+     ],
+     "fov": 36
+    },
+    {
+     "t": 293,
+     "from": [
+      0.285,
+      5.24,
+      -18.712
+     ],
+     "look": [
+      1.351,
+      5.59,
+      -22.812
+     ],
+     "fov": 36
+    },
+    {
+     "t": 293.4,
+     "from": [
+      -0.034,
+      4.719,
+      -16.158
+     ],
+     "look": [
+      1.032,
+      5.178,
+      -20.258
+     ],
+     "fov": 36
+    },
+    {
+     "t": 293.8,
+     "from": [
+      -0.214,
+      4.15,
+      -13.559
+     ],
+     "look": [
+      0.713,
+      4.69,
+      -17.704
+     ],
+     "fov": 36
+    },
+    {
+     "t": 294.2,
+     "from": [
+      -0.385,
+      3.573,
+      -10.991
+     ],
+     "look": [
+      0.443,
+      4.15,
+      -15.145
+     ],
+     "fov": 36
+    },
+    {
+     "t": 294.6,
+     "from": [
+      0.009,
+      2.998,
+      -8.387
+     ],
+     "look": [
+      0.272,
+      3.58,
+      -12.577
+     ],
+     "fov": 36
+    },
+    {
+     "t": 295,
+     "from": [
+      0.755,
+      2.473,
+      -5.863
+     ],
+     "look": [
+      0.101,
+      3.004,
+      -10.009
+     ],
+     "fov": 36
+    },
+    {
+     "t": 295.4,
+     "from": [
+      0.952,
+      1.994,
+      -3.296
+     ],
+     "look": [
+      0.081,
+      2.446,
+      -7.442
+     ],
+     "fov": 36
+    },
+    {
+     "t": 295.8,
+     "from": [
+      1.856,
+      1.714,
+      -1.557
+     ],
+     "look": [
+      0.279,
+      1.931,
+      -4.876
+     ],
+     "fov": 36
+    },
+    {
+     "t": 296.2,
+     "from": [
+      3.812,
+      1.386,
+      0.514
+     ],
+     "look": [
+      0.476,
+      1.48,
+      -2.309
+     ],
+     "fov": 36
+    },
+    {
+     "t": 296.6,
+     "from": [
+      3.699,
+      1.264,
+      3.118
+     ],
+     "look": [
+      2.214,
+      1.087,
+      -0.522
+     ],
+     "fov": 36
+    },
+    {
+     "t": 297,
+     "from": [
+      3.391,
+      1.102,
+      5.635
+     ],
+     "look": [
+      3.514,
+      0.973,
+      1.502
+     ],
+     "fov": 36
+    },
+    {
+     "t": 297.4,
+     "from": [
+      2.807,
+      1.1,
+      8.136
+     ],
+     "look": [
+      3.786,
+      0.803,
+      4.058
+     ],
+     "fov": 36
+    }
+   ]
+  },
+  "note": "lead track: path point 4.2 m ahead of the sled (never faster than the sled, peak 6.4 m/s), 0.55 m west then through the gate; faces to the lens"
+ },
+ "101": {
+  "toy": {
+   "from": [
+    0.2,
+    1.1,
+    15.8
+   ],
+   "look": [
+    2.6,
+    0.9,
+    11.4
+   ],
+   "fov": 40
+  },
+  "note": "sled arrives toward the lens; stop 299.6; partridge flies in from the left and lands on the hat at 300.0; signs 2 and 3 flank"
+ },
+ "102": {
+  "toy": {
+   "from": [
+    0.2,
+    1.1,
+    15.8
+   ],
+   "look": [
+    2.6,
+    0.9,
+    11.4
+   ],
+   "fov": 40,
+   "to": [
+    4,
+    50,
+    40
+   ],
+   "look2": [
+    -1.5,
+    0,
+    -8
+   ],
+   "fov2": 44
+  },
+  "note": "crane up from the hat shot (continuous with 101) to the high wide of all 78"
+ }
+}

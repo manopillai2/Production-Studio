@@ -1,0 +1,28 @@
+{
+ "name": "baby",
+ "label": "baby",
+ "height": 0.52,
+ "headRatio": 0.5,
+ "build": 2.0,
+ "hipRatio": 0.22,
+ "sleeves": "long",
+ "eyeSize": 1.15,
+ "colors": {
+  "skin": "#f4cdb8",
+  "noseSkin": "#eeb09e",
+  "hair": "#d9b98a",
+  "brow": "#e0c8a2",
+  "eyes": "#4a6a8a",
+  "top": "#f3efe6",
+  "bottom": "#f3efe6",
+  "shoes": "#f3efe6",
+  "accent": "#ffffff",
+  "lips": "#d77f78",
+  "cheek": "#f79f92",
+  "lash": "#9a7a5a"
+ },
+ "v2": {
+  "kind": "baby",
+  "handChub": 1.3
+ }
+}

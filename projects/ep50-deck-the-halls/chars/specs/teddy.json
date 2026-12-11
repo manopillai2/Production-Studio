@@ -1,0 +1,31 @@
+{
+ "name": "teddy",
+ "label": "Teddy",
+ "height": 1.24,
+ "headRatio": 0.36,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 1.08,
+ "build": 0.9,
+ "colors": {
+  "skin": "#ffd9c4",
+  "noseSkin": "#f7b79c",
+  "hair": "#d9783a",
+  "brow": "#c0662c",
+  "eyes": "#4a7a3a",
+  "top": "#2f9a52",
+  "bottom": "#2a3a6a",
+  "shoes": "#8a4a2a",
+  "accent": "#d8323c",
+  "lips": "#d9707a",
+  "cheek": "#ff9d8d"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "hat": "#d8323c",
+  "band": true,
+  "trimColour": "#f7f4ee"
+ }
+}

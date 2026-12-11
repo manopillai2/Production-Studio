@@ -11,7 +11,11 @@ if (!role || !projectDir || !objective) { console.error('usage: context.mjs <rol
 const opt = (k) => { const i = rest.indexOf(`--${k}`); return i >= 0 ? rest[i + 1] : ''; };
 const cfg = config(); const R = cfg.roles[role]; if (!R) { console.error(`unknown role ${role}; roles: ${Object.keys(cfg.roles).join(', ')}`); process.exit(2); }
 const read = (f) => { try { return fs.readFileSync(path.join(ROOT, f), 'utf8'); } catch { return ''; } };
-const always = (read('docs/learnings/INDEX.md').split('## Always true')[1] || '').split('\n## ')[0].trim();
+// Only the rules of the stages this role works in (docs/learnings/INDEX.md is tagged by stage), with their ids so the helper can cite them.
+const ROLE_STAGES = { creative_director: ['always', 'plan', 'assets', 'build', 'rework'], artistic_reviewer: ['always', 'build', 'check'], technical_architect: ['always', 'build', 'check'], qa_runner: ['check'], assistant: ['always'], log_searcher: ['always'] };
+const { load: loadRules, pick: pickRules, fmt: fmtRule } = await import('../learnings/lib.mjs');
+const allRules = loadRules().rules;
+const always = (ROLE_STAGES[role] ? pickRules(allRules, ROLE_STAGES[role]) : allRules).map((r) => `- ${fmtRule(r)}`).join('\n');
 const standardsHeads = read('docs/standards/STUDIO-STANDARDS.md').split('\n').filter((l) => l.startsWith('## ')).join('\n');
 const proj = path.isAbsolute(projectDir) ? projectDir : path.join(ROOT, projectDir);
 const projFiles = fs.existsSync(proj) ? fs.readdirSync(proj, { recursive: true }).filter((f) => /\.(md|json|mjs|js)$/.test(f) && !/node_modules|handoffs/.test(f)).slice(0, 60) : [];
@@ -38,7 +42,8 @@ const md = `# Handoff ${id}
 ${mode ? `| Direction mode | ${mode} |
 ` : ''}| Cost boundary | ${meshy} Claude: one focused pass; do not loop or re-plan settled decisions. |
 
-## Mandatory rules (copied from docs/learnings/INDEX.md "Always true"; they override anything below)
+## Mandatory rules (from docs/learnings/INDEX.md, the stages of this role; they override anything below)
+In your reply, under Evidence, list the rule ids you applied and how. Detail on a rule: Grep in docs/learnings/ (or: node tools/learnings/find.mjs <words>).
 ${always}
 
 ## Studio standards (docs/standards/STUDIO-STANDARDS.md; open the sections you need)

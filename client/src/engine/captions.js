@@ -197,7 +197,50 @@ export function brandCard(ctx, w, h, { text, k, out, greeting = false }) {
   });
   ctx.restore();
 }
+if (typeof window !== 'undefined') window.__drawNumberBadge = (...args) => drawNumberBadge(...args);
 if (typeof window !== 'undefined') window.__drawOverlay = (...args) => drawOverlay(...args); // for the preview check tools
+
+/**
+ * Counting badge (opt-in: look.number_cues = [[t0, t1, n], ...]): the number the lyric is saying pops into the top-right
+ * corner in its own colour, sparkles, and bursts away. Learning aid for children (ep 51 Twelve Days). k = seconds in.
+ */
+const NUM_COLORS = { 1: '#ff4d5a', 2: '#ff9a1f', 3: '#ffd23f', 4: '#4cc38a', 5: '#19c3c3', 6: '#3a8dff', 7: '#7a6cff', 8: '#b45cff', 9: '#ff5fa8', 10: '#9be22b', 11: '#2ec4ff', 12: '#ff6b35' };
+const NUM_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+function sparkle(ctx, x, y, r, rot, color) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.fillStyle = color; ctx.beginPath();
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * 0.28 : r; ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); }
+  ctx.closePath(); ctx.fill(); ctx.restore();
+}
+export function drawNumberBadge(ctx, w, h, t, cues, o = {}) { // o: { cx, cy, r } in px (Shorts place it in the portrait safe zone)
+  const c = (cues || []).find((q) => t >= q[0] && t < q[1]); if (!c) return;
+  const [t0, t1, n] = c; const k = t - t0, left = t1 - t; const col = NUM_COLORS[n] || '#ff7a59';
+  const pop = k < 0.32 ? easeOutBack(clamp01(k / 0.32)) : 1;
+  const out = left < 0.4 ? clamp01(left / 0.4) : 1; // the last 0.4 s: it sparkles, swells and fades
+  const bob = 1 + 0.035 * Math.sin(k * 7);
+  const R = (o.r || w * 0.062) * pop * bob * (out < 1 ? 1 + 0.35 * (1 - out) : 1);
+  const cx = o.cx ?? w * 0.905, cy = o.cy ?? h * 0.2; if (R < 1) return;
+  ctx.save(); ctx.globalAlpha = out;
+  // soft glow and drop shadow
+  const g = ctx.createRadialGradient(cx, cy, R * 0.6, cx, cy, R * 1.9); g.addColorStop(0, col + 'aa'); g.addColorStop(1, col + '00'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 1.9, 0, Math.PI * 2); ctx.fill();
+  ctx.shadowColor = 'rgba(43,33,64,0.45)'; ctx.shadowBlur = R * 0.25; ctx.shadowOffsetY = R * 0.09;
+  ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill(); ctx.shadowColor = 'transparent';
+  const g2 = ctx.createLinearGradient(cx, cy - R, cx, cy + R); g2.addColorStop(0, col); g2.addColorStop(1, '#2b2140'); // colour fading to deep blue
+  ctx.fillStyle = col; ctx.beginPath(); ctx.arc(cx, cy, R * 0.88, 0, Math.PI * 2); ctx.fill();
+  ctx.globalAlpha = out * 0.28; ctx.fillStyle = g2; ctx.beginPath(); ctx.arc(cx, cy, R * 0.88, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = out;
+  ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.ellipse(cx - R * 0.2, cy - R * 0.5, R * 0.45, R * 0.2, -0.5, 0, Math.PI * 2); ctx.fill();
+  const txt = String(n); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `800 ${Math.round(R * (txt.length > 1 ? 1.12 : 1.42))}px ${BRAND_FONT}`;
+  ctx.lineJoin = 'round'; ctx.lineWidth = R * 0.14; ctx.strokeStyle = '#2b2140'; ctx.strokeText(txt, cx, cy + R * 0.06); ctx.fillStyle = '#ffffff'; ctx.fillText(txt, cx, cy + R * 0.06);
+  // the number word under the badge, so children can read it too
+  const wd = NUM_WORDS[n]; if (wd) { ctx.font = `800 ${Math.round(R * 0.36)}px ${BRAND_FONT}`; ctx.lineWidth = R * 0.1; ctx.strokeStyle = '#2b2140'; ctx.strokeText(wd, cx, cy + R * 1.38); ctx.fillStyle = '#ffffff'; ctx.fillText(wd, cx, cy + R * 1.38); }
+  // sparkles: a ring pops with the badge, a burst leaves with it
+  const ring = k < 0.7 ? 1 - k / 0.7 : 0, burst = left < 0.4 ? 1 - left / 0.4 : 0;
+  for (let i = 0; i < 8; i++) {
+    const a = i * Math.PI / 4 + 0.4;
+    if (ring > 0) { const d = R * (1.15 + 0.5 * (1 - ring)); sparkle(ctx, cx + Math.cos(a) * d, cy + Math.sin(a) * d, R * 0.2 * ring, k * 3 + i, i % 2 ? '#fff3a8' : '#ffffff'); }
+    if (burst > 0) { const d = R * (1.1 + 1.0 * burst); ctx.globalAlpha = (1 - burst) * out + 0.0; sparkle(ctx, cx + Math.cos(a + 0.2) * d, cy + Math.sin(a + 0.2) * d, R * 0.26 * (1 - 0.5 * burst), burst * 4 + i, i % 2 ? '#ffe36b' : col); }
+  }
+  ctx.restore();
+}
 
 /**
  * Draw everything that sits on top of the 3D picture at song time t.
@@ -223,5 +266,6 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });
+  if (look.number_cues) drawNumberBadge(ctx, w, h, t, look.number_cues);
   if (look.watermark) drawWatermark(ctx, w, h);
 }

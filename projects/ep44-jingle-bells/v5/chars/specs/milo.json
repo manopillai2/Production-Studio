@@ -1,0 +1,99 @@
+{
+ "name": "milo",
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "seed": 22,
+ "macro": {
+  "gender": 1,
+  "age": 0.06,
+  "height": 0.68,
+  "muscle": 0.55,
+  "weight": 0.75,
+  "proportions": 0.45,
+  "race": {
+   "asian": 0.9,
+   "caucasian": 0.1,
+   "african": 0
+  }
+ },
+ "targets": {
+  "ears/l-ear-scale-incr": 0.5,
+  "ears/r-ear-scale-incr": 0.5,
+  "eyes/l-eye-scale-incr": 1.3,
+  "eyes/r-eye-scale-incr": 1.3,
+  "mouth/mouth-angles-up": 0.6,
+  "cheek/l-cheek-volume-incr": 0.55,
+  "cheek/r-cheek-volume-incr": 0.55,
+  "eyes/l-eye-height2-incr": 0.55,
+  "eyes/r-eye-height2-incr": 0.55,
+  "head/head-age-decr": 0.3,
+  "head/head-round": 0.8,
+  "nose/nose-scale-vert-decr": 0.35,
+  "nose/nose-scale-horiz-decr": 0.12,
+  "nose/nose-point-up": 0.45,
+  "chin/chin-height-decr": 0.3,
+  "chin/chin-prominent-decr": 0.15,
+  "mouth/mouth-scale-horiz-decr": 0.06,
+  "forehead/forehead-scale-vert-incr": 0.2
+ },
+ "skin": "young_asian_male/young_asian_male.mhmat",
+ "hair": "short04/short04.mhclo",
+ "tints": {
+  "hair": "#171210"
+ },
+ "wardrobe": {
+  "coat": {
+   "colour": "#F28C28",
+   "kind": "weave",
+   "sheen": 0.4,
+   "sheenColour": "#9fe0b6"
+  },
+  "trousers": {
+   "colour": "#345a78",
+   "kind": "weave"
+  },
+  "skirt": {
+   "drop": 0.3,
+   "flare": 0.065
+  },
+  "buttons": {
+   "colour": "#E5B83B",
+   "rough": 0.5,
+   "sheen": 0,
+   "columns": [
+    0
+   ],
+   "count": 3,
+   "toggle": 0.018
+  },
+  "boots": {
+   "colour": "#2f6d8c",
+   "rough": 0.28,
+   "sheen": 0
+  },
+  "bootTop": 0.72,
+  "mittens": {
+   "colour": "#12a5a0",
+   "kind": "knit"
+  },
+  "cuffs": {
+   "colour": "#e9e4da",
+   "kind": "knit"
+  },
+  "hat": {
+   "colour": "#12a5a0",
+   "kind": "knit"
+  },
+  "hatTrim": {
+   "colour": "#eee6d4",
+   "sheen": 0.6
+  },
+  "flaps": true
+ },
+ "blush": {
+  "colour": "#e8706a",
+  "amount": 0.35
+ }
+}

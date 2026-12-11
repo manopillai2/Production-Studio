@@ -1,0 +1,23 @@
+{
+ "name": "puppy",
+ "label": "Puppy",
+ "animal": "puppy",
+ "height": 0.58,
+ "headRatio": 0.45,
+ "collar": true,
+ "colors": {
+  "skin": "#e3a45c",
+  "muzzle": "#fdf0dc",
+  "ears": "#9a5f33",
+  "top": "#e3a45c",
+  "bottom": "#e3a45c",
+  "shoes": "#fdf0dc",
+  "tail": "#e3a45c",
+  "eyes": "#5a3418",
+  "brow": "#8a5630",
+  "nose": "#3a2320",
+  "accent": "#d4202f",
+  "cheek": "#f4947a"
+ },
+ "body": "quad"
+}

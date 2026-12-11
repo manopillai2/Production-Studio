@@ -1,0 +1,51 @@
+{
+  "film": "jingle-bells",
+  "episode": 49,
+  "introOffset": 5,
+  "source_srt": "storage/media/exports/episode-49/final/jingle-bells-v5-FINAL-4k.srt",
+  "audio": "storage/media/episode/49/1796753933319-Jingle_Bells.mp3",
+  "shorts": [
+    {
+      "id": 1,
+      "slug": "dashing-through-the-snow",
+      "title": "Dashing Through the Snow",
+      "film_start": 17.55,
+      "film_end": 43.1,
+      "lead": 0
+    },
+    {
+      "id": 2,
+      "slug": "jingle-bells-chorus-sing-along",
+      "title": "Jingle Bells Chorus Sing-Along",
+      "film_start": 43.95,
+      "film_end": 69.1
+    },
+    {
+      "id": 3,
+      "slug": "oops-the-sleigh-tipped-over",
+      "title": "Oops! The Sleigh Tipped Over",
+      "film_start": 85.5,
+      "film_end": 111
+    },
+    {
+      "id": 4,
+      "slug": "race-through-the-snow",
+      "title": "Race Through the Snow",
+      "film_start": 118.5,
+      "film_end": 134.4
+    },
+    {
+      "id": 5,
+      "slug": "merry-christmas-finale",
+      "title": "Merry Christmas Finale",
+      "film_start": 134.4,
+      "film_end": 149.2,
+      "extraCaption": {
+        "text": "Merry Christmas, everyone! 🎄",
+        "film_from": 145,
+        "film_to": 148.9
+      }
+    }
+  ],
+  "approved_words": "Okay. These are my feedback for version 2, and you can give me the version 3, which should be ready for me to upload. So give me with better highest quality possible for shots. (user, 10 Dec 2026)"
+}

@@ -1,0 +1,2393 @@
+{
+ "1": {
+  "fails": [
+   "FACE",
+   "ENTRY"
+  ],
+  "detail": [
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 178 deg off the lens at t=0.12 (cone 70)",
+    "w": 59.85947728595079,
+    "soft": false,
+    "t": 0.12
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids ordinal word: poppy head 178 deg off the lens at t=2.74 (cone 55)",
+    "w": 67.4465826434659,
+    "soft": false,
+    "t": 2.74
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: juno head 148 deg away at 19 samples (first t=0)",
+    "w": 33,
+    "soft": false,
+    "t": 0
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: poppy head 178 deg away at 19 samples (first t=0)",
+    "w": 33,
+    "soft": false,
+    "t": 0
+   },
+   {
+    "w": 40,
+    "soft": false,
+    "g": "G-ENTRY",
+    "msg": "cow0 (group 8) already in frame at the first frame (arrives at 0.00): must enter across a frame edge",
+    "t": 0
+   }
+  ],
+  "liveSamples": 25,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.8371359993421656
+  }
+ },
+ "2": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=4.447",
+    "w": 25,
+    "soft": false,
+    "t": 4.447
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=4.947",
+    "w": 25,
+    "soft": false,
+    "t": 4.947
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=5.197",
+    "w": 25,
+    "soft": false,
+    "t": 5.197
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=5.447",
+    "w": 25,
+    "soft": false,
+    "t": 5.447
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=5.697",
+    "w": 25,
+    "soft": false,
+    "t": 5.697
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=5.947",
+    "w": 25,
+    "soft": false,
+    "t": 5.947
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=6.197",
+    "w": 25,
+    "soft": false,
+    "t": 6.197
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=6.447",
+    "w": 25,
+    "soft": false,
+    "t": 6.447
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=6.697",
+    "w": 25,
+    "soft": false,
+    "t": 6.697
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=6.842",
+    "w": 25,
+    "soft": false,
+    "t": 6.842
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 71 px tall (min size) at 2 samples (first t=4.597)",
+    "w": 10,
+    "soft": false,
+    "t": 4.597
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 57 px tall (min size) at 2 samples (first t=4.597)",
+    "w": 10,
+    "soft": false,
+    "t": 4.597
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 33 px tall (min size) at 2 samples (first t=4.597)",
+    "w": 10,
+    "soft": false,
+    "t": 4.597
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: juno head 135 deg off the lens at t=6.842 (cone 70)",
+    "w": 38.34486169126603,
+    "soft": false,
+    "t": 6.842
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: poppy 6/9 points blocked by mesh,sign-board-1 at 1 samples (first t=4.597)",
+    "w": 28,
+    "soft": false,
+    "t": 4.597
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": juno head 130 deg off the lens at t=6.4 (cone 55)",
+    "w": 43.26431489976156,
+    "soft": false,
+    "t": 6.4
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: partridge0 outside the 4% margin at 4/7 samples (first t=5.447)",
+    "w": 17.428571428571427,
+    "soft": false,
+    "t": 5.447
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: partridge0 head 105 deg off the lens at t=6.842 (cone 70)",
+    "w": 23.62692568300058,
+    "soft": false,
+    "t": 6.842
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: partridge0 head 105 deg away at 2 samples (first t=6.697)",
+    "w": 16,
+    "soft": false,
+    "t": 6.697
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.42) at t=4.447",
+    "w": 18,
+    "soft": false,
+    "t": 4.447
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.42) at t=4.947",
+    "w": 18,
+    "soft": false,
+    "t": 4.947
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.42) at t=5.447",
+    "w": 18,
+    "soft": false,
+    "t": 5.447
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.42) at t=5.947",
+    "w": 18,
+    "soft": false,
+    "t": 5.947
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.42) at t=6.447",
+    "w": 18,
+    "soft": false,
+    "t": 6.447
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.41) at t=6.842",
+    "w": 18,
+    "soft": false,
+    "t": 6.842
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0.16546122344425915,
+    "push3": 0.18981494469446253,
+    "pull3": 0,
+    "arc": 0.004473902011184805,
+    "arcRate": 0.0025112225308703273,
+    "crane": 0.2792642428148304
+   },
+   "fgMin": 2.297002108718766
+  }
+ },
+ "3": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "MOVE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=6.862",
+    "w": 25,
+    "soft": false,
+    "t": 6.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=7.112",
+    "w": 25,
+    "soft": false,
+    "t": 7.112
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=7.362",
+    "w": 25,
+    "soft": false,
+    "t": 7.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=7.612",
+    "w": 25,
+    "soft": false,
+    "t": 7.612
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=7.862",
+    "w": 25,
+    "soft": false,
+    "t": 7.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=8.112",
+    "w": 25,
+    "soft": false,
+    "t": 8.112
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=8.362",
+    "w": 25,
+    "soft": false,
+    "t": 8.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=8.612",
+    "w": 25,
+    "soft": false,
+    "t": 8.612
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=8.862",
+    "w": 25,
+    "soft": false,
+    "t": 8.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=9.112",
+    "w": 25,
+    "soft": false,
+    "t": 9.112
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=9.362",
+    "w": 25,
+    "soft": false,
+    "t": 9.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=9.612",
+    "w": 25,
+    "soft": false,
+    "t": 9.612
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=9.862",
+    "w": 25,
+    "soft": false,
+    "t": 9.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 16% of the frame at t=8.362 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 8.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 20% of the frame at t=8.862 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 8.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 23% of the frame at t=9.362 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 9.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 25% of the frame at t=9.862 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 9.862
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 27% of the frame at t=10.362 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 10.362
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 28% of the frame at t=10.862 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 10.862
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 7.312",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 7.812",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 8.312",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 8.562",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 8.812",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 9.062",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 9.312",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 9.562",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 9.812",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 10.062",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 10.312",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 10.562",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 10.812",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "partridge: partridge0 head 134 deg off the lens at t=8.062 (cone 70)",
+    "w": 38.14461671884365,
+    "soft": false,
+    "t": 8.062
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 8/9 points blocked by pear-canopy at 3 samples (first t=7.562)",
+    "w": 32,
+    "soft": false,
+    "t": 7.562
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 7.312",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 7.812",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "partridge face: partridge0 head 151 deg off the lens at t=8.262 (cone 45)",
+    "w": 58.996011842857,
+    "soft": false,
+    "t": 8.262
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: partridge0 head 150 deg away at 9 samples (first t=6.862)",
+    "w": 23,
+    "soft": false,
+    "t": 6.862
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: poppy head 149 deg away at 4 samples (first t=9.112)",
+    "w": 18,
+    "soft": false,
+    "t": 9.112
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.57) at t=8.362",
+    "w": 18,
+    "soft": false,
+    "t": 8.362
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.54) at t=8.862",
+    "w": 18,
+    "soft": false,
+    "t": 8.862
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.52) at t=9.362",
+    "w": 18,
+    "soft": false,
+    "t": 9.362
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.50) at t=9.862",
+    "w": 18,
+    "soft": false,
+    "t": 9.862
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.48) at t=10.362",
+    "w": 18,
+    "soft": false,
+    "t": 10.362
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 1 seen from behind/edge (dot -0.47) at t=10.862",
+    "w": 18,
+    "soft": false,
+    "t": 10.862
+   },
+   {
+    "g": "G-MOVE",
+    "msg": "pull-back 80% (max 60%)",
+    "w": 15,
+    "soft": false
+   }
+  ],
+  "liveSamples": 25,
+  "info": {
+   "move": {
+    "speed": 0.47494987905974373,
+    "push3": 0,
+    "pull3": 0.7962897771995276,
+    "arc": 1.3614481546976762,
+    "arcRate": 0.4973406576598052,
+    "crane": 0.189721332926152
+   },
+   "fgMin": 1.5866462702871764
+  }
+ },
+ "4": {
+  "fails": [
+   "FACE",
+   "SIDE"
+  ],
+  "detail": [
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 150 deg off the lens at t=11.208 (cone 70)",
+    "w": 46.12813376135979,
+    "soft": false,
+    "t": 11.208
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids ordinal word: poppy head 143 deg off the lens at t=11.7 (cone 55)",
+    "w": 50.07382448444638,
+    "soft": false,
+    "t": 11.7
+   },
+   {
+    "g": "G-SIDE",
+    "w": 10,
+    "soft": false,
+    "msg": "kids are on the left of the V2 group here but on the other side in 1 of 2 shots of the verse"
+   }
+  ],
+  "liveSamples": 20,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.8249604297707953
+  }
+ },
+ "5": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=14.18",
+    "w": 25,
+    "soft": false,
+    "t": 14.18
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=14.43",
+    "w": 25,
+    "soft": false,
+    "t": 14.43
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=14.68",
+    "w": 25,
+    "soft": false,
+    "t": 14.68
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=14.93",
+    "w": 25,
+    "soft": false,
+    "t": 14.93
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=15.18",
+    "w": 25,
+    "soft": false,
+    "t": 15.18
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=15.43",
+    "w": 25,
+    "soft": false,
+    "t": 15.43
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=15.68",
+    "w": 25,
+    "soft": false,
+    "t": 15.68
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=15.93",
+    "w": 25,
+    "soft": false,
+    "t": 15.93
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=16.18",
+    "w": 25,
+    "soft": false,
+    "t": 16.18
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=16.28",
+    "w": 25,
+    "soft": false,
+    "t": 16.28
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo outside the 4% margin at 2/9 samples (first t=14.33)",
+    "w": 15.333333333333334,
+    "soft": false,
+    "t": 14.33
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 77 px tall (min size) at 1 samples (first t=16.28)",
+    "w": 9,
+    "soft": false,
+    "t": 16.28
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 148 deg off the lens at t=16.28 (cone 70)",
+    "w": 45.19623121550791,
+    "soft": false,
+    "t": 16.28
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 6/9 points blocked by cast:poppy at 2 samples (first t=14.33)",
+    "w": 28,
+    "soft": false,
+    "t": 14.33
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 8/9 points blocked by mesh at 1 samples (first t=14.33)",
+    "w": 32,
+    "soft": false,
+    "t": 14.33
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 148 deg off the lens at t=16.28 (cone 55)",
+    "w": 52.69623121550791,
+    "soft": false,
+    "t": 16.28
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: dove0 head 82 deg off the lens at t=16.28 (cone 70)",
+    "w": 12.05187971692203,
+    "soft": false,
+    "t": 16.28
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: dove1 7/9 points blocked by animals:dove0 at 1 samples (first t=15.18)",
+    "w": 30,
+    "soft": false,
+    "t": 15.18
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=14.18",
+    "w": 18,
+    "soft": false,
+    "t": 14.18
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=14.68",
+    "w": 18,
+    "soft": false,
+    "t": 14.68
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=15.18",
+    "w": 18,
+    "soft": false,
+    "t": 15.18
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=15.68",
+    "w": 18,
+    "soft": false,
+    "t": 15.68
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=16.18",
+    "w": 18,
+    "soft": false,
+    "t": 16.18
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Lhi vs K/group/Cmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6613660042266425
+  }
+ },
+ "6": {
+  "fails": [
+   "FG",
+   "FACE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=16.3",
+    "w": 25,
+    "soft": false,
+    "t": 16.3
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=16.55",
+    "w": 25,
+    "soft": false,
+    "t": 16.55
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=16.8",
+    "w": 25,
+    "soft": false,
+    "t": 16.8
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=17.05",
+    "w": 25,
+    "soft": false,
+    "t": 17.05
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=17.3",
+    "w": 25,
+    "soft": false,
+    "t": 17.3
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=17.55",
+    "w": 25,
+    "soft": false,
+    "t": 17.55
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=17.8",
+    "w": 25,
+    "soft": false,
+    "t": 17.8
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=18.05",
+    "w": 25,
+    "soft": false,
+    "t": 18.05
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=18.3",
+    "w": 25,
+    "soft": false,
+    "t": 18.3
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=18.55",
+    "w": 25,
+    "soft": false,
+    "t": 18.55
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=18.8",
+    "w": 25,
+    "soft": false,
+    "t": 18.8
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=18.916",
+    "w": 25,
+    "soft": false,
+    "t": 18.916
+   },
+   {
+    "g": "G-FG",
+    "msg": "dovecote-house covers 12% of the frame at t=18.3 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 18.3
+   },
+   {
+    "g": "G-FG",
+    "msg": "dovecote-house covers 13% of the frame at t=18.8 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 18.8
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 16.7",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 17.2",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 17.45",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 17.7",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 17.95",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 18.2",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 18.45",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 18.7",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 2 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G2: dove0 head 118 deg off the lens at t=18.906 (cone 70)",
+    "w": 30.010153843134923,
+    "soft": false,
+    "t": 18.906
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: group fills 4% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 0/2 visible (module) at 16.7",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 0/2 visible (module) at 17.2",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 2 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G2 number word: dove1 head 125 deg off the lens at t=17.35 (cone 45)",
+    "w": 45.89347245261186,
+    "soft": false,
+    "t": 17.35
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno outside the 4% margin at 3/11 samples (first t=16.6)",
+    "w": 5.636363636363637,
+    "soft": true,
+    "t": 16.6
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy outside the 4% margin at 3/11 samples (first t=16.6)",
+    "w": 5.636363636363637,
+    "soft": true,
+    "t": 16.6
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo outside the 4% margin at 3/11 samples (first t=16.6)",
+    "w": 5.636363636363637,
+    "soft": true,
+    "t": 16.6
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: juno head 170 deg off the lens at t=18.906 (cone 70)",
+    "w": 56.09280690655352,
+    "soft": true,
+    "t": 18.906
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove0 head 161 deg away at 8 samples (first t=17.05)",
+    "w": 22,
+    "soft": false,
+    "t": 17.05
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 121 deg away at 2 samples (first t=17.3)",
+    "w": 16,
+    "soft": false,
+    "t": 17.3
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.04) at t=16.3",
+    "w": 18,
+    "soft": false,
+    "t": 16.3
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.03) at t=16.8",
+    "w": 18,
+    "soft": false,
+    "t": 16.8
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.03) at t=17.3",
+    "w": 18,
+    "soft": false,
+    "t": 17.3
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.02) at t=17.8",
+    "w": 18,
+    "soft": false,
+    "t": 17.8
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.02) at t=18.3",
+    "w": 18,
+    "soft": false,
+    "t": 18.3
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=18.8",
+    "w": 18,
+    "soft": false,
+    "t": 18.8
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (P/group/Lhi vs K/group/Lhi)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 21,
+  "info": {
+   "move": {
+    "speed": 0.1496983668577221,
+    "push3": 0.1743674712266091,
+    "pull3": 0,
+    "arc": 0.006542518605229475,
+    "arcRate": 0.003358505578717086,
+    "crane": 0.008978431913863938
+   },
+   "fgMin": 1.5483859344364583
+  }
+ },
+ "7": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "MOVE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 25% of the frame at t=18.936 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 18.936
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 23% of the frame at t=19.436 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 19.436
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 21% of the frame at t=19.936 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 19.936
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 18% of the frame at t=20.436 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 20.436
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 16% of the frame at t=20.936 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 20.936
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 13% of the frame at t=21.436 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 21.436
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 19.386",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 19.886",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 20.386",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 20.636",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 20.886",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 21.136",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 21.386",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 21.636",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 21.886",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 22.136",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 22.386",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: partridge0 only 34 px tall (min size) at 1 samples (first t=22.528)",
+    "w": 9,
+    "soft": false,
+    "t": 22.528
+   },
+   {
+    "g": "G-FACE",
+    "msg": "partridge: partridge0 head 108 deg off the lens at t=20.136 (cone 70)",
+    "w": 24.761523392952512,
+    "soft": false,
+    "t": 20.136
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=19.136)",
+    "w": 26,
+    "soft": false,
+    "t": 19.136
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 19.386",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 19.886",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "partridge face: partridge0 head 116 deg off the lens at t=20.336 (cone 45)",
+    "w": 41.62130940418062,
+    "soft": false,
+    "t": 20.336
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: partridge0 head 117 deg away at 8 samples (first t=20.186)",
+    "w": 22,
+    "soft": false,
+    "t": 20.186
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: bo head 150 deg away at 2 samples (first t=22.186)",
+    "w": 16,
+    "soft": false,
+    "t": 22.186
+   },
+   {
+    "g": "G-MOVE",
+    "msg": "lens moves 1.04 m/s (max 0.6 lateral)",
+    "w": 20,
+    "soft": false
+   },
+   {
+    "g": "G-MOVE",
+    "msg": "pull-back 85% (max 60%)",
+    "w": 15,
+    "soft": false
+   }
+  ],
+  "liveSamples": 23,
+  "info": {
+   "move": {
+    "speed": 1.040207047314594,
+    "push3": 0,
+    "pull3": 0.8452662848605302,
+    "arc": 0.581927391214446,
+    "arcRate": 0.24507935936222225,
+    "crane": 0.18967313587959955
+   },
+   "fgMin": 1.5890327246472933
+  }
+ },
+ "8": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo outside the 4% margin at 2/11 samples (first t=22.678)",
+    "w": 15.09090909090909,
+    "soft": false,
+    "t": 22.678
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 91 px tall (min 120) at 1 samples (first t=25.158)",
+    "w": 9,
+    "soft": false,
+    "t": 25.158
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 88 deg off the lens at t=22.678 (cone 70)",
+    "w": 15.13441307347744,
+    "soft": false,
+    "t": 22.678
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids ordinal word: bo head 97 deg off the lens at t=23.9 (cone 55)",
+    "w": 26.831888456969864,
+    "soft": false,
+    "t": 23.9
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo outside the 4% margin at 2/15 samples (first t=25.158)",
+    "w": 14.8,
+    "soft": false,
+    "t": 25.158
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 157 deg off the lens at t=28.575 (cone 70)",
+    "w": 49.459363207877004,
+    "soft": false,
+    "t": 28.575
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by sign-board-2 at 1 samples (first t=28.575)",
+    "w": 34,
+    "soft": false,
+    "t": 28.575
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 157 deg off the lens at t=28.575 (cone 55)",
+    "w": 56.959363207877004,
+    "soft": false,
+    "t": 28.575
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: 0/3 visible (module) at 27.43",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: 0/3 visible (module) at 27.93",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: 0/3 visible (module) at 28.43",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: hen1 head 108 deg off the lens at t=27.18 (cone 70)",
+    "w": 24.830301896748395,
+    "soft": true,
+    "t": 27.18
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: hen2 5/9 points blocked by animals:hen1 at 1 samples (first t=28.18)",
+    "w": 26,
+    "soft": true,
+    "t": 28.18
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "sign 3 not fully in frame at t=24.1",
+    "w": 12,
+    "soft": true,
+    "t": 24.1
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: hen0 head 127 deg away at 7 samples (first t=22.808)",
+    "w": 21,
+    "soft": false,
+    "t": 22.808
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: hen1 head 110 deg away at 7 samples (first t=25.558)",
+    "w": 21,
+    "soft": false,
+    "t": 25.558
+   }
+  ],
+  "liveSamples": 40,
+  "info": {
+   "move": {
+    "speed": 0.2744999742917592,
+    "push3": 0.01804855636986121,
+    "pull3": 0.013310993831797027,
+    "arc": 19.974295573853112,
+    "arcRate": 4.514249689577014,
+    "crane": 0
+   },
+   "fgMin": 1.711487350665383
+  }
+ },
+ "9": {
+  "fails": [
+   "FACE",
+   "OCCLUDE"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 28.995",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 29.495",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 29.745",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 29.995",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 30.245",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 30.495",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 30.745",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 30.995",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 31.245",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 31.495",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 134 deg off the lens at t=29.245 (cone 70)",
+    "w": 38.098572289196966,
+    "soft": false,
+    "t": 29.245
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen2 8/9 points blocked by coop-ramp at 3 samples (first t=28.745)",
+    "w": 32,
+    "soft": false,
+    "t": 28.745
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 23% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 28.995",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 29.495",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 134 deg off the lens at t=29.645 (cone 45)",
+    "w": 50.67892321653957,
+    "soft": false,
+    "t": 29.645
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo outside the 4% margin at 3/12 samples (first t=28.895)",
+    "w": 5.5,
+    "soft": true,
+    "t": 28.895
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno outside the 4% margin at 2/12 samples (first t=29.645)",
+    "w": 5,
+    "soft": true,
+    "t": 29.645
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy outside the 4% margin at 1/12 samples (first t=31.584)",
+    "w": 4.5,
+    "soft": true,
+    "t": 31.584
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 171 deg off the lens at t=28.895 (cone 70)",
+    "w": 56.48174422786077,
+    "soft": true,
+    "t": 28.895
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: hen0 head 136 deg away at 11 samples (first t=29.095)",
+    "w": 25,
+    "soft": false,
+    "t": 29.095
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: hen1 head 110 deg away at 7 samples (first t=29.345)",
+    "w": 21,
+    "soft": false,
+    "t": 29.345
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: hen2 head 105 deg away at 3 samples (first t=30.095)",
+    "w": 17,
+    "soft": false,
+    "t": 30.095
+   }
+  ],
+  "liveSamples": 22,
+  "info": {
+   "move": {
+    "speed": 0.12468456168602488,
+    "push3": 0.1551951840257669,
+    "pull3": 0,
+    "arc": 0.010104344152040312,
+    "arcRate": 0.004540475464295923,
+    "crane": 0.06985445822133207
+   },
+   "fgMin": 1.6930189261206183
+  }
+ },
+ "10": {
+  "fails": [
+   "FG",
+   "FACE",
+   "BOARD",
+   "SIDE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=31.614",
+    "w": 25,
+    "soft": false,
+    "t": 31.614
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=31.864",
+    "w": 25,
+    "soft": false,
+    "t": 31.864
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=32.114",
+    "w": 25,
+    "soft": false,
+    "t": 32.114
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=32.364",
+    "w": 25,
+    "soft": false,
+    "t": 32.364
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=32.614",
+    "w": 25,
+    "soft": false,
+    "t": 32.614
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=32.864",
+    "w": 25,
+    "soft": false,
+    "t": 32.864
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=33.114",
+    "w": 25,
+    "soft": false,
+    "t": 33.114
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=33.364",
+    "w": 25,
+    "soft": false,
+    "t": 33.364
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=33.54",
+    "w": 25,
+    "soft": false,
+    "t": 33.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 32.014",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 32.514",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 32.764",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 33.014",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 33.264",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 0/2 visible (module) at 33.514",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: 2 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G2: dove0 head 96 deg off the lens at t=32.264 (cone 70)",
+    "w": 18.955481132600703,
+    "soft": false,
+    "t": 32.264
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2: group fills 3% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 0/2 visible (module) at 32.014",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 0/2 visible (module) at 32.514",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G2 number word: 2 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G2 number word: dove1 head 111 deg off the lens at t=32.664 (cone 45)",
+    "w": 39.18204771884695,
+    "soft": false,
+    "t": 32.664
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove1 head 113 deg away at 3 samples (first t=31.614)",
+    "w": 17,
+    "soft": false,
+    "t": 31.614
+   },
+   {
+    "g": "G-FACE",
+    "msg": "back view: dove0 head 104 deg away at 4 samples (first t=32.864)",
+    "w": 18,
+    "soft": false,
+    "t": 32.864
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=31.614",
+    "w": 18,
+    "soft": false,
+    "t": 31.614
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=32.114",
+    "w": 18,
+    "soft": false,
+    "t": 32.114
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=32.614",
+    "w": 18,
+    "soft": false,
+    "t": 32.614
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=33.114",
+    "w": 18,
+    "soft": false,
+    "t": 33.114
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 2 seen from behind/edge (dot 0.01) at t=33.54",
+    "w": 18,
+    "soft": false,
+    "t": 33.54
+   },
+   {
+    "g": "G-SIDE",
+    "w": 10,
+    "soft": false,
+    "msg": "kids are on the left of the V3 group here but on the other side in 2 of 3 shots of the verse"
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6420478068558175
+  }
+ },
+ "11": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "MOVE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 26% of the frame at t=33.56 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 33.56
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 25% of the frame at t=34.06 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 34.06
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 22% of the frame at t=34.56 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 34.56
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 20% of the frame at t=35.06 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 35.06
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 18% of the frame at t=35.56 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 35.56
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 16% of the frame at t=36.06 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 36.06
+   },
+   {
+    "g": "G-FG",
+    "msg": "pear-trunk covers 13% of the frame at t=36.56 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 36.56
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 34.01",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 34.51",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 35.01",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 35.26",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 35.51",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 35.76",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 36.01",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 36.26",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 36.51",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 36.76",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 37.01",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 37.26",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 0/1 visible (module) at 37.51",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=33.76)",
+    "w": 26,
+    "soft": false,
+    "t": 33.76
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 34.01",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 0/1 visible (module) at 34.51",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "partridge face: 1 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-MOVE",
+    "msg": "lens moves 0.92 m/s (max 0.6 lateral)",
+    "w": 20,
+    "soft": false
+   },
+   {
+    "g": "G-MOVE",
+    "msg": "pull-back 77% (max 60%)",
+    "w": 15,
+    "soft": false
+   }
+  ],
+  "liveSamples": 25,
+  "info": {
+   "move": {
+    "speed": 0.9173196579710495,
+    "push3": 0,
+    "pull3": 0.7665838622685901,
+    "arc": 1.274276686824571,
+    "arcRate": 0.4769908095234001,
+    "crane": 0.039939333565723434
+   },
+   "fgMin": 1.534474502883642
+  }
+ },
+ "12": {
+  "fails": [
+   "FACE"
+  ],
+  "detail": [
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 93 deg off the lens at t=37.771 (cone 70)",
+    "w": 17.68430904536411,
+    "soft": false,
+    "t": 37.771
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids ordinal word: poppy head 61 deg off the lens at t=38.5 (cone 55)",
+    "w": 8.817859321899121,
+    "soft": false,
+    "t": 38.5
+   }
+  ],
+  "liveSamples": 22,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.705305468435805
+  }
+ },
+ "_owners": {
+  "cast": [
+   "shot 1 G-FACE t=0.12 kids: poppy head 178 deg off the lens at t=0.12 (cone 70)",
+   "shot 1 G-FACE t=2.74 kids ordinal word: poppy head 178 deg off the lens at t=2.74 (cone 55)",
+   "shot 1 G-FACE t=0 back view: juno head 148 deg away at 19 samples (first t=0)",
+   "shot 1 G-FACE t=0 back view: poppy head 178 deg away at 19 samples (first t=0)",
+   "shot 2 G-FACE t=6.842 kids: juno head 135 deg off the lens at t=6.842 (cone 70)",
+   "shot 2 G-FACE t=6.4 kids \"me\": juno head 130 deg off the lens at t=6.4 (cone 55)",
+   "shot 3 G-FACE t=9.112 back view: poppy head 149 deg away at 4 samples (first t=9.112)",
+   "shot 4 G-FACE t=11.208 kids: poppy head 150 deg off the lens at t=11.208 (cone 70)",
+   "shot 4 G-FACE t=11.7 kids ordinal word: poppy head 143 deg off the lens at t=11.7 (cone 55)",
+   "shot 5 G-FACE t=16.28 kids: bo head 148 deg off the lens at t=16.28 (cone 70)",
+   "shot 5 G-FACE t=16.28 kids \"me\": bo head 148 deg off the lens at t=16.28 (cone 55)",
+   "shot 7 G-FACE t=22.186 back view: bo head 150 deg away at 2 samples (first t=22.186)",
+   "shot 8 G-FACE t=22.678 kids: bo head 88 deg off the lens at t=22.678 (cone 70)",
+   "shot 8 G-FACE t=23.9 kids ordinal word: bo head 97 deg off the lens at t=23.9 (cone 55)",
+   "shot 8 G-FACE t=28.575 kids: bo head 157 deg off the lens at t=28.575 (cone 70)",
+   "shot 8 G-FACE t=28.575 kids \"me\": bo head 157 deg off the lens at t=28.575 (cone 55)",
+   "shot 12 G-FACE t=37.771 kids: poppy head 93 deg off the lens at t=37.771 (cone 70)",
+   "shot 12 G-FACE t=38.5 kids ordinal word: poppy head 61 deg off the lens at t=38.5 (cone 55)",
+   "shot 2 G-COUNT t=4.597 kids: juno only 71 px tall (min size) at 2 samples (first t=4.597)",
+   "shot 2 G-COUNT t=4.597 kids: poppy only 57 px tall (min size) at 2 samples (first t=4.597)",
+   "shot 2 G-COUNT t=4.597 kids: bo only 33 px tall (min size) at 2 samples (first t=4.597)",
+   "shot 5 G-COUNT t=14.33 kids: bo outside the 4% margin at 2/9 samples (first t=14.33)",
+   "shot 5 G-COUNT t=16.28 kids: poppy only 77 px tall (min size) at 1 samples (first t=16.28)",
+   "shot 8 G-COUNT t=22.678 kids: bo outside the 4% margin at 2/11 samples (first t=22.678)",
+   "shot 8 G-COUNT t=25.158 kids: juno only 91 px tall (min 120) at 1 samples (first t=25.158)",
+   "shot 8 G-COUNT t=25.158 kids: bo outside the 4% margin at 2/15 samples (first t=25.158)",
+   "shot 2 G-OCCLUDE t=4.597 kids: poppy 6/9 points blocked by mesh,sign-board-1 at 1 samples (first t=4.597)",
+   "shot 5 G-OCCLUDE t=14.33 kids: juno 6/9 points blocked by cast:poppy at 2 samples (first t=14.33)",
+   "shot 5 G-OCCLUDE t=14.33 kids: bo 8/9 points blocked by mesh at 1 samples (first t=14.33)",
+   "shot 8 G-OCCLUDE t=28.575 kids: bo 9/9 points blocked by sign-board-2 at 1 samples (first t=28.575)"
+  ],
+  "animals": [
+   "shot 2 G-FACE t=6.842 T group N lands: partridge0 head 105 deg off the lens at t=6.842 (cone 70)",
+   "shot 2 G-FACE t=6.697 back view: partridge0 head 105 deg away at 2 samples (first t=6.697)",
+   "shot 3 G-FACE t=8.062 partridge: partridge0 head 134 deg off the lens at t=8.062 (cone 70)",
+   "shot 3 G-FACE t=8.262 partridge face: partridge0 head 151 deg off the lens at t=8.262 (cone 45)",
+   "shot 3 G-FACE t=6.862 back view: partridge0 head 150 deg away at 9 samples (first t=6.862)",
+   "shot 5 G-FACE t=16.28 T group N lands: dove0 head 82 deg off the lens at t=16.28 (cone 70)",
+   "shot 6 G-FACE t=18.906 G2: dove0 head 118 deg off the lens at t=18.906 (cone 70)",
+   "shot 6 G-FACE t=17.35 G2 number word: dove1 head 125 deg off the lens at t=17.35 (cone 45)",
+   "shot 6 G-FACE t=17.05 back view: dove0 head 161 deg away at 8 samples (first t=17.05)",
+   "shot 6 G-FACE t=17.3 back view: dove1 head 121 deg away at 2 samples (first t=17.3)",
+   "shot 7 G-FACE t=20.136 partridge: partridge0 head 108 deg off the lens at t=20.136 (cone 70)",
+   "shot 7 G-FACE t=20.336 partridge face: partridge0 head 116 deg off the lens at t=20.336 (cone 45)",
+   "shot 7 G-FACE t=20.186 back view: partridge0 head 117 deg away at 8 samples (first t=20.186)",
+   "shot 8 G-FACE t=22.808 back view: hen0 head 127 deg away at 7 samples (first t=22.808)",
+   "shot 8 G-FACE t=25.558 back view: hen1 head 110 deg away at 7 samples (first t=25.558)",
+   "shot 9 G-FACE t=29.245 G3: hen0 head 134 deg off the lens at t=29.245 (cone 70)",
+   "shot 9 G-FACE t=29.645 G3 number word: hen0 head 134 deg off the lens at t=29.645 (cone 45)",
+   "shot 9 G-FACE t=29.095 back view: hen0 head 136 deg away at 11 samples (first t=29.095)",
+   "shot 9 G-FACE t=29.345 back view: hen1 head 110 deg away at 7 samples (first t=29.345)",
+   "shot 9 G-FACE t=30.095 back view: hen2 head 105 deg away at 3 samples (first t=30.095)",
+   "shot 10 G-FACE t=32.264 G2: dove0 head 96 deg off the lens at t=32.264 (cone 70)",
+   "shot 10 G-FACE t=32.664 G2 number word: dove1 head 111 deg off the lens at t=32.664 (cone 45)",
+   "shot 10 G-FACE t=31.614 back view: dove1 head 113 deg away at 3 samples (first t=31.614)",
+   "shot 10 G-FACE t=32.864 back view: dove0 head 104 deg away at 4 samples (first t=32.864)",
+   "shot 1 G-ENTRY t=0 cow0 (group 8) already in frame at the first frame (arrives at 0.00): must enter across a frame edge",
+   "shot 6 G-FG t=18.3 dovecote-house covers 12% of the frame at t=18.3 (max 12%)",
+   "shot 6 G-FG t=18.8 dovecote-house covers 13% of the frame at t=18.8 (max 12%)",
+   "shot 2 G-COUNT t=5.447 T group N lands: partridge0 outside the 4% margin at 4/7 samples (first t=5.447)",
+   "shot 7 G-COUNT t=22.528 partridge: partridge0 only 34 px tall (min size) at 1 samples (first t=22.528)",
+   "shot 3 G-OCCLUDE t=7.562 partridge: partridge0 8/9 points blocked by pear-canopy at 3 samples (first t=7.562)",
+   "shot 5 G-OCCLUDE t=15.18 T group N lands: dove1 7/9 points blocked by animals:dove0 at 1 samples (first t=15.18)",
+   "shot 7 G-OCCLUDE t=19.136 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=19.136)",
+   "shot 9 G-OCCLUDE t=28.745 G3: hen2 8/9 points blocked by coop-ramp at 3 samples (first t=28.745)",
+   "shot 11 G-OCCLUDE t=33.76 partridge: partridge0 5/9 points blocked by pear-canopy at 4 samples (first t=33.76)"
+  ],
+  "cast(soft)": [
+   "shot 6 G-FACE t=18.906 kids: juno head 170 deg off the lens at t=18.906 (cone 70)",
+   "shot 9 G-FACE t=28.895 kids: bo head 171 deg off the lens at t=28.895 (cone 70)",
+   "shot 6 G-COUNT t=16.6 kids: juno outside the 4% margin at 3/11 samples (first t=16.6)",
+   "shot 6 G-COUNT t=16.6 kids: poppy outside the 4% margin at 3/11 samples (first t=16.6)",
+   "shot 6 G-COUNT t=16.6 kids: bo outside the 4% margin at 3/11 samples (first t=16.6)",
+   "shot 9 G-COUNT t=28.895 kids: bo outside the 4% margin at 3/12 samples (first t=28.895)",
+   "shot 9 G-COUNT t=29.645 kids: juno outside the 4% margin at 2/12 samples (first t=29.645)",
+   "shot 9 G-COUNT t=31.584 kids: poppy outside the 4% margin at 1/12 samples (first t=31.584)"
+  ],
+  "animals(soft)": [
+   "shot 8 G-FACE t=27.18 T group N lands: hen1 head 108 deg off the lens at t=27.18 (cone 70)",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 7.312",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 7.812",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 8.312",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 8.562",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 8.812",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 9.062",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 9.312",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 9.562",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 9.812",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 10.062",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 10.312",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 10.562",
+   "shot 3 G-COUNT t= partridge: 0/1 visible (module) at 10.812",
+   "shot 3 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 3 G-COUNT t= partridge face: 0/1 visible (module) at 7.312",
+   "shot 3 G-COUNT t= partridge face: 0/1 visible (module) at 7.812",
+   "shot 3 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 19.386",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 19.886",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 20.386",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 20.636",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 20.886",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 21.136",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 21.386",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 21.636",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 21.886",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 22.136",
+   "shot 7 G-COUNT t= partridge: 0/1 visible (module) at 22.386",
+   "shot 7 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 7 G-COUNT t= partridge face: 0/1 visible (module) at 19.386",
+   "shot 7 G-COUNT t= partridge face: 0/1 visible (module) at 19.886",
+   "shot 7 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 34.01",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 34.51",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 35.01",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 35.26",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 35.51",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 35.76",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 36.01",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 36.26",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 36.51",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 36.76",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 37.01",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 37.26",
+   "shot 11 G-COUNT t= partridge: 0/1 visible (module) at 37.51",
+   "shot 11 G-COUNT t= partridge: 1 members not visible (module) in the window",
+   "shot 11 G-COUNT t= partridge face: 0/1 visible (module) at 34.01",
+   "shot 11 G-COUNT t= partridge face: 0/1 visible (module) at 34.51",
+   "shot 11 G-COUNT t= partridge face: 1 members not visible (module) in the window",
+   "shot 8 G-OCCLUDE t=28.18 T group N lands: hen2 5/9 points blocked by animals:hen1 at 1 samples (first t=28.18)"
+  ],
+  "world": [
+   "shot 2 G-FG t=4.447 lens 1.20 m from mesh statics at t=4.447",
+   "shot 2 G-FG t=4.947 lens 1.20 m from mesh statics at t=4.947",
+   "shot 2 G-FG t=5.197 lens 1.20 m from mesh statics at t=5.197",
+   "shot 2 G-FG t=5.447 lens 1.20 m from mesh statics at t=5.447",
+   "shot 2 G-FG t=5.697 lens 1.20 m from mesh statics at t=5.697",
+   "shot 2 G-FG t=5.947 lens 1.20 m from mesh statics at t=5.947",
+   "shot 2 G-FG t=6.197 lens 1.20 m from mesh statics at t=6.197",
+   "shot 2 G-FG t=6.447 lens 1.20 m from mesh statics at t=6.447",
+   "shot 2 G-FG t=6.697 lens 1.20 m from mesh statics at t=6.697",
+   "shot 2 G-FG t=6.842 lens 1.20 m from mesh statics at t=6.842",
+   "shot 3 G-FG t=6.862 lens 0.40 m from mesh statics at t=6.862",
+   "shot 3 G-FG t=7.112 lens 0.40 m from mesh statics at t=7.112",
+   "shot 3 G-FG t=7.362 lens 0.80 m from mesh statics at t=7.362",
+   "shot 3 G-FG t=7.612 lens 0.40 m from mesh statics at t=7.612",
+   "shot 3 G-FG t=7.862 lens 0.80 m from mesh statics at t=7.862",
+   "shot 3 G-FG t=8.112 lens 0.80 m from mesh statics at t=8.112",
+   "shot 3 G-FG t=8.362 lens 0.80 m from mesh statics at t=8.362",
+   "shot 3 G-FG t=8.612 lens 0.80 m from mesh statics at t=8.612",
+   "shot 3 G-FG t=8.862 lens 0.80 m from mesh statics at t=8.862",
+   "shot 3 G-FG t=9.112 lens 0.80 m from mesh statics at t=9.112",
+   "shot 3 G-FG t=9.362 lens 1.20 m from mesh statics at t=9.362",
+   "shot 3 G-FG t=9.612 lens 1.20 m from mesh statics at t=9.612",
+   "shot 3 G-FG t=9.862 lens 1.20 m from mesh statics at t=9.862",
+   "shot 3 G-FG t=8.362 pear-trunk covers 16% of the frame at t=8.362 (max 12%)",
+   "shot 3 G-FG t=8.862 pear-trunk covers 20% of the frame at t=8.862 (max 12%)",
+   "shot 3 G-FG t=9.362 pear-trunk covers 23% of the frame at t=9.362 (max 12%)",
+   "shot 3 G-FG t=9.862 pear-trunk covers 25% of the frame at t=9.862 (max 12%)",
+   "shot 3 G-FG t=10.362 pear-trunk covers 27% of the frame at t=10.362 (max 12%)",
+   "shot 3 G-FG t=10.862 pear-trunk covers 28% of the frame at t=10.862 (max 12%)",
+   "shot 5 G-FG t=14.18 lens 0.40 m from mesh statics at t=14.18",
+   "shot 5 G-FG t=14.43 lens 0.40 m from mesh statics at t=14.43",
+   "shot 5 G-FG t=14.68 lens 0.40 m from mesh statics at t=14.68",
+   "shot 5 G-FG t=14.93 lens 0.40 m from mesh statics at t=14.93",
+   "shot 5 G-FG t=15.18 lens 0.40 m from mesh statics at t=15.18",
+   "shot 5 G-FG t=15.43 lens 0.40 m from mesh statics at t=15.43",
+   "shot 5 G-FG t=15.68 lens 0.40 m from mesh statics at t=15.68",
+   "shot 5 G-FG t=15.93 lens 0.40 m from mesh statics at t=15.93",
+   "shot 5 G-FG t=16.18 lens 0.40 m from mesh statics at t=16.18",
+   "shot 5 G-FG t=16.28 lens 0.40 m from mesh statics at t=16.28",
+   "shot 6 G-FG t=16.3 lens 0.80 m from mesh statics at t=16.3",
+   "shot 6 G-FG t=16.55 lens 0.80 m from mesh statics at t=16.55",
+   "shot 6 G-FG t=16.8 lens 0.80 m from mesh statics at t=16.8",
+   "shot 6 G-FG t=17.05 lens 0.80 m from mesh statics at t=17.05",
+   "shot 6 G-FG t=17.3 lens 0.80 m from mesh statics at t=17.3",
+   "shot 6 G-FG t=17.55 lens 0.80 m from mesh statics at t=17.55",
+   "shot 6 G-FG t=17.8 lens 0.80 m from mesh statics at t=17.8",
+   "shot 6 G-FG t=18.05 lens 0.80 m from mesh statics at t=18.05",
+   "shot 6 G-FG t=18.3 lens 0.80 m from mesh statics at t=18.3",
+   "shot 6 G-FG t=18.55 lens 0.80 m from mesh statics at t=18.55",
+   "shot 6 G-FG t=18.8 lens 0.80 m from mesh statics at t=18.8",
+   "shot 6 G-FG t=18.916 lens 0.80 m from mesh statics at t=18.916",
+   "shot 7 G-FG t=18.936 pear-trunk covers 25% of the frame at t=18.936 (max 12%)",
+   "shot 7 G-FG t=19.436 pear-trunk covers 23% of the frame at t=19.436 (max 12%)",
+   "shot 7 G-FG t=19.936 pear-trunk covers 21% of the frame at t=19.936 (max 12%)",
+   "shot 7 G-FG t=20.436 pear-trunk covers 18% of the frame at t=20.436 (max 12%)",
+   "shot 7 G-FG t=20.936 pear-trunk covers 16% of the frame at t=20.936 (max 12%)",
+   "shot 7 G-FG t=21.436 pear-trunk covers 13% of the frame at t=21.436 (max 12%)",
+   "shot 10 G-FG t=31.614 lens 0.80 m from mesh statics at t=31.614",
+   "shot 10 G-FG t=31.864 lens 0.80 m from mesh statics at t=31.864",
+   "shot 10 G-FG t=32.114 lens 0.80 m from mesh statics at t=32.114",
+   "shot 10 G-FG t=32.364 lens 0.80 m from mesh statics at t=32.364",
+   "shot 10 G-FG t=32.614 lens 0.80 m from mesh statics at t=32.614",
+   "shot 10 G-FG t=32.864 lens 0.80 m from mesh statics at t=32.864",
+   "shot 10 G-FG t=33.114 lens 0.80 m from mesh statics at t=33.114",
+   "shot 10 G-FG t=33.364 lens 0.80 m from mesh statics at t=33.364",
+   "shot 10 G-FG t=33.54 lens 0.80 m from mesh statics at t=33.54",
+   "shot 11 G-FG t=33.56 pear-trunk covers 26% of the frame at t=33.56 (max 12%)",
+   "shot 11 G-FG t=34.06 pear-trunk covers 25% of the frame at t=34.06 (max 12%)",
+   "shot 11 G-FG t=34.56 pear-trunk covers 22% of the frame at t=34.56 (max 12%)",
+   "shot 11 G-FG t=35.06 pear-trunk covers 20% of the frame at t=35.06 (max 12%)",
+   "shot 11 G-FG t=35.56 pear-trunk covers 18% of the frame at t=35.56 (max 12%)",
+   "shot 11 G-FG t=36.06 pear-trunk covers 16% of the frame at t=36.06 (max 12%)",
+   "shot 11 G-FG t=36.56 pear-trunk covers 13% of the frame at t=36.56 (max 12%)",
+   "shot 2 G-BOARD t=4.447 sign board 1 seen from behind/edge (dot -0.42) at t=4.447",
+   "shot 2 G-BOARD t=4.947 sign board 1 seen from behind/edge (dot -0.42) at t=4.947",
+   "shot 2 G-BOARD t=5.447 sign board 1 seen from behind/edge (dot -0.42) at t=5.447",
+   "shot 2 G-BOARD t=5.947 sign board 1 seen from behind/edge (dot -0.42) at t=5.947",
+   "shot 2 G-BOARD t=6.447 sign board 1 seen from behind/edge (dot -0.42) at t=6.447",
+   "shot 2 G-BOARD t=6.842 sign board 1 seen from behind/edge (dot -0.41) at t=6.842",
+   "shot 3 G-BOARD t=8.362 sign board 1 seen from behind/edge (dot -0.57) at t=8.362",
+   "shot 3 G-BOARD t=8.862 sign board 1 seen from behind/edge (dot -0.54) at t=8.862",
+   "shot 3 G-BOARD t=9.362 sign board 1 seen from behind/edge (dot -0.52) at t=9.362",
+   "shot 3 G-BOARD t=9.862 sign board 1 seen from behind/edge (dot -0.50) at t=9.862",
+   "shot 3 G-BOARD t=10.362 sign board 1 seen from behind/edge (dot -0.48) at t=10.362",
+   "shot 3 G-BOARD t=10.862 sign board 1 seen from behind/edge (dot -0.47) at t=10.862",
+   "shot 5 G-BOARD t=14.18 sign board 2 seen from behind/edge (dot 0.01) at t=14.18",
+   "shot 5 G-BOARD t=14.68 sign board 2 seen from behind/edge (dot 0.01) at t=14.68",
+   "shot 5 G-BOARD t=15.18 sign board 2 seen from behind/edge (dot 0.01) at t=15.18",
+   "shot 5 G-BOARD t=15.68 sign board 2 seen from behind/edge (dot 0.01) at t=15.68",
+   "shot 5 G-BOARD t=16.18 sign board 2 seen from behind/edge (dot 0.01) at t=16.18",
+   "shot 6 G-BOARD t=16.3 sign board 2 seen from behind/edge (dot 0.04) at t=16.3",
+   "shot 6 G-BOARD t=16.8 sign board 2 seen from behind/edge (dot 0.03) at t=16.8",
+   "shot 6 G-BOARD t=17.3 sign board 2 seen from behind/edge (dot 0.03) at t=17.3",
+   "shot 6 G-BOARD t=17.8 sign board 2 seen from behind/edge (dot 0.02) at t=17.8",
+   "shot 6 G-BOARD t=18.3 sign board 2 seen from behind/edge (dot 0.02) at t=18.3",
+   "shot 6 G-BOARD t=18.8 sign board 2 seen from behind/edge (dot 0.01) at t=18.8",
+   "shot 10 G-BOARD t=31.614 sign board 2 seen from behind/edge (dot 0.01) at t=31.614",
+   "shot 10 G-BOARD t=32.114 sign board 2 seen from behind/edge (dot 0.01) at t=32.114",
+   "shot 10 G-BOARD t=32.614 sign board 2 seen from behind/edge (dot 0.01) at t=32.614",
+   "shot 10 G-BOARD t=33.114 sign board 2 seen from behind/edge (dot 0.01) at t=33.114",
+   "shot 10 G-BOARD t=33.54 sign board 2 seen from behind/edge (dot 0.01) at t=33.54"
+  ],
+  "direction(soft)": [
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 16.7",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 17.2",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 17.45",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 17.7",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 17.95",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 18.2",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 18.45",
+   "shot 6 G-COUNT t= G2: 0/2 visible (module) at 18.7",
+   "shot 6 G-COUNT t= G2: 2 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G2: group fills 4% of the width (want 50-80%)",
+   "shot 6 G-COUNT t= G2 number word: 0/2 visible (module) at 16.7",
+   "shot 6 G-COUNT t= G2 number word: 0/2 visible (module) at 17.2",
+   "shot 6 G-COUNT t= G2 number word: 2 members not visible (module) in the window",
+   "shot 8 G-COUNT t= T group N lands: 0/3 visible (module) at 27.43",
+   "shot 8 G-COUNT t= T group N lands: 0/3 visible (module) at 27.93",
+   "shot 8 G-COUNT t= T group N lands: 0/3 visible (module) at 28.43",
+   "shot 8 G-COUNT t= T group N lands: 3 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 28.995",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 29.495",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 29.745",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 29.995",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 30.245",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 30.495",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 30.745",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 30.995",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 31.245",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 31.495",
+   "shot 9 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G3: group fills 23% of the width (want 50-80%)",
+   "shot 9 G-COUNT t= G3 number word: 0/3 visible (module) at 28.995",
+   "shot 9 G-COUNT t= G3 number word: 0/3 visible (module) at 29.495",
+   "shot 9 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 32.014",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 32.514",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 32.764",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 33.014",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 33.264",
+   "shot 10 G-COUNT t= G2: 0/2 visible (module) at 33.514",
+   "shot 10 G-COUNT t= G2: 2 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G2: group fills 3% of the width (want 50-80%)",
+   "shot 10 G-COUNT t= G2 number word: 0/2 visible (module) at 32.014",
+   "shot 10 G-COUNT t= G2 number word: 0/2 visible (module) at 32.514",
+   "shot 10 G-COUNT t= G2 number word: 2 members not visible (module) in the window"
+  ],
+  "world(soft)": [
+   "shot 8 G-COUNT t=24.1 sign 3 not fully in frame at t=24.1"
+  ],
+  "direction": [
+   "shot 3 G-MOVE t= pull-back 80% (max 60%)",
+   "shot 7 G-MOVE t= lens moves 1.04 m/s (max 0.6 lateral)",
+   "shot 7 G-MOVE t= pull-back 85% (max 60%)",
+   "shot 11 G-MOVE t= lens moves 0.92 m/s (max 0.6 lateral)",
+   "shot 11 G-MOVE t= pull-back 77% (max 60%)",
+   "shot 4 G-SIDE t= kids are on the left of the V2 group here but on the other side in 1 of 2 shots of the verse",
+   "shot 10 G-SIDE t= kids are on the left of the V3 group here but on the other side in 2 of 3 shots of the verse",
+   "shot 5 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Lhi vs K/group/Cmid)",
+   "shot 6 G-SAME t= like the previous shot in 2 of family/size/side (P/group/Lhi vs K/group/Lhi)"
+  ]
+ }
+}

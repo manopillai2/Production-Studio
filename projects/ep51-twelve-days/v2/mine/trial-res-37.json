@@ -1,0 +1,5916 @@
+{
+ "1": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=109.491",
+    "w": 30,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=109.741",
+    "w": 30,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=109.991",
+    "w": 30,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=110.241",
+    "w": 30,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=110.491",
+    "w": 30,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=110.741",
+    "w": 30,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=110.991",
+    "w": 30,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=111.241",
+    "w": 30,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.52 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 44.64148642294764,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.85 m from sign4 at t=111.46",
+    "w": 30,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 87 deg off the lens at t=111.45 (cone 70)",
+    "w": 14.70500181627768,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+    "w": 20,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 17% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 85 deg off the lens at t=109.641 (cone 45)",
+    "w": 26.194828313895137,
+    "soft": false,
+    "t": 109.641
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.5179256788526182
+  }
+ },
+ "2": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.86 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 37.79169718028162,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 19% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 19% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 19% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 19% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 19% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 87 deg off the lens at t=111.45 (cone 70)",
+    "w": 14.282046092167484,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+    "w": 20,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 13% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 84 deg off the lens at t=109.641 (cone 45)",
+    "w": 25.39246385020499,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.8604151409859188
+  }
+ },
+ "3": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.36 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 27.795093248242587,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 13% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 13% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 13% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 13% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 13% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 86 deg off the lens at t=111.45 (cone 70)",
+    "w": 13.924374348976507,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+    "w": 20,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 11% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 82 deg off the lens at t=109.641 (cone 45)",
+    "w": 24.700747250082877,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 4 seen from behind/edge (dot 0.15) at t=109.491",
+    "w": 18,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 4 seen from behind/edge (dot 0.15) at t=109.991",
+    "w": 18,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 4 seen from behind/edge (dot 0.15) at t=110.491",
+    "w": 18,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 4 seen from behind/edge (dot 0.15) at t=110.991",
+    "w": 18,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 4 seen from behind/edge (dot 0.15) at t=111.46",
+    "w": 18,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.3602453375878707
+  }
+ },
+ "4": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=109.491",
+    "w": 30,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=109.741",
+    "w": 30,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=109.991",
+    "w": 30,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=110.241",
+    "w": 30,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=110.491",
+    "w": 30,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=110.741",
+    "w": 30,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=110.991",
+    "w": 30,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=111.241",
+    "w": 30,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.35 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 47.98544584873121,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.61 m from sign4 at t=111.46",
+    "w": 30,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 34% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 34% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 34% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 34% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 34% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 17% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 76 deg off the lens at t=111.45 (cone 70)",
+    "w": 8.856555311538116,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 9/9 points blocked by world:sign4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 29% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 74 deg off the lens at t=109.641 (cone 45)",
+    "w": 20.670302609514017,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.3507277075634395
+  }
+ },
+ "5": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 40.393227565025285,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh numerals at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 74 deg off the lens at t=111.45 (cone 70)",
+    "w": 8.130335895145116,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 3/9 points blocked by sign-board-4 at 1 samples (first t=109.641)",
+    "w": 22,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly2 3/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 22,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 23% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 72 deg off the lens at t=109.641 (cone 45)",
+    "w": 19.543076831509588,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.7303386217487359
+  }
+ },
+ "6": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.26 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 29.781541718620762,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly3 head 73 deg off the lens at t=111.45 (cone 70)",
+    "w": 7.5035835368788995,
+    "soft": false,
+    "t": 111.45
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 8/9 points blocked by sign-board-4,mesh at 3 samples (first t=109.641)",
+    "w": 32,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 18% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 70 deg off the lens at t=109.641 (cone 45)",
+    "w": 18.56149112763068,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.260922914068962
+  }
+ },
+ "7": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=109.491 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=109.491",
+    "w": 30,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=109.741 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=109.741",
+    "w": 30,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=109.991 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=109.991",
+    "w": 30,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=110.241 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=110.241",
+    "w": 30,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=110.491 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=110.491",
+    "w": 30,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=110.741 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=110.741",
+    "w": 30,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=110.991 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=110.991",
+    "w": 30,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=111.241 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=111.241",
+    "w": 30,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.50 m from sign-post-4 at t=111.46 (min 1.5)",
+    "w": 44.94330971764153,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.55 m from sign4 at t=111.46",
+    "w": 30,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 37% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 15% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 37% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 15% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 37% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 15% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 37% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 15% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 33% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 37% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "bird-table-top covers 15% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by sign-post-4,sign-board-4,world:sign4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 9/9 points blocked by world:sign4,sign-board-4,sign-post-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 2/9 points blocked by sign-board-4,world:sign4 at 1 samples (first t=109.641)",
+    "w": 20,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 38% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 63 deg off the lens at t=109.641 (cone 45)",
+    "w": 15.226828529664342,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.5028345141179233
+  }
+ },
+ "8": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=109.491",
+    "w": 30,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=109.741",
+    "w": 30,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=109.991",
+    "w": 30,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=110.241",
+    "w": 30,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=110.491",
+    "w": 30,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=110.741",
+    "w": 30,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=110.991",
+    "w": 30,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=111.241",
+    "w": 30,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.88 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 37.33857364527449,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.99 m from sign4 at t=111.46",
+    "w": 30,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 38% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 38% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 38% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 38% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 38% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 9/9 points blocked by sign-post-4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 7/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 30,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 31% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 60 deg off the lens at t=109.641 (cone 45)",
+    "w": 13.742322675356611,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.8830713177362756
+  }
+ },
+ "9": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.38 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 27.445411890213364,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 25% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 9/9 points blocked by sign-post-4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly2 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly3 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 24% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly3 head 58 deg off the lens at t=109.641 (cone 45)",
+    "w": 12.466560290358718,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.3777294054893319
+  }
+ },
+ "10": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=109.491 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=109.491",
+    "w": 30,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=109.741 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=109.741",
+    "w": 30,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=109.991 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=109.991",
+    "w": 30,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=110.241 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=110.241",
+    "w": 30,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=110.491 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=110.491",
+    "w": 30,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=110.741 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=110.741",
+    "w": 30,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=110.991 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=110.991",
+    "w": 30,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=111.241 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=111.241",
+    "w": 30,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.68 m from sign-post-4 at t=111.46 (min 1.5)",
+    "w": 41.39863020124481,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.73 m from sign4 at t=111.46",
+    "w": 30,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 22% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 22% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 22% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 22% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 18% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 22% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 6/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 28,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 6/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 28,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 57 deg off the lens at t=109.641 (cone 45)",
+    "w": 12.048875182357463,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.6800684899377595
+  }
+ },
+ "11": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=109.491 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=109.741 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=109.991 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=110.241 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=110.491 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=110.741 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=110.991 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=111.241 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.07 m from sign-post-4 at t=111.46 (min 1.5)",
+    "w": 33.52864045056462,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 24% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 26% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 24% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 26% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 24% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 26% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 24% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 26% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 24% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 26% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 36% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 53 deg off the lens at t=109.641 (cone 45)",
+    "w": 10.108650270111564,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.0735679774717688
+  }
+ },
+ "12": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 27% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 27% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 27% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 27% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 27% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly1 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 29% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 50 deg off the lens at t=109.641 (cone 45)",
+    "w": 8.562000495952443,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5993710922651703
+  }
+ },
+ "13": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 38.298764905434524,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 5/9 points blocked by mesh at 2 samples (first t=109.641)",
+    "w": 26,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 68 deg off the lens at t=109.641 (cone 45)",
+    "w": 17.294707787749182,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.8350617547282739
+  }
+ },
+ "14": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.24 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 30.13745021470099,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 18% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 8/9 points blocked by mesh,sign-board-4 at 2 samples (first t=109.641)",
+    "w": 32,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 39% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 64 deg off the lens at t=109.641 (cone 45)",
+    "w": 15.598411520126021,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.2431274892649504
+  }
+ },
+ "15": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 21% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 21% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 21% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 21% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 14% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 21% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G4: colly0 9/9 points blocked by sign-board-4,mesh at 3 samples (first t=109.641)",
+    "w": 34,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 31% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 61 deg off the lens at t=109.641 (cone 45)",
+    "w": 14.233861249658222,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.7751542859284604
+  }
+ },
+ "16": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.491",
+    "w": 25,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.741",
+    "w": 25,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=109.991",
+    "w": 25,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.241",
+    "w": 25,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.491",
+    "w": 25,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.741",
+    "w": 25,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=110.991",
+    "w": 25,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=111.241",
+    "w": 25,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 34.228237444200204,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh statics at t=111.46",
+    "w": 25,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 79 deg off the lens at t=109.641 (cone 70)",
+    "w": 10.71192906625675,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 79 deg off the lens at t=109.641 (cone 45)",
+    "w": 23.21192906625675,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.0385881277899898
+  }
+ },
+ "17": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.42 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 26.57073121295499,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 76 deg off the lens at t=109.641 (cone 70)",
+    "w": 9.221913759891478,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 40% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 76 deg off the lens at t=109.641 (cone 45)",
+    "w": 21.72191375989148,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.4214634393522505
+  }
+ },
+ "18": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 16% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 16% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 16% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 16% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-post-4 covers 12% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 16% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 74 deg off the lens at t=109.641 (cone 70)",
+    "w": 8.009202500777434,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 32% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 74 deg off the lens at t=109.641 (cone 45)",
+    "w": 20.509202500777434,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.9350652341379413
+  }
+ },
+ "19": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=109.491 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=109.741 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 109.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=109.991 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=110.241 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 110.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=110.491 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=110.741 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 110.741
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=110.991 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=111.241 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 111.241
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.30 m from sign-board-4 at t=111.46 (min 1.5)",
+    "w": 29.09943889423642,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 92 deg off the lens at t=109.641 (cone 70)",
+    "w": 16.9548833126685,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 92 deg off the lens at t=109.641 (cone 45)",
+    "w": 29.4548833126685,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.295028055288179
+  }
+ },
+ "20": {
+  "fails": [
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 89 deg off the lens at t=109.641 (cone 70)",
+    "w": 15.645729999147903,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 38% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 89 deg off the lens at t=109.641 (cone 45)",
+    "w": 28.145729999147903,
+    "soft": false,
+    "t": 109.641
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.664048798490969
+  }
+ },
+ "21": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 13% of the frame at t=109.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 13% of the frame at t=109.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 109.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 13% of the frame at t=110.491 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.491
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 13% of the frame at t=110.991 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 110.991
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-4 covers 13% of the frame at t=111.46 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 111.46
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.641",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 110.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.141",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 0/4 visible (module) at 111.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4: colly1 head 87 deg off the lens at t=110.141 (cone 70)",
+    "w": 14.744715149583058,
+    "soft": false,
+    "t": 110.141
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4: group fills 30% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 109.891",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 0/4 visible (module) at 110.391",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G4 number word: 4 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G4 number word: colly1 head 87 deg off the lens at t=110.141 (cone 45)",
+    "w": 27.244715149583058,
+    "soft": false,
+    "t": 110.141
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 15,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.9116553036570163
+  }
+ },
+ "_owners": {
+  "world": [
+   "shot 1 G-FG t=109.491 lens 0.52 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 1 G-FG t=109.491 lens 0.80 m from mesh statics at t=109.491",
+   "shot 1 G-FG t=109.491 lens 0.85 m from sign4 at t=109.491",
+   "shot 1 G-FG t=109.741 lens 0.52 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 1 G-FG t=109.741 lens 0.80 m from mesh statics at t=109.741",
+   "shot 1 G-FG t=109.741 lens 0.85 m from sign4 at t=109.741",
+   "shot 1 G-FG t=109.991 lens 0.52 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 1 G-FG t=109.991 lens 0.80 m from mesh statics at t=109.991",
+   "shot 1 G-FG t=109.991 lens 0.85 m from sign4 at t=109.991",
+   "shot 1 G-FG t=110.241 lens 0.52 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 1 G-FG t=110.241 lens 0.80 m from mesh statics at t=110.241",
+   "shot 1 G-FG t=110.241 lens 0.85 m from sign4 at t=110.241",
+   "shot 1 G-FG t=110.491 lens 0.52 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 1 G-FG t=110.491 lens 0.80 m from mesh statics at t=110.491",
+   "shot 1 G-FG t=110.491 lens 0.85 m from sign4 at t=110.491",
+   "shot 1 G-FG t=110.741 lens 0.52 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 1 G-FG t=110.741 lens 0.80 m from mesh statics at t=110.741",
+   "shot 1 G-FG t=110.741 lens 0.85 m from sign4 at t=110.741",
+   "shot 1 G-FG t=110.991 lens 0.52 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 1 G-FG t=110.991 lens 0.80 m from mesh statics at t=110.991",
+   "shot 1 G-FG t=110.991 lens 0.85 m from sign4 at t=110.991",
+   "shot 1 G-FG t=111.241 lens 0.52 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 1 G-FG t=111.241 lens 0.80 m from mesh statics at t=111.241",
+   "shot 1 G-FG t=111.241 lens 0.85 m from sign4 at t=111.241",
+   "shot 1 G-FG t=111.46 lens 0.52 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 1 G-FG t=111.46 lens 0.80 m from mesh statics at t=111.46",
+   "shot 1 G-FG t=111.46 lens 0.85 m from sign4 at t=111.46",
+   "shot 2 G-FG t=109.491 lens 0.86 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 2 G-FG t=109.741 lens 0.86 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 2 G-FG t=109.991 lens 0.86 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 2 G-FG t=110.241 lens 0.86 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 2 G-FG t=110.491 lens 0.86 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 2 G-FG t=110.741 lens 0.86 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 2 G-FG t=110.991 lens 0.86 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 2 G-FG t=111.241 lens 0.86 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 2 G-FG t=111.46 lens 0.86 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 2 G-FG t=109.491 sign-post-4 covers 19% of the frame at t=109.491 (max 12%)",
+   "shot 2 G-FG t=109.991 sign-post-4 covers 19% of the frame at t=109.991 (max 12%)",
+   "shot 2 G-FG t=110.491 sign-post-4 covers 19% of the frame at t=110.491 (max 12%)",
+   "shot 2 G-FG t=110.991 sign-post-4 covers 19% of the frame at t=110.991 (max 12%)",
+   "shot 2 G-FG t=111.46 sign-post-4 covers 19% of the frame at t=111.46 (max 12%)",
+   "shot 3 G-FG t=109.491 lens 1.36 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 3 G-FG t=109.741 lens 1.36 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 3 G-FG t=109.991 lens 1.36 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 3 G-FG t=110.241 lens 1.36 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 3 G-FG t=110.491 lens 1.36 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 3 G-FG t=110.741 lens 1.36 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 3 G-FG t=110.991 lens 1.36 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 3 G-FG t=111.241 lens 1.36 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 3 G-FG t=111.46 lens 1.36 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 3 G-FG t=109.491 sign-post-4 covers 13% of the frame at t=109.491 (max 12%)",
+   "shot 3 G-FG t=109.991 sign-post-4 covers 13% of the frame at t=109.991 (max 12%)",
+   "shot 3 G-FG t=110.491 sign-post-4 covers 13% of the frame at t=110.491 (max 12%)",
+   "shot 3 G-FG t=110.991 sign-post-4 covers 13% of the frame at t=110.991 (max 12%)",
+   "shot 3 G-FG t=111.46 sign-post-4 covers 13% of the frame at t=111.46 (max 12%)",
+   "shot 4 G-FG t=109.491 lens 0.35 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 4 G-FG t=109.491 lens 0.80 m from mesh statics at t=109.491",
+   "shot 4 G-FG t=109.491 lens 0.61 m from sign4 at t=109.491",
+   "shot 4 G-FG t=109.741 lens 0.35 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 4 G-FG t=109.741 lens 0.80 m from mesh statics at t=109.741",
+   "shot 4 G-FG t=109.741 lens 0.61 m from sign4 at t=109.741",
+   "shot 4 G-FG t=109.991 lens 0.35 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 4 G-FG t=109.991 lens 0.80 m from mesh statics at t=109.991",
+   "shot 4 G-FG t=109.991 lens 0.61 m from sign4 at t=109.991",
+   "shot 4 G-FG t=110.241 lens 0.35 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 4 G-FG t=110.241 lens 0.80 m from mesh statics at t=110.241",
+   "shot 4 G-FG t=110.241 lens 0.61 m from sign4 at t=110.241",
+   "shot 4 G-FG t=110.491 lens 0.35 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 4 G-FG t=110.491 lens 0.80 m from mesh statics at t=110.491",
+   "shot 4 G-FG t=110.491 lens 0.61 m from sign4 at t=110.491",
+   "shot 4 G-FG t=110.741 lens 0.35 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 4 G-FG t=110.741 lens 0.80 m from mesh statics at t=110.741",
+   "shot 4 G-FG t=110.741 lens 0.61 m from sign4 at t=110.741",
+   "shot 4 G-FG t=110.991 lens 0.35 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 4 G-FG t=110.991 lens 0.80 m from mesh statics at t=110.991",
+   "shot 4 G-FG t=110.991 lens 0.61 m from sign4 at t=110.991",
+   "shot 4 G-FG t=111.241 lens 0.35 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 4 G-FG t=111.241 lens 0.80 m from mesh statics at t=111.241",
+   "shot 4 G-FG t=111.241 lens 0.61 m from sign4 at t=111.241",
+   "shot 4 G-FG t=111.46 lens 0.35 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 4 G-FG t=111.46 lens 0.80 m from mesh statics at t=111.46",
+   "shot 4 G-FG t=111.46 lens 0.61 m from sign4 at t=111.46",
+   "shot 4 G-FG t=109.491 sign-post-4 covers 33% of the frame at t=109.491 (max 12%)",
+   "shot 4 G-FG t=109.491 sign-board-4 covers 34% of the frame at t=109.491 (max 12%)",
+   "shot 4 G-FG t=109.991 sign-post-4 covers 33% of the frame at t=109.991 (max 12%)",
+   "shot 4 G-FG t=109.991 sign-board-4 covers 34% of the frame at t=109.991 (max 12%)",
+   "shot 4 G-FG t=110.491 sign-post-4 covers 33% of the frame at t=110.491 (max 12%)",
+   "shot 4 G-FG t=110.491 sign-board-4 covers 34% of the frame at t=110.491 (max 12%)",
+   "shot 4 G-FG t=110.991 sign-post-4 covers 33% of the frame at t=110.991 (max 12%)",
+   "shot 4 G-FG t=110.991 sign-board-4 covers 34% of the frame at t=110.991 (max 12%)",
+   "shot 4 G-FG t=111.46 sign-post-4 covers 33% of the frame at t=111.46 (max 12%)",
+   "shot 4 G-FG t=111.46 sign-board-4 covers 34% of the frame at t=111.46 (max 12%)",
+   "shot 5 G-FG t=109.491 lens 0.73 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 5 G-FG t=109.491 lens 0.80 m from mesh numerals at t=109.491",
+   "shot 5 G-FG t=109.741 lens 0.73 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 5 G-FG t=109.741 lens 0.80 m from mesh numerals at t=109.741",
+   "shot 5 G-FG t=109.991 lens 0.73 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 5 G-FG t=109.991 lens 0.80 m from mesh numerals at t=109.991",
+   "shot 5 G-FG t=110.241 lens 0.73 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 5 G-FG t=110.241 lens 0.80 m from mesh numerals at t=110.241",
+   "shot 5 G-FG t=110.491 lens 0.73 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 5 G-FG t=110.491 lens 0.80 m from mesh numerals at t=110.491",
+   "shot 5 G-FG t=110.741 lens 0.73 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 5 G-FG t=110.741 lens 0.80 m from mesh numerals at t=110.741",
+   "shot 5 G-FG t=110.991 lens 0.73 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 5 G-FG t=110.991 lens 0.80 m from mesh numerals at t=110.991",
+   "shot 5 G-FG t=111.241 lens 0.73 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 5 G-FG t=111.241 lens 0.80 m from mesh numerals at t=111.241",
+   "shot 5 G-FG t=111.46 lens 0.73 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 5 G-FG t=111.46 lens 0.80 m from mesh numerals at t=111.46",
+   "shot 5 G-FG t=109.491 sign-post-4 covers 18% of the frame at t=109.491 (max 12%)",
+   "shot 5 G-FG t=109.491 sign-board-4 covers 25% of the frame at t=109.491 (max 12%)",
+   "shot 5 G-FG t=109.991 sign-post-4 covers 18% of the frame at t=109.991 (max 12%)",
+   "shot 5 G-FG t=109.991 sign-board-4 covers 25% of the frame at t=109.991 (max 12%)",
+   "shot 5 G-FG t=110.491 sign-post-4 covers 18% of the frame at t=110.491 (max 12%)",
+   "shot 5 G-FG t=110.491 sign-board-4 covers 25% of the frame at t=110.491 (max 12%)",
+   "shot 5 G-FG t=110.991 sign-post-4 covers 18% of the frame at t=110.991 (max 12%)",
+   "shot 5 G-FG t=110.991 sign-board-4 covers 25% of the frame at t=110.991 (max 12%)",
+   "shot 5 G-FG t=111.46 sign-post-4 covers 18% of the frame at t=111.46 (max 12%)",
+   "shot 5 G-FG t=111.46 sign-board-4 covers 25% of the frame at t=111.46 (max 12%)",
+   "shot 6 G-FG t=109.491 lens 1.26 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 6 G-FG t=109.741 lens 1.26 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 6 G-FG t=109.991 lens 1.26 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 6 G-FG t=110.241 lens 1.26 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 6 G-FG t=110.491 lens 1.26 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 6 G-FG t=110.741 lens 1.26 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 6 G-FG t=110.991 lens 1.26 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 6 G-FG t=111.241 lens 1.26 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 6 G-FG t=111.46 lens 1.26 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 6 G-FG t=109.491 sign-board-4 covers 18% of the frame at t=109.491 (max 12%)",
+   "shot 6 G-FG t=109.991 sign-board-4 covers 18% of the frame at t=109.991 (max 12%)",
+   "shot 6 G-FG t=110.491 sign-board-4 covers 18% of the frame at t=110.491 (max 12%)",
+   "shot 6 G-FG t=110.991 sign-board-4 covers 18% of the frame at t=110.991 (max 12%)",
+   "shot 6 G-FG t=111.46 sign-board-4 covers 18% of the frame at t=111.46 (max 12%)",
+   "shot 7 G-FG t=109.491 lens 0.50 m from sign-post-4 at t=109.491 (min 1.5)",
+   "shot 7 G-FG t=109.491 lens 0.80 m from mesh statics at t=109.491",
+   "shot 7 G-FG t=109.491 lens 0.55 m from sign4 at t=109.491",
+   "shot 7 G-FG t=109.741 lens 0.50 m from sign-post-4 at t=109.741 (min 1.5)",
+   "shot 7 G-FG t=109.741 lens 0.80 m from mesh statics at t=109.741",
+   "shot 7 G-FG t=109.741 lens 0.55 m from sign4 at t=109.741",
+   "shot 7 G-FG t=109.991 lens 0.50 m from sign-post-4 at t=109.991 (min 1.5)",
+   "shot 7 G-FG t=109.991 lens 0.80 m from mesh statics at t=109.991",
+   "shot 7 G-FG t=109.991 lens 0.55 m from sign4 at t=109.991",
+   "shot 7 G-FG t=110.241 lens 0.50 m from sign-post-4 at t=110.241 (min 1.5)",
+   "shot 7 G-FG t=110.241 lens 0.80 m from mesh statics at t=110.241",
+   "shot 7 G-FG t=110.241 lens 0.55 m from sign4 at t=110.241",
+   "shot 7 G-FG t=110.491 lens 0.50 m from sign-post-4 at t=110.491 (min 1.5)",
+   "shot 7 G-FG t=110.491 lens 0.80 m from mesh statics at t=110.491",
+   "shot 7 G-FG t=110.491 lens 0.55 m from sign4 at t=110.491",
+   "shot 7 G-FG t=110.741 lens 0.50 m from sign-post-4 at t=110.741 (min 1.5)",
+   "shot 7 G-FG t=110.741 lens 0.80 m from mesh statics at t=110.741",
+   "shot 7 G-FG t=110.741 lens 0.55 m from sign4 at t=110.741",
+   "shot 7 G-FG t=110.991 lens 0.50 m from sign-post-4 at t=110.991 (min 1.5)",
+   "shot 7 G-FG t=110.991 lens 0.80 m from mesh statics at t=110.991",
+   "shot 7 G-FG t=110.991 lens 0.55 m from sign4 at t=110.991",
+   "shot 7 G-FG t=111.241 lens 0.50 m from sign-post-4 at t=111.241 (min 1.5)",
+   "shot 7 G-FG t=111.241 lens 0.80 m from mesh statics at t=111.241",
+   "shot 7 G-FG t=111.241 lens 0.55 m from sign4 at t=111.241",
+   "shot 7 G-FG t=111.46 lens 0.50 m from sign-post-4 at t=111.46 (min 1.5)",
+   "shot 7 G-FG t=111.46 lens 0.80 m from mesh statics at t=111.46",
+   "shot 7 G-FG t=111.46 lens 0.55 m from sign4 at t=111.46",
+   "shot 7 G-FG t=109.491 sign-post-4 covers 33% of the frame at t=109.491 (max 12%)",
+   "shot 7 G-FG t=109.491 sign-board-4 covers 37% of the frame at t=109.491 (max 12%)",
+   "shot 7 G-FG t=109.991 sign-post-4 covers 33% of the frame at t=109.991 (max 12%)",
+   "shot 7 G-FG t=109.991 sign-board-4 covers 37% of the frame at t=109.991 (max 12%)",
+   "shot 7 G-FG t=110.491 sign-post-4 covers 33% of the frame at t=110.491 (max 12%)",
+   "shot 7 G-FG t=110.491 sign-board-4 covers 37% of the frame at t=110.491 (max 12%)",
+   "shot 7 G-FG t=110.991 sign-post-4 covers 33% of the frame at t=110.991 (max 12%)",
+   "shot 7 G-FG t=110.991 sign-board-4 covers 37% of the frame at t=110.991 (max 12%)",
+   "shot 7 G-FG t=111.46 sign-post-4 covers 33% of the frame at t=111.46 (max 12%)",
+   "shot 7 G-FG t=111.46 sign-board-4 covers 37% of the frame at t=111.46 (max 12%)",
+   "shot 8 G-FG t=109.491 lens 0.88 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 8 G-FG t=109.491 lens 1.20 m from mesh statics at t=109.491",
+   "shot 8 G-FG t=109.491 lens 0.99 m from sign4 at t=109.491",
+   "shot 8 G-FG t=109.741 lens 0.88 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 8 G-FG t=109.741 lens 1.20 m from mesh statics at t=109.741",
+   "shot 8 G-FG t=109.741 lens 0.99 m from sign4 at t=109.741",
+   "shot 8 G-FG t=109.991 lens 0.88 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 8 G-FG t=109.991 lens 1.20 m from mesh statics at t=109.991",
+   "shot 8 G-FG t=109.991 lens 0.99 m from sign4 at t=109.991",
+   "shot 8 G-FG t=110.241 lens 0.88 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 8 G-FG t=110.241 lens 1.20 m from mesh statics at t=110.241",
+   "shot 8 G-FG t=110.241 lens 0.99 m from sign4 at t=110.241",
+   "shot 8 G-FG t=110.491 lens 0.88 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 8 G-FG t=110.491 lens 1.20 m from mesh statics at t=110.491",
+   "shot 8 G-FG t=110.491 lens 0.99 m from sign4 at t=110.491",
+   "shot 8 G-FG t=110.741 lens 0.88 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 8 G-FG t=110.741 lens 1.20 m from mesh statics at t=110.741",
+   "shot 8 G-FG t=110.741 lens 0.99 m from sign4 at t=110.741",
+   "shot 8 G-FG t=110.991 lens 0.88 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 8 G-FG t=110.991 lens 1.20 m from mesh statics at t=110.991",
+   "shot 8 G-FG t=110.991 lens 0.99 m from sign4 at t=110.991",
+   "shot 8 G-FG t=111.241 lens 0.88 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 8 G-FG t=111.241 lens 1.20 m from mesh statics at t=111.241",
+   "shot 8 G-FG t=111.241 lens 0.99 m from sign4 at t=111.241",
+   "shot 8 G-FG t=111.46 lens 0.88 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 8 G-FG t=111.46 lens 1.20 m from mesh statics at t=111.46",
+   "shot 8 G-FG t=111.46 lens 0.99 m from sign4 at t=111.46",
+   "shot 8 G-FG t=109.491 sign-post-4 covers 14% of the frame at t=109.491 (max 12%)",
+   "shot 8 G-FG t=109.491 sign-board-4 covers 38% of the frame at t=109.491 (max 12%)",
+   "shot 8 G-FG t=109.991 sign-post-4 covers 14% of the frame at t=109.991 (max 12%)",
+   "shot 8 G-FG t=109.991 sign-board-4 covers 38% of the frame at t=109.991 (max 12%)",
+   "shot 8 G-FG t=110.491 sign-post-4 covers 14% of the frame at t=110.491 (max 12%)",
+   "shot 8 G-FG t=110.491 sign-board-4 covers 38% of the frame at t=110.491 (max 12%)",
+   "shot 8 G-FG t=110.991 sign-post-4 covers 14% of the frame at t=110.991 (max 12%)",
+   "shot 8 G-FG t=110.991 sign-board-4 covers 38% of the frame at t=110.991 (max 12%)",
+   "shot 8 G-FG t=111.46 sign-post-4 covers 14% of the frame at t=111.46 (max 12%)",
+   "shot 8 G-FG t=111.46 sign-board-4 covers 38% of the frame at t=111.46 (max 12%)",
+   "shot 9 G-FG t=109.491 lens 1.38 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 9 G-FG t=109.741 lens 1.38 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 9 G-FG t=109.991 lens 1.38 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 9 G-FG t=110.241 lens 1.38 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 9 G-FG t=110.491 lens 1.38 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 9 G-FG t=110.741 lens 1.38 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 9 G-FG t=110.991 lens 1.38 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 9 G-FG t=111.241 lens 1.38 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 9 G-FG t=111.46 lens 1.38 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 9 G-FG t=109.491 sign-board-4 covers 25% of the frame at t=109.491 (max 12%)",
+   "shot 9 G-FG t=109.991 sign-board-4 covers 25% of the frame at t=109.991 (max 12%)",
+   "shot 9 G-FG t=110.491 sign-board-4 covers 25% of the frame at t=110.491 (max 12%)",
+   "shot 9 G-FG t=110.991 sign-board-4 covers 25% of the frame at t=110.991 (max 12%)",
+   "shot 9 G-FG t=111.46 sign-board-4 covers 25% of the frame at t=111.46 (max 12%)",
+   "shot 10 G-FG t=109.491 lens 0.68 m from sign-post-4 at t=109.491 (min 1.5)",
+   "shot 10 G-FG t=109.491 lens 0.80 m from mesh statics at t=109.491",
+   "shot 10 G-FG t=109.491 lens 0.73 m from sign4 at t=109.491",
+   "shot 10 G-FG t=109.741 lens 0.68 m from sign-post-4 at t=109.741 (min 1.5)",
+   "shot 10 G-FG t=109.741 lens 0.80 m from mesh statics at t=109.741",
+   "shot 10 G-FG t=109.741 lens 0.73 m from sign4 at t=109.741",
+   "shot 10 G-FG t=109.991 lens 0.68 m from sign-post-4 at t=109.991 (min 1.5)",
+   "shot 10 G-FG t=109.991 lens 0.80 m from mesh statics at t=109.991",
+   "shot 10 G-FG t=109.991 lens 0.73 m from sign4 at t=109.991",
+   "shot 10 G-FG t=110.241 lens 0.68 m from sign-post-4 at t=110.241 (min 1.5)",
+   "shot 10 G-FG t=110.241 lens 0.80 m from mesh statics at t=110.241",
+   "shot 10 G-FG t=110.241 lens 0.73 m from sign4 at t=110.241",
+   "shot 10 G-FG t=110.491 lens 0.68 m from sign-post-4 at t=110.491 (min 1.5)",
+   "shot 10 G-FG t=110.491 lens 0.80 m from mesh statics at t=110.491",
+   "shot 10 G-FG t=110.491 lens 0.73 m from sign4 at t=110.491",
+   "shot 10 G-FG t=110.741 lens 0.68 m from sign-post-4 at t=110.741 (min 1.5)",
+   "shot 10 G-FG t=110.741 lens 0.80 m from mesh statics at t=110.741",
+   "shot 10 G-FG t=110.741 lens 0.73 m from sign4 at t=110.741",
+   "shot 10 G-FG t=110.991 lens 0.68 m from sign-post-4 at t=110.991 (min 1.5)",
+   "shot 10 G-FG t=110.991 lens 0.80 m from mesh statics at t=110.991",
+   "shot 10 G-FG t=110.991 lens 0.73 m from sign4 at t=110.991",
+   "shot 10 G-FG t=111.241 lens 0.68 m from sign-post-4 at t=111.241 (min 1.5)",
+   "shot 10 G-FG t=111.241 lens 0.80 m from mesh statics at t=111.241",
+   "shot 10 G-FG t=111.241 lens 0.73 m from sign4 at t=111.241",
+   "shot 10 G-FG t=111.46 lens 0.68 m from sign-post-4 at t=111.46 (min 1.5)",
+   "shot 10 G-FG t=111.46 lens 0.80 m from mesh statics at t=111.46",
+   "shot 10 G-FG t=111.46 lens 0.73 m from sign4 at t=111.46",
+   "shot 10 G-FG t=109.491 sign-post-4 covers 18% of the frame at t=109.491 (max 12%)",
+   "shot 10 G-FG t=109.491 sign-board-4 covers 22% of the frame at t=109.491 (max 12%)",
+   "shot 10 G-FG t=109.991 sign-post-4 covers 18% of the frame at t=109.991 (max 12%)",
+   "shot 10 G-FG t=109.991 sign-board-4 covers 22% of the frame at t=109.991 (max 12%)",
+   "shot 10 G-FG t=110.491 sign-post-4 covers 18% of the frame at t=110.491 (max 12%)",
+   "shot 10 G-FG t=110.491 sign-board-4 covers 22% of the frame at t=110.491 (max 12%)",
+   "shot 10 G-FG t=110.991 sign-post-4 covers 18% of the frame at t=110.991 (max 12%)",
+   "shot 10 G-FG t=110.991 sign-board-4 covers 22% of the frame at t=110.991 (max 12%)",
+   "shot 10 G-FG t=111.46 sign-post-4 covers 18% of the frame at t=111.46 (max 12%)",
+   "shot 10 G-FG t=111.46 sign-board-4 covers 22% of the frame at t=111.46 (max 12%)",
+   "shot 11 G-FG t=109.491 lens 1.07 m from sign-post-4 at t=109.491 (min 1.5)",
+   "shot 11 G-FG t=109.741 lens 1.07 m from sign-post-4 at t=109.741 (min 1.5)",
+   "shot 11 G-FG t=109.991 lens 1.07 m from sign-post-4 at t=109.991 (min 1.5)",
+   "shot 11 G-FG t=110.241 lens 1.07 m from sign-post-4 at t=110.241 (min 1.5)",
+   "shot 11 G-FG t=110.491 lens 1.07 m from sign-post-4 at t=110.491 (min 1.5)",
+   "shot 11 G-FG t=110.741 lens 1.07 m from sign-post-4 at t=110.741 (min 1.5)",
+   "shot 11 G-FG t=110.991 lens 1.07 m from sign-post-4 at t=110.991 (min 1.5)",
+   "shot 11 G-FG t=111.241 lens 1.07 m from sign-post-4 at t=111.241 (min 1.5)",
+   "shot 11 G-FG t=111.46 lens 1.07 m from sign-post-4 at t=111.46 (min 1.5)",
+   "shot 11 G-FG t=109.491 sign-post-4 covers 24% of the frame at t=109.491 (max 12%)",
+   "shot 11 G-FG t=109.491 sign-board-4 covers 26% of the frame at t=109.491 (max 12%)",
+   "shot 11 G-FG t=109.991 sign-post-4 covers 24% of the frame at t=109.991 (max 12%)",
+   "shot 11 G-FG t=109.991 sign-board-4 covers 26% of the frame at t=109.991 (max 12%)",
+   "shot 11 G-FG t=110.491 sign-post-4 covers 24% of the frame at t=110.491 (max 12%)",
+   "shot 11 G-FG t=110.491 sign-board-4 covers 26% of the frame at t=110.491 (max 12%)",
+   "shot 11 G-FG t=110.991 sign-post-4 covers 24% of the frame at t=110.991 (max 12%)",
+   "shot 11 G-FG t=110.991 sign-board-4 covers 26% of the frame at t=110.991 (max 12%)",
+   "shot 11 G-FG t=111.46 sign-post-4 covers 24% of the frame at t=111.46 (max 12%)",
+   "shot 11 G-FG t=111.46 sign-board-4 covers 26% of the frame at t=111.46 (max 12%)",
+   "shot 12 G-FG t=109.491 sign-post-4 covers 12% of the frame at t=109.491 (max 12%)",
+   "shot 12 G-FG t=109.491 sign-board-4 covers 27% of the frame at t=109.491 (max 12%)",
+   "shot 12 G-FG t=109.991 sign-post-4 covers 12% of the frame at t=109.991 (max 12%)",
+   "shot 12 G-FG t=109.991 sign-board-4 covers 27% of the frame at t=109.991 (max 12%)",
+   "shot 12 G-FG t=110.491 sign-post-4 covers 12% of the frame at t=110.491 (max 12%)",
+   "shot 12 G-FG t=110.491 sign-board-4 covers 27% of the frame at t=110.491 (max 12%)",
+   "shot 12 G-FG t=110.991 sign-post-4 covers 12% of the frame at t=110.991 (max 12%)",
+   "shot 12 G-FG t=110.991 sign-board-4 covers 27% of the frame at t=110.991 (max 12%)",
+   "shot 12 G-FG t=111.46 sign-post-4 covers 12% of the frame at t=111.46 (max 12%)",
+   "shot 12 G-FG t=111.46 sign-board-4 covers 27% of the frame at t=111.46 (max 12%)",
+   "shot 13 G-FG t=109.491 lens 0.84 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 13 G-FG t=109.491 lens 1.20 m from mesh numerals at t=109.491",
+   "shot 13 G-FG t=109.741 lens 0.84 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 13 G-FG t=109.741 lens 1.20 m from mesh numerals at t=109.741",
+   "shot 13 G-FG t=109.991 lens 0.84 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 13 G-FG t=109.991 lens 1.20 m from mesh numerals at t=109.991",
+   "shot 13 G-FG t=110.241 lens 0.84 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 13 G-FG t=110.241 lens 1.20 m from mesh numerals at t=110.241",
+   "shot 13 G-FG t=110.491 lens 0.84 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 13 G-FG t=110.491 lens 1.20 m from mesh numerals at t=110.491",
+   "shot 13 G-FG t=110.741 lens 0.84 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 13 G-FG t=110.741 lens 1.20 m from mesh numerals at t=110.741",
+   "shot 13 G-FG t=110.991 lens 0.84 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 13 G-FG t=110.991 lens 1.20 m from mesh numerals at t=110.991",
+   "shot 13 G-FG t=111.241 lens 0.84 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 13 G-FG t=111.241 lens 1.20 m from mesh numerals at t=111.241",
+   "shot 13 G-FG t=111.46 lens 0.84 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 13 G-FG t=111.46 lens 1.20 m from mesh numerals at t=111.46",
+   "shot 14 G-FG t=109.491 lens 1.24 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 14 G-FG t=109.741 lens 1.24 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 14 G-FG t=109.991 lens 1.24 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 14 G-FG t=110.241 lens 1.24 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 14 G-FG t=110.491 lens 1.24 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 14 G-FG t=110.741 lens 1.24 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 14 G-FG t=110.991 lens 1.24 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 14 G-FG t=111.241 lens 1.24 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 14 G-FG t=111.46 lens 1.24 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 14 G-FG t=109.491 sign-board-4 covers 18% of the frame at t=109.491 (max 12%)",
+   "shot 14 G-FG t=109.991 sign-board-4 covers 18% of the frame at t=109.991 (max 12%)",
+   "shot 14 G-FG t=110.491 sign-board-4 covers 18% of the frame at t=110.491 (max 12%)",
+   "shot 14 G-FG t=110.991 sign-board-4 covers 18% of the frame at t=110.991 (max 12%)",
+   "shot 14 G-FG t=111.46 sign-board-4 covers 18% of the frame at t=111.46 (max 12%)",
+   "shot 15 G-FG t=109.491 sign-post-4 covers 14% of the frame at t=109.491 (max 12%)",
+   "shot 15 G-FG t=109.491 sign-board-4 covers 21% of the frame at t=109.491 (max 12%)",
+   "shot 15 G-FG t=109.991 sign-post-4 covers 14% of the frame at t=109.991 (max 12%)",
+   "shot 15 G-FG t=109.991 sign-board-4 covers 21% of the frame at t=109.991 (max 12%)",
+   "shot 15 G-FG t=110.491 sign-post-4 covers 14% of the frame at t=110.491 (max 12%)",
+   "shot 15 G-FG t=110.491 sign-board-4 covers 21% of the frame at t=110.491 (max 12%)",
+   "shot 15 G-FG t=110.991 sign-post-4 covers 14% of the frame at t=110.991 (max 12%)",
+   "shot 15 G-FG t=110.991 sign-board-4 covers 21% of the frame at t=110.991 (max 12%)",
+   "shot 15 G-FG t=111.46 sign-post-4 covers 14% of the frame at t=111.46 (max 12%)",
+   "shot 15 G-FG t=111.46 sign-board-4 covers 21% of the frame at t=111.46 (max 12%)",
+   "shot 16 G-FG t=109.491 lens 1.04 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 16 G-FG t=109.491 lens 1.20 m from mesh statics at t=109.491",
+   "shot 16 G-FG t=109.741 lens 1.04 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 16 G-FG t=109.741 lens 1.20 m from mesh statics at t=109.741",
+   "shot 16 G-FG t=109.991 lens 1.04 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 16 G-FG t=109.991 lens 1.20 m from mesh statics at t=109.991",
+   "shot 16 G-FG t=110.241 lens 1.04 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 16 G-FG t=110.241 lens 1.20 m from mesh statics at t=110.241",
+   "shot 16 G-FG t=110.491 lens 1.04 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 16 G-FG t=110.491 lens 1.20 m from mesh statics at t=110.491",
+   "shot 16 G-FG t=110.741 lens 1.04 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 16 G-FG t=110.741 lens 1.20 m from mesh statics at t=110.741",
+   "shot 16 G-FG t=110.991 lens 1.04 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 16 G-FG t=110.991 lens 1.20 m from mesh statics at t=110.991",
+   "shot 16 G-FG t=111.241 lens 1.04 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 16 G-FG t=111.241 lens 1.20 m from mesh statics at t=111.241",
+   "shot 16 G-FG t=111.46 lens 1.04 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 16 G-FG t=111.46 lens 1.20 m from mesh statics at t=111.46",
+   "shot 17 G-FG t=109.491 lens 1.42 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 17 G-FG t=109.741 lens 1.42 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 17 G-FG t=109.991 lens 1.42 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 17 G-FG t=110.241 lens 1.42 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 17 G-FG t=110.491 lens 1.42 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 17 G-FG t=110.741 lens 1.42 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 17 G-FG t=110.991 lens 1.42 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 17 G-FG t=111.241 lens 1.42 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 17 G-FG t=111.46 lens 1.42 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 18 G-FG t=109.491 sign-post-4 covers 12% of the frame at t=109.491 (max 12%)",
+   "shot 18 G-FG t=109.491 sign-board-4 covers 16% of the frame at t=109.491 (max 12%)",
+   "shot 18 G-FG t=109.991 sign-post-4 covers 12% of the frame at t=109.991 (max 12%)",
+   "shot 18 G-FG t=109.991 sign-board-4 covers 16% of the frame at t=109.991 (max 12%)",
+   "shot 18 G-FG t=110.491 sign-post-4 covers 12% of the frame at t=110.491 (max 12%)",
+   "shot 18 G-FG t=110.491 sign-board-4 covers 16% of the frame at t=110.491 (max 12%)",
+   "shot 18 G-FG t=110.991 sign-post-4 covers 12% of the frame at t=110.991 (max 12%)",
+   "shot 18 G-FG t=110.991 sign-board-4 covers 16% of the frame at t=110.991 (max 12%)",
+   "shot 18 G-FG t=111.46 sign-post-4 covers 12% of the frame at t=111.46 (max 12%)",
+   "shot 18 G-FG t=111.46 sign-board-4 covers 16% of the frame at t=111.46 (max 12%)",
+   "shot 19 G-FG t=109.491 lens 1.30 m from sign-board-4 at t=109.491 (min 1.5)",
+   "shot 19 G-FG t=109.741 lens 1.30 m from sign-board-4 at t=109.741 (min 1.5)",
+   "shot 19 G-FG t=109.991 lens 1.30 m from sign-board-4 at t=109.991 (min 1.5)",
+   "shot 19 G-FG t=110.241 lens 1.30 m from sign-board-4 at t=110.241 (min 1.5)",
+   "shot 19 G-FG t=110.491 lens 1.30 m from sign-board-4 at t=110.491 (min 1.5)",
+   "shot 19 G-FG t=110.741 lens 1.30 m from sign-board-4 at t=110.741 (min 1.5)",
+   "shot 19 G-FG t=110.991 lens 1.30 m from sign-board-4 at t=110.991 (min 1.5)",
+   "shot 19 G-FG t=111.241 lens 1.30 m from sign-board-4 at t=111.241 (min 1.5)",
+   "shot 19 G-FG t=111.46 lens 1.30 m from sign-board-4 at t=111.46 (min 1.5)",
+   "shot 21 G-FG t=109.491 sign-board-4 covers 13% of the frame at t=109.491 (max 12%)",
+   "shot 21 G-FG t=109.991 sign-board-4 covers 13% of the frame at t=109.991 (max 12%)",
+   "shot 21 G-FG t=110.491 sign-board-4 covers 13% of the frame at t=110.491 (max 12%)",
+   "shot 21 G-FG t=110.991 sign-board-4 covers 13% of the frame at t=110.991 (max 12%)",
+   "shot 21 G-FG t=111.46 sign-board-4 covers 13% of the frame at t=111.46 (max 12%)",
+   "shot 3 G-BOARD t=109.491 sign board 4 seen from behind/edge (dot 0.15) at t=109.491",
+   "shot 3 G-BOARD t=109.991 sign board 4 seen from behind/edge (dot 0.15) at t=109.991",
+   "shot 3 G-BOARD t=110.491 sign board 4 seen from behind/edge (dot 0.15) at t=110.491",
+   "shot 3 G-BOARD t=110.991 sign board 4 seen from behind/edge (dot 0.15) at t=110.991",
+   "shot 3 G-BOARD t=111.46 sign board 4 seen from behind/edge (dot 0.15) at t=111.46"
+  ],
+  "direction": [
+   "shot 1 G-FG t=109.491 bird-table-top covers 17% of the frame at t=109.491 (max 12%)",
+   "shot 1 G-FG t=109.991 bird-table-top covers 17% of the frame at t=109.991 (max 12%)",
+   "shot 1 G-FG t=110.491 bird-table-top covers 17% of the frame at t=110.491 (max 12%)",
+   "shot 1 G-FG t=110.991 bird-table-top covers 17% of the frame at t=110.991 (max 12%)",
+   "shot 1 G-FG t=111.46 bird-table-top covers 17% of the frame at t=111.46 (max 12%)",
+   "shot 4 G-FG t=109.491 bird-table-top covers 17% of the frame at t=109.491 (max 12%)",
+   "shot 4 G-FG t=109.991 bird-table-top covers 17% of the frame at t=109.991 (max 12%)",
+   "shot 4 G-FG t=110.491 bird-table-top covers 17% of the frame at t=110.491 (max 12%)",
+   "shot 4 G-FG t=110.991 bird-table-top covers 17% of the frame at t=110.991 (max 12%)",
+   "shot 4 G-FG t=111.46 bird-table-top covers 17% of the frame at t=111.46 (max 12%)",
+   "shot 7 G-FG t=109.491 bird-table-top covers 15% of the frame at t=109.491 (max 12%)",
+   "shot 7 G-FG t=109.991 bird-table-top covers 15% of the frame at t=109.991 (max 12%)",
+   "shot 7 G-FG t=110.491 bird-table-top covers 15% of the frame at t=110.491 (max 12%)",
+   "shot 7 G-FG t=110.991 bird-table-top covers 15% of the frame at t=110.991 (max 12%)",
+   "shot 7 G-FG t=111.46 bird-table-top covers 15% of the frame at t=111.46 (max 12%)",
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 7 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 8 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 9 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 10 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+   "shot 11 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 12 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 13 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+   "shot 14 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 15 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 16 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 17 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 18 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 19 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 20 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 21 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)"
+  ],
+  "direction(soft)": [
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 1 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 1 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 1 G-COUNT t= G4: group fills 17% of the width (want 50-80%)",
+   "shot 1 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 1 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 1 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 2 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 2 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G4: group fills 13% of the width (want 50-80%)",
+   "shot 2 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 2 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 2 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 3 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 3 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G4: group fills 11% of the width (want 50-80%)",
+   "shot 3 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 3 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 3 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 4 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 4 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G4: group fills 29% of the width (want 50-80%)",
+   "shot 4 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 4 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 4 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 5 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 5 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G4: group fills 23% of the width (want 50-80%)",
+   "shot 5 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 5 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 5 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 6 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 6 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G4: group fills 18% of the width (want 50-80%)",
+   "shot 6 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 6 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 6 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 7 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 7 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G4: group fills 38% of the width (want 50-80%)",
+   "shot 7 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 7 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 7 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 8 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 8 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G4: group fills 31% of the width (want 50-80%)",
+   "shot 8 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 8 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 8 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 9 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 9 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G4: group fills 24% of the width (want 50-80%)",
+   "shot 9 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 9 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 9 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 10 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 10 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 10 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 10 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 11 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 11 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G4: group fills 36% of the width (want 50-80%)",
+   "shot 11 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 11 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 11 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 12 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 12 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G4: group fills 29% of the width (want 50-80%)",
+   "shot 12 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 12 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 12 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 13 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 13 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 13 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 13 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 14 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 14 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G4: group fills 39% of the width (want 50-80%)",
+   "shot 14 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 14 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 14 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 15 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 15 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G4: group fills 31% of the width (want 50-80%)",
+   "shot 15 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 15 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 15 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 16 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 16 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 16 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 16 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 17 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 17 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G4: group fills 40% of the width (want 50-80%)",
+   "shot 17 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 17 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 17 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 18 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 18 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G4: group fills 32% of the width (want 50-80%)",
+   "shot 18 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 18 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 18 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 19 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 19 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 19 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 19 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 20 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 20 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G4: group fills 38% of the width (want 50-80%)",
+   "shot 20 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 20 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 20 G-COUNT t= G4 number word: 4 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 109.891",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 110.391",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 110.641",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 110.891",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 111.141",
+   "shot 21 G-COUNT t= G4: 0/4 visible (module) at 111.391",
+   "shot 21 G-COUNT t= G4: 4 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G4: group fills 30% of the width (want 50-80%)",
+   "shot 21 G-COUNT t= G4 number word: 0/4 visible (module) at 109.891",
+   "shot 21 G-COUNT t= G4 number word: 0/4 visible (module) at 110.391",
+   "shot 21 G-COUNT t= G4 number word: 4 members not visible (module) in the window"
+  ],
+  "animals": [
+   "shot 1 G-FACE t=111.45 G4: colly3 head 87 deg off the lens at t=111.45 (cone 70)",
+   "shot 1 G-FACE t=109.641 G4 number word: colly3 head 85 deg off the lens at t=109.641 (cone 45)",
+   "shot 2 G-FACE t=111.45 G4: colly3 head 87 deg off the lens at t=111.45 (cone 70)",
+   "shot 2 G-FACE t=109.641 G4 number word: colly3 head 84 deg off the lens at t=109.641 (cone 45)",
+   "shot 3 G-FACE t=111.45 G4: colly3 head 86 deg off the lens at t=111.45 (cone 70)",
+   "shot 3 G-FACE t=109.641 G4 number word: colly3 head 82 deg off the lens at t=109.641 (cone 45)",
+   "shot 4 G-FACE t=111.45 G4: colly3 head 76 deg off the lens at t=111.45 (cone 70)",
+   "shot 4 G-FACE t=109.641 G4 number word: colly3 head 74 deg off the lens at t=109.641 (cone 45)",
+   "shot 5 G-FACE t=111.45 G4: colly3 head 74 deg off the lens at t=111.45 (cone 70)",
+   "shot 5 G-FACE t=109.641 G4 number word: colly3 head 72 deg off the lens at t=109.641 (cone 45)",
+   "shot 6 G-FACE t=111.45 G4: colly3 head 73 deg off the lens at t=111.45 (cone 70)",
+   "shot 6 G-FACE t=109.641 G4 number word: colly3 head 70 deg off the lens at t=109.641 (cone 45)",
+   "shot 7 G-FACE t=109.641 G4 number word: colly3 head 63 deg off the lens at t=109.641 (cone 45)",
+   "shot 8 G-FACE t=109.641 G4 number word: colly3 head 60 deg off the lens at t=109.641 (cone 45)",
+   "shot 9 G-FACE t=109.641 G4 number word: colly3 head 58 deg off the lens at t=109.641 (cone 45)",
+   "shot 10 G-FACE t=109.641 G4 number word: colly1 head 57 deg off the lens at t=109.641 (cone 45)",
+   "shot 11 G-FACE t=109.641 G4 number word: colly1 head 53 deg off the lens at t=109.641 (cone 45)",
+   "shot 12 G-FACE t=109.641 G4 number word: colly1 head 50 deg off the lens at t=109.641 (cone 45)",
+   "shot 13 G-FACE t=109.641 G4 number word: colly1 head 68 deg off the lens at t=109.641 (cone 45)",
+   "shot 14 G-FACE t=109.641 G4 number word: colly1 head 64 deg off the lens at t=109.641 (cone 45)",
+   "shot 15 G-FACE t=109.641 G4 number word: colly1 head 61 deg off the lens at t=109.641 (cone 45)",
+   "shot 16 G-FACE t=109.641 G4: colly1 head 79 deg off the lens at t=109.641 (cone 70)",
+   "shot 16 G-FACE t=109.641 G4 number word: colly1 head 79 deg off the lens at t=109.641 (cone 45)",
+   "shot 17 G-FACE t=109.641 G4: colly1 head 76 deg off the lens at t=109.641 (cone 70)",
+   "shot 17 G-FACE t=109.641 G4 number word: colly1 head 76 deg off the lens at t=109.641 (cone 45)",
+   "shot 18 G-FACE t=109.641 G4: colly1 head 74 deg off the lens at t=109.641 (cone 70)",
+   "shot 18 G-FACE t=109.641 G4 number word: colly1 head 74 deg off the lens at t=109.641 (cone 45)",
+   "shot 19 G-FACE t=109.641 G4: colly1 head 92 deg off the lens at t=109.641 (cone 70)",
+   "shot 19 G-FACE t=109.641 G4 number word: colly1 head 92 deg off the lens at t=109.641 (cone 45)",
+   "shot 20 G-FACE t=109.641 G4: colly1 head 89 deg off the lens at t=109.641 (cone 70)",
+   "shot 20 G-FACE t=109.641 G4 number word: colly1 head 89 deg off the lens at t=109.641 (cone 45)",
+   "shot 21 G-FACE t=110.141 G4: colly1 head 87 deg off the lens at t=110.141 (cone 70)",
+   "shot 21 G-FACE t=110.141 G4 number word: colly1 head 87 deg off the lens at t=110.141 (cone 45)",
+   "shot 1 G-OCCLUDE t=111.45 G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+   "shot 2 G-OCCLUDE t=111.45 G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+   "shot 3 G-OCCLUDE t=111.45 G4: colly3 2/9 points blocked by mesh,animals:colly2 at 1 samples (first t=111.45)",
+   "shot 4 G-OCCLUDE t=109.641 G4: colly3 9/9 points blocked by world:sign4 at 3 samples (first t=109.641)",
+   "shot 5 G-OCCLUDE t=109.641 G4: colly1 3/9 points blocked by sign-board-4 at 1 samples (first t=109.641)",
+   "shot 5 G-OCCLUDE t=109.641 G4: colly2 3/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 5 G-OCCLUDE t=109.641 G4: colly3 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 6 G-OCCLUDE t=109.641 G4: colly1 8/9 points blocked by sign-board-4,mesh at 3 samples (first t=109.641)",
+   "shot 6 G-OCCLUDE t=109.641 G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 6 G-OCCLUDE t=109.641 G4: colly3 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 7 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by sign-post-4,sign-board-4,world:sign4 at 3 samples (first t=109.641)",
+   "shot 7 G-OCCLUDE t=109.641 G4: colly1 9/9 points blocked by world:sign4,sign-board-4,sign-post-4 at 3 samples (first t=109.641)",
+   "shot 7 G-OCCLUDE t=109.641 G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 7 G-OCCLUDE t=109.641 G4: colly3 2/9 points blocked by sign-board-4,world:sign4 at 1 samples (first t=109.641)",
+   "shot 8 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 8 G-OCCLUDE t=109.641 G4: colly1 9/9 points blocked by sign-post-4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 8 G-OCCLUDE t=109.641 G4: colly2 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 8 G-OCCLUDE t=109.641 G4: colly3 7/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 9 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 9 G-OCCLUDE t=109.641 G4: colly1 9/9 points blocked by sign-post-4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 9 G-OCCLUDE t=109.641 G4: colly2 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 9 G-OCCLUDE t=109.641 G4: colly3 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 10 G-OCCLUDE t=109.641 G4: colly0 6/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 10 G-OCCLUDE t=109.641 G4: colly1 6/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 11 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by world:sign4,sign-board-4 at 3 samples (first t=109.641)",
+   "shot 11 G-OCCLUDE t=109.641 G4: colly1 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 12 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 12 G-OCCLUDE t=109.641 G4: colly1 9/9 points blocked by sign-board-4 at 3 samples (first t=109.641)",
+   "shot 13 G-OCCLUDE t=109.641 G4: colly0 5/9 points blocked by mesh at 2 samples (first t=109.641)",
+   "shot 14 G-OCCLUDE t=109.641 G4: colly0 8/9 points blocked by mesh,sign-board-4 at 2 samples (first t=109.641)",
+   "shot 15 G-OCCLUDE t=109.641 G4: colly0 9/9 points blocked by sign-board-4,mesh at 3 samples (first t=109.641)"
+  ]
+ }
+}

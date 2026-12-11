@@ -1,0 +1,4398 @@
+{
+ "1": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: hen0 outside the 4% margin at 3/11 samples (first t=65.571)",
+    "w": 15.636363636363637,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 82 deg off the lens at t=65.571 (cone 70)",
+    "w": 12.040278791917672,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+    "w": 30,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen2 9/9 points blocked by coop-ramp,animals:hen1,animals:hen0 at 3 samples (first t=65.571)",
+    "w": 34,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 7% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 82 deg off the lens at t=65.571 (cone 45)",
+    "w": 24.54027879191767,
+    "soft": false,
+    "t": 65.571
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.9548936032428978
+  }
+ },
+ "2": {
+  "fails": [
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 79 deg off the lens at t=65.571 (cone 70)",
+    "w": 10.499504605478862,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+    "w": 30,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen2 9/9 points blocked by coop-ramp,animals:hen1,animals:hen0 at 3 samples (first t=65.571)",
+    "w": 34,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 5% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 79 deg off the lens at t=65.571 (cone 45)",
+    "w": 22.99950460547886,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5873152447809902
+  }
+ },
+ "3": {
+  "fails": [
+   "FG",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=65.421 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=65.671 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=65.921 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=66.171 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=66.421 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=66.671 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=66.921 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=67.171 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=67.421 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=67.671 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.00 m from sign-board-4 at t=67.921 (min 1.5)",
+    "w": 35.08893007781796,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 77 deg off the lens at t=65.571 (cone 70)",
+    "w": 9.525824576768166,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+    "w": 30,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen2 9/9 points blocked by coop-ramp,animals:hen1 at 3 samples (first t=65.571)",
+    "w": 34,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 4% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 77 deg off the lens at t=65.571 (cone 45)",
+    "w": 22.025824576768166,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.995553496109102
+  }
+ },
+ "4": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 14% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 16% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+    "w": 11.922752994426762,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.2683509428657644
+  }
+ },
+ "5": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 12% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "bus covers 12% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 12% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+    "w": 11.884311747835369,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.9877649942570956
+  }
+ },
+ "6": {
+  "fails": [
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 9% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+    "w": 11.881174047235945,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6683826596849642
+  }
+ },
+ "7": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 16% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 37% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.2411260100611234
+  }
+ },
+ "8": {
+  "fails": [
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 28% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.093919117486218
+  }
+ },
+ "9": {
+  "fails": [
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 22% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.085312857639367
+  }
+ },
+ "10": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=65.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=65.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=66.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=66.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=67.421 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "coop-west-a covers 14% of the frame at t=67.921 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.7925586292097901
+  }
+ },
+ "11": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.46 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 25.877615250253104,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 41% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.4561192374873448
+  }
+ },
+ "12": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.23 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 30.307726040534288,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 32% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.2346136979732856
+  }
+ },
+ "13": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.51 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5400903820897351
+  }
+ },
+ "14": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.04 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 34.29209094109963,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.83 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.0353954529450187
+  }
+ },
+ "15": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.421",
+    "w": 25,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.671",
+    "w": 25,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.921",
+    "w": 25,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.171",
+    "w": 25,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.421",
+    "w": 25,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.671",
+    "w": 25,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.921",
+    "w": 25,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.171",
+    "w": 25,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.421",
+    "w": 25,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.671",
+    "w": 25,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.47 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 45.67117422247087,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.921",
+    "w": 25,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.72 m from sign2 at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: group fills 40% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.4664412888764566
+  }
+ },
+ "16": {
+  "fails": [
+   "FG",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.10 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6001398267282716
+  }
+ },
+ "17": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.14 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 32.13850861737596,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen1 3/9 points blocked by animals:biscuit at 3 samples (first t=65.571)",
+    "w": 22,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.1430745691312019
+  }
+ },
+ "18": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=65.421 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.421",
+    "w": 25,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=65.671 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.671",
+    "w": 25,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=65.921 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=65.921",
+    "w": 25,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=66.171 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.171",
+    "w": 25,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=66.421 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.421",
+    "w": 25,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=66.671 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.671",
+    "w": 25,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=66.921 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=66.921",
+    "w": 25,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=67.171 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.171",
+    "w": 25,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=67.421 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.421",
+    "w": 25,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=67.671 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.671",
+    "w": 25,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.69 m from sign-board-2 at t=67.921 (min 1.5)",
+    "w": 41.175949912457256,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=67.921",
+    "w": 25,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G3: hen1 6/9 points blocked by animals:biscuit at 3 samples (first t=65.571)",
+    "w": 28,
+    "soft": false,
+    "t": 65.571
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.6912025043771374
+  }
+ },
+ "19": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=65.421 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=65.671 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=65.921 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=66.171 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=66.421 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=66.671 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=66.921 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=67.171 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=67.421 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=67.671 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.37 m from sign-post-3 at t=67.921 (min 1.5)",
+    "w": 27.683863257852433,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.58 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 78 deg off the lens at t=67.95 (cone 70)",
+    "w": 10.24572584630829,
+    "soft": false,
+    "t": 67.95
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 56 deg off the lens at t=66.071 (cone 45)",
+    "w": 11.673518284456932,
+    "soft": false,
+    "t": 66.071
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.3658068371073784
+  }
+ },
+ "20": {
+  "fails": [
+   "FG",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=65.421",
+    "w": 30,
+    "soft": false,
+    "t": 65.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=65.671",
+    "w": 30,
+    "soft": false,
+    "t": 65.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=65.921",
+    "w": 30,
+    "soft": false,
+    "t": 65.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=66.171",
+    "w": 30,
+    "soft": false,
+    "t": 66.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=66.421",
+    "w": 30,
+    "soft": false,
+    "t": 66.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=66.671",
+    "w": 30,
+    "soft": false,
+    "t": 66.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=66.921",
+    "w": 30,
+    "soft": false,
+    "t": 66.921
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=67.171",
+    "w": 30,
+    "soft": false,
+    "t": 67.171
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=67.421",
+    "w": 30,
+    "soft": false,
+    "t": 67.421
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=67.671",
+    "w": 30,
+    "soft": false,
+    "t": 67.671
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.89 m from biscuit at t=67.921",
+    "w": 30,
+    "soft": false,
+    "t": 67.921
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3: hen0 head 73 deg off the lens at t=67.95 (cone 70)",
+    "w": 7.702264071788534,
+    "soft": false,
+    "t": 67.95
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen0 head 51 deg off the lens at t=66.071 (cone 45)",
+    "w": 9.219974558560352,
+    "soft": false,
+    "t": 66.071
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5758699209961415
+  }
+ },
+ "21": {
+  "fails": [
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 66.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.071",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.571",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 0/3 visible (module) at 67.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 65.821",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 0/3 visible (module) at 66.321",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G3 number word: 3 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G3 number word: hen2 head 51 deg off the lens at t=66.071 (cone 45)",
+    "w": 8.885345257077773,
+    "soft": false,
+    "t": 66.071
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5122815589271166
+  }
+ },
+ "_owners": {
+  "animals": [
+   "shot 1 G-COUNT t=65.571 G3: hen0 outside the 4% margin at 3/11 samples (first t=65.571)",
+   "shot 1 G-FACE t=65.571 G3: hen0 head 82 deg off the lens at t=65.571 (cone 70)",
+   "shot 1 G-FACE t=65.571 G3 number word: hen0 head 82 deg off the lens at t=65.571 (cone 45)",
+   "shot 2 G-FACE t=65.571 G3: hen0 head 79 deg off the lens at t=65.571 (cone 70)",
+   "shot 2 G-FACE t=65.571 G3 number word: hen0 head 79 deg off the lens at t=65.571 (cone 45)",
+   "shot 3 G-FACE t=65.571 G3: hen0 head 77 deg off the lens at t=65.571 (cone 70)",
+   "shot 3 G-FACE t=65.571 G3 number word: hen0 head 77 deg off the lens at t=65.571 (cone 45)",
+   "shot 4 G-FACE t=65.571 G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+   "shot 5 G-FACE t=65.571 G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+   "shot 6 G-FACE t=65.571 G3 number word: hen0 head 57 deg off the lens at t=65.571 (cone 45)",
+   "shot 19 G-FACE t=67.95 G3: hen0 head 78 deg off the lens at t=67.95 (cone 70)",
+   "shot 19 G-FACE t=66.071 G3 number word: hen0 head 56 deg off the lens at t=66.071 (cone 45)",
+   "shot 20 G-FACE t=67.95 G3: hen0 head 73 deg off the lens at t=67.95 (cone 70)",
+   "shot 20 G-FACE t=66.071 G3 number word: hen0 head 51 deg off the lens at t=66.071 (cone 45)",
+   "shot 21 G-FACE t=66.071 G3 number word: hen2 head 51 deg off the lens at t=66.071 (cone 45)",
+   "shot 1 G-OCCLUDE t=65.571 G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+   "shot 1 G-OCCLUDE t=65.571 G3: hen2 9/9 points blocked by coop-ramp,animals:hen1,animals:hen0 at 3 samples (first t=65.571)",
+   "shot 2 G-OCCLUDE t=65.571 G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+   "shot 2 G-OCCLUDE t=65.571 G3: hen2 9/9 points blocked by coop-ramp,animals:hen1,animals:hen0 at 3 samples (first t=65.571)",
+   "shot 3 G-OCCLUDE t=65.571 G3: hen1 7/9 points blocked by animals:hen0 at 3 samples (first t=65.571)",
+   "shot 3 G-OCCLUDE t=65.571 G3: hen2 9/9 points blocked by coop-ramp,animals:hen1 at 3 samples (first t=65.571)",
+   "shot 17 G-OCCLUDE t=65.571 G3: hen1 3/9 points blocked by animals:biscuit at 3 samples (first t=65.571)",
+   "shot 18 G-OCCLUDE t=65.571 G3: hen1 6/9 points blocked by animals:biscuit at 3 samples (first t=65.571)"
+  ],
+  "direction(soft)": [
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 1 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 1 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 1 G-COUNT t= G3: group fills 7% of the width (want 50-80%)",
+   "shot 1 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 1 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 1 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 2 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 2 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G3: group fills 5% of the width (want 50-80%)",
+   "shot 2 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 2 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 2 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 3 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 3 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G3: group fills 4% of the width (want 50-80%)",
+   "shot 3 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 3 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 3 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 4 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 4 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G3: group fills 16% of the width (want 50-80%)",
+   "shot 4 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 4 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 4 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 5 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 5 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G3: group fills 12% of the width (want 50-80%)",
+   "shot 5 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 5 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 5 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 6 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 6 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G3: group fills 9% of the width (want 50-80%)",
+   "shot 6 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 6 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 6 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 7 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 7 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G3: group fills 37% of the width (want 50-80%)",
+   "shot 7 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 7 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 7 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 8 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 8 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G3: group fills 28% of the width (want 50-80%)",
+   "shot 8 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 8 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 8 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 9 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 9 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G3: group fills 22% of the width (want 50-80%)",
+   "shot 9 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 9 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 9 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 10 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 10 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 10 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 10 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 11 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 11 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G3: group fills 41% of the width (want 50-80%)",
+   "shot 11 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 11 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 11 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 12 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 12 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G3: group fills 32% of the width (want 50-80%)",
+   "shot 12 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 12 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 12 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 13 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 13 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 13 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 13 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 14 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 14 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 14 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 14 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 15 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 15 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G3: group fills 40% of the width (want 50-80%)",
+   "shot 15 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 15 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 15 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 16 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 16 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 16 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 16 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 17 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 17 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 17 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 17 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 18 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 18 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 18 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 18 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 19 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 19 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 19 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 19 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 20 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 20 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 20 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 20 G-COUNT t= G3 number word: 3 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 65.821",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 66.321",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 66.571",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 66.821",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 67.071",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 67.321",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 67.571",
+   "shot 21 G-COUNT t= G3: 0/3 visible (module) at 67.821",
+   "shot 21 G-COUNT t= G3: 3 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G3 number word: 0/3 visible (module) at 65.821",
+   "shot 21 G-COUNT t= G3 number word: 0/3 visible (module) at 66.321",
+   "shot 21 G-COUNT t= G3 number word: 3 members not visible (module) in the window"
+  ],
+  "direction": [
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 7 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 8 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 9 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 10 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+   "shot 11 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 12 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 13 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 14 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 15 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 16 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+   "shot 17 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 18 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 19 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 20 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 21 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 4 G-FG t=65.421 coop-west-a covers 14% of the frame at t=65.421 (max 12%)",
+   "shot 4 G-FG t=65.921 coop-west-a covers 14% of the frame at t=65.921 (max 12%)",
+   "shot 4 G-FG t=66.421 coop-west-a covers 14% of the frame at t=66.421 (max 12%)",
+   "shot 4 G-FG t=66.921 coop-west-a covers 14% of the frame at t=66.921 (max 12%)",
+   "shot 4 G-FG t=67.421 coop-west-a covers 14% of the frame at t=67.421 (max 12%)",
+   "shot 4 G-FG t=67.921 coop-west-a covers 14% of the frame at t=67.921 (max 12%)",
+   "shot 5 G-FG t=65.421 coop-west-a covers 12% of the frame at t=65.421 (max 12%)",
+   "shot 5 G-FG t=65.921 coop-west-a covers 12% of the frame at t=65.921 (max 12%)",
+   "shot 5 G-FG t=66.421 coop-west-a covers 12% of the frame at t=66.421 (max 12%)",
+   "shot 5 G-FG t=66.921 coop-west-a covers 12% of the frame at t=66.921 (max 12%)",
+   "shot 5 G-FG t=67.421 coop-west-a covers 12% of the frame at t=67.421 (max 12%)",
+   "shot 5 G-FG t=67.921 coop-west-a covers 12% of the frame at t=67.921 (max 12%)",
+   "shot 7 G-FG t=65.421 coop-west-a covers 16% of the frame at t=65.421 (max 12%)",
+   "shot 7 G-FG t=65.921 coop-west-a covers 16% of the frame at t=65.921 (max 12%)",
+   "shot 7 G-FG t=66.421 coop-west-a covers 16% of the frame at t=66.421 (max 12%)",
+   "shot 7 G-FG t=66.921 coop-west-a covers 16% of the frame at t=66.921 (max 12%)",
+   "shot 7 G-FG t=67.421 coop-west-a covers 16% of the frame at t=67.421 (max 12%)",
+   "shot 7 G-FG t=67.921 coop-west-a covers 16% of the frame at t=67.921 (max 12%)",
+   "shot 10 G-FG t=65.421 coop-west-a covers 14% of the frame at t=65.421 (max 12%)",
+   "shot 10 G-FG t=65.921 coop-west-a covers 14% of the frame at t=65.921 (max 12%)",
+   "shot 10 G-FG t=66.421 coop-west-a covers 14% of the frame at t=66.421 (max 12%)",
+   "shot 10 G-FG t=66.921 coop-west-a covers 14% of the frame at t=66.921 (max 12%)",
+   "shot 10 G-FG t=67.421 coop-west-a covers 14% of the frame at t=67.421 (max 12%)",
+   "shot 10 G-FG t=67.921 coop-west-a covers 14% of the frame at t=67.921 (max 12%)",
+   "shot 13 G-FG t=65.421 lens 0.51 m from biscuit at t=65.421",
+   "shot 13 G-FG t=65.671 lens 0.51 m from biscuit at t=65.671",
+   "shot 13 G-FG t=65.921 lens 0.51 m from biscuit at t=65.921",
+   "shot 13 G-FG t=66.171 lens 0.51 m from biscuit at t=66.171",
+   "shot 13 G-FG t=66.421 lens 0.51 m from biscuit at t=66.421",
+   "shot 13 G-FG t=66.671 lens 0.51 m from biscuit at t=66.671",
+   "shot 13 G-FG t=66.921 lens 0.51 m from biscuit at t=66.921",
+   "shot 13 G-FG t=67.171 lens 0.51 m from biscuit at t=67.171",
+   "shot 13 G-FG t=67.421 lens 0.51 m from biscuit at t=67.421",
+   "shot 13 G-FG t=67.671 lens 0.51 m from biscuit at t=67.671",
+   "shot 13 G-FG t=67.921 lens 0.51 m from biscuit at t=67.921",
+   "shot 14 G-FG t=65.421 lens 0.83 m from biscuit at t=65.421",
+   "shot 14 G-FG t=65.671 lens 0.83 m from biscuit at t=65.671",
+   "shot 14 G-FG t=65.921 lens 0.83 m from biscuit at t=65.921",
+   "shot 14 G-FG t=66.171 lens 0.83 m from biscuit at t=66.171",
+   "shot 14 G-FG t=66.421 lens 0.83 m from biscuit at t=66.421",
+   "shot 14 G-FG t=66.671 lens 0.83 m from biscuit at t=66.671",
+   "shot 14 G-FG t=66.921 lens 0.83 m from biscuit at t=66.921",
+   "shot 14 G-FG t=67.171 lens 0.83 m from biscuit at t=67.171",
+   "shot 14 G-FG t=67.421 lens 0.83 m from biscuit at t=67.421",
+   "shot 14 G-FG t=67.671 lens 0.83 m from biscuit at t=67.671",
+   "shot 14 G-FG t=67.921 lens 0.83 m from biscuit at t=67.921",
+   "shot 16 G-FG t=65.421 lens 0.10 m from biscuit at t=65.421",
+   "shot 16 G-FG t=65.671 lens 0.10 m from biscuit at t=65.671",
+   "shot 16 G-FG t=65.921 lens 0.10 m from biscuit at t=65.921",
+   "shot 16 G-FG t=66.171 lens 0.10 m from biscuit at t=66.171",
+   "shot 16 G-FG t=66.421 lens 0.10 m from biscuit at t=66.421",
+   "shot 16 G-FG t=66.671 lens 0.10 m from biscuit at t=66.671",
+   "shot 16 G-FG t=66.921 lens 0.10 m from biscuit at t=66.921",
+   "shot 16 G-FG t=67.171 lens 0.10 m from biscuit at t=67.171",
+   "shot 16 G-FG t=67.421 lens 0.10 m from biscuit at t=67.421",
+   "shot 16 G-FG t=67.671 lens 0.10 m from biscuit at t=67.671",
+   "shot 16 G-FG t=67.921 lens 0.10 m from biscuit at t=67.921",
+   "shot 17 G-FG t=65.421 lens 0.62 m from biscuit at t=65.421",
+   "shot 17 G-FG t=65.671 lens 0.62 m from biscuit at t=65.671",
+   "shot 17 G-FG t=65.921 lens 0.62 m from biscuit at t=65.921",
+   "shot 17 G-FG t=66.171 lens 0.62 m from biscuit at t=66.171",
+   "shot 17 G-FG t=66.421 lens 0.62 m from biscuit at t=66.421",
+   "shot 17 G-FG t=66.671 lens 0.62 m from biscuit at t=66.671",
+   "shot 17 G-FG t=66.921 lens 0.62 m from biscuit at t=66.921",
+   "shot 17 G-FG t=67.171 lens 0.62 m from biscuit at t=67.171",
+   "shot 17 G-FG t=67.421 lens 0.62 m from biscuit at t=67.421",
+   "shot 17 G-FG t=67.671 lens 0.62 m from biscuit at t=67.671",
+   "shot 17 G-FG t=67.921 lens 0.62 m from biscuit at t=67.921",
+   "shot 19 G-FG t=65.421 lens 0.58 m from biscuit at t=65.421",
+   "shot 19 G-FG t=65.671 lens 0.58 m from biscuit at t=65.671",
+   "shot 19 G-FG t=65.921 lens 0.58 m from biscuit at t=65.921",
+   "shot 19 G-FG t=66.171 lens 0.58 m from biscuit at t=66.171",
+   "shot 19 G-FG t=66.421 lens 0.58 m from biscuit at t=66.421",
+   "shot 19 G-FG t=66.671 lens 0.58 m from biscuit at t=66.671",
+   "shot 19 G-FG t=66.921 lens 0.58 m from biscuit at t=66.921",
+   "shot 19 G-FG t=67.171 lens 0.58 m from biscuit at t=67.171",
+   "shot 19 G-FG t=67.421 lens 0.58 m from biscuit at t=67.421",
+   "shot 19 G-FG t=67.671 lens 0.58 m from biscuit at t=67.671",
+   "shot 19 G-FG t=67.921 lens 0.58 m from biscuit at t=67.921",
+   "shot 20 G-FG t=65.421 lens 0.89 m from biscuit at t=65.421",
+   "shot 20 G-FG t=65.671 lens 0.89 m from biscuit at t=65.671",
+   "shot 20 G-FG t=65.921 lens 0.89 m from biscuit at t=65.921",
+   "shot 20 G-FG t=66.171 lens 0.89 m from biscuit at t=66.171",
+   "shot 20 G-FG t=66.421 lens 0.89 m from biscuit at t=66.421",
+   "shot 20 G-FG t=66.671 lens 0.89 m from biscuit at t=66.671",
+   "shot 20 G-FG t=66.921 lens 0.89 m from biscuit at t=66.921",
+   "shot 20 G-FG t=67.171 lens 0.89 m from biscuit at t=67.171",
+   "shot 20 G-FG t=67.421 lens 0.89 m from biscuit at t=67.421",
+   "shot 20 G-FG t=67.671 lens 0.89 m from biscuit at t=67.671",
+   "shot 20 G-FG t=67.921 lens 0.89 m from biscuit at t=67.921"
+  ],
+  "world": [
+   "shot 3 G-FG t=65.421 lens 1.00 m from sign-board-4 at t=65.421 (min 1.5)",
+   "shot 3 G-FG t=65.671 lens 1.00 m from sign-board-4 at t=65.671 (min 1.5)",
+   "shot 3 G-FG t=65.921 lens 1.00 m from sign-board-4 at t=65.921 (min 1.5)",
+   "shot 3 G-FG t=66.171 lens 1.00 m from sign-board-4 at t=66.171 (min 1.5)",
+   "shot 3 G-FG t=66.421 lens 1.00 m from sign-board-4 at t=66.421 (min 1.5)",
+   "shot 3 G-FG t=66.671 lens 1.00 m from sign-board-4 at t=66.671 (min 1.5)",
+   "shot 3 G-FG t=66.921 lens 1.00 m from sign-board-4 at t=66.921 (min 1.5)",
+   "shot 3 G-FG t=67.171 lens 1.00 m from sign-board-4 at t=67.171 (min 1.5)",
+   "shot 3 G-FG t=67.421 lens 1.00 m from sign-board-4 at t=67.421 (min 1.5)",
+   "shot 3 G-FG t=67.671 lens 1.00 m from sign-board-4 at t=67.671 (min 1.5)",
+   "shot 3 G-FG t=67.921 lens 1.00 m from sign-board-4 at t=67.921 (min 1.5)",
+   "shot 11 G-FG t=65.421 lens 1.46 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 11 G-FG t=65.671 lens 1.46 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 11 G-FG t=65.921 lens 1.46 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 11 G-FG t=66.171 lens 1.46 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 11 G-FG t=66.421 lens 1.46 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 11 G-FG t=66.671 lens 1.46 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 11 G-FG t=66.921 lens 1.46 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 11 G-FG t=67.171 lens 1.46 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 11 G-FG t=67.421 lens 1.46 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 11 G-FG t=67.671 lens 1.46 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 11 G-FG t=67.921 lens 1.46 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 12 G-FG t=65.421 lens 1.23 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 12 G-FG t=65.671 lens 1.23 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 12 G-FG t=65.921 lens 1.23 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 12 G-FG t=66.171 lens 1.23 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 12 G-FG t=66.421 lens 1.23 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 12 G-FG t=66.671 lens 1.23 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 12 G-FG t=66.921 lens 1.23 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 12 G-FG t=67.171 lens 1.23 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 12 G-FG t=67.421 lens 1.23 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 12 G-FG t=67.671 lens 1.23 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 12 G-FG t=67.921 lens 1.23 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 14 G-FG t=65.421 lens 1.04 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 14 G-FG t=65.671 lens 1.04 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 14 G-FG t=65.921 lens 1.04 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 14 G-FG t=66.171 lens 1.04 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 14 G-FG t=66.421 lens 1.04 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 14 G-FG t=66.671 lens 1.04 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 14 G-FG t=66.921 lens 1.04 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 14 G-FG t=67.171 lens 1.04 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 14 G-FG t=67.421 lens 1.04 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 14 G-FG t=67.671 lens 1.04 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 14 G-FG t=67.921 lens 1.04 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 15 G-FG t=65.421 lens 0.47 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 15 G-FG t=65.421 lens 0.80 m from mesh statics at t=65.421",
+   "shot 15 G-FG t=65.421 lens 0.72 m from sign2 at t=65.421",
+   "shot 15 G-FG t=65.671 lens 0.47 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 15 G-FG t=65.671 lens 0.80 m from mesh statics at t=65.671",
+   "shot 15 G-FG t=65.671 lens 0.72 m from sign2 at t=65.671",
+   "shot 15 G-FG t=65.921 lens 0.47 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 15 G-FG t=65.921 lens 0.80 m from mesh statics at t=65.921",
+   "shot 15 G-FG t=65.921 lens 0.72 m from sign2 at t=65.921",
+   "shot 15 G-FG t=66.171 lens 0.47 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 15 G-FG t=66.171 lens 0.80 m from mesh statics at t=66.171",
+   "shot 15 G-FG t=66.171 lens 0.72 m from sign2 at t=66.171",
+   "shot 15 G-FG t=66.421 lens 0.47 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 15 G-FG t=66.421 lens 0.80 m from mesh statics at t=66.421",
+   "shot 15 G-FG t=66.421 lens 0.72 m from sign2 at t=66.421",
+   "shot 15 G-FG t=66.671 lens 0.47 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 15 G-FG t=66.671 lens 0.80 m from mesh statics at t=66.671",
+   "shot 15 G-FG t=66.671 lens 0.72 m from sign2 at t=66.671",
+   "shot 15 G-FG t=66.921 lens 0.47 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 15 G-FG t=66.921 lens 0.80 m from mesh statics at t=66.921",
+   "shot 15 G-FG t=66.921 lens 0.72 m from sign2 at t=66.921",
+   "shot 15 G-FG t=67.171 lens 0.47 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 15 G-FG t=67.171 lens 0.80 m from mesh statics at t=67.171",
+   "shot 15 G-FG t=67.171 lens 0.72 m from sign2 at t=67.171",
+   "shot 15 G-FG t=67.421 lens 0.47 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 15 G-FG t=67.421 lens 0.80 m from mesh statics at t=67.421",
+   "shot 15 G-FG t=67.421 lens 0.72 m from sign2 at t=67.421",
+   "shot 15 G-FG t=67.671 lens 0.47 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 15 G-FG t=67.671 lens 0.80 m from mesh statics at t=67.671",
+   "shot 15 G-FG t=67.671 lens 0.72 m from sign2 at t=67.671",
+   "shot 15 G-FG t=67.921 lens 0.47 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 15 G-FG t=67.921 lens 0.80 m from mesh statics at t=67.921",
+   "shot 15 G-FG t=67.921 lens 0.72 m from sign2 at t=67.921",
+   "shot 17 G-FG t=65.421 lens 1.14 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 17 G-FG t=65.671 lens 1.14 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 17 G-FG t=65.921 lens 1.14 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 17 G-FG t=66.171 lens 1.14 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 17 G-FG t=66.421 lens 1.14 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 17 G-FG t=66.671 lens 1.14 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 17 G-FG t=66.921 lens 1.14 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 17 G-FG t=67.171 lens 1.14 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 17 G-FG t=67.421 lens 1.14 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 17 G-FG t=67.671 lens 1.14 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 17 G-FG t=67.921 lens 1.14 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 18 G-FG t=65.421 lens 0.69 m from sign-board-2 at t=65.421 (min 1.5)",
+   "shot 18 G-FG t=65.421 lens 0.80 m from mesh statics at t=65.421",
+   "shot 18 G-FG t=65.671 lens 0.69 m from sign-board-2 at t=65.671 (min 1.5)",
+   "shot 18 G-FG t=65.671 lens 0.80 m from mesh statics at t=65.671",
+   "shot 18 G-FG t=65.921 lens 0.69 m from sign-board-2 at t=65.921 (min 1.5)",
+   "shot 18 G-FG t=65.921 lens 0.80 m from mesh statics at t=65.921",
+   "shot 18 G-FG t=66.171 lens 0.69 m from sign-board-2 at t=66.171 (min 1.5)",
+   "shot 18 G-FG t=66.171 lens 0.80 m from mesh statics at t=66.171",
+   "shot 18 G-FG t=66.421 lens 0.69 m from sign-board-2 at t=66.421 (min 1.5)",
+   "shot 18 G-FG t=66.421 lens 0.80 m from mesh statics at t=66.421",
+   "shot 18 G-FG t=66.671 lens 0.69 m from sign-board-2 at t=66.671 (min 1.5)",
+   "shot 18 G-FG t=66.671 lens 0.80 m from mesh statics at t=66.671",
+   "shot 18 G-FG t=66.921 lens 0.69 m from sign-board-2 at t=66.921 (min 1.5)",
+   "shot 18 G-FG t=66.921 lens 0.80 m from mesh statics at t=66.921",
+   "shot 18 G-FG t=67.171 lens 0.69 m from sign-board-2 at t=67.171 (min 1.5)",
+   "shot 18 G-FG t=67.171 lens 0.80 m from mesh statics at t=67.171",
+   "shot 18 G-FG t=67.421 lens 0.69 m from sign-board-2 at t=67.421 (min 1.5)",
+   "shot 18 G-FG t=67.421 lens 0.80 m from mesh statics at t=67.421",
+   "shot 18 G-FG t=67.671 lens 0.69 m from sign-board-2 at t=67.671 (min 1.5)",
+   "shot 18 G-FG t=67.671 lens 0.80 m from mesh statics at t=67.671",
+   "shot 18 G-FG t=67.921 lens 0.69 m from sign-board-2 at t=67.921 (min 1.5)",
+   "shot 18 G-FG t=67.921 lens 0.80 m from mesh statics at t=67.921",
+   "shot 19 G-FG t=65.421 lens 1.37 m from sign-post-3 at t=65.421 (min 1.5)",
+   "shot 19 G-FG t=65.671 lens 1.37 m from sign-post-3 at t=65.671 (min 1.5)",
+   "shot 19 G-FG t=65.921 lens 1.37 m from sign-post-3 at t=65.921 (min 1.5)",
+   "shot 19 G-FG t=66.171 lens 1.37 m from sign-post-3 at t=66.171 (min 1.5)",
+   "shot 19 G-FG t=66.421 lens 1.37 m from sign-post-3 at t=66.421 (min 1.5)",
+   "shot 19 G-FG t=66.671 lens 1.37 m from sign-post-3 at t=66.671 (min 1.5)",
+   "shot 19 G-FG t=66.921 lens 1.37 m from sign-post-3 at t=66.921 (min 1.5)",
+   "shot 19 G-FG t=67.171 lens 1.37 m from sign-post-3 at t=67.171 (min 1.5)",
+   "shot 19 G-FG t=67.421 lens 1.37 m from sign-post-3 at t=67.421 (min 1.5)",
+   "shot 19 G-FG t=67.671 lens 1.37 m from sign-post-3 at t=67.671 (min 1.5)",
+   "shot 19 G-FG t=67.921 lens 1.37 m from sign-post-3 at t=67.921 (min 1.5)"
+  ],
+  "village": [
+   "shot 4 G-FG t=65.421 bus covers 14% of the frame at t=65.421 (max 12%)",
+   "shot 4 G-FG t=65.921 bus covers 14% of the frame at t=65.921 (max 12%)",
+   "shot 4 G-FG t=66.421 bus covers 14% of the frame at t=66.421 (max 12%)",
+   "shot 4 G-FG t=66.921 bus covers 14% of the frame at t=66.921 (max 12%)",
+   "shot 4 G-FG t=67.421 bus covers 14% of the frame at t=67.421 (max 12%)",
+   "shot 4 G-FG t=67.921 bus covers 14% of the frame at t=67.921 (max 12%)",
+   "shot 5 G-FG t=65.421 bus covers 12% of the frame at t=65.421 (max 12%)",
+   "shot 5 G-FG t=65.921 bus covers 12% of the frame at t=65.921 (max 12%)",
+   "shot 5 G-FG t=66.421 bus covers 12% of the frame at t=66.421 (max 12%)",
+   "shot 5 G-FG t=66.921 bus covers 12% of the frame at t=66.921 (max 12%)",
+   "shot 5 G-FG t=67.421 bus covers 12% of the frame at t=67.421 (max 12%)",
+   "shot 5 G-FG t=67.921 bus covers 12% of the frame at t=67.921 (max 12%)"
+  ]
+ }
+}

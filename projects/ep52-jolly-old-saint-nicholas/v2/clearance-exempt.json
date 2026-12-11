@@ -1,0 +1,7 @@
+[
+  ["santa", "hearth breast", 1.1, 2.0, "Santa descends the flue inside the chimney breast; the flue is not modelled as a hole (only the part inside the breast/ceiling/back wall is exempt, lintel, mantel, pillars and hearthstone are still checked)", "actor-object"],
+  ["santa", "ceiling", 1.1, 1.6, "same flue descent, above the ceiling plane", "actor-object"],
+  ["santa", "back wall", 1.1, 1.6, "same flue descent", "actor-object"],
+  ["santa", "hearth breast", 142.3, 143.8, "Santa climbs back up the flue", "actor-object"],
+  ["santa", "ceiling", 142.3, 143.8, "Santa climbs back up the flue", "actor-object"]
+]

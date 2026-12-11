@@ -273,3 +273,63 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 - Climb in stages with a hand or seat on something: step up, sit on the rim, swing the legs over, lower away. A single arc over the obstacle reads as a jump.
 - Heading: turn time grows with the angle (110 deg/s), walks that run on from each other keep one heading across the join, steps under 0.45 m do not turn the body, and a re-mark hidden by a cut happens exactly at the cut with an instant heading.
 - Gaze: compose every earlier gaze change in order, so a new target that arrives before the last blend finished cannot snap the head.
+
+## Boarding by footfalls, short-legged cast (ep 45 v4)
+- Root arcs read as flying (user, Jingle Bells and here). Author the climb as a list of footfalls [start, end, foot, place]; each foot stays until its turn and the root follows the average of the feet.
+- Design the vehicle for the legs: three 13 cm steps, an opening in the side wall and two hand rails; no rim to cross.
+- Hand keys written for long-legged people must be remapped by hip, shoulder and arm length, and pushed outside the belly and the big head.
+- Walk step = hip height x 0.76-0.86. A longer step drops the hips until the coat hides the boots (Santa at a path corner). Measured slip median 0.000 m/s.
+- Contact props after a recast: re-measure (the carrot stopped 30 cm short of the reindeer; moved the reindeer, 8 cm).
+
+## Walking and climbing aboard (ep 44 v4, user feedback 8 Dec 2026)
+- User: the walk "is not normal" and people getting in "are like flying". Causes: gait cycle .50 m at 1.35 m/s (5 steps/s); boarding was a position lerp with a sine arc.
+- Rule: boarding is always a staged climb on real geometry: doorway in the side, two treads, handrail; each foot planted on a tread or swinging between two; hips follow the standing foot; sit down last. One side-on shot per climb with feet in frame.
+- Walk: cycle about .65 x height (child 1.32 m: .86 m), heel-to-toe pitch, arms opposite at the same rate, body height from the ground UNDER the walk (snow banks), eased to the step height over the last metre (else a one-frame 40 cm drop). Measured: standing knee 16 deg average, median foot slip 0.
+- Robotic dancing: add arcs to hand paths, blend a lagged copy of the pose (.09/.18 s), and let hips, chest, head and wrists follow at different delays.
+
+## A fall and a tipping vehicle (ep 44 v5, user feedback 8 Dec 2026)
+- User: the fall "is more robotic"; those still aboard must feel it. Cause: an eased line from seat to snow with a sine lift; the others were glued to the sleigh.
+- Rule: a tip has a warning (lurch, false recovery) before it goes over; a fall is gravity from the seat (v0 from the airtime), arms and legs react, a hand lands first, the body sinks, bounces, rocks back. Everyone else slides, grabs a real rail, leans against the tip and shows it on their face; give them their own shot.
+- Place the body by its hips with the SAME rotation it is drawn with, or it jumps 20-40 cm on leaving a tilted seat (measured 8.1 m/s, then 5.1).
+- Cameras: look down into the landing (a low lens hid it behind the snow bank); drop reins when the hands let go.
+
+## Planted hooves and a present for everyone (ep 45 v5)
+- Natural team walk: gait driven by distance walked, four beats, each hoof held in the world while planted, small body bob, roll and neck nod. Hoof slip median 0.01 m/s.
+- Gift sharing: giver kneels by an open sack, one receiver at a time steps to the same spot, the box follows the owner's hands, the others hold theirs facing the camera. Turn the giver about 35 deg toward the lens (60 deg showed the side and back of the head).
+- Moving the finale to the yard needs every route re-checked for people walking through each other (body gate), and end headings that keep faces to the camera.
+
+## Hands backwards / palm flips (ep 52 v2)
+- Cause (measured, 21 events on v1): two-bone IK uses shortest-arc rotations, so the forearm/hand roll is whatever the arc leaves; when the target crosses the body the palm snaps 100-170 degrees in 0.1 s. Wrists never bend, so it reads as "hands moving backwards".
+- Fix: after every arm IK call `palmLevel(A, side, m, want)` (`client/src/engine/Nick7Hands.js`): project the current and the wanted palm normal perpendicular to the forearm axis and twist the hand about the forearm. Default wanted palm = inward and slightly down/forward in the character frame. Gate: palm turn per 0.1 s inside one shot < 60 degrees; hand-behind-body and reversed-elbow checks in `check-clearance.mjs`.
+
+## Ep 52 v4 walking and emotions
+- Chibi legs: cadence-capped strides (per child steps/s), walk stance 62%, run stance 32% with a flight phase, feet planted for the whole stance; crouch depth <= 0.5 x hip height (0.3 x body height exceeded the legs and reversed knees 100-150 deg); a leg pole with an up component flips the knee when the foot is behind the hip; a seat/lie state that never resets after waking causes squat runs.
+- Whisper that is not robotic: cup hand beside the mouth, lean the whole upper body, tip-toe in bursts, glance left/right, giggle into the hand, mouth shapes ~55% and jaw 75% of speech.
+- Gift discovery: each child a different emotion track (gasp, glee, squeal, shy, pride) with brows/eyes/jaw and own timing; keep the route spacing >= 0.45 m (self-test grid-search departure times before the gate).
+
+## Ep 52 v5 walking, pace, lip sync (user feedback on v4, 10 Dec 2026)
+- A walk's PHASE relations matter more than amplitude: left arm forward when the left leg is back (arm swing = -cos for the left side), pelvis yaw -cos(phase) and roll +sin(phase), bob peaks at mid-stance (|sin|). The old person() walk had all three 90 deg off: every character "walked strangely".
+- `ramp()` in Hill45Rig is already smootherstep: ease(ramp()) double-eases (turns of 150 deg in 0.5 s, a "gentle" descent at 1.5 m/s). Use clamp() plus one explicit curve.
+- Heading: the stock Journey turned the body in 0.5-1.3 s (up to 1000 deg/s) and started walks facing 165 deg away from the path. One planner must rate-limit heading (~90 deg/s), hold the walk start until the body faces the path (<= 0.9 s), pre-turn, and expose forced-heading windows (bench, stool, bed). The 'SKATE' gait (toes out, crouch) used outside skating looked like a strange walk.
+- Pace for toddlers: nothing the viewer must follow moves > 0.6 m/s (walk) / 1.0 m/s (hands); entry/sit-down 2.5-3 s each; measure hips AND hands, horizontal and vertical separately.
+- A "frozen doll" idle (blink only) reads as a frozen frame to viewers; keep a relaxed alive pose (breathing, head tilts toward the speaker, nods, hand on belly/elbow on arm roll, chuckles) and direct the story (here: Santa pretends to nap and peeks) so the child understands why he sits.
+- Lip sync: scaling the whisper mouth to 55% made it look like no lip sync; keep >= 85% of the sung amplitude plus rounded 'oo' visemes; give every child their own wish lines at 85% and nobody moves their mouth in silence; measure jaw-vs-envelope correlation per line.
+- Pets: pin the cat to the lap/forearm/bed with a support probe (lowest vertex within 5 mm of a support) and make jumps arcs; a teleport to a lap pose floats.
+- Staging: put all children in a readable arc from the CAMERA's side (a row seen end-on hides one child: Nelly was exactly behind Susy at 1:12).
+
+## Ep 52 v6 walking, bed, morning
+- A step-length cap tied to leg length forces a high cadence at speed ("frantic patter" on a toddler): set cadence directly (speed / 3 steps per s) for slow gaits; split a walk at a doorway with a short pause instead of re-timing speed.
+- Natural getting into bed: walk to the side, crouch, hoist onto the edge with hands on the mattress, sit and kick, swing legs up one after the other, lie back, wriggle to the pillow dent, both hands pull the blanket edge to the chin, tuck, sigh, eyes close; the blanket is one smooth cloth fed by the real hand positions (no flung sweep, no pop).
+- Arc visibility is a camera-bearing problem: space neighbours >= 4 deg from every planned camera; skate loops pass in front of the group.
+
+## Ep 52 v7 slow walking for babies (user: legs too fast)
+- Measure route length / time window BEFORE slowing: a rule like <=0.45 m/s needs 25-30 s for the bedtime and morning routes. Only VISIBLE segments must be slow; walk parts behind walls (corridor, bedrooms) can run ~0.9 m/s with a normal gait, and a hard cut may teleport characters when nobody is visible at the old spot (needs a `jump` walk, a heading snap and no one on screen).
+- Hearth-to-door at 0.5 m/s is 15 s: redesign the ending with two cuts (hall, then porch) instead of stretching it.
+- Chibi legs (0.16-0.24 m) force 2-3 steps/s at any walking speed; a longer stride makes the hips drop 4-8 cm per step: choose cadence over bounce. Slow walkers in one lane overlap: separate lanes or leave 2.4 s apart; a toddler may have to go last.
+- Count ankle contacts with ankle horizontal speed, not ankle height (heel/toe pitch moves a planted ankle 2 cm).
+- Slowing Santa's gift run needs the whole schedule: the pet-gift trip alone (7.7 m) is longer than the gift cycles leave; wide hard-coded times (flags, hand keys, gaze keys, camera cuts) must follow the new walk times.
+
+## Ep 52 final polish (4K handover)
+- Pelvis that follows the legs' reach frame by frame inherits every foot-target discontinuity (3-6 cm hip pops, "jumping/pushing"): make the hip drop a smoothed upper envelope of the need (hold the max over +-F of a step, then box-average over the same width), keep any foot-height term continuous across toe-off, round route corners with quadratic curves (side-slip 0.4-1 m/s -> 0.02-0.25), and finish root-override lerps (sit to stand) before the journey's walk start. Judge by head vertical speed (0.66-0.84 -> 0.05-0.14 m/s).
+- A gift carried to the floor cannot be placed in front of the belly: arm reach ~0.5 m vs torso radius 0.26 m: hold at the near face with palms close, crouch <= 0.2 (hips = crouch x height), start arm retreat keys before the body walks off, hand keys in world-down + lateral (not body-frame) when the torso leans, release from the live palm (IK target is the wrist).
+- A walker hiding a seated character is judged by ANGULAR overlap from the real shot camera, not 3D distance; fix by re-routing, not by camera. Left-edge/top cuts (Santa, star) are almost always a look point 0.3-0.5 m off.

@@ -154,3 +154,33 @@
 ## Singing mouth on MakeHuman faces (ep 45 v2, 8 Dec 2026)
 - Visemes and jawOpen add up: at viseme 0.96 plus jaw 0.84 the tongue stuck out. Scale visemes by 0.6, keep jawOpen at 0.34 or less, darken the tongue material. Checked on close crops, not correlated to loudness.
 - A bearded singer under a hat reads stern: raise the inner brows (about 0.3), open the eyes a little (0.2) and keep some smile while singing.
+
+## Storybook look on MakeHuman faces (ep 45 v3, 8 Dec 2026)
+- The `eyes/*-eye-scale` targets barely read. `v3/chars/build_cast.py` `toon_eyes` grows eyeballs, lids and every shape key about the eye centres (spec `toon.eyes`; inner 0.27 / outer 0.74 of the eye gap). A narrow falloff or factor 1.6 left spectacle-like rings or broke the face.
+- 1.3-1.45 is the usable range, with head-bone scale 1.16-1.28 in the engine. Adults: remove the eyelash asset (it becomes a black ring); wide-lid weights above 0.3 look staring.
+- Eyes fall into shadow under brows and hats: give the eye material its own map as a low emissive (0.32).
+- Check the exported parts list: an empty `"whiteBrows": {}` is false in Python, so Santa had no eyebrows in v2 (part of why they looked stern).
+- Limit: this base still reads far more natural than our toon children. For a real toddler face use the toon characters, or model a stylised head.
+
+## Young, relaxed faces (ep 45 v4, 8 Dec 2026)
+- User on v3: "reduce the tension on the faces"; natural MakeHuman adults still looked mature after eye and head scaling. Recasting the whole film with our own cartoon builder (round head, big eyes, small mouth) fixed it in one step; head ratio .31 adults to .43 toddler.
+- Part of the tension was ours: lids held wide and inner brows raised on every frame. Use a calm base (smile .6-.7, cheek .22, eye squint .08, wide 0, inner brow .03, outer brow .12) and short surprise peaks.
+- Same rig names (Mixamo bones, ARKit and viseme shapes) let one performance file drive either cast.
+
+## Eyes and faces on MPFB children (ep 44 v4, 8 Dec 2026)
+- GLTF loading removes the dot in mesh names ("Human.high-poly" -> "Humanhigh-poly"): match eyes with /high-poly/. The v3 iris repaint never ran although it was reported as done. Always confirm a face change in a close crop of the film.
+- Fur trim built on every boundary loop of a hood put fur rings over the toddler's eyes and mouth (v2, v3). Trim only the widest loop; look at every hooded face up close.
+- MPFB eyelashes export white: tint them dark.
+- Less "mature / tense": eyeWide 0, brows down, soft held smile with squinting eyes, head-age-decr .1-.3 (0.7 makes puffy faces).
+
+## A Santa babies like (ep 44 v5)
+- User: Santa's face must be likeable to babies. Stringy strand beard + old-man skin reads as a real old man. Better: smooth young skin, white hair says "old"; eyes x1.36 (toon_eyes), little squint, eye emissive .32 and teeth .28; beard, moustache and brows as fused rounded locks (soft_beard/soft_brows in ep44/v5 build_cast.py) with a short fuzz, following the face shapes.
+
+## A friendlier cartoon Santa (ep 45 v5, awaiting the user's view)
+- Smaller eyes set a little wider, blue iris, bushy arched brows, large rosy nose, apple cheeks, smile lines, one smooth beard with curls, curled moustache, hat brim raised so the brows show.
+
+## Ep 52 v2 cast upgrade (9 Dec 2026): detail without touching faces
+- Same builder, new `v2/cast/` copy (v2lib.py helpers, v2outfit.py per-character outfits). Faces, bones (26), 28 morphs, heights untouched; new people-only parts: hands with four fingers, thumb, nails (finger gaps need pitch >= 2.5 x finger radius and voxel <= 0.28 x radius), ears, vertex-colour skin (blush, nose, knuckles, lighter palms on deep skin), knit/denim/fleece textures with normal maps, lathes for cuffs/hems/collars, ray-cast appliques (pockets, patches, buttons, stitches), hair as a smooth-hairline cap plus tapered clumps and wisps, tube glasses.
+- Material names containing brass/iron/gold/buckle get metalness 0.8 in Nick6.js: name yellow metal-looking parts otherwise (claspYellow).
+- Blender images: set colorspace BEFORE writing pixels (changing it reloads the buffer to black). Ray origins must be inside the ray_cast distance. Section rays for a leg must aim at the leg's own centre, not x=0.
+- Triangle budget: eyes/decals rings 7 to 4 and extra decimation of Santa's big blobs saved ~40k; draw-call count is high (hundreds of small meshes), merge if the engine slows.

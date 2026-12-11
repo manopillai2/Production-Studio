@@ -1,0 +1,23 @@
+{
+ "name": "biscuit",
+ "label": "Biscuit",
+ "animal": "puppy",
+ "height": 0.46,
+ "headRatio": 0.45,
+ "collar": true,
+ "colors": {
+  "skin": "#f4e3c6",
+  "muzzle": "#fdf4e6",
+  "ears": "#6b4129",
+  "top": "#f4e3c6",
+  "bottom": "#f4e3c6",
+  "shoes": "#fdf4e6",
+  "tail": "#f4e3c6",
+  "eyes": "#5a3418",
+  "brow": "#8a5630",
+  "nose": "#3a2320",
+  "accent": "#d4202f",
+  "cheek": "#f4947a"
+ },
+ "body": "quad"
+}

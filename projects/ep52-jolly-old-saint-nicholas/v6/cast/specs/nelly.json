@@ -1,0 +1,53 @@
+{
+ "name": "nelly",
+ "label": "nelly",
+ "height": 1.12,
+ "headRatio": 0.42,
+ "build": 0.9,
+ "hair": "bobfringe",
+ "accessories": [
+  "glasses"
+ ],
+ "sleeves": "long",
+ "eyeSize": 1.16,
+ "colors": {
+  "skin": "#e9c6a3",
+  "noseSkin": "#e0b190",
+  "hair": "#14100e",
+  "brow": "#14100e",
+  "eyes": "#3a2a1c",
+  "top": "#a58bdc",
+  "bottom": "#6b4f9a",
+  "shoes": "#f3ead8",
+  "accent": "#ffffff",
+  "lips": "#c2706a",
+  "cheek": "#f0958a",
+  "glasses": "#d4202f"
+ },
+ "xmas": {
+  "hem": true,
+  "trimColour": "#a58bdc"
+ },
+ "v2": {
+  "kind": "nelly",
+  "handChub": 1.45
+ },
+ "headWide": 1.12,
+ "headDeep": 1.0,
+ "eyeLow": 0.14,
+ "eyeGap": 0.4,
+ "irisK": 1.1,
+ "glintK": 1.45,
+ "lashK": 1.6,
+ "cheekK": 1.25,
+ "cheekY": -0.5,
+ "cheekX": 0.6,
+ "blush": 1.5,
+ "noseY": -0.42,
+ "noseK": 0.8,
+ "mouthY": -0.64,
+ "mouthK": 0.85,
+ "restSmile": 0.1,
+ "limbK": 1.1,
+ "earK": 1.15
+}

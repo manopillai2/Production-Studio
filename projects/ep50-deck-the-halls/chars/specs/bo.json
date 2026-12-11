@@ -1,0 +1,29 @@
+{
+ "name": "bo",
+ "label": "Bo",
+ "height": 0.84,
+ "headRatio": 0.46,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 1.2,
+ "build": 1.15,
+ "outfit": "overalls",
+ "colors": {
+  "skin": "#ffe6d6",
+  "noseSkin": "#f9c2aa",
+  "hair": "#f2d28a",
+  "brow": "#e0bd78",
+  "eyes": "#4a86b8",
+  "top": "#f7f4ee",
+  "bottom": "#4aa3e0",
+  "shoes": "#d8323c",
+  "accent": "#f8e08e",
+  "lips": "#e8858a",
+  "cheek": "#ffa0a0"
+ },
+ "xmas": {
+  "collar": true,
+  "cuffs": true,
+  "buttons": "#f8e08e"
+ }
+}

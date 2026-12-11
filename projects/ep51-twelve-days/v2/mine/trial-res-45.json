@@ -1,0 +1,2599 @@
+{
+ "1": {
+  "fails": [
+   "FACE"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose5 head 63 deg off the lens at t=131.374 (cone 45)",
+    "w": 14.759574603722239,
+    "soft": false,
+    "t": 131.374
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.922825839534208
+  }
+ },
+ "2": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose2 head 61 deg off the lens at t=131.874 (cone 45)",
+    "w": 14.053678688165991,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 6 seen from behind/edge (dot 0.19) at t=131.224",
+    "w": 18,
+    "soft": false,
+    "t": 131.224
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 6 seen from behind/edge (dot 0.19) at t=131.724",
+    "w": 18,
+    "soft": false,
+    "t": 131.724
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 6 seen from behind/edge (dot 0.19) at t=132.224",
+    "w": 18,
+    "soft": false,
+    "t": 132.224
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 6 seen from behind/edge (dot 0.19) at t=132.724",
+    "w": 18,
+    "soft": false,
+    "t": 132.724
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.838747969641796
+  }
+ },
+ "3": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose2 head 62 deg off the lens at t=131.874 (cone 45)",
+    "w": 14.256422876449108,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.147696324740656
+  }
+ },
+ "4": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose5 head 50 deg off the lens at t=131.374 (cone 45)",
+    "w": 8.632343510353373,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.271130543597704
+  }
+ },
+ "5": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose5 head 46 deg off the lens at t=131.374 (cone 45)",
+    "w": 6.454980854307777,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.7140165654641804
+  }
+ },
+ "6": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose2 head 46 deg off the lens at t=131.874 (cone 45)",
+    "w": 6.638527478847919,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.6296556379300338
+  }
+ },
+ "7": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.5927960031106463
+  }
+ },
+ "8": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.943822382842794
+  }
+ },
+ "9": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.6423940222639453
+  }
+ },
+ "10": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.9296405533187824
+  }
+ },
+ "11": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.0250361970010773
+  }
+ },
+ "12": {
+  "fails": [
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+    "w": 20,
+    "soft": false,
+    "t": 133.005
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.813409284707608
+  }
+ },
+ "13": {
+  "fails": [
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.360480975941568
+  }
+ },
+ "14": {
+  "fails": [
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.4902481804029093
+  }
+ },
+ "15": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=131.224 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 131.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=131.474 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 131.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=131.724 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 131.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=131.974 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 131.974
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=132.224 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 132.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=132.474 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 132.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=132.724 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 132.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.48 m from ring-stand at t=132.974 (min 1.5)",
+    "w": 25.484519316128353,
+    "soft": false,
+    "t": 132.974
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+    "w": 22,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 37% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.4757740341935823
+  }
+ },
+ "16": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 55 deg off the lens at t=131.874 (cone 45)",
+    "w": 10.988337842612346,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.911891179449054
+  }
+ },
+ "17": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 9/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 36% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 53 deg off the lens at t=131.874 (cone 45)",
+    "w": 10.156528275060243,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.242827010716609
+  }
+ },
+ "18": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=131.224 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 131.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=131.474 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 131.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=131.724 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 131.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=131.974 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 131.974
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=132.224 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 132.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=132.474 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 132.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=132.724 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 132.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from ring-stand at t=132.974 (min 1.5)",
+    "w": 35.4704531542588,
+    "soft": false,
+    "t": 132.974
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+    "w": 32,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose5 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+    "w": 22,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 28% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 52 deg off the lens at t=131.874 (cone 45)",
+    "w": 9.380647559569514,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.97647734228706
+  }
+ },
+ "19": {
+  "fails": [
+   "FG",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "sign-board-6 covers 13% of the frame at t=131.224 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 131.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-6 covers 13% of the frame at t=131.724 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 131.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-6 covers 13% of the frame at t=132.224 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 132.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "sign-board-6 covers 13% of the frame at t=132.724 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 132.724
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose0 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose1 9/9 points blocked by sign-post-6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose2 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose3 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+    "w": 32,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh,sign-board-6 at 1 samples (first t=131.374)",
+    "w": 20,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 28% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 66 deg off the lens at t=131.874 (cone 45)",
+    "w": 16.44164088891867,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.5405103578380313
+  }
+ },
+ "20": {
+  "fails": [
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose0 9/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose1 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose2 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose3 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+    "w": 32,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh,sign-board-6 at 1 samples (first t=131.374)",
+    "w": 20,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 21% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 65 deg off the lens at t=131.874 (cone 45)",
+    "w": 15.897227498360117,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.686624176224709
+  }
+ },
+ "21": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "OCCLUDE",
+   "FACE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.224",
+    "w": 25,
+    "soft": false,
+    "t": 131.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.474",
+    "w": 25,
+    "soft": false,
+    "t": 131.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.724",
+    "w": 25,
+    "soft": false,
+    "t": 131.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=131.974",
+    "w": 25,
+    "soft": false,
+    "t": 131.974
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=132.224",
+    "w": 25,
+    "soft": false,
+    "t": 132.224
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=132.474",
+    "w": 25,
+    "soft": false,
+    "t": 132.474
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=132.724",
+    "w": 25,
+    "soft": false,
+    "t": 132.724
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=132.974",
+    "w": 25,
+    "soft": false,
+    "t": 132.974
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.374",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 0/6 visible (module) at 132.874",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: goose0 only 35 px tall (min size) at 2 samples (first t=131.874)",
+    "w": 10,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose0 2/9 points blocked by mesh,world:sign6 at 2 samples (first t=131.374)",
+    "w": 20,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose1 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose2 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+    "w": 34,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose3 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+    "w": 22,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "G6: goose4 2/9 points blocked by mesh at 1 samples (first t=131.374)",
+    "w": 20,
+    "soft": false,
+    "t": 131.374
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6: group fills 16% of the width (want 50-80%)",
+    "w": 3,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 131.624",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 0/6 visible (module) at 132.124",
+    "w": 6,
+    "soft": true
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "G6 number word: 6 members not visible (module) in the window",
+    "w": 5,
+    "soft": true
+   },
+   {
+    "g": "G-FACE",
+    "msg": "G6 number word: goose0 head 64 deg off the lens at t=131.874 (cone 45)",
+    "w": 15.410179326745393,
+    "soft": false,
+    "t": 131.874
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 14,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.671288078811419
+  }
+ },
+ "_owners": {
+  "direction(soft)": [
+   "shot 1 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 1 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 1 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 1 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 1 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 1 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 1 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 1 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 1 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 2 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 2 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 2 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 2 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 2 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 2 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 2 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 2 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 3 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 3 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 3 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 3 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 3 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 3 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 3 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 3 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 4 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 4 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 4 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 4 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 4 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 4 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 4 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 4 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 5 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 5 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 5 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 5 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 5 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 5 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 5 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 5 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 6 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 6 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 6 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 6 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 6 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 6 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 6 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 6 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 7 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 7 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 7 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 7 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 7 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 7 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 7 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 7 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 8 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 8 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 8 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 8 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 8 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 8 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 8 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 8 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 9 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 9 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 9 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 9 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 9 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 9 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 9 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 9 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 10 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 10 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 10 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 10 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 10 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 10 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 10 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 10 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 11 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 11 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 11 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 11 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 11 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 11 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 11 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 11 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 12 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 12 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 12 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 12 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 12 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 12 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 12 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 12 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 13 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 13 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 13 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 13 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 13 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 13 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 13 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 13 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 14 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 14 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 14 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 14 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 14 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 14 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 14 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 14 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 15 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 15 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 15 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 15 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 15 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 15 G-COUNT t= G6: group fills 37% of the width (want 50-80%)",
+   "shot 15 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 15 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 15 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 16 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 16 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 16 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 16 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 16 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 16 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 16 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 16 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 17 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 17 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 17 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 17 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 17 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 17 G-COUNT t= G6: group fills 36% of the width (want 50-80%)",
+   "shot 17 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 17 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 17 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 18 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 18 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 18 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 18 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 18 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 18 G-COUNT t= G6: group fills 28% of the width (want 50-80%)",
+   "shot 18 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 18 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 18 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 19 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 19 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 19 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 19 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 19 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 19 G-COUNT t= G6: group fills 28% of the width (want 50-80%)",
+   "shot 19 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 19 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 19 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 20 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 20 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 20 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 20 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 20 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 20 G-COUNT t= G6: group fills 21% of the width (want 50-80%)",
+   "shot 20 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 20 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 20 G-COUNT t= G6 number word: 6 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G6: 0/6 visible (module) at 131.624",
+   "shot 21 G-COUNT t= G6: 0/6 visible (module) at 132.124",
+   "shot 21 G-COUNT t= G6: 0/6 visible (module) at 132.374",
+   "shot 21 G-COUNT t= G6: 0/6 visible (module) at 132.624",
+   "shot 21 G-COUNT t= G6: 0/6 visible (module) at 132.874",
+   "shot 21 G-COUNT t= G6: 6 members not visible (module) in the window",
+   "shot 21 G-COUNT t= G6: group fills 16% of the width (want 50-80%)",
+   "shot 21 G-COUNT t= G6 number word: 0/6 visible (module) at 131.624",
+   "shot 21 G-COUNT t= G6 number word: 0/6 visible (module) at 132.124",
+   "shot 21 G-COUNT t= G6 number word: 6 members not visible (module) in the window"
+  ],
+  "animals": [
+   "shot 21 G-COUNT t=131.874 G6: goose0 only 35 px tall (min size) at 2 samples (first t=131.874)",
+   "shot 1 G-FACE t=131.374 G6 number word: goose5 head 63 deg off the lens at t=131.374 (cone 45)",
+   "shot 2 G-FACE t=131.874 G6 number word: goose2 head 61 deg off the lens at t=131.874 (cone 45)",
+   "shot 3 G-FACE t=131.874 G6 number word: goose2 head 62 deg off the lens at t=131.874 (cone 45)",
+   "shot 4 G-FACE t=131.374 G6 number word: goose5 head 50 deg off the lens at t=131.374 (cone 45)",
+   "shot 5 G-FACE t=131.374 G6 number word: goose5 head 46 deg off the lens at t=131.374 (cone 45)",
+   "shot 6 G-FACE t=131.874 G6 number word: goose2 head 46 deg off the lens at t=131.874 (cone 45)",
+   "shot 16 G-FACE t=131.874 G6 number word: goose0 head 55 deg off the lens at t=131.874 (cone 45)",
+   "shot 17 G-FACE t=131.874 G6 number word: goose0 head 53 deg off the lens at t=131.874 (cone 45)",
+   "shot 18 G-FACE t=131.874 G6 number word: goose0 head 52 deg off the lens at t=131.874 (cone 45)",
+   "shot 19 G-FACE t=131.874 G6 number word: goose0 head 66 deg off the lens at t=131.874 (cone 45)",
+   "shot 20 G-FACE t=131.874 G6 number word: goose0 head 65 deg off the lens at t=131.874 (cone 45)",
+   "shot 21 G-FACE t=131.874 G6 number word: goose0 head 64 deg off the lens at t=131.874 (cone 45)",
+   "shot 2 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 3 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 4 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 5 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 6 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 6 G-OCCLUDE t=133.005 G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 7 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 8 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 8 G-OCCLUDE t=133.005 G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 9 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 9 G-OCCLUDE t=133.005 G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 10 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 11 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 11 G-OCCLUDE t=133.005 G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 12 G-OCCLUDE t=133.005 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 12 G-OCCLUDE t=133.005 G6: goose5 2/9 points blocked by mesh at 1 samples (first t=133.005)",
+   "shot 15 G-OCCLUDE t=131.374 G6: goose5 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+   "shot 16 G-OCCLUDE t=131.374 G6: goose5 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+   "shot 17 G-OCCLUDE t=131.374 G6: goose5 9/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+   "shot 18 G-OCCLUDE t=131.374 G6: goose4 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+   "shot 18 G-OCCLUDE t=131.374 G6: goose5 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+   "shot 19 G-OCCLUDE t=131.374 G6: goose0 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+   "shot 19 G-OCCLUDE t=131.374 G6: goose1 9/9 points blocked by sign-post-6 at 3 samples (first t=131.374)",
+   "shot 19 G-OCCLUDE t=131.374 G6: goose2 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+   "shot 19 G-OCCLUDE t=131.374 G6: goose3 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+   "shot 19 G-OCCLUDE t=131.374 G6: goose4 2/9 points blocked by mesh,sign-board-6 at 1 samples (first t=131.374)",
+   "shot 20 G-OCCLUDE t=131.374 G6: goose0 9/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+   "shot 20 G-OCCLUDE t=131.374 G6: goose1 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+   "shot 20 G-OCCLUDE t=131.374 G6: goose2 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+   "shot 20 G-OCCLUDE t=131.374 G6: goose3 8/9 points blocked by world:sign6 at 3 samples (first t=131.374)",
+   "shot 20 G-OCCLUDE t=131.374 G6: goose4 2/9 points blocked by mesh,sign-board-6 at 1 samples (first t=131.374)",
+   "shot 21 G-OCCLUDE t=131.374 G6: goose0 2/9 points blocked by mesh,world:sign6 at 2 samples (first t=131.374)",
+   "shot 21 G-OCCLUDE t=131.374 G6: goose1 9/9 points blocked by world:sign6,sign-post-6 at 3 samples (first t=131.374)",
+   "shot 21 G-OCCLUDE t=131.374 G6: goose2 9/9 points blocked by sign-post-6,world:sign6 at 3 samples (first t=131.374)",
+   "shot 21 G-OCCLUDE t=131.374 G6: goose3 3/9 points blocked by mesh,sign-board-6,world:sign6 at 2 samples (first t=131.374)",
+   "shot 21 G-OCCLUDE t=131.374 G6: goose4 2/9 points blocked by mesh at 1 samples (first t=131.374)",
+   "shot 15 G-FG t=131.224 lens 1.48 m from ring-stand at t=131.224 (min 1.5)",
+   "shot 15 G-FG t=131.474 lens 1.48 m from ring-stand at t=131.474 (min 1.5)",
+   "shot 15 G-FG t=131.724 lens 1.48 m from ring-stand at t=131.724 (min 1.5)",
+   "shot 15 G-FG t=131.974 lens 1.48 m from ring-stand at t=131.974 (min 1.5)",
+   "shot 15 G-FG t=132.224 lens 1.48 m from ring-stand at t=132.224 (min 1.5)",
+   "shot 15 G-FG t=132.474 lens 1.48 m from ring-stand at t=132.474 (min 1.5)",
+   "shot 15 G-FG t=132.724 lens 1.48 m from ring-stand at t=132.724 (min 1.5)",
+   "shot 15 G-FG t=132.974 lens 1.48 m from ring-stand at t=132.974 (min 1.5)",
+   "shot 18 G-FG t=131.224 lens 0.98 m from ring-stand at t=131.224 (min 1.5)",
+   "shot 18 G-FG t=131.474 lens 0.98 m from ring-stand at t=131.474 (min 1.5)",
+   "shot 18 G-FG t=131.724 lens 0.98 m from ring-stand at t=131.724 (min 1.5)",
+   "shot 18 G-FG t=131.974 lens 0.98 m from ring-stand at t=131.974 (min 1.5)",
+   "shot 18 G-FG t=132.224 lens 0.98 m from ring-stand at t=132.224 (min 1.5)",
+   "shot 18 G-FG t=132.474 lens 0.98 m from ring-stand at t=132.474 (min 1.5)",
+   "shot 18 G-FG t=132.724 lens 0.98 m from ring-stand at t=132.724 (min 1.5)",
+   "shot 18 G-FG t=132.974 lens 0.98 m from ring-stand at t=132.974 (min 1.5)"
+  ],
+  "world": [
+   "shot 2 G-BOARD t=131.224 sign board 6 seen from behind/edge (dot 0.19) at t=131.224",
+   "shot 2 G-BOARD t=131.724 sign board 6 seen from behind/edge (dot 0.19) at t=131.724",
+   "shot 2 G-BOARD t=132.224 sign board 6 seen from behind/edge (dot 0.19) at t=132.224",
+   "shot 2 G-BOARD t=132.724 sign board 6 seen from behind/edge (dot 0.19) at t=132.724",
+   "shot 19 G-FG t=131.224 sign-board-6 covers 13% of the frame at t=131.224 (max 12%)",
+   "shot 19 G-FG t=131.724 sign-board-6 covers 13% of the frame at t=131.724 (max 12%)",
+   "shot 19 G-FG t=132.224 sign-board-6 covers 13% of the frame at t=132.224 (max 12%)",
+   "shot 19 G-FG t=132.724 sign-board-6 covers 13% of the frame at t=132.724 (max 12%)",
+   "shot 21 G-FG t=131.224 lens 0.80 m from mesh statics at t=131.224",
+   "shot 21 G-FG t=131.474 lens 0.80 m from mesh statics at t=131.474",
+   "shot 21 G-FG t=131.724 lens 0.80 m from mesh statics at t=131.724",
+   "shot 21 G-FG t=131.974 lens 0.80 m from mesh statics at t=131.974",
+   "shot 21 G-FG t=132.224 lens 0.80 m from mesh statics at t=132.224",
+   "shot 21 G-FG t=132.474 lens 0.80 m from mesh statics at t=132.474",
+   "shot 21 G-FG t=132.724 lens 0.80 m from mesh statics at t=132.724",
+   "shot 21 G-FG t=132.974 lens 0.80 m from mesh statics at t=132.974"
+  ],
+  "direction": [
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 7 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 8 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 9 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Llo vs K/group/Llo)",
+   "shot 10 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Clo vs K/group/Llo)",
+   "shot 11 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 12 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Clo vs K/group/Clo)",
+   "shot 13 G-SAME t= like the previous shot in 2 of family/size/side (K/group/Rlo vs K/group/Clo)",
+   "shot 14 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 15 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 16 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 17 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 18 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 19 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 20 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)",
+   "shot 21 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rlo vs K/group/Rlo)"
+  ]
+ }
+}

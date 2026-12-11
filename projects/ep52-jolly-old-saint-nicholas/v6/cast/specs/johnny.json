@@ -1,0 +1,50 @@
+{
+ "name": "johnny",
+ "label": "johnny",
+ "height": 1.24,
+ "headRatio": 0.4,
+ "build": 0.92,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 1.14,
+ "colors": {
+  "skin": "#f1cbb4",
+  "noseSkin": "#ebb5a0",
+  "hair": "#c4622d",
+  "brow": "#a8501f",
+  "eyes": "#3f6f8f",
+  "top": "#2f9a62",
+  "bottom": "#2b3f7a",
+  "shoes": "#5a3a26",
+  "accent": "#f3ead8",
+  "lips": "#cf766c",
+  "cheek": "#f59a8c"
+ },
+ "xmas": {
+  "scarf": "#3f78c4",
+  "hem": true,
+  "trimColour": "#2f9a62"
+ },
+ "v2": {
+  "kind": "johnny",
+  "handChub": 1.45
+ },
+ "headWide": 1.12,
+ "headDeep": 1.0,
+ "eyeLow": 0.14,
+ "eyeGap": 0.4,
+ "irisK": 1.1,
+ "glintK": 1.45,
+ "lashK": 1.6,
+ "cheekK": 1.25,
+ "cheekY": -0.5,
+ "cheekX": 0.6,
+ "blush": 1.5,
+ "noseY": -0.42,
+ "noseK": 0.8,
+ "mouthY": -0.64,
+ "mouthK": 0.85,
+ "restSmile": 0.1,
+ "limbK": 1.1,
+ "earK": 1.15
+}

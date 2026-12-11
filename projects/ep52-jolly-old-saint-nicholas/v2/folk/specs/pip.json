@@ -1,0 +1,27 @@
+{
+ "name": "pip",
+ "label": "pip",
+ "height": 1.4,
+ "headRatio": 0.33,
+ "build": 1.0,
+ "sleeves": "long",
+ "eyeSize": 1.05,
+ "colors": {
+  "skin": "#8f5c3c",
+  "noseSkin": "#7f4d30",
+  "hair": "#1b1311",
+  "brow": "#1b1311",
+  "eyes": "#2c1a10",
+  "top": "#27456f",
+  "bottom": "#27456f",
+  "shoes": "#b23a30",
+  "accent": "#ffffff",
+  "lips": "#a24f48",
+  "cheek": "#d8604f",
+  "lash": "#150e0a"
+ },
+ "v2": {
+  "kind": "pip"
+ },
+ "hipRatio": 0.27
+}

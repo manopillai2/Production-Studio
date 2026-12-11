@@ -1,0 +1,5604 @@
+{
+ "1": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 66 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 57 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 32 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 115 deg off the lens at t=99.51 (cone 70)",
+    "w": 28.532563838338,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 110 deg off the lens at t=100.54 (cone 55)",
+    "w": 33.54764346371818,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 34 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 33 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.8278164568686868
+  }
+ },
+ "2": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=99.36 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=99.36",
+    "w": 30,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=99.36",
+    "w": 30,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=99.36",
+    "w": 30,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=99.36",
+    "w": 30,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=99.61 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=99.61",
+    "w": 30,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=99.61",
+    "w": 30,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=99.61",
+    "w": 30,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=99.61",
+    "w": 30,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=99.86 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=99.86",
+    "w": 30,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=99.86",
+    "w": 30,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=99.86",
+    "w": 30,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=99.86",
+    "w": 30,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=100.11 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=100.11",
+    "w": 30,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=100.11",
+    "w": 30,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=100.11",
+    "w": 30,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=100.11",
+    "w": 30,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=100.36 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=100.36",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=100.36",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=100.36",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=100.36",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=100.61 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=100.61",
+    "w": 30,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=100.61",
+    "w": 30,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=100.61",
+    "w": 30,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=100.61",
+    "w": 30,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=100.86 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=100.86",
+    "w": 30,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=100.86",
+    "w": 30,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=100.86",
+    "w": 30,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=100.86",
+    "w": 30,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=101.11 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=101.11",
+    "w": 30,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=101.11",
+    "w": 30,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=101.11",
+    "w": 30,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=101.11",
+    "w": 30,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=101.36 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=101.36",
+    "w": 30,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=101.36",
+    "w": 30,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=101.36",
+    "w": 30,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=101.36",
+    "w": 30,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=101.61 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=101.61",
+    "w": 30,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=101.61",
+    "w": 30,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=101.61",
+    "w": 30,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=101.61",
+    "w": 30,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.59 m from ring-stand at t=101.86 (min 1.5)",
+    "w": 43.2,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.62 m from ring1 at t=101.86",
+    "w": 30,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.17 m from ring2 at t=101.86",
+    "w": 30,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.38 m from ring3 at t=101.86",
+    "w": 30,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.84 m from ring4 at t=101.86",
+    "w": 30,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 49 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 41 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 24 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 121 deg off the lens at t=99.51 (cone 70)",
+    "w": 31.625137972703605,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 115 deg off the lens at t=100.54 (cone 55)",
+    "w": 35.81955654713577,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.5900000000000001
+  }
+ },
+ "3": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=99.36 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=99.86 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=100.36 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=100.86 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=101.36 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "ring-stand covers 15% of the frame at t=101.86 (max 12%)",
+    "w": 20,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 37 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 31 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 124 deg off the lens at t=99.51 (cone 70)",
+    "w": 33.17323328564018,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 118 deg off the lens at t=100.54 (cone 55)",
+    "w": 37.346986569155575,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 21 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 20 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 5 seen from behind/edge (dot -0.20) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.5042146473495435
+  }
+ },
+ "4": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 59 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 53 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 28 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 94 deg off the lens at t=99.51 (cone 70)",
+    "w": 18.02613825748076,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 93 deg off the lens at t=100.54 (cone 55)",
+    "w": 24.891296355565764,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 33 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.3430717737441826
+  }
+ },
+ "5": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=99.36 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=99.61 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=99.86 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=100.11 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=100.36 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=100.61 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=100.86 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=101.11 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=101.36 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=101.61 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.98 m from gate-post--1 at t=101.86 (min 1.5)",
+    "w": 35.42872186878195,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh numerals at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 45 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 39 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 21 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 99 deg off the lens at t=99.51 (cone 70)",
+    "w": 20.696740207445046,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 98 deg off the lens at t=100.54 (cone 55)",
+    "w": 27.30552873898049,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.9785639065609028
+  }
+ },
+ "6": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "ENCLOSURE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 34 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 29 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 17 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 103 deg off the lens at t=99.51 (cone 70)",
+    "w": 22.702448762558966,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by sign-board-5 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 101 deg off the lens at t=100.54 (cone 55)",
+    "w": 29.011132934219127,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 21 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by gate-post--1 at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: gate-post--1 crosses the head of swan1 (t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-ENCLOSURE",
+    "msg": "T group N lands: sightline to swan1 crosses gate-post--1 at 7 samples (t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.8651153733510757
+  }
+ },
+ "7": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 54 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 48 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 25 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 88 deg off the lens at t=101.86 (cone 70)",
+    "w": 15.06000465106247,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 3/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 22,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 2/9 points blocked by mesh,cast:juno at 1 samples (first t=101.86)",
+    "w": 20,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 87 deg off the lens at t=101.04 (cone 55)",
+    "w": 22.049587316144247,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.8534281167860094
+  }
+ },
+ "8": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 42 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 36 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 20 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 84 deg off the lens at t=99.51 (cone 70)",
+    "w": 12.946836782528031,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 2/9 points blocked by mesh at 1 samples (first t=99.51)",
+    "w": 20,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 82 deg off the lens at t=101.04 (cone 55)",
+    "w": 19.493766217340266,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 31 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 1.7834361189760717
+  }
+ },
+ "9": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=99.36 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=99.61 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=99.86 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=100.11 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=100.36 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=100.61 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=100.86 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=101.11 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=101.36 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=101.61 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.57 m from bird-table-top at t=101.86 (min 1.5)",
+    "w": 43.597071253401595,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh statics at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 33 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 28 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 15 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: poppy head 87 deg off the lens at t=99.51 (cone 70)",
+    "w": 14.44891718988405,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": poppy head 85 deg off the lens at t=100.54 (cone 55)",
+    "w": 21.096299034328453,
+    "soft": false,
+    "t": 100.54
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 23 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 0.5701464373299201
+  }
+ },
+ "10": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 49 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 44 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 23 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 100 deg off the lens at t=101.86 (cone 70)",
+    "w": 20.997111519293036,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 8/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 32,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 99 deg off the lens at t=101.04 (cone 55)",
+    "w": 27.949858222437967,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 34 px tall (min size) at 1 samples (first t=101.86)",
+    "w": 9,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.01) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 5.232604247537837
+  }
+ },
+ "11": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 39 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 34 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 96 deg off the lens at t=101.86 (cone 70)",
+    "w": 19.024337144207067,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 95 deg off the lens at t=101.04 (cone 55)",
+    "w": 25.857441721006637,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 31 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.05) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 3.6884160984987533
+  }
+ },
+ "12": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 31 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 27 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 14 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 93 deg off the lens at t=101.86 (cone 70)",
+    "w": 17.41641676890289,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 8/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 32,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 8/9 points blocked by cast:juno at 1 samples (first t=101.86)",
+    "w": 32,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 91 deg off the lens at t=101.04 (cone 55)",
+    "w": 24.145612142347034,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot 0.10) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.2710393146269365
+  }
+ },
+ "13": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 45 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 41 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 21 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 111 deg off the lens at t=101.86 (cone 70)",
+    "w": 26.63585609123406,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 110 deg off the lens at t=101.04 (cone 55)",
+    "w": 33.54018215793633,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 33 px tall (min size) at 1 samples (first t=101.86)",
+    "w": 9,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.25) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 6.217088594375404
+  }
+ },
+ "14": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 36 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 32 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 17 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 108 deg off the lens at t=101.86 (cone 70)",
+    "w": 25.07987892517356,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh,world:sign7,sign-post-7,cast:poppy at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 107 deg off the lens at t=101.04 (cone 55)",
+    "w": 31.885338573151614,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 31 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 33 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 33 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 35 px tall (min size) at 1 samples (first t=100.36)",
+    "w": 9,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.19) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 6.250041812805782
+  }
+ },
+ "15": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 29 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 25 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 14 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 106 deg off the lens at t=101.86 (cone 70)",
+    "w": 23.792320906813245,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 4/9 points blocked by mesh,world:sign7,cast:poppy at 2 samples (first t=99.51)",
+    "w": 24,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 104 deg off the lens at t=101.04 (cone 55)",
+    "w": 30.509342555167372,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.15) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 5.819453209096439
+  }
+ },
+ "16": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 43 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 38 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 19 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 122 deg off the lens at t=101.86 (cone 70)",
+    "w": 32.08440032509565,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 121 deg off the lens at t=101.04 (cone 55)",
+    "w": 38.93278238972531,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 33 px tall (min size) at 3 samples (first t=100.36)",
+    "w": 11,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.46) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.647318914829875
+  }
+ },
+ "17": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 1.20 m from mesh woods3,3 at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 35 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 30 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 16 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 120 deg off the lens at t=101.86 (cone 70)",
+    "w": 30.92898968491167,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh,world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh,cast:poppy,world:sign7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 118 deg off the lens at t=101.04 (cone 55)",
+    "w": 37.695074742214146,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 34 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.42) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 6.292098189167572
+  }
+ },
+ "18": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 28 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 24 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 13 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 118 deg off the lens at t=101.86 (cone 70)",
+    "w": 29.955497367858037,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 116 deg off the lens at t=101.04 (cone 55)",
+    "w": 36.64697012529139,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 29 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 24,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 22,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.38) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 8.548051745129039
+  }
+ },
+ "19": {
+  "fails": [
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 41 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 36 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 133 deg off the lens at t=101.86 (cone 70)",
+    "w": 37.42237728039876,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: poppy 6/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+    "w": 28,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by cast:juno at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 131 deg off the lens at t=101.04 (cone 55)",
+    "w": 44.20830685936062,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: swan1 head 83 deg off the lens at t=100.36 (cone 70)",
+    "w": 12.46434556139097,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.64) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 2.92649359980821
+  }
+ },
+ "20": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.40 m from mesh statics at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 33 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 29 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 15 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 131 deg off the lens at t=101.86 (cone 70)",
+    "w": 36.65675987395832,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: poppy 6/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+    "w": 28,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by cast:juno,world:sign7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 130 deg off the lens at t=101.04 (cone 55)",
+    "w": 43.373605289244935,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 32 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: swan1 head 83 deg off the lens at t=100.36 (cone 70)",
+    "w": 12.379634377565715,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 32,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 20,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 28,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 30,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.61) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 4.169513040156276
+  }
+ },
+ "21": {
+  "fails": [
+   "FG",
+   "COUNT",
+   "FACE",
+   "OCCLUDE",
+   "BOARD",
+   "SAME"
+  ],
+  "detail": [
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.36",
+    "w": 25,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.61",
+    "w": 25,
+    "soft": false,
+    "t": 99.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=99.86",
+    "w": 25,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.11",
+    "w": 25,
+    "soft": false,
+    "t": 100.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.36",
+    "w": 25,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.61",
+    "w": 25,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=100.86",
+    "w": 25,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.11",
+    "w": 25,
+    "soft": false,
+    "t": 101.11
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.36",
+    "w": 25,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.61",
+    "w": 25,
+    "soft": false,
+    "t": 101.61
+   },
+   {
+    "g": "G-FG",
+    "msg": "lens 0.80 m from mesh woods3,3 at t=101.86",
+    "w": 25,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: juno only 27 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: poppy only 23 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "kids: bo only 12 px tall (min size) at 2 samples (first t=99.51)",
+    "w": 10,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids: bo head 130 deg off the lens at t=101.86 (cone 70)",
+    "w": 36.00356635737778,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: poppy 9/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "kids: bo 9/9 points blocked by cast:juno,world:sign7 at 2 samples (first t=99.51)",
+    "w": 34,
+    "soft": false,
+    "t": 99.51
+   },
+   {
+    "g": "G-FACE",
+    "msg": "kids \"me\": bo head 128 deg off the lens at t=101.04 (cone 55)",
+    "w": 42.65788963249955,
+    "soft": false,
+    "t": 101.04
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan0 only 20 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan2 only 25 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan3 only 27 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan4 only 28 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan5 only 30 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-COUNT",
+    "msg": "T group N lands: swan6 only 31 px tall (min size) at 7 samples (first t=100.36)",
+    "w": 15,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-FACE",
+    "msg": "T group N lands: swan4 head 83 deg off the lens at t=100.61 (cone 70)",
+    "w": 12.646405234410409,
+    "soft": false,
+    "t": 100.61
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-OCCLUDE",
+    "msg": "T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+    "w": 34,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=99.36",
+    "w": 18,
+    "soft": false,
+    "t": 99.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=99.86",
+    "w": 18,
+    "soft": false,
+    "t": 99.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=100.36",
+    "w": 18,
+    "soft": false,
+    "t": 100.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=100.86",
+    "w": 18,
+    "soft": false,
+    "t": 100.86
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=101.36",
+    "w": 18,
+    "soft": false,
+    "t": 101.36
+   },
+   {
+    "g": "G-BOARD",
+    "msg": "sign board 7 seen from behind/edge (dot -0.59) at t=101.86",
+    "w": 18,
+    "soft": false,
+    "t": 101.86
+   },
+   {
+    "g": "G-SAME",
+    "w": 8,
+    "msg": "like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+    "soft": false
+   }
+  ],
+  "liveSamples": 17,
+  "info": {
+   "move": {
+    "speed": 0,
+    "push3": 0,
+    "pull3": 0,
+    "arc": 0,
+    "arcRate": 0,
+    "crane": 0
+   },
+   "fgMin": 6.674496967236133
+  }
+ },
+ "_owners": {
+  "world": [
+   "shot 1 G-FG t=99.36 lens 0.80 m from mesh statics at t=99.36",
+   "shot 1 G-FG t=99.61 lens 0.80 m from mesh statics at t=99.61",
+   "shot 1 G-FG t=99.86 lens 0.80 m from mesh statics at t=99.86",
+   "shot 1 G-FG t=100.11 lens 0.80 m from mesh statics at t=100.11",
+   "shot 1 G-FG t=100.36 lens 0.80 m from mesh statics at t=100.36",
+   "shot 1 G-FG t=100.61 lens 0.80 m from mesh statics at t=100.61",
+   "shot 1 G-FG t=100.86 lens 0.80 m from mesh statics at t=100.86",
+   "shot 1 G-FG t=101.11 lens 0.80 m from mesh statics at t=101.11",
+   "shot 1 G-FG t=101.36 lens 0.80 m from mesh statics at t=101.36",
+   "shot 1 G-FG t=101.61 lens 0.80 m from mesh statics at t=101.61",
+   "shot 1 G-FG t=101.86 lens 0.80 m from mesh statics at t=101.86",
+   "shot 5 G-FG t=99.36 lens 0.98 m from gate-post--1 at t=99.36 (min 1.5)",
+   "shot 5 G-FG t=99.36 lens 1.20 m from mesh numerals at t=99.36",
+   "shot 5 G-FG t=99.61 lens 0.98 m from gate-post--1 at t=99.61 (min 1.5)",
+   "shot 5 G-FG t=99.61 lens 1.20 m from mesh numerals at t=99.61",
+   "shot 5 G-FG t=99.86 lens 0.98 m from gate-post--1 at t=99.86 (min 1.5)",
+   "shot 5 G-FG t=99.86 lens 1.20 m from mesh numerals at t=99.86",
+   "shot 5 G-FG t=100.11 lens 0.98 m from gate-post--1 at t=100.11 (min 1.5)",
+   "shot 5 G-FG t=100.11 lens 1.20 m from mesh numerals at t=100.11",
+   "shot 5 G-FG t=100.36 lens 0.98 m from gate-post--1 at t=100.36 (min 1.5)",
+   "shot 5 G-FG t=100.36 lens 1.20 m from mesh numerals at t=100.36",
+   "shot 5 G-FG t=100.61 lens 0.98 m from gate-post--1 at t=100.61 (min 1.5)",
+   "shot 5 G-FG t=100.61 lens 1.20 m from mesh numerals at t=100.61",
+   "shot 5 G-FG t=100.86 lens 0.98 m from gate-post--1 at t=100.86 (min 1.5)",
+   "shot 5 G-FG t=100.86 lens 1.20 m from mesh numerals at t=100.86",
+   "shot 5 G-FG t=101.11 lens 0.98 m from gate-post--1 at t=101.11 (min 1.5)",
+   "shot 5 G-FG t=101.11 lens 1.20 m from mesh numerals at t=101.11",
+   "shot 5 G-FG t=101.36 lens 0.98 m from gate-post--1 at t=101.36 (min 1.5)",
+   "shot 5 G-FG t=101.36 lens 1.20 m from mesh numerals at t=101.36",
+   "shot 5 G-FG t=101.61 lens 0.98 m from gate-post--1 at t=101.61 (min 1.5)",
+   "shot 5 G-FG t=101.61 lens 1.20 m from mesh numerals at t=101.61",
+   "shot 5 G-FG t=101.86 lens 0.98 m from gate-post--1 at t=101.86 (min 1.5)",
+   "shot 5 G-FG t=101.86 lens 1.20 m from mesh numerals at t=101.86",
+   "shot 9 G-FG t=99.36 lens 0.80 m from mesh statics at t=99.36",
+   "shot 9 G-FG t=99.61 lens 0.80 m from mesh statics at t=99.61",
+   "shot 9 G-FG t=99.86 lens 0.80 m from mesh statics at t=99.86",
+   "shot 9 G-FG t=100.11 lens 0.80 m from mesh statics at t=100.11",
+   "shot 9 G-FG t=100.36 lens 0.80 m from mesh statics at t=100.36",
+   "shot 9 G-FG t=100.61 lens 0.80 m from mesh statics at t=100.61",
+   "shot 9 G-FG t=100.86 lens 0.80 m from mesh statics at t=100.86",
+   "shot 9 G-FG t=101.11 lens 0.80 m from mesh statics at t=101.11",
+   "shot 9 G-FG t=101.36 lens 0.80 m from mesh statics at t=101.36",
+   "shot 9 G-FG t=101.61 lens 0.80 m from mesh statics at t=101.61",
+   "shot 9 G-FG t=101.86 lens 0.80 m from mesh statics at t=101.86",
+   "shot 17 G-FG t=99.36 lens 1.20 m from mesh woods3,3 at t=99.36",
+   "shot 17 G-FG t=99.61 lens 1.20 m from mesh woods3,3 at t=99.61",
+   "shot 17 G-FG t=99.86 lens 1.20 m from mesh woods3,3 at t=99.86",
+   "shot 17 G-FG t=100.11 lens 1.20 m from mesh woods3,3 at t=100.11",
+   "shot 17 G-FG t=100.36 lens 1.20 m from mesh woods3,3 at t=100.36",
+   "shot 17 G-FG t=100.61 lens 1.20 m from mesh woods3,3 at t=100.61",
+   "shot 17 G-FG t=100.86 lens 1.20 m from mesh woods3,3 at t=100.86",
+   "shot 17 G-FG t=101.11 lens 1.20 m from mesh woods3,3 at t=101.11",
+   "shot 17 G-FG t=101.36 lens 1.20 m from mesh woods3,3 at t=101.36",
+   "shot 17 G-FG t=101.61 lens 1.20 m from mesh woods3,3 at t=101.61",
+   "shot 17 G-FG t=101.86 lens 1.20 m from mesh woods3,3 at t=101.86",
+   "shot 18 G-FG t=99.36 lens 0.80 m from mesh woods3,3 at t=99.36",
+   "shot 18 G-FG t=99.61 lens 0.80 m from mesh woods3,3 at t=99.61",
+   "shot 18 G-FG t=99.86 lens 0.80 m from mesh woods3,3 at t=99.86",
+   "shot 18 G-FG t=100.11 lens 0.80 m from mesh woods3,3 at t=100.11",
+   "shot 18 G-FG t=100.36 lens 0.80 m from mesh woods3,3 at t=100.36",
+   "shot 18 G-FG t=100.61 lens 0.80 m from mesh woods3,3 at t=100.61",
+   "shot 18 G-FG t=100.86 lens 0.80 m from mesh woods3,3 at t=100.86",
+   "shot 18 G-FG t=101.11 lens 0.80 m from mesh woods3,3 at t=101.11",
+   "shot 18 G-FG t=101.36 lens 0.80 m from mesh woods3,3 at t=101.36",
+   "shot 18 G-FG t=101.61 lens 0.80 m from mesh woods3,3 at t=101.61",
+   "shot 18 G-FG t=101.86 lens 0.80 m from mesh woods3,3 at t=101.86",
+   "shot 20 G-FG t=99.36 lens 0.40 m from mesh statics at t=99.36",
+   "shot 20 G-FG t=99.61 lens 0.40 m from mesh statics at t=99.61",
+   "shot 20 G-FG t=99.86 lens 0.40 m from mesh statics at t=99.86",
+   "shot 20 G-FG t=100.11 lens 0.40 m from mesh statics at t=100.11",
+   "shot 20 G-FG t=100.36 lens 0.40 m from mesh statics at t=100.36",
+   "shot 20 G-FG t=100.61 lens 0.40 m from mesh statics at t=100.61",
+   "shot 20 G-FG t=100.86 lens 0.40 m from mesh statics at t=100.86",
+   "shot 20 G-FG t=101.11 lens 0.40 m from mesh statics at t=101.11",
+   "shot 20 G-FG t=101.36 lens 0.40 m from mesh statics at t=101.36",
+   "shot 20 G-FG t=101.61 lens 0.40 m from mesh statics at t=101.61",
+   "shot 20 G-FG t=101.86 lens 0.40 m from mesh statics at t=101.86",
+   "shot 21 G-FG t=99.36 lens 0.80 m from mesh woods3,3 at t=99.36",
+   "shot 21 G-FG t=99.61 lens 0.80 m from mesh woods3,3 at t=99.61",
+   "shot 21 G-FG t=99.86 lens 0.80 m from mesh woods3,3 at t=99.86",
+   "shot 21 G-FG t=100.11 lens 0.80 m from mesh woods3,3 at t=100.11",
+   "shot 21 G-FG t=100.36 lens 0.80 m from mesh woods3,3 at t=100.36",
+   "shot 21 G-FG t=100.61 lens 0.80 m from mesh woods3,3 at t=100.61",
+   "shot 21 G-FG t=100.86 lens 0.80 m from mesh woods3,3 at t=100.86",
+   "shot 21 G-FG t=101.11 lens 0.80 m from mesh woods3,3 at t=101.11",
+   "shot 21 G-FG t=101.36 lens 0.80 m from mesh woods3,3 at t=101.36",
+   "shot 21 G-FG t=101.61 lens 0.80 m from mesh woods3,3 at t=101.61",
+   "shot 21 G-FG t=101.86 lens 0.80 m from mesh woods3,3 at t=101.86",
+   "shot 3 G-BOARD t=99.36 sign board 5 seen from behind/edge (dot -0.20) at t=99.36",
+   "shot 3 G-BOARD t=99.86 sign board 5 seen from behind/edge (dot -0.20) at t=99.86",
+   "shot 3 G-BOARD t=100.36 sign board 5 seen from behind/edge (dot -0.20) at t=100.36",
+   "shot 3 G-BOARD t=100.86 sign board 5 seen from behind/edge (dot -0.20) at t=100.86",
+   "shot 3 G-BOARD t=101.36 sign board 5 seen from behind/edge (dot -0.20) at t=101.36",
+   "shot 3 G-BOARD t=101.86 sign board 5 seen from behind/edge (dot -0.20) at t=101.86",
+   "shot 10 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.01) at t=99.36",
+   "shot 10 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.01) at t=99.86",
+   "shot 10 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.01) at t=100.36",
+   "shot 10 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.01) at t=100.86",
+   "shot 10 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.01) at t=101.36",
+   "shot 10 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.01) at t=101.86",
+   "shot 11 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot 0.05) at t=99.36",
+   "shot 11 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot 0.05) at t=99.86",
+   "shot 11 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot 0.05) at t=100.36",
+   "shot 11 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot 0.05) at t=100.86",
+   "shot 11 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot 0.05) at t=101.36",
+   "shot 11 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot 0.05) at t=101.86",
+   "shot 12 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot 0.10) at t=99.36",
+   "shot 12 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot 0.10) at t=99.86",
+   "shot 12 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot 0.10) at t=100.36",
+   "shot 12 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot 0.10) at t=100.86",
+   "shot 12 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot 0.10) at t=101.36",
+   "shot 12 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot 0.10) at t=101.86",
+   "shot 13 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.25) at t=99.36",
+   "shot 13 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.25) at t=99.86",
+   "shot 13 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.25) at t=100.36",
+   "shot 13 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.25) at t=100.86",
+   "shot 13 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.25) at t=101.36",
+   "shot 13 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.25) at t=101.86",
+   "shot 14 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.19) at t=99.36",
+   "shot 14 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.19) at t=99.86",
+   "shot 14 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.19) at t=100.36",
+   "shot 14 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.19) at t=100.86",
+   "shot 14 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.19) at t=101.36",
+   "shot 14 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.19) at t=101.86",
+   "shot 15 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.15) at t=99.36",
+   "shot 15 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.15) at t=99.86",
+   "shot 15 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.15) at t=100.36",
+   "shot 15 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.15) at t=100.86",
+   "shot 15 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.15) at t=101.36",
+   "shot 15 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.15) at t=101.86",
+   "shot 16 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.46) at t=99.36",
+   "shot 16 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.46) at t=99.86",
+   "shot 16 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.46) at t=100.36",
+   "shot 16 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.46) at t=100.86",
+   "shot 16 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.46) at t=101.36",
+   "shot 16 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.46) at t=101.86",
+   "shot 17 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.42) at t=99.36",
+   "shot 17 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.42) at t=99.86",
+   "shot 17 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.42) at t=100.36",
+   "shot 17 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.42) at t=100.86",
+   "shot 17 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.42) at t=101.36",
+   "shot 17 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.42) at t=101.86",
+   "shot 18 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.38) at t=99.36",
+   "shot 18 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.38) at t=99.86",
+   "shot 18 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.38) at t=100.36",
+   "shot 18 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.38) at t=100.86",
+   "shot 18 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.38) at t=101.36",
+   "shot 18 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.38) at t=101.86",
+   "shot 19 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.64) at t=99.36",
+   "shot 19 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.64) at t=99.86",
+   "shot 19 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.64) at t=100.36",
+   "shot 19 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.64) at t=100.86",
+   "shot 19 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.64) at t=101.36",
+   "shot 19 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.64) at t=101.86",
+   "shot 20 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.61) at t=99.36",
+   "shot 20 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.61) at t=99.86",
+   "shot 20 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.61) at t=100.36",
+   "shot 20 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.61) at t=100.86",
+   "shot 20 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.61) at t=101.36",
+   "shot 20 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.61) at t=101.86",
+   "shot 21 G-BOARD t=99.36 sign board 7 seen from behind/edge (dot -0.59) at t=99.36",
+   "shot 21 G-BOARD t=99.86 sign board 7 seen from behind/edge (dot -0.59) at t=99.86",
+   "shot 21 G-BOARD t=100.36 sign board 7 seen from behind/edge (dot -0.59) at t=100.36",
+   "shot 21 G-BOARD t=100.86 sign board 7 seen from behind/edge (dot -0.59) at t=100.86",
+   "shot 21 G-BOARD t=101.36 sign board 7 seen from behind/edge (dot -0.59) at t=101.36",
+   "shot 21 G-BOARD t=101.86 sign board 7 seen from behind/edge (dot -0.59) at t=101.86"
+  ],
+  "animals": [
+   "shot 2 G-FG t=99.36 lens 0.59 m from ring-stand at t=99.36 (min 1.5)",
+   "shot 2 G-FG t=99.36 lens 0.62 m from ring1 at t=99.36",
+   "shot 2 G-FG t=99.36 lens 0.17 m from ring2 at t=99.36",
+   "shot 2 G-FG t=99.36 lens 0.38 m from ring3 at t=99.36",
+   "shot 2 G-FG t=99.36 lens 0.84 m from ring4 at t=99.36",
+   "shot 2 G-FG t=99.61 lens 0.59 m from ring-stand at t=99.61 (min 1.5)",
+   "shot 2 G-FG t=99.61 lens 0.62 m from ring1 at t=99.61",
+   "shot 2 G-FG t=99.61 lens 0.17 m from ring2 at t=99.61",
+   "shot 2 G-FG t=99.61 lens 0.38 m from ring3 at t=99.61",
+   "shot 2 G-FG t=99.61 lens 0.84 m from ring4 at t=99.61",
+   "shot 2 G-FG t=99.86 lens 0.59 m from ring-stand at t=99.86 (min 1.5)",
+   "shot 2 G-FG t=99.86 lens 0.62 m from ring1 at t=99.86",
+   "shot 2 G-FG t=99.86 lens 0.17 m from ring2 at t=99.86",
+   "shot 2 G-FG t=99.86 lens 0.38 m from ring3 at t=99.86",
+   "shot 2 G-FG t=99.86 lens 0.84 m from ring4 at t=99.86",
+   "shot 2 G-FG t=100.11 lens 0.59 m from ring-stand at t=100.11 (min 1.5)",
+   "shot 2 G-FG t=100.11 lens 0.62 m from ring1 at t=100.11",
+   "shot 2 G-FG t=100.11 lens 0.17 m from ring2 at t=100.11",
+   "shot 2 G-FG t=100.11 lens 0.38 m from ring3 at t=100.11",
+   "shot 2 G-FG t=100.11 lens 0.84 m from ring4 at t=100.11",
+   "shot 2 G-FG t=100.36 lens 0.59 m from ring-stand at t=100.36 (min 1.5)",
+   "shot 2 G-FG t=100.36 lens 0.62 m from ring1 at t=100.36",
+   "shot 2 G-FG t=100.36 lens 0.17 m from ring2 at t=100.36",
+   "shot 2 G-FG t=100.36 lens 0.38 m from ring3 at t=100.36",
+   "shot 2 G-FG t=100.36 lens 0.84 m from ring4 at t=100.36",
+   "shot 2 G-FG t=100.61 lens 0.59 m from ring-stand at t=100.61 (min 1.5)",
+   "shot 2 G-FG t=100.61 lens 0.62 m from ring1 at t=100.61",
+   "shot 2 G-FG t=100.61 lens 0.17 m from ring2 at t=100.61",
+   "shot 2 G-FG t=100.61 lens 0.38 m from ring3 at t=100.61",
+   "shot 2 G-FG t=100.61 lens 0.84 m from ring4 at t=100.61",
+   "shot 2 G-FG t=100.86 lens 0.59 m from ring-stand at t=100.86 (min 1.5)",
+   "shot 2 G-FG t=100.86 lens 0.62 m from ring1 at t=100.86",
+   "shot 2 G-FG t=100.86 lens 0.17 m from ring2 at t=100.86",
+   "shot 2 G-FG t=100.86 lens 0.38 m from ring3 at t=100.86",
+   "shot 2 G-FG t=100.86 lens 0.84 m from ring4 at t=100.86",
+   "shot 2 G-FG t=101.11 lens 0.59 m from ring-stand at t=101.11 (min 1.5)",
+   "shot 2 G-FG t=101.11 lens 0.62 m from ring1 at t=101.11",
+   "shot 2 G-FG t=101.11 lens 0.17 m from ring2 at t=101.11",
+   "shot 2 G-FG t=101.11 lens 0.38 m from ring3 at t=101.11",
+   "shot 2 G-FG t=101.11 lens 0.84 m from ring4 at t=101.11",
+   "shot 2 G-FG t=101.36 lens 0.59 m from ring-stand at t=101.36 (min 1.5)",
+   "shot 2 G-FG t=101.36 lens 0.62 m from ring1 at t=101.36",
+   "shot 2 G-FG t=101.36 lens 0.17 m from ring2 at t=101.36",
+   "shot 2 G-FG t=101.36 lens 0.38 m from ring3 at t=101.36",
+   "shot 2 G-FG t=101.36 lens 0.84 m from ring4 at t=101.36",
+   "shot 2 G-FG t=101.61 lens 0.59 m from ring-stand at t=101.61 (min 1.5)",
+   "shot 2 G-FG t=101.61 lens 0.62 m from ring1 at t=101.61",
+   "shot 2 G-FG t=101.61 lens 0.17 m from ring2 at t=101.61",
+   "shot 2 G-FG t=101.61 lens 0.38 m from ring3 at t=101.61",
+   "shot 2 G-FG t=101.61 lens 0.84 m from ring4 at t=101.61",
+   "shot 2 G-FG t=101.86 lens 0.59 m from ring-stand at t=101.86 (min 1.5)",
+   "shot 2 G-FG t=101.86 lens 0.62 m from ring1 at t=101.86",
+   "shot 2 G-FG t=101.86 lens 0.17 m from ring2 at t=101.86",
+   "shot 2 G-FG t=101.86 lens 0.38 m from ring3 at t=101.86",
+   "shot 2 G-FG t=101.86 lens 0.84 m from ring4 at t=101.86",
+   "shot 3 G-FG t=99.36 ring-stand covers 15% of the frame at t=99.36 (max 12%)",
+   "shot 3 G-FG t=99.86 ring-stand covers 15% of the frame at t=99.86 (max 12%)",
+   "shot 3 G-FG t=100.36 ring-stand covers 15% of the frame at t=100.36 (max 12%)",
+   "shot 3 G-FG t=100.86 ring-stand covers 15% of the frame at t=100.86 (max 12%)",
+   "shot 3 G-FG t=101.36 ring-stand covers 15% of the frame at t=101.36 (max 12%)",
+   "shot 3 G-FG t=101.86 ring-stand covers 15% of the frame at t=101.86 (max 12%)",
+   "shot 1 G-COUNT t=100.36 T group N lands: swan4 only 34 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 1 G-COUNT t=100.36 T group N lands: swan5 only 33 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 1 G-COUNT t=100.36 T group N lands: swan6 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan0 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan1 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan2 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan3 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan4 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan5 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 2 G-COUNT t=100.36 T group N lands: swan6 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan0 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan1 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan2 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan3 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan4 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan5 only 21 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 3 G-COUNT t=100.36 T group N lands: swan6 only 20 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 4 G-COUNT t=100.36 T group N lands: swan6 only 33 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan0 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan1 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan3 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan4 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan5 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 5 G-COUNT t=100.36 T group N lands: swan6 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan0 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan2 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan3 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan4 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan5 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 6 G-COUNT t=100.36 T group N lands: swan6 only 21 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan0 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan3 only 31 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan4 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan5 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 8 G-COUNT t=100.36 T group N lands: swan6 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan0 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan3 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan4 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan5 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 9 G-COUNT t=100.36 T group N lands: swan6 only 23 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 10 G-COUNT t=101.86 T group N lands: swan0 only 34 px tall (min size) at 1 samples (first t=101.86)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan0 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan2 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan3 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan4 only 31 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan5 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 11 G-COUNT t=100.36 T group N lands: swan6 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan3 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan4 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan5 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 12 G-COUNT t=100.36 T group N lands: swan6 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 13 G-COUNT t=101.86 T group N lands: swan0 only 33 px tall (min size) at 1 samples (first t=101.86)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan2 only 31 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan3 only 33 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan4 only 33 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 14 G-COUNT t=100.36 T group N lands: swan5 only 35 px tall (min size) at 1 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan2 only 24 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan3 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan4 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan5 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 15 G-COUNT t=100.36 T group N lands: swan6 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 16 G-COUNT t=100.36 T group N lands: swan0 only 33 px tall (min size) at 3 samples (first t=100.36)",
+   "shot 17 G-COUNT t=100.36 T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 17 G-COUNT t=100.36 T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 17 G-COUNT t=100.36 T group N lands: swan2 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 17 G-COUNT t=100.36 T group N lands: swan3 only 34 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan0 only 21 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan2 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan3 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan4 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan5 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 18 G-COUNT t=100.36 T group N lands: swan6 only 29 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 19 G-COUNT t=100.36 T group N lands: swan0 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 20 G-COUNT t=100.36 T group N lands: swan0 only 26 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 20 G-COUNT t=100.36 T group N lands: swan1 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 20 G-COUNT t=100.36 T group N lands: swan2 only 32 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan0 only 20 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan1 only 22 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan2 only 25 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan3 only 27 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan4 only 28 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan5 only 30 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 21 G-COUNT t=100.36 T group N lands: swan6 only 31 px tall (min size) at 7 samples (first t=100.36)",
+   "shot 19 G-FACE t=100.36 T group N lands: swan1 head 83 deg off the lens at t=100.36 (cone 70)",
+   "shot 20 G-FACE t=100.36 T group N lands: swan1 head 83 deg off the lens at t=100.36 (cone 70)",
+   "shot 21 G-FACE t=100.61 T group N lands: swan4 head 83 deg off the lens at t=100.61 (cone 70)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan5 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 1 G-OCCLUDE t=100.36 T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 2 G-OCCLUDE t=100.36 T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan0 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 3 G-OCCLUDE t=100.36 T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan3 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 4 G-OCCLUDE t=100.36 T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan3 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 5 G-OCCLUDE t=100.36 T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by gate-post--1 at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan3 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-OCCLUDE t=100.36 T group N lands: gate-post--1 crosses the head of swan1 (t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan5 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 7 G-OCCLUDE t=100.36 T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan1 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 8 G-OCCLUDE t=100.36 T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan0 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan1 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan2 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 9 G-OCCLUDE t=100.36 T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan1 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan5 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 10 G-OCCLUDE t=100.36 T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan1 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan2 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan4 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 11 G-OCCLUDE t=100.36 T group N lands: swan6 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan1 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan2 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan3 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 12 G-OCCLUDE t=100.36 T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 13 G-OCCLUDE t=100.36 T group N lands: swan6 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan3 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan4 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 14 G-OCCLUDE t=100.36 T group N lands: swan6 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan0 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan1 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan3 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan4 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan5 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 15 G-OCCLUDE t=100.36 T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan5 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 16 G-OCCLUDE t=100.36 T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan0 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 17 G-OCCLUDE t=100.36 T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan0 4/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan3 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan4 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan5 3/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 18 G-OCCLUDE t=100.36 T group N lands: swan6 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 19 G-OCCLUDE t=100.36 T group N lands: swan0 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 19 G-OCCLUDE t=100.36 T group N lands: swan2 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 19 G-OCCLUDE t=100.36 T group N lands: swan5 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 19 G-OCCLUDE t=100.36 T group N lands: swan6 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan1 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan2 8/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan3 2/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan4 6/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 20 G-OCCLUDE t=100.36 T group N lands: swan6 7/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan0 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan1 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan2 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan3 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan4 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan5 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 21 G-OCCLUDE t=100.36 T group N lands: swan6 9/9 points blocked by mesh at 7 samples (first t=100.36)",
+   "shot 6 G-ENCLOSURE t=100.36 T group N lands: sightline to swan1 crosses gate-post--1 at 7 samples (t=100.36)"
+  ],
+  "direction": [
+   "shot 9 G-FG t=99.36 lens 0.57 m from bird-table-top at t=99.36 (min 1.5)",
+   "shot 9 G-FG t=99.61 lens 0.57 m from bird-table-top at t=99.61 (min 1.5)",
+   "shot 9 G-FG t=99.86 lens 0.57 m from bird-table-top at t=99.86 (min 1.5)",
+   "shot 9 G-FG t=100.11 lens 0.57 m from bird-table-top at t=100.11 (min 1.5)",
+   "shot 9 G-FG t=100.36 lens 0.57 m from bird-table-top at t=100.36 (min 1.5)",
+   "shot 9 G-FG t=100.61 lens 0.57 m from bird-table-top at t=100.61 (min 1.5)",
+   "shot 9 G-FG t=100.86 lens 0.57 m from bird-table-top at t=100.86 (min 1.5)",
+   "shot 9 G-FG t=101.11 lens 0.57 m from bird-table-top at t=101.11 (min 1.5)",
+   "shot 9 G-FG t=101.36 lens 0.57 m from bird-table-top at t=101.36 (min 1.5)",
+   "shot 9 G-FG t=101.61 lens 0.57 m from bird-table-top at t=101.61 (min 1.5)",
+   "shot 9 G-FG t=101.86 lens 0.57 m from bird-table-top at t=101.86 (min 1.5)",
+   "shot 2 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 3 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 4 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 5 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 6 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 7 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 8 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 9 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 10 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 11 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 12 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 13 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 14 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 15 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 16 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 17 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 18 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 19 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 20 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)",
+   "shot 21 G-SAME t= like the previous shot in 3 of family/size/side (K/group/Rmid vs K/group/Rmid)"
+  ],
+  "cast": [
+   "shot 1 G-COUNT t=99.51 kids: juno only 66 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 1 G-COUNT t=99.51 kids: poppy only 57 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 1 G-COUNT t=99.51 kids: bo only 32 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 2 G-COUNT t=99.51 kids: juno only 49 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 2 G-COUNT t=99.51 kids: poppy only 41 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 2 G-COUNT t=99.51 kids: bo only 24 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 3 G-COUNT t=99.51 kids: juno only 37 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 3 G-COUNT t=99.51 kids: poppy only 31 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 3 G-COUNT t=99.51 kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 4 G-COUNT t=99.51 kids: juno only 59 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 4 G-COUNT t=99.51 kids: poppy only 53 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 4 G-COUNT t=99.51 kids: bo only 28 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 5 G-COUNT t=99.51 kids: juno only 45 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 5 G-COUNT t=99.51 kids: poppy only 39 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 5 G-COUNT t=99.51 kids: bo only 21 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 6 G-COUNT t=99.51 kids: juno only 34 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 6 G-COUNT t=99.51 kids: poppy only 29 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 6 G-COUNT t=99.51 kids: bo only 17 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 7 G-COUNT t=99.51 kids: juno only 54 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 7 G-COUNT t=99.51 kids: poppy only 48 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 7 G-COUNT t=99.51 kids: bo only 25 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 8 G-COUNT t=99.51 kids: juno only 42 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 8 G-COUNT t=99.51 kids: poppy only 36 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 8 G-COUNT t=99.51 kids: bo only 20 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 9 G-COUNT t=99.51 kids: juno only 33 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 9 G-COUNT t=99.51 kids: poppy only 28 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 9 G-COUNT t=99.51 kids: bo only 15 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 10 G-COUNT t=99.51 kids: juno only 49 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 10 G-COUNT t=99.51 kids: poppy only 44 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 10 G-COUNT t=99.51 kids: bo only 23 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 11 G-COUNT t=99.51 kids: juno only 39 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 11 G-COUNT t=99.51 kids: poppy only 34 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 11 G-COUNT t=99.51 kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 12 G-COUNT t=99.51 kids: juno only 31 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 12 G-COUNT t=99.51 kids: poppy only 27 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 12 G-COUNT t=99.51 kids: bo only 14 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 13 G-COUNT t=99.51 kids: juno only 45 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 13 G-COUNT t=99.51 kids: poppy only 41 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 13 G-COUNT t=99.51 kids: bo only 21 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 14 G-COUNT t=99.51 kids: juno only 36 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 14 G-COUNT t=99.51 kids: poppy only 32 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 14 G-COUNT t=99.51 kids: bo only 17 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 15 G-COUNT t=99.51 kids: juno only 29 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 15 G-COUNT t=99.51 kids: poppy only 25 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 15 G-COUNT t=99.51 kids: bo only 14 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 16 G-COUNT t=99.51 kids: juno only 43 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 16 G-COUNT t=99.51 kids: poppy only 38 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 16 G-COUNT t=99.51 kids: bo only 19 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 17 G-COUNT t=99.51 kids: juno only 35 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 17 G-COUNT t=99.51 kids: poppy only 30 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 17 G-COUNT t=99.51 kids: bo only 16 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 18 G-COUNT t=99.51 kids: juno only 28 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 18 G-COUNT t=99.51 kids: poppy only 24 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 18 G-COUNT t=99.51 kids: bo only 13 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 19 G-COUNT t=99.51 kids: juno only 41 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 19 G-COUNT t=99.51 kids: poppy only 36 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 19 G-COUNT t=99.51 kids: bo only 18 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 20 G-COUNT t=99.51 kids: juno only 33 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 20 G-COUNT t=99.51 kids: poppy only 29 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 20 G-COUNT t=99.51 kids: bo only 15 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 21 G-COUNT t=99.51 kids: juno only 27 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 21 G-COUNT t=99.51 kids: poppy only 23 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 21 G-COUNT t=99.51 kids: bo only 12 px tall (min size) at 2 samples (first t=99.51)",
+   "shot 1 G-FACE t=99.51 kids: poppy head 115 deg off the lens at t=99.51 (cone 70)",
+   "shot 1 G-FACE t=100.54 kids \"me\": poppy head 110 deg off the lens at t=100.54 (cone 55)",
+   "shot 2 G-FACE t=99.51 kids: poppy head 121 deg off the lens at t=99.51 (cone 70)",
+   "shot 2 G-FACE t=100.54 kids \"me\": poppy head 115 deg off the lens at t=100.54 (cone 55)",
+   "shot 3 G-FACE t=99.51 kids: poppy head 124 deg off the lens at t=99.51 (cone 70)",
+   "shot 3 G-FACE t=100.54 kids \"me\": poppy head 118 deg off the lens at t=100.54 (cone 55)",
+   "shot 4 G-FACE t=99.51 kids: poppy head 94 deg off the lens at t=99.51 (cone 70)",
+   "shot 4 G-FACE t=100.54 kids \"me\": poppy head 93 deg off the lens at t=100.54 (cone 55)",
+   "shot 5 G-FACE t=99.51 kids: poppy head 99 deg off the lens at t=99.51 (cone 70)",
+   "shot 5 G-FACE t=100.54 kids \"me\": poppy head 98 deg off the lens at t=100.54 (cone 55)",
+   "shot 6 G-FACE t=99.51 kids: poppy head 103 deg off the lens at t=99.51 (cone 70)",
+   "shot 6 G-FACE t=100.54 kids \"me\": poppy head 101 deg off the lens at t=100.54 (cone 55)",
+   "shot 7 G-FACE t=101.86 kids: bo head 88 deg off the lens at t=101.86 (cone 70)",
+   "shot 7 G-FACE t=101.04 kids \"me\": bo head 87 deg off the lens at t=101.04 (cone 55)",
+   "shot 8 G-FACE t=99.51 kids: poppy head 84 deg off the lens at t=99.51 (cone 70)",
+   "shot 8 G-FACE t=101.04 kids \"me\": bo head 82 deg off the lens at t=101.04 (cone 55)",
+   "shot 9 G-FACE t=99.51 kids: poppy head 87 deg off the lens at t=99.51 (cone 70)",
+   "shot 9 G-FACE t=100.54 kids \"me\": poppy head 85 deg off the lens at t=100.54 (cone 55)",
+   "shot 10 G-FACE t=101.86 kids: bo head 100 deg off the lens at t=101.86 (cone 70)",
+   "shot 10 G-FACE t=101.04 kids \"me\": bo head 99 deg off the lens at t=101.04 (cone 55)",
+   "shot 11 G-FACE t=101.86 kids: bo head 96 deg off the lens at t=101.86 (cone 70)",
+   "shot 11 G-FACE t=101.04 kids \"me\": bo head 95 deg off the lens at t=101.04 (cone 55)",
+   "shot 12 G-FACE t=101.86 kids: bo head 93 deg off the lens at t=101.86 (cone 70)",
+   "shot 12 G-FACE t=101.04 kids \"me\": bo head 91 deg off the lens at t=101.04 (cone 55)",
+   "shot 13 G-FACE t=101.86 kids: bo head 111 deg off the lens at t=101.86 (cone 70)",
+   "shot 13 G-FACE t=101.04 kids \"me\": bo head 110 deg off the lens at t=101.04 (cone 55)",
+   "shot 14 G-FACE t=101.86 kids: bo head 108 deg off the lens at t=101.86 (cone 70)",
+   "shot 14 G-FACE t=101.04 kids \"me\": bo head 107 deg off the lens at t=101.04 (cone 55)",
+   "shot 15 G-FACE t=101.86 kids: bo head 106 deg off the lens at t=101.86 (cone 70)",
+   "shot 15 G-FACE t=101.04 kids \"me\": bo head 104 deg off the lens at t=101.04 (cone 55)",
+   "shot 16 G-FACE t=101.86 kids: bo head 122 deg off the lens at t=101.86 (cone 70)",
+   "shot 16 G-FACE t=101.04 kids \"me\": bo head 121 deg off the lens at t=101.04 (cone 55)",
+   "shot 17 G-FACE t=101.86 kids: bo head 120 deg off the lens at t=101.86 (cone 70)",
+   "shot 17 G-FACE t=101.04 kids \"me\": bo head 118 deg off the lens at t=101.04 (cone 55)",
+   "shot 18 G-FACE t=101.86 kids: bo head 118 deg off the lens at t=101.86 (cone 70)",
+   "shot 18 G-FACE t=101.04 kids \"me\": bo head 116 deg off the lens at t=101.04 (cone 55)",
+   "shot 19 G-FACE t=101.86 kids: bo head 133 deg off the lens at t=101.86 (cone 70)",
+   "shot 19 G-FACE t=101.04 kids \"me\": bo head 131 deg off the lens at t=101.04 (cone 55)",
+   "shot 20 G-FACE t=101.86 kids: bo head 131 deg off the lens at t=101.86 (cone 70)",
+   "shot 20 G-FACE t=101.04 kids \"me\": bo head 130 deg off the lens at t=101.04 (cone 55)",
+   "shot 21 G-FACE t=101.86 kids: bo head 130 deg off the lens at t=101.86 (cone 70)",
+   "shot 21 G-FACE t=101.04 kids \"me\": bo head 128 deg off the lens at t=101.04 (cone 55)",
+   "shot 6 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by sign-board-5 at 2 samples (first t=99.51)",
+   "shot 7 G-OCCLUDE t=99.51 kids: juno 3/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 7 G-OCCLUDE t=101.86 kids: bo 2/9 points blocked by mesh,cast:juno at 1 samples (first t=101.86)",
+   "shot 8 G-OCCLUDE t=99.51 kids: juno 2/9 points blocked by mesh at 1 samples (first t=99.51)",
+   "shot 10 G-OCCLUDE t=99.51 kids: juno 8/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 10 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 11 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 11 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 12 G-OCCLUDE t=99.51 kids: juno 8/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 12 G-OCCLUDE t=101.86 kids: bo 8/9 points blocked by cast:juno at 1 samples (first t=101.86)",
+   "shot 13 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+   "shot 13 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 14 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh,world:sign7,sign-post-7,cast:poppy at 2 samples (first t=99.51)",
+   "shot 14 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 15 G-OCCLUDE t=99.51 kids: juno 4/9 points blocked by mesh,world:sign7,cast:poppy at 2 samples (first t=99.51)",
+   "shot 15 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 16 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+   "shot 16 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+   "shot 17 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh,world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+   "shot 17 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh,cast:poppy,world:sign7 at 2 samples (first t=99.51)",
+   "shot 18 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by world:sign7,sign-post-7 at 2 samples (first t=99.51)",
+   "shot 18 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by mesh,cast:poppy at 2 samples (first t=99.51)",
+   "shot 19 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 19 G-OCCLUDE t=99.51 kids: poppy 6/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+   "shot 19 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by cast:juno at 2 samples (first t=99.51)",
+   "shot 20 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 20 G-OCCLUDE t=99.51 kids: poppy 6/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+   "shot 20 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by cast:juno,world:sign7 at 2 samples (first t=99.51)",
+   "shot 21 G-OCCLUDE t=99.51 kids: juno 9/9 points blocked by mesh at 2 samples (first t=99.51)",
+   "shot 21 G-OCCLUDE t=99.51 kids: poppy 9/9 points blocked by mesh,world:sign7 at 2 samples (first t=99.51)",
+   "shot 21 G-OCCLUDE t=99.51 kids: bo 9/9 points blocked by cast:juno,world:sign7 at 2 samples (first t=99.51)"
+  ]
+ }
+}

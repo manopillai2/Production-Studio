@@ -1,0 +1,31 @@
+{
+ "name": "noor",
+ "label": "Noor",
+ "height": 0.95,
+ "headRatio": 0.42,
+ "hair": "long",
+ "sleeves": "long",
+ "eyeSize": 1.14,
+ "build": 1,
+ "colors": {
+  "skin": "#a5683f",
+  "noseSkin": "#955c36",
+  "hair": "#4a2c1c",
+  "brow": "#3a2216",
+  "eyes": "#3a2412",
+  "top": "#f2b632",
+  "bottom": "#2a9d9a",
+  "shoes": "#6b4a34",
+  "accent": "#f7f4ee",
+  "lips": "#a8505a",
+  "cheek": "#d0705a"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "buttons": "#6b4a34",
+  "band": true,
+  "trimColour": "#f7f4ee"
+ }
+}

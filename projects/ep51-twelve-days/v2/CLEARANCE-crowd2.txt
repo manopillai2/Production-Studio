@@ -1,0 +1,931 @@
+EP51 CLEARANCE GATE (crowd2)  2026-12-10T06:55  step 0.1s  0-305s  464 static obstacle volumes  figures mapped 41463/53663 samples
+RESULT: FAIL  gate classes (a,b,c,e): 944 intervals; hand-behind (d) 15; sled-riders 0; 0 exempt
+
+COUNTS BY CLASS (intervals = merged runs; samples at the step; seconds = time in violation summed over pairs):
+  body-obstacle    515 intervals   11927 samples   1192.7 s
+  actor-actor      406 intervals   17127 samples   1712.7 s
+  seat-and-cow      19 intervals    4986 samples    498.6 s
+  sled-riders        0 intervals       0 samples        0 s
+  hand-behind       15 intervals   15153 samples   1515.3 s
+  held-prop          4 intervals   12200 samples     1220 s
+
+BY ACTOR GROUP (intervals; for actor-actor the first actor group of the pair):
+  class               kids     Nana   pipers drummers    maids   ladies    lords  animals
+  body-obstacle         21        7        0        0      473        7        0        7
+  actor-actor           88        0        0        0        8      300        0       10
+  seat-and-cow           2        1        0        0       16        0        0        0
+  sled-riders            0        0        0        0        0        0        0        0
+  hand-behind            7        8        0        0        0        0        0        0
+  held-prop              3        1        0        0        0        0        0        0
+
+BODY-OBSTACLE AND SEAT BY OBSTACLE CATEGORY:
+  prop           458 intervals  10397 samples  worst 34.2 cm
+  sign            19 intervals    104 samples  worst 9.8 cm
+  cow             18 intervals     23 samples  worst 7.9 cm
+  stool           16 intervals   4877 samples  worst 10.9 cm
+  building         8 intervals    337 samples  worst 12.2 cm
+  sled             7 intervals    127 samples  worst 16.3 cm
+  fence            4 intervals    914 samples  worst 16.4 cm
+  terrain          2 intervals     12 samples  worst 488.0 cm
+  tree             2 intervals    122 samples  worst 34.6 cm
+
+WORST 40 EVENTS (all classes; hand-behind ranked at 0.4 x its percentage, only those above 8% of height):
+  1.    0.0 -  168.3 s  hand-behind   Bo         LeftHand               worst +4483.9% H @168.3s  palm centre 4486.933% of height behind the shoulder plane
+  2.    0.0 -  168.3 s  hand-behind   Bo         RightHand              worst +4482.7% H @168.3s  palm centre 4485.7335% of height behind the shoulder plane
+  3.    0.0 -  167.3 s  hand-behind   Juno       RightHand              worst +4309.0% H @167.3s  palm centre 4312.0075% of height behind the shoulder plane
+  4.    0.0 -  167.3 s  hand-behind   Juno       LeftHand               worst +4281.1% H @167.3s  palm centre 4284.0959% of height behind the shoulder plane
+  5.    0.0 -  167.8 s  hand-behind   Poppy      RightHand              worst +3823.7% H @167.8s  palm centre 3826.6703% of height behind the shoulder plane
+  6.    0.0 -  167.8 s  hand-behind   Poppy      LeftHand               worst +3809.6% H @167.8s  palm centre 3812.6009% of height behind the shoulder plane
+  7.    0.0 -  304.9 s  held-prop     Juno       fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+  8.    0.0 -  304.9 s  held-prop     Poppy      fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+  9.    0.0 -  304.9 s  held-prop     Bo         fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+ 10.    0.0 -  304.9 s  held-prop     Nana       fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+ 11.    0.0 -  168.8 s  hand-behind   Nana       RightHand              worst +1900.8% H @102.4s  palm centre 1903.7768% of height behind the shoulder plane
+ 12.    0.0 -  168.8 s  hand-behind   Nana       LeftHand               worst +1863.6% H @101.9s  palm centre 1866.6221% of height behind the shoulder plane
+ 13.  207.1 -  208.0 s  body-obstacle Nana       terrain                worst 488.0 cm   @207.9s  LFoot [terrain]
+ 14.  215.4 -  284.0 s  hand-behind   Nana       RightHand              worst +728.0% H  @217.1s  palm centre 730.962% of height behind the shoulder plane
+ 15.  215.4 -  287.8 s  hand-behind   Nana       LeftHand               worst +726.3% H  @217.3s  palm centre 729.2737% of height behind the shoulder plane
+ 16.  208.8 -  208.9 s  body-obstacle Nana       terrain                worst 249.7 cm   @208.9s  LFoot [terrain]
+ 17.  170.3 -  173.3 s  hand-behind   Nana       LeftHand               worst +502.0% H  @172.4s  palm centre 504.9561% of height behind the shoulder plane
+ 18.  170.4 -  173.2 s  hand-behind   Nana       RightHand              worst +474.8% H  @172.4s  palm centre 477.7672% of height behind the shoulder plane
+ 19.  174.6 -  206.1 s  actor-actor   Poppy      Nana                   worst 51.3 cm    @174.6s  head x head 51cm; torso x torso 45cm; head x torso 25cm
+ 20.    0.0 -  167.8 s  actor-actor   Poppy      Nana                   worst 50.7 cm    @0.0s  head x head 51cm; torso x torso 45cm; head x torso 26cm
+ 21.  174.1 -  205.7 s  actor-actor   Juno       Bo                     worst 43.9 cm    @174.1s  head x head 44cm; torso x torso 40cm; torso x head 26cm
+ 22.    0.0 -  167.3 s  actor-actor   Juno       Bo                     worst 43.9 cm    @0.0s  head x head 44cm; torso x torso 40cm; torso x head 26cm
+ 23.    0.0 -  167.8 s  actor-actor   Poppy      Bo                     worst 42.1 cm    @0.0s  torso x torso 42cm; torso x head 37cm; head x head 35cm
+ 24.    0.0 -  168.3 s  actor-actor   Bo         Nana                   worst 42.0 cm    @0.0s  torso x torso 42cm; head x torso 38cm; head x head 35cm
+ 25.    0.0 -  167.3 s  actor-actor   Juno       Poppy                  worst 41.7 cm    @0.0s  torso x torso 42cm; head x head 42cm; head x torso 33cm
+ 26.    0.0 -  167.3 s  actor-actor   Juno       Nana                   worst 41.6 cm    @0.0s  torso x torso 42cm; head x head 41cm; head x torso 34cm
+ 27.  174.1 -  206.1 s  actor-actor   Poppy      Bo                     worst 41.5 cm    @174.1s  torso x torso 42cm; torso x head 39cm; head x head 33cm
+ 28.  174.6 -  206.5 s  actor-actor   Bo         Nana                   worst 41.3 cm    @174.6s  torso x torso 41cm; head x torso 40cm; head x head 33cm
+ 29.  174.6 -  205.7 s  actor-actor   Juno       Nana                   worst 41.3 cm    @174.6s  torso x torso 41cm; head x head 39cm; head x torso 36cm
+ 30.  173.6 -  205.7 s  actor-actor   Juno       Poppy                  worst 41.2 cm    @173.6s  torso x torso 41cm; head x head 39cm; head x torso 35cm
+ 31.  207.0 -  207.0 s  actor-actor   Poppy      Nana                   worst 40.0 cm    @207.0s  head x head 40cm; torso x torso 29cm; torso x head 23cm
+ 32.  206.2 -  206.4 s  actor-actor   Juno       Poppy                  worst 38.1 cm    @206.2s  head x head 38cm; torso x torso 30cm; head x torso 26cm
+ 33.  159.0 -  169.9 s  body-obstacle partridge0 pear canopy            worst 34.6 cm    @159.0s  body [tree]
+ 34.  206.6 -  207.0 s  actor-actor   Poppy      Bo                     worst 34.2 cm    @206.8s  head x head 34cm; torso x torso 31cm; torso x head 26cm
+ 35.  147.9 -  148.8 s  body-obstacle g9_4       deck pole 8            worst 34.2 cm    @148.4s  head [prop]
+ 36.  148.3 -  149.2 s  body-obstacle g9_1       deck pole 7            worst 32.3 cm    @148.8s  head [prop]
+ 37.  120.5 -  122.1 s  actor-actor   g8_1       g8_2                   worst 30.2 cm    @120.5s  head x head 30cm; LUpperArm x torso 19cm; head x torso 18cm
+ 38.  232.4 -  233.2 s  body-obstacle g9_2       deck pole 8            worst 29.3 cm    @232.8s  head [prop]
+ 39.  148.3 -  149.1 s  body-obstacle g9_7       deck pole 9            worst 28.4 cm    @148.7s  head [prop]
+ 40.  207.7 -  252.6 s  actor-actor   Poppy      Nana                   worst 27.6 cm    @241.7s  torso x LForearm 28cm; LForearm x LForearm 10cm; LForearm x RForearm 10cm
+
+== (a) BODY THROUGH SOLID OBSTACLE (cm of capsule inside the volume)   [515 intervals]
+      0.0 -   57.6 s  body-obstacle biscuit    fence                  worst 16.4 cm    @57.2s  body [fence]
+     77.6 -   91.0 s  body-obstacle biscuit    fence                  worst 16.3 cm    @78.1s  body [fence]
+    103.0 -  119.8 s  body-obstacle biscuit    fence                  worst 16.2 cm    @119.0s  body [fence]
+    118.8 -  119.1 s  body-obstacle g8_7       barn lower             worst 5.0 cm     @119.0s  LUpperArm [building]
+    119.1 -  119.9 s  body-obstacle g8_0       barn lower             worst 11.0 cm    @119.5s  RUpperArm [building]
+    119.1 -  119.6 s  body-obstacle g8_6       barn lower             worst 2.6 cm     @119.1s  head [building]
+    119.8 -  120.8 s  body-obstacle g8_4       barn lower             worst 12.2 cm    @120.3s  RUpperArm [building]
+    120.5 -  121.3 s  body-obstacle g8_1       barn lower             worst 10.1 cm    @120.9s  RUpperArm [building]
+    120.5 -  121.2 s  body-obstacle g8_5       barn lower             worst 3.6 cm     @120.5s  head [building]
+    126.2 -  229.3 s  body-obstacle g8_0       pail 1                 worst 13.8 cm    @229.1s  LFoot [prop]
+    126.3 -  229.6 s  body-obstacle g8_1       pail 2                 worst 12.0 cm    @229.3s  LFoot [prop]
+    126.4 -  161.8 s  body-obstacle g8_2       pail 3                 worst 8.0 cm     @126.4s  LFoot [prop]
+    126.5 -  162.1 s  body-obstacle g8_3       pail 4                 worst 8.6 cm     @160.4s  LFoot [prop]
+    126.6 -  230.4 s  body-obstacle g8_4       pail 5                 worst 13.6 cm    @230.1s  LFoot [prop]
+    126.7 -  230.6 s  body-obstacle g8_5       pail 6                 worst 14.2 cm    @230.3s  LShin [prop]
+    126.8 -  230.8 s  body-obstacle g8_6       pail 7                 worst 13.2 cm    @230.6s  LFoot [prop]
+    126.9 -  231.0 s  body-obstacle g8_7       pail 8                 worst 13.8 cm    @230.8s  LFoot [prop]
+    137.2 -  138.3 s  body-obstacle hen0       hen coop               worst 4.0 cm     @138.1s  body [building]
+    147.9 -  148.8 s  body-obstacle g9_4       deck pole 8            worst 34.2 cm    @148.4s  head [prop]
+    148.3 -  149.2 s  body-obstacle g9_1       deck pole 7            worst 32.3 cm    @148.8s  head [prop]
+    148.3 -  149.1 s  body-obstacle g9_7       deck pole 9            worst 28.4 cm    @148.7s  head [prop]
+    156.6 -  157.7 s  body-obstacle partridge0 pear canopy            worst 25.7 cm    @156.6s  body [tree]
+    159.0 -  169.9 s  body-obstacle partridge0 pear canopy            worst 34.6 cm    @159.0s  body [tree]
+    175.5 -  229.8 s  body-obstacle g8_2       pail 3                 worst 13.0 cm    @229.6s  LFoot [prop]
+    175.9 -  230.1 s  body-obstacle g8_3       pail 4                 worst 13.3 cm    @229.8s  LFoot [prop]
+    206.5 -  209.7 s  body-obstacle biscuit    fence                  worst 15.6 cm    @209.6s  body [fence]
+    207.1 -  208.0 s  body-obstacle Nana       terrain                worst 488.0 cm   @207.9s  LFoot [terrain]
+    208.8 -  208.9 s  body-obstacle Nana       terrain                worst 249.7 cm   @208.9s  LFoot [terrain]
+    213.9 -  241.6 s  body-obstacle Nana       band shell dome        worst 10.3 cm    @217.1s  RForearm [building]
+    215.3 -  216.8 s  body-obstacle Poppy      sign 11 post           worst 9.8 cm     @215.7s  RForearm [sign]
+    221.1 -  221.8 s  body-obstacle Poppy      sign 11 post           worst 9.1 cm     @221.4s  LForearm [sign]
+    222.0 -  223.2 s  body-obstacle Poppy      sign 11 post           worst 9.4 cm     @222.1s  RForearm [sign]
+    223.5 -  223.6 s  body-obstacle Poppy      sign 11 post           worst 4.1 cm     @223.5s  LForearm [sign]
+    223.7 -  224.6 s  body-obstacle Bo         toboggan curl          worst 16.3 cm    @224.6s  RForearm [sled]
+    223.9 -  224.0 s  body-obstacle Poppy      toboggan curl          worst 6.6 cm     @224.0s  LHand [sled]
+    224.1 -  224.1 s  body-obstacle Poppy      sign 11 board          worst 3.2 cm     @224.1s  RForearm [sign]
+    224.3 -  224.4 s  body-obstacle Poppy      sign 11 board          worst 3.5 cm     @224.4s  RForearm [sign]
+    224.5 -  224.6 s  body-obstacle Poppy      toboggan curl          worst 5.7 cm     @224.6s  LHand [sled]
+    229.5 -  230.5 s  body-obstacle g9_3       deck pole 8            worst 25.8 cm    @230.0s  head [prop]
+    229.7 -  229.8 s  body-obstacle g9_7       deck pole 9            worst 5.1 cm     @229.8s  RUpperArm [prop]
+    229.8 -  243.9 s  body-obstacle g8_0       pail 1                 worst 14.5 cm    @240.2s  RFoot [prop]
+    230.1 -  244.5 s  body-obstacle g8_1       pail 2                 worst 15.8 cm    @240.8s  RFoot [prop]
+    230.2 -  231.5 s  body-obstacle Bo         sign 11 post           worst 8.0 cm     @230.8s  RForearm [sign]
+    230.3 -  245.4 s  body-obstacle g8_2       pail 3                 worst 16.2 cm    @230.6s  RFoot [prop]
+    230.5 -  231.4 s  body-obstacle g9_8       deck pole 9            worst 21.4 cm    @230.9s  head [prop]
+    230.6 -  245.6 s  body-obstacle g8_3       pail 4                 worst 16.0 cm    @230.9s  RFoot [prop]
+    230.8 -  246.4 s  body-obstacle g8_4       pail 5                 worst 16.0 cm    @231.0s  RFoot [prop]
+    231.1 -  247.1 s  body-obstacle g8_5       pail 6                 worst 16.7 cm    @231.4s  RShin [prop]
+    231.3 -  247.8 s  body-obstacle g8_6       pail 7                 worst 16.1 cm    @231.5s  RFoot [prop]
+    231.6 -  249.1 s  body-obstacle g8_7       pail 8                 worst 17.1 cm    @231.7s  RFoot [prop]
+    232.2 -  233.0 s  body-obstacle Bo         sign 11 post           worst 8.9 cm     @232.6s  LForearm [sign]
+    232.4 -  233.2 s  body-obstacle g9_2       deck pole 8            worst 29.3 cm    @232.8s  head [prop]
+    233.0 -  233.3 s  body-obstacle Juno       sign 11 post           worst 8.0 cm     @233.2s  RForearm [sign]
+    233.5 -  233.7 s  body-obstacle Juno       sign 11 post           worst 7.2 cm     @233.6s  LForearm [sign]
+    244.1 -  244.2 s  body-obstacle g8_0       pail 1                 worst 2.7 cm     @244.1s  LShin [prop]
+    244.2 -  244.8 s  body-obstacle Nana       music stand pole       worst 8.6 cm     @244.6s  RForearm [prop]
+    244.7 -  244.7 s  body-obstacle g8_0       pail 1                 worst 2.6 cm     @244.7s  LShin [prop]
+    244.8 -  244.8 s  body-obstacle g8_1       pail 2                 worst 2.7 cm     @244.8s  LShin [prop]
+    245.6 -  246.0 s  body-obstacle Nana       music stand pole       worst 8.0 cm     @245.8s  LForearm [prop]
+    245.8 -  246.0 s  body-obstacle g8_2       pail 3                 worst 3.0 cm     @245.9s  LShin [prop]
+    246.5 -  246.5 s  body-obstacle g8_3       pail 4                 worst 2.6 cm     @246.5s  LShin [prop]
+    246.5 -  246.5 s  body-obstacle g8_2       pail 3                 worst 2.5 cm     @246.5s  LShin [prop]
+    247.1 -  247.1 s  body-obstacle g8_4       pail 5                 worst 2.6 cm     @247.1s  LShin [prop]
+    248.3 -  248.4 s  body-obstacle g8_6       pail 7                 worst 2.8 cm     @248.4s  LShin [prop]
+    249.4 -  249.7 s  body-obstacle g8_7       pail 8                 worst 3.1 cm     @249.6s  LShin [prop]
+    250.1 -  250.3 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @250.2s  LShin [prop]
+    250.7 -  250.9 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @250.8s  LShin [prop]
+    251.3 -  251.5 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @251.4s  LShin [prop]
+    251.9 -  252.1 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @252.0s  LShin [prop]
+    252.5 -  252.7 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @252.6s  LShin [prop]
+    253.1 -  253.3 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @253.2s  LShin [prop]
+    253.7 -  253.9 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @253.8s  LShin [prop]
+    254.3 -  254.5 s  body-obstacle g8_7       pail 8                 worst 2.9 cm     @254.4s  LShin [prop]
+    254.9 -  255.1 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @255.0s  LShin [prop]
+    254.9 -  255.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @255.0s  LShin [prop]
+    255.0 -  255.0 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @255.0s  LShin [prop]
+    255.5 -  255.7 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @255.6s  LShin [prop]
+    255.5 -  255.6 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @255.6s  LShin [prop]
+    255.6 -  255.6 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @255.6s  LShin [prop]
+    256.1 -  256.3 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @256.2s  LShin [prop]
+    256.1 -  256.2 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @256.2s  LShin [prop]
+    256.2 -  256.2 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @256.2s  LShin [prop]
+    256.7 -  256.9 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @256.8s  LShin [prop]
+    256.7 -  256.8 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @256.8s  LShin [prop]
+    256.8 -  256.8 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @256.8s  LShin [prop]
+    256.8 -  256.8 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @256.8s  LShin [prop]
+    257.3 -  257.5 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @257.4s  LShin [prop]
+    257.3 -  257.4 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @257.4s  LShin [prop]
+    257.4 -  257.4 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @257.4s  LShin [prop]
+    257.4 -  257.4 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @257.4s  LShin [prop]
+    257.9 -  258.1 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @258.0s  LShin [prop]
+    257.9 -  258.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @258.0s  LShin [prop]
+    258.0 -  258.0 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @258.0s  LShin [prop]
+    258.0 -  258.0 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @258.0s  LShin [prop]
+    258.5 -  258.7 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @258.6s  LShin [prop]
+    258.5 -  258.6 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @258.6s  LShin [prop]
+    258.6 -  258.6 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @258.6s  LShin [prop]
+    258.6 -  258.6 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @258.6s  LShin [prop]
+    259.1 -  259.4 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @259.2s  LShin [prop]
+    259.1 -  259.2 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @259.2s  LShin [prop]
+    259.2 -  259.2 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @259.2s  LShin [prop]
+    259.2 -  259.2 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @259.2s  LShin [prop]
+    259.7 -  260.0 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @259.8s  LShin [prop]
+    259.7 -  259.8 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @259.8s  LShin [prop]
+    259.8 -  259.8 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @259.8s  LShin [prop]
+    259.8 -  259.8 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @259.8s  LShin [prop]
+    260.3 -  260.6 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @260.4s  LShin [prop]
+    260.3 -  260.4 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @260.4s  LShin [prop]
+    260.4 -  260.4 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @260.4s  LShin [prop]
+    260.4 -  260.4 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @260.4s  LShin [prop]
+    260.9 -  261.2 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @261.0s  LShin [prop]
+    260.9 -  261.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @261.0s  LShin [prop]
+    261.0 -  261.0 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @261.0s  LShin [prop]
+    261.0 -  261.0 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @261.0s  LShin [prop]
+    261.5 -  261.8 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @261.7s  LShin [prop]
+    261.5 -  261.6 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @261.6s  LShin [prop]
+    261.6 -  261.6 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @261.6s  LShin [prop]
+    261.6 -  261.6 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @261.6s  LShin [prop]
+    262.1 -  262.4 s  body-obstacle g8_7       pail 8                 worst 5.9 cm     @262.3s  LThigh [prop]
+    262.1 -  262.3 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @262.2s  LShin [prop]
+    262.1 -  262.3 s  body-obstacle g8_0       pail 1                 worst 3.3 cm     @262.2s  LShin [prop]
+    262.2 -  262.3 s  body-obstacle g8_4       pail 5                 worst 4.1 cm     @262.3s  LThigh [prop]
+    262.2 -  262.3 s  body-obstacle g8_3       pail 4                 worst 4.0 cm     @262.3s  LShin [prop]
+    262.2 -  262.3 s  body-obstacle g8_5       pail 6                 worst 3.4 cm     @262.3s  LShin [prop]
+    262.2 -  262.3 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @262.3s  LShin [prop]
+    262.2 -  262.3 s  body-obstacle g8_1       pail 2                 worst 2.9 cm     @262.3s  LShin [prop]
+    262.3 -  262.3 s  body-obstacle g8_7       cow 8 body             worst 7.0 cm     @262.3s  RUpperArm [cow]
+    262.3 -  262.3 s  body-obstacle g8_4       cow 5 body             worst 4.7 cm     @262.3s  RUpperArm [cow]
+    262.3 -  262.3 s  body-obstacle g8_0       cow 1 body             worst 3.1 cm     @262.3s  RUpperArm [cow]
+    262.7 -  263.0 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @262.9s  LThigh [prop]
+    262.7 -  262.9 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @262.8s  LShin [prop]
+    262.7 -  262.9 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @262.8s  LShin [prop]
+    262.7 -  262.9 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @262.8s  LShin [prop]
+    262.8 -  262.9 s  body-obstacle g8_7       cow 8 body             worst 4.2 cm     @262.9s  RUpperArm [cow]
+    262.8 -  263.0 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @262.9s  LShin [prop]
+    262.8 -  262.9 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @262.9s  LShin [prop]
+    262.8 -  262.9 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @262.8s  LShin [prop]
+    262.8 -  262.9 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @262.8s  LShin [prop]
+    263.3 -  263.6 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @263.5s  LThigh [prop]
+    263.3 -  263.5 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @263.4s  LShin [prop]
+    263.3 -  263.5 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @263.4s  LShin [prop]
+    263.3 -  263.5 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @263.4s  LShin [prop]
+    263.4 -  263.6 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @263.5s  LShin [prop]
+    263.4 -  263.6 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @263.5s  LShin [prop]
+    263.4 -  263.5 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @263.4s  LShin [prop]
+    263.4 -  263.5 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @263.4s  LShin [prop]
+    263.5 -  263.5 s  body-obstacle g8_7       cow 8 body             worst 3.1 cm     @263.5s  RForearm [cow]
+    263.9 -  264.2 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @264.1s  LThigh [prop]
+    263.9 -  264.1 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @264.0s  LShin [prop]
+    263.9 -  264.1 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @264.0s  LShin [prop]
+    263.9 -  264.1 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @264.0s  LShin [prop]
+    264.0 -  264.1 s  body-obstacle g8_7       cow 8 body             worst 4.3 cm     @264.1s  RUpperArm [cow]
+    264.0 -  264.2 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @264.1s  LShin [prop]
+    264.0 -  264.2 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @264.1s  LShin [prop]
+    264.0 -  264.1 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @264.0s  LShin [prop]
+    264.0 -  264.1 s  body-obstacle g8_5       pail 6                 worst 2.7 cm     @264.0s  LShin [prop]
+    264.5 -  264.8 s  body-obstacle g8_7       pail 8                 worst 3.6 cm     @264.6s  LShin [prop]
+    264.5 -  264.7 s  body-obstacle g8_2       pail 3                 worst 3.5 cm     @264.6s  LShin [prop]
+    264.5 -  264.6 s  body-obstacle g8_0       pail 1                 worst 3.0 cm     @264.6s  LShin [prop]
+    264.6 -  264.7 s  body-obstacle g8_3       pail 4                 worst 3.2 cm     @264.6s  LShin [prop]
+    264.6 -  264.6 s  body-obstacle g8_4       pail 5                 worst 2.7 cm     @264.6s  LShin [prop]
+    264.6 -  264.7 s  body-obstacle g8_6       pail 7                 worst 2.7 cm     @264.6s  LShin [prop]
+    264.6 -  264.6 s  body-obstacle g8_1       pail 2                 worst 2.5 cm     @264.6s  LShin [prop]
+    265.2 -  265.4 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @265.3s  LShin [prop]
+    265.2 -  265.3 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @265.2s  LShin [prop]
+    265.2 -  265.2 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @265.2s  LShin [prop]
+    265.8 -  266.0 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @265.9s  LShin [prop]
+    265.8 -  265.9 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @265.8s  LShin [prop]
+    265.8 -  265.8 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @265.8s  LShin [prop]
+    266.4 -  266.6 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @266.5s  LShin [prop]
+    266.4 -  266.5 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @266.4s  LShin [prop]
+    266.4 -  266.4 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @266.4s  LShin [prop]
+    267.0 -  267.2 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @267.1s  LShin [prop]
+    267.0 -  267.1 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @267.0s  LShin [prop]
+    267.0 -  267.0 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @267.0s  LShin [prop]
+    267.6 -  267.8 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @267.7s  LShin [prop]
+    267.6 -  267.7 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @267.6s  LShin [prop]
+    267.6 -  267.6 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @267.6s  LShin [prop]
+    268.2 -  268.4 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @268.3s  LShin [prop]
+    268.2 -  268.3 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @268.2s  LShin [prop]
+    268.2 -  268.2 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @268.2s  LShin [prop]
+    268.8 -  269.0 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @268.9s  LShin [prop]
+    268.8 -  268.9 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @268.8s  LShin [prop]
+    268.8 -  268.8 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @268.8s  LShin [prop]
+    269.4 -  269.6 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @269.5s  LShin [prop]
+    269.4 -  269.5 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @269.4s  LShin [prop]
+    269.5 -  269.5 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @269.5s  LShin [prop]
+    270.0 -  270.2 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @270.1s  LShin [prop]
+    270.0 -  270.1 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @270.0s  LShin [prop]
+    270.1 -  270.1 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @270.1s  LShin [prop]
+    270.6 -  270.8 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @270.7s  LShin [prop]
+    270.6 -  270.7 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @270.6s  LShin [prop]
+    270.7 -  270.7 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @270.7s  LShin [prop]
+    271.2 -  271.4 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @271.3s  LShin [prop]
+    271.2 -  271.3 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @271.3s  LShin [prop]
+    271.3 -  271.3 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @271.3s  LShin [prop]
+    271.8 -  272.0 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @271.9s  LShin [prop]
+    271.8 -  271.9 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @271.9s  LShin [prop]
+    271.9 -  271.9 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @271.9s  LShin [prop]
+    272.4 -  272.6 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @272.5s  LShin [prop]
+    272.4 -  272.5 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @272.5s  LShin [prop]
+    272.5 -  272.5 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @272.5s  LShin [prop]
+    273.0 -  273.2 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @273.1s  LShin [prop]
+    273.0 -  273.1 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @273.1s  LShin [prop]
+    273.1 -  273.1 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @273.1s  LShin [prop]
+    273.1 -  273.1 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @273.1s  LShin [prop]
+    273.6 -  273.8 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @273.7s  LShin [prop]
+    273.6 -  273.7 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @273.7s  LShin [prop]
+    273.7 -  273.7 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @273.7s  LShin [prop]
+    273.7 -  273.7 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @273.7s  LShin [prop]
+    274.2 -  274.4 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @274.3s  LShin [prop]
+    274.2 -  274.3 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @274.3s  LShin [prop]
+    274.3 -  274.3 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @274.3s  LShin [prop]
+    274.3 -  274.3 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @274.3s  LShin [prop]
+    274.8 -  275.0 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @274.9s  LShin [prop]
+    274.8 -  274.9 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @274.9s  LShin [prop]
+    274.9 -  274.9 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @274.9s  LShin [prop]
+    274.9 -  274.9 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @274.9s  LShin [prop]
+    275.4 -  275.7 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @275.5s  LShin [prop]
+    275.4 -  275.5 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @275.5s  LShin [prop]
+    275.5 -  275.5 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @275.5s  LShin [prop]
+    275.5 -  275.5 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @275.5s  LShin [prop]
+    276.0 -  276.3 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @276.1s  LShin [prop]
+    276.0 -  276.1 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @276.1s  LShin [prop]
+    276.1 -  276.1 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @276.1s  LShin [prop]
+    276.1 -  276.1 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @276.1s  LShin [prop]
+    276.6 -  276.9 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @276.7s  LShin [prop]
+    276.6 -  276.7 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @276.7s  LShin [prop]
+    276.7 -  276.7 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @276.7s  LShin [prop]
+    276.7 -  276.7 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @276.7s  LShin [prop]
+    277.2 -  277.5 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @277.3s  LShin [prop]
+    277.2 -  277.3 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @277.3s  LShin [prop]
+    277.3 -  277.3 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @277.3s  LShin [prop]
+    277.3 -  277.3 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @277.3s  LShin [prop]
+    277.8 -  278.1 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @278.0s  LShin [prop]
+    277.8 -  277.9 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @277.9s  LShin [prop]
+    277.9 -  277.9 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @277.9s  LShin [prop]
+    277.9 -  277.9 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @277.9s  LShin [prop]
+    278.4 -  278.7 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @278.6s  LShin [prop]
+    278.5 -  278.5 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @278.5s  LShin [prop]
+    278.5 -  278.5 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @278.5s  LShin [prop]
+    278.5 -  278.5 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @278.5s  LShin [prop]
+    279.0 -  279.3 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @279.2s  LShin [prop]
+    279.1 -  279.1 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @279.1s  LShin [prop]
+    279.1 -  279.1 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @279.1s  LShin [prop]
+    279.1 -  279.1 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @279.1s  LShin [prop]
+    279.6 -  279.9 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @279.8s  LShin [prop]
+    279.7 -  279.8 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @279.7s  LShin [prop]
+    279.7 -  279.7 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @279.7s  LShin [prop]
+    280.2 -  280.5 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @280.4s  LShin [prop]
+    280.3 -  280.4 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @280.3s  LShin [prop]
+    280.3 -  280.3 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @280.3s  LShin [prop]
+    280.9 -  281.1 s  body-obstacle g8_7       pail 8                 worst 3.2 cm     @281.0s  LShin [prop]
+    280.9 -  281.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @280.9s  LShin [prop]
+    280.9 -  280.9 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @280.9s  LShin [prop]
+    281.5 -  281.7 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @281.6s  LShin [prop]
+    281.5 -  281.6 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @281.5s  LShin [prop]
+    281.5 -  281.5 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @281.5s  LShin [prop]
+    282.1 -  282.3 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @282.2s  LShin [prop]
+    282.1 -  282.2 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @282.1s  LShin [prop]
+    282.1 -  282.1 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @282.1s  LShin [prop]
+    282.7 -  282.9 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @282.8s  LShin [prop]
+    282.7 -  282.8 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @282.7s  LShin [prop]
+    282.7 -  282.7 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @282.7s  LShin [prop]
+    283.3 -  283.5 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @283.4s  LShin [prop]
+    283.3 -  283.4 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @283.3s  LShin [prop]
+    283.3 -  283.3 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @283.3s  LShin [prop]
+    283.9 -  284.1 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @284.0s  LShin [prop]
+    283.9 -  284.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @283.9s  LShin [prop]
+    283.9 -  283.9 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @283.9s  LShin [prop]
+    284.5 -  284.7 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @284.6s  LShin [prop]
+    284.5 -  284.6 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @284.5s  LShin [prop]
+    284.5 -  284.5 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @284.5s  LShin [prop]
+    285.1 -  285.3 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @285.2s  LShin [prop]
+    285.1 -  285.2 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @285.1s  LShin [prop]
+    285.1 -  285.1 s  body-obstacle g8_0       pail 1                 worst 2.5 cm     @285.1s  LShin [prop]
+    285.7 -  285.9 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @285.8s  LShin [prop]
+    285.7 -  285.8 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @285.7s  LShin [prop]
+    285.8 -  285.8 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @285.8s  LShin [prop]
+    286.3 -  286.5 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @286.4s  LShin [prop]
+    286.3 -  286.4 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @286.3s  LShin [prop]
+    286.4 -  286.4 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @286.4s  LShin [prop]
+    286.9 -  287.1 s  body-obstacle g8_7       pail 8                 worst 3.3 cm     @287.0s  LShin [prop]
+    286.9 -  287.0 s  body-obstacle g8_2       pail 3                 worst 2.8 cm     @286.9s  LShin [prop]
+    287.0 -  287.0 s  body-obstacle g8_3       pail 4                 worst 2.5 cm     @287.0s  LShin [prop]
+    287.5 -  287.8 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @287.6s  LThigh [prop]
+    287.5 -  287.7 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @287.6s  LShin [prop]
+    287.6 -  287.7 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @287.6s  LShin [prop]
+    287.6 -  287.6 s  body-obstacle g8_0       pail 1                 worst 3.3 cm     @287.6s  LShin [prop]
+    287.6 -  287.7 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @287.6s  LShin [prop]
+    287.6 -  287.7 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @287.6s  LShin [prop]
+    287.6 -  287.6 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @287.6s  LShin [prop]
+    287.6 -  287.6 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @287.6s  LShin [prop]
+    288.0 -  288.3 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @288.2s  LShin [prop]
+    288.1 -  288.4 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @288.2s  LThigh [prop]
+    288.1 -  288.3 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @288.2s  LShin [prop]
+    288.1 -  288.3 s  body-obstacle g8_0       pail 1                 worst 3.3 cm     @288.2s  LShin [prop]
+    288.1 -  288.3 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @288.2s  LShin [prop]
+    288.1 -  288.2 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @288.2s  LShin [prop]
+    288.1 -  288.2 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @288.2s  LShin [prop]
+    288.2 -  288.3 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @288.2s  LShin [prop]
+    288.6 -  288.9 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @288.8s  LShin [prop]
+    288.7 -  289.0 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @288.8s  LThigh [prop]
+    288.7 -  288.9 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @288.8s  LShin [prop]
+    288.7 -  288.9 s  body-obstacle g8_0       pail 1                 worst 3.3 cm     @288.8s  LShin [prop]
+    288.7 -  288.9 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @288.8s  LShin [prop]
+    288.7 -  288.9 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @288.8s  LShin [prop]
+    288.7 -  288.8 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @288.8s  LShin [prop]
+    288.8 -  288.9 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @288.8s  LShin [prop]
+    289.1 -  289.4 s  body-obstacle Poppy      toboggan deck          worst 10.5 cm    @289.1s  LHand [sled]
+    289.2 -  289.5 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @289.4s  LShin [prop]
+    289.3 -  289.6 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @289.4s  LThigh [prop]
+    289.3 -  289.5 s  body-obstacle g8_3       pail 4                 worst 3.9 cm     @289.4s  LShin [prop]
+    289.3 -  289.5 s  body-obstacle g8_0       pail 1                 worst 3.3 cm     @289.4s  LShin [prop]
+    289.3 -  289.5 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @289.4s  LShin [prop]
+    289.3 -  289.5 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @289.4s  LShin [prop]
+    289.3 -  289.4 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @289.4s  LShin [prop]
+    289.4 -  289.5 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @289.4s  LShin [prop]
+    290.5 -  290.8 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @290.6s  LThigh [prop]
+    290.5 -  290.7 s  body-obstacle g8_3       pail 4                 worst 3.9 cm     @290.6s  LShin [prop]
+    290.5 -  290.7 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @290.6s  LShin [prop]
+    290.5 -  290.7 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @290.6s  LShin [prop]
+    290.5 -  290.7 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @290.6s  LShin [prop]
+    290.6 -  290.7 s  body-obstacle g8_6       pail 7                 worst 3.2 cm     @290.6s  LShin [prop]
+    290.6 -  290.7 s  body-obstacle g8_1       pail 2                 worst 3.0 cm     @290.6s  LShin [prop]
+    290.6 -  290.6 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @290.6s  LShin [prop]
+    290.7 -  290.7 s  body-obstacle g8_7       cow 8 body             worst 4.2 cm     @290.7s  RUpperArm [cow]
+    291.1 -  291.4 s  body-obstacle g8_7       pail 8                 worst 4.2 cm     @291.2s  LThigh [prop]
+    291.1 -  291.3 s  body-obstacle g8_3       pail 4                 worst 3.9 cm     @291.2s  LShin [prop]
+    291.1 -  291.3 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @291.2s  LShin [prop]
+    291.1 -  291.3 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @291.2s  LShin [prop]
+    291.1 -  291.3 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @291.2s  LShin [prop]
+    291.2 -  291.3 s  body-obstacle g8_6       pail 7                 worst 3.2 cm     @291.2s  LShin [prop]
+    291.2 -  291.3 s  body-obstacle g8_1       pail 2                 worst 3.0 cm     @291.2s  LShin [prop]
+    291.2 -  291.2 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @291.2s  LShin [prop]
+    291.7 -  292.0 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @291.8s  LThigh [prop]
+    291.7 -  291.9 s  body-obstacle g8_3       pail 4                 worst 3.9 cm     @291.8s  LShin [prop]
+    291.7 -  291.9 s  body-obstacle g8_2       pail 3                 worst 3.8 cm     @291.8s  LShin [prop]
+    291.7 -  291.9 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @291.8s  LShin [prop]
+    291.7 -  291.9 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @291.8s  LShin [prop]
+    291.8 -  291.9 s  body-obstacle g8_6       pail 7                 worst 3.2 cm     @291.9s  LShin [prop]
+    291.8 -  291.9 s  body-obstacle g8_1       pail 2                 worst 3.0 cm     @291.9s  LShin [prop]
+    291.8 -  291.8 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @291.8s  LShin [prop]
+    292.2 -  292.7 s  body-obstacle Nana       sign 11 board          worst 7.8 cm     @292.7s  RForearm [sign]
+    292.2 -  292.5 s  body-obstacle Bo         sign 11 board          worst 3.9 cm     @292.2s  RForearm [sign]
+    292.3 -  292.4 s  body-obstacle Bo         sign 11 post           worst 5.3 cm     @292.3s  LForearm [sign]
+    292.3 -  292.3 s  body-obstacle Nana       sign 11 post           worst 4.7 cm     @292.3s  LForearm [sign]
+    292.6 -  292.7 s  body-obstacle Bo         sign 11 post           worst 4.9 cm     @292.7s  RForearm [sign]
+    293.0 -  293.1 s  body-obstacle Poppy      sign 11 post           worst 6.8 cm     @293.0s  LForearm [sign]
+    293.5 -  293.8 s  body-obstacle Poppy      sign 11 post           worst 9.2 cm     @293.6s  RForearm [sign]
+    293.6 -  293.8 s  body-obstacle g8_7       pail 8                 worst 4.0 cm     @293.7s  LThigh [prop]
+    293.6 -  293.7 s  body-obstacle g8_3       pail 4                 worst 3.4 cm     @293.7s  LShin [prop]
+    293.6 -  293.7 s  body-obstacle g8_2       pail 3                 worst 3.3 cm     @293.7s  LShin [prop]
+    293.6 -  293.7 s  body-obstacle g8_0       pail 1                 worst 2.9 cm     @293.7s  LShin [prop]
+    293.7 -  293.8 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @293.7s  LShin [prop]
+    293.7 -  293.7 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @293.7s  LShin [prop]
+    293.7 -  293.7 s  body-obstacle g8_4       pail 5                 worst 2.8 cm     @293.7s  LShin [prop]
+    294.1 -  294.4 s  body-obstacle g8_7       pail 8                 worst 4.0 cm     @294.3s  LThigh [prop]
+    294.1 -  294.3 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @294.2s  LShin [prop]
+    294.1 -  294.3 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @294.2s  LShin [prop]
+    294.1 -  294.3 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @294.2s  LShin [prop]
+    294.1 -  294.3 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @294.2s  LShin [prop]
+    294.2 -  294.6 s  body-obstacle Juno       sign 11 post           worst 7.0 cm     @294.4s  LForearm [sign]
+    294.2 -  294.2 s  body-obstacle g8_0       cow 1 body             worst 3.5 cm     @294.2s  RUpperArm [cow]
+    294.2 -  294.4 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @294.3s  LShin [prop]
+    294.2 -  294.3 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @294.3s  LShin [prop]
+    294.2 -  294.3 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @294.2s  LShin [prop]
+    294.7 -  295.0 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @294.9s  LThigh [prop]
+    294.7 -  294.9 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @294.8s  LShin [prop]
+    294.7 -  294.9 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @294.8s  LShin [prop]
+    294.7 -  294.9 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @294.8s  LShin [prop]
+    294.7 -  294.9 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @294.8s  LShin [prop]
+    294.8 -  295.0 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @294.9s  LShin [prop]
+    294.8 -  294.9 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @294.9s  LShin [prop]
+    294.8 -  294.9 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @294.8s  LShin [prop]
+    295.3 -  295.6 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @295.5s  LThigh [prop]
+    295.3 -  295.5 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @295.4s  LShin [prop]
+    295.3 -  295.5 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @295.4s  LShin [prop]
+    295.3 -  295.5 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @295.4s  LShin [prop]
+    295.4 -  295.4 s  body-obstacle g8_0       cow 1 body             worst 3.6 cm     @295.4s  RUpperArm [cow]
+    295.4 -  295.6 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @295.5s  LShin [prop]
+    295.4 -  295.5 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @295.5s  LShin [prop]
+    295.4 -  295.5 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @295.4s  LShin [prop]
+    295.4 -  295.5 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @295.4s  LShin [prop]
+    295.5 -  296.0 s  body-obstacle Juno       sign 11 post           worst 6.8 cm     @295.7s  RForearm [sign]
+    295.9 -  296.2 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @296.1s  LThigh [prop]
+    295.9 -  296.1 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @296.0s  LShin [prop]
+    295.9 -  296.1 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @296.0s  LShin [prop]
+    295.9 -  296.1 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @296.0s  LShin [prop]
+    296.0 -  296.2 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @296.1s  LShin [prop]
+    296.0 -  296.2 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @296.1s  LShin [prop]
+    296.0 -  296.1 s  body-obstacle g8_4       pail 5                 worst 3.1 cm     @296.0s  LShin [prop]
+    296.0 -  296.1 s  body-obstacle g8_5       pail 6                 worst 2.8 cm     @296.0s  LShin [prop]
+    296.5 -  296.8 s  body-obstacle g8_7       pail 8                 worst 4.1 cm     @296.7s  LThigh [prop]
+    296.5 -  296.7 s  body-obstacle g8_2       pail 3                 worst 3.9 cm     @296.6s  LShin [prop]
+    296.5 -  296.7 s  body-obstacle g8_3       pail 4                 worst 3.8 cm     @296.6s  LShin [prop]
+    296.5 -  296.7 s  body-obstacle g8_0       pail 1                 worst 3.4 cm     @296.6s  LShin [prop]
+    296.6 -  296.6 s  body-obstacle g8_0       cow 1 body             worst 3.4 cm     @296.6s  RUpperArm [cow]
+    296.6 -  296.8 s  body-obstacle g8_6       pail 7                 worst 3.3 cm     @296.7s  LShin [prop]
+    296.6 -  296.8 s  body-obstacle g8_1       pail 2                 worst 3.1 cm     @296.7s  LShin [prop]
+
+== (b) ACTOR THROUGH ACTOR (capsule overlap, declared contacts excluded)   [406 intervals]
+      0.0 -  167.8 s  actor-actor   Poppy      Nana                   worst 50.7 cm    @0.0s  head x head 51cm; torso x torso 45cm; head x torso 26cm
+      0.0 -  167.3 s  actor-actor   Juno       Bo                     worst 43.9 cm    @0.0s  head x head 44cm; torso x torso 40cm; torso x head 26cm
+      0.0 -  167.8 s  actor-actor   Poppy      Bo                     worst 42.1 cm    @0.0s  torso x torso 42cm; torso x head 37cm; head x head 35cm
+      0.0 -  168.3 s  actor-actor   Bo         Nana                   worst 42.0 cm    @0.0s  torso x torso 42cm; head x torso 38cm; head x head 35cm
+      0.0 -  167.3 s  actor-actor   Juno       Poppy                  worst 41.7 cm    @0.0s  torso x torso 42cm; head x head 42cm; head x torso 33cm
+      0.0 -  167.3 s  actor-actor   Juno       Nana                   worst 41.6 cm    @0.0s  torso x torso 42cm; head x head 41cm; head x torso 34cm
+     24.7 -   25.0 s  actor-actor   hen0       hen2                   worst 8.6 cm     @24.7s  body x body 9cm
+     25.9 -   26.9 s  actor-actor   hen1       hen2                   worst 13.2 cm    @26.1s  body x body 13cm
+    119.1 -  119.6 s  actor-actor   g8_6       g8_7                   worst 17.8 cm    @119.1s  LHand x torso 18cm; LForearm x torso 17cm; torso x RUpperArm 14cm
+    119.8 -  119.9 s  actor-actor   g8_0       g8_2                   worst 4.5 cm     @119.8s  torso x RHand 5cm; torso x RForearm 3cm
+    119.8 -  119.8 s  actor-actor   g8_2       g8_3                   worst 2.5 cm     @119.8s  head x head 3cm
+    119.9 -  120.2 s  actor-actor   g8_4       g8_6                   worst 8.7 cm     @120.1s  LUpperArm x RUpperArm 9cm; LUpperArm x RForearm 8cm; LForearm x RUpperArm 5cm
+    120.5 -  122.1 s  actor-actor   g8_1       g8_2                   worst 30.2 cm    @120.5s  head x head 30cm; LUpperArm x torso 19cm; head x torso 18cm
+    120.5 -  120.6 s  actor-actor   g8_5       g8_6                   worst 5.7 cm     @120.5s  head x head 6cm; torso x LForearm 5cm; torso x LUpperArm 4cm
+    122.8 -  122.9 s  actor-actor   g8_5       g8_6                   worst 6.2 cm     @122.8s  LHand x LUpperArm 6cm; LForearm x LUpperArm 5cm
+    131.7 -  131.7 s  actor-actor   hen0       hen1                   worst 2.9 cm     @131.7s  body x body 3cm
+    132.0 -  133.3 s  actor-actor   hen0       hen1                   worst 16.4 cm    @132.6s  body x body 16cm
+    133.9 -  135.2 s  actor-actor   hen0       hen1                   worst 11.7 cm    @134.5s  body x body 12cm
+    134.6 -  136.5 s  actor-actor   hen1       hen2                   worst 16.7 cm    @135.2s  body x body 17cm
+    134.9 -  135.1 s  actor-actor   hen0       hen2                   worst 3.0 cm     @135.0s  body x body 3cm
+    142.3 -  143.5 s  actor-actor   hen1       hen2                   worst 19.2 cm    @142.6s  body x body 19cm
+    146.8 -  147.9 s  actor-actor   hen0       hen1                   worst 16.2 cm    @147.5s  body x body 16cm
+    148.3 -  148.5 s  actor-actor   g9_3       g9_4                   worst 4.1 cm     @148.4s  LForearm x RForearm 4cm
+    148.3 -  148.4 s  actor-actor   g9_1       g9_2                   worst 3.5 cm     @148.4s  LForearm x RForearm 3cm
+    148.8 -  149.0 s  actor-actor   g9_7       g9_8                   worst 4.6 cm     @148.9s  LForearm x RForearm 5cm
+    148.8 -  149.0 s  actor-actor   g9_5       g9_6                   worst 4.1 cm     @148.9s  LForearm x RForearm 4cm
+    149.4 -  149.7 s  actor-actor   g9_3       g9_4                   worst 4.3 cm     @149.6s  LForearm x RForearm 4cm
+    149.5 -  149.6 s  actor-actor   g9_1       g9_2                   worst 3.7 cm     @149.6s  LForearm x RForearm 4cm
+    150.0 -  150.2 s  actor-actor   g9_7       g9_8                   worst 4.0 cm     @150.1s  LForearm x RForearm 4cm
+    150.1 -  150.2 s  actor-actor   g9_5       g9_6                   worst 3.2 cm     @150.1s  LForearm x RForearm 3cm
+    150.5 -  150.6 s  actor-actor   g9_2       g9_3                   worst 3.4 cm     @150.5s  LForearm x RForearm 3cm
+    150.5 -  150.6 s  actor-actor   g9_0       g9_1                   worst 3.4 cm     @150.5s  LForearm x RForearm 3cm
+    150.7 -  150.9 s  actor-actor   g9_3       g9_4                   worst 3.9 cm     @150.8s  LForearm x RForearm 4cm
+    150.8 -  150.8 s  actor-actor   g9_1       g9_2                   worst 3.1 cm     @150.8s  LForearm x RForearm 3cm
+    151.0 -  151.1 s  actor-actor   g9_6       g9_7                   worst 3.5 cm     @151.0s  LForearm x RForearm 3cm
+    151.5 -  151.7 s  actor-actor   g9_0       g9_1                   worst 3.9 cm     @151.6s  LForearm x RForearm 4cm
+    151.6 -  151.7 s  actor-actor   g9_2       g9_3                   worst 3.7 cm     @151.6s  LForearm x RForearm 4cm
+    152.1 -  152.3 s  actor-actor   g9_6       g9_7                   worst 4.0 cm     @152.2s  LForearm x RForearm 4cm
+    152.1 -  152.1 s  actor-actor   g9_3       g9_4                   worst 3.2 cm     @152.1s  LForearm x RForearm 3cm
+    152.6 -  152.8 s  actor-actor   g9_0       g9_1                   worst 4.4 cm     @152.7s  LForearm x RForearm 4cm
+    152.6 -  152.8 s  actor-actor   g9_2       g9_3                   worst 4.1 cm     @152.7s  LForearm x RForearm 4cm
+    153.4 -  153.6 s  actor-actor   g9_3       g9_4                   worst 8.1 cm     @153.4s  LForearm x RForearm 8cm; LUpperArm x RHand 7cm; LUpperArm x RForearm 6cm
+    153.4 -  153.5 s  actor-actor   g9_1       g9_2                   worst 6.8 cm     @153.5s  LUpperArm x RHand 7cm; LUpperArm x RForearm 6cm; LForearm x RForearm 4cm
+    153.4 -  153.4 s  actor-actor   g9_2       g9_3                   worst 3.3 cm     @153.4s  LForearm x RForearm 3cm
+    153.5 -  153.9 s  actor-actor   g9_0       g9_1                   worst 9.7 cm     @153.6s  LUpperArm x RHand 10cm; LUpperArm x RForearm 9cm; LForearm x RForearm 7cm
+    154.1 -  154.5 s  actor-actor   g9_2       g9_3                   worst 10.7 cm    @154.4s  LUpperArm x RHand 11cm; LUpperArm x RForearm 10cm; LForearm x RForearm 8cm
+    154.4 -  154.5 s  actor-actor   g9_3       g9_4                   worst 4.2 cm     @154.4s  LUpperArm x RHand 4cm
+    154.7 -  155.0 s  actor-actor   g9_4       g9_5                   worst 6.8 cm     @154.9s  LHand x RUpperArm 7cm; LForearm x RUpperArm 6cm; LForearm x RForearm 4cm
+    154.9 -  154.9 s  actor-actor   g9_6       g9_7                   worst 3.5 cm     @154.9s  LForearm x RForearm 3cm
+    155.0 -  155.2 s  actor-actor   g9_7       g9_8                   worst 7.2 cm     @155.1s  LHand x RUpperArm 7cm; LForearm x RForearm 7cm; LForearm x RUpperArm 6cm
+    155.0 -  155.0 s  actor-actor   g9_3       g9_4                   worst 4.7 cm     @155.0s  LUpperArm x RHand 5cm; LUpperArm x RForearm 4cm
+    155.2 -  155.8 s  actor-actor   g9_1       g9_2                   worst 10.2 cm    @155.4s  LUpperArm x RHand 10cm; LUpperArm x RForearm 9cm; LForearm x RForearm 7cm
+    155.3 -  155.4 s  actor-actor   g9_6       g9_7                   worst 7.3 cm     @155.4s  LHand x RUpperArm 7cm; LForearm x RUpperArm 6cm; LForearm x RForearm 4cm
+    155.4 -  156.1 s  actor-actor   g9_3       g9_4                   worst 10.0 cm    @155.5s  LUpperArm x RHand 10cm; LUpperArm x RForearm 9cm; LForearm x RForearm 7cm
+    156.1 -  156.1 s  actor-actor   g9_0       g9_1                   worst 4.0 cm     @156.1s  LUpperArm x RHand 4cm
+    157.5 -  158.0 s  actor-actor   g9_7       g9_8                   worst 6.0 cm     @157.9s  LForearm x RForearm 6cm
+    157.7 -  158.0 s  actor-actor   g9_3       g9_4                   worst 7.0 cm     @157.9s  LForearm x RForearm 7cm
+    157.7 -  157.7 s  actor-actor   g9_1       g9_2                   worst 3.4 cm     @157.7s  LForearm x RForearm 3cm
+    166.1 -  167.6 s  actor-actor   g9_1       g9_3                   worst 7.8 cm     @166.8s  LForearm x RForearm 8cm
+    166.1 -  167.6 s  actor-actor   g9_3       g9_5                   worst 5.7 cm     @166.8s  LForearm x RForearm 6cm
+    166.1 -  167.6 s  actor-actor   g9_2       g9_4                   worst 5.2 cm     @167.5s  RForearm x LForearm 5cm
+    166.1 -  166.4 s  actor-actor   g9_4       g9_6                   worst 4.3 cm     @166.3s  RForearm x LForearm 4cm
+    166.1 -  166.4 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @166.3s  RForearm x LForearm 4cm
+    166.1 -  166.3 s  actor-actor   g9_7       g9_8                   worst 3.6 cm     @166.3s  LForearm x RForearm 4cm
+    166.6 -  167.0 s  actor-actor   g8_2       g8_3                   worst 7.2 cm     @166.7s  head x head 7cm
+    166.6 -  166.9 s  actor-actor   g9_4       g9_6                   worst 4.8 cm     @166.8s  RForearm x LForearm 5cm
+    166.6 -  166.9 s  actor-actor   g9_6       g9_8                   worst 4.7 cm     @166.8s  RForearm x LForearm 5cm
+    166.8 -  166.9 s  actor-actor   g9_7       g9_8                   worst 3.8 cm     @166.8s  LForearm x RForearm 4cm
+    167.1 -  167.5 s  actor-actor   g9_4       g9_6                   worst 3.8 cm     @167.4s  RForearm x LForearm 4cm
+    167.1 -  167.1 s  actor-actor   g9_6       g9_8                   worst 3.0 cm     @167.1s  RForearm x LForearm 3cm
+    167.3 -  167.5 s  actor-actor   g9_6       g9_8                   worst 4.0 cm     @167.4s  RForearm x LForearm 4cm
+    167.9 -  173.0 s  actor-actor   Juno       Poppy                  worst 24.4 cm    @171.7s  torso x LForearm 24cm; torso x LUpperArm 21cm; head x head 21cm
+    168.4 -  169.9 s  actor-actor   Juno       Bo                     worst 23.9 cm    @168.5s  torso x RForearm 24cm; RForearm x RForearm 8cm; LForearm x LForearm 4cm
+    168.4 -  169.0 s  actor-actor   Poppy      Bo                     worst 9.4 cm     @168.4s  LForearm x RForearm 9cm; RForearm x RForearm 7cm; LForearm x LForearm 6cm
+    168.9 -  174.0 s  actor-actor   Bo         Nana                   worst 24.4 cm    @171.4s  torso x LForearm 24cm; head x head 19cm; torso x RForearm 14cm
+    169.2 -  173.5 s  actor-actor   Poppy      Bo                     worst 17.0 cm    @173.5s  torso x RForearm 17cm; torso x head 11cm; head x head 7cm
+    170.1 -  170.8 s  actor-actor   Juno       Bo                     worst 8.6 cm     @170.8s  LForearm x RForearm 9cm; LForearm x LForearm 6cm
+    170.3 -  170.3 s  actor-actor   g9_2       g9_4                   worst 6.7 cm     @170.3s  LForearm x RForearm 7cm
+    170.3 -  170.3 s  actor-actor   g9_1       g9_3                   worst 4.3 cm     @170.3s  RForearm x LForearm 4cm
+    171.0 -  173.0 s  actor-actor   Juno       Bo                     worst 16.3 cm    @172.8s  torso x RForearm 16cm; LThigh x RForearm 8cm
+    173.2 -  185.6 s  actor-actor   g9_1       g9_3                   worst 8.0 cm     @185.5s  LForearm x RForearm 8cm
+    173.2 -  185.7 s  actor-actor   g9_2       g9_4                   worst 6.7 cm     @185.7s  RForearm x LForearm 7cm
+    173.2 -  183.2 s  actor-actor   g9_3       g9_5                   worst 5.2 cm     @180.1s  LForearm x RForearm 5cm
+    173.2 -  173.6 s  actor-actor   g9_4       g9_6                   worst 4.2 cm     @173.4s  RForearm x LForearm 4cm
+    173.3 -  173.6 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @173.5s  RForearm x LForearm 4cm
+    173.4 -  173.5 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @173.5s  LForearm x RForearm 3cm
+    173.6 -  205.7 s  actor-actor   Juno       Poppy                  worst 41.2 cm    @173.6s  torso x torso 41cm; head x head 39cm; head x torso 35cm
+    173.9 -  174.2 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @174.1s  RForearm x LForearm 4cm
+    173.9 -  174.2 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @174.0s  RForearm x LForearm 4cm
+    174.0 -  174.1 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @174.1s  LForearm x RForearm 3cm
+    174.1 -  205.7 s  actor-actor   Juno       Bo                     worst 43.9 cm    @174.1s  head x head 44cm; torso x torso 40cm; torso x head 26cm
+    174.1 -  206.1 s  actor-actor   Poppy      Bo                     worst 41.5 cm    @174.1s  torso x torso 42cm; torso x head 39cm; head x head 33cm
+    174.5 -  174.9 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @174.7s  RForearm x LForearm 4cm
+    174.5 -  174.8 s  actor-actor   g9_4       g9_6                   worst 3.8 cm     @174.6s  RForearm x LForearm 4cm
+    174.6 -  206.1 s  actor-actor   Poppy      Nana                   worst 51.3 cm    @174.6s  head x head 51cm; torso x torso 45cm; head x torso 25cm
+    174.6 -  206.5 s  actor-actor   Bo         Nana                   worst 41.3 cm    @174.6s  torso x torso 41cm; head x torso 40cm; head x head 33cm
+    174.6 -  205.7 s  actor-actor   Juno       Nana                   worst 41.3 cm    @174.6s  torso x torso 41cm; head x head 39cm; head x torso 36cm
+    174.6 -  174.7 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @174.7s  LForearm x RForearm 3cm
+    175.1 -  175.4 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @175.3s  RForearm x LForearm 4cm
+    175.1 -  175.4 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @175.3s  RForearm x LForearm 4cm
+    175.2 -  175.4 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @175.3s  LForearm x RForearm 3cm
+    175.6 -  176.7 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @176.5s  RForearm x LForearm 4cm
+    175.7 -  176.0 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @175.9s  RForearm x LForearm 4cm
+    175.8 -  175.9 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @175.9s  LForearm x RForearm 3cm
+    176.3 -  176.6 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @176.5s  RForearm x LForearm 4cm
+    176.4 -  176.5 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @176.5s  LForearm x RForearm 3cm
+    176.9 -  177.3 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @177.1s  RForearm x LForearm 4cm
+    176.9 -  177.2 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @177.1s  RForearm x LForearm 4cm
+    177.1 -  177.1 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @177.1s  LForearm x RForearm 3cm
+    177.5 -  177.9 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @177.7s  RForearm x LForearm 4cm
+    177.5 -  177.8 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @177.7s  RForearm x LForearm 4cm
+    177.6 -  177.7 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @177.7s  LForearm x RForearm 3cm
+    178.1 -  178.5 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @178.3s  RForearm x LForearm 4cm
+    178.1 -  178.4 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @178.3s  RForearm x LForearm 4cm
+    178.2 -  178.4 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @178.3s  LForearm x RForearm 3cm
+    178.7 -  179.0 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @178.9s  RForearm x LForearm 4cm
+    178.7 -  180.3 s  actor-actor   g9_4       g9_6                   worst 4.2 cm     @179.5s  RForearm x LForearm 4cm
+    178.8 -  179.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @178.9s  LForearm x RForearm 3cm
+    179.4 -  179.6 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @179.5s  RForearm x LForearm 4cm
+    179.4 -  179.6 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @179.5s  LForearm x RForearm 3cm
+    180.0 -  180.3 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @180.1s  RForearm x LForearm 4cm
+    180.1 -  180.1 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @180.1s  LForearm x RForearm 3cm
+    180.5 -  180.9 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @180.7s  RForearm x LForearm 4cm
+    180.5 -  180.8 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @180.7s  RForearm x LForearm 4cm
+    180.7 -  180.8 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @180.7s  LForearm x RForearm 3cm
+    181.1 -  181.5 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @181.3s  RForearm x LForearm 4cm
+    181.1 -  181.5 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @181.3s  RForearm x LForearm 4cm
+    181.3 -  181.4 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @181.3s  LForearm x RForearm 3cm
+    181.7 -  182.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @181.9s  RForearm x LForearm 4cm
+    181.7 -  182.1 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @181.9s  RForearm x LForearm 4cm
+    181.8 -  182.0 s  actor-actor   g9_7       g9_8                   worst 3.5 cm     @181.9s  LForearm x RForearm 3cm
+    182.3 -  182.6 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @182.5s  RForearm x LForearm 4cm
+    182.4 -  182.7 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @182.5s  RForearm x LForearm 4cm
+    182.5 -  182.7 s  actor-actor   g9_7       g9_8                   worst 3.5 cm     @182.5s  LForearm x RForearm 3cm
+    182.9 -  185.0 s  actor-actor   g9_6       g9_8                   worst 4.8 cm     @184.3s  RForearm x LForearm 5cm
+    182.9 -  184.6 s  actor-actor   g9_7       g9_8                   worst 4.3 cm     @184.3s  LForearm x RForearm 4cm
+    183.0 -  183.1 s  actor-actor   g9_4       g9_6                   worst 3.1 cm     @183.1s  RForearm x LForearm 3cm
+    183.6 -  183.8 s  actor-actor   g9_3       g9_5                   worst 3.8 cm     @183.7s  LForearm x RForearm 4cm
+    184.2 -  184.4 s  actor-actor   g9_3       g9_5                   worst 3.6 cm     @184.3s  LForearm x RForearm 4cm
+    184.7 -  185.6 s  actor-actor   g9_3       g9_5                   worst 7.6 cm     @185.5s  LForearm x RForearm 8cm
+    184.8 -  184.9 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @184.8s  LForearm x RForearm 3cm
+    184.9 -  185.0 s  actor-actor   g9_4       g9_6                   worst 3.4 cm     @184.9s  RForearm x LForearm 3cm
+    185.3 -  185.6 s  actor-actor   g9_4       g9_6                   worst 6.6 cm     @185.6s  RForearm x LForearm 7cm
+    185.5 -  185.6 s  actor-actor   g9_6       g9_8                   worst 5.7 cm     @185.6s  RForearm x LForearm 6cm
+    185.6 -  185.6 s  actor-actor   g9_5       g9_7                   worst 4.2 cm     @185.6s  LForearm x RForearm 4cm
+    185.9 -  186.9 s  actor-actor   g9_1       g9_3                   worst 8.5 cm     @186.7s  LForearm x RForearm 8cm
+    185.9 -  189.3 s  actor-actor   g9_3       g9_5                   worst 7.6 cm     @186.1s  LForearm x RForearm 8cm
+    186.0 -  188.1 s  actor-actor   g9_2       g9_4                   worst 6.4 cm     @187.4s  RForearm x LForearm 6cm
+    186.0 -  186.3 s  actor-actor   g9_4       g9_6                   worst 5.4 cm     @186.1s  RForearm x LForearm 5cm
+    186.1 -  186.2 s  actor-actor   g9_6       g9_8                   worst 3.6 cm     @186.1s  RForearm x LForearm 4cm
+    186.5 -  186.9 s  actor-actor   g9_4       g9_6                   worst 5.3 cm     @186.7s  RForearm x LForearm 5cm
+    186.7 -  186.9 s  actor-actor   g9_6       g9_8                   worst 4.9 cm     @186.8s  RForearm x LForearm 5cm
+    186.7 -  186.8 s  actor-actor   g9_7       g9_8                   worst 3.6 cm     @186.8s  LForearm x RForearm 4cm
+    186.8 -  186.8 s  actor-actor   g9_0       g9_1                   worst 3.5 cm     @186.8s  LForearm x RForearm 4cm
+    187.1 -  187.5 s  actor-actor   g9_4       g9_6                   worst 5.5 cm     @187.3s  RForearm x LForearm 5cm
+    187.2 -  187.6 s  actor-actor   g9_6       g9_8                   worst 6.4 cm     @187.3s  RForearm x LForearm 6cm
+    187.2 -  187.5 s  actor-actor   g9_7       g9_8                   worst 4.9 cm     @187.4s  LForearm x RForearm 5cm
+    187.7 -  188.1 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @187.9s  RForearm x LForearm 4cm
+    187.8 -  188.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @187.9s  RForearm x LForearm 4cm
+    187.9 -  188.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @188.0s  LForearm x RForearm 3cm
+    188.3 -  189.9 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @189.1s  RForearm x LForearm 4cm
+    188.4 -  188.7 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @188.6s  RForearm x LForearm 4cm
+    188.5 -  188.6 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @188.6s  LForearm x RForearm 3cm
+    189.0 -  189.3 s  actor-actor   g9_6       g9_8                   worst 4.0 cm     @189.2s  RForearm x LForearm 4cm
+    189.1 -  189.2 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @189.2s  LForearm x RForearm 3cm
+    189.5 -  189.5 s  actor-actor   g9_1       g9_3                   worst 3.7 cm     @189.5s  RForearm x RForearm 4cm
+    189.6 -  189.9 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @189.8s  RForearm x LForearm 4cm
+    189.7 -  189.8 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @189.8s  LForearm x RForearm 3cm
+    190.2 -  190.5 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @190.4s  RForearm x LForearm 4cm
+    190.2 -  190.5 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @190.3s  RForearm x LForearm 4cm
+    190.3 -  190.4 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @190.4s  LForearm x RForearm 3cm
+    190.8 -  191.2 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @191.0s  RForearm x LForearm 4cm
+    190.9 -  191.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @191.0s  LForearm x RForearm 3cm
+    191.4 -  191.7 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @191.6s  RForearm x LForearm 4cm
+    191.5 -  191.7 s  actor-actor   g9_7       g9_8                   worst 3.5 cm     @191.6s  LForearm x RForearm 3cm
+    192.0 -  192.3 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @192.2s  RForearm x LForearm 4cm
+    192.1 -  192.1 s  actor-actor   g9_1       g9_3                   worst 7.5 cm     @192.1s  LForearm x LForearm 8cm
+    192.1 -  192.2 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @192.2s  LForearm x RForearm 3cm
+    192.6 -  192.9 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @192.8s  RForearm x LForearm 4cm
+    192.7 -  192.8 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @192.8s  LForearm x RForearm 3cm
+    193.2 -  193.3 s  actor-actor   g9_2       g9_4                   worst 3.6 cm     @193.3s  RForearm x RForearm 4cm
+    193.4 -  193.4 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @193.4s  LForearm x RForearm 3cm
+    194.0 -  194.0 s  actor-actor   g9_7       g9_8                   worst 3.1 cm     @194.0s  LForearm x RForearm 3cm
+    194.9 -  222.4 s  actor-actor   g9_1       g9_3                   worst 8.4 cm     @203.6s  LForearm x RForearm 8cm
+    196.1 -  222.4 s  actor-actor   g9_2       g9_4                   worst 6.3 cm     @222.4s  RForearm x LForearm 6cm
+    197.3 -  222.4 s  actor-actor   g9_3       g9_5                   worst 7.5 cm     @222.3s  LForearm x RForearm 7cm
+    198.5 -  204.4 s  actor-actor   g9_4       g9_6                   worst 4.8 cm     @201.8s  RForearm x LForearm 5cm
+    200.9 -  204.4 s  actor-actor   g9_6       g9_8                   worst 5.1 cm     @201.2s  RForearm x LForearm 5cm
+    200.9 -  202.6 s  actor-actor   g9_7       g9_8                   worst 4.2 cm     @201.2s  LForearm x RForearm 4cm
+    202.9 -  203.2 s  actor-actor   g9_7       g9_8                   worst 4.0 cm     @203.0s  LForearm x RForearm 4cm
+    203.4 -  203.8 s  actor-actor   g9_7       g9_8                   worst 4.1 cm     @203.6s  LForearm x RForearm 4cm
+    204.1 -  204.3 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @204.3s  LForearm x RForearm 3cm
+    204.6 -  206.2 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @205.4s  RForearm x LForearm 4cm
+    204.7 -  205.0 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @204.9s  RForearm x LForearm 4cm
+    204.8 -  204.9 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @204.9s  LForearm x RForearm 3cm
+    205.3 -  205.6 s  actor-actor   g9_6       g9_8                   worst 4.0 cm     @205.5s  RForearm x LForearm 4cm
+    205.4 -  205.5 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @205.5s  LForearm x RForearm 3cm
+    205.9 -  206.2 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @206.1s  RForearm x LForearm 4cm
+    206.0 -  206.1 s  actor-actor   g9_7       g9_8                   worst 3.1 cm     @206.1s  LForearm x RForearm 3cm
+    206.2 -  206.4 s  actor-actor   Juno       Poppy                  worst 38.1 cm    @206.2s  head x head 38cm; torso x torso 30cm; head x torso 26cm
+    206.5 -  206.9 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @206.7s  RForearm x LForearm 4cm
+    206.5 -  206.8 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @206.6s  RForearm x LForearm 4cm
+    206.6 -  207.0 s  actor-actor   Poppy      Bo                     worst 34.2 cm    @206.8s  head x head 34cm; torso x torso 31cm; torso x head 26cm
+    206.6 -  206.7 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @206.7s  LForearm x RForearm 3cm
+    207.0 -  207.0 s  actor-actor   Poppy      Nana                   worst 40.0 cm    @207.0s  head x head 40cm; torso x torso 29cm; torso x head 23cm
+    207.0 -  207.3 s  actor-actor   Bo         Nana                   worst 27.1 cm    @207.1s  head x head 27cm; torso x LForearm 25cm; torso x LThigh 24cm
+    207.1 -  232.6 s  actor-actor   Juno       Poppy                  worst 16.7 cm    @207.9s  head x head 17cm; head x torso 10cm; torso x torso 10cm
+    207.1 -  207.4 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @207.3s  RForearm x LForearm 4cm
+    207.1 -  207.4 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @207.2s  RForearm x LForearm 4cm
+    207.2 -  207.4 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @207.3s  LForearm x RForearm 3cm
+    207.4 -  212.7 s  actor-actor   Poppy      Bo                     worst 19.9 cm    @207.5s  head x head 20cm; torso x torso 12cm; torso x RThigh 11cm
+    207.7 -  252.6 s  actor-actor   Poppy      Nana                   worst 27.6 cm    @241.7s  torso x LForearm 28cm; LForearm x LForearm 10cm; LForearm x RForearm 10cm
+    207.7 -  247.8 s  actor-actor   Bo         Nana                   worst 25.6 cm    @212.8s  torso x LForearm 26cm; head x head 19cm; torso x RForearm 17cm
+    207.7 -  208.0 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @207.9s  RForearm x LForearm 4cm
+    207.7 -  209.2 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @208.5s  RForearm x LForearm 4cm
+    207.8 -  208.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @207.9s  LForearm x RForearm 3cm
+    208.3 -  208.6 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @208.5s  RForearm x LForearm 4cm
+    208.4 -  208.5 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @208.5s  LForearm x RForearm 3cm
+    208.5 -  217.6 s  actor-actor   Juno       Nana                   worst 24.9 cm    @211.5s  torso x RForearm 25cm; torso x LForearm 17cm; RUpperArm x RForearm 7cm
+    208.9 -  209.2 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @209.1s  RForearm x LForearm 4cm
+    209.1 -  209.1 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @209.1s  LForearm x RForearm 3cm
+    209.5 -  209.9 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @209.7s  RForearm x LForearm 4cm
+    209.5 -  209.8 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @209.7s  RForearm x LForearm 4cm
+    209.7 -  209.7 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @209.7s  LForearm x RForearm 3cm
+    210.1 -  210.5 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @210.3s  RForearm x LForearm 4cm
+    210.1 -  210.4 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @210.3s  RForearm x LForearm 4cm
+    210.2 -  210.4 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @210.3s  LForearm x RForearm 3cm
+    210.7 -  211.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @210.9s  RForearm x LForearm 4cm
+    210.7 -  211.1 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @210.9s  RForearm x LForearm 4cm
+    210.8 -  211.0 s  actor-actor   g9_7       g9_8                   worst 3.5 cm     @210.9s  LForearm x RForearm 3cm
+    211.3 -  211.6 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @211.5s  RForearm x LForearm 4cm
+    211.3 -  212.3 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @211.5s  RForearm x LForearm 4cm
+    211.4 -  211.6 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @211.5s  LForearm x RForearm 3cm
+    212.0 -  212.2 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @212.1s  RForearm x LForearm 4cm
+    212.1 -  212.1 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @212.1s  LForearm x RForearm 3cm
+    212.5 -  212.9 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @212.7s  RForearm x LForearm 4cm
+    212.5 -  212.8 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @212.7s  RForearm x LForearm 4cm
+    212.7 -  212.7 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @212.7s  LForearm x RForearm 3cm
+    212.9 -  213.0 s  actor-actor   Poppy      Bo                     worst 2.0 cm     @212.9s  head x head 2cm
+    213.1 -  213.5 s  actor-actor   g9_6       g9_8                   worst 4.4 cm     @213.3s  RForearm x LForearm 4cm
+    213.1 -  213.4 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @213.3s  RForearm x LForearm 4cm
+    213.3 -  213.4 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @213.3s  LForearm x RForearm 3cm
+    213.7 -  214.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @213.9s  RForearm x LForearm 4cm
+    213.7 -  214.1 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @213.9s  RForearm x LForearm 4cm
+    213.8 -  214.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @213.9s  LForearm x RForearm 3cm
+    214.3 -  215.3 s  actor-actor   g9_4       g9_6                   worst 4.2 cm     @215.1s  RForearm x LForearm 4cm
+    214.4 -  214.7 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @214.5s  RForearm x LForearm 4cm
+    214.4 -  214.6 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @214.5s  LForearm x RForearm 3cm
+    215.0 -  215.3 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @215.1s  RForearm x LForearm 4cm
+    215.1 -  215.2 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @215.1s  LForearm x RForearm 3cm
+    215.5 -  215.9 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @215.7s  RForearm x LForearm 4cm
+    215.6 -  217.5 s  actor-actor   Poppy      Bo                     worst 9.2 cm     @216.2s  LForearm x RUpperArm 9cm; LForearm x torso 6cm
+    215.6 -  215.9 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @215.7s  RForearm x LForearm 4cm
+    215.7 -  215.8 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @215.7s  LForearm x RForearm 3cm
+    216.1 -  216.5 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @216.3s  RForearm x LForearm 4cm
+    216.2 -  216.5 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @216.3s  RForearm x LForearm 4cm
+    216.3 -  216.4 s  actor-actor   g9_7       g9_8                   worst 3.2 cm     @216.3s  LForearm x RForearm 3cm
+    216.7 -  217.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @216.9s  RForearm x LForearm 4cm
+    216.7 -  217.1 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @216.9s  RForearm x LForearm 4cm
+    216.9 -  217.0 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @216.9s  LForearm x RForearm 3cm
+    217.3 -  217.7 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @217.5s  RForearm x LForearm 4cm
+    217.4 -  217.7 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @217.5s  RForearm x LForearm 4cm
+    217.5 -  217.6 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @217.5s  LForearm x RForearm 3cm
+    217.9 -  218.9 s  actor-actor   g9_4       g9_6                   worst 4.2 cm     @218.1s  RForearm x LForearm 4cm
+    217.9 -  217.9 s  actor-actor   Juno       Bo                     worst 3.3 cm     @217.9s  RForearm x RForearm 3cm
+    218.0 -  218.3 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @218.1s  RForearm x LForearm 4cm
+    218.1 -  218.2 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @218.1s  LForearm x RForearm 3cm
+    218.6 -  218.9 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @218.7s  RForearm x LForearm 4cm
+    218.7 -  218.8 s  actor-actor   g9_7       g9_8                   worst 3.1 cm     @218.7s  LForearm x RForearm 3cm
+    219.1 -  219.5 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @219.3s  RForearm x LForearm 4cm
+    219.2 -  219.5 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @219.3s  RForearm x LForearm 4cm
+    219.3 -  219.4 s  actor-actor   g9_7       g9_8                   worst 3.1 cm     @219.4s  LForearm x RForearm 3cm
+    219.8 -  220.1 s  actor-actor   g9_6       g9_8                   worst 4.3 cm     @219.9s  RForearm x LForearm 4cm
+    219.8 -  220.1 s  actor-actor   g9_4       g9_6                   worst 3.9 cm     @219.9s  RForearm x LForearm 4cm
+    219.9 -  220.0 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @220.0s  LForearm x RForearm 3cm
+    220.4 -  220.7 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @220.5s  RForearm x LForearm 4cm
+    220.4 -  220.7 s  actor-actor   g9_4       g9_6                   worst 4.0 cm     @220.5s  RForearm x LForearm 4cm
+    220.5 -  220.6 s  actor-actor   g9_7       g9_8                   worst 3.4 cm     @220.6s  LForearm x RForearm 3cm
+    220.9 -  221.9 s  actor-actor   g9_4       g9_6                   worst 4.1 cm     @221.1s  RForearm x LForearm 4cm
+    221.0 -  221.3 s  actor-actor   g9_6       g9_8                   worst 4.1 cm     @221.2s  RForearm x LForearm 4cm
+    221.1 -  221.2 s  actor-actor   g9_7       g9_8                   worst 3.3 cm     @221.2s  LForearm x RForearm 3cm
+    221.5 -  237.3 s  actor-actor   Juno       Bo                     worst 9.1 cm     @227.8s  RForearm x RForearm 9cm; LForearm x LForearm 8cm; RForearm x LForearm 4cm
+    221.6 -  221.8 s  actor-actor   g9_6       g9_8                   worst 3.5 cm     @221.7s  RForearm x LForearm 3cm
+    222.2 -  222.4 s  actor-actor   g9_4       g9_6                   worst 6.2 cm     @222.4s  RForearm x LForearm 6cm
+    222.3 -  222.3 s  actor-actor   g9_6       g9_8                   worst 3.6 cm     @222.3s  RForearm x LForearm 4cm
+    222.4 -  222.4 s  actor-actor   g9_0       g9_1                   worst 6.0 cm     @222.4s  LForearm x RForearm 6cm
+    222.7 -  225.0 s  actor-actor   g9_1       g9_3                   worst 9.1 cm     @224.6s  LForearm x RForearm 9cm
+    222.7 -  225.0 s  actor-actor   g9_3       g9_5                   worst 7.4 cm     @222.9s  LForearm x RForearm 7cm
+    222.8 -  224.5 s  actor-actor   g9_2       g9_4                   worst 7.9 cm     @224.3s  RForearm x LForearm 8cm
+    222.8 -  223.1 s  actor-actor   g9_4       g9_6                   worst 4.9 cm     @222.9s  RForearm x LForearm 5cm
+    222.9 -  223.0 s  actor-actor   g9_6       g9_8                   worst 4.2 cm     @223.0s  RForearm x LForearm 4cm
+    223.4 -  224.5 s  actor-actor   g9_4       g9_6                   worst 6.6 cm     @224.2s  RForearm x LForearm 7cm
+    223.5 -  223.8 s  actor-actor   g9_6       g9_8                   worst 5.0 cm     @223.6s  RForearm x LForearm 5cm
+    223.5 -  223.8 s  actor-actor   g9_7       g9_8                   worst 4.2 cm     @223.8s  LForearm x RForearm 4cm
+    223.8 -  223.8 s  actor-actor   g9_0       g9_1                   worst 3.4 cm     @223.8s  LForearm x RForearm 3cm
+    224.1 -  224.5 s  actor-actor   g9_6       g9_8                   worst 7.2 cm     @224.3s  RForearm x LForearm 7cm
+    224.1 -  224.6 s  actor-actor   g9_7       g9_8                   worst 5.1 cm     @224.3s  LForearm x RForearm 5cm
+    224.3 -  224.5 s  actor-actor   g9_0       g9_1                   worst 3.9 cm     @224.3s  LForearm x RForearm 4cm
+    224.7 -  225.0 s  actor-actor   g9_2       g9_4                   worst 6.6 cm     @224.9s  RForearm x LForearm 7cm
+    224.7 -  225.0 s  actor-actor   g9_4       g9_6                   worst 5.9 cm     @224.9s  RForearm x LForearm 6cm
+    224.7 -  225.0 s  actor-actor   g9_6       g9_8                   worst 5.9 cm     @224.9s  RForearm x LForearm 6cm
+    225.0 -  225.0 s  actor-actor   g9_7       g9_8                   worst 3.5 cm     @225.0s  LForearm x RForearm 3cm
+    232.8 -  233.2 s  actor-actor   Juno       Poppy                  worst 3.5 cm     @233.2s  RForearm x LForearm 4cm
+    233.4 -  243.2 s  actor-actor   Juno       Poppy                  worst 9.7 cm     @240.7s  LForearm x LForearm 10cm
+    239.2 -  239.5 s  actor-actor   Juno       Bo                     worst 3.2 cm     @239.4s  LForearm x RForearm 3cm
+    240.7 -  240.7 s  actor-actor   g9_6       g9_7                   worst 3.9 cm     @240.7s  LForearm x RForearm 4cm
+    240.7 -  240.7 s  actor-actor   g9_4       g9_5                   worst 3.4 cm     @240.7s  LForearm x RForearm 3cm
+    240.8 -  240.8 s  actor-actor   g9_0       g9_1                   worst 5.8 cm     @240.8s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm
+    240.8 -  240.8 s  actor-actor   g9_2       g9_3                   worst 5.8 cm     @240.8s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm
+    241.5 -  241.5 s  actor-actor   g9_3       g9_4                   worst 8.1 cm     @241.5s  RUpperArm x LHand 8cm; RForearm x LForearm 8cm; RUpperArm x LForearm 7cm
+    241.5 -  241.5 s  actor-actor   g9_1       g9_2                   worst 4.3 cm     @241.5s  RUpperArm x LHand 4cm; RUpperArm x LForearm 3cm
+    241.5 -  241.5 s  actor-actor   g9_5       g9_6                   worst 3.3 cm     @241.5s  RForearm x LForearm 3cm
+    242.2 -  242.2 s  actor-actor   g9_1       g9_3                   worst 8.7 cm     @242.2s  RForearm x LForearm 9cm; RUpperArm x LForearm 5cm; RUpperArm x LHand 5cm
+    242.2 -  242.2 s  actor-actor   g9_0       g9_2                   worst 8.1 cm     @242.2s  RForearm x LForearm 8cm
+    242.2 -  242.2 s  actor-actor   g9_3       g9_5                   worst 7.3 cm     @242.2s  RForearm x LForearm 7cm; RUpperArm x LHand 6cm; RUpperArm x LForearm 5cm
+    242.2 -  242.2 s  actor-actor   g9_4       g9_6                   worst 7.2 cm     @242.2s  RForearm x LForearm 7cm
+    242.2 -  242.2 s  actor-actor   g9_6       g9_8                   worst 7.1 cm     @242.2s  RForearm x LForearm 7cm; RForearm x LUpperArm 3cm
+    242.2 -  242.2 s  actor-actor   g9_5       g9_7                   worst 6.8 cm     @242.2s  RForearm x LForearm 7cm
+    242.2 -  242.2 s  actor-actor   g9_2       g9_4                   worst 4.6 cm     @242.2s  RForearm x LForearm 5cm
+    242.9 -  242.9 s  actor-actor   g9_4       g9_5                   worst 7.3 cm     @242.9s  RForearm x LForearm 7cm
+    242.9 -  242.9 s  actor-actor   g9_6       g9_7                   worst 6.0 cm     @242.9s  RForearm x LForearm 6cm
+    242.9 -  242.9 s  actor-actor   g9_0       g9_1                   worst 4.9 cm     @242.9s  RHand x LUpperArm 5cm; RForearm x LForearm 4cm; RForearm x LUpperArm 4cm
+    242.9 -  242.9 s  actor-actor   g9_2       g9_3                   worst 4.7 cm     @242.9s  RHand x LUpperArm 5cm; RForearm x LUpperArm 4cm; RForearm x LForearm 3cm
+    243.6 -  243.6 s  actor-actor   g9_3       g9_4                   worst 9.2 cm     @243.6s  LUpperArm x RHand 9cm; LForearm x RForearm 9cm; LUpperArm x RForearm 8cm
+    243.6 -  243.6 s  actor-actor   g9_1       g9_2                   worst 4.1 cm     @243.6s  LUpperArm x RHand 4cm; LUpperArm x RForearm 3cm
+    243.6 -  243.6 s  actor-actor   g9_5       g9_6                   worst 3.8 cm     @243.6s  LForearm x RForearm 4cm
+    243.7 -  243.7 s  actor-actor   g9_7       g9_8                   worst 5.6 cm     @243.7s  LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 5cm
+    248.6 -  248.9 s  actor-actor   Juno       Poppy                  worst 8.4 cm     @248.7s  RForearm x RForearm 8cm
+    249.0 -  249.0 s  actor-actor   Bo         Nana                   worst 3.1 cm     @249.0s  RForearm x LForearm 3cm
+    249.3 -  249.3 s  actor-actor   Bo         Nana                   worst 3.1 cm     @249.3s  RForearm x LForearm 3cm
+    249.6 -  249.8 s  actor-actor   Bo         Nana                   worst 3.5 cm     @249.6s  RForearm x LForearm 4cm
+    251.7 -  252.1 s  actor-actor   Juno       Poppy                  worst 3.7 cm     @251.8s  LForearm x RForearm 4cm
+    252.3 -  252.3 s  actor-actor   Juno       Poppy                  worst 3.8 cm     @252.3s  RForearm x RForearm 4cm; LForearm x RForearm 3cm
+    252.5 -  252.5 s  actor-actor   Juno       Poppy                  worst 4.7 cm     @252.5s  RForearm x RForearm 5cm
+    252.8 -  253.1 s  actor-actor   Juno       Poppy                  worst 8.8 cm     @253.1s  RForearm x LForearm 9cm; LForearm x LForearm 7cm
+    252.8 -  253.1 s  actor-actor   Poppy      Nana                   worst 6.1 cm     @252.8s  RForearm x LForearm 6cm; LForearm x LForearm 5cm
+    252.9 -  253.5 s  actor-actor   Bo         Nana                   worst 4.4 cm     @253.3s  RForearm x RForearm 4cm; RForearm x LForearm 4cm
+    253.3 -  253.3 s  actor-actor   Juno       Poppy                  worst 9.1 cm     @253.3s  LForearm x LForearm 9cm; RForearm x RForearm 8cm; RForearm x LForearm 8cm
+    253.3 -  253.3 s  actor-actor   Poppy      Nana                   worst 5.3 cm     @253.3s  RForearm x RForearm 5cm; RForearm x LForearm 4cm; LForearm x RForearm 4cm
+    253.5 -  253.8 s  actor-actor   Juno       Poppy                  worst 9.1 cm     @253.8s  LForearm x LForearm 9cm; RForearm x LForearm 9cm; LForearm x RForearm 5cm
+    253.5 -  253.5 s  actor-actor   Poppy      Nana                   worst 3.9 cm     @253.5s  RForearm x LForearm 4cm
+    254.0 -  254.0 s  actor-actor   Juno       Poppy                  worst 8.9 cm     @254.0s  LForearm x RForearm 9cm; LForearm x LForearm 8cm; RForearm x LForearm 6cm
+    258.0 -  260.0 s  actor-actor   Poppy      Nana                   worst 10.1 cm    @258.3s  RForearm x RForearm 10cm; RForearm x LForearm 6cm
+    258.0 -  258.9 s  actor-actor   Juno       Poppy                  worst 9.6 cm     @258.0s  RForearm x LForearm 10cm; LForearm x LForearm 9cm
+    259.1 -  259.5 s  actor-actor   Juno       Poppy                  worst 6.0 cm     @259.2s  RForearm x LForearm 6cm
+    260.3 -  260.3 s  actor-actor   Poppy      Bo                     worst 6.8 cm     @260.3s  LForearm x RForearm 7cm
+    260.5 -  283.6 s  actor-actor   Poppy      Bo                     worst 7.2 cm     @260.6s  LForearm x RForearm 7cm; RForearm x LForearm 6cm; LForearm x LForearm 6cm
+    260.8 -  262.2 s  actor-actor   Poppy      Nana                   worst 10.2 cm    @262.1s  RForearm x LForearm 10cm
+    261.3 -  262.9 s  actor-actor   g9_4       g9_6                   worst 17.1 cm    @261.6s  torso x RForearm 17cm; torso x RHand 16cm; head x head 12cm
+    261.3 -  262.3 s  actor-actor   g9_5       g9_7                   worst 14.8 cm    @261.5s  LHand x torso 15cm; LForearm x torso 14cm; LUpperArm x RUpperArm 7cm
+    262.5 -  262.5 s  actor-actor   g9_4       g9_5                   worst 7.9 cm     @262.5s  LForearm x RForearm 8cm
+    262.5 -  262.5 s  actor-actor   g9_0       g9_1                   worst 4.4 cm     @262.5s  LHand x RUpperArm 4cm; LForearm x RForearm 3cm; LForearm x RUpperArm 3cm
+    262.5 -  262.5 s  actor-actor   g9_2       g9_3                   worst 4.2 cm     @262.5s  LHand x RUpperArm 4cm; LForearm x RUpperArm 3cm
+    262.9 -  265.0 s  actor-actor   Poppy      Nana                   worst 9.7 cm     @264.9s  RForearm x LForearm 10cm
+    263.2 -  264.6 s  actor-actor   g9_4       g9_6                   worst 17.6 cm    @263.9s  RForearm x torso 18cm; RHand x torso 16cm; RHand x head 5cm
+    263.2 -  263.2 s  actor-actor   g9_3       g9_4                   worst 6.5 cm     @263.2s  RForearm x LForearm 6cm; RUpperArm x LHand 6cm; RUpperArm x LForearm 5cm
+    263.2 -  263.2 s  actor-actor   g9_1       g9_2                   worst 5.3 cm     @263.2s  RUpperArm x LHand 5cm; RUpperArm x LForearm 4cm
+    263.8 -  263.8 s  actor-actor   g9_5       g9_7                   worst 8.0 cm     @263.8s  RForearm x RForearm 8cm; RUpperArm x RHand 6cm; RUpperArm x RForearm 5cm
+    263.9 -  263.9 s  actor-actor   g9_2       g9_4                   worst 7.4 cm     @263.9s  RForearm x LForearm 7cm; RHand x LUpperArm 5cm; RForearm x LUpperArm 4cm
+    263.9 -  263.9 s  actor-actor   g9_1       g9_3                   worst 5.0 cm     @263.9s  RForearm x LForearm 5cm; RUpperArm x LForearm 4cm
+    263.9 -  263.9 s  actor-actor   g9_0       g9_2                   worst 4.8 cm     @263.9s  RForearm x LForearm 5cm
+    264.0 -  264.0 s  actor-actor   g9_3       g9_5                   worst 6.3 cm     @264.0s  RUpperArm x LHand 6cm; RUpperArm x LForearm 5cm; RForearm x LForearm 3cm
+    264.6 -  264.6 s  actor-actor   g9_2       g9_3                   worst 4.5 cm     @264.6s  RHand x LUpperArm 4cm; RForearm x LForearm 4cm; RForearm x LUpperArm 3cm
+    264.6 -  264.6 s  actor-actor   g9_0       g9_1                   worst 4.2 cm     @264.6s  RForearm x LForearm 4cm; RHand x LUpperArm 4cm
+    264.9 -  266.4 s  actor-actor   g9_4       g9_6                   worst 21.0 cm    @265.2s  torso x LHand 21cm; torso x LForearm 20cm; head x LHand 7cm
+    265.3 -  265.3 s  actor-actor   g9_3       g9_4                   worst 9.1 cm     @265.3s  LUpperArm x RHand 9cm; LUpperArm x RForearm 8cm; LForearm x RForearm 6cm
+    265.3 -  265.3 s  actor-actor   g9_1       g9_2                   worst 5.7 cm     @265.3s  LUpperArm x RHand 6cm; LUpperArm x RForearm 5cm
+    265.6 -  265.6 s  actor-actor   swan0      swan4                  worst 3.0 cm     @265.6s  body x body 3cm
+    265.7 -  267.1 s  actor-actor   Poppy      Nana                   worst 10.3 cm    @265.9s  RForearm x LForearm 10cm
+    267.9 -  269.6 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @268.0s  RForearm x LForearm 10cm
+    270.4 -  273.2 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @272.3s  RForearm x LForearm 10cm
+    273.9 -  275.5 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @274.8s  RForearm x LForearm 10cm
+    276.2 -  278.4 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @277.7s  RForearm x LForearm 10cm
+    279.2 -  280.2 s  actor-actor   Poppy      Nana                   worst 9.9 cm     @280.1s  RForearm x LForearm 10cm
+    281.0 -  287.5 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @285.3s  RForearm x RForearm 10cm; RForearm x LForearm 9cm
+    283.8 -  283.8 s  actor-actor   Poppy      Bo                     worst 4.3 cm     @283.8s  LForearm x RForearm 4cm; LForearm x LForearm 4cm
+    284.1 -  284.1 s  actor-actor   Poppy      Bo                     worst 4.0 cm     @284.1s  LForearm x LForearm 4cm; LForearm x RForearm 4cm
+    284.3 -  284.4 s  actor-actor   Poppy      Bo                     worst 4.5 cm     @284.3s  LForearm x LForearm 5cm; LForearm x RForearm 3cm
+    284.6 -  284.6 s  actor-actor   Poppy      Bo                     worst 5.2 cm     @284.6s  LForearm x LForearm 5cm; LForearm x RForearm 3cm
+    285.2 -  285.3 s  actor-actor   Poppy      Bo                     worst 6.1 cm     @285.3s  LForearm x RForearm 6cm
+    285.6 -  285.6 s  actor-actor   Poppy      Bo                     worst 7.7 cm     @285.6s  LForearm x RForearm 8cm
+    287.8 -  288.0 s  actor-actor   Poppy      Nana                   worst 4.2 cm     @287.9s  RForearm x LForearm 4cm
+    288.3 -  289.0 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @288.8s  RForearm x LForearm 10cm; RForearm x RForearm 6cm; LForearm x LForearm 4cm
+    288.6 -  288.6 s  actor-actor   g9_6       g9_8                   worst 3.8 cm     @288.6s  LForearm x RForearm 4cm
+    288.7 -  288.8 s  actor-actor   g9_1       g9_3                   worst 6.0 cm     @288.8s  LForearm x RForearm 6cm
+    288.9 -  289.1 s  actor-actor   Bo         Nana                   worst 3.8 cm     @289.0s  RForearm x LForearm 4cm
+    289.5 -  290.1 s  actor-actor   Poppy      Nana                   worst 10.0 cm    @289.7s  RForearm x LForearm 10cm; LForearm x LForearm 6cm; RForearm x RForearm 4cm
+    289.8 -  290.3 s  actor-actor   Bo         Nana                   worst 8.0 cm     @290.0s  RForearm x LForearm 8cm; RForearm x RForearm 7cm; LForearm x LForearm 5cm
+    289.8 -  289.8 s  actor-actor   g9_6       g9_8                   worst 5.4 cm     @289.8s  LForearm x RForearm 5cm
+    289.8 -  289.8 s  actor-actor   g9_2       g9_4                   worst 3.2 cm     @289.8s  LForearm x RForearm 3cm
+    290.3 -  290.3 s  actor-actor   Poppy      Nana                   worst 5.1 cm     @290.3s  LForearm x LForearm 5cm
+    290.4 -  290.5 s  actor-actor   Juno       Poppy                  worst 5.1 cm     @290.5s  LForearm x RForearm 5cm
+    290.7 -  293.0 s  actor-actor   Poppy      Nana                   worst 10.3 cm    @292.2s  LForearm x LForearm 10cm; RForearm x LForearm 8cm
+    290.7 -  297.2 s  actor-actor   Bo         Nana                   worst 9.8 cm     @294.5s  LForearm x LForearm 10cm
+    292.5 -  292.6 s  actor-actor   Juno       Poppy                  worst 3.1 cm     @292.6s  LForearm x RForearm 3cm
+    293.1 -  293.2 s  actor-actor   Juno       Poppy                  worst 3.3 cm     @293.1s  LForearm x RForearm 3cm
+    294.8 -  294.8 s  actor-actor   g9_1       g9_3                   worst 3.0 cm     @294.8s  LForearm x RForearm 3cm
+    296.1 -  304.9 s  actor-actor   Juno       Poppy                  worst 11.6 cm    @299.4s  LForearm x torso 12cm
+    296.6 -  297.9 s  actor-actor   Poppy      Nana                   worst 10.4 cm    @297.4s  LForearm x LForearm 10cm; RForearm x LForearm 5cm
+    297.2 -  297.2 s  actor-actor   g9_1       g9_3                   worst 3.1 cm     @297.2s  LForearm x RForearm 3cm
+
+== (c) LEGS/TORSO THROUGH SEAT OR COW (stools, toboggan, cows)   [19 intervals]
+    127.4 -  127.4 s  seat-and-cow  g8_7       stool 8                worst 2.6 cm     @127.4s  LShin [stool]
+    127.6 -  127.6 s  seat-and-cow  g8_7       stool 8                worst 2.7 cm     @127.6s  LShin [stool]
+    161.9 -  163.1 s  seat-and-cow  g8_2       stool 3                worst 9.6 cm     @163.0s  RFoot [stool]
+    162.2 -  163.4 s  seat-and-cow  g8_3       stool 4                worst 9.1 cm     @163.3s  RFoot [stool]
+    174.8 -  176.6 s  seat-and-cow  g8_2       stool 3                worst 9.9 cm     @174.9s  LFoot [stool]
+    175.1 -  176.9 s  seat-and-cow  g8_3       stool 4                worst 9.4 cm     @175.2s  LFoot [stool]
+    214.6 -  222.0 s  seat-and-cow  Bo         toboggan deck          worst 3.2 cm     @214.6s  LFoot [sled]
+    231.0 -  231.0 s  seat-and-cow  g8_5       stool 6                worst 2.7 cm     @231.0s  RShin [stool]
+    242.6 -  304.9 s  seat-and-cow  g8_0       stool 1                worst 8.4 cm     @242.8s  LFoot [stool]
+    243.3 -  304.9 s  seat-and-cow  g8_1       stool 2                worst 10.2 cm    @243.4s  LFoot [stool]
+    243.6 -  243.6 s  seat-and-cow  g8_5       stool 6                worst 2.5 cm     @243.6s  RShin [stool]
+    243.9 -  304.9 s  seat-and-cow  g8_2       stool 3                worst 9.9 cm     @244.1s  LFoot [stool]
+    244.6 -  304.9 s  seat-and-cow  g8_3       stool 4                worst 10.3 cm    @244.8s  LFoot [stool]
+    245.2 -  304.9 s  seat-and-cow  g8_4       stool 5                worst 8.7 cm     @245.4s  LFoot [stool]
+    245.8 -  304.9 s  seat-and-cow  g8_5       stool 6                worst 10.9 cm    @246.1s  LShin [stool]
+    246.5 -  304.9 s  seat-and-cow  g8_6       stool 7                worst 9.6 cm     @246.7s  LFoot [stool]
+    247.2 -  304.9 s  seat-and-cow  g8_7       stool 8                worst 9.9 cm     @247.4s  LFoot [stool]
+    289.5 -  291.7 s  seat-and-cow  Poppy      toboggan deck          worst 3.6 cm     @291.7s  LFoot [sled]
+    290.1 -  291.1 s  seat-and-cow  Nana       toboggan deck          worst 3.7 cm     @290.1s  LFoot [sled]
+
+== (b2) RIDERS THROUGH EACH OTHER ON THE TOBOGGAN (reported apart: the brief lists seated-on-sled as a declared contact, the user feedback complains about it)   [0 intervals]
+
+== (d) HAND BEHIND THE SHOULDER PLANE by more than 3% of height   [15 intervals]
+      0.0 -  168.3 s  hand-behind   Bo         LeftHand               worst +4483.9% H @168.3s  palm centre 4486.933% of height behind the shoulder plane
+      0.0 -  168.3 s  hand-behind   Bo         RightHand              worst +4482.7% H @168.3s  palm centre 4485.7335% of height behind the shoulder plane
+      0.0 -  167.3 s  hand-behind   Juno       RightHand              worst +4309.0% H @167.3s  palm centre 4312.0075% of height behind the shoulder plane
+      0.0 -  167.3 s  hand-behind   Juno       LeftHand               worst +4281.1% H @167.3s  palm centre 4284.0959% of height behind the shoulder plane
+      0.0 -  167.8 s  hand-behind   Poppy      RightHand              worst +3823.7% H @167.8s  palm centre 3826.6703% of height behind the shoulder plane
+      0.0 -  167.8 s  hand-behind   Poppy      LeftHand               worst +3809.6% H @167.8s  palm centre 3812.6009% of height behind the shoulder plane
+      0.0 -  168.8 s  hand-behind   Nana       RightHand              worst +1900.8% H @102.4s  palm centre 1903.7768% of height behind the shoulder plane
+      0.0 -  168.8 s  hand-behind   Nana       LeftHand               worst +1863.6% H @101.9s  palm centre 1866.6221% of height behind the shoulder plane
+    170.3 -  173.3 s  hand-behind   Nana       LeftHand               worst +502.0% H  @172.4s  palm centre 504.9561% of height behind the shoulder plane
+    170.4 -  173.2 s  hand-behind   Nana       RightHand              worst +474.8% H  @172.4s  palm centre 477.7672% of height behind the shoulder plane
+    215.4 -  284.0 s  hand-behind   Nana       RightHand              worst +728.0% H  @217.1s  palm centre 730.962% of height behind the shoulder plane
+    215.4 -  287.8 s  hand-behind   Nana       LeftHand               worst +726.3% H  @217.3s  palm centre 729.2737% of height behind the shoulder plane
+    261.2 -  283.6 s  hand-behind   Bo         RightHand              worst +16.9% H   @266.2s  palm centre 19.8917% of height behind the shoulder plane
+    284.3 -  284.4 s  hand-behind   Nana       RightHand              worst +0.7% H    @284.3s  palm centre 3.6791% of height behind the shoulder plane
+    286.6 -  286.7 s  hand-behind   Nana       RightHand              worst +3.2% H    @286.7s  palm centre 6.1613% of height behind the shoulder plane
+
+== (e) HELD PROP MORE THAN 3 CM FROM ITS HAND (floating)   [4 intervals]
+      0.0 -  304.9 s  held-prop     Juno       fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+      0.0 -  304.9 s  held-prop     Poppy      fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+      0.0 -  304.9 s  held-prop     Bo         fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+      0.0 -  304.9 s  held-prop     Nana       fife                   worst 897.0 cm   @0.0s  fife 900 cm from the nearest hand
+
+MEASURES (max over the film per group): value @time (who)
+  kids     hand behind shoulder plane (frac of H) 44.8693@168.3 (Bo) | fife to nearest hand (m) 9@0 (Juno)
+  Nana     hand behind shoulder plane (frac of H) 19.0378@102.4 (Nana) | fife to nearest hand (m) 9@0 (Nana)
+  maids    hand behind shoulder plane (frac of H) 0.0154@228.8 (g8_7)
+  ladies   hand behind shoulder plane (frac of H) 0.0007@152.5 (g9_5)
+  lords    hand behind shoulder plane (frac of H) 0@0 ()
+
+LIMITS: bodies are capsules/spheres built from the real skeleton bones (radii = 70-80th percentile of the skinned vertices around each bone in the bind pose), not the skinned mesh: cloth (skirts, capes), hair, hats, fingers and toes are not measured. The head sphere is the mean of the head/hair vertices. Crowd figures expose no ankle/toe bone: the shin ends at the probe foot point. Obstacles are boxes/cylinders/capsules/ellipsoids read from TwelveWorld.js (see the obstacle list at the top of pageMain); scatter trees (woods), the background village, roof overhangs, snow drifts, fairy lights and bunting are not modelled. Lane posts replicate buildLane() (laneSamples is not exported). Pond rim stones are approximated (RNG sizes). Hand-held props measured: fife and drum sticks only (other props are not parented to a figure or are not exposed). No camera data: every violation is counted, on-camera or not. Hands are the probe hand points, not palm centres.

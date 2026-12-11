@@ -1,0 +1,5 @@
+import * as C from '../../client/src/engine/TwelveCast2Choreo.js'; import * as N from '../../client/src/engine/TwelveNav2.js';
+const o={x:0,z:0,h:0,psi:0}; const ign=["door-leaf","day-board","heart-basket","baton-pot","biscuit-bed","wheelbarrow","path-lantern-*","candy-cane-*"];
+const R={Poppy:[C.poppyRoot,0.24],Juno:[C.junoRootFn,0.24],Bo:[C.boRoot,0.22],Nana:[C.nanaRoot,0.27],Sled:[C.sledAt,0.5]};
+for(const [n,[f,r]] of Object.entries(R)){const seen={};for(let t=0;t<305;t+=0.05){if(n==='Bo'&&C.boSeated(t))continue;if(n==='Nana'&&t>=C.NANA_EV.climb[0]&&t<C.NANA_EV.exit[1])continue;f(t,o);let h=null;if(n==='Sled'){for(const a of [-1.1,-0.55,0,0.55,1.1]){const px=o.x+Math.sin(o.psi)*a,pz=o.z+Math.cos(o.psi)*a;h=N.hit(px,pz,0.3,t,{ignore:['cow-*']});if(h)break}}else h=N.hit(o.x,o.z,r,t,{ignore:n==='Nana'?ign:[]});if(h){const k=h.name;(seen[k]=seen[k]||[]).push([t,h.depth])}}
+console.log(n,Object.entries(seen).map(([k,v])=>k+' '+v[0][0].toFixed(1)+'-'+v.at(-1)[0].toFixed(1)+' max '+Math.max(...v.map(x=>x[1])).toFixed(2)).join(' ; ')||'clean')}

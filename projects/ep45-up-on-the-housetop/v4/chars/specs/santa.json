@@ -1,0 +1,25 @@
+{
+ "name": "santa",
+ "label": "santa",
+ "height": 1.62,
+ "headRatio": 0.31,
+ "hipRatio": 0.3,
+ "sleeves": "long",
+ "eyeSize": 1.08,
+ "build": 1.75,
+ "santa": true,
+ "colors": {
+  "skin": "#f9d2ba",
+  "noseSkin": "#f4a08c",
+  "brow": "#ffffff",
+  "hair": "#fbfbf6",
+  "eyes": "#4a3020",
+  "top": "#d4202f",
+  "bottom": "#d4202f",
+  "shoes": "#2a2a30",
+  "accent": "#ffffff",
+  "lips": "#b4534f",
+  "cheek": "#f78f8f",
+  "lash": "#5a4038"
+ }
+}

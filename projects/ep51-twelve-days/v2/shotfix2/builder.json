@@ -1,0 +1,936 @@
+{
+ "1": {
+  "toy": {
+   "from": [
+    2.2,
+    0.95,
+    14.2
+   ],
+   "look": [
+    -1.7,
+    0.95,
+    11.9
+   ],
+   "fov": 36
+  },
+  "note": "camera pass: lens behind the sign 2 line, kids large"
+ },
+ "2": {
+  "toy": {
+   "from": [
+    0.928,
+    0.9,
+    13.599
+   ],
+   "look": [
+    -1.443,
+    0.752,
+    12.214
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "3": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass: partridge close, 3/4 from the west"
+ },
+ "4": {
+  "toy": {
+   "from": [
+    -2.283,
+    0.85,
+    14.725
+   ],
+   "look": [
+    0.302,
+    0.537,
+    11.377
+   ],
+   "fov": 35
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "5": {
+  "toy": {
+   "from": [
+    -1.702,
+    0.9,
+    14.903
+   ],
+   "look": [
+    0.454,
+    0.922,
+    10.753
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "6": {
+  "toy": {
+   "from": [
+    0.15,
+    1.75,
+    10.6
+   ],
+   "look": [
+    0.15,
+    1.55,
+    8.4
+   ],
+   "fov": 28
+  },
+  "note": "camera pass: dovecote close, doves 25% of frame"
+ },
+ "7": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "8": {
+  "toy": {
+   "keys": [
+    {
+     "t": 22.558,
+     "from": [
+      6.8,
+      1,
+      8.5
+     ],
+     "look": [
+      4.2,
+      0.6,
+      12.4
+     ],
+     "fov": 36
+    },
+    {
+     "t": 28.595,
+     "from": [
+      6.8,
+      1,
+      8.5
+     ],
+     "look": [
+      4.2,
+      0.6,
+      12.4
+     ],
+     "fov": 36
+    }
+   ]
+  },
+  "note": "camera pass: hens and kids close"
+ },
+ "9": {
+  "toy": {
+   "from": [
+    5.341,
+    0.393,
+    8.927
+   ],
+   "look": [
+    5.084,
+    0.019,
+    11.355
+   ],
+   "fov": 43,
+   "to": [
+    5.312,
+    0.35,
+    9.207
+   ]
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "10": {
+  "toy": {
+   "from": [
+    0.15,
+    1.75,
+    10.6
+   ],
+   "look": [
+    0.15,
+    1.55,
+    8.4
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "11": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "12": {
+  "toy": {
+   "from": [
+    4.3,
+    0.9,
+    10.877
+   ],
+   "look": [
+    3.146,
+    0.301,
+    7.94
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "13": {
+  "toy": {
+   "from": [
+    1.892,
+    0.9,
+    13.119
+   ],
+   "look": [
+    4.505,
+    1.158,
+    6.587
+   ],
+   "fov": 36
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "14": {
+  "toy": {
+   "from": [
+    4.888,
+    1.049,
+    9.01
+   ],
+   "look": [
+    5.649,
+    1.133,
+    6.713
+   ],
+   "fov": 36
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "15": {
+  "toy": {
+   "keys": [
+    {
+     "t": 46.103,
+     "from": [
+      1.5,
+      0.9,
+      13
+     ],
+     "look": [
+      5.3,
+      0.4,
+      11.4
+     ],
+     "fov": 34
+    },
+    {
+     "t": 48.2,
+     "from": [
+      1.5,
+      0.9,
+      13
+     ],
+     "look": [
+      5.3,
+      0.4,
+      11.4
+     ],
+     "fov": 34
+    },
+    {
+     "t": 49.2,
+     "from": [
+      1.5,
+      0.9,
+      13
+     ],
+     "look": [
+      0.2,
+      1.4,
+      8.4
+     ],
+     "fov": 30
+    },
+    {
+     "t": 50.5,
+     "from": [
+      1.5,
+      0.9,
+      13
+     ],
+     "look": [
+      0.2,
+      1.4,
+      8.4
+     ],
+     "fov": 30
+    }
+   ]
+  },
+  "note": "camera pass: whip pan hens->doves from one lens"
+ },
+ "16": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "17": {
+  "toy": {
+   "from": [
+    -0.661,
+    0.95,
+    6.765
+   ],
+   "look": [
+    2.6,
+    0.97,
+    2.336
+   ],
+   "fov": 34
+  },
+  "note": "camera pass: back out to 5.5 m along the face lens"
+ },
+ "18": {
+  "toy": {
+   "from": [
+    0.09,
+    0.956,
+    5.869
+   ],
+   "look": [
+    0.978,
+    0.346,
+    2.972
+   ],
+   "fov": 34
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "19": {
+  "toy": {
+   "from": [
+    0.396,
+    0.45,
+    5.938
+   ],
+   "look": [
+    0.396,
+    0.59,
+    2.221
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "20": {
+  "toy": {
+   "from": [
+    5.155,
+    1.107,
+    8.74
+   ],
+   "look": [
+    5.624,
+    0.957,
+    6.813
+   ],
+   "fov": 33
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "21": {
+  "toy": {
+   "from": [
+    3.415,
+    0.5,
+    9.58
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "22": {
+  "toy": {
+   "from": [
+    0.15,
+    1.75,
+    10.6
+   ],
+   "look": [
+    0.15,
+    1.55,
+    8.4
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "23": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "24": {
+  "toy": {
+   "from": [
+    -6.854,
+    1.271,
+    0.658
+   ],
+   "look": [
+    -3.756,
+    1.529,
+    -2.606
+   ],
+   "fov": 34
+  },
+  "note": "camera pass"
+ },
+ "25": {
+  "toy": {
+   "from": [
+    -6.2,
+    1.3,
+    2
+   ],
+   "look": [
+    -6,
+    1.1,
+    -3.2
+   ],
+   "fov": 38
+  },
+  "note": "camera pass: geese + kids closer"
+ },
+ "26": {
+  "toy": {
+   "from": [
+    -5.79,
+    1.61,
+    1.421
+   ],
+   "look": [
+    -6.898,
+    1.323,
+    -3.677
+   ],
+   "fov": 31
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "27": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.655,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "28": {
+  "toy": {
+   "from": [
+    4.894,
+    0.4,
+    8.91
+   ],
+   "look": [
+    5.588,
+    0.912,
+    6.822
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "29": {
+  "toy": {
+   "from": [
+    3.12,
+    0.5,
+    9.947
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "30": {
+  "toy": {
+   "from": [
+    1,
+    2,
+    11.2
+   ],
+   "look": [
+    -0.4,
+    2.2,
+    8.9
+   ],
+   "fov": 36
+  },
+  "note": "camera pass: dovecote with the tree left"
+ },
+ "31": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "32": {
+  "toy": {
+   "from": [
+    2.863,
+    1.808,
+    -3.374
+   ],
+   "look": [
+    2.005,
+    2.08,
+    -7.005
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "33": {
+  "toy": {
+   "from": [
+    1.049,
+    2.58,
+    -2.951
+   ],
+   "look": [
+    4.135,
+    2.068,
+    -8.187
+   ],
+   "fov": 38
+  },
+  "note": "cache-solved base camera (live kids facing)"
+ },
+ "34": {
+  "toy": {
+   "from": [
+    7,
+    3.3,
+    -3
+   ],
+   "look": [
+    7,
+    1.9,
+    -8
+   ],
+   "fov": 32
+  },
+  "note": "camera pass: high over the rocks, 7 swans read"
+ },
+ "35": {
+  "toy": {
+   "from": [
+    -8.657,
+    1.1,
+    0.817
+   ],
+   "look": [
+    -7.05,
+    1.1,
+    -3.6
+   ],
+   "fov": 32
+  },
+  "note": "camera pass: frontal 3/4"
+ },
+ "36": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.65,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "37": {
+  "toy": {
+   "from": [
+    4.925,
+    0.4,
+    8.928
+   ],
+   "look": [
+    5.607,
+    0.909,
+    6.837
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "38": {
+  "toy": {
+   "from": [
+    2.747,
+    0.5,
+    9.348
+   ],
+   "look": [
+    5.3,
+    0.3,
+    11.4
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "39": {
+  "toy": {
+   "from": [
+    0.15,
+    1.75,
+    10.6
+   ],
+   "look": [
+    0.15,
+    1.55,
+    8.4
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "40": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "41": {
+  "toy": {
+   "from": [
+    -3.679,
+    3.273,
+    -10.321
+   ],
+   "look": [
+    -2.199,
+    4.27,
+    -14.571
+   ],
+   "fov": 34
+  },
+  "note": "camera pass"
+ },
+ "42": {
+  "toy": {
+   "from": [
+    -9.5,
+    4.5,
+    -5.5
+   ],
+   "look": [
+    -9.7,
+    4,
+    -15.8
+   ],
+   "fov": 42
+  },
+  "note": "camera pass: frontal wide of the maids"
+ },
+ "43": {
+  "toy": {
+   "from": [
+    -20.147,
+    2.99,
+    -8.385
+   ],
+   "look": [
+    -8.087,
+    3.907,
+    -15.496
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "44": {
+  "toy": {
+   "from": [
+    9.766,
+    2.55,
+    -6.515
+   ],
+   "look": [
+    7,
+    2.165,
+    -8.8
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "45": {
+  "toy": {
+   "from": [
+    -5.443,
+    1.1,
+    0.817
+   ],
+   "look": [
+    -7.05,
+    1.1,
+    -3.6
+   ],
+   "fov": 32
+  },
+  "note": "camera pass: frontal 3/4"
+ },
+ "46": {
+  "toy": {
+   "from": [
+    0.4,
+    0.456,
+    5.28
+   ],
+   "look": [
+    0.4,
+    0.648,
+    1.6
+   ],
+   "fov": 34
+  },
+  "note": "searched against the live gates (mine/auto.mjs)"
+ },
+ "47": {
+  "toy": {
+   "keys": [
+    {
+     "t": 136.658,
+     "from": [
+      7.5,
+      1.6,
+      16.2
+     ],
+     "look": [
+      -2.4,
+      1.9,
+      22.1
+     ],
+     "fov": 17
+    },
+    {
+     "t": 138,
+     "from": [
+      7.5,
+      1.6,
+      16.2
+     ],
+     "look": [
+      -2.4,
+      1.9,
+      22.1
+     ],
+     "fov": 17
+    },
+    {
+     "t": 138.9,
+     "from": [
+      7.5,
+      1.6,
+      16.2
+     ],
+     "look": [
+      5.4,
+      0.5,
+      11.8
+     ],
+     "fov": 30
+    },
+    {
+     "t": 141.22,
+     "from": [
+      7.5,
+      1.6,
+      16.2
+     ],
+     "look": [
+      5.4,
+      0.5,
+      11.8
+     ],
+     "fov": 30
+    }
+   ]
+  },
+  "note": "camera pass: colly on the shop awning then whip pan to hens"
+ },
+ "48": {
+  "toy": {
+   "from": [
+    0.15,
+    1.75,
+    10.6
+   ],
+   "look": [
+    0.15,
+    1.55,
+    8.4
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "49": {
+  "toy": {
+   "from": [
+    -3.251,
+    1.82,
+    12.105
+   ],
+   "look": [
+    -2.539,
+    1.72,
+    10.344
+   ],
+   "fov": 28
+  },
+  "note": "camera pass (same family)"
+ },
+ "50": {
+  "toy": {
+   "from": [
+    4.72,
+    4.368,
+    -15.223
+   ],
+   "look": [
+    3.267,
+    5.037,
+    -19.482
+   ],
+   "fov": 34
+  },
+  "note": "camera pass"
+ },
+ "51": {
+  "toy": {
+   "from": [
+    0.674,
+    4.364,
+    -15.207
+   ],
+   "look": [
+    3.267,
+    5.037,
+    -19.482
+   ],
+   "fov": 34
+  },
+  "note": "camera pass"
+ }
+}

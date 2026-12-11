@@ -1,0 +1,51 @@
+{
+ "name": "mrbun",
+ "label": "mrbun",
+ "height": 1.45,
+ "headRatio": 0.36,
+ "build": 1.55,
+ "hipRatio": 0.27,
+ "sleeves": "long",
+ "eyeSize": 1.0,
+ "colors": {
+  "skin": "#dc9f72",
+  "noseSkin": "#cf8458",
+  "hair": "#8d7a66",
+  "brow": "#6d5a4a",
+  "eyes": "#4a3020",
+  "top": "#f1e8d4",
+  "bottom": "#6a4a35",
+  "shoes": "#5a3a26",
+  "accent": "#ffffff",
+  "lips": "#b86a5c",
+  "cheek": "#ee8f78",
+  "lash": "#4a3226"
+ },
+ "v2": {
+  "kind": "mrbun",
+  "freckles": [],
+  "handChub": 1.45
+ },
+ "belly": [
+  1.12,
+  1.1
+ ],
+ "headWide": 1.12,
+ "headDeep": 1.0,
+ "eyeLow": 0.07,
+ "eyeGap": 0.38,
+ "irisK": 1.05,
+ "glintK": 1.45,
+ "lashK": 1.6,
+ "cheekK": 1.15,
+ "cheekY": -0.44,
+ "cheekX": 0.6,
+ "blush": 1.5,
+ "noseY": -0.33,
+ "noseK": 0.8,
+ "mouthY": -0.56,
+ "mouthK": 0.85,
+ "restSmile": 0.1,
+ "limbK": 1.08,
+ "earK": 1.15
+}

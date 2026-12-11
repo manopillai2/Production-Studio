@@ -1,0 +1,29 @@
+{
+ "name": "mia",
+ "label": "mia",
+ "height": 0.9,
+ "headRatio": 0.43,
+ "hair": "pigtails",
+ "sleeves": "long",
+ "eyeSize": 1.1,
+ "colors": {
+  "skin": "#7d4e34",
+  "noseSkin": "#71432b",
+  "hair": "#1b110b",
+  "brow": "#1b110b",
+  "eyes": "#34190c",
+  "top": "#f2645a",
+  "bottom": "#7a3f9a",
+  "shoes": "#f3ead8",
+  "accent": "#d4202f",
+  "lips": "#a0524c",
+  "cheek": "#c4625a"
+ },
+ "outfit": "dress",
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "buttons": "#ffd23f"
+ }
+}

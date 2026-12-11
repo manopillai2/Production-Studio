@@ -1,0 +1,1323 @@
+{
+ "result": "FAIL",
+ "url": "http://localhost:5261",
+ "step": 0.1,
+ "range": [
+  285,
+  305
+ ],
+ "counts": {
+  "body-obstacle": {
+   "intervals": 11,
+   "samples": 1418,
+   "seconds": 141.8
+  },
+  "actor-actor": {
+   "intervals": 1,
+   "samples": 4,
+   "seconds": 0.4
+  },
+  "seat-and-cow": {
+   "intervals": 6,
+   "samples": 108,
+   "seconds": 10.8
+  },
+  "sled-riders": {
+   "intervals": 6,
+   "samples": 22,
+   "seconds": 2.2
+  },
+  "hand-behind": {
+   "intervals": 1,
+   "samples": 8,
+   "seconds": 0.8
+  },
+  "held-prop": {
+   "intervals": 0,
+   "samples": 0,
+   "seconds": 0
+  }
+ },
+ "matrix": {
+  "body-obstacle": {
+   "maids": {
+    "iv": 7,
+    "n": 1400
+   },
+   "kids": {
+    "iv": 4,
+    "n": 18
+   }
+  },
+  "actor-actor": {
+   "kids": {
+    "iv": 1,
+    "n": 4
+   }
+  },
+  "seat-and-cow": {
+   "kids": {
+    "iv": 6,
+    "n": 108
+   }
+  },
+  "sled-riders": {
+   "kids": {
+    "iv": 6,
+    "n": 22
+   }
+  },
+  "hand-behind": {
+   "Nana": {
+    "iv": 1,
+    "n": 8
+   }
+  }
+ },
+ "categories": {
+  "terrain": {
+   "iv": 7,
+   "n": 1400,
+   "worst": 0.1545
+  },
+  "sled": {
+   "iv": 10,
+   "n": 126,
+   "worst": 0.1354
+  }
+ },
+ "stats": {
+  "maids": {
+   "hand behind shoulder plane (frac of H)": [
+    0,
+    0,
+    ""
+   ]
+  },
+  "ladies": {
+   "hand behind shoulder plane (frac of H)": [
+    0,
+    0,
+    ""
+   ]
+  },
+  "lords": {
+   "hand behind shoulder plane (frac of H)": [
+    0,
+    0,
+    ""
+   ]
+  },
+  "kids": {
+   "hand behind shoulder plane (frac of H)": [
+    0,
+    0,
+    ""
+   ],
+   "stick to its hand (m)": [
+    0.0008,
+    291.9,
+    "Bo"
+   ],
+   "seated skinned mesh into the deck volume (m)": [
+    0.07,
+    288.6,
+    "Bo"
+   ],
+   "seated torso capsule (uncorrected) into the deck volume (m)": [
+    0.3168,
+    295.6,
+    "Bo"
+   ],
+   "seated torso capsule (corrected) into the deck volume (m)": [
+    0.0853,
+    295.3,
+    "Bo"
+   ]
+  },
+  "Nana": {
+   "hand behind shoulder plane (frac of H)": [
+    0.1208,
+    290.3,
+    "Nana"
+   ],
+   "stick to its hand (m)": [
+    0.0008,
+    295.7,
+    "Nana"
+   ],
+   "seated skinned mesh into the deck volume (m)": [
+    0.0692,
+    289.9,
+    "Nana"
+   ],
+   "seated torso capsule (uncorrected) into the deck volume (m)": [
+    0.1612,
+    290.8,
+    "Nana"
+   ],
+   "seated torso capsule (corrected) into the deck volume (m)": [
+    0,
+    0,
+    ""
+   ]
+  }
+ },
+ "top": [
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 290.6,
+   "end": 290.9,
+   "n": 4,
+   "worst": 0.2182,
+   "tWorst": 290.8,
+   "detail": "head x head 22cm; head x torso 10cm",
+   "at": [
+    2.6644,
+    6.1592,
+    -31.0899
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid1",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1545,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -14.4321,
+    3.6612,
+    -16.1024
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1539,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -8.0207,
+    3.6631,
+    -16.1043
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid2",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1518,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -12.8142,
+    3.6657,
+    -16.1049
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid7",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1495,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -4.8137,
+    3.6677,
+    -16.1045
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid3",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1474,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -11.2124,
+    3.6696,
+    -16.1042
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid4",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1424,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -9.6145,
+    3.6735,
+    -16.1027
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid6",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1393,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -6.4044,
+    3.6774,
+    -16.1038
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 289.6,
+   "end": 290.1,
+   "n": 6,
+   "worst": 0.1372,
+   "tWorst": 289.9,
+   "detail": "head x head 14cm",
+   "at": [
+    2.5332,
+    6.077,
+    -30.1444
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.9,
+   "end": 289.7,
+   "n": 9,
+   "worst": 0.1354,
+   "tWorst": 289.1,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.407,
+    5.682,
+    -29.677
+   ],
+   "dur": 0.9
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/kids",
+   "obj": "Poppy",
+   "start": 289.9,
+   "end": 290.5,
+   "n": 7,
+   "worst": 0.1235,
+   "tWorst": 290.5,
+   "detail": "head x head 12cm",
+   "at": [
+    2.5606,
+    6.1497,
+    -30.6074
+   ],
+   "dur": 0.7
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.6,
+   "end": 288.8,
+   "n": 3,
+   "worst": 0.1126,
+   "tWorst": 288.6,
+   "detail": "torso [sled]",
+   "at": [
+    2.1727,
+    5.6526,
+    -29.8922
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.4,
+   "end": 288.5,
+   "n": 2,
+   "worst": 0.1074,
+   "tWorst": 288.5,
+   "detail": "head [sled]",
+   "at": [
+    2.1805,
+    5.8861,
+    -29.9185
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.3,
+   "end": 297.1,
+   "n": 49,
+   "worst": 0.1009,
+   "tWorst": 296.9,
+   "detail": "LShin [sled]",
+   "at": [
+    2.3388,
+    0.4861,
+    -0.1709
+   ],
+   "dur": 4.9
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.6,
+   "end": 297.1,
+   "n": 46,
+   "worst": 0.0816,
+   "tWorst": 293.9,
+   "detail": "LFoot [sled]",
+   "at": [
+    0.717,
+    4.306,
+    -18.948
+   ],
+   "dur": 4.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 289.1,
+   "end": 289.3,
+   "n": 3,
+   "worst": 0.076,
+   "tWorst": 289.3,
+   "detail": "RHand [sled]",
+   "at": [
+    2.487,
+    5.464,
+    -30.272
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.4,
+   "end": 297.9,
+   "n": 6,
+   "worst": 0.07,
+   "tWorst": 297.7,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.527,
+    0.174,
+    4.553
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 289.8,
+   "end": 289.9,
+   "n": 2,
+   "worst": 0.0635,
+   "tWorst": 289.9,
+   "detail": "torso x RForearm 6cm; torso x RHand 6cm",
+   "at": [
+    2.2989,
+    5.883,
+    -30.8382
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.4,
+   "end": 288.7,
+   "n": 4,
+   "worst": 0.0614,
+   "tWorst": 288.7,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.282,
+    5.48,
+    -30.066
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/animals",
+   "obj": "biscuit",
+   "start": 300,
+   "end": 300.3,
+   "n": 4,
+   "worst": 0.0593,
+   "tWorst": 300.2,
+   "detail": "LHand x body 6cm; LForearm x body 6cm",
+   "at": [
+    3.4405,
+    0.336,
+    12.266
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 290.4,
+   "end": 290.4,
+   "n": 1,
+   "worst": 0.0413,
+   "tWorst": 290.4,
+   "detail": "head x head 4cm",
+   "at": [
+    2.5794,
+    6.4323,
+    -30.9475
+   ],
+   "dur": 0.1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.6,
+   "end": 297.8,
+   "n": 3,
+   "worst": 0.0407,
+   "tWorst": 297.7,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.467,
+    0.209,
+    4.118
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "RightHand",
+   "start": 290.2,
+   "end": 290.9,
+   "n": 8,
+   "worst": 0.0908,
+   "tWorst": 290.3,
+   "detail": "palm centre 12.0819% of height behind the shoulder plane",
+   "at": [
+    2.291,
+    5.869,
+    -31.3
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 299.7,
+   "end": 299.8,
+   "n": 2,
+   "worst": 0.0296,
+   "tWorst": 299.7,
+   "detail": "head x head 3cm",
+   "at": [
+    2.967,
+    0.7761,
+    11.2353
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.8,
+   "end": 288.8,
+   "n": 1,
+   "worst": 0.0294,
+   "tWorst": 288.8,
+   "detail": "RThigh [sled]",
+   "at": [
+    2.2035,
+    5.5172,
+    -29.8145
+   ],
+   "dur": 0.1
+  }
+ ],
+ "violations": [
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 290.6,
+   "end": 290.9,
+   "n": 4,
+   "worst": 0.2182,
+   "tWorst": 290.8,
+   "detail": "head x head 22cm; head x torso 10cm",
+   "at": [
+    2.6644,
+    6.1592,
+    -31.0899
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid1",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1545,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -14.4321,
+    3.6612,
+    -16.1024
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1539,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -8.0207,
+    3.6631,
+    -16.1043
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid2",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1518,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -12.8142,
+    3.6657,
+    -16.1049
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid7",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1495,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -4.8137,
+    3.6677,
+    -16.1045
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid3",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1474,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -11.2124,
+    3.6696,
+    -16.1042
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid4",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1424,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -9.6145,
+    3.6735,
+    -16.1027
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid6",
+   "wg": "maids",
+   "obj": "terrain",
+   "start": 285,
+   "end": 304.9,
+   "n": 200,
+   "worst": 0.1393,
+   "tWorst": 285,
+   "detail": "LFoot [terrain]",
+   "at": [
+    -6.4044,
+    3.6774,
+    -16.1038
+   ],
+   "dur": 20
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 289.6,
+   "end": 290.1,
+   "n": 6,
+   "worst": 0.1372,
+   "tWorst": 289.9,
+   "detail": "head x head 14cm",
+   "at": [
+    2.5332,
+    6.077,
+    -30.1444
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.9,
+   "end": 289.7,
+   "n": 9,
+   "worst": 0.1354,
+   "tWorst": 289.1,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.407,
+    5.682,
+    -29.677
+   ],
+   "dur": 0.9
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/kids",
+   "obj": "Poppy",
+   "start": 289.9,
+   "end": 290.5,
+   "n": 7,
+   "worst": 0.1235,
+   "tWorst": 290.5,
+   "detail": "head x head 12cm",
+   "at": [
+    2.5606,
+    6.1497,
+    -30.6074
+   ],
+   "dur": 0.7
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.6,
+   "end": 288.8,
+   "n": 3,
+   "worst": 0.1126,
+   "tWorst": 288.6,
+   "detail": "torso [sled]",
+   "at": [
+    2.1727,
+    5.6526,
+    -29.8922
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.4,
+   "end": 288.5,
+   "n": 2,
+   "worst": 0.1074,
+   "tWorst": 288.5,
+   "detail": "head [sled]",
+   "at": [
+    2.1805,
+    5.8861,
+    -29.9185
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.3,
+   "end": 297.1,
+   "n": 49,
+   "worst": 0.1009,
+   "tWorst": 296.9,
+   "detail": "LShin [sled]",
+   "at": [
+    2.3388,
+    0.4861,
+    -0.1709
+   ],
+   "dur": 4.9
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "RightHand",
+   "start": 290.2,
+   "end": 290.9,
+   "n": 8,
+   "worst": 0.0908,
+   "tWorst": 290.3,
+   "detail": "palm centre 12.0819% of height behind the shoulder plane",
+   "at": [
+    2.291,
+    5.869,
+    -31.3
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.6,
+   "end": 297.1,
+   "n": 46,
+   "worst": 0.0816,
+   "tWorst": 293.9,
+   "detail": "LFoot [sled]",
+   "at": [
+    0.717,
+    4.306,
+    -18.948
+   ],
+   "dur": 4.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 289.1,
+   "end": 289.3,
+   "n": 3,
+   "worst": 0.076,
+   "tWorst": 289.3,
+   "detail": "RHand [sled]",
+   "at": [
+    2.487,
+    5.464,
+    -30.272
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.4,
+   "end": 297.9,
+   "n": 6,
+   "worst": 0.07,
+   "tWorst": 297.7,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.527,
+    0.174,
+    4.553
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 289.8,
+   "end": 289.9,
+   "n": 2,
+   "worst": 0.0635,
+   "tWorst": 289.9,
+   "detail": "torso x RForearm 6cm; torso x RHand 6cm",
+   "at": [
+    2.2989,
+    5.883,
+    -30.8382
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.4,
+   "end": 288.7,
+   "n": 4,
+   "worst": 0.0614,
+   "tWorst": 288.7,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.282,
+    5.48,
+    -30.066
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/animals",
+   "obj": "biscuit",
+   "start": 300,
+   "end": 300.3,
+   "n": 4,
+   "worst": 0.0593,
+   "tWorst": 300.2,
+   "detail": "LHand x body 6cm; LForearm x body 6cm",
+   "at": [
+    3.4405,
+    0.336,
+    12.266
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 290.4,
+   "end": 290.4,
+   "n": 1,
+   "worst": 0.0413,
+   "tWorst": 290.4,
+   "detail": "head x head 4cm",
+   "at": [
+    2.5794,
+    6.4323,
+    -30.9475
+   ],
+   "dur": 0.1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.6,
+   "end": 297.8,
+   "n": 3,
+   "worst": 0.0407,
+   "tWorst": 297.7,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.467,
+    0.209,
+    4.118
+   ],
+   "dur": 0.3
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 299.7,
+   "end": 299.8,
+   "n": 2,
+   "worst": 0.0296,
+   "tWorst": 299.7,
+   "detail": "head x head 3cm",
+   "at": [
+    2.967,
+    0.7761,
+    11.2353
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.8,
+   "end": 288.8,
+   "n": 1,
+   "worst": 0.0294,
+   "tWorst": 288.8,
+   "detail": "RThigh [sled]",
+   "at": [
+    2.2035,
+    5.5172,
+    -29.8145
+   ],
+   "dur": 0.1
+  }
+ ],
+ "exempt": [
+  {
+   "cls": "actor-actor",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 287.4,
+   "end": 288.9,
+   "n": 16,
+   "worst": 0.324,
+   "tWorst": 288.2,
+   "detail": "head x head 32cm; head x torso 25cm; torso x torso 19cm",
+   "at": [
+    1.6531,
+    6.3713,
+    -31.3966
+   ],
+   "dur": 1.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 288.6,
+   "end": 288.6,
+   "n": 1,
+   "worst": 0.0384,
+   "tWorst": 288.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    10.7845,
+    6.3706,
+    -28.3864
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 289.8,
+   "end": 289.8,
+   "n": 1,
+   "worst": 0.0537,
+   "tWorst": 289.8,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    10.435,
+    6.371,
+    -28.3885
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 298.3,
+   "end": 298.3,
+   "n": 1,
+   "worst": 0.03,
+   "tWorst": 298.3,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    10.4535,
+    6.2577,
+    -28.4234
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 300.8,
+   "end": 301.1,
+   "n": 4,
+   "worst": 0.0675,
+   "tWorst": 300.9,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    10.9778,
+    6.0846,
+    -28.4682
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 288.7,
+   "end": 288.8,
+   "n": 2,
+   "worst": 0.0596,
+   "tWorst": 288.8,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    8.3354,
+    6.4047,
+    -29.288
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 294.8,
+   "end": 294.8,
+   "n": 1,
+   "worst": 0.0305,
+   "tWorst": 294.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4299,
+    6.2915,
+    -29.3297
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 297.2,
+   "end": 297.2,
+   "n": 1,
+   "worst": 0.0306,
+   "tWorst": 297.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4295,
+    6.2926,
+    -29.3272
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 300.9,
+   "end": 301,
+   "n": 2,
+   "worst": 0.0412,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.516,
+    6.1693,
+    -29.3631
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 289.8,
+   "end": 289.8,
+   "n": 1,
+   "worst": 0.0322,
+   "tWorst": 289.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4605,
+    6.2968,
+    -28.4018
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 300.8,
+   "end": 301.1,
+   "n": 4,
+   "worst": 0.062,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    8.9754,
+    6.0602,
+    -28.4526
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 300.8,
+   "end": 301.1,
+   "n": 4,
+   "worst": 0.0694,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    10.0216,
+    6.0984,
+    -28.46
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 301,
+   "end": 301,
+   "n": 1,
+   "worst": 0.0321,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    10.4714,
+    6.0946,
+    -29.3547
+   ],
+   "dur": 0.1,
+   "exempt": "ALLOW2 (declared contact)"
+  }
+ ],
+ "mapping": [
+  10800,
+  4600
+ ]
+}

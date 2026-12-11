@@ -1,0 +1,5 @@
+# Ep 45 v5, pass B (Creative Director, Opus; agent a1fe7c0911c3cbe87). Condensed by the build lead.
+- Deer walk: order left hind, left front, right hind, right front; duty .65; stride .72 (Frost) / .63 (Lyng); front hoof lift .08-.10; hooves planted by distance walked; front legs longer. Walk on landing/roll-out (18.55-21.5, front hoof-falls near the clicks 19.78, 20.22, 20.72) and lean/step/trot before lift-off (121.7-122.55). Lyng turns her body to the carrot.
+- Gift round before leaving, beside the sleigh steps: a second gift sack in the sleigh with four visible boxes. Santa kneels; Nils 100.6 (blue/gold, bounces), Aksel 103.8 (green, the sleigh bell as bow), Mia 107.0 (red, hugs Santa), Mormor 110.2-114.4 (round hatbox, Santa stands). Receivers walk up, take with both hands, show the box to the camera, step back. Santa then boards (117.4 as v4). Replaces the bell hand-over and the gate walk.
+- Chimney sack: boxes visible; boxes tip out under the tree 43.9-44.6 (nothing appears from nowhere).
+- Faces: receivers turn to the lens; watchers cheated toward the camera.

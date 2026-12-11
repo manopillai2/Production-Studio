@@ -1,0 +1,27 @@
+{
+ "name": "snowdrop",
+ "label": "Snowdrop",
+ "animal": "kitten",
+ "body": "quad",
+ "height": 0.46,
+ "headRatio": 0.46,
+ "collar": true,
+ "eyeSize": 1.22,
+ "eyeGap": 0.41,
+ "colors": {
+  "skin": "#c4c7d4",
+  "muzzle": "#fbfbfd",
+  "ears": "#c4c7d4",
+  "earInner": "#ffb3c1",
+  "stripe": "#9fa3b8",
+  "top": "#c4c7d4",
+  "bottom": "#c4c7d4",
+  "shoes": "#fbfbfd",
+  "tail": "#c4c7d4",
+  "eyes": "#3f9d6b",
+  "brow": "#9fa3b8",
+  "nose": "#f08a9d",
+  "accent": "#2f9a62",
+  "cheek": "#ffadb6"
+ }
+}

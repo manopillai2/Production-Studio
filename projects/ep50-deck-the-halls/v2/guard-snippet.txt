@@ -1,0 +1,12 @@
+  /** v2: a hand never goes behind the shoulder line (user feedback: "hands are sometimes moving backside") */
+  person(A, J, t, cam, o) {
+    if (this.version < 2) return super.person(A, J, t, cam, o);
+    const guard = (tr, side) => (AA, tt, relaxed) => {
+      const v = tr(AA, tt, relaxed).clone(); const sh = AA.pos(`${side}Arm`); const f = AA.dir(0, 0, 1);
+      const d = v.clone().sub(sh).dot(f); const min = 0.03 * AA.height;
+      if (d < min) v.addScaledVector(f, min - d);
+      return v;
+    };
+    return super.person(A, J, t, cam, { ...o, left: guard(o.left, 'Left'), right: guard(o.right, 'Right') });
+  }
+

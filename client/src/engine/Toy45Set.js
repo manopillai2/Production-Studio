@@ -133,7 +133,7 @@ export function buildToy45() {
   const root = new THREE.Group();
   const snowN = speckle(11, 0.55); snowN.repeat.set(3, 3);
   const M = {
-    snow: new THREE.MeshPhysicalMaterial({ color: '#dfe7f6', roughness: 0.88, clearcoat: 0.25, clearcoatRoughness: 0.3, normalMap: snowN, normalScale: new THREE.Vector2(0.35, 0.35), emissive: '#0d1220' }),
+    snow: new THREE.MeshPhysicalMaterial({ color: '#e6e8f1', roughness: 0.88, clearcoat: 0.25, clearcoatRoughness: 0.3, normalMap: snowN, normalScale: new THREE.Vector2(0.35, 0.35), emissive: '#0d1220' }),
     tar: new THREE.MeshPhysicalMaterial({ map: courses('#a8392f', 'rgba(40,0,0,0.55)', 6, 3), roughness: 0.75, clearcoat: 0.18, clearcoatRoughness: 0.5 }),
     trim: std('#edeff0', { roughness: 0.65 }),
     granite: std('#8a8984', { map: stones('#8a8984', 21), roughness: 0.9 }),

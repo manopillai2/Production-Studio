@@ -1,0 +1,111 @@
+EP51 CLEARANCE GATE (seat)  2026-12-10T14:36  step 0.1s  285-305s  203 static obstacle volumes  figures mapped 6200/10800 samples
+RESULT: FAIL  gate classes (a,b,c,e): 18 intervals; hand-behind (d) 1; sled-riders 6; 13 exempt
+
+COUNTS BY CLASS (intervals = merged runs; samples at the step; seconds = time in violation summed over pairs):
+  body-obstacle     11 intervals    1418 samples    141.8 s
+  actor-actor        1 intervals       4 samples      0.4 s
+  seat-and-cow       6 intervals     108 samples     10.8 s
+  sled-riders        6 intervals      22 samples      2.2 s
+  hand-behind        1 intervals       8 samples      0.8 s
+  held-prop          0 intervals       0 samples        0 s
+
+BY ACTOR GROUP (intervals; for actor-actor the first actor group of the pair):
+  class            village     kids     Nana   pipers drummers    maids   ladies    lords  animals
+  body-obstacle          0        4        0        0        0        7        0        0        0
+  actor-actor            0        1        0        0        0        0        0        0        0
+  seat-and-cow           0        6        0        0        0        0        0        0        0
+  sled-riders            0        6        0        0        0        0        0        0        0
+  hand-behind            0        0        1        0        0        0        0        0        0
+  held-prop              0        0        0        0        0        0        0        0        0
+
+BODY-OBSTACLE AND SEAT BY OBSTACLE CATEGORY:
+  sled            10 intervals    126 samples  worst 13.5 cm
+  terrain          7 intervals   1400 samples  worst 15.4 cm
+
+WORST 40 EVENTS (all classes; hand-behind ranked at 0.4 x its percentage, only those above 8% of height):
+  1.  290.6 -  290.9 s  sled-riders   Juno       Nana                   worst 21.8 cm    @290.8s  head x head 22cm; head x torso 10cm
+  2.  285.0 -  304.9 s  body-obstacle maid1      terrain                worst 15.4 cm    @285.0s  LFoot [terrain]
+  3.  285.0 -  304.9 s  body-obstacle maid5      terrain                worst 15.4 cm    @285.0s  LFoot [terrain]
+  4.  285.0 -  304.9 s  body-obstacle maid2      terrain                worst 15.2 cm    @285.0s  LFoot [terrain]
+  5.  285.0 -  304.9 s  body-obstacle maid7      terrain                worst 14.9 cm    @285.0s  LFoot [terrain]
+  6.  285.0 -  304.9 s  body-obstacle maid3      terrain                worst 14.7 cm    @285.0s  LFoot [terrain]
+  7.  285.0 -  304.9 s  body-obstacle maid4      terrain                worst 14.2 cm    @285.0s  LFoot [terrain]
+  8.  285.0 -  304.9 s  body-obstacle maid6      terrain                worst 13.9 cm    @285.0s  LFoot [terrain]
+  9.  289.6 -  290.1 s  sled-riders   Poppy      Bo                     worst 13.7 cm    @289.9s  head x head 14cm
+ 10.  288.9 -  289.7 s  body-obstacle Bo         toboggan curl          worst 13.5 cm    @289.1s  RForearm [sled]
+ 11.  289.9 -  290.5 s  sled-riders   Juno       Poppy                  worst 12.3 cm    @290.5s  head x head 12cm
+ 12.  288.6 -  288.8 s  seat-and-cow  Bo         toboggan curl          worst 11.3 cm    @288.6s  torso [sled]
+ 13.  288.4 -  288.5 s  body-obstacle Bo         toboggan curl          worst 10.7 cm    @288.5s  head [sled]
+ 14.  292.3 -  297.1 s  seat-and-cow  Bo         toboggan deck          worst 10.1 cm    @296.9s  LShin [sled]
+ 15.  292.6 -  297.1 s  seat-and-cow  Poppy      toboggan deck          worst 8.2 cm     @293.9s  LFoot [sled]
+ 16.  289.1 -  289.3 s  body-obstacle Poppy      toboggan deck          worst 7.6 cm     @289.3s  RHand [sled]
+ 17.  297.4 -  297.9 s  seat-and-cow  Bo         toboggan deck          worst 7.0 cm     @297.7s  LFoot [sled]
+ 18.  289.8 -  289.9 s  sled-riders   Juno       Nana                   worst 6.3 cm     @289.9s  torso x RForearm 6cm; torso x RHand 6cm
+ 19.  288.4 -  288.7 s  body-obstacle Bo         toboggan deck          worst 6.1 cm     @288.7s  LForearm [sled]
+ 20.  300.0 -  300.3 s  actor-actor   Poppy      biscuit                worst 5.9 cm     @300.2s  LHand x body 6cm; LForearm x body 6cm
+ 21.  290.4 -  290.4 s  sled-riders   Juno       Nana                   worst 4.1 cm     @290.4s  head x head 4cm
+ 22.  297.6 -  297.8 s  seat-and-cow  Poppy      toboggan deck          worst 4.1 cm     @297.7s  LFoot [sled]
+ 23.  290.2 -  290.9 s  hand-behind   Nana       RightHand              worst +9.1% H    @290.3s  palm centre 12.0819% of height behind the shoulder plane
+ 24.  299.7 -  299.8 s  sled-riders   Juno       Nana                   worst 3.0 cm     @299.7s  head x head 3cm
+ 25.  288.8 -  288.8 s  seat-and-cow  Bo         toboggan deck          worst 2.9 cm     @288.8s  RThigh [sled]
+
+== (a) BODY THROUGH SOLID OBSTACLE (cm of capsule inside the volume)   [11 intervals]
+    285.0 -  304.9 s  body-obstacle maid1      terrain                worst 15.4 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid5      terrain                worst 15.4 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid2      terrain                worst 15.2 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid7      terrain                worst 14.9 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid3      terrain                worst 14.7 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid4      terrain                worst 14.2 cm    @285.0s  LFoot [terrain]
+    285.0 -  304.9 s  body-obstacle maid6      terrain                worst 13.9 cm    @285.0s  LFoot [terrain]
+    288.4 -  288.5 s  body-obstacle Bo         toboggan curl          worst 10.7 cm    @288.5s  head [sled]
+    288.4 -  288.7 s  body-obstacle Bo         toboggan deck          worst 6.1 cm     @288.7s  LForearm [sled]
+    288.9 -  289.7 s  body-obstacle Bo         toboggan curl          worst 13.5 cm    @289.1s  RForearm [sled]
+    289.1 -  289.3 s  body-obstacle Poppy      toboggan deck          worst 7.6 cm     @289.3s  RHand [sled]
+
+== (b) ACTOR THROUGH ACTOR (capsule overlap, declared contacts excluded)   [1 intervals]
+    300.0 -  300.3 s  actor-actor   Poppy      biscuit                worst 5.9 cm     @300.2s  LHand x body 6cm; LForearm x body 6cm
+
+== (c) LEGS/TORSO THROUGH SEAT OR COW (stools, toboggan, cows)   [6 intervals]
+    288.6 -  288.8 s  seat-and-cow  Bo         toboggan curl          worst 11.3 cm    @288.6s  torso [sled]
+    288.8 -  288.8 s  seat-and-cow  Bo         toboggan deck          worst 2.9 cm     @288.8s  RThigh [sled]
+    292.3 -  297.1 s  seat-and-cow  Bo         toboggan deck          worst 10.1 cm    @296.9s  LShin [sled]
+    292.6 -  297.1 s  seat-and-cow  Poppy      toboggan deck          worst 8.2 cm     @293.9s  LFoot [sled]
+    297.4 -  297.9 s  seat-and-cow  Bo         toboggan deck          worst 7.0 cm     @297.7s  LFoot [sled]
+    297.6 -  297.8 s  seat-and-cow  Poppy      toboggan deck          worst 4.1 cm     @297.7s  LFoot [sled]
+
+== (b2) RIDERS THROUGH EACH OTHER ON THE TOBOGGAN (reported apart: the brief lists seated-on-sled as a declared contact, the user feedback complains about it)   [6 intervals]
+    289.6 -  290.1 s  sled-riders   Poppy      Bo                     worst 13.7 cm    @289.9s  head x head 14cm
+    289.8 -  289.9 s  sled-riders   Juno       Nana                   worst 6.3 cm     @289.9s  torso x RForearm 6cm; torso x RHand 6cm
+    289.9 -  290.5 s  sled-riders   Juno       Poppy                  worst 12.3 cm    @290.5s  head x head 12cm
+    290.4 -  290.4 s  sled-riders   Juno       Nana                   worst 4.1 cm     @290.4s  head x head 4cm
+    290.6 -  290.9 s  sled-riders   Juno       Nana                   worst 21.8 cm    @290.8s  head x head 22cm; head x torso 10cm
+    299.7 -  299.8 s  sled-riders   Juno       Nana                   worst 3.0 cm     @299.7s  head x head 3cm
+
+== (d) HAND BEHIND THE SHOULDER PLANE by more than 3% of height   [1 intervals]
+    290.2 -  290.9 s  hand-behind   Nana       RightHand              worst +9.1% H    @290.3s  palm centre 12.0819% of height behind the shoulder plane
+
+== (e) HELD PROP MORE THAN 3 CM FROM ITS HAND (floating)   [0 intervals]
+
+== EXEMPT (documented intentional contacts, twelve-clearance-exempt.json)
+    287.4 -  288.9 s  actor-actor   Juno       Nana                   worst 32.4 cm    @288.2s  head x head 32cm; head x torso 25cm; torso x torso 19cm  [ALLOW2 (declared contact)]
+    288.6 -  288.6 s  actor-actor   lady7      lady9                  worst 3.8 cm     @288.6s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    289.8 -  289.8 s  actor-actor   lady7      lady9                  worst 5.4 cm     @289.8s  LForearm x RForearm 5cm  [ALLOW2 (declared contact)]
+    298.3 -  298.3 s  actor-actor   lady7      lady9                  worst 3.0 cm     @298.3s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    300.8 -  301.1 s  actor-actor   lady7      lady9                  worst 6.8 cm     @300.9s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    288.7 -  288.8 s  actor-actor   lady2      lady4                  worst 6.0 cm     @288.8s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    294.8 -  294.8 s  actor-actor   lady2      lady4                  worst 3.0 cm     @294.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    297.2 -  297.2 s  actor-actor   lady2      lady4                  worst 3.1 cm     @297.2s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    300.9 -  301.0 s  actor-actor   lady2      lady4                  worst 4.1 cm     @301.0s  LForearm x RForearm 4cm  [ALLOW2 (declared contact)]
+    289.8 -  289.8 s  actor-actor   lady3      lady5                  worst 3.2 cm     @289.8s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+    300.8 -  301.1 s  actor-actor   lady3      lady5                  worst 6.2 cm     @301.0s  LForearm x RForearm 6cm  [ALLOW2 (declared contact)]
+    300.8 -  301.1 s  actor-actor   lady5      lady7                  worst 6.9 cm     @301.0s  LForearm x RForearm 7cm  [ALLOW2 (declared contact)]
+    301.0 -  301.0 s  actor-actor   lady6      lady8                  worst 3.2 cm     @301.0s  LForearm x RForearm 3cm  [ALLOW2 (declared contact)]
+
+MEASURES (max over the film per group): value @time (who)
+  maids    hand behind shoulder plane (frac of H) 0@0 ()
+  ladies   hand behind shoulder plane (frac of H) 0@0 ()
+  lords    hand behind shoulder plane (frac of H) 0@0 ()
+  kids     hand behind shoulder plane (frac of H) 0@0 () | stick to its hand (m) 0.0008@291.9 (Bo) | seated skinned mesh into the deck volume (m) 0.07@288.6 (Bo) | seated torso capsule (uncorrected) into the deck volume (m) 0.3168@295.6 (Bo) | seated torso capsule (corrected) into the deck volume (m) 0.0853@295.3 (Bo)
+  Nana     hand behind shoulder plane (frac of H) 0.1208@290.3 (Nana) | stick to its hand (m) 0.0008@295.7 (Nana) | seated skinned mesh into the deck volume (m) 0.0692@289.9 (Nana) | seated torso capsule (uncorrected) into the deck volume (m) 0.1612@290.8 (Nana) | seated torso capsule (corrected) into the deck volume (m) 0@0 ()
+
+LIMITS: bodies are capsules/spheres built from the real skeleton bones (radii = 70-80th percentile of the skinned vertices around each bone in the bind pose), not the skinned mesh: cloth (skirts, capes), hair, hats, fingers and toes are not measured. The head sphere is the mean of the head/hair vertices. Crowd figures expose no ankle/toe bone: the shin ends at the probe foot point. Obstacles are boxes/cylinders/capsules/ellipsoids read from TwelveWorld.js (see the obstacle list at the top of pageMain); scatter trees (woods), the background village, roof overhangs, snow drifts, fairy lights and bunting are not modelled. Lane posts replicate buildLane() (laneSamples is not exported). Pond rim stones are approximated (RNG sizes). Hand-held props measured: fife and drum sticks only (other props are not parented to a figure or are not exposed). No camera data: every violation is counted, on-camera or not. Hands are the probe hand points, not palm centres.

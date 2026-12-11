@@ -1,0 +1,62 @@
+{
+ "name": "pia",
+ "label": "Pia",
+ "height": 1.05,
+ "headRatio": 0.4,
+ "hair": "ponytail",
+ "sleeves": "long",
+ "eyeSize": 1.12,
+ "build": 0.76,
+ "outfit": "dress",
+ "colors": {
+  "skin": "#d9b88a",
+  "noseSkin": "#c9a276",
+  "hair": "#14100e",
+  "brow": "#14100e",
+  "eyes": "#3a2412",
+  "top": "#e0353f",
+  "bottom": "#e0353f",
+  "shoes": "#f3ead8",
+  "accent": "#f7f4ee",
+  "lips": "#b0545a",
+  "cheek": "#e08068"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "buttons": "#f8e08e"
+ },
+ "hipRatio": 0.27,
+ "torsoD": 0.7,
+ "waistK": 0.9,
+ "hipK": 0.9,
+ "shoulderK": 0.9,
+ "limbT": 0.72,
+ "legT": 0.74,
+ "neckLen": 0.022,
+ "neckR": 0.8,
+ "headWide": 0.97,
+ "chin": 0.24,
+ "handK": 0.82,
+ "footK": 0.82,
+ "eyeY": -0.06,
+ "noseY": -0.31,
+ "noseS": [
+  0.8,
+  0.85,
+  0.9
+ ],
+ "mouthY": -0.56,
+ "mouthW": 0.85,
+ "earS": [
+  0.85,
+  0.9
+ ],
+ "eyeGap": 0.35,
+ "eyeH": 0.92,
+ "eyeW": 1.06,
+ "browThick": 0.02,
+ "browArch": 0.06,
+ "browGap": 1.5
+}

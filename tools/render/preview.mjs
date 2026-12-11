@@ -13,12 +13,14 @@ import os from 'node:os';
 import path from 'node:path';
 import { MEDIA_DIR } from '../../server/src/paths.js';
 import { fingerprint, isPreviewSize } from '../../server/src/render-gate.js';
+import { gate as learningsGate, previews as deliveredPreviews } from '../learnings/lib.mjs';
 
 const args = process.argv.slice(2); const ep = args[0];
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]');
 const [W, H] = opt('--size', '640x360').split('x').map(Number); const fps = Number(opt('--fps', 24));
-if (!isPreviewSize(W, H)) throw new Error('A preview is at most 960x540.');
+// --review-size (user, 10 Dec 2026): a mid-size review render up to 1280x720 on the user's explicit request; still far below 4K, final-render gate unchanged.
+if (!isPreviewSize(W, H) && !(args.includes('--review-size') && W <= 1280 && H <= 720)) throw new Error('A preview is at most 960x540 (1280x720 only with --review-size when the user asked for it).');
 const only = opt('--shots', null)?.split(',').map(Number);
 const B = process.env.STUDIO_URL || 'http://localhost:5175';
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 20);
@@ -33,6 +35,12 @@ const indexFile = path.join(cache, 'index.json');
   if (!process.argv.includes('--draft') && prior > 0 && !fb && !nd) {
     console.error(`REFUSED: episode ${ep} already has ${prior} preview(s). One preview per round: deliver it and wait for the user's feedback. A new version needs --feedback "<the user's own words>" (or --new-direction "<reason>" for a direction the user ordered).`);
     process.exit(4);
+  }
+  // LEARNINGS ARE ENFORCED (user, 10 Dec 2026): a delivered preview needs the stage rules loaded in this round and evidence for each
+  // (node tools/learnings/brief.mjs check --ep <ep> writes the file to fill). Working previews (--draft) are not gated.
+  if (!process.argv.includes('--draft')) {
+    const g = learningsGate({ ep, round: `v${prior + 1}`, rework: prior > 0, since: deliveredPreviews(dir).last });
+    if (!g.ok) { console.error(`REFUSED: the learnings gate did not pass for episode ${ep} (nothing was rendered).\n${g.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(5); }
   }
   if (!process.argv.includes('--draft') && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
 }

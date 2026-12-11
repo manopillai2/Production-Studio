@@ -20,3 +20,9 @@
 - Before building, tell the other sessions which files you own; the same feedback may reach two sessions (it did), so agree who does it before either starts.
 - A shared engine file imports every session's work in progress: before committing, build to a private folder, commit only if it builds, and say whose unfinished work is in the commit.
 - The git working tree showed 570 deleted `storage/media` files and a changed database that this production did not make: never stage `storage/` with a blanket add; report it to the user.
+
+## Learnings were written but not used; now a gate (10 Dec 2026)
+- What went wrong: the index had 59 long story-lines (14 KB) pasted at session start with a 30 KB work-in-progress file, no stage tags, and topic files up to 127 KB that nobody could afford to read. Nothing checked that a round had applied a rule, so lessons were recorded and then repeated.
+- Measurement: session-start text 44 KB -> 4 KB; a stage brief is 2.5-4.7 KB; a creative-director handoff carried all 59 lines (14 KB) -> the 33 rules of its stages (whole handoff 11.5 KB).
+- Rule (INDEX PROC-03): rules are one checkable line with an id, stages and a check; each stage loads only its rules (`tools/learnings/brief.mjs`); the delivered preview and the release gate refuse until every `check` rule (plus `rework` rules after v1) has a line of evidence or `n/a: why` and the NEW line is filled (`tools/learnings/gate.mjs`). At most 60 rules of 420 characters: merge or retire before adding.
+- Detail is searched by section (`tools/learnings/find.mjs`), never read whole.

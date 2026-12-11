@@ -923,6 +923,7 @@ export function registerStudio(app, ctx) {
       else if (b.hq && typeof b.hq === 'object') { const q = {}; const lim = { ss: [1, 2], samples: [4, 8], shadow: [2048, 8192], ao: [0, 1], aoR: [0.1, 1], envSize: [64, 512], aniso: [1, 16], maxPx: [2e6, 40e6] }; for (const [k, [lo, hi]] of Object.entries(lim)) { const n = Number(b.hq[k]); if (b.hq[k] != null && Number.isFinite(n)) q[k] = Math.min(hi, Math.max(lo, n)); } if ('env' in b.hq) q.env = !!b.hq.env; o.hq = q; }
       else delete o.hq;
     }
+    if ('number_cues' in b) { const a = Array.isArray(b.number_cues) ? b.number_cues.filter((q) => Array.isArray(q) && q.length === 3 && q.every(Number.isFinite) && q[1] > q[0] && q[2] >= 1 && q[2] <= 99).slice(0, 400).map((q) => [+(+q[0]).toFixed(2), +(+q[1]).toFixed(2), Math.round(q[2])]) : []; if (a.length) o.number_cues = a; else delete o.number_cues; } // counting badges (ep 51): [[t0, t1, n], ...]
     if ('end_seconds' in b) { const n = Number(b.end_seconds); if (n >= 2 && n <= 15) o.end_seconds = n; else delete o.end_seconds; }
     if ('title_seconds' in b) { const n = Number(b.title_seconds); if (n >= 1.2 && n <= 5) o.title_seconds = n; else delete o.title_seconds; }
     return o;

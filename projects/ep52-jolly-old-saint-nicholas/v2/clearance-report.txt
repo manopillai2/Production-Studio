@@ -1,0 +1,822 @@
+EP52 CLEARANCE GATE  2026-12-10T05:38  server http://localhost:5192  step 0.1s  0-179.6s  112 obstacle volumes
+RESULT: FAIL  350 violation intervals (0 exempt intentional, 404 more intervals only OFF-CAMERA)
+  joint-reversed     32 intervals, 52 samples
+  hand-flip          29 intervals, 31 samples
+  hand-twist         20 intervals, 161 samples
+  hand-behind        1 intervals, 8 samples
+  actor-object       241 intervals, 6397 samples
+  actor-actor        18 intervals, 132 samples
+  hand-own-body      9 intervals, 246 samples
+
+TOP 15 WORST (clearance categories, by depth):
+      3.3 -  105.4 s  shot  3  santa     armchair           worst 53.6 cm    @4.3s  torso
+    142.1 -  143.6 s  shot 50  santa     hearth.lintel      worst 45.7 cm    @143.4s  torso
+      1.2 -    2.6 s  shot  1  santa     hearth.lintel      worst 44.6 cm    @1.6s  torso
+    106.8 -  108.1 s  shot 39  santa     armchair           worst 27.2 cm    @107.3s  LeftUpperArm
+     94.5 -  154.0 s  shot 34  susy      bed                worst 20.4 cm    @95.0s  torso
+      1.4 -    1.9 s  shot  1  santa     hearth.mantel      worst 20.4 cm    @1.9s  head
+     90.5 -  160.4 s  shot 56  posy      nest               worst 19.6 cm    @160.1s  torso
+    142.1 -  143.6 s  shot 50  santa     hearth.mantel      worst 19.0 cm    @143.5s  torso
+     76.8 -   77.0 s  shot 28  johnny    snowdrop           worst 17.5 cm    @76.9s  torso x body 17cm; torso x rearL 13cm; LeftUpperArm x body 10cm
+      1.5 -    2.3 s  shot  1  santa     hearth.post.west   worst 17.4 cm    @1.7s  RightHand
+      0.0 -   30.1 s  shot 12  snowdrop  chair.second       worst 17.0 cm    @26.3s  body
+      1.5 -    2.3 s  shot  1  santa     hearth.post.east   worst 16.8 cm    @1.9s  LeftHand
+    175.8 -  176.5 s  shot 63  pepper    floor              worst 16.2 cm    @176.1s  frontPawR
+     89.0 -   89.4 s  shot 32  posy      susy               worst 15.9 cm    @89.3s  head x head 16cm; torso x LeftHand 11cm; torso x LeftForearm 10cm
+    142.5 -  143.5 s  shot 49  santa     hearth.post.west   worst 15.8 cm    @142.6s  LeftHand
+
+== ELBOW / KNEE BENDS THE WRONG WAY
+      8.1 -    8.1 s  shot  5  posy      RightKnee          worst +57 deg    @8.1s  RightKnee bends the wrong way 67 deg
+     50.3 -   50.3 s  shot 20  posy      RightKnee          worst +15 deg    @50.3s  RightKnee bends the wrong way 25 deg
+    163.2 -  163.2 s  shot 57  posy      LeftKnee           worst +74 deg    @163.2s  LeftKnee bends the wrong way 84 deg
+    163.3 -  163.4 s  shot 57  johnny    RightKnee          worst +70 deg    @163.3s  RightKnee bends the wrong way 80 deg
+    163.8 -  163.9 s  shot 57  johnny    RightKnee          worst +38 deg    @163.9s  RightKnee bends the wrong way 48 deg
+    164.1 -  164.2 s  shot 58  nelly     RightKnee          worst +69 deg    @164.2s  RightKnee bends the wrong way 79 deg
+    164.1 -  164.1 s  shot 58  johnny    LeftKnee           worst +29 deg    @164.1s  LeftKnee bends the wrong way 39 deg
+    164.5 -  164.6 s  shot 58  johnny    LeftKnee           worst +92 deg    @164.6s  LeftKnee bends the wrong way 102 deg
+    164.7 -  164.8 s  shot 58  nelly     RightKnee          worst +106 deg   @164.8s  RightKnee bends the wrong way 116 deg
+    165.0 -  165.1 s  shot 58  nelly     LeftKnee           worst +109 deg   @165.1s  LeftKnee bends the wrong way 119 deg
+    165.3 -  165.4 s  shot 58  susy      RightKnee          worst +133 deg   @165.3s  RightKnee bends the wrong way 143 deg
+    165.3 -  165.4 s  shot 58  nelly     RightKnee          worst +110 deg   @165.4s  RightKnee bends the wrong way 120 deg
+    165.6 -  165.7 s  shot 58  nelly     LeftKnee           worst +102 deg   @165.7s  LeftKnee bends the wrong way 112 deg
+    166.7 -  166.8 s  shot 59  johnny    RightKnee          worst +25 deg    @166.7s  RightKnee bends the wrong way 35 deg
+    166.9 -  167.0 s  shot 59  johnny    LeftKnee           worst +44 deg    @167.0s  LeftKnee bends the wrong way 54 deg
+    167.7 -  167.8 s  shot 59  nelly     RightKnee          worst +69 deg    @167.8s  RightKnee bends the wrong way 79 deg
+    168.0 -  168.0 s  shot 59  nelly     LeftKnee           worst +1 deg     @168.0s  LeftKnee bends the wrong way 11 deg
+    168.2 -  168.2 s  shot 60  nelly     LeftKnee           worst +129 deg   @168.2s  LeftKnee bends the wrong way 139 deg
+    168.4 -  168.4 s  shot 60  susy      LeftKnee           worst +103 deg   @168.4s  LeftKnee bends the wrong way 113 deg
+    168.4 -  168.4 s  shot 60  posy      RightKnee          worst +1 deg     @168.4s  RightKnee bends the wrong way 11 deg
+    168.6 -  168.7 s  shot 60  susy      RightKnee          worst +112 deg   @168.7s  RightKnee bends the wrong way 122 deg
+    168.6 -  168.6 s  shot 60  posy      LeftKnee           worst +5 deg     @168.6s  LeftKnee bends the wrong way 15 deg
+    168.8 -  168.9 s  shot 60  posy      RightKnee          worst +9 deg     @168.9s  RightKnee bends the wrong way 19 deg
+    168.9 -  169.1 s  shot 60  susy      LeftKnee           worst +128 deg   @169.1s  LeftKnee bends the wrong way 138 deg
+    169.2 -  169.3 s  shot 60  posy      RightKnee          worst +134 deg   @169.3s  RightKnee bends the wrong way 144 deg
+    169.4 -  169.4 s  shot 60  johnny    RightKnee          worst +88 deg    @169.4s  RightKnee bends the wrong way 98 deg
+    169.4 -  169.5 s  shot 60  posy      LeftKnee           worst +50 deg    @169.4s  LeftKnee bends the wrong way 60 deg
+    169.6 -  169.7 s  shot 60  johnny    LeftKnee           worst +23 deg    @169.7s  LeftKnee bends the wrong way 33 deg
+    169.9 -  169.9 s  shot 60  johnny    RightKnee          worst +82 deg    @169.9s  RightKnee bends the wrong way 92 deg
+    170.3 -  170.4 s  shot 60  susy      RightKnee          worst +64 deg    @170.3s  RightKnee bends the wrong way 74 deg
+    170.8 -  170.8 s  shot 60  posy      RightKnee          worst +11 deg    @170.8s  RightKnee bends the wrong way 21 deg
+    170.9 -  170.9 s  shot 60  posy      LeftKnee           worst +1 deg     @170.9s  LeftKnee bends the wrong way 11 deg
+
+== PALM SNAPS OVER (turn above 60 deg in one 0.1 s step = hand flips/pops)
+      7.6 -    7.6 s  shot  4  posy      LeftHand           worst +32 deg    @7.6s  palm turns 92 deg in one 0.1s step
+      7.6 -    7.6 s  shot  4  posy      RightHand          worst +32 deg    @7.6s  palm turns 92 deg in one 0.1s step
+      8.7 -    8.7 s  shot  5  posy      LeftHand           worst +6 deg     @8.7s  palm turns 66 deg in one 0.1s step
+     10.6 -   10.7 s  shot  6  posy      RightHand          worst +11 deg    @10.6s  palm turns 71 deg in one 0.1s step
+     15.3 -   15.3 s  shot  8  santa     RightHand          worst +2 deg     @15.3s  palm turns 62 deg in one 0.1s step
+     16.3 -   16.4 s  shot  9  johnny    RightHand          worst +78 deg    @16.4s  palm turns 138 deg in one 0.1s step
+     16.4 -   16.4 s  shot  9  johnny    LeftHand           worst +85 deg    @16.4s  palm turns 145 deg in one 0.1s step
+     36.1 -   36.1 s  shot 15  posy      RightHand          worst +55 deg    @36.1s  palm turns 115 deg in one 0.1s step
+     37.9 -   37.9 s  shot 16  posy      RightHand          worst +76 deg    @37.9s  palm turns 136 deg in one 0.1s step
+     37.9 -   37.9 s  shot 16  posy      LeftHand           worst +66 deg    @37.9s  palm turns 126 deg in one 0.1s step
+     42.9 -   42.9 s  shot 17  nelly     RightHand          worst +14 deg    @42.9s  palm turns 74 deg in one 0.1s step
+     87.8 -   87.8 s  shot 31  posy      LeftHand           worst +10 deg    @87.8s  palm turns 70 deg in one 0.1s step
+    171.4 -  171.4 s  shot 60  susy      LeftHand           worst +11 deg    @171.4s  palm turns 71 deg in one 0.1s step
+    174.2 -  174.2 s  shot 62  susy      LeftHand           worst +62 deg    @174.2s  palm turns 122 deg in one 0.1s step
+    174.6 -  174.6 s  shot 62  susy      LeftHand           worst +28 deg    @174.6s  palm turns 88 deg in one 0.1s step
+    174.9 -  174.9 s  shot 62  susy      LeftHand           worst +5 deg     @174.9s  palm turns 65 deg in one 0.1s step
+    175.3 -  175.3 s  shot 62  susy      LeftHand           worst +37 deg    @175.3s  palm turns 97 deg in one 0.1s step
+    175.6 -  175.6 s  shot 62  susy      LeftHand           worst +66 deg    @175.6s  palm turns 126 deg in one 0.1s step
+    176.0 -  176.0 s  shot 63  susy      LeftHand           worst +27 deg    @176.0s  palm turns 87 deg in one 0.1s step
+    176.3 -  176.3 s  shot 63  susy      LeftHand           worst +7 deg     @176.3s  palm turns 67 deg in one 0.1s step
+    176.7 -  176.7 s  shot 63  susy      LeftHand           worst +37 deg    @176.7s  palm turns 97 deg in one 0.1s step
+    177.0 -  177.0 s  shot 63  susy      LeftHand           worst +75 deg    @177.0s  palm turns 135 deg in one 0.1s step
+    177.4 -  177.4 s  shot 63  susy      LeftHand           worst +26 deg    @177.4s  palm turns 86 deg in one 0.1s step
+    177.7 -  177.7 s  shot 63  susy      LeftHand           worst +7 deg     @177.7s  palm turns 67 deg in one 0.1s step
+    178.1 -  178.1 s  shot 63  susy      LeftHand           worst +39 deg    @178.1s  palm turns 99 deg in one 0.1s step
+    178.4 -  178.4 s  shot 63  susy      LeftHand           worst +78 deg    @178.4s  palm turns 138 deg in one 0.1s step
+    178.8 -  178.8 s  shot 63  susy      LeftHand           worst +26 deg    @178.8s  palm turns 86 deg in one 0.1s step
+    179.1 -  179.1 s  shot 63  susy      LeftHand           worst +8 deg     @179.1s  palm turns 68 deg in one 0.1s step
+    179.5 -  179.5 s  shot 63  susy      LeftHand           worst +39 deg    @179.5s  palm turns 99 deg in one 0.1s step
+
+== FOREARM+HAND TWIST BEYOND 100 DEG
+      2.0 -    2.5 s  shot  2  santa     LeftHand           worst +67 deg    @2.0s  forearm+hand twist -167 deg
+      2.0 -    2.5 s  shot  2  santa     RightHand          worst +62 deg    @2.4s  forearm+hand twist 162 deg
+     10.6 -   10.8 s  shot  6  posy      RightHand          worst +66 deg    @10.7s  forearm+hand twist 166 deg
+     12.6 -   13.9 s  shot  7  posy      RightHand          worst +37 deg    @12.7s  forearm+hand twist 137 deg
+     17.1 -   17.4 s  shot  9  johnny    LeftHand           worst +17 deg    @17.4s  forearm+hand twist -117 deg
+     28.6 -   29.1 s  shot 13  posy      LeftHand           worst +8 deg     @29.0s  forearm+hand twist 108 deg
+     37.9 -   37.9 s  shot 16  posy      LeftHand           worst +32 deg    @37.9s  forearm+hand twist -132 deg
+     37.9 -   38.0 s  shot 16  posy      RightHand          worst +27 deg    @37.9s  forearm+hand twist 127 deg
+     42.1 -   42.8 s  shot 17  nelly     RightHand          worst +42 deg    @42.6s  forearm+hand twist 142 deg
+     42.1 -   42.8 s  shot 17  nelly     LeftHand           worst +41 deg    @42.6s  forearm+hand twist -141 deg
+     55.1 -   56.8 s  shot 22  johnny    LeftHand           worst +40 deg    @56.5s  forearm+hand twist -140 deg
+     55.1 -   56.8 s  shot 22  johnny    RightHand          worst +40 deg    @56.5s  forearm+hand twist 140 deg
+     77.1 -   78.1 s  shot 28  posy      LeftHand           worst +16 deg    @77.4s  forearm+hand twist -116 deg
+     77.1 -   78.1 s  shot 28  posy      RightHand          worst +11 deg    @77.2s  forearm+hand twist 111 deg
+     87.3 -   87.6 s  shot 31  posy      LeftHand           worst +63 deg    @87.4s  forearm+hand twist -163 deg
+     87.4 -   87.4 s  shot 31  posy      RightHand          worst +5 deg     @87.4s  forearm+hand twist 105 deg
+    104.2 -  105.1 s  shot 38  santa     LeftHand           worst +27 deg    @105.0s  forearm+hand twist -126 deg
+    104.3 -  105.2 s  shot 38  santa     RightHand          worst +32 deg    @105.1s  forearm+hand twist 132 deg
+    141.8 -  143.6 s  shot 49  santa     RightHand          worst +68 deg    @142.3s  forearm+hand twist 168 deg
+    168.9 -  168.9 s  shot 60  johnny    LeftHand           worst +6 deg     @168.9s  forearm+hand twist -106 deg
+
+== HAND FAR BEHIND THE BODY (arm swung backwards)
+    105.9 -  106.6 s  shot 39  santa     LeftHand           worst +0.55 arm  @106.5s  hand 0.854 arm lengths behind the shoulder plane
+
+== ACTOR THROUGH FURNITURE / SCENERY (cm into the volume)
+-- armchair  (4 intervals)
+      3.3 -  105.4 s  shot  3  santa     armchair           worst 53.6 cm    @4.3s  torso
+    106.0 -  106.1 s  shot 39  santa     armchair           worst 7.5 cm     @106.0s  LeftHand
+    106.3 -  106.6 s  shot 39  santa     armchair           worst 13.4 cm    @106.5s  LeftHand
+    106.8 -  108.1 s  shot 39  santa     armchair           worst 27.2 cm    @107.3s  LeftUpperArm
+-- hearth.lintel  (2 intervals)
+      1.2 -    2.6 s  shot  1  santa     hearth.lintel      worst 44.6 cm    @1.6s  torso
+    142.1 -  143.6 s  shot 50  santa     hearth.lintel      worst 45.7 cm    @143.4s  torso
+-- bed  (1 intervals)
+     94.5 -  154.0 s  shot 34  susy      bed                worst 20.4 cm    @95.0s  torso
+-- hearth.mantel  (2 intervals)
+      1.4 -    1.9 s  shot  1  santa     hearth.mantel      worst 20.4 cm    @1.9s  head
+    142.1 -  143.6 s  shot 50  santa     hearth.mantel      worst 19.0 cm    @143.5s  torso
+-- nest  (1 intervals)
+     90.5 -  160.4 s  shot 56  posy      nest               worst 19.6 cm    @160.1s  torso
+-- hearth.post.west  (3 intervals)
+      1.5 -    2.3 s  shot  1  santa     hearth.post.west   worst 17.4 cm    @1.7s  RightHand
+      2.6 -    2.7 s  shot  2  santa     hearth.post.west   worst 8.1 cm     @2.7s  RightHand
+    142.5 -  143.5 s  shot 49  santa     hearth.post.west   worst 15.8 cm    @142.6s  LeftHand
+-- chair.second  (1 intervals)
+      0.0 -   30.1 s  shot 12  snowdrop  chair.second       worst 17.0 cm    @26.3s  body
+-- hearth.post.east  (1 intervals)
+      1.5 -    2.3 s  shot  1  santa     hearth.post.east   worst 16.8 cm    @1.9s  LeftHand
+-- floor  (213 intervals)
+      2.1 -    2.1 s  shot  2  posy      floor              worst 4.4 cm     @2.1s  LeftFoot
+      2.2 -   10.1 s  shot  2  pepper    floor              worst 4.4 cm     @2.8s  rearPawL
+      2.4 -    2.4 s  shot  2  posy      floor              worst 6.1 cm     @2.4s  RightFoot
+      2.6 -    2.6 s  shot  2  posy      floor              worst 5.0 cm     @2.6s  LeftFoot
+      2.9 -    2.9 s  shot  2  posy      floor              worst 5.2 cm     @2.9s  LeftFoot
+      3.1 -    3.1 s  shot  2  santa     floor              worst 8.1 cm     @3.1s  LeftFoot
+      3.1 -    3.1 s  shot  2  posy      floor              worst 5.2 cm     @3.1s  RightFoot
+      3.3 -    3.3 s  shot  2  santa     floor              worst 8.1 cm     @3.3s  RightFoot
+      3.3 -    3.3 s  shot  2  posy      floor              worst 5.2 cm     @3.3s  LeftFoot
+      3.5 -    3.5 s  shot  3  posy      floor              worst 5.2 cm     @3.5s  RightFoot
+      3.5 -    3.5 s  shot  3  santa     floor              worst 4.8 cm     @3.5s  LeftFoot
+      3.7 -    3.7 s  shot  3  posy      floor              worst 5.2 cm     @3.7s  LeftFoot
+      3.9 -    3.9 s  shot  3  posy      floor              worst 6.1 cm     @3.9s  RightFoot
+      4.1 -    4.2 s  shot  3  posy      floor              worst 5.2 cm     @4.2s  RightFoot
+      4.4 -    4.4 s  shot  3  posy      floor              worst 5.2 cm     @4.4s  LeftFoot
+      4.6 -    4.6 s  shot  3  posy      floor              worst 5.2 cm     @4.6s  RightFoot
+      4.8 -    4.8 s  shot  3  posy      floor              worst 5.2 cm     @4.8s  LeftFoot
+      5.0 -    5.0 s  shot  3  posy      floor              worst 5.2 cm     @5.0s  RightFoot
+      5.2 -    5.2 s  shot  3  posy      floor              worst 5.2 cm     @5.2s  LeftFoot
+      5.4 -    5.4 s  shot  3  posy      floor              worst 5.1 cm     @5.4s  RightFoot
+      5.6 -    5.7 s  shot  3  posy      floor              worst 5.2 cm     @5.7s  RightFoot
+      5.9 -    5.9 s  shot  3  posy      floor              worst 5.2 cm     @5.9s  LeftFoot
+      6.1 -    6.1 s  shot  3  posy      floor              worst 5.2 cm     @6.1s  RightFoot
+     15.9 -   16.0 s  shot  9  johnny    floor              worst 6.1 cm     @15.9s  RightFoot
+     18.1 -   18.2 s  shot  9  johnny    floor              worst 6.2 cm     @18.2s  LeftFoot
+     18.4 -   18.7 s  shot 10  johnny    floor              worst 6.4 cm     @18.7s  LeftFoot
+     36.1 -   36.2 s  shot 15  susy      floor              worst 5.5 cm     @36.1s  LeftFoot
+     38.8 -   38.9 s  shot 16  nelly     floor              worst 5.7 cm     @38.8s  RightFoot
+     39.1 -   39.1 s  shot 16  nelly     floor              worst 5.7 cm     @39.1s  LeftFoot
+     39.2 -   39.2 s  shot 17  johnny    floor              worst 6.2 cm     @39.2s  LeftFoot
+     39.3 -   39.4 s  shot 17  nelly     floor              worst 6.5 cm     @39.4s  RightFoot
+     39.4 -   39.5 s  shot 17  johnny    floor              worst 6.2 cm     @39.4s  RightFoot
+     39.7 -   39.7 s  shot 17  johnny    floor              worst 6.2 cm     @39.7s  LeftFoot
+     39.9 -   39.9 s  shot 17  johnny    floor              worst 6.2 cm     @39.9s  RightFoot
+     40.2 -   40.2 s  shot 17  johnny    floor              worst 6.2 cm     @40.2s  LeftFoot
+     40.4 -   40.4 s  shot 17  johnny    floor              worst 6.2 cm     @40.4s  RightFoot
+     40.7 -   40.7 s  shot 17  johnny    floor              worst 7.4 cm     @40.7s  LeftFoot
+     40.9 -   40.9 s  shot 17  johnny    floor              worst 6.2 cm     @40.9s  RightFoot
+     41.1 -   41.2 s  shot 17  johnny    floor              worst 6.2 cm     @41.1s  LeftFoot
+     41.4 -   41.4 s  shot 17  johnny    floor              worst 6.2 cm     @41.4s  RightFoot
+     41.6 -   41.6 s  shot 17  johnny    floor              worst 6.2 cm     @41.6s  LeftFoot
+     41.9 -   41.9 s  shot 17  johnny    floor              worst 6.2 cm     @41.9s  RightFoot
+     42.1 -   42.1 s  shot 17  johnny    floor              worst 6.2 cm     @42.1s  LeftFoot
+     42.4 -   42.4 s  shot 17  johnny    floor              worst 6.2 cm     @42.4s  RightFoot
+     42.6 -   42.6 s  shot 17  johnny    floor              worst 6.2 cm     @42.6s  LeftFoot
+     42.8 -   42.9 s  shot 17  johnny    floor              worst 6.2 cm     @42.8s  RightFoot
+     43.1 -   43.1 s  shot 17  johnny    floor              worst 6.2 cm     @43.1s  LeftFoot
+     44.5 -   44.6 s  shot 18  johnny    floor              worst 6.2 cm     @44.5s  LeftFoot
+     44.8 -   44.8 s  shot 18  johnny    floor              worst 6.2 cm     @44.8s  RightFoot
+     45.0 -   45.0 s  shot 18  johnny    floor              worst 4.4 cm     @45.0s  LeftFoot
+     50.1 -   50.1 s  shot 20  nelly     floor              worst 5.1 cm     @50.1s  LeftFoot
+     50.4 -   50.4 s  shot 20  nelly     floor              worst 5.7 cm     @50.4s  RightFoot
+     56.7 -   56.7 s  shot 22  nelly     floor              worst 5.9 cm     @56.7s  LeftFoot
+     58.9 -   59.0 s  shot 22  johnny    floor              worst 6.2 cm     @59.0s  LeftFoot
+     59.2 -   59.2 s  shot 22  johnny    floor              worst 6.2 cm     @59.2s  RightFoot
+     59.4 -   59.4 s  shot 23  johnny    floor              worst 6.2 cm     @59.4s  LeftFoot
+     59.6 -   59.6 s  shot 23  johnny    floor              worst 6.2 cm     @59.6s  RightFoot
+     59.8 -   59.8 s  shot 23  johnny    floor              worst 6.2 cm     @59.8s  LeftFoot
+     60.0 -   60.0 s  shot 23  johnny    floor              worst 6.2 cm     @60.0s  RightFoot
+     60.2 -   60.2 s  shot 23  johnny    floor              worst 6.2 cm     @60.2s  LeftFoot
+     60.4 -   60.4 s  shot 23  johnny    floor              worst 6.2 cm     @60.4s  RightFoot
+     60.6 -   60.6 s  shot 23  johnny    floor              worst 6.2 cm     @60.6s  LeftFoot
+     60.8 -   60.8 s  shot 23  johnny    floor              worst 6.2 cm     @60.8s  RightFoot
+     61.0 -   61.0 s  shot 23  johnny    floor              worst 6.2 cm     @61.0s  LeftFoot
+     64.6 -   64.7 s  shot 24  johnny    floor              worst 6.2 cm     @64.6s  LeftFoot
+     65.4 -   65.4 s  shot 24  johnny    floor              worst 6.2 cm     @65.4s  LeftFoot
+     65.7 -   65.8 s  shot 24  johnny    floor              worst 6.2 cm     @65.7s  RightFoot
+     67.5 -   67.6 s  shot 25  johnny    floor              worst 6.2 cm     @67.5s  LeftFoot
+     73.4 -   73.5 s  shot 27  posy      floor              worst 4.5 cm     @73.4s  LeftFoot
+     76.5 -   76.5 s  shot 28  johnny    floor              worst 5.3 cm     @76.5s  LeftFoot
+     76.7 -   76.7 s  shot 28  johnny    floor              worst 6.2 cm     @76.7s  RightFoot
+     76.9 -   77.0 s  shot 28  johnny    floor              worst 6.2 cm     @77.0s  RightFoot
+     77.2 -   77.2 s  shot 28  johnny    floor              worst 6.2 cm     @77.2s  LeftFoot
+     78.3 -   78.3 s  shot 28  posy      floor              worst 4.3 cm     @78.3s  LeftFoot
+     79.5 -   79.6 s  shot 29  johnny    floor              worst 6.2 cm     @79.5s  LeftFoot
+     84.5 -   84.6 s  shot 30  nelly     floor              worst 5.7 cm     @84.6s  LeftFoot
+     84.8 -   84.8 s  shot 30  nelly     floor              worst 5.7 cm     @84.8s  RightFoot
+     85.0 -   85.0 s  shot 31  nelly     floor              worst 5.7 cm     @85.0s  LeftFoot
+     85.2 -   85.3 s  shot 31  nelly     floor              worst 5.7 cm     @85.2s  RightFoot
+     85.3 -   85.4 s  shot 31  johnny    floor              worst 5.8 cm     @85.4s  LeftFoot
+     85.5 -   85.5 s  shot 31  nelly     floor              worst 6.5 cm     @85.5s  LeftFoot
+     85.6 -   85.6 s  shot 31  johnny    floor              worst 6.2 cm     @85.6s  RightFoot
+     85.7 -   85.7 s  shot 31  nelly     floor              worst 5.7 cm     @85.7s  RightFoot
+     85.8 -   85.8 s  shot 31  johnny    floor              worst 6.2 cm     @85.8s  LeftFoot
+     85.9 -   85.9 s  shot 31  nelly     floor              worst 5.7 cm     @85.9s  LeftFoot
+     86.0 -   86.1 s  shot 31  johnny    floor              worst 6.2 cm     @86.0s  RightFoot
+     86.1 -   86.1 s  shot 31  nelly     floor              worst 5.7 cm     @86.1s  RightFoot
+     86.3 -   86.3 s  shot 31  nelly     floor              worst 5.7 cm     @86.3s  LeftFoot
+     86.3 -   86.3 s  shot 31  johnny    floor              worst 5.5 cm     @86.3s  LeftFoot
+     86.5 -   86.5 s  shot 31  johnny    floor              worst 6.8 cm     @86.5s  RightFoot
+     86.5 -   86.5 s  shot 31  nelly     floor              worst 5.7 cm     @86.5s  RightFoot
+     86.7 -   86.7 s  shot 31  johnny    floor              worst 6.1 cm     @86.7s  LeftFoot
+     86.7 -   86.8 s  shot 31  nelly     floor              worst 5.7 cm     @86.7s  LeftFoot
+     86.7 -   86.8 s  shot 31  susy      floor              worst 4.5 cm     @86.7s  LeftFoot
+     86.9 -   86.9 s  shot 31  johnny    floor              worst 6.2 cm     @86.9s  RightFoot
+     87.0 -   87.0 s  shot 31  nelly     floor              worst 6.4 cm     @87.0s  RightFoot
+     87.0 -   87.0 s  shot 31  susy      floor              worst 5.4 cm     @87.0s  RightFoot
+     87.1 -   87.1 s  shot 31  johnny    floor              worst 6.2 cm     @87.1s  LeftFoot
+     87.2 -   87.2 s  shot 31  nelly     floor              worst 5.7 cm     @87.2s  LeftFoot
+     87.2 -   87.2 s  shot 31  susy      floor              worst 5.5 cm     @87.2s  LeftFoot
+     87.2 -   87.2 s  shot 31  posy      floor              worst 4.1 cm     @87.2s  LeftFoot
+     87.3 -   87.3 s  shot 31  johnny    floor              worst 6.2 cm     @87.3s  RightFoot
+     87.4 -   87.4 s  shot 31  nelly     floor              worst 5.7 cm     @87.4s  RightFoot
+     87.4 -   87.5 s  shot 31  susy      floor              worst 5.5 cm     @87.5s  LeftFoot
+     87.5 -   87.5 s  shot 31  johnny    floor              worst 6.2 cm     @87.5s  LeftFoot
+     87.6 -   87.6 s  shot 31  nelly     floor              worst 5.7 cm     @87.6s  LeftFoot
+     87.7 -   87.7 s  shot 31  johnny    floor              worst 6.2 cm     @87.7s  RightFoot
+     87.7 -   87.7 s  shot 31  susy      floor              worst 5.5 cm     @87.7s  RightFoot
+     87.7 -   87.8 s  shot 31  posy      floor              worst 5.2 cm     @87.7s  RightFoot
+     87.8 -   87.8 s  shot 31  nelly     floor              worst 5.7 cm     @87.8s  RightFoot
+     87.9 -   88.2 s  shot 31  johnny    floor              worst 6.2 cm     @87.9s  LeftFoot
+     87.9 -   87.9 s  shot 31  susy      floor              worst 5.5 cm     @87.9s  LeftFoot
+     88.1 -   88.1 s  shot 31  susy      floor              worst 5.5 cm     @88.1s  RightFoot
+     88.1 -   88.2 s  shot 31  posy      floor              worst 5.2 cm     @88.1s  LeftFoot
+     88.3 -   88.3 s  shot 31  susy      floor              worst 5.5 cm     @88.3s  LeftFoot
+     88.5 -   88.6 s  shot 32  posy      floor              worst 6.0 cm     @88.6s  RightFoot
+     88.5 -   88.5 s  shot 31  susy      floor              worst 5.4 cm     @88.5s  RightFoot
+     88.7 -   88.7 s  shot 32  nelly     floor              worst 5.6 cm     @88.7s  RightFoot
+     88.9 -   88.9 s  shot 32  nelly     floor              worst 5.7 cm     @88.9s  LeftFoot
+     88.9 -   89.0 s  shot 32  posy      floor              worst 5.7 cm     @89.0s  LeftFoot
+     89.1 -   89.1 s  shot 32  nelly     floor              worst 5.7 cm     @89.1s  RightFoot
+     89.2 -   89.2 s  shot 32  susy      floor              worst 5.5 cm     @89.2s  RightFoot
+     89.3 -   89.3 s  shot 32  nelly     floor              worst 5.7 cm     @89.3s  LeftFoot
+     89.3 -   89.4 s  shot 32  posy      floor              worst 5.4 cm     @89.4s  RightFoot
+     89.4 -   89.4 s  shot 32  johnny    floor              worst 6.2 cm     @89.4s  RightFoot
+     89.4 -   89.4 s  shot 32  susy      floor              worst 5.5 cm     @89.4s  LeftFoot
+     89.5 -   89.5 s  shot 32  nelly     floor              worst 5.7 cm     @89.5s  RightFoot
+     89.6 -   89.6 s  shot 32  johnny    floor              worst 6.2 cm     @89.6s  LeftFoot
+     89.6 -   89.6 s  shot 32  susy      floor              worst 5.5 cm     @89.6s  RightFoot
+     89.7 -   89.8 s  shot 32  nelly     floor              worst 5.7 cm     @89.7s  LeftFoot
+     89.8 -   89.9 s  shot 32  johnny    floor              worst 6.2 cm     @89.8s  RightFoot
+     89.8 -   89.8 s  shot 32  susy      floor              worst 5.5 cm     @89.8s  LeftFoot
+     90.0 -   90.0 s  shot 32  nelly     floor              worst 6.1 cm     @90.0s  RightFoot
+     90.0 -   90.0 s  shot 32  susy      floor              worst 5.5 cm     @90.0s  RightFoot
+     90.1 -   90.1 s  shot 32  johnny    floor              worst 5.9 cm     @90.1s  LeftFoot
+     90.2 -   90.2 s  shot 32  nelly     floor              worst 5.6 cm     @90.2s  LeftFoot
+     90.2 -   90.2 s  shot 32  susy      floor              worst 5.4 cm     @90.2s  LeftFoot
+     90.3 -   90.3 s  shot 32  johnny    floor              worst 7.1 cm     @90.3s  RightFoot
+     90.4 -   90.4 s  shot 32  nelly     floor              worst 5.7 cm     @90.4s  RightFoot
+     90.4 -   90.4 s  shot 32  susy      floor              worst 5.3 cm     @90.4s  RightFoot
+     90.4 -   90.4 s  shot 32  posy      floor              worst 4.4 cm     @90.4s  LeftFoot
+     90.5 -   90.5 s  shot 32  johnny    floor              worst 6.2 cm     @90.5s  LeftFoot
+     90.6 -   90.6 s  shot 32  nelly     floor              worst 5.7 cm     @90.6s  LeftFoot
+     90.6 -   90.7 s  shot 32  susy      floor              worst 5.5 cm     @90.7s  RightFoot
+     90.7 -   90.7 s  shot 32  johnny    floor              worst 6.2 cm     @90.7s  RightFoot
+     90.8 -   90.8 s  shot 32  nelly     floor              worst 5.7 cm     @90.8s  RightFoot
+     90.9 -   90.9 s  shot 32  johnny    floor              worst 6.2 cm     @90.9s  LeftFoot
+     90.9 -   90.9 s  shot 32  susy      floor              worst 5.5 cm     @90.9s  LeftFoot
+     91.0 -   91.0 s  shot 33  nelly     floor              worst 5.7 cm     @91.0s  LeftFoot
+     91.1 -   91.1 s  shot 33  susy      floor              worst 5.5 cm     @91.1s  RightFoot
+     91.2 -   91.3 s  shot 33  nelly     floor              worst 5.7 cm     @91.2s  RightFoot
+     91.3 -   91.3 s  shot 33  susy      floor              worst 5.5 cm     @91.3s  LeftFoot
+     91.5 -   91.5 s  shot 33  susy      floor              worst 5.5 cm     @91.5s  RightFoot
+     91.7 -   91.7 s  shot 33  nelly     floor              worst 5.6 cm     @91.7s  RightFoot
+     91.7 -   91.7 s  shot 33  susy      floor              worst 5.4 cm     @91.7s  LeftFoot
+     91.9 -   91.9 s  shot 33  susy      floor              worst 5.9 cm     @91.9s  RightFoot
+     91.9 -   91.9 s  shot 33  nelly     floor              worst 5.7 cm     @91.9s  LeftFoot
+     92.1 -   92.1 s  shot 33  nelly     floor              worst 5.7 cm     @92.1s  RightFoot
+     92.1 -   92.2 s  shot 33  susy      floor              worst 5.5 cm     @92.2s  RightFoot
+     92.3 -   92.3 s  shot 33  nelly     floor              worst 5.7 cm     @92.3s  LeftFoot
+     92.4 -   92.4 s  shot 33  susy      floor              worst 5.5 cm     @92.4s  LeftFoot
+     92.5 -   92.5 s  shot 33  nelly     floor              worst 5.7 cm     @92.5s  RightFoot
+     92.6 -   92.6 s  shot 33  susy      floor              worst 5.5 cm     @92.6s  RightFoot
+     92.8 -   92.8 s  shot 33  susy      floor              worst 5.5 cm     @92.8s  LeftFoot
+     93.0 -   93.0 s  shot 33  susy      floor              worst 5.5 cm     @93.0s  RightFoot
+     93.2 -   93.2 s  shot 34  susy      floor              worst 5.5 cm     @93.2s  LeftFoot
+    106.7 -  107.2 s  shot 39  santa     floor              worst 8.3 cm     @107.1s  LeftFoot
+    107.5 -  107.8 s  shot 39  santa     floor              worst 8.1 cm     @107.5s  RightFoot
+    108.2 -  108.5 s  shot 39  santa     floor              worst 8.1 cm     @108.2s  LeftFoot
+    108.8 -  109.2 s  shot 39  santa     floor              worst 8.3 cm     @109.1s  RightFoot
+    109.5 -  109.8 s  shot 40  santa     floor              worst 8.1 cm     @109.5s  LeftFoot
+    113.9 -  114.2 s  shot 41  santa     floor              worst 8.1 cm     @114.2s  LeftFoot
+    120.5 -  120.8 s  shot 43  santa     floor              worst 8.1 cm     @120.8s  LeftFoot
+    163.3 -  163.3 s  shot 57  johnny    floor              worst 4.5 cm     @163.3s  LeftFoot
+    163.5 -  163.5 s  shot 57  posy      floor              worst 4.2 cm     @163.5s  LeftFoot
+    163.7 -  163.7 s  shot 57  johnny    floor              worst 5.0 cm     @163.7s  RightFoot
+    164.1 -  164.1 s  shot 58  johnny    floor              worst 6.2 cm     @164.1s  RightFoot
+    164.2 -  164.2 s  shot 58  nelly     floor              worst 4.6 cm     @164.2s  LeftFoot
+    164.4 -  164.4 s  shot 58  johnny    floor              worst 6.2 cm     @164.4s  LeftFoot
+    164.6 -  164.6 s  shot 58  johnny    floor              worst 6.2 cm     @164.6s  RightFoot
+    164.6 -  164.6 s  shot 58  nelly     floor              worst 4.6 cm     @164.6s  RightFoot
+    164.8 -  164.9 s  shot 58  nelly     floor              worst 5.7 cm     @164.8s  LeftFoot
+    165.1 -  165.1 s  shot 58  nelly     floor              worst 5.7 cm     @165.1s  RightFoot
+    165.4 -  165.4 s  shot 58  nelly     floor              worst 5.7 cm     @165.4s  LeftFoot
+    165.4 -  165.4 s  shot 58  susy      floor              worst 4.3 cm     @165.4s  LeftFoot
+    165.7 -  165.7 s  shot 58  susy      floor              worst 5.5 cm     @165.7s  RightFoot
+    166.6 -  166.6 s  shot 59  johnny    floor              worst 4.8 cm     @166.6s  RightFoot
+    166.8 -  166.8 s  shot 59  johnny    floor              worst 6.2 cm     @166.8s  LeftFoot
+    167.0 -  167.1 s  shot 59  johnny    floor              worst 6.2 cm     @167.0s  RightFoot
+    167.3 -  167.3 s  shot 59  johnny    floor              worst 6.2 cm     @167.3s  LeftFoot
+    168.4 -  168.4 s  shot 60  posy      floor              worst 5.4 cm     @168.4s  RightFoot
+    168.5 -  168.5 s  shot 60  susy      floor              worst 4.6 cm     @168.5s  RightFoot
+    168.6 -  168.6 s  shot 60  posy      floor              worst 4.9 cm     @168.6s  LeftFoot
+    168.7 -  168.7 s  shot 60  susy      floor              worst 5.5 cm     @168.7s  LeftFoot
+    168.8 -  168.8 s  shot 60  posy      floor              worst 4.4 cm     @168.8s  RightFoot
+    169.4 -  169.4 s  shot 60  johnny    floor              worst 4.8 cm     @169.4s  LeftFoot
+    169.5 -  169.5 s  shot 60  posy      floor              worst 5.2 cm     @169.5s  RightFoot
+    169.7 -  169.7 s  shot 60  johnny    floor              worst 6.2 cm     @169.7s  RightFoot
+    169.7 -  169.7 s  shot 60  nelly     floor              worst 4.6 cm     @169.7s  LeftFoot
+    169.9 -  169.9 s  shot 60  johnny    floor              worst 6.2 cm     @169.9s  LeftFoot
+    169.9 -  169.9 s  shot 60  nelly     floor              worst 5.7 cm     @169.9s  RightFoot
+    170.2 -  170.2 s  shot 60  nelly     floor              worst 5.7 cm     @170.2s  RightFoot
+    170.5 -  170.5 s  shot 60  nelly     floor              worst 5.7 cm     @170.5s  RightFoot
+    170.7 -  170.9 s  shot 60  susy      floor              worst 6.4 cm     @170.8s  RightFoot
+    170.8 -  170.8 s  shot 60  nelly     floor              worst 5.7 cm     @170.8s  RightFoot
+    170.9 -  170.9 s  shot 60  posy      floor              worst 4.5 cm     @170.9s  LeftFoot
+    171.1 -  171.1 s  shot 60  nelly     floor              worst 5.7 cm     @171.1s  RightFoot
+    171.1 -  171.2 s  shot 60  susy      floor              worst 5.5 cm     @171.2s  LeftFoot
+    171.2 -  171.3 s  shot 60  posy      floor              worst 5.2 cm     @171.2s  RightFoot
+    171.4 -  171.4 s  shot 60  nelly     floor              worst 5.7 cm     @171.4s  RightFoot
+    171.5 -  171.5 s  shot 61  susy      floor              worst 5.5 cm     @171.5s  LeftFoot
+    175.8 -  176.5 s  shot 63  pepper    floor              worst 16.2 cm    @176.1s  frontPawR
+    177.3 -  177.3 s  shot 63  pepper    floor              worst 15.0 cm    @177.3s  rearPawR
+-- hallBench  (2 intervals)
+      0.0 -   14.7 s  shot  8  johnny    hallBench          worst 14.3 cm    @14.6s  torso
+     92.8 -  154.3 s  shot 54  johnny    hallBench          worst 15.4 cm    @154.2s  torso
+-- porch.bucket  (2 intervals)
+    170.1 -  179.5 s  shot 60  johnny    porch.bucket       worst 8.4 cm     @170.3s  LeftHand
+    174.3 -  174.5 s  shot 62  pepper    porch.bucket       worst 14.0 cm    @174.4s  body
+-- basket  (2 intervals)
+      0.0 -   11.0 s  shot  2  pepper    basket             worst 11.8 cm    @2.1s  body
+     51.4 -  154.8 s  shot 22  pepper    basket             worst 11.8 cm    @57.6s  body
+-- wall.south.east  (2 intervals)
+      0.0 -    6.7 s  shot  1  johnny    wall.south.east    worst 9.9 cm     @1.2s  head
+     93.0 -  154.2 s  shot 34  johnny    wall.south.east    worst 10.2 cm    @93.9s  head
+-- kitchenTable  (1 intervals)
+     93.4 -  154.0 s  shot 44  nelly     kitchenTable       worst 7.3 cm     @123.8s  RightFoot
+-- stool  (2 intervals)
+      3.2 -    3.3 s  shot  2  santa     stool              worst 4.0 cm     @3.2s  LeftShin
+    108.5 -  108.7 s  shot 39  santa     stool              worst 5.0 cm     @108.5s  LeftThigh
+-- tree  (1 intervals)
+    163.5 -  163.5 s  shot 57  johnny    tree               worst 4.0 cm     @163.5s  LeftHand
+-- partition.c  (1 intervals)
+     91.5 -   91.5 s  shot 33  snowdrop  partition.c        worst 2.6 cm     @91.5s  frontPawL
+
+== ACTOR THROUGH ACTOR (capsule overlap)
+     51.1 -   54.9 s  shot 21  nelly     johnny             worst 5.1 cm     @54.9s  LeftHand x RightHand 5cm
+     76.8 -   77.0 s  shot 28  johnny    snowdrop           worst 17.5 cm    @76.9s  torso x body 17cm; torso x rearL 13cm; LeftUpperArm x body 10cm
+     77.8 -   78.6 s  shot 28  posy      johnny             worst 11.2 cm    @78.5s  head x RightHand 11cm; head x RightForearm 11cm; torso x RightHand 7cm
+     89.0 -   89.4 s  shot 32  posy      susy               worst 15.9 cm    @89.3s  head x head 16cm; torso x LeftHand 11cm; torso x LeftForearm 10cm
+    158.1 -  158.3 s  shot 55  johnny    snowdrop           worst 9.5 cm     @158.3s  LeftHand x body 9cm; LeftForearm x head 8cm; LeftHand x head 5cm
+    163.6 -  163.6 s  shot 57  nelly     johnny             worst 9.6 cm     @163.6s  LeftHand x head 10cm; RightHand x head 7cm
+    171.3 -  171.5 s  shot 61  nelly     johnny             worst 5.7 cm     @171.5s  LeftUpperArm x RightForearm 6cm; LeftForearm x RightForearm 4cm; head x head 2cm
+    172.0 -  174.4 s  shot 61  nelly     johnny             worst 4.8 cm     @173.6s  LeftHand x RightHand 5cm; LeftForearm x RightForearm 2cm
+    174.2 -  174.2 s  shot 62  posy      pepper             worst 3.8 cm     @174.2s  RightFoot x frontPawL 4cm
+    174.3 -  174.4 s  shot 62  johnny    pepper             worst 8.9 cm     @174.3s  LeftHand x head 9cm; LeftHand x body 8cm; LeftHand x neck 7cm
+    174.7 -  174.7 s  shot 62  posy      susy               worst 4.7 cm     @174.7s  RightHand x LeftHand 5cm; RightHand x LeftForearm 4cm
+    175.4 -  175.4 s  shot 62  posy      susy               worst 4.4 cm     @175.4s  RightHand x LeftHand 4cm
+    176.1 -  176.1 s  shot 63  posy      susy               worst 4.7 cm     @176.1s  RightHand x LeftHand 5cm; RightHand x LeftForearm 4cm
+    176.2 -  179.5 s  shot 63  nelly     johnny             worst 4.8 cm     @179.5s  LeftHand x RightHand 5cm; LeftForearm x RightForearm 2cm
+    176.8 -  176.8 s  shot 63  posy      susy               worst 4.5 cm     @176.8s  RightHand x LeftHand 4cm
+    177.5 -  177.5 s  shot 63  posy      susy               worst 4.7 cm     @177.5s  RightHand x LeftHand 5cm; RightHand x LeftForearm 4cm
+    178.2 -  178.2 s  shot 63  posy      susy               worst 4.5 cm     @178.2s  RightHand x LeftHand 5cm
+    178.9 -  178.9 s  shot 63  posy      susy               worst 4.7 cm     @178.9s  RightHand x LeftHand 5cm; RightHand x LeftForearm 4cm
+
+== HAND / FOREARM THROUGH OWN BODY OR HEAD
+      9.9 -   24.3 s  shot  8  posy      head               worst 8.6 cm     @14.7s  LeftHand
+     15.4 -   16.7 s  shot  8  santa     torso              worst 7.3 cm     @15.5s  RightHand
+     16.3 -   16.3 s  shot  9  johnny    torso              worst 6.8 cm     @16.3s  RightHand
+     25.3 -   28.4 s  shot 12  posy      head               worst 8.3 cm     @26.1s  LeftHand
+     29.3 -   31.2 s  shot 13  posy      head               worst 8.3 cm     @30.4s  LeftHand
+     55.2 -   56.6 s  shot 21  santa     torso              worst 7.0 cm     @55.4s  RightForearm
+     74.6 -   75.6 s  shot 27  posy      torso              worst 3.7 cm     @74.9s  RightHand
+     87.2 -   87.7 s  shot 31  posy      torso              worst 10.6 cm    @87.3s  LeftForearm
+    106.1 -  106.2 s  shot 39  santa     torso              worst 9.3 cm     @106.2s  LeftForearm
+
+== OFF-CAMERA ONLY (the contact point is outside the frame of the shot camera; not counted as FAIL)
+      6.3 -    6.3 s  shot  4  posy      floor              worst 5.2 cm     @6.3s  LeftFoot
+      6.5 -    6.5 s  shot  4  posy      floor              worst 5.2 cm     @6.5s  RightFoot
+      6.7 -    6.7 s  shot  4  posy      floor              worst 5.2 cm     @6.7s  LeftFoot
+      6.9 -    6.9 s  shot  4  posy      floor              worst 5.1 cm     @6.9s  RightFoot
+      7.1 -    7.1 s  shot  4  posy      floor              worst 5.2 cm     @7.1s  LeftFoot
+      7.5 -    7.6 s  shot  4  nelly     floor              worst 5.1 cm     @7.6s  LeftFoot
+      7.8 -    8.4 s  shot  5  nelly     partition.b        worst 9.0 cm     @8.1s  head
+      7.9 -    7.9 s  shot  4  nelly     floor              worst 5.7 cm     @7.9s  RightFoot
+      8.1 -    8.2 s  shot  5  nelly     floor              worst 5.7 cm     @8.1s  LeftFoot
+      8.4 -    8.4 s  shot  5  nelly     floor              worst 5.7 cm     @8.4s  RightFoot
+      8.6 -    8.7 s  shot  5  nelly     floor              worst 5.7 cm     @8.6s  LeftFoot
+      8.9 -    8.9 s  shot  5  nelly     floor              worst 5.7 cm     @8.9s  RightFoot
+      9.1 -    9.2 s  shot  5  nelly     floor              worst 5.7 cm     @9.1s  LeftFoot
+      9.4 -    9.4 s  shot  5  nelly     floor              worst 5.7 cm     @9.4s  RightFoot
+      9.6 -    9.7 s  shot  5  nelly     floor              worst 5.7 cm     @9.6s  LeftFoot
+      9.9 -    9.9 s  shot  6  nelly     floor              worst 5.7 cm     @9.9s  RightFoot
+     10.1 -   10.2 s  shot  6  nelly     floor              worst 5.7 cm     @10.1s  LeftFoot
+     10.4 -   10.4 s  shot  6  nelly     floor              worst 5.7 cm     @10.4s  RightFoot
+     10.6 -   10.7 s  shot  6  nelly     floor              worst 5.7 cm     @10.6s  LeftFoot
+     10.9 -   10.9 s  shot  6  nelly     floor              worst 5.7 cm     @10.9s  RightFoot
+     11.1 -   11.2 s  shot  6  nelly     floor              worst 5.7 cm     @11.1s  LeftFoot
+     11.4 -   11.4 s  shot  6  nelly     floor              worst 5.7 cm     @11.4s  RightFoot
+     11.6 -   11.7 s  shot  6  nelly     floor              worst 5.7 cm     @11.6s  LeftFoot
+     11.9 -   11.9 s  shot  6  nelly     floor              worst 5.7 cm     @11.9s  RightFoot
+     12.1 -   12.1 s  shot  7  nelly     floor              worst 4.0 cm     @12.1s  LeftFoot
+     13.9 -   14.5 s  shot  7  johnny    wall.south.east    worst 9.4 cm     @14.2s  head
+     15.2 -   15.2 s  shot  8  johnny    floor              worst 5.1 cm     @15.2s  LeftFoot
+     15.5 -   15.5 s  shot  8  johnny    floor              worst 6.1 cm     @15.5s  RightFoot
+     15.7 -   15.7 s  shot  8  johnny    floor              worst 7.0 cm     @15.7s  LeftFoot
+     18.9 -   18.9 s  shot 10  johnny    floor              worst 6.2 cm     @18.9s  RightFoot
+     19.1 -   19.1 s  shot 10  johnny    floor              worst 6.2 cm     @19.1s  LeftFoot
+     19.3 -   19.3 s  shot 10  johnny    floor              worst 6.2 cm     @19.3s  RightFoot
+     20.0 -   20.1 s  shot 10  nelly     floor              worst 5.2 cm     @20.0s  LeftFoot
+     20.3 -   20.3 s  shot 10  nelly     floor              worst 5.7 cm     @20.3s  RightFoot
+     20.6 -   20.6 s  shot 10  nelly     floor              worst 5.6 cm     @20.6s  LeftFoot
+     20.8 -   20.9 s  shot 10  nelly     floor              worst 5.7 cm     @20.8s  RightFoot
+     21.1 -   21.1 s  shot 10  nelly     floor              worst 5.7 cm     @21.1s  LeftFoot
+     21.3 -   21.4 s  shot 10  nelly     floor              worst 5.9 cm     @21.4s  RightFoot
+     21.6 -   21.6 s  shot 10  nelly     floor              worst 5.7 cm     @21.6s  LeftFoot
+     21.9 -   21.9 s  shot 10  nelly     floor              worst 5.6 cm     @21.9s  RightFoot
+     22.1 -   22.2 s  shot 10  nelly     floor              worst 5.7 cm     @22.1s  LeftFoot
+     22.4 -   22.4 s  shot 11  nelly     floor              worst 5.7 cm     @22.4s  RightFoot
+     22.6 -   22.7 s  shot 11  nelly     floor              worst 6.2 cm     @22.7s  LeftFoot
+     22.9 -   22.9 s  shot 11  nelly     floor              worst 5.7 cm     @22.9s  RightFoot
+     22.9 -   23.0 s  shot 11  susy      floor              worst 4.8 cm     @23.0s  LeftFoot
+     23.2 -   23.2 s  shot 11  nelly     floor              worst 5.6 cm     @23.2s  LeftFoot
+     23.2 -   23.2 s  shot 11  susy      floor              worst 5.5 cm     @23.2s  RightFoot
+     23.4 -   23.4 s  shot 11  susy      floor              worst 5.5 cm     @23.4s  LeftFoot
+     23.5 -   23.5 s  shot 11  nelly     floor              worst 4.6 cm     @23.5s  RightFoot
+     23.6 -   23.6 s  shot 11  susy      floor              worst 5.4 cm     @23.6s  RightFoot
+     23.7 -   23.7 s  shot 11  nelly     floor              worst 5.7 cm     @23.7s  LeftFoot
+     23.8 -   24.4 s  shot 11  nelly     partition.b        worst 9.8 cm     @24.0s  RightHand
+     23.8 -   23.8 s  shot 11  susy      floor              worst 5.4 cm     @23.8s  LeftFoot
+     23.9 -   24.0 s  shot 11  nelly     floor              worst 6.4 cm     @24.0s  RightFoot
+     24.0 -   24.0 s  shot 11  susy      floor              worst 6.5 cm     @24.0s  RightFoot
+     24.2 -   24.2 s  shot 11  susy      floor              worst 6.2 cm     @24.2s  LeftFoot
+     24.2 -   24.2 s  shot 11  nelly     floor              worst 5.7 cm     @24.2s  LeftFoot
+     24.4 -   24.4 s  shot 11  susy      floor              worst 5.7 cm     @24.4s  RightFoot
+     24.5 -   24.5 s  shot 11  nelly     floor              worst 5.7 cm     @24.5s  RightFoot
+     24.6 -   24.6 s  shot 11  susy      floor              worst 5.3 cm     @24.6s  LeftFoot
+     24.8 -   24.8 s  shot 11  susy      floor              worst 4.9 cm     @24.8s  RightFoot
+     25.0 -   25.1 s  shot 11  susy      floor              worst 4.7 cm     @25.0s  LeftFoot
+     25.2 -   29.5 s  shot 13  nelly     chair.nelly        worst 17.0 cm    @29.2s  torso
+     25.5 -   29.4 s  shot 13  nelly     kitchenTable       worst 5.4 cm     @29.3s  RightFoot
+     30.2 -   30.2 s  shot 13  nelly     floor              worst 5.2 cm     @30.2s  LeftFoot
+     30.4 -   31.0 s  shot 13  nelly     partition.b        worst 9.8 cm     @30.4s  LeftHand
+     30.5 -   30.5 s  shot 13  nelly     floor              worst 5.7 cm     @30.5s  RightFoot
+     30.7 -   30.8 s  shot 13  nelly     floor              worst 5.7 cm     @30.7s  LeftFoot
+     31.0 -   31.1 s  shot 13  nelly     floor              worst 5.7 cm     @31.0s  RightFoot
+     31.3 -   31.3 s  shot 14  nelly     floor              worst 5.7 cm     @31.3s  LeftFoot
+     31.5 -   31.6 s  shot 14  nelly     floor              worst 5.8 cm     @31.6s  RightFoot
+     31.7 -   31.8 s  shot 14  snowdrop  chair.nelly        worst 6.4 cm     @31.7s  head
+     31.8 -   31.8 s  shot 14  nelly     floor              worst 5.7 cm     @31.8s  LeftFoot
+     32.0 -   32.4 s  shot 14  johnny    porch.bucket       worst 6.6 cm     @32.3s  LeftHand
+     32.1 -   32.1 s  shot 14  nelly     floor              worst 5.6 cm     @32.1s  RightFoot
+     32.3 -   32.4 s  shot 14  nelly     floor              worst 5.7 cm     @32.3s  LeftFoot
+     32.6 -   32.6 s  shot 14  nelly     floor              worst 5.7 cm     @32.6s  RightFoot
+     32.6 -   32.6 s  shot 14  johnny    LeftHand           worst +1 deg     @32.6s  palm turns 61 deg in one 0.1s step
+     32.8 -   32.9 s  shot 14  nelly     floor              worst 5.9 cm     @32.9s  LeftFoot
+     33.1 -   33.1 s  shot 14  nelly     floor              worst 5.7 cm     @33.1s  RightFoot
+     33.4 -   33.5 s  shot 15  johnny    porch.bucket       worst 6.8 cm     @33.4s  LeftHand
+     33.4 -   33.4 s  shot 15  nelly     floor              worst 5.6 cm     @33.4s  LeftFoot
+     33.4 -   33.5 s  shot 15  susy      floor              worst 4.9 cm     @33.4s  LeftFoot
+     33.6 -   33.7 s  shot 15  nelly     floor              worst 5.7 cm     @33.6s  RightFoot
+     33.7 -   33.8 s  shot 15  susy      floor              worst 5.5 cm     @33.7s  RightFoot
+     33.9 -   33.9 s  shot 15  nelly     floor              worst 5.7 cm     @33.9s  LeftFoot
+     34.0 -   34.0 s  shot 15  susy      floor              worst 5.5 cm     @34.0s  LeftFoot
+     34.1 -   34.2 s  shot 15  johnny    floor              worst 6.2 cm     @34.1s  LeftFoot
+     34.1 -   34.2 s  shot 15  nelly     floor              worst 6.0 cm     @34.2s  RightFoot
+     34.2 -   34.3 s  shot 15  susy      floor              worst 5.5 cm     @34.2s  RightFoot
+     34.4 -   34.5 s  shot 15  johnny    floor              worst 7.4 cm     @34.4s  RightFoot
+     34.4 -   34.4 s  shot 15  nelly     floor              worst 5.7 cm     @34.4s  LeftFoot
+     34.5 -   34.6 s  shot 15  susy      floor              worst 5.5 cm     @34.5s  LeftFoot
+     34.7 -   34.7 s  shot 15  johnny    floor              worst 6.2 cm     @34.7s  RightFoot
+     34.7 -   34.7 s  shot 15  nelly     floor              worst 5.6 cm     @34.7s  RightFoot
+     34.8 -   34.8 s  shot 15  susy      floor              worst 5.5 cm     @34.8s  RightFoot
+     34.9 -   34.9 s  shot 15  johnny    floor              worst 6.2 cm     @34.9s  LeftFoot
+     34.9 -   35.0 s  shot 15  nelly     floor              worst 5.7 cm     @34.9s  LeftFoot
+     35.1 -   35.1 s  shot 15  susy      floor              worst 5.5 cm     @35.1s  LeftFoot
+     35.2 -   35.2 s  shot 15  nelly     floor              worst 5.7 cm     @35.2s  RightFoot
+     35.3 -   35.4 s  shot 15  susy      floor              worst 6.0 cm     @35.4s  RightFoot
+     35.4 -   35.5 s  shot 15  nelly     floor              worst 6.1 cm     @35.5s  LeftFoot
+     35.6 -   35.6 s  shot 15  susy      floor              worst 5.5 cm     @35.6s  LeftFoot
+     35.7 -   35.7 s  shot 15  nelly     floor              worst 5.7 cm     @35.7s  RightFoot
+     35.9 -   35.9 s  shot 15  susy      floor              worst 5.5 cm     @35.9s  RightFoot
+     35.9 -   35.9 s  shot 15  susy      partition.b        worst 3.0 cm     @35.9s  RightHand
+     36.0 -   36.0 s  shot 15  nelly     floor              worst 5.6 cm     @36.0s  LeftFoot
+     36.2 -   36.3 s  shot 15  nelly     floor              worst 5.7 cm     @36.2s  RightFoot
+     36.5 -   36.5 s  shot 15  nelly     floor              worst 5.7 cm     @36.5s  LeftFoot
+     36.7 -   36.8 s  shot 16  nelly     floor              worst 6.3 cm     @36.8s  RightFoot
+     37.0 -   37.0 s  shot 16  nelly     floor              worst 5.7 cm     @37.0s  LeftFoot
+     37.3 -   37.3 s  shot 16  nelly     floor              worst 5.7 cm     @37.3s  RightFoot
+     37.5 -   37.6 s  shot 16  nelly     floor              worst 5.7 cm     @37.5s  LeftFoot
+     37.8 -   37.8 s  shot 16  nelly     floor              worst 5.7 cm     @37.8s  RightFoot
+     38.0 -   38.1 s  shot 16  nelly     floor              worst 6.4 cm     @38.1s  LeftFoot
+     38.1 -   38.2 s  shot 16  johnny    floor              worst 5.9 cm     @38.2s  LeftFoot
+     38.3 -   38.3 s  shot 16  nelly     floor              worst 5.7 cm     @38.3s  RightFoot
+     38.5 -   38.5 s  shot 16  johnny    floor              worst 6.2 cm     @38.5s  RightFoot
+     38.6 -   38.6 s  shot 16  nelly     floor              worst 5.6 cm     @38.6s  LeftFoot
+     38.7 -   38.7 s  shot 16  johnny    floor              worst 6.2 cm     @38.7s  LeftFoot
+     39.0 -   39.0 s  shot 16  johnny    floor              worst 7.1 cm     @39.0s  RightFoot
+     39.6 -   39.6 s  shot 17  nelly     floor              worst 5.7 cm     @39.6s  LeftFoot
+     39.9 -   39.9 s  shot 17  nelly     floor              worst 5.7 cm     @39.9s  RightFoot
+     41.3 -   41.4 s  shot 17  susy      floor              worst 5.9 cm     @41.4s  LeftFoot
+     41.7 -   41.7 s  shot 17  susy      floor              worst 5.5 cm     @41.7s  LeftFoot
+     41.9 -   41.9 s  shot 17  susy      floor              worst 5.5 cm     @41.9s  RightFoot
+     42.1 -   42.1 s  shot 17  susy      floor              worst 6.6 cm     @42.1s  LeftFoot
+     42.4 -   42.4 s  shot 17  susy      floor              worst 5.5 cm     @42.4s  LeftFoot
+     42.6 -   42.6 s  shot 17  susy      floor              worst 5.5 cm     @42.6s  RightFoot
+     42.8 -   42.8 s  shot 17  susy      floor              worst 6.6 cm     @42.8s  LeftFoot
+     43.1 -   43.1 s  shot 17  susy      floor              worst 5.5 cm     @43.1s  LeftFoot
+     43.3 -   43.3 s  shot 18  johnny    floor              worst 6.2 cm     @43.3s  RightFoot
+     43.3 -   43.3 s  shot 18  susy      floor              worst 5.5 cm     @43.3s  RightFoot
+     43.5 -   43.5 s  shot 18  susy      floor              worst 6.6 cm     @43.5s  LeftFoot
+     43.6 -   43.6 s  shot 18  johnny    floor              worst 6.2 cm     @43.6s  LeftFoot
+     43.8 -   43.8 s  shot 18  johnny    floor              worst 6.2 cm     @43.8s  RightFoot
+     43.8 -   43.8 s  shot 18  susy      floor              worst 5.5 cm     @43.8s  LeftFoot
+     44.0 -   44.0 s  shot 18  susy      floor              worst 5.5 cm     @44.0s  RightFoot
+     44.1 -   44.1 s  shot 18  johnny    floor              worst 6.2 cm     @44.1s  LeftFoot
+     44.2 -   44.2 s  shot 18  susy      floor              worst 6.6 cm     @44.2s  LeftFoot
+     44.3 -   44.3 s  shot 18  johnny    floor              worst 6.2 cm     @44.3s  RightFoot
+     44.5 -   44.5 s  shot 18  susy      floor              worst 5.5 cm     @44.5s  LeftFoot
+     44.7 -   44.7 s  shot 18  susy      floor              worst 5.5 cm     @44.7s  RightFoot
+     44.9 -   44.9 s  shot 18  susy      floor              worst 5.5 cm     @44.9s  LeftFoot
+     46.7 -   46.8 s  shot 19  johnny    floor              worst 5.1 cm     @46.8s  LeftFoot
+     47.2 -   47.2 s  shot 19  johnny    floor              worst 6.2 cm     @47.2s  RightFoot
+     47.4 -   47.5 s  shot 19  johnny    floor              worst 6.2 cm     @47.4s  LeftFoot
+     47.4 -   47.4 s  shot 19  susy      floor              worst 5.1 cm     @47.4s  LeftFoot
+     47.7 -   47.7 s  shot 19  johnny    floor              worst 6.2 cm     @47.7s  RightFoot
+     47.7 -   47.7 s  shot 19  susy      floor              worst 5.5 cm     @47.7s  RightFoot
+     48.0 -   48.0 s  shot 19  johnny    floor              worst 6.2 cm     @48.0s  LeftFoot
+     48.0 -   48.0 s  shot 19  susy      floor              worst 5.4 cm     @48.0s  LeftFoot
+     48.2 -   48.3 s  shot 19  johnny    floor              worst 7.5 cm     @48.3s  RightFoot
+     48.2 -   48.3 s  shot 19  susy      floor              worst 5.5 cm     @48.2s  RightFoot
+     48.5 -   48.6 s  shot 19  johnny    floor              worst 6.2 cm     @48.5s  LeftFoot
+     48.5 -   48.5 s  shot 19  susy      floor              worst 5.5 cm     @48.5s  LeftFoot
+     48.7 -   48.8 s  shot 19  susy      floor              worst 5.8 cm     @48.8s  RightFoot
+     48.8 -   48.9 s  shot 19  johnny    floor              worst 6.2 cm     @48.8s  RightFoot
+     49.0 -   49.0 s  shot 19  susy      floor              worst 5.5 cm     @49.0s  LeftFoot
+     49.1 -   49.1 s  shot 19  johnny    floor              worst 6.2 cm     @49.1s  LeftFoot
+     49.3 -   49.3 s  shot 19  susy      floor              worst 5.5 cm     @49.3s  RightFoot
+     49.4 -   49.4 s  shot 19  johnny    floor              worst 6.2 cm     @49.4s  RightFoot
+     49.5 -   49.6 s  shot 19  susy      floor              worst 5.5 cm     @49.5s  LeftFoot
+     49.6 -   49.7 s  shot 19  johnny    floor              worst 7.2 cm     @49.7s  LeftFoot
+     49.8 -   49.8 s  shot 20  susy      floor              worst 5.5 cm     @49.8s  RightFoot
+     50.0 -   50.1 s  shot 20  susy      floor              worst 6.0 cm     @50.1s  LeftFoot
+     50.3 -   50.3 s  shot 20  susy      floor              worst 5.5 cm     @50.3s  RightFoot
+     50.6 -   50.6 s  shot 20  susy      floor              worst 5.4 cm     @50.6s  LeftFoot
+     51.0 -   51.1 s  shot 20  posy      floor              worst 5.5 cm     @51.1s  RightFoot
+     51.3 -   51.3 s  shot 20  posy      floor              worst 5.2 cm     @51.3s  RightFoot
+     51.5 -   51.6 s  shot 20  posy      floor              worst 5.2 cm     @51.6s  RightFoot
+     61.2 -   61.7 s  shot 23  johnny    floor              worst 6.2 cm     @61.2s  RightFoot
+     64.3 -   64.4 s  shot 24  johnny    floor              worst 6.2 cm     @64.3s  RightFoot
+     65.0 -   65.1 s  shot 24  johnny    floor              worst 6.2 cm     @65.0s  RightFoot
+     66.1 -   66.2 s  shot 25  johnny    floor              worst 6.2 cm     @66.1s  LeftFoot
+     66.4 -   66.5 s  shot 25  johnny    floor              worst 6.2 cm     @66.4s  RightFoot
+     66.8 -   66.9 s  shot 25  johnny    floor              worst 6.8 cm     @66.9s  LeftFoot
+     67.2 -   67.3 s  shot 25  johnny    floor              worst 6.2 cm     @67.2s  RightFoot
+     78.6 -   78.6 s  shot 29  posy      floor              worst 5.2 cm     @78.6s  RightFoot
+     78.8 -   78.8 s  shot 29  posy      floor              worst 5.1 cm     @78.8s  LeftFoot
+     79.0 -   79.0 s  shot 29  posy      floor              worst 5.4 cm     @79.0s  RightFoot
+     79.2 -   79.2 s  shot 29  posy      floor              worst 4.9 cm     @79.2s  LeftFoot
+     79.3 -   79.7 s  shot 29  johnny    snowdrop           worst 18.0 cm    @79.5s  torso x body 18cm; torso x rearR 10cm; RightUpperArm x body 8cm
+     79.8 -   79.8 s  shot 29  johnny    floor              worst 6.2 cm     @79.8s  RightFoot
+     80.1 -   80.1 s  shot 29  johnny    floor              worst 6.1 cm     @80.1s  LeftFoot
+     88.0 -   88.0 s  shot 31  nelly     floor              worst 5.7 cm     @88.0s  LeftFoot
+     88.2 -   88.3 s  shot 31  nelly     floor              worst 5.7 cm     @88.2s  RightFoot
+     88.4 -   88.4 s  shot 31  johnny    floor              worst 7.0 cm     @88.4s  LeftFoot
+     88.5 -   88.5 s  shot 31  nelly     floor              worst 6.2 cm     @88.5s  LeftFoot
+     88.6 -   88.6 s  shot 32  johnny    floor              worst 6.1 cm     @88.6s  RightFoot
+     88.7 -   88.7 s  shot 32  susy      floor              worst 6.0 cm     @88.7s  LeftFoot
+     88.8 -   88.8 s  shot 32  johnny    floor              worst 6.2 cm     @88.8s  LeftFoot
+     88.9 -   89.0 s  shot 32  susy      floor              worst 5.5 cm     @89.0s  LeftFoot
+     89.0 -   89.0 s  shot 32  johnny    floor              worst 6.2 cm     @89.0s  RightFoot
+     89.2 -   89.2 s  shot 32  johnny    floor              worst 6.2 cm     @89.2s  LeftFoot
+     91.1 -   91.1 s  shot 33  johnny    floor              worst 6.2 cm     @91.1s  RightFoot
+     91.3 -   91.3 s  shot 33  johnny    floor              worst 6.2 cm     @91.3s  LeftFoot
+     91.5 -   91.5 s  shot 33  johnny    floor              worst 6.2 cm     @91.5s  RightFoot
+     91.5 -   91.5 s  shot 33  nelly     floor              worst 6.0 cm     @91.5s  LeftFoot
+     92.0 -   92.3 s  shot 33  johnny    hallBench          worst 3.9 cm     @92.1s  LeftHand
+     92.4 -   92.4 s  shot 33  johnny    RightHand          worst +97 deg    @92.4s  palm turns 157 deg in one 0.1s step
+     92.4 -   92.4 s  shot 33  johnny    LeftHand           worst +94 deg    @92.4s  palm turns 154 deg in one 0.1s step
+    104.9 -  105.1 s  shot 38  santa     floor              worst 8.0 cm     @105.0s  LeftFoot
+    105.3 -  105.3 s  shot 38  santa     floor              worst 5.0 cm     @105.3s  RightFoot
+    121.1 -  121.1 s  shot 43  santa     floor              worst 4.8 cm     @121.1s  RightFoot
+    132.7 -  137.5 s  shot 47  santa     floor              worst 18.9 cm    @134.0s  RightFoot
+    132.9 -  133.1 s  shot 46  santa     stool              worst 6.1 cm     @133.1s  LeftThigh
+    133.0 -  134.6 s  shot 47  santa     armchair           worst 39.6 cm    @133.9s  RightUpperArm
+    133.9 -  134.0 s  shot 47  santa     LeftKnee           worst +147 deg   @133.9s  LeftKnee bends the wrong way 157 deg
+    134.3 -  134.3 s  shot 47  santa     RightKnee          worst +125 deg   @134.3s  RightKnee bends the wrong way 135 deg
+    134.5 -  134.5 s  shot 47  santa     LeftKnee           worst +92 deg    @134.5s  LeftKnee bends the wrong way 102 deg
+    134.7 -  134.8 s  shot 47  santa     LeftKnee           worst +83 deg    @134.7s  LeftKnee bends the wrong way 93 deg
+    135.7 -  135.7 s  shot 47  santa     armchair           worst 4.5 cm     @135.7s  RightHand
+    136.1 -  136.5 s  shot 47  santa     armchair           worst 16.1 cm    @136.2s  LeftHand
+    137.2 -  138.1 s  shot 48  santa     armchair           worst 35.9 cm    @137.7s  LeftHand
+    137.7 -  137.7 s  shot 48  santa     floor              worst 8.1 cm     @137.7s  RightFoot
+    137.9 -  138.0 s  shot 48  santa     floor              worst 8.1 cm     @137.9s  LeftFoot
+    138.2 -  138.2 s  shot 48  santa     floor              worst 8.1 cm     @138.2s  RightFoot
+    138.4 -  138.7 s  shot 48  santa     floor              worst 8.6 cm     @138.7s  RightFoot
+    138.9 -  138.9 s  shot 48  santa     floor              worst 8.1 cm     @138.9s  LeftFoot
+    139.2 -  139.2 s  shot 48  santa     floor              worst 4.3 cm     @139.2s  RightFoot
+    139.3 -  141.0 s  shot 48  santa     tree               worst 18.1 cm    @139.4s  LeftHand
+    141.2 -  141.5 s  shot 49  santa     floor              worst 8.1 cm     @141.2s  RightFoot
+    141.8 -  141.9 s  shot 49  santa     floor              worst 7.3 cm     @141.8s  LeftFoot
+    142.5 -  143.3 s  shot 49  santa     hearth.post.east   worst 16.3 cm    @142.6s  RightHand
+    154.5 -  154.5 s  shot 54  nelly     RightHand          worst +28 deg    @154.5s  palm turns 88 deg in one 0.1s step
+    154.5 -  154.5 s  shot 54  snowdrop  wall.south.west    worst 5.5 cm     @154.5s  head
+    154.7 -  154.7 s  shot 54  snowdrop  partition.c        worst 8.4 cm     @154.7s  head
+    154.9 -  155.3 s  shot 54  nelly     partition.b        worst 8.8 cm     @155.2s  head
+    155.0 -  155.1 s  shot 54  johnny    RightKnee          worst +151 deg   @155.0s  RightKnee bends the wrong way 161 deg
+    155.0 -  155.1 s  shot 54  johnny    floor              worst 4.7 cm     @155.1s  LeftFoot
+    155.1 -  155.1 s  shot 54  nelly     floor              worst 5.7 cm     @155.1s  RightFoot
+    155.3 -  155.3 s  shot 54  johnny    RightHand          worst +43 deg    @155.3s  forearm+hand twist 143 deg
+    155.3 -  155.4 s  shot 54  snowdrop  partition.c        worst 8.9 cm     @155.3s  body
+    155.3 -  155.3 s  shot 54  johnny    RightElbow         worst +6 deg     @155.3s  RightElbow bends the wrong way 21 deg
+    155.3 -  155.3 s  shot 54  nelly     floor              worst 5.7 cm     @155.3s  LeftFoot
+    155.3 -  155.3 s  shot 54  johnny    LeftKnee           worst +1 deg     @155.3s  LeftKnee bends the wrong way 11 deg
+    155.4 -  155.4 s  shot 54  johnny    floor              worst 6.2 cm     @155.4s  RightFoot
+    155.4 -  155.4 s  shot 54  snowdrop  wall.south.west    worst 4.8 cm     @155.4s  body
+    155.5 -  155.5 s  shot 54  nelly     floor              worst 5.7 cm     @155.5s  RightFoot
+    155.6 -  155.6 s  shot 54  johnny    RightKnee          worst +129 deg   @155.6s  RightKnee bends the wrong way 139 deg
+    155.6 -  155.7 s  shot 54  johnny    floor              worst 6.2 cm     @155.6s  LeftFoot
+    155.7 -  155.8 s  shot 54  susy      RightKnee          worst +130 deg   @155.7s  RightKnee bends the wrong way 140 deg
+    155.8 -  155.9 s  shot 54  johnny    LeftKnee           worst +55 deg    @155.9s  LeftKnee bends the wrong way 65 deg
+    155.8 -  155.8 s  shot 54  nelly     floor              worst 5.7 cm     @155.8s  LeftFoot
+    155.8 -  155.8 s  shot 54  susy      floor              worst 4.5 cm     @155.8s  LeftFoot
+    155.9 -  155.9 s  shot 54  johnny    floor              worst 6.2 cm     @155.9s  RightFoot
+    156.0 -  156.1 s  shot 54  susy      LeftKnee           worst +140 deg   @156.1s  LeftKnee bends the wrong way 150 deg
+    156.0 -  156.0 s  shot 54  nelly     LeftKnee           worst +72 deg    @156.0s  LeftKnee bends the wrong way 82 deg
+    156.0 -  156.0 s  shot 54  nelly     floor              worst 5.7 cm     @156.0s  RightFoot
+    156.2 -  156.2 s  shot 54  johnny    floor              worst 5.5 cm     @156.2s  LeftFoot
+    156.2 -  156.2 s  shot 54  susy      floor              worst 4.2 cm     @156.2s  RightFoot
+    156.3 -  156.4 s  shot 54  johnny    LeftKnee           worst +30 deg    @156.4s  LeftKnee bends the wrong way 40 deg
+    156.3 -  156.3 s  shot 54  nelly     floor              worst 4.7 cm     @156.3s  LeftFoot
+    156.4 -  156.4 s  shot 54  susy      RightKnee          worst +98 deg    @156.4s  RightKnee bends the wrong way 108 deg
+    156.4 -  156.4 s  shot 54  johnny    floor              worst 6.2 cm     @156.4s  RightFoot
+    156.4 -  156.4 s  shot 54  susy      floor              worst 5.5 cm     @156.4s  LeftFoot
+    156.5 -  156.5 s  shot 54  nelly     floor              worst 5.7 cm     @156.5s  RightFoot
+    156.7 -  156.7 s  shot 55  nelly     RightKnee          worst +110 deg   @156.7s  RightKnee bends the wrong way 120 deg
+    156.7 -  156.7 s  shot 55  susy      LeftKnee           worst +78 deg    @156.7s  LeftKnee bends the wrong way 88 deg
+    156.7 -  156.7 s  shot 55  johnny    floor              worst 6.2 cm     @156.7s  LeftFoot
+    156.7 -  156.7 s  shot 55  nelly     floor              worst 5.7 cm     @156.7s  LeftFoot
+    156.7 -  156.8 s  shot 55  susy      floor              worst 5.5 cm     @156.7s  RightFoot
+    156.9 -  156.9 s  shot 55  johnny    LeftKnee           worst +125 deg   @156.9s  LeftKnee bends the wrong way 135 deg
+    156.9 -  157.0 s  shot 55  susy      RightKnee          worst +112 deg   @157.0s  RightKnee bends the wrong way 122 deg
+    156.9 -  157.0 s  shot 55  johnny    floor              worst 6.2 cm     @156.9s  RightFoot
+    157.0 -  157.0 s  shot 55  susy      floor              worst 5.5 cm     @157.0s  LeftFoot
+    157.0 -  157.0 s  shot 55  nelly     floor              worst 5.2 cm     @157.0s  RightFoot
+    157.1 -  157.2 s  shot 55  nelly     RightKnee          worst +71 deg    @157.2s  RightKnee bends the wrong way 81 deg
+    157.1 -  157.2 s  shot 55  johnny    RightKnee          worst +49 deg    @157.2s  RightKnee bends the wrong way 59 deg
+    157.2 -  157.3 s  shot 55  susy      LeftKnee           worst +112 deg   @157.3s  LeftKnee bends the wrong way 122 deg
+    157.2 -  157.2 s  shot 55  johnny    floor              worst 6.2 cm     @157.2s  LeftFoot
+    157.2 -  157.2 s  shot 55  nelly     floor              worst 5.7 cm     @157.2s  LeftFoot
+    157.3 -  157.3 s  shot 55  susy      floor              worst 5.5 cm     @157.3s  RightFoot
+    157.4 -  157.4 s  shot 55  nelly     LeftKnee           worst +113 deg   @157.4s  LeftKnee bends the wrong way 123 deg
+    157.5 -  157.6 s  shot 55  susy      RightKnee          worst +102 deg   @157.6s  RightKnee bends the wrong way 112 deg
+    157.5 -  157.5 s  shot 55  johnny    floor              worst 5.2 cm     @157.5s  RightFoot
+    157.6 -  157.7 s  shot 55  johnny    RightKnee          worst +87 deg    @157.7s  RightKnee bends the wrong way 97 deg
+    157.6 -  157.6 s  shot 55  susy      floor              worst 5.5 cm     @157.6s  LeftFoot
+    157.7 -  157.7 s  shot 55  johnny    floor              worst 6.2 cm     @157.7s  LeftFoot
+    157.7 -  157.7 s  shot 55  nelly     floor              worst 5.7 cm     @157.7s  LeftFoot
+    157.8 -  157.9 s  shot 55  susy      LeftKnee           worst +110 deg   @157.9s  LeftKnee bends the wrong way 120 deg
+    157.9 -  157.9 s  shot 55  nelly     floor              worst 5.7 cm     @157.9s  RightFoot
+    157.9 -  157.9 s  shot 55  susy      floor              worst 5.5 cm     @157.9s  RightFoot
+    157.9 -  157.9 s  shot 55  snowdrop  stool              worst 4.0 cm     @157.9s  body
+    158.0 -  158.0 s  shot 55  johnny    floor              worst 6.2 cm     @158.0s  RightFoot
+    158.1 -  158.2 s  shot 55  susy      RightKnee          worst +92 deg    @158.2s  RightKnee bends the wrong way 102 deg
+    158.2 -  158.2 s  shot 55  johnny    RightKnee          worst +15 deg    @158.2s  RightKnee bends the wrong way 25 deg
+    158.2 -  158.3 s  shot 55  johnny    floor              worst 6.2 cm     @158.2s  LeftFoot
+    158.2 -  158.2 s  shot 55  susy      floor              worst 5.5 cm     @158.2s  LeftFoot
+    158.2 -  158.2 s  shot 55  nelly     floor              worst 4.7 cm     @158.2s  LeftFoot
+    158.3 -  158.4 s  shot 55  nelly     LeftKnee           worst +69 deg    @158.4s  LeftKnee bends the wrong way 79 deg
+    158.4 -  158.5 s  shot 55  johnny    LeftKnee           worst +49 deg    @158.4s  LeftKnee bends the wrong way 59 deg
+    158.4 -  158.4 s  shot 55  nelly     floor              worst 5.7 cm     @158.4s  RightFoot
+    158.5 -  158.5 s  shot 55  susy      LeftKnee           worst +13 deg    @158.5s  LeftKnee bends the wrong way 23 deg
+    158.5 -  158.5 s  shot 55  johnny    floor              worst 6.2 cm     @158.5s  RightFoot
+    158.5 -  158.5 s  shot 55  susy      floor              worst 5.5 cm     @158.5s  RightFoot
+    158.6 -  158.6 s  shot 55  nelly     RightKnee          worst +118 deg   @158.6s  RightKnee bends the wrong way 128 deg
+    158.7 -  158.8 s  shot 55  susy      RightKnee          worst +100 deg   @158.8s  RightKnee bends the wrong way 110 deg
+    158.7 -  158.7 s  shot 55  nelly     floor              worst 4.5 cm     @158.7s  LeftFoot
+    158.8 -  158.8 s  shot 55  johnny    floor              worst 5.9 cm     @158.8s  LeftFoot
+    158.8 -  158.8 s  shot 55  susy      floor              worst 5.5 cm     @158.8s  LeftFoot
+    158.9 -  158.9 s  shot 55  nelly     floor              worst 5.7 cm     @158.9s  RightFoot
+    159.0 -  159.1 s  shot 56  nelly     RightKnee          worst +97 deg    @159.1s  RightKnee bends the wrong way 107 deg
+    159.0 -  159.1 s  shot 56  susy      LeftKnee           worst +93 deg    @159.1s  LeftKnee bends the wrong way 103 deg
+    159.1 -  159.1 s  shot 56  nelly     floor              worst 5.7 cm     @159.1s  LeftFoot
+    159.1 -  159.1 s  shot 56  susy      floor              worst 5.5 cm     @159.1s  RightFoot
+    159.3 -  159.4 s  shot 56  susy      RightKnee          worst +90 deg    @159.4s  RightKnee bends the wrong way 100 deg
+    159.4 -  159.4 s  shot 56  susy      floor              worst 5.5 cm     @159.4s  LeftFoot
+    159.4 -  159.4 s  shot 56  nelly     floor              worst 4.6 cm     @159.4s  RightFoot
+    159.5 -  159.6 s  shot 56  nelly     RightKnee          worst +64 deg    @159.6s  RightKnee bends the wrong way 74 deg
+    159.6 -  159.7 s  shot 56  susy      LeftKnee           worst +93 deg    @159.7s  LeftKnee bends the wrong way 103 deg
+    159.6 -  159.6 s  shot 56  nelly     floor              worst 5.7 cm     @159.6s  LeftFoot
+    159.7 -  159.7 s  shot 56  susy      floor              worst 5.5 cm     @159.7s  RightFoot
+    159.8 -  159.8 s  shot 56  nelly     LeftKnee           worst +88 deg    @159.8s  LeftKnee bends the wrong way 98 deg
+    159.9 -  160.0 s  shot 56  susy      RightKnee          worst +54 deg    @160.0s  RightKnee bends the wrong way 64 deg
+    159.9 -  160.3 s  shot 56  pepper    basket             worst 4.1 cm     @159.9s  rearL
+    159.9 -  159.9 s  shot 56  nelly     floor              worst 4.1 cm     @159.9s  RightFoot
+    160.0 -  160.0 s  shot 56  susy      floor              worst 5.5 cm     @160.0s  LeftFoot
+    160.1 -  160.1 s  shot 56  nelly     floor              worst 5.6 cm     @160.1s  LeftFoot
+    160.2 -  160.2 s  shot 56  posy      RightKnee          worst +4 deg     @160.2s  RightKnee bends the wrong way 14 deg
+    160.3 -  160.3 s  shot 56  susy      LeftKnee           worst +65 deg    @160.3s  LeftKnee bends the wrong way 75 deg
+    160.3 -  160.3 s  shot 56  susy      floor              worst 5.5 cm     @160.3s  RightFoot
+    160.7 -  160.7 s  shot 56  posy      LeftKnee           worst +35 deg    @160.7s  LeftKnee bends the wrong way 45 deg
+    160.7 -  160.7 s  shot 56  susy      floor              worst 5.5 cm     @160.7s  LeftFoot
+    160.9 -  161.0 s  shot 56  susy      floor              worst 6.0 cm     @160.9s  LeftFoot
+    161.1 -  161.1 s  shot 56  posy      LeftKnee           worst +67 deg    @161.1s  LeftKnee bends the wrong way 77 deg
+    161.2 -  161.2 s  shot 56  susy      floor              worst 5.5 cm     @161.2s  LeftFoot
+    161.4 -  161.4 s  shot 56  susy      floor              worst 5.5 cm     @161.4s  RightFoot
+    161.5 -  161.5 s  shot 56  posy      floor              worst 5.0 cm     @161.5s  LeftFoot
+    161.7 -  161.7 s  shot 56  posy      floor              worst 5.8 cm     @161.7s  RightFoot
+    161.9 -  161.9 s  shot 56  posy      floor              worst 5.2 cm     @161.9s  LeftFoot
+    162.1 -  162.1 s  shot 56  posy      floor              worst 5.2 cm     @162.1s  RightFoot
+    162.3 -  162.3 s  shot 56  posy      floor              worst 5.2 cm     @162.3s  LeftFoot
+    162.5 -  162.5 s  shot 57  posy      floor              worst 5.2 cm     @162.5s  RightFoot
+    162.6 -  162.6 s  shot 57  posy      RightKnee          worst +82 deg    @162.6s  RightKnee bends the wrong way 92 deg
+    162.7 -  162.7 s  shot 57  posy      floor              worst 5.2 cm     @162.7s  LeftFoot
+    162.9 -  162.9 s  shot 57  posy      floor              worst 5.2 cm     @162.9s  RightFoot
+    163.1 -  163.1 s  shot 57  posy      floor              worst 5.2 cm     @163.1s  LeftFoot
+    163.9 -  163.9 s  shot 57  johnny    floor              worst 6.2 cm     @163.9s  LeftFoot
+    164.9 -  164.9 s  shot 58  johnny    floor              worst 5.1 cm     @164.9s  LeftFoot
+    165.0 -  165.1 s  shot 58  johnny    LeftKnee           worst +53 deg    @165.1s  LeftKnee bends the wrong way 63 deg
+    165.1 -  165.1 s  shot 58  johnny    floor              worst 6.2 cm     @165.1s  RightFoot
+    165.3 -  165.3 s  shot 58  johnny    RightKnee          worst +133 deg   @165.3s  RightKnee bends the wrong way 143 deg
+    165.4 -  165.4 s  shot 58  johnny    floor              worst 4.1 cm     @165.4s  LeftFoot
+    165.6 -  165.6 s  shot 58  johnny    floor              worst 6.2 cm     @165.6s  RightFoot
+    165.7 -  165.7 s  shot 58  nelly     floor              worst 5.7 cm     @165.7s  RightFoot
+    165.8 -  165.8 s  shot 59  johnny    RightKnee          worst +45 deg    @165.8s  RightKnee bends the wrong way 55 deg
+    165.8 -  165.8 s  shot 59  johnny    floor              worst 6.2 cm     @165.8s  LeftFoot
+    166.0 -  166.0 s  shot 59  nelly     RightKnee          worst +76 deg    @166.0s  RightKnee bends the wrong way 86 deg
+    166.0 -  166.0 s  shot 59  nelly     floor              worst 5.7 cm     @166.0s  LeftFoot
+    166.0 -  166.0 s  shot 59  susy      floor              worst 5.5 cm     @166.0s  LeftFoot
+    166.1 -  166.1 s  shot 59  johnny    floor              worst 5.9 cm     @166.1s  RightFoot
+    166.2 -  166.3 s  shot 59  nelly     LeftKnee           worst +96 deg    @166.3s  LeftKnee bends the wrong way 106 deg
+    166.2 -  166.2 s  shot 59  susy      LeftKnee           worst +90 deg    @166.2s  LeftKnee bends the wrong way 100 deg
+    166.3 -  166.3 s  shot 59  johnny    floor              worst 6.2 cm     @166.3s  LeftFoot
+    166.3 -  166.4 s  shot 59  nelly     floor              worst 5.7 cm     @166.3s  RightFoot
+    166.3 -  166.3 s  shot 59  susy      floor              worst 4.7 cm     @166.3s  RightFoot
+    166.4 -  166.5 s  shot 59  susy      RightKnee          worst +112 deg   @166.5s  RightKnee bends the wrong way 122 deg
+    166.5 -  166.6 s  shot 59  nelly     RightKnee          worst +83 deg    @166.6s  RightKnee bends the wrong way 93 deg
+    166.5 -  166.5 s  shot 59  posy      RightKnee          worst +65 deg    @166.5s  RightKnee bends the wrong way 75 deg
+    166.5 -  166.6 s  shot 59  posy      LeftKnee           worst +57 deg    @166.5s  LeftKnee bends the wrong way 67 deg
+    166.5 -  166.5 s  shot 59  susy      floor              worst 5.5 cm     @166.5s  LeftFoot
+    166.5 -  166.5 s  shot 59  posy      floor              worst 4.3 cm     @166.5s  LeftFoot
+    166.6 -  166.6 s  shot 59  nelly     floor              worst 5.7 cm     @166.6s  LeftFoot
+    166.7 -  166.8 s  shot 59  susy      LeftKnee           worst +76 deg    @166.8s  LeftKnee bends the wrong way 86 deg
+    166.8 -  166.8 s  shot 59  susy      floor              worst 5.5 cm     @166.8s  RightFoot
+    166.8 -  166.8 s  shot 59  posy      floor              worst 5.2 cm     @166.8s  RightFoot
+    166.9 -  166.9 s  shot 59  nelly     floor              worst 5.7 cm     @166.9s  RightFoot
+    167.0 -  167.0 s  shot 59  posy      floor              worst 5.2 cm     @167.0s  LeftFoot
+    167.0 -  167.0 s  shot 59  posy      LeftKnee           worst +2 deg     @167.0s  LeftKnee bends the wrong way 12 deg
+    167.1 -  167.2 s  shot 59  nelly     RightKnee          worst +70 deg    @167.2s  RightKnee bends the wrong way 80 deg
+    167.1 -  167.1 s  shot 59  susy      floor              worst 5.5 cm     @167.1s  LeftFoot
+    167.2 -  167.2 s  shot 59  posy      RightKnee          worst +43 deg    @167.2s  RightKnee bends the wrong way 53 deg
+    167.2 -  167.2 s  shot 59  nelly     floor              worst 5.7 cm     @167.2s  LeftFoot
+    167.2 -  167.2 s  shot 59  posy      floor              worst 5.2 cm     @167.2s  RightFoot
+    167.3 -  167.3 s  shot 59  susy      LeftKnee           worst +92 deg    @167.3s  LeftKnee bends the wrong way 102 deg
+    167.4 -  167.5 s  shot 59  nelly     LeftKnee           worst +73 deg    @167.5s  LeftKnee bends the wrong way 83 deg
+    167.4 -  167.4 s  shot 59  posy      floor              worst 5.2 cm     @167.4s  LeftFoot
+    167.4 -  167.4 s  shot 59  susy      floor              worst 4.8 cm     @167.4s  RightFoot
+    167.5 -  167.6 s  shot 59  susy      RightKnee          worst +108 deg   @167.6s  RightKnee bends the wrong way 118 deg
+    167.5 -  167.5 s  shot 59  nelly     floor              worst 5.7 cm     @167.5s  RightFoot
+    167.6 -  167.6 s  shot 59  susy      floor              worst 5.5 cm     @167.6s  LeftFoot
+    167.6 -  167.6 s  shot 59  posy      floor              worst 5.2 cm     @167.6s  RightFoot
+    167.8 -  167.8 s  shot 59  posy      LeftKnee           worst +6 deg     @167.8s  LeftKnee bends the wrong way 16 deg
+    167.8 -  167.8 s  shot 59  nelly     floor              worst 5.7 cm     @167.8s  LeftFoot
+    167.8 -  167.8 s  shot 59  posy      floor              worst 5.2 cm     @167.8s  LeftFoot
+    167.9 -  167.9 s  shot 59  susy      LeftKnee           worst +91 deg    @167.9s  LeftKnee bends the wrong way 101 deg
+    167.9 -  167.9 s  shot 59  susy      floor              worst 5.5 cm     @167.9s  RightFoot
+    168.0 -  168.0 s  shot 59  posy      floor              worst 5.2 cm     @168.0s  RightFoot
+    168.1 -  168.1 s  shot 59  susy      LeftHand           worst +2 deg     @168.1s  palm turns 62 deg in one 0.1s step
+    168.2 -  168.2 s  shot 60  posy      floor              worst 5.9 cm     @168.2s  LeftFoot
+    168.2 -  168.2 s  shot 60  susy      floor              worst 5.5 cm     @168.2s  LeftFoot
+    171.6 -  171.6 s  shot 61  posy      RightKnee          worst +27 deg    @171.6s  RightKnee bends the wrong way 37 deg
+    171.8 -  171.9 s  shot 61  susy      floor              worst 5.5 cm     @171.9s  RightFoot
+    172.1 -  172.2 s  shot 61  susy      floor              worst 5.5 cm     @172.2s  RightFoot
+    172.1 -  172.9 s  shot 61  posy      floor              worst 5.2 cm     @172.1s  RightFoot
+    172.7 -  172.9 s  shot 61  posy      susy               worst 13.7 cm    @172.8s  head x LeftUpperArm 14cm; head x LeftForearm 11cm; head x LeftHand 10cm
+    172.8 -  172.8 s  shot 61  susy      LeftHand           worst +50 deg    @172.8s  palm turns 110 deg in one 0.1s step
+    173.2 -  173.2 s  shot 61  susy      LeftHand           worst +30 deg    @173.2s  palm turns 90 deg in one 0.1s step
+    173.3 -  173.3 s  shot 61  posy      susy               worst 4.7 cm     @173.3s  RightHand x LeftHand 5cm
+    173.5 -  173.5 s  shot 61  susy      LeftHand           worst +5 deg     @173.5s  palm turns 65 deg in one 0.1s step
+    173.9 -  173.9 s  shot 61  susy      LeftHand           worst +39 deg    @173.9s  palm turns 99 deg in one 0.1s step
+    174.0 -  174.0 s  shot 62  posy      susy               worst 4.4 cm     @174.0s  RightHand x LeftHand 4cm
+
+HAND MEASURES (max over the whole film, [value, time]); limits: wrist bend 70 deg, dorsal 50 deg, twist 100 deg, palm.front 0.72:
+   posy    Left wrist bend deg 0@179.5 | Left wrist dorsal deg 0@179.3 | Left palm.front while reaching 0.6628@25.3 | Left hand behind body (arm lengths) 0.2622@87.7 | Left twist deg 162.6777@87.4 | Right wrist bend deg 0@179.5 | Right wrist dorsal deg 0@179.5 | Right palm.front while reaching 0.65@80.3 | Right hand behind body (arm lengths) 0.1161@87.9 | Right twist deg 166.3438@10.7 | Left palm turn deg per step 126.343@37.9 | Right palm turn deg per step 135.7729@37.9
+   susy    Left wrist bend deg 0@179.5 | Left wrist dorsal deg 0@179.3 | Left palm.front while reaching 0.1695@165.6 | Left hand behind body (arm lengths) 0.1167@90.1 | Left twist deg 98.0362@178.5 | Right wrist bend deg 0@179.5 | Right wrist dorsal deg 0@179.2 | Right palm.front while reaching 0.199@165.4 | Right hand behind body (arm lengths) 0.1167@91.8 | Right twist deg 81.8345@165.4 | Left palm turn deg per step 137.8569@178.4 | Right palm turn deg per step 53.8416@25.9
+   nelly   Left wrist bend deg 0@179.5 | Left wrist dorsal deg 0@179.3 | Left palm.front while reaching 0.2411@164.5 | Left hand behind body (arm lengths) 0.12@165.9 | Left twist deg 141.1168@42.6 | Right wrist bend deg 0@179.5 | Right wrist dorsal deg 0@179.3 | Right palm.front while reaching 0.2342@164.2 | Right hand behind body (arm lengths) 0.1178@50.3 | Right twist deg 142.2453@42.6 | Left palm turn deg per step 58.8995@43.1 | Right palm turn deg per step 88.2117@154.5
+   johnny  Left wrist bend deg 0@169.2 | Left wrist dorsal deg 0@179.5 | Left palm.front while reaching 0.1458@157.4 | Left hand behind body (arm lengths) 0.12@16.2 | Left twist deg 139.9151@56.5 | Right wrist bend deg 0@168.6 | Right wrist dorsal deg 0@179.1 | Right palm.front while reaching 0.2473@155.1 | Right hand behind body (arm lengths) 0.12@16.3 | Right twist deg 142.5697@155.3 | Left palm turn deg per step 154.0416@92.4 | Right palm turn deg per step 156.7702@92.4
+   santa   Left wrist bend deg 0@143.6 | Left wrist dorsal deg 0@143.5 | Left palm.front while reaching 0.2175@130.2 | Left hand behind body (arm lengths) 0.854@106.5 | Left twist deg 167.2818@2 | Right wrist bend deg 0@141.2 | Right wrist dorsal deg 0@143.6 | Right palm.front while reaching 0.1945@106.9 | Right hand behind body (arm lengths) 0.1633@2 | Right twist deg 167.8316@142.3 | Left palm turn deg per step 52.5014@3.6 | Right palm turn deg per step 61.6628@15.3
+
+LIMITS: bodies are capsules/spheres built from skeleton bones (not the skinned mesh): clothing, hair, beard, hat, cloth and fingers are not measured (hands have only Index1 and Thumb1 bones, so finger curl cannot be measured). Furniture is boxes/cones from Nick6Set.js sizes (rounded corners, rolls, legs approximated). Not modelled: roof, sleigh, deer vs scenery, stockings, presents, held props (quilt, skates, doll, book, teddy), the front door leaf, basket wall, bedroom ceiling. Hands may touch objects up to 3 cm; seat/nest/bed allow a 5-7 cm cushion sink. Palm side is calibrated from the rest pose.

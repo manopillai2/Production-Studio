@@ -1,0 +1,62 @@
+{
+ "film": "deck-the-halls",
+ "episode": 50,
+ "introOffset": 5,
+ "source_srt": "storage/media/exports/episode-50/2026-12-10T19-20-47-2160p/deck-the-halls-final.srt",
+ "audio": "storage/media/episode/50/1796870820545-Deck_the_Halls.mp3",
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "fa-la-la-christmas-sing-along",
+   "title": "Fa La La Christmas Sing-Along",
+   "film_start": 27.06,
+   "film_end": 40.0,
+   "lead": 0.08
+  },
+  {
+   "id": 2,
+   "slug": "blazing-yule-fire-and-harp",
+   "title": "The Blazing Yule Fire and the Harp",
+   "film_start": 71.2,
+   "film_end": 88.3,
+   "lead": 0.08
+  },
+  {
+   "id": 3,
+   "slug": "dress-up-hats-and-crowns",
+   "title": "Dress-Up Time! Hats and Crowns",
+   "film_start": 40.06,
+   "film_end": 53.1,
+   "lead": 0.08
+  },
+  {
+   "id": 4,
+   "slug": "welcome-new-friend-noor",
+   "title": "Welcome, New Friend!",
+   "film_start": 123.46,
+   "film_end": 145.1,
+   "lead": 0.08
+  },
+  {
+   "id": 5,
+   "slug": "shh-up-goes-the-star",
+   "title": "Shh... Up Goes the Star!",
+   "film_start": 161.0,
+   "film_end": 170.0,
+   "lead": 0,
+   "extraCaptions": [
+    {
+     "text": "Shh... pull the star! ⭐",
+     "film_from": 159.6,
+     "film_to": 165.8
+    },
+    {
+     "text": "Merry Christmas! 🎄",
+     "film_from": 167.0,
+     "film_to": 169.8
+    }
+   ]
+  }
+ ],
+ "approved_words": "fix everything you feel you wanted to.. i need the upload quality, including the thumpnail, description, tags (covers all 500 characters), refer to our jingle bells work log for shorts for everything you'll have to do (user, 10 Dec 2026)"
+}

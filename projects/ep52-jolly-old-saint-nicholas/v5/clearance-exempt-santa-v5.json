@@ -1,0 +1,146 @@
+[
+ [
+  "santa",
+  "hearth breast",
+  0,
+  3.4,
+  "Santa descends the flue straight down at x 2.3, z -2.85 (back of the hearth) inside the chimney breast; the flue is not modelled as a hole (v5: slower descent 0.0-2.6 s, crouched exit until 3.4)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  0,
+  3.4,
+  "flue descent: lintel/mantel boxes are crossed by the vertical flue only; he is below them (crouched) before he moves forward (v5: slower descent 0.0-2.6 s, crouched exit until 3.4)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  0,
+  3.4,
+  "flue descent (same) (v5: slower descent 0.0-2.6 s, crouched exit until 3.4)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "ceiling",
+  0,
+  3.4,
+  "flue descent above the ceiling plane (v5: slower descent 0.0-2.6 s, crouched exit until 3.4)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "back wall",
+  0,
+  3.4,
+  "flue descent (v5: slower descent 0.0-2.6 s, crouched exit until 3.4)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth breast",
+  143.1,
+  144.9,
+  "Santa climbs back up the flue",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  143.1,
+  144.9,
+  "flue ascent (same flue slot at the back of the hearth)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "ceiling",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "back wall",
+  143.1,
+  144.9,
+  "flue ascent",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth breast",
+  143,
+  147,
+  "v5 flue ascent (same): he rises inside the chimney breast, slowly",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  143,
+  147,
+  "v5 flue ascent (same): he rises inside the chimney breast, slowly",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  143,
+  147,
+  "v5 flue ascent (same): he rises inside the chimney breast, slowly",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "wall.north.e",
+  143,
+  147,
+  "v5: crouched under the lintel and up the flue inside the chimney breast (flue not modelled as a hole)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.post.west",
+  143,
+  147,
+  "v5: crouched under the lintel and up the flue inside the chimney breast (flue not modelled as a hole)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.post.east",
+  143,
+  147,
+  "v5: crouched under the lintel and up the flue inside the chimney breast (flue not modelled as a hole)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.mantel",
+  143,
+  147,
+  "v5: crouched under the lintel and up the flue inside the chimney breast (flue not modelled as a hole)",
+  "actor-object"
+ ],
+ [
+  "santa",
+  "hearth.lintel",
+  143,
+  147,
+  "v5: crouched under the lintel and up the flue inside the chimney breast (flue not modelled as a hole)",
+  "actor-object"
+ ]
+]

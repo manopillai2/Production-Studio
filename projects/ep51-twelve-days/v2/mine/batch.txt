@@ -1,0 +1,136 @@
+shot 4 H azf -122 ext 3.2
+  a-122 d2.2 f34 20.2 {"FG":42,"SAME":1}
+  a-107 d2.2 f34 20.2 {"FG":42,"SAME":1}
+  a-122 d3.0 f34 26.5 {"FG":28,"COUNT":1,"SAME":1}
+  a-137 d2.2 f34 30.7 {"FG":28,"OCCLUDE":1,"SAME":1}
+shot 12 H azf 21 ext 4.6
+  a21 d3.2 f34 6.5 {"COUNT":1,"SAME":1}
+  a6 d3.2 f34 17.5 {"COUNT":1,"FACE":2,"SAME":1}
+  a21 d4.2 f34 24.5 {"FG":16,"COUNT":1,"SAME":1}
+  a-9 d3.2 f34 29.5 {"FG":16,"FACE":3}
+shot 17 H azf -56 ext 2.0
+  a-41 d2.3 f34 11.2 {"OCCLUDE":2,"SAME":1}
+  a-26 d1.8 f34 21.2 {"FACE":1,"OCCLUDE":1,"SAME":1}
+  a-41 d1.8 f34 21.7 {"OCCLUDE":2,"FACE":1,"SAME":1}
+  a-71 d2.3 f34 22.2 {"FACE":2,"OCCLUDE":2,"SAME":1}
+shot 24 H azf -51 ext 6.5
+  a-66 d4.5 f34 6.5 {"COUNT":1,"SAME":1}
+  a-51 d4.5 f34 17.0 {"COUNT":1,"FACE":1,"SAME":1}
+  a-51 d6.0 f34 17.0 {"COUNT":1,"FACE":1,"SAME":1}
+  a-51 d7.5 f34 17.0 {"COUNT":1,"FACE":1,"SAME":1}
+shot 32 H azf 28 ext 3.2
+  a13 d3.7 f34 27.5 {"COUNT":1,"OCCLUDE":1,"FACE":1,"SAME":1}
+  a13 d3.0 f34 28.0 {"COUNT":1,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a28 d3.0 f34 28.0 {"COUNT":1,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a28 d3.7 f34 28.0 {"COUNT":1,"FACE":2,"OCCLUDE":1,"SAME":1}
+shot 41 H azf -60 ext 3.9
+  a-30 d3.6 f34 17.0 {"COUNT":1,"FACE":1,"SAME":1}
+  a-45 d4.5 f34 17.3 {"COUNT":2,"FACE":1,"SAME":1}
+  a-30 d4.5 f34 17.3 {"COUNT":2,"FACE":1,"SAME":1}
+  a-45 d3.6 f34 17.5 {"COUNT":1,"FACE":2,"SAME":1}
+shot 50 H azf 62 ext 3.5
+  a32 d3.2 f34 17.5 {"COUNT":1,"FACE":2,"SAME":1}
+  a32 d4.0 f34 17.5 {"COUNT":1,"FACE":2,"SAME":1}
+  a47 d4.0 f34 22.8 {"FG":12,"COUNT":2,"SAME":1}
+  a47 d2.4 f34 33.5 {"FG":12,"COUNT":1,"FACE":2,"SAME":1}
+shot 2 T azf 105 ext 2.1
+  a60 d2.7 f36 32.3 {"FG":6,"COUNT":2,"FACE":5,"SAME":1}
+  a60 d3.5 f36 32.8 {"FG":6,"COUNT":2,"FACE":6,"SAME":1}
+  a60 d2.1 f36 38.7 {"FG":18,"COUNT":4,"FACE":5}
+  a75 d3.5 f36 42.3 {"FG":6,"COUNT":2,"FACE":4,"OCCLUDE":1,"SAME":1}
+shot 5 T azf -72 ext 4.6
+  a-27 d4.7 f36 19.4 {"COUNT":4,"FACE":4,"SAME":1}
+  a-42 d4.7 f36 33.9 {"FG":10,"COUNT":4,"FACE":3,"SAME":1}
+  a-27 d6.0 f36 34.2 {"FG":10,"COUNT":5,"FACE":3,"SAME":1}
+  a-72 d6.0 f36 39.7 {"FG":10,"COUNT":5,"FACE":4,"BOARD":5,"SAME":1}
+shot 8 HT azf 148 ext 9.5
+  a178 d14.0 f36 41.7 {"CUT":1,"COUNT":6,"OCCLUDE":2,"FACE":3,"BOARD":52,"SAME":1}
+  a178 d12.3 f36 42.0 {"CUT":1,"COUNT":7,"OCCLUDE":2,"FACE":3,"BOARD":52,"SAME":1}
+  a148 d12.3 f36 42.7 {"CUT":1,"COUNT":6,"OCCLUDE":5,"FACE":2,"BOARD":26,"SAME":1}
+  a148 d14.0 f36 42.7 {"CUT":1,"COUNT":6,"OCCLUDE":5,"FACE":2,"BOARD":39,"SAME":1}
+shot 13 T azf -67 ext 5.4
+  a-22 d7.0 f36 31.3 {"COUNT":7,"FACE":3,"OCCLUDE":3,"SAME":1}
+  a-22 d9.0 f36 32.3 {"COUNT":7,"FACE":3,"OCCLUDE":5,"SAME":1}
+  a-112 d7.0 f36 33.1 {"COUNT":6,"FACE":3,"OCCLUDE":5,"SAME":1,"SIDE":1}
+  a-97 d7.0 f36 33.1 {"COUNT":6,"FACE":4,"OCCLUDE":4,"SAME":1,"SIDE":1}
+shot 18 T azf -93 ext 5.3
+  a-48 d5.3 f36 33.7 {"COUNT":1,"FACE":3,"OCCLUDE":1,"BOARD":6,"SAME":1}
+  a-93 d6.8 f36 33.8 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":6,"SAME":1}
+  a-93 d8.7 f36 33.8 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":6,"SAME":1}
+  a-78 d8.7 f36 33.8 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":6,"SAME":1}
+shot 25 T azf -31 ext 8.5
+  a-31 d8.6 f36 19.8 {"COUNT":7,"FACE":3,"SAME":1}
+  a-16 d8.6 f36 20.1 {"COUNT":8,"FACE":3,"SAME":1}
+  a-61 d8.6 f36 34.7 {"COUNT":5,"FACE":3,"OCCLUDE":1,"BOARD":5,"SAME":1}
+  a-46 d8.6 f36 35.3 {"COUNT":7,"FACE":3,"OCCLUDE":1,"BOARD":5,"SAME":1}
+shot 33 T azf 17 ext 8.3
+  a-13 d8.4 f36 31.9 {"COUNT":4,"FACE":2,"OCCLUDE":7,"SAME":1}
+  a2 d8.4 f36 32.6 {"COUNT":3,"FACE":2,"OCCLUDE":9,"SAME":1}
+  a2 d10.8 f36 34.2 {"COUNT":10,"FACE":2,"OCCLUDE":8,"SAME":1}
+  a62 d8.4 f36 37.6 {"COUNT":4,"FACE":3,"OCCLUDE":7,"BOARD":6,"SAME":1}
+shot 42 T azf -57 ext 14.5
+  a-12 d14.0 f36 28.6 {"COUNT":3,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-12 d14.0 f36 28.6 {"COUNT":3,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-12 d14.0 f36 28.6 {"COUNT":3,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-57 d14.0 f36 34.3 {"COUNT":3,"FACE":2,"OCCLUDE":2,"BOARD":6,"SAME":1}
+node:fs:627
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open 'C:\Users\manop\Desktop\Projects\Bunny Meadow\projects\ep51-twelve-days\v2\mine\trial-res-51.json'
+    at Object.readFileSync (node:fs:627:20)
+    at file:///C:/Users/manop/Desktop/Projects/Bunny%20Meadow/projects/ep51-twelve-days/v2/mine/auto.mjs:36:25
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\manop\\Desktop\\Projects\\Bunny Meadow\\projects\\ep51-twelve-days\\v2\\mine\\trial-res-51.json'
+}
+
+Node.js v26.14.0
+shot 9 G azf -108 ext 6.5
+  a-153 d8.0 f34 23.3 {"COUNT":3,"FACE":2,"BOARD":7}
+  a-138 d8.0 f34 34.0 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":7,"SAME":1}
+  a-93 d8.0 f34 35.0 {"COUNT":3,"FACE":2,"OCCLUDE":3,"BOARD":7,"SAME":1}
+  a-138 d12.4 f34 35.4 {"COUNT":3,"FACE":2,"OCCLUDE":1,"BOARD":14,"SAME":1}
+shot 14 G azf -52 ext 5.5
+  a-22 d6.7 f34 28.9 {"COUNT":4,"OCCLUDE":2,"FACE":1,"SAME":1}
+  a-37 d10.5 f34 29.4 {"COUNT":4,"OCCLUDE":3,"FACE":1,"SAME":1}
+  a-97 d6.7 f34 30.3 {"COUNT":4,"OCCLUDE":3,"FACE":1,"SIDE":1}
+  a-7 d8.4 f34 34.8 {"COUNT":4,"OCCLUDE":1,"FACE":3,"BOARD":7,"SAME":1}
+shot 15 GG azf -73 ext 6.8
+  a-28 d10.4 f34 44.7 {"FG":38,"COUNT":5,"FACE":2,"BOARD":10,"SAME":1}
+  a-43 d8.3 f34 49.2 {"FG":38,"COUNT":5,"FACE":2,"OCCLUDE":1,"SAME":1}
+  a-118 d13.0 f34 52.2 {"COUNT":5,"OCCLUDE":7,"ENCLOSURE":3,"FACE":3,"BOARD":20,"SAME":1}
+  a-88 d8.3 f34 52.7 {"FG":10,"COUNT":5,"OCCLUDE":4,"FACE":4,"BOARD":10,"SAME":1}
+shot 19 G azf 0 ext 3.0
+  a0 d3.7 f34 11.8 {"OCCLUDE":1,"SAME":1,"SIDE":1}
+  a-45 d3.7 f34 15.7 {"OCCLUDE":1,"BOARD":6}
+  a-30 d3.7 f34 15.9 {"OCCLUDE":1,"BOARD":6,"SAME":1}
+  a-15 d3.7 f34 15.9 {"OCCLUDE":1,"BOARD":6,"SAME":1}
+shot 20 G azf -75 ext 0.8
+  a-30 d2.8 f34 23.2 {"FG":5,"FACE":1,"SAME":1}
+  a-60 d2.8 f34 26.7 {"FG":10,"OCCLUDE":3,"SAME":1}
+  a-45 d1.8 f34 28.2 {"FG":15,"FACE":1,"SAME":1}
+  a-30 d2.2 f34 28.2 {"FG":15,"FACE":1,"SAME":1}
+shot 21 G azf -119 ext 1.7
+  a-134 d2.6 f34 0.2 {"SAME":1}
+  a-134 d3.3 f34 0.2 {"SAME":1}
+  a-149 d3.3 f34 10.7 {"FACE":1,"SAME":1}
+  a-74 d3.3 f34 10.7 {"FACE":1,"SAME":1}
+shot 26 G azf 27 ext 7.4
+  a27 d9.0 f34 18.7 {"COUNT":5,"OCCLUDE":2,"SAME":1}
+  a42 d9.0 f34 18.7 {"COUNT":5,"OCCLUDE":2,"SAME":1}
+  a42 d11.3 f34 19.0 {"COUNT":6,"OCCLUDE":2,"SAME":1}
+  a-18 d9.0 f34 28.2 {"COUNT":4,"OCCLUDE":1,"FACE":1}
+shot 27 G azf 0 ext 1.9
+  a0 d3.7 f34 0.2 {"SAME":1}
+  a-30 d3.7 f34 5.4 {"BOARD":6,"SAME":1}
+  a-15 d3.7 f34 5.4 {"BOARD":6,"SAME":1}
+  a-30 d2.9 f34 13.2 {"FG":6,"SAME":1}

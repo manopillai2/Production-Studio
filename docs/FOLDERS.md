@@ -8,6 +8,7 @@
 | `logs/epNN-name/` | That production's execution log |
 | `assets/songs/`, `assets/screenshots/` | Files you provide |
 | `assets/brand/` | Brand logo files, one folder per version |
+| `channel-branding/` | YouTube banner and profile picture: `CURRENT/` (live set) + one dated folder per festival in `seasons/`; switch with `set-current.mjs` |
 | `storage/` | Database, media and videos. Managed by the app: **never rename or move by hand** |
 | `tools/checks/` | Quality, overlap and motion checks (`check-all.mjs` runs three) |
 | `tools/preview/` | Frame sheets, close-ups and page screenshots |

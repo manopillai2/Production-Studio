@@ -1,0 +1,32 @@
+{
+ "name": "tom",
+ "label": "tom",
+ "height": 1.42,
+ "headRatio": 0.33,
+ "build": 1.6,
+ "hipRatio": 0.27,
+ "sleeves": "long",
+ "eyeSize": 0.9,
+ "colors": {
+  "skin": "#f1c4a6",
+  "noseSkin": "#e2907f",
+  "hair": "#f4f2ec",
+  "brow": "#f4f2ec",
+  "eyes": "#4a78a8",
+  "top": "#f6f1e4",
+  "bottom": "#6b5a46",
+  "shoes": "#5a3a26",
+  "accent": "#ffffff",
+  "lips": "#c07268",
+  "cheek": "#ee8e82",
+  "lash": "#8a7a70"
+ },
+ "v2": {
+  "kind": "tom",
+  "freckles": []
+ },
+ "belly": [
+  1.18,
+  1.22
+ ]
+}

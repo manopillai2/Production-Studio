@@ -1,0 +1,16 @@
+max speeds (m/s): {
+  cow: '0.00 cow0@0.1',
+  puppy: '1.97 biscuit@298.5',
+  fly: '2.11 colly3@283.1',
+  partridge: '0.41 partridge0@206.1',
+  dove: '0.63 dove0@24.8',
+  hen: '0.38 hen1@27.5',
+  colly: '1.46 colly3@137.1',
+  ring: '3.25 ring0@58.3',
+  goose: '0.41 goose5@81.5',
+  egg: '0.00 egg0@78.7',
+  swan: '0.12 swan3@120.3'
+}
+foot-vs-body speed difference median (planted stance, m/s): { puppy: 0, partridge: 0, dove: 0, hen: 0, colly: 0, goose: 0 }
+min swan distance 0.70 at 114.9
+penetrations (samples): {}

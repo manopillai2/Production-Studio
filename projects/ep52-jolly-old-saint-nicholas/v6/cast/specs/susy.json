@@ -1,0 +1,58 @@
+{
+ "name": "susy",
+ "label": "susy",
+ "height": 1.0,
+ "headRatio": 0.44,
+ "build": 1.05,
+ "hair": "curly",
+ "bowX": 0.5,
+ "bowLift": 0.09,
+ "bowScale": 1.25,
+ "accessories": [
+  "bow"
+ ],
+ "outfit": "dress",
+ "sleeves": "long",
+ "eyeSize": 1.24,
+ "colors": {
+  "skin": "#6e4128",
+  "noseSkin": "#623822",
+  "hair": "#2a160c",
+  "brow": "#2a160c",
+  "eyes": "#2e1708",
+  "top": "#ff86b9",
+  "bottom": "#ff86b9",
+  "shoes": "#f3ead8",
+  "accent": "#ffd23f",
+  "lips": "#9a4a44",
+  "cheek": "#c4625a"
+ },
+ "xmas": {
+  "hem": true,
+  "cuffs": true,
+  "collar": true,
+  "trimColour": "#ffffff"
+ },
+ "v2": {
+  "kind": "susy",
+  "handChub": 1.45
+ },
+ "headWide": 1.12,
+ "headDeep": 1.0,
+ "eyeLow": 0.14,
+ "eyeGap": 0.4,
+ "irisK": 1.1,
+ "glintK": 1.45,
+ "lashK": 1.6,
+ "cheekK": 1.25,
+ "cheekY": -0.5,
+ "cheekX": 0.6,
+ "blush": 1.5,
+ "noseY": -0.42,
+ "noseK": 0.8,
+ "mouthY": -0.64,
+ "mouthK": 0.85,
+ "restSmile": 0.1,
+ "limbK": 1.1,
+ "earK": 1.15
+}

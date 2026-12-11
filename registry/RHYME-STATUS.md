@@ -19,5 +19,15 @@ Created 7 Dec 2026.
 | 9 | Jingle Bells (Moonrise Hill) | 44, 46-49 | Version 5 (episode 49), 4K final | `storage/media/exports/episode-49/final/jingle-bells-v5-FINAL-4k.mp4` | Completed | |
 | 10 | Up and Down! | 16 | Direction notes only (no video) | `projects/ep16-up-and-down/` (video file not found) | In direction | |
 | 11 | Jolly Old Saint Nicholas | 50 | New production: song analysis (beats, lyrics timing) | `projects/ep50-jolly-old-saint-nicholas/` (video file not found) | | |
-| 12 | Deck the Halls | 50 | New production (9 Dec): brief written, creative director passes running | `projects/ep50-deck-the-halls/` (video file not found) | | |
+| 12 | Deck the Halls | 50 | 4K final (v12 film) | `storage/media/exports/episode-50/2026-12-10T19-20-47-2160p/deck-the-halls-final.mp4` | Completed | |
 | 13 | The Twelve Days | 51 | New production: song analysis (beats, lyrics) | `projects/ep51-twelve-days/` (video file not found) | | |
+
+## YouTube Shorts (Stage 6, made from finished films)
+
+| # | Short | From rhyme | Latest version | Location | Status | My remarks |
+|---|---|---|---|---|---|---|
+| S1 | Jingle Bells: Short 1, Dashing Through the Snow | 9 Jingle Bells (Moonrise Hill) | v3.1, 1080x1920 | `storage/media/shorts/Jingle Bells/Short 1 - Dashing Through the Snow/` | Completed | |
+| S2 | Jingle Bells: Short 2, Jingle Bells Chorus Sing-Along | 9 Jingle Bells (Moonrise Hill) | v3.1, 1080x1920 | `storage/media/shorts/Jingle Bells/Short 2 - Jingle Bells Chorus Sing-Along/` | Completed | |
+| S3 | Jingle Bells: Short 3, Oops The Sleigh Tipped Over | 9 Jingle Bells (Moonrise Hill) | v3.1, 1080x1920 | `storage/media/shorts/Jingle Bells/Short 3 - Oops The Sleigh Tipped Over/` | Completed | |
+| S4 | Jingle Bells: Short 4, Race Through the Snow | 9 Jingle Bells (Moonrise Hill) | v3.1, 1080x1920 | `storage/media/shorts/Jingle Bells/Short 4 - Race Through the Snow/` | Completed | |
+| S5 | Jingle Bells: Short 5, Merry Christmas Finale | 9 Jingle Bells (Moonrise Hill) | v3.1, 1080x1920 | `storage/media/shorts/Jingle Bells/Short 5 - Merry Christmas Finale/` | Completed | |

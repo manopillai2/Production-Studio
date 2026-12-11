@@ -1,0 +1,31 @@
+{
+ "name": "aksel",
+ "label": "aksel",
+ "height": 1.28,
+ "headRatio": 0.36,
+ "hair": "short",
+ "collar": true,
+ "sleeves": "long",
+ "eyeSize": 1.08,
+ "colors": {
+  "skin": "#8d5a3c",
+  "noseSkin": "#7e4b31",
+  "hair": "#1f130c",
+  "brow": "#1f130c",
+  "eyes": "#3a2012",
+  "top": "#2d7f96",
+  "bottom": "#3a4256",
+  "shoes": "#a8532c",
+  "accent": "#f3ead8",
+  "lips": "#a45a50",
+  "cheek": "#c96a5a"
+ },
+ "xmas": {
+  "collar": true,
+  "hem": true,
+  "cuffs": true,
+  "band": true,
+  "scarf": "#e2552f"
+ },
+ "build": 0.94
+}

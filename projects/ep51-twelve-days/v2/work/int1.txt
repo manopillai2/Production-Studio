@@ -1,0 +1,108 @@
+shot 1 (3.2 s)shot 2 (0.2 s)shot 3 (0.3 s)shot 4 (0.2 s)shot 5 (0.2 s)shot 6 (0.2 s)shot 7 (0.3 s)shot 8 (0.6 s)shot 9 (0.3 s)shot 10 (0.2 s)shot 11 (0.3 s)shot 12 (0.2 s)shot 13 (0.2 s)shot 14 (0.3 s)shot 15 (0.4 s)shot 16 (0.4 s)shot 17 (0.2 s)shot 18 (0.2 s)shot 19 (0.3 s)shot 20 (0.2 s)shot 21 (0.2 s)shot 22 (0.2 s)shot 23 (0.3 s)shot 24 (0.2 s)shot 25 (0.2 s)shot 26 (0.3 s)shot 27 (0.2 s)shot 28 (0.2 s)shot 29 (0.2 s)shot 30 (0.2 s)shot 31 (0.4 s)shot 32 (0.3 s)shot 33 (0.2 s)shot 34 (0.2 s)shot 35 (0.2 s)shot 36 (0.3 s)shot 37 (0.2 s)shot 38 (0.2 s)shot 39 (0.2 s)shot 40 (0.5 s)shot 41 (0.4 s)shot 42 (0.2 s)shot 43 (0.4 s)shot 44 (0.3 s)shot 45 (0.2 s)shot 46 (0.3 s)shot 47 (0.5 s)shot 48 (0.3 s)shot 49 (0.5 s)shot 50 (0.3 s)shot 51 (0.3 s)shot 52 (0.4 s)shot 53 (0.3 s)shot 54 (0.4 s)shot 55 (0.6 s)shot 56 (0.3 s)shot 57 (0.5 s)shot 58 (0.4 s)shot 59 (0.7 s)shot 60 (0.4 s)shot 61 (0.4 s)shot 62 (0.4 s)shot 63 (0.4 s)shot 64 (0.6 s)shot 65 (0.5 s)shot 66 (0.3 s)shot 67 (0.3 s)shot 68 (0.3 s)shot 69 (0.3 s)shot 70 (0.5 s)shot 71 (0.2 s)shot 72 (1.5 s)shot 73 (0.9 s)shot 74 (1.2 s)shot 75 (1.6 s)shot 76 (0.6 s)shot 77 (0.8 s)shot 78 (0.5 s)shot 79 (0.7 s)shot 80 (1.4 s)shot 81 (0.6 s)shot 82 (1.1 s)shot 83 (0.6 s)shot 84 (1.1 s)shot 85 (0.8 s)shot 86 (0.8 s)shot 87 (0.9 s)shot 88 (0.6 s)shot 89 (0.7 s)shot 90 (0.7 s)shot 91 (0.8 s)shot 92 (0.9 s)shot 93 (0.7 s)shot 94 (0.8 s)shot 95 (0.6 s)shot 96 (1.2 s)shot 97 (0.5 s)shot 98 (1.5 s)shot 99 (1.3 s)shot 100 (2.1 s)shot 101 (1.6 s)shot 102 (0.6 s)
+shot  t0      t1      kind  CUT   FACE  OCCLU ENCLO FG    BOARD COUNT ENTRY SIDE  MOVE  SAME  LIGHT PERF   title
+  1     0.00    4.45  H     .     .     .     .     .     F     F     .     F     .     .     .     .      V1 H the first day: kids arrive at sign 1
+  2     4.45    6.86  T     .     F     F     .     F     .     F     .     .     .     .     .     .      V1 T my true love: a partridge arrive
+  3     6.86   11.09  P     .     F     F     .     .     .     s     .     .     .     .     .     .      V1 P and a partridge in a pear tree (first gift)
+  4    11.09   14.18  H     .     F     .     .     .     .     F     .     F     .     .     .     .      V2 H the second day: kids arrive at sign 2
+  5    14.18   16.30  T     .     F     .     .     .     .     F     .     .     .     F     .     .      V2 T my true love: two turtle doves arrive
+  6    16.30   18.94  G     .     F     .     .     .     .     s     .     .     .     .     .     .      V2 G2 two turtle doves
+  7    18.94   22.56  P     .     .     F     .     .     .     s     .     .     .     F     .     .      V2 P and a partridge in a pear tree
+  8    22.56   28.60  HT    .     F     F     .     .     F     F     .     .     .     .     .     .      V3 H+T the third day, my true love: three French hens arrive
+  9    28.60   31.61  G     .     s     F     .     .     .     s     .     .     .     .     .     .      V3 G3 three French hens
+ 10    31.61   33.56  G     .     F     .     .     .     .     s     .     .     .     .     .     .      V3 g2 two turtle doves
+ 11    33.56   37.65  P     .     .     F     .     .     .     s     .     .     .     .     .     .      V3 P and a partridge in a pear tree
+ 12    37.65   41.27  H     .     F     F     .     .     .     F     .     .     .     .     .     .      V4 H the fourth day: kids arrive at sign 4
+ 13    41.27   43.26  T     .     F     F     .     .     .     F     .     .     .     F     .     .      V4 T my true love: four colly birds arrive
+ 14    43.26   46.10  G     .     F     .     .     .     .     s     .     .     .     F     .     .      V4 G4 four colly birds
+ 15    46.10   50.50  GG    .     .     .     .     .     .     F     .     .     F     .     .     .      V4 g3+g2 three French hens + two turtle doves
+ 16    50.50   54.84  P     .     .     F     .     .     .     s     .     .     .     .     .     .      V4 P and a partridge in a pear tree
+ 17    54.84   57.86  H     .     .     F     .     .     .     s     .     .     .     .     .     .      V5 H the fifth day: kids arrive at sign 5
+ 18    57.86   60.59  T     .     .     F     .     .     .     F     .     F     .     F     .     .      V5 T my true love: five gold rings arrive
+ 19    60.59   63.30  G     .     s     F     .     .     .     s     .     .     .     F     .     .      V5 G5 five gold rings
+ 20    63.30   65.42  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V5 g4 four colly birds
+ 21    65.42   67.98  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V5 g3 three French hens
+ 22    67.98   69.92  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V5 g2 two turtle doves
+ 23    69.92   73.44  P     .     .     F     .     .     .     s     .     .     .     .     .     .      V5 P and a partridge in a pear tree
+ 24    73.44   76.64  H     .     .     .     .     .     .     F     .     .     .     .     .     .      V6 H the sixth day: kids arrive at sign 6
+ 25    76.64   78.94  T     .     F     .     .     .     .     F     .     .     .     F     .     .      V6 T my true love: six geese arrive
+ 26    78.94   82.54  G     .     s     .     .     .     .     s     .     .     .     .     .     .      V6 G6 six geese
+ 27    82.54   85.12  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V6 g5 five gold rings
+ 28    85.12   87.15  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V6 g4 four colly birds
+ 29    87.15   89.70  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V6 g3 three French hens
+ 30    89.70   91.66  G     .     .     .     .     .     F     F     .     .     .     .     .     .      V6 g2 two turtle doves
+ 31    91.66   96.21  P     .     .     F     .     .     .     s     F     .     .     .     .     .      V6 P and a partridge in a pear tree
+ 32    96.21   99.36  H     .     .     .     .     .     .     s     .     .     .     .     .     .      V7 H the seventh day: kids arrive at sign 7
+ 33    99.36  101.88  T     .     F     F     .     .     .     F     .     .     .     .     .     .      V7 T my true love: seven swans arrive
+ 34   101.88  104.26  G     .     s     F     .     .     .     s     .     .     .     F     .     .      V7 G7 seven swans
+ 35   104.26  106.64  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V7 g6 six geese
+ 36   106.64  109.49  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V7 g5 five gold rings
+ 37   109.49  111.48  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V7 g4 four colly birds
+ 38   111.48  114.00  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V7 g3 three French hens
+ 39   114.00  116.13  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V7 g2 two turtle doves
+ 40   116.13  120.74  P     .     F     F     .     .     .     s     .     .     .     F     .     .      V7 P and a partridge in a pear tree
+ 41   120.74  123.98  H     .     F     .     .     .     .     s     .     .     .     .     .     .      V8 H the eighth day: kids arrive at sign 8
+ 42   123.98  126.46  T     .     s     F     .     .     .     F     .     .     .     .     .     .      V8 T my true love: eight maids arrive
+ 43   126.46  128.88  G     .     s     F     .     .     F     F     .     .     .     .     .     .      V8 G8 eight maids
+ 44   128.88  131.22  G     .     F     .     .     .     .     s     .     .     .     .     .     .      V8 g7 seven swans
+ 45   131.22  133.04  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V8 g6 six geese
+ 46   133.04  136.66  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V8 g5 five gold rings
+ 47   136.66  141.22  GG    .     F     F     F     .     F     F     .     .     .     .     .     .      V8 g4+g3 four colly birds + three French hens
+ 48   141.22  143.30  G     .     F     .     .     .     .     s     .     .     .     .     .     .      V8 g2 two turtle doves
+ 49   143.30  147.94  P     .     .     F     .     .     .     s     .     .     .     .     .     .      V8 P and a partridge in a pear tree
+ 50   147.94  150.64  H     .     .     .     .     .     .     s     .     .     .     .     .     .      V9 H the ninth day: kids arrive at sign 9
+ 51   150.64  153.02  T     .     F     s     .     .     .     s     .     .     .     .     .     .      V9 T my true love: nine ladies arrive
+ 52   153.02  156.04  G     .     s     .     .     .     .     s     .     .     .     .     .     .      V9 G9 nine ladies
+ 53   156.04  157.90  G     .     F     F     .     F     F     F     .     .     .     F     .     .      V9 g8 eight maids
+ 54   157.90  160.96  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V9 g7 seven swans
+ 55   160.96  166.00  GG    .     .     F     .     .     .     F     .     .     F     .     .     .      V9 g6+g5 six geese + five gold rings
+ 56   166.00  168.05  G     .     .     .     .     F     .     s     .     .     .     .     .     .      V9 g4 four colly birds
+ 57   168.05  170.68  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V9 g3 three French hens
+ 58   170.68  172.66  G     .     F     .     .     F     .     s     .     .     .     .     .     .      V9 g2 two turtle doves
+ 59   172.66  177.34  P     .     F     F     .     F     .     s     .     .     .     .     .     .      V9 P and a partridge in a pear tree
+ 60   177.34  180.12  H     .     F     .     .     .     .     F     .     .     .     .     .     .      V10 H the tenth day: kids arrive at sign 10
+ 61   180.12  182.96  T     .     F     s     .     .     .     F     .     .     .     .     .     .      V10 T my true love: ten lords arrive
+ 62   182.96  185.36  G     .     F     .     .     F     .     F     .     .     .     F     .     .      V10 G10 ten lords
+ 63   185.36  187.76  G     .     F     F     .     .     .     s     .     .     .     .     .     .      V10 g9 nine ladies
+ 64   187.76  191.96  GG    .     F     F     .     F     .     F     .     .     F     F     .     .      V10 g8+g7 eight maids + seven swans
+ 65   191.96  195.42  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V10 g6 six geese
+ 66   195.42  197.63  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V10 g5 five gold rings
+ 67   197.63  200.05  G     .     F     F     .     F     .     s     .     .     .     .     .     .      V10 g4 four colly birds
+ 68   200.05  202.58  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V10 g3 three French hens
+ 69   202.58  204.54  G     .     F     .     .     F     .     s     .     .     .     .     .     .      V10 g2 two turtle doves
+ 70   204.54  207.89  P     .     .     F     .     F     .     s     .     .     .     F     .     .      V10 P and a partridge in a pear tree
+ 71   207.89  211.52  R     .     .     .     .     .     .     F     .     .     .     .     .     .      V10 R review wide: everything so far
+ 72   211.52  214.76  H     .     F     F     .     .     .     .     .     .     .     .     .     .      V11 H the eleventh day: kids arrive at sign 11
+ 73   214.76  216.95  T     .     F     F     .     .     F     F     .     .     .     .     .     .      V11 T my true love: eleven pipers arrive
+ 74   216.95  219.97  G     .     s     F     .     .     .     F     .     .     .     .     .     .      V11 G11 eleven pipers
+ 75   219.97  224.80  GG    .     F     F     .     .     .     F     .     .     F     .     .     .      V11 g10+g9 ten lords + nine ladies
+ 76   224.80  226.61  G     .     F     F     .     F     .     F     .     .     .     .     .     .      V11 g8 eight maids
+ 77   226.61  229.63  G     .     F     F     .     .     .     s     .     .     .     F     .     .      V11 g7 seven swans
+ 78   229.63  231.44  G     .     .     .     .     .     .     s     .     .     .     F     .     .      V11 g6 six geese
+ 79   231.44  234.72  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V11 g5 five gold rings
+ 80   234.72  239.68  GG    .     F     F     .     F     .     F     .     .     F     .     .     .      V11 g4+g3 four colly birds + three French hens
+ 81   239.68  241.46  G     .     F     F     .     .     .     F     .     .     .     F     .     .      V11 g2 two turtle doves
+ 82   241.46  244.72  P     .     .     F     .     F     .     s     .     .     .     F     .     .      V11 P and a partridge in a pear tree
+ 83   244.72  249.40  R     .     .     .     .     .     .     F     .     .     .     .     .     .      V11 R review wide: everything so far
+ 84   249.40  251.96  H     .     F     s     .     .     .     F     .     .     .     .     .     .      V12 H the twelfth day: drummers and Nana come over the crest
+ 85   251.96  254.70  T     .     F     F     .     F     .     F     .     .     .     F     .     .      V12 T my true love: the run and the hug (side two-shot)
+ 86   254.70  257.16  G     .     .     F     .     .     F     F     .     .     .     F     .     .      V12 g11 eleven pipers
+ 87   257.16  260.42  G     .     F     F     .     .     .     F     .     .     .     .     .     .      V12 g10 ten lords
+ 88   260.42  262.38  G     .     .     F     .     .     .     s     .     .     .     .     .     .      V12 g9 nine ladies
+ 89   262.38  265.25  G     .     F     F     .     F     .     F     .     .     .     .     .     .      V12 g8 eight maids
+ 90   265.25  267.34  G     .     .     .     .     .     .     s     .     F     .     .     .     .      V12 g7 seven swans
+ 91   267.34  269.84  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V12 g6 six geese
+ 92   269.84  273.40  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V12 g5 five gold rings
+ 93   273.40  275.70  G     .     F     .     .     F     .     s     .     .     .     .     .     .      V12 g4 four colly birds
+ 94   275.70  278.66  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V12 g3 three French hens
+ 95   278.66  280.48  G     .     .     .     .     .     .     s     .     .     .     .     .     .      V12 g2 two turtle doves
+ 96   280.48  283.96  P     .     .     F     .     F     .     s     .     .     .     F     .     .      V12 P and a partridge in a pear tree
+ 97   283.96  287.58  R     .     .     .     .     .     .     F     .     .     .     .     .     .      V12 R review wide: all 78 together
+ 98   287.58  290.00  O     .     .     F     .     .     .     F     .     .     .     .     .     .      O1 drum count-off 1-12, every lantern pops
+ 99   290.00  292.60  O     .     F     F     .     .     .     F     .     .     .     .     .     .      O2 side-on at the feet: everyone sits, Nana pushes off
+100   292.60  297.40  O     .     .     F     .     F     .     F     .     .     F     .     .     .      O3 the ride down: lead track ahead of the sled, faces to the
+101   297.40  300.20  O     .     .     F     .     .     F     F     .     .     .     F     .     .      O4 the soft stop by the pear tree: everyone reacts
+102   300.20  304.80  O     .     .     .     .     .     F     s     .     .     F     .     .     .      O4 crane up to the lantern night: all 78 and the star
+
+102 shots: 21 pass all hard gates, 81 fail at least one ('.' pass, 's' soft/module-limited, 'F' hard fail)
+{"G-COUNT":{"hard":207,"soft":1086},"G-BOARD":{"hard":101,"soft":0},"G-SIDE":{"hard":4,"soft":0},"G-FG":{"hard":303,"soft":0},"G-FACE":{"hard":83,"soft":11},"G-OCCLUDE":{"hard":105,"soft":23},"G-SAME":{"hard":27,"soft":0},"G-MOVE":{"hard":22,"soft":0},"G-ENTRY":{"hard":1,"soft":0},"G-ENCLOSURE":{"hard":3,"soft":0}}
+wrote projects/ep51-twelve-days/v2/work/results-int1.json

@@ -259,3 +259,44 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 ## Cards added after the preview (ep 39, 8 Dec 2026)
 - A preview without cards can hide that the brand title lands on a face: in the opening close shot the title covered Leo's eyes. Render overlay stills (window.__drawOverlay) at 0.8, 1.8, 3.4 s and at the greeting before approve.mjs. Fixed with the camera key `look` height plus `zoom`; raising `top` alone did not move a close fit.
 - Thumbnail frames with faces near the top: `camera.setViewOffset` before `renderAt` gives headroom for the sticker title and shifts the cast clear of the bottom-left wordmark.
+
+## Ep 44 v5 4K (8 Dec 2026)
+- 4,428 frames took 527 s with up to 3 browsers (16 GB GPU, 31 GB RAM) while another session drafted: about 9 minutes for a 2.5 minute film.
+- The release gate reads SINGER-MAP.md, SELF-REVIEW.md and PLAN.md from the VERSION folder: write them there. Say honestly how the film was viewed (frames, muted).
+- After a session is forked, copies can work on the same delivery at once: before starting an export check the jobs table and node processes; before writing deliverables run ListAgents and look at file times, then agree who does what.
+
+## Thumbnail frames from the engine (ep 45 v5, 8 Dec 2026)
+- setSize(3840, 2160) in the preview page gave black frames for a look.hq episode; 2560x1440 worked.
+- Title room: camera.setViewOffset with a negative y of about 230-330 px (of 1440) keeps a Santa hat clear of the two-line sticker title.
+- 5100 frames of 4K with MAX_WORKERS=2: 511 s.
+
+## YouTube Shorts from a finished film (10 Dec 2026, Jingle Bells)
+- The 4K films carry a burned-in lyric strip at the bottom and a corner logo. Cut the 9:16 window from y=0..1850 (above the strip) and blur the backdrop from the same cut, or the old lyrics show through blurred. Our own captions replace them.
+- Pan-and-scan beats a static centre crop: key the subject centre per 1.5 s with smoothstep and clamp to the frame. Check the keyframes on a contact sheet; the first pass cut Santa's face off in shorts 2-4.
+- ffmpeg 9: `-filter_complex_script` is now `-/filter_complex <file>`. Concat of two clips needs `setsar=1` on both. `drawtext` crashes without `fontfile`; render captions as transparent PNGs in headless Edge (brand font) and overlay them.
+- Loudnorm to -14 LUFS landed at -13.7..-14.7 on all five. Render 5 shorts takes under 2 minutes.
+
+## Scheduled 4K start (ep 50, 10 Dec 2026)
+- The user may name a clock time for the 4K start ("Proceed with 4k at 1:05 PM today. Until then rest."). Their message is the explicit approval and request; record it with `approve.mjs <ep> --words "<their exact words>"` AT the start time (the approval fingerprints the scene as it is then), not earlier, and do not start anything before it. Rest until then: no new version, no feedback work. ScheduleWakeup is clamped to 1 h: chain wakeups and re-check the clock each time. The studio server must be running on 5175 for `approve.mjs`; start it, and stop it after the export if you started it.
+- The 4K goes on the LAST delivered preview (ep 50: preview-v12), unchanged: do not change code between the preview and the final.
+
+## Ep 50 final package notes (10 Dec 2026)
+- Release gate has a text-file check ('creative self-review' + 'muted' in a .md in the project folder): write the review honestly (a sampled contact sheet is not a muted playback) before running it.
+- Thumbnail crop for a film that ends on a row of five: `--crop 3250:1828:590:20 --logo-right` keeps the corner watermarks out (they sit at y > 1880 and x < 575 in the 4K frame) and shows every face; the bottom-left logo would cover the first character.
+- A 4K export of 174 s (5223 frames) took 912 s with 2-3 workers on this PC; the final with intro and end card is 576 MB (too big to send as a file).
+
+## Ep 50 publishing text and thumbnails (10 Dec 2026)
+- PUBLISHING.txt was written beside the final and in the project folder when the user asked "title, description, tags". Tag fill: my first list counted 548 (over the 500 limit); a script that trims from the end, then adds short tags while the count stays at or under 498, gave 23 tags = 497. Count = sum(len) + 2 per multi-word tag + 1 per comma. Trim by script, never by eye.
+- Chapters: take each shot's start from `hall50-data.json`, add the 5 s intro, keep every chapter 10 s or more apart. Mark chapters not taken from shot starts as approximate and tell the user to check them against the final.
+- Thumbnail first crops (`3400:1912:220:40`, `3000:1688:640:40`) cut off a character or let the bottom-left wordmark cover one; `3250:1828:590:20` with `--logo-right` kept all five in view. Always view the first output before making variants.
+- Rights note belongs in every PUBLISHING.txt when the song file was supplied by the user: the carol is traditional, the recording or arrangement may not be.
+- The user's reply "perfect.. update all the learnings" after the final means: record round lessons in docs/learnings and the log; do nothing else.
+
+## Status register after a final (ep 50, 10 Dec 2026)
+- When the user says "mark this one completed in the register", edit ONLY that rhyme's row in `registry/RHYME-STATUS.md` (rule 9: allowed because the user commanded it in their own message): replace Latest version and Location with the final file (version + path), set Status to `Completed`, leave "My remarks" blank (it holds only the user's words). Use an exact one-row replace that asserts the old text occurs once, and read the row back.
+- A rhyme that was registered while still in production keeps its old "brief written" text until the user commands the update; do not refresh it on my own after a delivery.
+
+## Ep 51 final (10 Dec 2026)
+- A phone/chat download copy must stay under the 30 MiB upload limit: 314.8 s needs about 650 kbit/s in total (854x480, H.264 `-b:v 600k -maxrate 760k`, AAC 96k, `+faststart`) = 25.7 MB; 720p at CRF 23 was 54 MB and was refused. Make it with ffmpeg from the final, never a new render.
+- The 4K of a 304.8 s film with about 7 000 objects took 748 s on 4 browsers (about 15 frames/s) plus encode: far faster than the old 40 min estimates.
+- Release gate order that worked: SELF-REVIEW-final.md (singer map line + "creative self-review" + "muted") and logs/learnings/episode-N/applied-final.md BEFORE running release-gate.mjs; both were missing and gave 3 FAILs on the first run.

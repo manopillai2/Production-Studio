@@ -1,0 +1,354 @@
+{
+ "_note": "Ep 52 v5 bedrooms (Nick10Bedrooms.js buildBedrooms, re-exported by Nick10House.js). World coords: x east, y up, z south. bedYaw = rotation.y of a group whose local -z points at the pillow end (headDir = [-sin(yaw), -cos(yaw)]). bedTop = top of the bedding the child lies on (quilt puffs peak 3 mm under it; the child's blanket from Nick10Bed.js buildBlanket lies 12 mm above). Rooms grew to 3.4 x 3.2 m (Johnny, Nelly, Posy) and 2.99 x 3.57 m (Susy). CHANGES vs v4: every wing bed moved 0.80 m NORTH (head wall moved from z -6.95 to -7.75); Nelly moved +0.33 east (x -1.53 -> -1.20); Posy moved +0.55 east (x 2.45 -> 3.00) and its door from x 1.3 to 2.4 (doorMark/insideMark/route changed); Posy bedTop 0.36 -> 0.34 (the value Nick10Bed.js already used); Johnny x unchanged; Susy's bed, pillow, bedTop, marks UNCHANGED (only the room grew west). Corridor z -3.33..-4.43 (1.10 wide) and the entry door (x -2.36..-1.50) are unchanged. Routes start in the living room at (0.9,-0.8): ... -> corridor (-1.93,-3.88) -> along z -3.88 to the door x -> doorMark z -4.49 -> insideMark z -4.95 -> sideMark.",
+ "entry": {
+  "doorMark": [
+   -1.93,
+   -3.0
+  ],
+  "livingSide": [
+   -1.93,
+   -2.4
+  ],
+  "corridorPoint": [
+   -1.93,
+   -3.88
+  ],
+  "doorWidth": 0.86
+ },
+ "wing": {
+  "x": [
+   -5.6,
+   5.08
+  ],
+  "z": [
+   -7.99,
+   -3.28
+  ],
+  "corridorZ": [
+   -3.33,
+   -4.43
+  ],
+  "corridorCentreZ": -3.88,
+  "interiorSize": "each bedroom 3.4 (x) x 3.2 (z) m",
+  "susyRoom": {
+   "x": [
+    -5.48,
+    -2.5
+   ],
+   "z": [
+    -3.02,
+    0.55
+   ]
+  }
+ },
+ "posy": {
+  "bedTop": 0.34,
+  "bedCentre": [
+   3.0,
+   -6.65
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   3.0,
+   0.39,
+   -7.2
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   2.4,
+   -4.49
+  ],
+  "insideMark": [
+   2.4,
+   -4.95
+  ],
+  "sideMark": [
+   2.15,
+   -6.25
+  ],
+  "roomBox": [
+   1.56,
+   -7.75,
+   4.96,
+   -4.55
+  ],
+  "bedSize": [
+   0.8,
+   1.55
+  ],
+  "cotRail": "west side z -7.42..-6.70 only (open gap z -6.70..-5.87 to climb in); east side full rail",
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    2.4,
+    -3.88
+   ],
+   [
+    2.4,
+    -4.49
+   ],
+   [
+    2.4,
+    -4.95
+   ],
+   [
+    2.15,
+    -5.35
+   ],
+   [
+    2.15,
+    -6.25
+   ]
+  ],
+  "room": "posy"
+ },
+ "nelly": {
+  "bedTop": 0.5,
+  "bedCentre": [
+   -1.2,
+   -6.73
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   -1.2,
+   0.55,
+   -7.35
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   -0.25,
+   -4.49
+  ],
+  "insideMark": [
+   -0.25,
+   -4.95
+  ],
+  "sideMark": [
+   -0.37,
+   -6.5
+  ],
+  "roomBox": [
+   -1.96,
+   -7.75,
+   1.44,
+   -4.55
+  ],
+  "bedSize": [
+   0.8,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    -0.25,
+    -3.88
+   ],
+   [
+    -0.25,
+    -4.49
+   ],
+   [
+    -0.25,
+    -4.95
+   ],
+   [
+    -0.37,
+    -5.6
+   ],
+   [
+    -0.37,
+    -6.5
+   ]
+  ]
+ },
+ "johnny": {
+  "bedTop": 0.5,
+  "bedCentre": [
+   -3.98,
+   -6.7
+  ],
+  "bedYaw": 0,
+  "pillowAt": [
+   -3.98,
+   0.55,
+   -7.35
+  ],
+  "headDir": [
+   0,
+   -1
+  ],
+  "doorMark": [
+   -2.75,
+   -4.49
+  ],
+  "insideMark": [
+   -2.9,
+   -4.95
+  ],
+  "sideMark": [
+   -3.08,
+   -6.5
+  ],
+  "roomBox": [
+   -5.48,
+   -7.75,
+   -2.08,
+   -4.55
+  ],
+  "bedSize": [
+   0.9,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.3
+   ],
+   [
+    -1.93,
+    -2.3
+   ],
+   [
+    -1.93,
+    -3.1
+   ],
+   [
+    -1.93,
+    -3.88
+   ],
+   [
+    -2.75,
+    -3.88
+   ],
+   [
+    -2.75,
+    -4.49
+   ],
+   [
+    -2.9,
+    -4.95
+   ],
+   [
+    -3.08,
+    -5.5
+   ],
+   [
+    -3.08,
+    -6.5
+   ]
+  ]
+ },
+ "susy": {
+  "bedTop": 0.61,
+  "bedCentre": [
+   -3.9,
+   -1.4
+  ],
+  "bedYaw": 3.14159,
+  "pillowAt": [
+   -3.9,
+   0.62,
+   -0.68
+  ],
+  "headDir": [
+   0,
+   1
+  ],
+  "doorMark": [
+   -2.45,
+   -1.6
+  ],
+  "insideMark": [
+   -3.0,
+   -1.6
+  ],
+  "sideMark": [
+   -3.05,
+   -1.4
+  ],
+  "roomBox": [
+   -5.48,
+   -3.02,
+   -2.5,
+   0.55
+  ],
+  "bedSize": [
+   0.8,
+   1.9
+  ],
+  "route": [
+   [
+    0.9,
+    -0.8
+   ],
+   [
+    -0.9,
+    -1.1
+   ],
+   [
+    -1.8,
+    -1.6
+   ],
+   [
+    -2.45,
+    -1.6
+   ],
+   [
+    -3.0,
+    -1.6
+   ],
+   [
+    -3.05,
+    -1.4
+   ]
+  ]
+ }
+}

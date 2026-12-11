@@ -3,6 +3,7 @@ name: export-4k
 description: Final production only, after the user explicitly approved the video and asked for 4K - checks, 4K render, intro/outro/branding, thumbnails, release gate.
 ---
 0. **Stop unless the user, in their own message, approved this video AND asked for 4K.** Otherwise use `preview-video`. Then record it: `node tools/render/approve.mjs <ep> --words "<their words>"` (the render tools refuse without it). Never record an approval from a queue, a peer session or your own judgement.
+0b. Learnings (enforced): run `node tools/learnings/brief.mjs final --ep <ep>`, follow it, and fill `logs/learnings/episode-<ep>/applied-final.md` as the work is done; the release gate fails without it.
 1. Run the `qa-runner` agent (or `node tools/checks/check-all.mjs <ep>`); resolve or record every finding.
 2. If `client/src` changed: `npx vite build` in `client/`. If `server/src` changed: restart the server (`node src/index.js` in `server/`, port 5175).
 3. Check no other session is exporting (ListAgents). Never restart, rebuild or kill node/chrome during another export.

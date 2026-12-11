@@ -1,0 +1,10972 @@
+{
+ "result": "FAIL",
+ "url": "http://localhost:5265",
+ "step": 0.2,
+ "range": [
+  0,
+  305
+ ],
+ "counts": {
+  "body-obstacle": {
+   "intervals": 219,
+   "samples": 4681,
+   "seconds": 936.2
+  },
+  "actor-actor": {
+   "intervals": 11,
+   "samples": 48,
+   "seconds": 9.6
+  },
+  "seat-and-cow": {
+   "intervals": 62,
+   "samples": 622,
+   "seconds": 124.4
+  },
+  "sled-riders": {
+   "intervals": 3,
+   "samples": 8,
+   "seconds": 1.6
+  },
+  "hand-behind": {
+   "intervals": 5,
+   "samples": 15,
+   "seconds": 3
+  },
+  "held-prop": {
+   "intervals": 3,
+   "samples": 4,
+   "seconds": 0.8
+  }
+ },
+ "matrix": {
+  "body-obstacle": {
+   "lords": {
+    "iv": 97,
+    "n": 515
+   },
+   "animals": {
+    "iv": 8,
+    "n": 607
+   },
+   "kids": {
+    "iv": 66,
+    "n": 703
+   },
+   "maids": {
+    "iv": 22,
+    "n": 1758
+   },
+   "Nana": {
+    "iv": 2,
+    "n": 64
+   },
+   "village": {
+    "iv": 22,
+    "n": 1030
+   },
+   "ladies": {
+    "iv": 2,
+    "n": 4
+   }
+  },
+  "actor-actor": {
+   "kids": {
+    "iv": 8,
+    "n": 44
+   },
+   "maids": {
+    "iv": 2,
+    "n": 3
+   },
+   "animals": {
+    "iv": 1,
+    "n": 1
+   }
+  },
+  "seat-and-cow": {
+   "kids": {
+    "iv": 60,
+    "n": 620
+   },
+   "maids": {
+    "iv": 2,
+    "n": 2
+   }
+  },
+  "sled-riders": {
+   "kids": {
+    "iv": 3,
+    "n": 8
+   }
+  },
+  "hand-behind": {
+   "Nana": {
+    "iv": 2,
+    "n": 7
+   },
+   "kids": {
+    "iv": 3,
+    "n": 8
+   }
+  },
+  "held-prop": {
+   "kids": {
+    "iv": 3,
+    "n": 4
+   }
+  }
+ },
+ "categories": {
+  "prop": {
+   "iv": 128,
+   "n": 2807,
+   "worst": 0.3653
+  },
+  "building": {
+   "iv": 28,
+   "n": 1174,
+   "worst": 0.2214
+  },
+  "sled": {
+   "iv": 119,
+   "n": 1296,
+   "worst": 0.1913
+  },
+  "cow": {
+   "iv": 2,
+   "n": 17,
+   "worst": 0.119
+  },
+  "sign": {
+   "iv": 2,
+   "n": 7,
+   "worst": 0.0712
+  },
+  "stool": {
+   "iv": 2,
+   "n": 2,
+   "worst": 0.0473
+  }
+ },
+ "stats": {
+  "kids": {
+   "seated skinned mesh into the deck volume (m)": [
+    0.07,
+    73.4,
+    "Bo"
+   ],
+   "seated torso capsule (uncorrected) into the deck volume (m)": [
+    0.3174,
+    121.6,
+    "Bo"
+   ],
+   "seated torso capsule (corrected) into the deck volume (m)": [
+    0.0914,
+    295.2,
+    "Bo"
+   ],
+   "hand behind shoulder plane (frac of H)": [
+    0.1961,
+    290.4,
+    "Poppy"
+   ],
+   "stick to its hand (m)": [
+    0.3175,
+    105.4,
+    "Poppy"
+   ]
+  },
+  "Nana": {
+   "hand behind shoulder plane (frac of H)": [
+    0.2411,
+    288.2,
+    "Nana"
+   ],
+   "stick to its hand (m)": [
+    0.0008,
+    150,
+    "Nana"
+   ],
+   "seated skinned mesh into the deck volume (m)": [
+    0.0417,
+    290.2,
+    "Nana"
+   ],
+   "seated torso capsule (uncorrected) into the deck volume (m)": [
+    0.1599,
+    290.2,
+    "Nana"
+   ],
+   "seated torso capsule (corrected) into the deck volume (m)": [
+    0,
+    0,
+    ""
+   ]
+  },
+  "maids": {
+   "hand behind shoulder plane (frac of H)": [
+    0.0001,
+    225,
+    "maid4"
+   ]
+  },
+  "ladies": {
+   "hand behind shoulder plane (frac of H)": [
+    0.0008,
+    153,
+    "lady6"
+   ]
+  },
+  "lords": {
+   "hand behind shoulder plane (frac of H)": [
+    0,
+    0,
+    ""
+   ]
+  }
+ },
+ "top": [
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 234.2,
+   "end": 235.2,
+   "n": 6,
+   "worst": 0.3653,
+   "tWorst": 235,
+   "detail": "head [prop]",
+   "at": [
+    -12.6494,
+    6.6308,
+    -28.5983
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 245,
+   "end": 246,
+   "n": 6,
+   "worst": 0.3639,
+   "tWorst": 245,
+   "detail": "head [prop]",
+   "at": [
+    -8.6302,
+    6.9884,
+    -28.6078
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3634,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6338,
+    6.9097,
+    -26.5855
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 241.6,
+   "end": 242.6,
+   "n": 6,
+   "worst": 0.3581,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -10.6481,
+    6.8576,
+    -28.5991
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 230.6,
+   "end": 231.6,
+   "n": 6,
+   "worst": 0.356,
+   "tWorst": 231.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6496,
+    6.5616,
+    -26.5986
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 253.6,
+   "end": 254.6,
+   "n": 6,
+   "worst": 0.3483,
+   "tWorst": 254.4,
+   "detail": "head [prop]",
+   "at": [
+    -9.6581,
+    6.5958,
+    -26.6088
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 246.2,
+   "end": 247.2,
+   "n": 6,
+   "worst": 0.3463,
+   "tWorst": 246.2,
+   "detail": "head [prop]",
+   "at": [
+    -7.6704,
+    6.9056,
+    -26.6041
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 241.4,
+   "end": 242.6,
+   "n": 7,
+   "worst": 0.3434,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -6.6917,
+    6.9392,
+    -28.5985
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 253.4,
+   "end": 254.6,
+   "n": 7,
+   "worst": 0.3366,
+   "tWorst": 254.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6671,
+    6.5378,
+    -26.6004
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 253.6,
+   "end": 254.6,
+   "n": 6,
+   "worst": 0.3305,
+   "tWorst": 254.4,
+   "detail": "head [prop]",
+   "at": [
+    -7.6471,
+    6.47,
+    -26.592
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 242.8,
+   "end": 243.8,
+   "n": 6,
+   "worst": 0.3292,
+   "tWorst": 243.6,
+   "detail": "head [prop]",
+   "at": [
+    -7.6349,
+    6.7291,
+    -26.6014
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 247.4,
+   "end": 248.4,
+   "n": 6,
+   "worst": 0.3287,
+   "tWorst": 248.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6431,
+    6.4056,
+    -26.5923
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 229.4,
+   "end": 230.4,
+   "n": 6,
+   "worst": 0.3283,
+   "tWorst": 229.6,
+   "detail": "head [prop]",
+   "at": [
+    -6.6261,
+    6.6365,
+    -28.6086
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 228,
+   "end": 229.2,
+   "n": 7,
+   "worst": 0.3266,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -8.6903,
+    6.5346,
+    -28.6039
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 228,
+   "end": 229.2,
+   "n": 7,
+   "worst": 0.3251,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -10.6692,
+    6.4459,
+    -28.5979
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.3224,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -8.6446,
+    6.8819,
+    -28.5927
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3207,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6682,
+    6.7064,
+    -26.6023
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.318,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -6.6882,
+    6.9512,
+    -28.5905
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3176,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -7.6909,
+    6.8353,
+    -26.6118
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 242.6,
+   "end": 243.8,
+   "n": 7,
+   "worst": 0.3104,
+   "tWorst": 243.6,
+   "detail": "head [prop]",
+   "at": [
+    -9.5933,
+    6.8301,
+    -26.5981
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 246.2,
+   "end": 247.2,
+   "n": 6,
+   "worst": 0.308,
+   "tWorst": 246.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6864,
+    6.8012,
+    -26.6008
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 247.4,
+   "end": 248.6,
+   "n": 7,
+   "worst": 0.3078,
+   "tWorst": 247.6,
+   "detail": "head [prop]",
+   "at": [
+    -9.6053,
+    6.397,
+    -26.6103
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 239,
+   "end": 240,
+   "n": 6,
+   "worst": 0.3037,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -6.6668,
+    6.7428,
+    -28.6002
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 238.8,
+   "end": 240,
+   "n": 7,
+   "worst": 0.3031,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -8.7061,
+    6.8701,
+    -28.5892
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 228,
+   "end": 228.2,
+   "n": 2,
+   "worst": 0.3029,
+   "tWorst": 228,
+   "detail": "head [prop]",
+   "at": [
+    -11.622,
+    6.7756,
+    -26.6057
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 230.6,
+   "end": 231.6,
+   "n": 6,
+   "worst": 0.3019,
+   "tWorst": 230.8,
+   "detail": "head [prop]",
+   "at": [
+    -9.6793,
+    6.4709,
+    -26.6035
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 231.6,
+   "end": 231.8,
+   "n": 2,
+   "worst": 0.2979,
+   "tWorst": 231.6,
+   "detail": "head [prop]",
+   "at": [
+    -10.7192,
+    7.0231,
+    -28.5975
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 251,
+   "end": 252,
+   "n": 6,
+   "worst": 0.2964,
+   "tWorst": 251.4,
+   "detail": "head [prop]",
+   "at": [
+    -12.7377,
+    6.7162,
+    -28.5861
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 236.6,
+   "end": 237.6,
+   "n": 6,
+   "worst": 0.2908,
+   "tWorst": 236.8,
+   "detail": "head [prop]",
+   "at": [
+    -7.7165,
+    6.5595,
+    -26.6042
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 231.6,
+   "end": 231.8,
+   "n": 2,
+   "worst": 0.2885,
+   "tWorst": 231.6,
+   "detail": "head [prop]",
+   "at": [
+    -12.6309,
+    6.9242,
+    -28.5474
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "held-prop",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "stick L",
+   "start": 105.4,
+   "end": 105.4,
+   "n": 1,
+   "worst": 0.2875,
+   "tWorst": 105.4,
+   "detail": "drum stick 31.7469 cm from its hand",
+   "at": [
+    1.4665,
+    2.0428,
+    -6.5452
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 245,
+   "end": 246,
+   "n": 6,
+   "worst": 0.2869,
+   "tWorst": 245,
+   "detail": "head [prop]",
+   "at": [
+    -12.5834,
+    6.9098,
+    -28.5692
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "held-prop",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "stick R",
+   "start": 288,
+   "end": 288.2,
+   "n": 2,
+   "worst": 0.2863,
+   "tWorst": 288,
+   "detail": "drum stick 31.6252 cm from its hand",
+   "at": [
+    1.3405,
+    5.8519,
+    -31.2339
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 226.8,
+   "end": 227,
+   "n": 2,
+   "worst": 0.284,
+   "tWorst": 226.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.6704,
+    6.9532,
+    -28.6667
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 228,
+   "end": 229,
+   "n": 6,
+   "worst": 0.2802,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -12.6898,
+    6.3656,
+    -28.6051
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 247.6,
+   "end": 248.6,
+   "n": 6,
+   "worst": 0.28,
+   "tWorst": 248.4,
+   "detail": "head [prop]",
+   "at": [
+    -10.545,
+    6.8704,
+    -28.5938
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 252.4,
+   "end": 253.4,
+   "n": 6,
+   "worst": 0.2797,
+   "tWorst": 253.2,
+   "detail": "head [prop]",
+   "at": [
+    -8.5723,
+    6.7489,
+    -28.6007
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.279,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.6464,
+    6.8322,
+    -28.6413
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 246.2,
+   "end": 247.4,
+   "n": 7,
+   "worst": 0.278,
+   "tWorst": 247.2,
+   "detail": "head [prop]",
+   "at": [
+    -4.7274,
+    6.8289,
+    -28.6177
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 234,
+   "end": 234.2,
+   "n": 2,
+   "worst": 0.2753,
+   "tWorst": 234,
+   "detail": "head [prop]",
+   "at": [
+    -9.7317,
+    6.8267,
+    -26.6086
+   ],
+   "dur": 0.4
+  }
+ ],
+ "violations": [
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 234.2,
+   "end": 235.2,
+   "n": 6,
+   "worst": 0.3653,
+   "tWorst": 235,
+   "detail": "head [prop]",
+   "at": [
+    -12.6494,
+    6.6308,
+    -28.5983
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 245,
+   "end": 246,
+   "n": 6,
+   "worst": 0.3639,
+   "tWorst": 245,
+   "detail": "head [prop]",
+   "at": [
+    -8.6302,
+    6.9884,
+    -28.6078
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3634,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6338,
+    6.9097,
+    -26.5855
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 241.6,
+   "end": 242.6,
+   "n": 6,
+   "worst": 0.3581,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -10.6481,
+    6.8576,
+    -28.5991
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 230.6,
+   "end": 231.6,
+   "n": 6,
+   "worst": 0.356,
+   "tWorst": 231.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6496,
+    6.5616,
+    -26.5986
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 253.6,
+   "end": 254.6,
+   "n": 6,
+   "worst": 0.3483,
+   "tWorst": 254.4,
+   "detail": "head [prop]",
+   "at": [
+    -9.6581,
+    6.5958,
+    -26.6088
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 246.2,
+   "end": 247.2,
+   "n": 6,
+   "worst": 0.3463,
+   "tWorst": 246.2,
+   "detail": "head [prop]",
+   "at": [
+    -7.6704,
+    6.9056,
+    -26.6041
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 241.4,
+   "end": 242.6,
+   "n": 7,
+   "worst": 0.3434,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -6.6917,
+    6.9392,
+    -28.5985
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 253.4,
+   "end": 254.6,
+   "n": 7,
+   "worst": 0.3366,
+   "tWorst": 254.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6671,
+    6.5378,
+    -26.6004
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 253.6,
+   "end": 254.6,
+   "n": 6,
+   "worst": 0.3305,
+   "tWorst": 254.4,
+   "detail": "head [prop]",
+   "at": [
+    -7.6471,
+    6.47,
+    -26.592
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 242.8,
+   "end": 243.8,
+   "n": 6,
+   "worst": 0.3292,
+   "tWorst": 243.6,
+   "detail": "head [prop]",
+   "at": [
+    -7.6349,
+    6.7291,
+    -26.6014
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 247.4,
+   "end": 248.4,
+   "n": 6,
+   "worst": 0.3287,
+   "tWorst": 248.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.6431,
+    6.4056,
+    -26.5923
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 229.4,
+   "end": 230.4,
+   "n": 6,
+   "worst": 0.3283,
+   "tWorst": 229.6,
+   "detail": "head [prop]",
+   "at": [
+    -6.6261,
+    6.6365,
+    -28.6086
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 228,
+   "end": 229.2,
+   "n": 7,
+   "worst": 0.3266,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -8.6903,
+    6.5346,
+    -28.6039
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 228,
+   "end": 229.2,
+   "n": 7,
+   "worst": 0.3251,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -10.6692,
+    6.4459,
+    -28.5979
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.3224,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -8.6446,
+    6.8819,
+    -28.5927
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3207,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6682,
+    6.7064,
+    -26.6023
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.318,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -6.6882,
+    6.9512,
+    -28.5905
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.3176,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -7.6909,
+    6.8353,
+    -26.6118
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 242.6,
+   "end": 243.8,
+   "n": 7,
+   "worst": 0.3104,
+   "tWorst": 243.6,
+   "detail": "head [prop]",
+   "at": [
+    -9.5933,
+    6.8301,
+    -26.5981
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 246.2,
+   "end": 247.2,
+   "n": 6,
+   "worst": 0.308,
+   "tWorst": 246.2,
+   "detail": "head [prop]",
+   "at": [
+    -5.6864,
+    6.8012,
+    -26.6008
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 247.4,
+   "end": 248.6,
+   "n": 7,
+   "worst": 0.3078,
+   "tWorst": 247.6,
+   "detail": "head [prop]",
+   "at": [
+    -9.6053,
+    6.397,
+    -26.6103
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 239,
+   "end": 240,
+   "n": 6,
+   "worst": 0.3037,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -6.6668,
+    6.7428,
+    -28.6002
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 238.8,
+   "end": 240,
+   "n": 7,
+   "worst": 0.3031,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -8.7061,
+    6.8701,
+    -28.5892
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 228,
+   "end": 228.2,
+   "n": 2,
+   "worst": 0.3029,
+   "tWorst": 228,
+   "detail": "head [prop]",
+   "at": [
+    -11.622,
+    6.7756,
+    -26.6057
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 230.6,
+   "end": 231.6,
+   "n": 6,
+   "worst": 0.3019,
+   "tWorst": 230.8,
+   "detail": "head [prop]",
+   "at": [
+    -9.6793,
+    6.4709,
+    -26.6035
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 231.6,
+   "end": 231.8,
+   "n": 2,
+   "worst": 0.2979,
+   "tWorst": 231.6,
+   "detail": "head [prop]",
+   "at": [
+    -10.7192,
+    7.0231,
+    -28.5975
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 251,
+   "end": 252,
+   "n": 6,
+   "worst": 0.2964,
+   "tWorst": 251.4,
+   "detail": "head [prop]",
+   "at": [
+    -12.7377,
+    6.7162,
+    -28.5861
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 236.6,
+   "end": 237.6,
+   "n": 6,
+   "worst": 0.2908,
+   "tWorst": 236.8,
+   "detail": "head [prop]",
+   "at": [
+    -7.7165,
+    6.5595,
+    -26.6042
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 231.6,
+   "end": 231.8,
+   "n": 2,
+   "worst": 0.2885,
+   "tWorst": 231.6,
+   "detail": "head [prop]",
+   "at": [
+    -12.6309,
+    6.9242,
+    -28.5474
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "held-prop",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "stick L",
+   "start": 105.4,
+   "end": 105.4,
+   "n": 1,
+   "worst": 0.2875,
+   "tWorst": 105.4,
+   "detail": "drum stick 31.7469 cm from its hand",
+   "at": [
+    1.4665,
+    2.0428,
+    -6.5452
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 245,
+   "end": 246,
+   "n": 6,
+   "worst": 0.2869,
+   "tWorst": 245,
+   "detail": "head [prop]",
+   "at": [
+    -12.5834,
+    6.9098,
+    -28.5692
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "held-prop",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "stick R",
+   "start": 288,
+   "end": 288.2,
+   "n": 2,
+   "worst": 0.2863,
+   "tWorst": 288,
+   "detail": "drum stick 31.6252 cm from its hand",
+   "at": [
+    1.3405,
+    5.8519,
+    -31.2339
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 226.8,
+   "end": 227,
+   "n": 2,
+   "worst": 0.284,
+   "tWorst": 226.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.6704,
+    6.9532,
+    -28.6667
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 228,
+   "end": 229,
+   "n": 6,
+   "worst": 0.2802,
+   "tWorst": 229,
+   "detail": "head [prop]",
+   "at": [
+    -12.6898,
+    6.3656,
+    -28.6051
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 247.6,
+   "end": 248.6,
+   "n": 6,
+   "worst": 0.28,
+   "tWorst": 248.4,
+   "detail": "head [prop]",
+   "at": [
+    -10.545,
+    6.8704,
+    -28.5938
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 252.4,
+   "end": 253.4,
+   "n": 6,
+   "worst": 0.2797,
+   "tWorst": 253.2,
+   "detail": "head [prop]",
+   "at": [
+    -8.5723,
+    6.7489,
+    -28.6007
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 249.8,
+   "end": 250.8,
+   "n": 6,
+   "worst": 0.279,
+   "tWorst": 249.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.6464,
+    6.8322,
+    -28.6413
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 246.2,
+   "end": 247.4,
+   "n": 7,
+   "worst": 0.278,
+   "tWorst": 247.2,
+   "detail": "head [prop]",
+   "at": [
+    -4.7274,
+    6.8289,
+    -28.6177
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 234,
+   "end": 234.2,
+   "n": 2,
+   "worst": 0.2753,
+   "tWorst": 234,
+   "detail": "head [prop]",
+   "at": [
+    -9.7317,
+    6.8267,
+    -26.6086
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 246.4,
+   "end": 247.4,
+   "n": 6,
+   "worst": 0.2746,
+   "tWorst": 247.2,
+   "detail": "head [prop]",
+   "at": [
+    -6.7066,
+    6.7518,
+    -28.5965
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 225.8,
+   "end": 226.8,
+   "n": 6,
+   "worst": 0.2745,
+   "tWorst": 226,
+   "detail": "head [prop]",
+   "at": [
+    -9.7602,
+    6.6031,
+    -26.6107
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 241.6,
+   "end": 242.6,
+   "n": 6,
+   "worst": 0.2696,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -8.5992,
+    6.7317,
+    -28.6001
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 229.4,
+   "end": 230.4,
+   "n": 6,
+   "worst": 0.2666,
+   "tWorst": 230,
+   "detail": "head [prop]",
+   "at": [
+    -4.5815,
+    6.5218,
+    -28.6236
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 229.2,
+   "end": 230.4,
+   "n": 7,
+   "worst": 0.2657,
+   "tWorst": 229.2,
+   "detail": "head [prop]",
+   "at": [
+    -7.7694,
+    6.8999,
+    -26.5977
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 242.8,
+   "end": 243.8,
+   "n": 6,
+   "worst": 0.2643,
+   "tWorst": 243.6,
+   "detail": "head [prop]",
+   "at": [
+    -5.5949,
+    6.6316,
+    -26.6103
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 238.8,
+   "end": 240,
+   "n": 7,
+   "worst": 0.2639,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -10.7251,
+    6.7422,
+    -28.6029
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 250.8,
+   "end": 251,
+   "n": 2,
+   "worst": 0.2616,
+   "tWorst": 251,
+   "detail": "torso [prop]",
+   "at": [
+    -9.6536,
+    6.2457,
+    -26.6007
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 238.8,
+   "end": 240,
+   "n": 7,
+   "worst": 0.2599,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -4.7451,
+    6.9441,
+    -28.6815
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 241.6,
+   "end": 242.6,
+   "n": 6,
+   "worst": 0.259,
+   "tWorst": 242.4,
+   "detail": "head [prop]",
+   "at": [
+    -12.6183,
+    6.734,
+    -28.5264
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 240,
+   "end": 241.2,
+   "n": 7,
+   "worst": 0.2585,
+   "tWorst": 240.2,
+   "detail": "head [prop]",
+   "at": [
+    -11.5414,
+    6.8666,
+    -26.6013
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 253.6,
+   "end": 254.6,
+   "n": 6,
+   "worst": 0.258,
+   "tWorst": 254.4,
+   "detail": "head [prop]",
+   "at": [
+    -11.7125,
+    6.4692,
+    -26.5999
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 244,
+   "end": 245,
+   "n": 6,
+   "worst": 0.2565,
+   "tWorst": 244.8,
+   "detail": "head [prop]",
+   "at": [
+    -11.7464,
+    6.7245,
+    -26.5876
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 222,
+   "end": 223,
+   "n": 6,
+   "worst": 0.2556,
+   "tWorst": 222,
+   "detail": "head [prop]",
+   "at": [
+    -10.5485,
+    6.9666,
+    -28.5931
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 248.8,
+   "end": 249.8,
+   "n": 6,
+   "worst": 0.2554,
+   "tWorst": 249.6,
+   "detail": "head [prop]",
+   "at": [
+    -5.7617,
+    6.7629,
+    -26.6004
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 235.4,
+   "end": 236.6,
+   "n": 7,
+   "worst": 0.2547,
+   "tWorst": 235.6,
+   "detail": "head [prop]",
+   "at": [
+    -10.5511,
+    6.6623,
+    -28.5949
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 240,
+   "end": 241,
+   "n": 6,
+   "worst": 0.2533,
+   "tWorst": 240.2,
+   "detail": "torso [prop]",
+   "at": [
+    -7.6349,
+    6.029,
+    -26.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 232.8,
+   "end": 233.8,
+   "n": 6,
+   "worst": 0.2527,
+   "tWorst": 232.8,
+   "detail": "head [prop]",
+   "at": [
+    -8.5491,
+    6.9304,
+    -28.5963
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 240,
+   "end": 241,
+   "n": 6,
+   "worst": 0.2503,
+   "tWorst": 240.2,
+   "detail": "head [prop]",
+   "at": [
+    -9.5559,
+    6.7614,
+    -26.601
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 235.4,
+   "end": 236.4,
+   "n": 6,
+   "worst": 0.2492,
+   "tWorst": 236.4,
+   "detail": "torso [prop]",
+   "at": [
+    -4.6753,
+    6.1546,
+    -28.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 250.8,
+   "end": 251,
+   "n": 2,
+   "worst": 0.2473,
+   "tWorst": 251,
+   "detail": "head [prop]",
+   "at": [
+    -11.5372,
+    6.82,
+    -26.6046
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 236.6,
+   "end": 237.6,
+   "n": 6,
+   "worst": 0.2441,
+   "tWorst": 236.8,
+   "detail": "head [prop]",
+   "at": [
+    -5.7371,
+    6.4826,
+    -26.606
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 260,
+   "end": 260.6,
+   "n": 4,
+   "worst": 0.24,
+   "tWorst": 260.4,
+   "detail": "RHand x torso 24cm; RForearm x torso 24cm; RUpperArm x torso 23cm",
+   "at": [
+    1.0102,
+    5.63,
+    -31.3536
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 235.4,
+   "end": 236.4,
+   "n": 6,
+   "worst": 0.2399,
+   "tWorst": 236.4,
+   "detail": "torso [prop]",
+   "at": [
+    -8.6753,
+    6.1706,
+    -28.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 223.2,
+   "end": 224.2,
+   "n": 6,
+   "worst": 0.238,
+   "tWorst": 223.2,
+   "detail": "head [prop]",
+   "at": [
+    -9.7324,
+    6.7081,
+    -26.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 252.4,
+   "end": 253.4,
+   "n": 6,
+   "worst": 0.2368,
+   "tWorst": 253.2,
+   "detail": "head [prop]",
+   "at": [
+    -10.5554,
+    6.6706,
+    -28.5978
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 222,
+   "end": 223,
+   "n": 6,
+   "worst": 0.236,
+   "tWorst": 222,
+   "detail": "head [prop]",
+   "at": [
+    -4.5355,
+    7.0367,
+    -28.6641
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 245,
+   "end": 246,
+   "n": 6,
+   "worst": 0.2329,
+   "tWorst": 245.8,
+   "detail": "head [prop]",
+   "at": [
+    -10.7376,
+    6.5117,
+    -28.5997
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 252.4,
+   "end": 253.4,
+   "n": 6,
+   "worst": 0.2251,
+   "tWorst": 253.2,
+   "detail": "head [prop]",
+   "at": [
+    -6.5549,
+    6.6241,
+    -28.5941
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 236.6,
+   "end": 237.6,
+   "n": 6,
+   "worst": 0.2235,
+   "tWorst": 237.2,
+   "detail": "head [prop]",
+   "at": [
+    -9.7465,
+    6.4401,
+    -26.6084
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 238.8,
+   "end": 239.8,
+   "n": 6,
+   "worst": 0.2225,
+   "tWorst": 239,
+   "detail": "head [prop]",
+   "at": [
+    -12.7776,
+    6.8704,
+    -28.5695
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "hen0",
+   "wg": "animals",
+   "obj": "coop-ramp",
+   "start": 131.6,
+   "end": 146.4,
+   "n": 75,
+   "worst": 0.2214,
+   "tWorst": 133.2,
+   "detail": "body [building]",
+   "at": [
+    5.6114,
+    0.1696,
+    11.78
+   ],
+   "dur": 15
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 225.8,
+   "end": 226.8,
+   "n": 6,
+   "worst": 0.2189,
+   "tWorst": 226,
+   "detail": "head [prop]",
+   "at": [
+    -5.7911,
+    6.5176,
+    -26.608
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 236.6,
+   "end": 237.6,
+   "n": 6,
+   "worst": 0.2173,
+   "tWorst": 236.8,
+   "detail": "head [prop]",
+   "at": [
+    -11.7771,
+    6.5305,
+    -26.6003
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 250.8,
+   "end": 251,
+   "n": 2,
+   "worst": 0.2164,
+   "tWorst": 251,
+   "detail": "torso [prop]",
+   "at": [
+    -7.6456,
+    6.3119,
+    -26.5998
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "held-prop",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "stick R",
+   "start": 105.4,
+   "end": 105.4,
+   "n": 1,
+   "worst": 0.216,
+   "tWorst": 105.4,
+   "detail": "drum stick 24.6009 cm from its hand",
+   "at": [
+    0.9585,
+    2.0295,
+    -6.6763
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 234,
+   "end": 234.2,
+   "n": 2,
+   "worst": 0.2138,
+   "tWorst": 234,
+   "detail": "head [prop]",
+   "at": [
+    -11.7566,
+    6.7046,
+    -26.602
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 234,
+   "end": 234.2,
+   "n": 2,
+   "worst": 0.2131,
+   "tWorst": 234,
+   "detail": "head [prop]",
+   "at": [
+    -7.7682,
+    6.7547,
+    -26.6056
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 83.4,
+   "end": 83.6,
+   "n": 2,
+   "worst": 0.2124,
+   "tWorst": 83.4,
+   "detail": "RForearm x head 21cm; RUpperArm x head 20cm; RHand x head 15cm",
+   "at": [
+    -2.6234,
+    1.2275,
+    -1.7519
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "LeftHand",
+   "start": 288,
+   "end": 288.2,
+   "n": 2,
+   "worst": 0.2111,
+   "tWorst": 288.2,
+   "detail": "palm centre 24.107% of height behind the shoulder plane",
+   "at": [
+    1.849,
+    5.862,
+    -31.692
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 235.4,
+   "end": 236.4,
+   "n": 6,
+   "worst": 0.2098,
+   "tWorst": 236.4,
+   "detail": "torso [prop]",
+   "at": [
+    -6.6753,
+    6.2026,
+    -28.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 240,
+   "end": 241,
+   "n": 6,
+   "worst": 0.2082,
+   "tWorst": 240.2,
+   "detail": "torso [prop]",
+   "at": [
+    -5.6349,
+    6.081,
+    -26.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 229.2,
+   "end": 230.2,
+   "n": 6,
+   "worst": 0.2063,
+   "tWorst": 229.4,
+   "detail": "torso [prop]",
+   "at": [
+    -5.5818,
+    5.8965,
+    -26.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord1",
+   "wg": "lords",
+   "obj": "lord-lantern-post-4",
+   "start": 231.8,
+   "end": 233,
+   "n": 7,
+   "worst": 0.2058,
+   "tWorst": 232.4,
+   "detail": "head [prop]",
+   "at": [
+    -5.8294,
+    6.6222,
+    -26.601
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 252.4,
+   "end": 253.4,
+   "n": 6,
+   "worst": 0.2052,
+   "tWorst": 253.2,
+   "detail": "head [prop]",
+   "at": [
+    -4.5109,
+    6.7199,
+    -28.6067
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 222,
+   "end": 223,
+   "n": 6,
+   "worst": 0.2048,
+   "tWorst": 222.2,
+   "detail": "head [prop]",
+   "at": [
+    -6.7896,
+    6.4261,
+    -28.5987
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 243.6,
+   "end": 244.6,
+   "n": 6,
+   "worst": 0.2024,
+   "tWorst": 243.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.7759,
+    6.8524,
+    -28.6281
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 105.6,
+   "end": 105.6,
+   "n": 1,
+   "worst": 0.1981,
+   "tWorst": 105.6,
+   "detail": "head x head 20cm; torso x torso 15cm; torso x head 15cm",
+   "at": [
+    1.3509,
+    2.2226,
+    -6.7098
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 222,
+   "end": 223,
+   "n": 6,
+   "worst": 0.1978,
+   "tWorst": 222,
+   "detail": "head [prop]",
+   "at": [
+    -12.5189,
+    6.8903,
+    -28.5745
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 193.8,
+   "end": 194.4,
+   "n": 4,
+   "worst": 0.1913,
+   "tWorst": 194.2,
+   "detail": "RThigh [sled]",
+   "at": [
+    -1.7024,
+    5.3196,
+    -24.852
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 28.6,
+   "end": 29,
+   "n": 3,
+   "worst": 0.1905,
+   "tWorst": 28.8,
+   "detail": "LThigh [sled]",
+   "at": [
+    2.9112,
+    0.2803,
+    12.4415
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 225.6,
+   "end": 225.6,
+   "n": 1,
+   "worst": 0.1899,
+   "tWorst": 225.6,
+   "detail": "torso [prop]",
+   "at": [
+    -10.7285,
+    6.2072,
+    -28.6
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 162.4,
+   "end": 163,
+   "n": 4,
+   "worst": 0.1897,
+   "tWorst": 162.6,
+   "detail": "RShin [sled]",
+   "at": [
+    2.0267,
+    4.2428,
+    -18.8495
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 248.4,
+   "end": 248.6,
+   "n": 2,
+   "worst": 0.1882,
+   "tWorst": 248.6,
+   "detail": "torso [prop]",
+   "at": [
+    -12.7243,
+    6.179,
+    -28.5561
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 83.2,
+   "end": 83.6,
+   "n": 3,
+   "worst": 0.1875,
+   "tWorst": 83.4,
+   "detail": "LShin [sled]",
+   "at": [
+    -2.7001,
+    0.7776,
+    -2.1352
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord4",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 232.8,
+   "end": 233.8,
+   "n": 6,
+   "worst": 0.1872,
+   "tWorst": 232.8,
+   "detail": "head [prop]",
+   "at": [
+    -6.4983,
+    6.7999,
+    -28.6073
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "biscuit",
+   "wg": "animals",
+   "obj": "biscuit-bed",
+   "start": 0,
+   "end": 58,
+   "n": 291,
+   "worst": 0.18,
+   "tWorst": 0,
+   "detail": "body [prop]",
+   "at": [
+    -7,
+    0.12,
+    13
+   ],
+   "dur": 58.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "biscuit",
+   "wg": "animals",
+   "obj": "biscuit-bed",
+   "start": 77.4,
+   "end": 91.4,
+   "n": 71,
+   "worst": 0.18,
+   "tWorst": 77.8,
+   "detail": "body [prop]",
+   "at": [
+    -6.76,
+    0.12,
+    13
+   ],
+   "dur": 14.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "biscuit",
+   "wg": "animals",
+   "obj": "biscuit-bed",
+   "start": 102.8,
+   "end": 119.8,
+   "n": 86,
+   "worst": 0.18,
+   "tWorst": 103,
+   "detail": "body [prop]",
+   "at": [
+    -6.6667,
+    0.12,
+    13
+   ],
+   "dur": 17.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "biscuit",
+   "wg": "animals",
+   "obj": "biscuit-bed",
+   "start": 206.6,
+   "end": 209.8,
+   "n": 17,
+   "worst": 0.18,
+   "tWorst": 206.8,
+   "detail": "body [prop]",
+   "at": [
+    -7.0256,
+    0.12,
+    13.1154
+   ],
+   "dur": 3.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord3",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 232.8,
+   "end": 233.8,
+   "n": 6,
+   "worst": 0.1791,
+   "tWorst": 233,
+   "detail": "head [prop]",
+   "at": [
+    -4.8282,
+    6.8091,
+    -28.6322
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 222,
+   "end": 223,
+   "n": 6,
+   "worst": 0.1784,
+   "tWorst": 222,
+   "detail": "head [prop]",
+   "at": [
+    -8.5084,
+    6.8462,
+    -28.5891
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 225.6,
+   "end": 225.6,
+   "n": 1,
+   "worst": 0.1733,
+   "tWorst": 225.6,
+   "detail": "head [prop]",
+   "at": [
+    -8.8211,
+    6.9381,
+    -28.5986
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-8",
+   "start": 224.6,
+   "end": 225.6,
+   "n": 6,
+   "worst": 0.171,
+   "tWorst": 225.6,
+   "detail": "torso [prop]",
+   "at": [
+    -6.7285,
+    6.2872,
+    -28.6
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 194.2,
+   "end": 194.6,
+   "n": 3,
+   "worst": 0.169,
+   "tWorst": 194.6,
+   "detail": "RHand x head 17cm; RForearm x head 17cm; RHand x torso 12cm",
+   "at": [
+    -1.5979,
+    5.6346,
+    -24.4811
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "RightHand",
+   "start": 290.2,
+   "end": 291.2,
+   "n": 6,
+   "worst": 0.1661,
+   "tWorst": 290.4,
+   "detail": "palm centre 19.612% of height behind the shoulder plane",
+   "at": [
+    2.341,
+    5.669,
+    -30.252
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "hen1",
+   "wg": "animals",
+   "obj": "coop-ramp",
+   "start": 25.6,
+   "end": 27.6,
+   "n": 11,
+   "worst": 0.1614,
+   "tWorst": 26.6,
+   "detail": "body [building]",
+   "at": [
+    5.565,
+    0.2386,
+    11.7668
+   ],
+   "dur": 2.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-5",
+   "start": 224.6,
+   "end": 225.6,
+   "n": 6,
+   "worst": 0.1579,
+   "tWorst": 225.6,
+   "detail": "head [prop]",
+   "at": [
+    -12.7993,
+    6.9583,
+    -28.4677
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 46.4,
+   "end": 46.4,
+   "n": 1,
+   "worst": 0.1567,
+   "tWorst": 46.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.4647,
+    0.2989,
+    7.237
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid4",
+   "wg": "maids",
+   "obj": "maid-churn-1",
+   "start": 122.8,
+   "end": 123.2,
+   "n": 3,
+   "worst": 0.1546,
+   "tWorst": 123,
+   "detail": "LHand [prop]",
+   "at": [
+    -10.2081,
+    4.651,
+    -16.9604
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid4",
+   "wg": "maids",
+   "obj": "maid-churn-0",
+   "start": 122,
+   "end": 122.6,
+   "n": 4,
+   "worst": 0.1519,
+   "tWorst": 122.2,
+   "detail": "LHand [prop]",
+   "at": [
+    -10.669,
+    4.6537,
+    -16.9642
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid3",
+   "wg": "maids",
+   "obj": "maid-churn-0",
+   "start": 166.8,
+   "end": 167.6,
+   "n": 5,
+   "worst": 0.146,
+   "tWorst": 167.2,
+   "detail": "LHand [prop]",
+   "at": [
+    -10.7526,
+    4.5389,
+    -16.9538
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.6,
+   "end": 289.8,
+   "n": 7,
+   "worst": 0.1424,
+   "tWorst": 288.6,
+   "detail": "torso [sled]",
+   "at": [
+    2.1651,
+    5.6517,
+    -29.8598
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "RightHand",
+   "start": 290.2,
+   "end": 291,
+   "n": 5,
+   "worst": 0.1408,
+   "tWorst": 290.8,
+   "detail": "palm centre 17.0849% of height behind the shoulder plane",
+   "at": [
+    2.309,
+    5.869,
+    -31.409
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "biscuit-bed",
+   "start": 0,
+   "end": 12.4,
+   "n": 63,
+   "worst": 0.1404,
+   "tWorst": 2,
+   "detail": "RShin [prop]",
+   "at": [
+    -7.2437,
+    0.0898,
+    13.1225
+   ],
+   "dur": 12.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "hen1",
+   "wg": "animals",
+   "obj": "coop-ramp",
+   "start": 133.8,
+   "end": 144.6,
+   "n": 55,
+   "worst": 0.1378,
+   "tWorst": 135.2,
+   "detail": "body [building]",
+   "at": [
+    5.5285,
+    0.2622,
+    11.8219
+   ],
+   "dur": 11
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid4",
+   "wg": "maids",
+   "obj": "maid-churn-1",
+   "start": 168.4,
+   "end": 169.2,
+   "n": 5,
+   "worst": 0.134,
+   "tWorst": 168.4,
+   "detail": "RHand [prop]",
+   "at": [
+    -10.2084,
+    4.5657,
+    -16.9287
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 28.4,
+   "end": 28.4,
+   "n": 1,
+   "worst": 0.1337,
+   "tWorst": 28.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.829,
+    0.363,
+    12.54
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord2",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 225.8,
+   "end": 226.8,
+   "n": 6,
+   "worst": 0.1318,
+   "tWorst": 226,
+   "detail": "head [prop]",
+   "at": [
+    -7.8386,
+    6.3973,
+    -26.602
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 104.8,
+   "end": 105.2,
+   "n": 3,
+   "worst": 0.1236,
+   "tWorst": 104.8,
+   "detail": "RShin [sled]",
+   "at": [
+    1.1036,
+    1.8938,
+    -7.4842
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 245.8,
+   "end": 246,
+   "n": 2,
+   "worst": 0.1215,
+   "tWorst": 245.8,
+   "detail": "LFoot [prop]",
+   "at": [
+    -3.3639,
+    3.7132,
+    -15.5446
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "cow 8 head",
+   "start": 129,
+   "end": 129.4,
+   "n": 3,
+   "worst": 0.119,
+   "tWorst": 129.4,
+   "detail": "LForearm [cow]",
+   "at": [
+    -3.863,
+    4.184,
+    -14.89
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 232.2,
+   "end": 232.4,
+   "n": 2,
+   "worst": 0.1137,
+   "tWorst": 232.4,
+   "detail": "RFoot [prop]",
+   "at": [
+    -3.3814,
+    3.7271,
+    -15.4376
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 256,
+   "end": 256,
+   "n": 1,
+   "worst": 0.1101,
+   "tWorst": 256,
+   "detail": "head [sled]",
+   "at": [
+    2.1038,
+    5.8924,
+    -29.8765
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 105.4,
+   "end": 105.6,
+   "n": 2,
+   "worst": 0.1065,
+   "tWorst": 105.4,
+   "detail": "RFoot [sled]",
+   "at": [
+    1.476,
+    1.616,
+    -6.826
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 255.6,
+   "end": 255.8,
+   "n": 2,
+   "worst": 0.105,
+   "tWorst": 255.8,
+   "detail": "torso [sled]",
+   "at": [
+    2.2491,
+    5.8266,
+    -29.891
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 288.4,
+   "end": 288.4,
+   "n": 1,
+   "worst": 0.1037,
+   "tWorst": 288.4,
+   "detail": "head [sled]",
+   "at": [
+    2.1024,
+    5.8879,
+    -29.8876
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 118.8,
+   "end": 137,
+   "n": 92,
+   "worst": 0.102,
+   "tWorst": 122.8,
+   "detail": "RShin [sled]",
+   "at": [
+    -0.4538,
+    3.3728,
+    -14.0736
+   ],
+   "dur": 18.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 174.6,
+   "end": 193,
+   "n": 93,
+   "worst": 0.1018,
+   "tWorst": 176.4,
+   "detail": "LShin [sled]",
+   "at": [
+    0.4733,
+    5.0228,
+    -23.0317
+   ],
+   "dur": 18.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 146.6,
+   "end": 160,
+   "n": 68,
+   "worst": 0.1016,
+   "tWorst": 159,
+   "detail": "LShin [sled]",
+   "at": [
+    1.7967,
+    4.419,
+    -19.1937
+   ],
+   "dur": 13.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 140.2,
+   "end": 143,
+   "n": 15,
+   "worst": 0.1015,
+   "tWorst": 142.2,
+   "detail": "LShin [sled]",
+   "at": [
+    -0.1849,
+    3.4247,
+    -14.3852
+   ],
+   "dur": 3
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 94.8,
+   "end": 102.6,
+   "n": 40,
+   "worst": 0.1011,
+   "tWorst": 99.4,
+   "detail": "RShin [sled]",
+   "at": [
+    1.0427,
+    1.8629,
+    -7.5293
+   ],
+   "dur": 8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.4,
+   "end": 297,
+   "n": 24,
+   "worst": 0.101,
+   "tWorst": 297,
+   "detail": "LShin [sled]",
+   "at": [
+    2.7482,
+    0.4459,
+    0.4106
+   ],
+   "dur": 4.8
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Juno",
+   "wg": "kids/kids",
+   "obj": "Poppy",
+   "start": 289.6,
+   "end": 290,
+   "n": 3,
+   "worst": 0.0986,
+   "tWorst": 290,
+   "detail": "head x head 10cm",
+   "at": [
+    2.4529,
+    6.1803,
+    -30.5259
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "deck-pole-4",
+   "start": 156.6,
+   "end": 156.6,
+   "n": 1,
+   "worst": 0.0984,
+   "tWorst": 156.6,
+   "detail": "RHand [prop]",
+   "at": [
+    3.702,
+    4.869,
+    -19.745
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 0,
+   "end": 0.4,
+   "n": 3,
+   "worst": 0.0975,
+   "tWorst": 0,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 3.6,
+   "end": 12,
+   "n": 43,
+   "worst": 0.0975,
+   "tWorst": 3.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 8.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 15,
+   "end": 24.6,
+   "n": 49,
+   "worst": 0.0975,
+   "tWorst": 15,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 9.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 27.8,
+   "end": 39,
+   "n": 57,
+   "worst": 0.0975,
+   "tWorst": 27.8,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 11.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 42.2,
+   "end": 55,
+   "n": 65,
+   "worst": 0.0975,
+   "tWorst": 42.2,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 13
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 58,
+   "end": 69.4,
+   "n": 58,
+   "worst": 0.0975,
+   "tWorst": 58,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 11.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 74.6,
+   "end": 83.4,
+   "n": 45,
+   "worst": 0.0975,
+   "tWorst": 74.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 9
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 90.8,
+   "end": 99.8,
+   "n": 46,
+   "worst": 0.0975,
+   "tWorst": 90.8,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 9.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 104.6,
+   "end": 119.8,
+   "n": 77,
+   "worst": 0.0975,
+   "tWorst": 104.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 15.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 123.2,
+   "end": 133.4,
+   "n": 52,
+   "worst": 0.0975,
+   "tWorst": 123.2,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 10.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 141.8,
+   "end": 150.8,
+   "n": 46,
+   "worst": 0.0975,
+   "tWorst": 141.8,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 9.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 155.6,
+   "end": 170.6,
+   "n": 76,
+   "worst": 0.0975,
+   "tWorst": 155.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 15.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 177.6,
+   "end": 184.6,
+   "n": 36,
+   "worst": 0.0975,
+   "tWorst": 177.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 7.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 192,
+   "end": 207,
+   "n": 76,
+   "worst": 0.0975,
+   "tWorst": 192,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 15.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 212.6,
+   "end": 221.4,
+   "n": 45,
+   "worst": 0.0975,
+   "tWorst": 212.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 9
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 228.8,
+   "end": 243.8,
+   "n": 76,
+   "worst": 0.0975,
+   "tWorst": 228.8,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 15.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 250,
+   "end": 258.2,
+   "n": 42,
+   "worst": 0.0975,
+   "tWorst": 250,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 8.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 265.6,
+   "end": 280.6,
+   "n": 76,
+   "worst": 0.0975,
+   "tWorst": 265.6,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 15.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 288,
+   "end": 293.8,
+   "n": 30,
+   "worst": 0.0975,
+   "tWorst": 288,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Mr Plum",
+   "wg": "village",
+   "obj": "shop-S4-front-2",
+   "start": 297,
+   "end": 302.8,
+   "n": 30,
+   "worst": 0.0975,
+   "tWorst": 297,
+   "detail": "LeftHand [building]",
+   "at": [
+    11.12,
+    0.3251,
+    23.0575
+   ],
+   "dur": 6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "cow 8 head",
+   "start": 126.2,
+   "end": 128.8,
+   "n": 14,
+   "worst": 0.0973,
+   "tWorst": 128,
+   "detail": "torso [cow]",
+   "at": [
+    -3.6195,
+    4.0856,
+    -14.8729
+   ],
+   "dur": 2.8
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Juno",
+   "wg": "kids/kids",
+   "obj": "Poppy",
+   "start": 259,
+   "end": 260.2,
+   "n": 7,
+   "worst": 0.0951,
+   "tWorst": 259.4,
+   "detail": "head x head 10cm; torso x LForearm 4cm; torso x LUpperArm 4cm",
+   "at": [
+    0.6813,
+    6.2746,
+    -31.7033
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 231.2,
+   "end": 231.2,
+   "n": 1,
+   "worst": 0.0945,
+   "tWorst": 231.2,
+   "detail": "LShin [prop]",
+   "at": [
+    -3.3748,
+    3.7513,
+    -15.421
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/animals",
+   "obj": "biscuit",
+   "start": 300,
+   "end": 304.8,
+   "n": 25,
+   "worst": 0.092,
+   "tWorst": 300.2,
+   "detail": "LForearm x body 9cm; LHand x body 9cm; LUpperArm x body 4cm",
+   "at": [
+    3.4378,
+    0.2947,
+    12.2431
+   ],
+   "dur": 5
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "ring-stand",
+   "start": 64.6,
+   "end": 64.6,
+   "n": 1,
+   "worst": 0.0911,
+   "tWorst": 64.6,
+   "detail": "RThigh [building]",
+   "at": [
+    -0.7886,
+    0.3805,
+    1.8495
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 5.8,
+   "end": 5.8,
+   "n": 1,
+   "worst": 0.0832,
+   "tWorst": 5.8,
+   "detail": "RThigh [sled]",
+   "at": [
+    -1.4811,
+    0.3775,
+    12.2708
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 105.2,
+   "end": 105.2,
+   "n": 1,
+   "worst": 0.082,
+   "tWorst": 105.2,
+   "detail": "RForearm x LForearm 8cm; RForearm x LUpperArm 7cm; torso x LForearm 4cm",
+   "at": [
+    1.344,
+    1.9964,
+    -6.7698
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 71.6,
+   "end": 76.8,
+   "n": 27,
+   "worst": 0.0817,
+   "tWorst": 72.2,
+   "detail": "LForearm [sled]",
+   "at": [
+    1.762,
+    0.468,
+    2.664
+   ],
+   "dur": 5.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 35.8,
+   "end": 41.8,
+   "n": 31,
+   "worst": 0.0816,
+   "tWorst": 36.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.188,
+    0.246,
+    10.354
+   ],
+   "dur": 6.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 43,
+   "end": 44,
+   "n": 6,
+   "worst": 0.0814,
+   "tWorst": 43.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.503,
+    0.244,
+    6.558
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 53,
+   "end": 57.2,
+   "n": 22,
+   "worst": 0.0814,
+   "tWorst": 53.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.85,
+    0.288,
+    4.529
+   ],
+   "dur": 4.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 217.8,
+   "end": 222.8,
+   "n": 26,
+   "worst": 0.0813,
+   "tWorst": 222.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    5.105,
+    5.633,
+    -28.891
+   ],
+   "dur": 5.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lady7",
+   "wg": "ladies",
+   "obj": "deck-pole-8",
+   "start": 148,
+   "end": 148.4,
+   "n": 3,
+   "worst": 0.081,
+   "tWorst": 148.4,
+   "detail": "LHand [prop]",
+   "at": [
+    9.8092,
+    5.6284,
+    -24.2247
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 292.6,
+   "end": 297,
+   "n": 23,
+   "worst": 0.0808,
+   "tWorst": 293.6,
+   "detail": "LFoot [sled]",
+   "at": [
+    0.946,
+    4.643,
+    -20.805
+   ],
+   "dur": 4.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 26.6,
+   "end": 28,
+   "n": 8,
+   "worst": 0.0805,
+   "tWorst": 27.4,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.881,
+    0.283,
+    12.788
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 110,
+   "end": 111.4,
+   "n": 8,
+   "worst": 0.0805,
+   "tWorst": 110.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    0.5384,
+    2.2169,
+    -7.763
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 0,
+   "end": 6.4,
+   "n": 33,
+   "worst": 0.0803,
+   "tWorst": 5.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    -1.58,
+    0.251,
+    12.864
+   ],
+   "dur": 6.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 209.6,
+   "end": 215.6,
+   "n": 31,
+   "worst": 0.0802,
+   "tWorst": 210.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    3.109,
+    5.557,
+    -27.15
+   ],
+   "dur": 6.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 103,
+   "end": 103.2,
+   "n": 2,
+   "worst": 0.0798,
+   "tWorst": 103.2,
+   "detail": "RShin [sled]",
+   "at": [
+    2.0635,
+    1.869,
+    -7.4126
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 11,
+   "end": 12,
+   "n": 6,
+   "worst": 0.0796,
+   "tWorst": 11.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    -1.276,
+    0.251,
+    13.786
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 231.2,
+   "end": 236.4,
+   "n": 27,
+   "worst": 0.0793,
+   "tWorst": 233.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    3.369,
+    5.642,
+    -28.991
+   ],
+   "dur": 5.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "deck-pole-4",
+   "start": 153.8,
+   "end": 153.8,
+   "n": 1,
+   "worst": 0.0791,
+   "tWorst": 153.8,
+   "detail": "LHand [prop]",
+   "at": [
+    3.723,
+    4.893,
+    -19.743
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 94.2,
+   "end": 100.4,
+   "n": 32,
+   "worst": 0.079,
+   "tWorst": 94.8,
+   "detail": "RForearm [sled]",
+   "at": [
+    -1.556,
+    1.562,
+    -5.482
+   ],
+   "dur": 6.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 155.2,
+   "end": 160.2,
+   "n": 26,
+   "worst": 0.0785,
+   "tWorst": 159.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.059,
+    4.504,
+    -19.218
+   ],
+   "dur": 5.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 191.4,
+   "end": 193,
+   "n": 9,
+   "worst": 0.0784,
+   "tWorst": 192.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    -1.044,
+    5.357,
+    -24.762
+   ],
+   "dur": 1.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 22,
+   "end": 25,
+   "n": 16,
+   "worst": 0.0777,
+   "tWorst": 22.4,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.053,
+    0.257,
+    12.199
+   ],
+   "dur": 3.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 118.6,
+   "end": 127.4,
+   "n": 45,
+   "worst": 0.077,
+   "tWorst": 119.2,
+   "detail": "LForearm [sled]",
+   "at": [
+    1.31,
+    2.863,
+    -11.521
+   ],
+   "dur": 9
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 290,
+   "end": 291.2,
+   "n": 7,
+   "worst": 0.077,
+   "tWorst": 290.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.438,
+    5.658,
+    -29.731
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 146.4,
+   "end": 150.8,
+   "n": 23,
+   "worst": 0.0769,
+   "tWorst": 146.8,
+   "detail": "RForearm [sled]",
+   "at": [
+    -0.406,
+    4.104,
+    -17.163
+   ],
+   "dur": 4.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 127.8,
+   "end": 137.2,
+   "n": 48,
+   "worst": 0.0762,
+   "tWorst": 136.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.36,
+    3.607,
+    -14.855
+   ],
+   "dur": 9.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 31.2,
+   "end": 33,
+   "n": 10,
+   "worst": 0.0745,
+   "tWorst": 31.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    3.117,
+    0.254,
+    13.485
+   ],
+   "dur": 2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 174.8,
+   "end": 176.2,
+   "n": 8,
+   "worst": 0.0735,
+   "tWorst": 175.4,
+   "detail": "RForearm [sled]",
+   "at": [
+    0.177,
+    5.038,
+    -22.263
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 12.4,
+   "end": 17,
+   "n": 24,
+   "worst": 0.0731,
+   "tWorst": 17,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.211,
+    0.385,
+    13.058
+   ],
+   "dur": 4.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 53.6,
+   "end": 56.6,
+   "n": 16,
+   "worst": 0.0723,
+   "tWorst": 54.4,
+   "detail": "LFoot [sled]",
+   "at": [
+    2.801,
+    0.188,
+    4.202
+   ],
+   "dur": 3.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 246.6,
+   "end": 246.8,
+   "n": 2,
+   "worst": 0.0721,
+   "tWorst": 246.8,
+   "detail": "RFoot [prop]",
+   "at": [
+    -3.3703,
+    3.7416,
+    -15.6024
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 62.8,
+   "end": 62.8,
+   "n": 1,
+   "worst": 0.0713,
+   "tWorst": 62.8,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.3305,
+    0.5001,
+    2.936
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "sign-post-5",
+   "start": 69.6,
+   "end": 70.4,
+   "n": 5,
+   "worst": 0.0712,
+   "tWorst": 70.2,
+   "detail": "LForearm [sign]",
+   "at": [
+    1.986,
+    0.433,
+    2.483
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 39.6,
+   "end": 40.6,
+   "n": 6,
+   "worst": 0.0709,
+   "tWorst": 40.6,
+   "detail": "RFoot [sled]",
+   "at": [
+    3.356,
+    0.046,
+    6.53
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.4,
+   "end": 297.8,
+   "n": 3,
+   "worst": 0.0707,
+   "tWorst": 297.6,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.635,
+    0.192,
+    3.96
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 62.2,
+   "end": 62.2,
+   "n": 1,
+   "worst": 0.0705,
+   "tWorst": 62.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.6685,
+    0.4942,
+    2.7027
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 44,
+   "end": 44.2,
+   "n": 2,
+   "worst": 0.0701,
+   "tWorst": 44,
+   "detail": "RFoot [sled]",
+   "at": [
+    3.15,
+    0.045,
+    6.527
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 14.8,
+   "end": 15.6,
+   "n": 5,
+   "worst": 0.0696,
+   "tWorst": 14.8,
+   "detail": "LShin [sled]",
+   "at": [
+    1.9784,
+    0.0389,
+    11.5789
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 17.6,
+   "end": 17.8,
+   "n": 2,
+   "worst": 0.0696,
+   "tWorst": 17.6,
+   "detail": "LShin [sled]",
+   "at": [
+    2.1146,
+    0.0389,
+    11.6688
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 28.6,
+   "end": 29,
+   "n": 3,
+   "worst": 0.0696,
+   "tWorst": 28.6,
+   "detail": "LShin [sled]",
+   "at": [
+    2.9086,
+    0.0389,
+    12.4741
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 289.2,
+   "end": 289.2,
+   "n": 1,
+   "worst": 0.068,
+   "tWorst": 289.2,
+   "detail": "RHand [sled]",
+   "at": [
+    2.466,
+    5.472,
+    -30.249
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 44.6,
+   "end": 44.6,
+   "n": 1,
+   "worst": 0.0674,
+   "tWorst": 44.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.0688,
+    0.2915,
+    6.6804
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 103,
+   "end": 103.2,
+   "n": 2,
+   "worst": 0.0674,
+   "tWorst": 103.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    0.2856,
+    2.1358,
+    -8.1588
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 63.4,
+   "end": 65.6,
+   "n": 12,
+   "worst": 0.0671,
+   "tWorst": 63.8,
+   "detail": "RForearm [sled]",
+   "at": [
+    1.859,
+    0.445,
+    3.341
+   ],
+   "dur": 2.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord9",
+   "wg": "lords",
+   "obj": "lord-lantern-post-7",
+   "start": 224.6,
+   "end": 225.2,
+   "n": 4,
+   "worst": 0.0669,
+   "tWorst": 225.2,
+   "detail": "head [prop]",
+   "at": [
+    -8.3725,
+    6.6403,
+    -28.6021
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 140.4,
+   "end": 142.4,
+   "n": 11,
+   "worst": 0.0655,
+   "tWorst": 140.8,
+   "detail": "LForearm [sled]",
+   "at": [
+    -1.212,
+    3.587,
+    -14.637
+   ],
+   "dur": 2.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 101.6,
+   "end": 102.6,
+   "n": 6,
+   "worst": 0.0649,
+   "tWorst": 102.4,
+   "detail": "RForearm [sled]",
+   "at": [
+    0.714,
+    2.138,
+    -7.907
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 224.6,
+   "end": 225.2,
+   "n": 4,
+   "worst": 0.0635,
+   "tWorst": 224.8,
+   "detail": "head [prop]",
+   "at": [
+    -10.3931,
+    6.5361,
+    -28.5956
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 194.2,
+   "end": 194.4,
+   "n": 2,
+   "worst": 0.0633,
+   "tWorst": 194.4,
+   "detail": "RFoot [sled]",
+   "at": [
+    -1.509,
+    5.096,
+    -24.812
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "hay-bale",
+   "start": 232.6,
+   "end": 232.8,
+   "n": 2,
+   "worst": 0.0622,
+   "tWorst": 232.8,
+   "detail": "LHand [prop]",
+   "at": [
+    -3.4469,
+    4.0416,
+    -14.5719
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 254,
+   "end": 255.4,
+   "n": 8,
+   "worst": 0.062,
+   "tWorst": 254,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.589,
+    5.674,
+    -29.721
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 72.8,
+   "end": 77.4,
+   "n": 24,
+   "worst": 0.0616,
+   "tWorst": 73.4,
+   "detail": "LFoot [sled]",
+   "at": [
+    1.366,
+    0.213,
+    3.883
+   ],
+   "dur": 4.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 61.6,
+   "end": 61.6,
+   "n": 1,
+   "worst": 0.061,
+   "tWorst": 61.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.9198,
+    0.4923,
+    2.2986
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 183.4,
+   "end": 183.4,
+   "n": 1,
+   "worst": 0.0591,
+   "tWorst": 183.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.854,
+    5.425,
+    -25.145
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 30,
+   "end": 30.2,
+   "n": 2,
+   "worst": 0.0589,
+   "tWorst": 30,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.7359,
+    0.2923,
+    13.1045
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "RightHand",
+   "start": 105.4,
+   "end": 105.4,
+   "n": 1,
+   "worst": 0.0581,
+   "tWorst": 105.4,
+   "detail": "palm centre 8.8113% of height behind the shoulder plane",
+   "at": [
+    1.195,
+    2.03,
+    -6.744
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 30.6,
+   "end": 30.8,
+   "n": 2,
+   "worst": 0.056,
+   "tWorst": 30.8,
+   "detail": "LForearm [sled]",
+   "at": [
+    3.073,
+    0.274,
+    13.41
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 105.4,
+   "end": 105.6,
+   "n": 2,
+   "worst": 0.0557,
+   "tWorst": 105.6,
+   "detail": "LFoot [sled]",
+   "at": [
+    1.34,
+    1.511,
+    -6.55
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 250.6,
+   "end": 253.6,
+   "n": 16,
+   "worst": 0.055,
+   "tWorst": 253.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.596,
+    5.676,
+    -29.727
+   ],
+   "dur": 3.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 160,
+   "end": 160.2,
+   "n": 2,
+   "worst": 0.0542,
+   "tWorst": 160.2,
+   "detail": "RFoot [sled]",
+   "at": [
+    2.419,
+    4.361,
+    -19.605
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lady8",
+   "wg": "ladies",
+   "obj": "deck-pole-8",
+   "start": 148,
+   "end": 148,
+   "n": 1,
+   "worst": 0.0541,
+   "tWorst": 148,
+   "detail": "RHand [prop]",
+   "at": [
+    9.8301,
+    5.6155,
+    -24.1875
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 80.6,
+   "end": 81.4,
+   "n": 5,
+   "worst": 0.0518,
+   "tWorst": 81,
+   "detail": "LFoot [sled]",
+   "at": [
+    -1.445,
+    0.371,
+    0.843
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 128,
+   "end": 192.4,
+   "n": 323,
+   "worst": 0.0518,
+   "tWorst": 187.8,
+   "detail": "torso [prop]",
+   "at": [
+    -3.3,
+    3.8723,
+    -15.7013
+   ],
+   "dur": 64.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.4,
+   "end": 288.6,
+   "n": 2,
+   "worst": 0.0504,
+   "tWorst": 288.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.358,
+    5.491,
+    -29.797
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 18.2,
+   "end": 19.2,
+   "n": 6,
+   "worst": 0.0499,
+   "tWorst": 19,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.0762,
+    0.4433,
+    13.6297
+   ],
+   "dur": 1.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord10",
+   "wg": "lords",
+   "obj": "lord-lantern-post-6",
+   "start": 230.8,
+   "end": 231.2,
+   "n": 3,
+   "worst": 0.0495,
+   "tWorst": 231.2,
+   "detail": "head [prop]",
+   "at": [
+    -10.3324,
+    6.7478,
+    -28.5946
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 216.6,
+   "end": 216.6,
+   "n": 1,
+   "worst": 0.049,
+   "tWorst": 216.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    5.232,
+    5.672,
+    -29.056
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "pail 8",
+   "start": 210.8,
+   "end": 228.8,
+   "n": 91,
+   "worst": 0.0488,
+   "tWorst": 224.6,
+   "detail": "torso [prop]",
+   "at": [
+    -3.3,
+    3.8773,
+    -15.7013
+   ],
+   "dur": 18.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 162.8,
+   "end": 162.8,
+   "n": 1,
+   "worst": 0.0483,
+   "tWorst": 162.8,
+   "detail": "head x head 5cm",
+   "at": [
+    2.0416,
+    4.8378,
+    -18.7361
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 199.6,
+   "end": 200.4,
+   "n": 5,
+   "worst": 0.0474,
+   "tWorst": 200,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.432,
+    5.366,
+    -24.836
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 48,
+   "end": 48,
+   "n": 1,
+   "worst": 0.0473,
+   "tWorst": 48,
+   "detail": "LShin [sled]",
+   "at": [
+    2.8608,
+    0.0583,
+    6.3022
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "stool 8",
+   "start": 231,
+   "end": 231,
+   "n": 1,
+   "worst": 0.0473,
+   "tWorst": 231,
+   "detail": "LFoot [stool]",
+   "at": [
+    -3.3535,
+    3.6965,
+    -15.6983
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord6",
+   "wg": "lords",
+   "obj": "lord-lantern-post-3",
+   "start": 235,
+   "end": 235,
+   "n": 1,
+   "worst": 0.0472,
+   "tWorst": 235,
+   "detail": "head [prop]",
+   "at": [
+    -7.3659,
+    6.3816,
+    -26.6094
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 297.2,
+   "end": 304.8,
+   "n": 39,
+   "worst": 0.0468,
+   "tWorst": 297.4,
+   "detail": "RFoot [sled]",
+   "at": [
+    3.918,
+    0.289,
+    2.606
+   ],
+   "dur": 7.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 291.4,
+   "end": 292.8,
+   "n": 8,
+   "worst": 0.0464,
+   "tWorst": 291.4,
+   "detail": "RFoot [sled]",
+   "at": [
+    2.574,
+    5.528,
+    -29.651
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 17.2,
+   "end": 18,
+   "n": 5,
+   "worst": 0.0461,
+   "tWorst": 17.6,
+   "detail": "LShin [sled]",
+   "at": [
+    2.2271,
+    0.1601,
+    13.4985
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 79.6,
+   "end": 81,
+   "n": 8,
+   "worst": 0.0454,
+   "tWorst": 80.6,
+   "detail": "LShin [sled]",
+   "at": [
+    -1.4503,
+    0.3928,
+    1.3624
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "actor-actor",
+   "who": "maid2",
+   "wg": "maids/maids",
+   "obj": "maid3",
+   "start": 121.4,
+   "end": 121.6,
+   "n": 2,
+   "worst": 0.045,
+   "tWorst": 121.4,
+   "detail": "LHand x torso 5cm; LForearm x torso 3cm",
+   "at": [
+    -12.0246,
+    4.7766,
+    -17.1299
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 79.4,
+   "end": 79.4,
+   "n": 1,
+   "worst": 0.0448,
+   "tWorst": 79.4,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.942,
+    0.491,
+    2.234
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 29.6,
+   "end": 29.6,
+   "n": 1,
+   "worst": 0.0442,
+   "tWorst": 29.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.8045,
+    0.2909,
+    12.9556
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 297.6,
+   "end": 297.8,
+   "n": 2,
+   "worst": 0.0437,
+   "tWorst": 297.8,
+   "detail": "LFoot [sled]",
+   "at": [
+    3.39,
+    0.189,
+    4.796
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 6.8,
+   "end": 10,
+   "n": 17,
+   "worst": 0.0426,
+   "tWorst": 9,
+   "detail": "torso [sled]",
+   "at": [
+    -1.846,
+    0.4096,
+    12.7265
+   ],
+   "dur": 3.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "W4 shopper",
+   "wg": "village",
+   "obj": "shop-crates",
+   "start": 137.8,
+   "end": 137.8,
+   "n": 1,
+   "worst": 0.0416,
+   "tWorst": 137.8,
+   "detail": "RightHand [building]",
+   "at": [
+    10.5929,
+    0.4684,
+    22.6216
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 243.8,
+   "end": 249.6,
+   "n": 30,
+   "worst": 0.0408,
+   "tWorst": 246.8,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.334,
+    5.65,
+    -29.785
+   ],
+   "dur": 6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 176.8,
+   "end": 183,
+   "n": 32,
+   "worst": 0.0407,
+   "tWorst": 179,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.644,
+    5.358,
+    -24.855
+   ],
+   "dur": 6.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "W4 shopper",
+   "wg": "village",
+   "obj": "shop-crates",
+   "start": 138.8,
+   "end": 138.8,
+   "n": 1,
+   "worst": 0.0406,
+   "tWorst": 138.8,
+   "detail": "LeftHand [building]",
+   "at": [
+    10.6242,
+    0.4684,
+    22.6206
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 237.2,
+   "end": 242.8,
+   "n": 29,
+   "worst": 0.0404,
+   "tWorst": 238.2,
+   "detail": "RForearm [sled]",
+   "at": [
+    2.331,
+    5.643,
+    -29.786
+   ],
+   "dur": 5.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 100.8,
+   "end": 100.8,
+   "n": 1,
+   "worst": 0.0402,
+   "tWorst": 100.8,
+   "detail": "LForearm [sled]",
+   "at": [
+    1.131,
+    2.005,
+    -7.386
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 167.2,
+   "end": 168,
+   "n": 5,
+   "worst": 0.0402,
+   "tWorst": 167.8,
+   "detail": "RUpperArm [sled]",
+   "at": [
+    1.0585,
+    4.7478,
+    -19.7472
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 185.2,
+   "end": 186.4,
+   "n": 7,
+   "worst": 0.0401,
+   "tWorst": 185.2,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.86,
+    5.39,
+    -25.163
+   ],
+   "dur": 1.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 187.2,
+   "end": 191,
+   "n": 20,
+   "worst": 0.0401,
+   "tWorst": 188.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    -0.86,
+    5.387,
+    -25.163
+   ],
+   "dur": 4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 26.2,
+   "end": 26.4,
+   "n": 2,
+   "worst": 0.0397,
+   "tWorst": 26.4,
+   "detail": "RShin [sled]",
+   "at": [
+    1.9369,
+    0.1601,
+    13.2818
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 12.2,
+   "end": 12.2,
+   "n": 1,
+   "worst": 0.0395,
+   "tWorst": 12.2,
+   "detail": "LShin [sled]",
+   "at": [
+    -1.2585,
+    0.1601,
+    13.5935
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 102.8,
+   "end": 102.8,
+   "n": 1,
+   "worst": 0.0388,
+   "tWorst": 102.8,
+   "detail": "RShin [sled]",
+   "at": [
+    0.5297,
+    1.9938,
+    -7.9817
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "cottage",
+   "start": 144.6,
+   "end": 144.6,
+   "n": 1,
+   "worst": 0.0386,
+   "tWorst": 144.6,
+   "detail": "RForearm [building]",
+   "at": [
+    -7.63,
+    0.9,
+    10.06
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "maid8",
+   "wg": "maids",
+   "obj": "stool 8",
+   "start": 246,
+   "end": 246,
+   "n": 1,
+   "worst": 0.0381,
+   "tWorst": 246,
+   "detail": "LShin [stool]",
+   "at": [
+    -3.3496,
+    3.7043,
+    -15.7823
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid6",
+   "wg": "maids",
+   "obj": "pail 6",
+   "start": 127.8,
+   "end": 228.4,
+   "n": 504,
+   "worst": 0.038,
+   "tWorst": 128,
+   "detail": "LShin [prop]",
+   "at": [
+    -6.6768,
+    3.8136,
+    -15.6203
+   ],
+   "dur": 100.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 78.6,
+   "end": 78.6,
+   "n": 1,
+   "worst": 0.0379,
+   "tWorst": 78.6,
+   "detail": "RForearm [sled]",
+   "at": [
+    -0.871,
+    0.505,
+    2.883
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 256,
+   "end": 256,
+   "n": 1,
+   "worst": 0.0374,
+   "tWorst": 256,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.294,
+    5.504,
+    -29.844
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "sign-board-5",
+   "start": 69.8,
+   "end": 70,
+   "n": 2,
+   "worst": 0.0371,
+   "tWorst": 69.8,
+   "detail": "head [sign]",
+   "at": [
+    1.7843,
+    0.8112,
+    2.4214
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 25.8,
+   "end": 26,
+   "n": 2,
+   "worst": 0.0366,
+   "tWorst": 26,
+   "detail": "LForearm [sled]",
+   "at": [
+    1.82,
+    0.255,
+    13.441
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 152.6,
+   "end": 152.6,
+   "n": 1,
+   "worst": 0.0347,
+   "tWorst": 152.6,
+   "detail": "LForearm [sled]",
+   "at": [
+    2.017,
+    4.533,
+    -19.089
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid2",
+   "wg": "maids",
+   "obj": "pail 2",
+   "start": 241.8,
+   "end": 241.8,
+   "n": 1,
+   "worst": 0.0344,
+   "tWorst": 241.8,
+   "detail": "LFoot [prop]",
+   "at": [
+    -12.9356,
+    3.8184,
+    -15.3903
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 236.6,
+   "end": 237,
+   "n": 3,
+   "worst": 0.0339,
+   "tWorst": 236.6,
+   "detail": "LShin [sled]",
+   "at": [
+    2.6388,
+    5.5555,
+    -29.6676
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 199.6,
+   "end": 200.4,
+   "n": 5,
+   "worst": 0.0337,
+   "tWorst": 200,
+   "detail": "LFoot [sled]",
+   "at": [
+    -0.506,
+    5.245,
+    -24.855
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord5",
+   "wg": "lords",
+   "obj": "lord-lantern-post-9",
+   "start": 227.8,
+   "end": 227.8,
+   "n": 1,
+   "worst": 0.0336,
+   "tWorst": 227.8,
+   "detail": "head [prop]",
+   "at": [
+    -4.9701,
+    6.4532,
+    -28.5976
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 42,
+   "end": 42.8,
+   "n": 5,
+   "worst": 0.0334,
+   "tWorst": 42.8,
+   "detail": "RShin [sled]",
+   "at": [
+    2.205,
+    0.161,
+    6.5489
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 101.2,
+   "end": 101.2,
+   "n": 1,
+   "worst": 0.0332,
+   "tWorst": 101.2,
+   "detail": "LForearm [sled]",
+   "at": [
+    1.149,
+    2.018,
+    -7.388
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 81.2,
+   "end": 81.2,
+   "n": 1,
+   "worst": 0.0329,
+   "tWorst": 81.2,
+   "detail": "LForearm [sled]",
+   "at": [
+    -1.3749,
+    0.7075,
+    0.4813
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 176.4,
+   "end": 176.6,
+   "n": 2,
+   "worst": 0.0324,
+   "tWorst": 176.4,
+   "detail": "RShin [sled]",
+   "at": [
+    0.3282,
+    5.0201,
+    -22.9748
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 191.2,
+   "end": 191.2,
+   "n": 1,
+   "worst": 0.032,
+   "tWorst": 191.2,
+   "detail": "RShin [sled]",
+   "at": [
+    -1.0425,
+    5.2812,
+    -25.0817
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 243,
+   "end": 243.6,
+   "n": 4,
+   "worst": 0.0317,
+   "tWorst": 243.2,
+   "detail": "LShin [sled]",
+   "at": [
+    2.5344,
+    5.5571,
+    -29.7799
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 249.8,
+   "end": 250.4,
+   "n": 4,
+   "worst": 0.0317,
+   "tWorst": 250.2,
+   "detail": "LShin [sled]",
+   "at": [
+    2.5344,
+    5.5571,
+    -29.7799
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 253.8,
+   "end": 253.8,
+   "n": 1,
+   "worst": 0.0317,
+   "tWorst": 253.8,
+   "detail": "RShin [sled]",
+   "at": [
+    2.3961,
+    5.5571,
+    -29.803
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 31,
+   "end": 31,
+   "n": 1,
+   "worst": 0.0316,
+   "tWorst": 31,
+   "detail": "LShin [sled]",
+   "at": [
+    3.0541,
+    0.1601,
+    13.3971
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 300.2,
+   "end": 300.4,
+   "n": 2,
+   "worst": 0.0312,
+   "tWorst": 300.2,
+   "detail": "head x head 3cm",
+   "at": [
+    3.0269,
+    0.687,
+    12.4811
+   ],
+   "dur": 0.4
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 5.8,
+   "end": 5.8,
+   "n": 1,
+   "worst": 0.0306,
+   "tWorst": 5.8,
+   "detail": "LShin [sled]",
+   "at": [
+    -1.6142,
+    0.0894,
+    12.1168
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "swan0",
+   "wg": "animals/animals",
+   "obj": "swan4",
+   "start": 265.6,
+   "end": 265.6,
+   "n": 1,
+   "worst": 0.0305,
+   "tWorst": 265.6,
+   "detail": "body x body 3cm",
+   "at": [
+    5.95,
+    2.0846,
+    -8.45
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan deck",
+   "start": 288.8,
+   "end": 288.8,
+   "n": 1,
+   "worst": 0.0295,
+   "tWorst": 288.8,
+   "detail": "RThigh [sled]",
+   "at": [
+    2.2162,
+    5.5171,
+    -29.785
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord8",
+   "wg": "lords",
+   "obj": "lord-lantern-post-1",
+   "start": 235,
+   "end": 235,
+   "n": 1,
+   "worst": 0.0293,
+   "tWorst": 235,
+   "detail": "head [prop]",
+   "at": [
+    -11.3589,
+    6.3377,
+    -26.6065
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "pail 5",
+   "start": 156.4,
+   "end": 191,
+   "n": 174,
+   "worst": 0.0291,
+   "tWorst": 187.8,
+   "detail": "torso [prop]",
+   "at": [
+    -8.1299,
+    3.9033,
+    -15.7042
+   ],
+   "dur": 34.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 78.8,
+   "end": 79.2,
+   "n": 3,
+   "worst": 0.0285,
+   "tWorst": 79.2,
+   "detail": "RShin [sled]",
+   "at": [
+    -1.0559,
+    0.3801,
+    2.4606
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 215.8,
+   "end": 216.4,
+   "n": 4,
+   "worst": 0.0283,
+   "tWorst": 215.8,
+   "detail": "LShin [sled]",
+   "at": [
+    5.3617,
+    5.5451,
+    -28.8872
+   ],
+   "dur": 0.8
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 216.8,
+   "end": 217.6,
+   "n": 5,
+   "worst": 0.0283,
+   "tWorst": 216.8,
+   "detail": "LShin [sled]",
+   "at": [
+    5.3617,
+    5.5451,
+    -28.8872
+   ],
+   "dur": 1
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 77,
+   "end": 78.4,
+   "n": 8,
+   "worst": 0.028,
+   "tWorst": 77.8,
+   "detail": "RShin [sled]",
+   "at": [
+    -0.4934,
+    0.3408,
+    3.3194
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 25.2,
+   "end": 25.6,
+   "n": 3,
+   "worst": 0.0277,
+   "tWorst": 25.2,
+   "detail": "RShin [sled]",
+   "at": [
+    2.0073,
+    0.1601,
+    13.3401
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 30.4,
+   "end": 30.4,
+   "n": 1,
+   "worst": 0.0277,
+   "tWorst": 30.4,
+   "detail": "LShin [sled]",
+   "at": [
+    2.7379,
+    0.1601,
+    13.2848
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "actor-actor",
+   "who": "maid7",
+   "wg": "maids/maids",
+   "obj": "maid8",
+   "start": 120,
+   "end": 120,
+   "n": 1,
+   "worst": 0.027,
+   "tWorst": 120,
+   "detail": "head x head 3cm",
+   "at": [
+    -6.4943,
+    5.3937,
+    -17.0961
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "pail 5",
+   "start": 209.6,
+   "end": 224.6,
+   "n": 76,
+   "worst": 0.0266,
+   "tWorst": 224.6,
+   "detail": "torso [prop]",
+   "at": [
+    -8.1299,
+    3.9066,
+    -15.7042
+   ],
+   "dur": 15.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid3",
+   "wg": "maids",
+   "obj": "pail 3",
+   "start": 127.6,
+   "end": 159,
+   "n": 158,
+   "worst": 0.0261,
+   "tWorst": 127.6,
+   "detail": "LShin [prop]",
+   "at": [
+    -11.4742,
+    3.7727,
+    -15.6349
+   ],
+   "dur": 31.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid3",
+   "wg": "maids",
+   "obj": "pail 3",
+   "start": 178.8,
+   "end": 227.4,
+   "n": 244,
+   "worst": 0.0261,
+   "tWorst": 224.8,
+   "detail": "LShin [prop]",
+   "at": [
+    -11.4723,
+    3.778,
+    -15.6359
+   ],
+   "dur": 48.8
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "pail 5",
+   "start": 127.8,
+   "end": 156,
+   "n": 142,
+   "worst": 0.0259,
+   "tWorst": 156,
+   "detail": "torso [prop]",
+   "at": [
+    -8.1299,
+    3.9075,
+    -15.7042
+   ],
+   "dur": 28.4
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid1",
+   "wg": "maids",
+   "obj": "pail 1",
+   "start": 229.4,
+   "end": 229.4,
+   "n": 1,
+   "worst": 0.0259,
+   "tWorst": 229.4,
+   "detail": "LShin [prop]",
+   "at": [
+    -14.5685,
+    3.8201,
+    -15.4767
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid1",
+   "wg": "maids",
+   "obj": "pail 1",
+   "start": 241.2,
+   "end": 241.2,
+   "n": 1,
+   "worst": 0.0259,
+   "tWorst": 241.2,
+   "detail": "LShin [prop]",
+   "at": [
+    -14.5685,
+    3.8201,
+    -15.4767
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 183.2,
+   "end": 183.2,
+   "n": 1,
+   "worst": 0.0255,
+   "tWorst": 183.2,
+   "detail": "LShin [sled]",
+   "at": [
+    -0.9178,
+    5.2865,
+    -25.176
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 183.6,
+   "end": 185,
+   "n": 8,
+   "worst": 0.0255,
+   "tWorst": 183.6,
+   "detail": "LShin [sled]",
+   "at": [
+    -0.9178,
+    5.2865,
+    -25.176
+   ],
+   "dur": 1.6
+  },
+  {
+   "cls": "seat-and-cow",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 186.6,
+   "end": 187,
+   "n": 3,
+   "worst": 0.0255,
+   "tWorst": 186.6,
+   "detail": "LShin [sled]",
+   "at": [
+    -0.9178,
+    5.2865,
+    -25.176
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid5",
+   "wg": "maids",
+   "obj": "pail 5",
+   "start": 225,
+   "end": 228,
+   "n": 16,
+   "worst": 0.0248,
+   "tWorst": 225,
+   "detail": "torso [prop]",
+   "at": [
+    -8.1299,
+    3.9089,
+    -15.7042
+   ],
+   "dur": 3.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "lord7",
+   "wg": "lords",
+   "obj": "lord-lantern-post-2",
+   "start": 235,
+   "end": 235,
+   "n": 1,
+   "worst": 0.0236,
+   "tWorst": 235,
+   "detail": "head [prop]",
+   "at": [
+    -9.3165,
+    6.4482,
+    -26.6138
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "sled-riders",
+   "who": "Poppy",
+   "wg": "kids/kids",
+   "obj": "Bo",
+   "start": 299.2,
+   "end": 299.6,
+   "n": 3,
+   "worst": 0.0232,
+   "tWorst": 299.6,
+   "detail": "head x head 2cm",
+   "at": [
+    3.0093,
+    0.6869,
+    12.1555
+   ],
+   "dur": 0.6
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "maid1",
+   "wg": "maids",
+   "obj": "pail 1",
+   "start": 187.8,
+   "end": 187.8,
+   "n": 1,
+   "worst": 0.0213,
+   "tWorst": 187.8,
+   "detail": "torso [prop]",
+   "at": [
+    -14.53,
+    3.8804,
+    -15.7023
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Bo",
+   "wg": "kids",
+   "obj": "toboggan curl",
+   "start": 294,
+   "end": 294,
+   "n": 1,
+   "worst": 0.0207,
+   "tWorst": 294,
+   "detail": "head [sled]",
+   "at": [
+    0.7461,
+    4.6168,
+    -18.0173
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "hen1",
+   "wg": "animals",
+   "obj": "coop-ramp",
+   "start": 133.4,
+   "end": 133.4,
+   "n": 1,
+   "worst": 0.0207,
+   "tWorst": 133.4,
+   "detail": "body [building]",
+   "at": [
+    5.4126,
+    0.3157,
+    11.603
+   ],
+   "dur": 0.2
+  },
+  {
+   "cls": "hand-behind",
+   "who": "Juno",
+   "wg": "kids",
+   "obj": "RightHand",
+   "start": 288,
+   "end": 288,
+   "n": 1,
+   "worst": 0.0175,
+   "tWorst": 288,
+   "detail": "palm centre 4.7496% of height behind the shoulder plane",
+   "at": [
+    1.403,
+    5.757,
+    -31.529
+   ],
+   "dur": 0.2
+  }
+ ],
+ "exempt": [
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 16.4,
+   "end": 17.4,
+   "n": 6,
+   "worst": 0.1623,
+   "tWorst": 17.2,
+   "detail": "torso [prop]",
+   "at": [
+    -7.25,
+    0.3753,
+    10.6722
+   ],
+   "dur": 1.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 33.6,
+   "end": 34.4,
+   "n": 5,
+   "worst": 0.1304,
+   "tWorst": 33.8,
+   "detail": "LThigh [prop]",
+   "at": [
+    -7.2416,
+    0.2245,
+    10.7599
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 50.4,
+   "end": 51.2,
+   "n": 5,
+   "worst": 0.1145,
+   "tWorst": 50.8,
+   "detail": "torso [prop]",
+   "at": [
+    -7.25,
+    0.4079,
+    10.62
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 70,
+   "end": 70.6,
+   "n": 4,
+   "worst": 0.1304,
+   "tWorst": 70.2,
+   "detail": "LThigh [prop]",
+   "at": [
+    -7.2443,
+    0.2245,
+    10.7595
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 91.6,
+   "end": 92.2,
+   "n": 4,
+   "worst": 0.1144,
+   "tWorst": 92,
+   "detail": "torso [prop]",
+   "at": [
+    -7.25,
+    0.408,
+    10.62
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 94.6,
+   "end": 95.6,
+   "n": 6,
+   "worst": 0.2715,
+   "tWorst": 95,
+   "detail": "torso [prop]",
+   "at": [
+    -7.1135,
+    0.2289,
+    10.7239
+   ],
+   "dur": 1.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 116,
+   "end": 116.8,
+   "n": 5,
+   "worst": 0.1269,
+   "tWorst": 116.4,
+   "detail": "LThigh [prop]",
+   "at": [
+    -7.2319,
+    0.2275,
+    10.752
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 143,
+   "end": 143.8,
+   "n": 5,
+   "worst": 0.1133,
+   "tWorst": 143.6,
+   "detail": "torso [prop]",
+   "at": [
+    -7.25,
+    0.409,
+    10.6195
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "heart-basket",
+   "start": 145.8,
+   "end": 149,
+   "n": 17,
+   "worst": 0.1857,
+   "tWorst": 148.2,
+   "detail": "RShin [prop]",
+   "at": [
+    -7.2315,
+    0.1352,
+    10.8208
+   ],
+   "dur": 3.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "baton-pot",
+   "start": 100.6,
+   "end": 103.6,
+   "n": 16,
+   "worst": 0.0776,
+   "tWorst": 103.4,
+   "detail": "RForearm [prop]",
+   "at": [
+    -7.361,
+    0.431,
+    9.432
+   ],
+   "dur": 3.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Nana",
+   "wg": "Nana",
+   "obj": "day-board",
+   "start": 144.6,
+   "end": 144.6,
+   "n": 1,
+   "worst": 0.0586,
+   "tWorst": 144.6,
+   "detail": "RForearm [prop]",
+   "at": [
+    -7.63,
+    0.9,
+    10.06
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 148,
+   "end": 150,
+   "n": 11,
+   "worst": 0.0888,
+   "tWorst": 149.8,
+   "detail": "LUpperArm x RUpperArm 9cm; LForearm x RUpperArm 7cm; LForearm x RForearm 4cm",
+   "at": [
+    5.9064,
+    5.7775,
+    -23.3336
+   ],
+   "dur": 2.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 150.6,
+   "end": 151.4,
+   "n": 5,
+   "worst": 0.0657,
+   "tWorst": 151.2,
+   "detail": "LUpperArm x RUpperArm 7cm; LForearm x RUpperArm 5cm",
+   "at": [
+    5.907,
+    5.6448,
+    -22.4227
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 152,
+   "end": 152.2,
+   "n": 2,
+   "worst": 0.0548,
+   "tWorst": 152,
+   "detail": "LUpperArm x RUpperArm 5cm; LForearm x RUpperArm 4cm",
+   "at": [
+    5.915,
+    5.5625,
+    -21.8838
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 152.6,
+   "end": 152.8,
+   "n": 2,
+   "worst": 0.0529,
+   "tWorst": 152.6,
+   "detail": "LUpperArm x RUpperArm 5cm; LForearm x RUpperArm 3cm",
+   "at": [
+    5.9094,
+    5.4907,
+    -21.5129
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 153.4,
+   "end": 153.4,
+   "n": 1,
+   "worst": 0.0555,
+   "tWorst": 153.4,
+   "detail": "torso x RHand 6cm; torso x RForearm 5cm",
+   "at": [
+    5.6942,
+    5.1894,
+    -21.2191
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 154,
+   "end": 154.8,
+   "n": 5,
+   "worst": 0.0555,
+   "tWorst": 154.2,
+   "detail": "LUpperArm x RUpperArm 6cm; torso x RHand 5cm; torso x RForearm 4cm",
+   "at": [
+    5.9113,
+    5.3795,
+    -21.262
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 155.4,
+   "end": 156.2,
+   "n": 5,
+   "worst": 0.0963,
+   "tWorst": 155.6,
+   "detail": "torso x RHand 10cm; torso x RForearm 9cm; LUpperArm x RUpperArm 5cm",
+   "at": [
+    5.9068,
+    5.227,
+    -21.2122
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 157,
+   "end": 158.2,
+   "n": 7,
+   "worst": 0.1048,
+   "tWorst": 158,
+   "detail": "LForearm x RUpperArm 10cm; LHand x RUpperArm 8cm; LHand x torso 7cm",
+   "at": [
+    6.0239,
+    5.3642,
+    -21.3712
+   ],
+   "dur": 1.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 244.8,
+   "end": 244.8,
+   "n": 1,
+   "worst": 0.0417,
+   "tWorst": 244.8,
+   "detail": "LUpperArm x RHand 4cm; LUpperArm x RForearm 3cm",
+   "at": [
+    7.88,
+    6.2581,
+    -29.0206
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 148,
+   "end": 148,
+   "n": 1,
+   "worst": 0.0312,
+   "tWorst": 148,
+   "detail": "LForearm x RUpperArm 3cm",
+   "at": [
+    8.3839,
+    5.8218,
+    -24.6766
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 148.4,
+   "end": 149,
+   "n": 4,
+   "worst": 0.0483,
+   "tWorst": 148.8,
+   "detail": "LForearm x RUpperArm 5cm; LUpperArm x RUpperArm 4cm; LForearm x RForearm 3cm",
+   "at": [
+    8.378,
+    5.7892,
+    -24.3471
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 149.6,
+   "end": 150.4,
+   "n": 5,
+   "worst": 0.0497,
+   "tWorst": 150.2,
+   "detail": "LForearm x RUpperArm 5cm; LForearm x RForearm 4cm",
+   "at": [
+    8.3881,
+    5.6643,
+    -23.4558
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 151,
+   "end": 151.6,
+   "n": 4,
+   "worst": 0.051,
+   "tWorst": 151.4,
+   "detail": "LForearm x RUpperArm 5cm; LForearm x RForearm 4cm; LUpperArm x RUpperArm 3cm",
+   "at": [
+    8.3857,
+    5.5518,
+    -22.6792
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 152.2,
+   "end": 152.8,
+   "n": 4,
+   "worst": 0.0546,
+   "tWorst": 152.6,
+   "detail": "LForearm x RUpperArm 5cm; LUpperArm x RUpperArm 4cm; LForearm x RForearm 4cm",
+   "at": [
+    8.3819,
+    5.4414,
+    -21.8991
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 153.6,
+   "end": 154.2,
+   "n": 4,
+   "worst": 0.075,
+   "tWorst": 154.2,
+   "detail": "LHand x RUpperArm 8cm; LForearm x RUpperArm 6cm; LForearm x RForearm 4cm",
+   "at": [
+    8.388,
+    5.3265,
+    -21.5846
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 154.6,
+   "end": 155.2,
+   "n": 4,
+   "worst": 0.0734,
+   "tWorst": 155.2,
+   "detail": "LHand x torso 7cm; LForearm x torso 6cm",
+   "at": [
+    8.6993,
+    5.2442,
+    -21.5679
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 156,
+   "end": 157.8,
+   "n": 10,
+   "worst": 0.1059,
+   "tWorst": 156.6,
+   "detail": "LHand x RUpperArm 11cm; LForearm x RUpperArm 9cm; LForearm x RForearm 6cm",
+   "at": [
+    8.2025,
+    5.3771,
+    -21.5802
+   ],
+   "dur": 2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 159,
+   "end": 159.2,
+   "n": 2,
+   "worst": 0.0488,
+   "tWorst": 159,
+   "detail": "LUpperArm x RUpperArm 5cm; LForearm x RUpperArm 3cm; LUpperArm x RForearm 3cm",
+   "at": [
+    8.319,
+    5.4752,
+    -21.5995
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 148,
+   "end": 161.8,
+   "n": 70,
+   "worst": 0.1395,
+   "tWorst": 155,
+   "detail": "LHand x torso 14cm; LForearm x torso 13cm; head x head 8cm",
+   "at": [
+    10.8735,
+    5.1938,
+    -21.0365
+   ],
+   "dur": 14,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 166.2,
+   "end": 166.2,
+   "n": 1,
+   "worst": 0.0313,
+   "tWorst": 166.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0101,
+    5.2851,
+    -21.2735
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 174,
+   "end": 174,
+   "n": 1,
+   "worst": 0.0304,
+   "tWorst": 174,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0118,
+    5.2878,
+    -21.2745
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 174.6,
+   "end": 174.6,
+   "n": 1,
+   "worst": 0.0316,
+   "tWorst": 174.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.011,
+    5.2878,
+    -21.2738
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 175.2,
+   "end": 175.4,
+   "n": 2,
+   "worst": 0.0327,
+   "tWorst": 175.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0102,
+    5.2879,
+    -21.2732
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 175.8,
+   "end": 175.8,
+   "n": 1,
+   "worst": 0.0322,
+   "tWorst": 175.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0102,
+    5.2883,
+    -21.2733
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 176.4,
+   "end": 176.4,
+   "n": 1,
+   "worst": 0.0305,
+   "tWorst": 176.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.011,
+    5.2888,
+    -21.2741
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 177.6,
+   "end": 177.6,
+   "n": 1,
+   "worst": 0.0301,
+   "tWorst": 177.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.011,
+    5.2891,
+    -21.2743
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 178.2,
+   "end": 178.4,
+   "n": 2,
+   "worst": 0.0314,
+   "tWorst": 178.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0101,
+    5.2892,
+    -21.2735
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 178.8,
+   "end": 179,
+   "n": 2,
+   "worst": 0.0316,
+   "tWorst": 178.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0097,
+    5.2895,
+    -21.2733
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 179.4,
+   "end": 179.6,
+   "n": 2,
+   "worst": 0.0302,
+   "tWorst": 179.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0103,
+    5.29,
+    -21.2739
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 180.8,
+   "end": 180.8,
+   "n": 1,
+   "worst": 0.0303,
+   "tWorst": 180.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.011,
+    5.2891,
+    -21.2742
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 181.4,
+   "end": 181.4,
+   "n": 1,
+   "worst": 0.032,
+   "tWorst": 181.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0102,
+    5.2887,
+    -21.2734
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 181.8,
+   "end": 182,
+   "n": 2,
+   "worst": 0.0326,
+   "tWorst": 182,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0099,
+    5.2885,
+    -21.2731
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 182.6,
+   "end": 182.6,
+   "n": 1,
+   "worst": 0.0346,
+   "tWorst": 182.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0084,
+    5.2884,
+    -21.2721
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 183,
+   "end": 184.8,
+   "n": 10,
+   "worst": 0.0422,
+   "tWorst": 184.4,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.0013,
+    5.2877,
+    -21.268
+   ],
+   "dur": 2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 186.8,
+   "end": 186.8,
+   "n": 1,
+   "worst": 0.0358,
+   "tWorst": 186.8,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.019,
+    5.2638,
+    -21.2752
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 187.2,
+   "end": 187.4,
+   "n": 2,
+   "worst": 0.0485,
+   "tWorst": 187.4,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    9.016,
+    5.2636,
+    -21.2718
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 188,
+   "end": 188,
+   "n": 1,
+   "worst": 0.0338,
+   "tWorst": 188,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0106,
+    5.2864,
+    -21.2731
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 188.6,
+   "end": 188.6,
+   "n": 1,
+   "worst": 0.0339,
+   "tWorst": 188.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.2864,
+    -21.273
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 189.2,
+   "end": 189.2,
+   "n": 1,
+   "worst": 0.0326,
+   "tWorst": 189.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0114,
+    5.2865,
+    -21.2737
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 189.8,
+   "end": 189.8,
+   "n": 1,
+   "worst": 0.0316,
+   "tWorst": 189.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0121,
+    5.2864,
+    -21.2743
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 190.4,
+   "end": 190.4,
+   "n": 1,
+   "worst": 0.0322,
+   "tWorst": 190.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0119,
+    5.2861,
+    -21.2741
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 191,
+   "end": 191,
+   "n": 1,
+   "worst": 0.0337,
+   "tWorst": 191,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.011,
+    5.2858,
+    -21.2733
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 191.6,
+   "end": 191.6,
+   "n": 1,
+   "worst": 0.0345,
+   "tWorst": 191.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0106,
+    5.2857,
+    -21.2729
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 192.2,
+   "end": 192.2,
+   "n": 1,
+   "worst": 0.0335,
+   "tWorst": 192.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0111,
+    5.2859,
+    -21.2734
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 192.8,
+   "end": 192.8,
+   "n": 1,
+   "worst": 0.0321,
+   "tWorst": 192.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.012,
+    5.286,
+    -21.2741
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 201.8,
+   "end": 202.6,
+   "n": 5,
+   "worst": 0.0415,
+   "tWorst": 201.8,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.0015,
+    5.289,
+    -21.2678
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 203,
+   "end": 203.8,
+   "n": 5,
+   "worst": 0.0409,
+   "tWorst": 203.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.0029,
+    5.2884,
+    -21.2686
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 204.2,
+   "end": 204.2,
+   "n": 1,
+   "worst": 0.0335,
+   "tWorst": 204.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.2867,
+    -21.2731
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 204.8,
+   "end": 204.8,
+   "n": 1,
+   "worst": 0.0332,
+   "tWorst": 204.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.287,
+    -21.2732
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 205.4,
+   "end": 205.4,
+   "n": 1,
+   "worst": 0.0316,
+   "tWorst": 205.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0113,
+    5.2874,
+    -21.2739
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 206,
+   "end": 206,
+   "n": 1,
+   "worst": 0.0305,
+   "tWorst": 206,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0119,
+    5.2876,
+    -21.2745
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 206.6,
+   "end": 206.6,
+   "n": 1,
+   "worst": 0.0311,
+   "tWorst": 206.6,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0115,
+    5.2877,
+    -21.2742
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 207.2,
+   "end": 207.4,
+   "n": 2,
+   "worst": 0.0324,
+   "tWorst": 207.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.2877,
+    -21.2734
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 207.8,
+   "end": 208,
+   "n": 2,
+   "worst": 0.0327,
+   "tWorst": 207.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0101,
+    5.288,
+    -21.2731
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 208.4,
+   "end": 208.4,
+   "n": 1,
+   "worst": 0.0314,
+   "tWorst": 208.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0106,
+    5.2884,
+    -21.2737
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 210.2,
+   "end": 210.4,
+   "n": 2,
+   "worst": 0.031,
+   "tWorst": 210.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.289,
+    -21.2738
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 210.8,
+   "end": 211,
+   "n": 2,
+   "worst": 0.0319,
+   "tWorst": 210.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0098,
+    5.2892,
+    -21.2733
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 211.4,
+   "end": 211.6,
+   "n": 2,
+   "worst": 0.031,
+   "tWorst": 211.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.01,
+    5.2896,
+    -21.2736
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 213.4,
+   "end": 213.4,
+   "n": 1,
+   "worst": 0.0311,
+   "tWorst": 213.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0105,
+    5.289,
+    -21.2738
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady8",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 213.8,
+   "end": 214,
+   "n": 2,
+   "worst": 0.0324,
+   "tWorst": 214,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.0098,
+    5.2887,
+    -21.2732
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 148.4,
+   "end": 148.4,
+   "n": 1,
+   "worst": 0.0312,
+   "tWorst": 148.4,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    7.4784,
+    5.7743,
+    -24.6215
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 149.8,
+   "end": 149.8,
+   "n": 1,
+   "worst": 0.0363,
+   "tWorst": 149.8,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    7.4756,
+    5.6714,
+    -23.7286
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 244.8,
+   "end": 244.8,
+   "n": 1,
+   "worst": 0.0975,
+   "tWorst": 244.8,
+   "detail": "LUpperArm x RHand 10cm; LUpperArm x RForearm 9cm; LForearm x RForearm 8cm",
+   "at": [
+    8.8758,
+    6.2731,
+    -29.0316
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 263.2,
+   "end": 263.2,
+   "n": 1,
+   "worst": 0.0529,
+   "tWorst": 263.2,
+   "detail": "RForearm x LForearm 5cm; RUpperArm x LHand 4cm; RUpperArm x LForearm 4cm",
+   "at": [
+    8.9229,
+    6.222,
+    -28.8401
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 149,
+   "end": 149.2,
+   "n": 2,
+   "worst": 0.0433,
+   "tWorst": 149,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.9671,
+    5.6913,
+    -24.1502
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 150.4,
+   "end": 150.4,
+   "n": 1,
+   "worst": 0.035,
+   "tWorst": 150.4,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.9703,
+    5.5807,
+    -23.2271
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 155.2,
+   "end": 155.2,
+   "n": 1,
+   "worst": 0.0604,
+   "tWorst": 155.2,
+   "detail": "LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 3cm",
+   "at": [
+    9.2543,
+    5.2938,
+    -21.3984
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 157.4,
+   "end": 158,
+   "n": 4,
+   "worst": 0.0546,
+   "tWorst": 157.6,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    8.968,
+    5.2999,
+    -21.551
+   ],
+   "dur": 0.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 150.8,
+   "end": 150.8,
+   "n": 1,
+   "worst": 0.0365,
+   "tWorst": 150.8,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    6.5699,
+    5.5347,
+    -22.9375
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 152,
+   "end": 152.2,
+   "n": 2,
+   "worst": 0.0391,
+   "tWorst": 152,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    6.5721,
+    5.4125,
+    -22.1652
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 153.4,
+   "end": 153.4,
+   "n": 1,
+   "worst": 0.0535,
+   "tWorst": 153.4,
+   "detail": "LUpperArm x RHand 5cm; LUpperArm x RForearm 4cm; LForearm x RForearm 4cm",
+   "at": [
+    6.4507,
+    5.3567,
+    -21.4017
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 154.2,
+   "end": 154.6,
+   "n": 3,
+   "worst": 0.1091,
+   "tWorst": 154.4,
+   "detail": "LUpperArm x RHand 11cm; LUpperArm x RForearm 11cm; LForearm x RForearm 9cm",
+   "at": [
+    6.4405,
+    5.2773,
+    -21.3892
+   ],
+   "dur": 0.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 155.8,
+   "end": 155.8,
+   "n": 1,
+   "worst": 0.0308,
+   "tWorst": 155.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    6.781,
+    5.2935,
+    -21.5361
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 242,
+   "end": 242,
+   "n": 1,
+   "worst": 0.0593,
+   "tWorst": 242,
+   "detail": "LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm",
+   "at": [
+    8.5738,
+    6.2587,
+    -29.0132
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 264.6,
+   "end": 264.6,
+   "n": 1,
+   "worst": 0.0625,
+   "tWorst": 264.6,
+   "detail": "RHand x LUpperArm 6cm; RForearm x LUpperArm 5cm; RForearm x LForearm 4cm",
+   "at": [
+    8.5355,
+    6.2377,
+    -29.0178
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "sign-post-9",
+   "start": 153.2,
+   "end": 153.4,
+   "n": 2,
+   "worst": 0.0636,
+   "tWorst": 153.2,
+   "detail": "LForearm [sign]",
+   "at": [
+    3.8996,
+    4.823,
+    -19.6259
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "body-obstacle",
+   "who": "Poppy",
+   "wg": "kids",
+   "obj": "sign-post-9",
+   "start": 156,
+   "end": 156.2,
+   "n": 2,
+   "worst": 0.0561,
+   "tWorst": 156,
+   "detail": "RForearm [sign]",
+   "at": [
+    3.9218,
+    4.8642,
+    -19.5746
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 166.2,
+   "end": 166.6,
+   "n": 3,
+   "worst": 0.0714,
+   "tWorst": 166.2,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    6.5158,
+    5.4621,
+    -22.1678
+   ],
+   "dur": 0.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 173,
+   "end": 173,
+   "n": 1,
+   "worst": 0.0383,
+   "tWorst": 173,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    6.5371,
+    5.563,
+    -22.3257
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 174,
+   "end": 185.6,
+   "n": 59,
+   "worst": 0.076,
+   "tWorst": 174.6,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    6.5164,
+    5.4647,
+    -22.165
+   ],
+   "dur": 11.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 186,
+   "end": 186,
+   "n": 1,
+   "worst": 0.0719,
+   "tWorst": 186,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    6.5146,
+    5.457,
+    -22.1691
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 186.8,
+   "end": 186.8,
+   "n": 1,
+   "worst": 0.075,
+   "tWorst": 186.8,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    6.4956,
+    5.4728,
+    -22.3063
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 189.4,
+   "end": 189.4,
+   "n": 1,
+   "worst": 0.0385,
+   "tWorst": 189.4,
+   "detail": "RForearm x RForearm 4cm",
+   "at": [
+    6.619,
+    5.5934,
+    -22.2361
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 195.8,
+   "end": 214,
+   "n": 92,
+   "worst": 0.0844,
+   "tWorst": 203.6,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    6.5209,
+    5.4674,
+    -22.1541
+   ],
+   "dur": 18.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 240.4,
+   "end": 240.6,
+   "n": 2,
+   "worst": 0.0429,
+   "tWorst": 240.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.1905,
+    6.1784,
+    -29.3586
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0842,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 8cm; RUpperArm x LForearm 5cm; RUpperArm x LHand 4cm",
+   "at": [
+    8.2272,
+    6.2618,
+    -29.2727
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 246.2,
+   "end": 246.4,
+   "n": 2,
+   "worst": 0.0781,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    8.1943,
+    6.1852,
+    -29.3646
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 261,
+   "end": 261.2,
+   "n": 2,
+   "worst": 0.095,
+   "tWorst": 261,
+   "detail": "LForearm x RForearm 10cm",
+   "at": [
+    8.1375,
+    6.116,
+    -29.3698
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 266.6,
+   "end": 266.8,
+   "n": 2,
+   "worst": 0.0873,
+   "tWorst": 266.8,
+   "detail": "LForearm x RForearm 9cm",
+   "at": [
+    8.1479,
+    6.1794,
+    -29.364
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 288.8,
+   "end": 288.8,
+   "n": 1,
+   "worst": 0.0596,
+   "tWorst": 288.8,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    8.3354,
+    6.4047,
+    -29.288
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 294.8,
+   "end": 294.8,
+   "n": 1,
+   "worst": 0.0305,
+   "tWorst": 294.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4299,
+    6.2915,
+    -29.3297
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 297.2,
+   "end": 297.2,
+   "n": 1,
+   "worst": 0.0306,
+   "tWorst": 297.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4295,
+    6.2926,
+    -29.3272
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady2",
+   "wg": "ladies/ladies",
+   "obj": "lady4",
+   "start": 301,
+   "end": 301,
+   "n": 1,
+   "worst": 0.0412,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.516,
+    6.1693,
+    -29.3631
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 166.2,
+   "end": 166.6,
+   "n": 3,
+   "worst": 0.0465,
+   "tWorst": 166.4,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    6.9727,
+    4.9842,
+    -19.5809
+   ],
+   "dur": 0.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 173,
+   "end": 173,
+   "n": 1,
+   "worst": 0.0538,
+   "tWorst": 173,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    6.8311,
+    5.0584,
+    -19.5113
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 174,
+   "end": 185.6,
+   "n": 59,
+   "worst": 0.0577,
+   "tWorst": 185.6,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    6.9698,
+    4.9554,
+    -19.564
+   ],
+   "dur": 11.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 186,
+   "end": 187.2,
+   "n": 7,
+   "worst": 0.06,
+   "tWorst": 186.8,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    6.9714,
+    4.9556,
+    -19.5652
+   ],
+   "dur": 1.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 193.2,
+   "end": 193.2,
+   "n": 1,
+   "worst": 0.0308,
+   "tWorst": 193.2,
+   "detail": "RForearm x RForearm 3cm",
+   "at": [
+    6.8064,
+    5.112,
+    -19.5423
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 197,
+   "end": 214,
+   "n": 86,
+   "worst": 0.0515,
+   "tWorst": 213.4,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    6.9743,
+    4.9796,
+    -19.5793
+   ],
+   "dur": 17.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 240.4,
+   "end": 240.6,
+   "n": 2,
+   "worst": 0.0613,
+   "tWorst": 240.6,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    8.6812,
+    6.0755,
+    -28.4508
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0649,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 6cm; RHand x LUpperArm 5cm; RForearm x LUpperArm 4cm",
+   "at": [
+    8.7136,
+    6.16,
+    -28.3782
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 261.2,
+   "end": 261.2,
+   "n": 1,
+   "worst": 0.0749,
+   "tWorst": 261.2,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    8.6595,
+    6.0912,
+    -28.4406
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 266.8,
+   "end": 266.8,
+   "n": 1,
+   "worst": 0.0485,
+   "tWorst": 266.8,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    8.6425,
+    6.0851,
+    -28.4576
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 289.8,
+   "end": 289.8,
+   "n": 1,
+   "worst": 0.0322,
+   "tWorst": 289.8,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    8.4605,
+    6.2968,
+    -28.4018
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady3",
+   "wg": "ladies/ladies",
+   "obj": "lady5",
+   "start": 300.8,
+   "end": 301,
+   "n": 2,
+   "worst": 0.062,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    8.9754,
+    6.0602,
+    -28.4526
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 166.2,
+   "end": 166.6,
+   "n": 3,
+   "worst": 0.0483,
+   "tWorst": 166.2,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    7.5102,
+    5.4859,
+    -22.4985
+   ],
+   "dur": 0.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 174,
+   "end": 183.2,
+   "n": 47,
+   "worst": 0.0514,
+   "tWorst": 174,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    7.5113,
+    5.4869,
+    -22.4972
+   ],
+   "dur": 9.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 183.6,
+   "end": 183.8,
+   "n": 2,
+   "worst": 0.0358,
+   "tWorst": 183.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    7.5213,
+    5.4899,
+    -22.4999
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 184.2,
+   "end": 184.4,
+   "n": 2,
+   "worst": 0.0335,
+   "tWorst": 184.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    7.5225,
+    5.4903,
+    -22.5003
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 184.8,
+   "end": 185.6,
+   "n": 5,
+   "worst": 0.075,
+   "tWorst": 185.6,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    7.5043,
+    5.4415,
+    -22.4964
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 186,
+   "end": 188.4,
+   "n": 13,
+   "worst": 0.0736,
+   "tWorst": 186.2,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    7.508,
+    5.4698,
+    -22.4959
+   ],
+   "dur": 2.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 198.2,
+   "end": 214,
+   "n": 80,
+   "worst": 0.0517,
+   "tWorst": 206,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    7.5107,
+    5.4868,
+    -22.4972
+   ],
+   "dur": 16,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0552,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 6cm; RUpperArm x LHand 5cm; RUpperArm x LForearm 4cm",
+   "at": [
+    9.2533,
+    6.2055,
+    -29.2748
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 246.2,
+   "end": 246.2,
+   "n": 1,
+   "worst": 0.032,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    9.222,
+    6.1365,
+    -29.3583
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 261,
+   "end": 261,
+   "n": 1,
+   "worst": 0.043,
+   "tWorst": 261,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.1719,
+    6.0767,
+    -29.3627
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 264,
+   "end": 264,
+   "n": 1,
+   "worst": 0.0455,
+   "tWorst": 264,
+   "detail": "RUpperArm x LHand 5cm; RUpperArm x LForearm 3cm",
+   "at": [
+    9.0197,
+    6.2561,
+    -29.2942
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady4",
+   "wg": "ladies/ladies",
+   "obj": "lady6",
+   "start": 266.6,
+   "end": 266.6,
+   "n": 1,
+   "worst": 0.0532,
+   "tWorst": 266.6,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    9.2063,
+    6.176,
+    -29.3383
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 166.2,
+   "end": 166.6,
+   "n": 3,
+   "worst": 0.0383,
+   "tWorst": 166.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0366,
+    5.0032,
+    -19.5776
+   ],
+   "dur": 0.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 174,
+   "end": 174.2,
+   "n": 2,
+   "worst": 0.0392,
+   "tWorst": 174,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0369,
+    5.0072,
+    -19.5772
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 174.6,
+   "end": 174.8,
+   "n": 2,
+   "worst": 0.0382,
+   "tWorst": 174.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0374,
+    5.0075,
+    -19.5769
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 175.2,
+   "end": 176.6,
+   "n": 8,
+   "worst": 0.0406,
+   "tWorst": 176.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0359,
+    5.0074,
+    -19.5781
+   ],
+   "dur": 1.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 177,
+   "end": 177.2,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 177,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0365,
+    5.0083,
+    -19.5781
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 177.6,
+   "end": 177.8,
+   "n": 2,
+   "worst": 0.0378,
+   "tWorst": 177.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0372,
+    5.0089,
+    -19.5778
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 178.2,
+   "end": 178.4,
+   "n": 2,
+   "worst": 0.0379,
+   "tWorst": 178.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0373,
+    5.0088,
+    -19.5777
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 178.8,
+   "end": 180.2,
+   "n": 8,
+   "worst": 0.04,
+   "tWorst": 179.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0359,
+    5.0087,
+    -19.5788
+   ],
+   "dur": 1.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 180.6,
+   "end": 180.8,
+   "n": 2,
+   "worst": 0.0374,
+   "tWorst": 180.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.037,
+    5.0103,
+    -19.5788
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 181.2,
+   "end": 181.4,
+   "n": 2,
+   "worst": 0.0368,
+   "tWorst": 181.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0373,
+    5.0105,
+    -19.5785
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 181.8,
+   "end": 182,
+   "n": 2,
+   "worst": 0.0378,
+   "tWorst": 181.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0368,
+    5.0102,
+    -19.5787
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 182.4,
+   "end": 182.6,
+   "n": 2,
+   "worst": 0.0388,
+   "tWorst": 182.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0362,
+    5.01,
+    -19.5792
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 183,
+   "end": 183,
+   "n": 1,
+   "worst": 0.0301,
+   "tWorst": 183,
+   "detail": "RForearm x LForearm 3cm",
+   "at": [
+    8.0399,
+    5.0091,
+    -19.5759
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 185,
+   "end": 185,
+   "n": 1,
+   "worst": 0.0333,
+   "tWorst": 185,
+   "detail": "RForearm x LForearm 3cm",
+   "at": [
+    8.0404,
+    5.0038,
+    -19.5723
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 185.4,
+   "end": 185.6,
+   "n": 2,
+   "worst": 0.0659,
+   "tWorst": 185.6,
+   "detail": "RForearm x LForearm 7cm",
+   "at": [
+    8.0362,
+    4.9697,
+    -19.5646
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 186,
+   "end": 186.2,
+   "n": 2,
+   "worst": 0.049,
+   "tWorst": 186.2,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.0388,
+    4.9824,
+    -19.5661
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 186.6,
+   "end": 186.8,
+   "n": 2,
+   "worst": 0.0494,
+   "tWorst": 186.8,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.0386,
+    4.9824,
+    -19.5663
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 187.2,
+   "end": 187.4,
+   "n": 2,
+   "worst": 0.0512,
+   "tWorst": 187.4,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.0377,
+    4.982,
+    -19.5669
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 187.8,
+   "end": 188,
+   "n": 2,
+   "worst": 0.0379,
+   "tWorst": 188,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0379,
+    5.004,
+    -19.5745
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 188.4,
+   "end": 189.6,
+   "n": 7,
+   "worst": 0.0404,
+   "tWorst": 189.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0366,
+    5.0035,
+    -19.5754
+   ],
+   "dur": 1.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 199.4,
+   "end": 206.2,
+   "n": 35,
+   "worst": 0.048,
+   "tWorst": 201.8,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.0302,
+    5.0076,
+    -19.5849
+   ],
+   "dur": 7,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 206.6,
+   "end": 206.8,
+   "n": 2,
+   "worst": 0.0385,
+   "tWorst": 206.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0373,
+    5.0073,
+    -19.5769
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 207.2,
+   "end": 207.4,
+   "n": 2,
+   "worst": 0.0385,
+   "tWorst": 207.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0374,
+    5.0072,
+    -19.5768
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 207.8,
+   "end": 209.2,
+   "n": 8,
+   "worst": 0.0408,
+   "tWorst": 208.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.036,
+    5.007,
+    -19.5779
+   ],
+   "dur": 1.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 209.6,
+   "end": 209.8,
+   "n": 2,
+   "worst": 0.0384,
+   "tWorst": 209.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.037,
+    5.0086,
+    -19.5779
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 210.2,
+   "end": 210.4,
+   "n": 2,
+   "worst": 0.0377,
+   "tWorst": 210.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0374,
+    5.0088,
+    -19.5776
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 210.8,
+   "end": 211,
+   "n": 2,
+   "worst": 0.0387,
+   "tWorst": 210.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0369,
+    5.0084,
+    -19.5778
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 211.4,
+   "end": 212.2,
+   "n": 5,
+   "worst": 0.0399,
+   "tWorst": 211.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.0361,
+    5.0083,
+    -19.5784
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 212.6,
+   "end": 212.8,
+   "n": 2,
+   "worst": 0.0564,
+   "tWorst": 212.8,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    8.0367,
+    5.0122,
+    -19.5664
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 213.2,
+   "end": 213.4,
+   "n": 2,
+   "worst": 0.0576,
+   "tWorst": 213.4,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    8.0369,
+    5.0125,
+    -19.5655
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 213.8,
+   "end": 214,
+   "n": 2,
+   "worst": 0.0586,
+   "tWorst": 214,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    8.0364,
+    5.0124,
+    -19.566
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 240.4,
+   "end": 240.6,
+   "n": 2,
+   "worst": 0.0631,
+   "tWorst": 240.6,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    9.7146,
+    6.1093,
+    -28.4535
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0799,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 8cm",
+   "at": [
+    9.7483,
+    6.1895,
+    -28.3783
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 246.2,
+   "end": 246.2,
+   "n": 1,
+   "worst": 0.0361,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    9.7181,
+    6.1157,
+    -28.4589
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady5",
+   "wg": "ladies/ladies",
+   "obj": "lady7",
+   "start": 300.8,
+   "end": 301,
+   "n": 2,
+   "worst": 0.0694,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 7cm",
+   "at": [
+    10.0216,
+    6.0984,
+    -28.46
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 166.2,
+   "end": 166.2,
+   "n": 1,
+   "worst": 0.0373,
+   "tWorst": 166.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.816,
+    5.1412,
+    -20.2405
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 166.6,
+   "end": 166.6,
+   "n": 1,
+   "worst": 0.0303,
+   "tWorst": 166.6,
+   "detail": "RForearm x LForearm 3cm",
+   "at": [
+    8.8163,
+    5.1559,
+    -20.2418
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 174,
+   "end": 174.2,
+   "n": 2,
+   "worst": 0.0398,
+   "tWorst": 174,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8154,
+    5.1436,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 174.6,
+   "end": 174.8,
+   "n": 2,
+   "worst": 0.0408,
+   "tWorst": 174.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8141,
+    5.144,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 175.2,
+   "end": 175.4,
+   "n": 2,
+   "worst": 0.0401,
+   "tWorst": 175.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8147,
+    5.1439,
+    -20.2401
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 175.8,
+   "end": 176,
+   "n": 2,
+   "worst": 0.0384,
+   "tWorst": 175.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8163,
+    5.1437,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 176.4,
+   "end": 176.6,
+   "n": 2,
+   "worst": 0.0374,
+   "tWorst": 176.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.817,
+    5.1439,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 177,
+   "end": 177.2,
+   "n": 2,
+   "worst": 0.0381,
+   "tWorst": 177,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.816,
+    5.1445,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 177.6,
+   "end": 177.8,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 177.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8143,
+    5.1451,
+    -20.2404
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 178.2,
+   "end": 178.4,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 178.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8142,
+    5.1452,
+    -20.2405
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 178.8,
+   "end": 179,
+   "n": 2,
+   "worst": 0.0378,
+   "tWorst": 178.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8156,
+    5.145,
+    -20.2403
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 179.4,
+   "end": 179.6,
+   "n": 2,
+   "worst": 0.0362,
+   "tWorst": 179.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8169,
+    5.1451,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 180,
+   "end": 180.2,
+   "n": 2,
+   "worst": 0.0373,
+   "tWorst": 180.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8152,
+    5.1471,
+    -20.2409
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 180.6,
+   "end": 180.8,
+   "n": 2,
+   "worst": 0.039,
+   "tWorst": 180.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8136,
+    5.1472,
+    -20.241
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 181.2,
+   "end": 181.4,
+   "n": 2,
+   "worst": 0.0396,
+   "tWorst": 181.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8134,
+    5.1468,
+    -20.2409
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 181.8,
+   "end": 182,
+   "n": 2,
+   "worst": 0.0385,
+   "tWorst": 182,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8149,
+    5.146,
+    -20.2406
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 182.4,
+   "end": 182.6,
+   "n": 2,
+   "worst": 0.0388,
+   "tWorst": 182.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8151,
+    5.1445,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 183,
+   "end": 185,
+   "n": 11,
+   "worst": 0.0454,
+   "tWorst": 184.4,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.808,
+    5.141,
+    -20.2402
+   ],
+   "dur": 2.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 185.6,
+   "end": 185.6,
+   "n": 1,
+   "worst": 0.0562,
+   "tWorst": 185.6,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    8.8339,
+    5.0901,
+    -20.2359
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 186.2,
+   "end": 186.2,
+   "n": 1,
+   "worst": 0.0337,
+   "tWorst": 186.2,
+   "detail": "RForearm x LForearm 3cm",
+   "at": [
+    8.8335,
+    5.124,
+    -20.2385
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 186.8,
+   "end": 186.8,
+   "n": 1,
+   "worst": 0.0478,
+   "tWorst": 186.8,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.8258,
+    5.1226,
+    -20.2363
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 187.2,
+   "end": 187.4,
+   "n": 2,
+   "worst": 0.0629,
+   "tWorst": 187.4,
+   "detail": "RForearm x LForearm 6cm",
+   "at": [
+    8.8155,
+    5.1218,
+    -20.2352
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 187.8,
+   "end": 188,
+   "n": 2,
+   "worst": 0.0415,
+   "tWorst": 188,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8141,
+    5.1439,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 188.4,
+   "end": 188.6,
+   "n": 2,
+   "worst": 0.0402,
+   "tWorst": 188.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8157,
+    5.1433,
+    -20.2399
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 189,
+   "end": 189.2,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 189.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8167,
+    5.143,
+    -20.2398
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 189.6,
+   "end": 189.8,
+   "n": 2,
+   "worst": 0.0401,
+   "tWorst": 189.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.816,
+    5.1432,
+    -20.2399
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 190.2,
+   "end": 190.4,
+   "n": 2,
+   "worst": 0.0418,
+   "tWorst": 190.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8144,
+    5.1434,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 190.8,
+   "end": 191,
+   "n": 2,
+   "worst": 0.0424,
+   "tWorst": 191,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8139,
+    5.1432,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 191.4,
+   "end": 191.6,
+   "n": 2,
+   "worst": 0.0414,
+   "tWorst": 191.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8152,
+    5.1427,
+    -20.2398
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 192,
+   "end": 192,
+   "n": 1,
+   "worst": 0.0306,
+   "tWorst": 192,
+   "detail": "RForearm x LForearm 3cm",
+   "at": [
+    8.8157,
+    5.1517,
+    -20.242
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 200.6,
+   "end": 200.8,
+   "n": 2,
+   "worst": 0.0433,
+   "tWorst": 200.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.7937,
+    5.3592,
+    -20.1251
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 201.8,
+   "end": 204.4,
+   "n": 14,
+   "worst": 0.0493,
+   "tWorst": 203.6,
+   "detail": "RForearm x LForearm 5cm",
+   "at": [
+    8.8001,
+    5.151,
+    -20.2443
+   ],
+   "dur": 2.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 204.8,
+   "end": 205,
+   "n": 2,
+   "worst": 0.0396,
+   "tWorst": 204.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8163,
+    5.1427,
+    -20.2397
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 205.4,
+   "end": 205.6,
+   "n": 2,
+   "worst": 0.0386,
+   "tWorst": 205.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8171,
+    5.1428,
+    -20.2397
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 206,
+   "end": 206.2,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 206,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8161,
+    5.1433,
+    -20.2399
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 206.6,
+   "end": 206.8,
+   "n": 2,
+   "worst": 0.0406,
+   "tWorst": 206.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8145,
+    5.1438,
+    -20.2401
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 207.2,
+   "end": 207.4,
+   "n": 2,
+   "worst": 0.0407,
+   "tWorst": 207.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8142,
+    5.1439,
+    -20.2401
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 207.8,
+   "end": 208,
+   "n": 2,
+   "worst": 0.0393,
+   "tWorst": 207.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8156,
+    5.1437,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 208.4,
+   "end": 208.6,
+   "n": 2,
+   "worst": 0.0377,
+   "tWorst": 208.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.817,
+    5.1436,
+    -20.2399
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 209,
+   "end": 209.2,
+   "n": 2,
+   "worst": 0.0377,
+   "tWorst": 209,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8166,
+    5.1441,
+    -20.24
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 209.6,
+   "end": 209.8,
+   "n": 2,
+   "worst": 0.039,
+   "tWorst": 209.6,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.815,
+    5.1447,
+    -20.2403
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 210.2,
+   "end": 210.4,
+   "n": 2,
+   "worst": 0.0397,
+   "tWorst": 210.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.814,
+    5.1451,
+    -20.2404
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 210.8,
+   "end": 211,
+   "n": 2,
+   "worst": 0.0387,
+   "tWorst": 210.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8149,
+    5.1449,
+    -20.2403
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 211.4,
+   "end": 211.6,
+   "n": 2,
+   "worst": 0.0369,
+   "tWorst": 211.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8165,
+    5.1448,
+    -20.2402
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 212,
+   "end": 212.2,
+   "n": 2,
+   "worst": 0.0364,
+   "tWorst": 212.2,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8157,
+    5.1472,
+    -20.2409
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 212.6,
+   "end": 212.8,
+   "n": 2,
+   "worst": 0.0382,
+   "tWorst": 212.8,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8141,
+    5.1474,
+    -20.241
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 213.2,
+   "end": 213.4,
+   "n": 2,
+   "worst": 0.0394,
+   "tWorst": 213.4,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8132,
+    5.1472,
+    -20.2411
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 213.8,
+   "end": 214,
+   "n": 2,
+   "worst": 0.039,
+   "tWorst": 214,
+   "detail": "RForearm x LForearm 4cm",
+   "at": [
+    8.8141,
+    5.1465,
+    -20.2408
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 240.4,
+   "end": 240.6,
+   "n": 2,
+   "worst": 0.0772,
+   "tWorst": 240.6,
+   "detail": "LForearm x RForearm 8cm",
+   "at": [
+    10.6743,
+    6.1351,
+    -28.4554
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0714,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 7cm; RForearm x LUpperArm 3cm",
+   "at": [
+    10.7096,
+    6.2139,
+    -28.3753
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 246.2,
+   "end": 246.2,
+   "n": 1,
+   "worst": 0.0341,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    10.6794,
+    6.1422,
+    -28.462
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 261.4,
+   "end": 262.6,
+   "n": 7,
+   "worst": 0.1884,
+   "tWorst": 262.2,
+   "detail": "LHand x torso 19cm; LForearm x torso 18cm; head x head 12cm",
+   "at": [
+    10.9564,
+    6.0467,
+    -28.3843
+   ],
+   "dur": 1.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 265,
+   "end": 265,
+   "n": 1,
+   "worst": 0.0521,
+   "tWorst": 265,
+   "detail": "RForearm x RForearm 5cm",
+   "at": [
+    10.9717,
+    6.2161,
+    -28.3385
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 267.6,
+   "end": 267.6,
+   "n": 1,
+   "worst": 0.0688,
+   "tWorst": 267.6,
+   "detail": "LForearm x LUpperArm 7cm; LForearm x LForearm 7cm",
+   "at": [
+    11.0965,
+    6.2112,
+    -28.3767
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 288.6,
+   "end": 288.6,
+   "n": 1,
+   "worst": 0.0384,
+   "tWorst": 288.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    10.7845,
+    6.3706,
+    -28.3864
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 289.8,
+   "end": 289.8,
+   "n": 1,
+   "worst": 0.0537,
+   "tWorst": 289.8,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    10.435,
+    6.371,
+    -28.3885
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady7",
+   "wg": "ladies/ladies",
+   "obj": "lady9",
+   "start": 300.8,
+   "end": 301,
+   "n": 2,
+   "worst": 0.0633,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 6cm",
+   "at": [
+    10.991,
+    6.1285,
+    -28.459
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 185.6,
+   "end": 185.6,
+   "n": 1,
+   "worst": 0.0411,
+   "tWorst": 185.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    8.464,
+    5.3558,
+    -22.1709
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 240.6,
+   "end": 240.6,
+   "n": 1,
+   "worst": 0.0395,
+   "tWorst": 240.6,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    10.1798,
+    6.1005,
+    -29.3501
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0801,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 8cm",
+   "at": [
+    10.2127,
+    6.1737,
+    -29.2782
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 246.2,
+   "end": 246.2,
+   "n": 1,
+   "worst": 0.0385,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    10.1844,
+    6.106,
+    -29.3571
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 263.8,
+   "end": 263.8,
+   "n": 1,
+   "worst": 0.0642,
+   "tWorst": 263.8,
+   "detail": "RForearm x RForearm 6cm",
+   "at": [
+    10.1288,
+    6.1755,
+    -29.2464
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 266.4,
+   "end": 266.4,
+   "n": 1,
+   "worst": 0.057,
+   "tWorst": 266.4,
+   "detail": "LForearm x LForearm 6cm",
+   "at": [
+    10.1358,
+    6.1637,
+    -29.2538
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 269.4,
+   "end": 269.6,
+   "n": 2,
+   "worst": 0.0544,
+   "tWorst": 269.6,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    10.133,
+    6.0478,
+    -29.4143
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady6",
+   "wg": "ladies/ladies",
+   "obj": "lady8",
+   "start": 301,
+   "end": 301,
+   "n": 1,
+   "worst": 0.0321,
+   "tWorst": 301,
+   "detail": "LForearm x RForearm 3cm",
+   "at": [
+    10.4714,
+    6.0946,
+    -29.3547
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 223.2,
+   "end": 226,
+   "n": 15,
+   "worst": 0.154,
+   "tWorst": 223.6,
+   "detail": "head x head 15cm",
+   "at": [
+    4.4516,
+    5.6693,
+    -20.7535
+   ],
+   "dur": 3,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 229.8,
+   "end": 230.6,
+   "n": 5,
+   "worst": 0.1042,
+   "tWorst": 230,
+   "detail": "head x head 10cm",
+   "at": [
+    6.368,
+    6.1674,
+    -24.1529
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 243.4,
+   "end": 243.4,
+   "n": 1,
+   "worst": 0.0746,
+   "tWorst": 243.4,
+   "detail": "RForearm x LForearm 7cm",
+   "at": [
+    7.7232,
+    6.15,
+    -28.3763
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 246.2,
+   "end": 246.2,
+   "n": 1,
+   "worst": 0.0468,
+   "tWorst": 246.2,
+   "detail": "LForearm x RForearm 5cm",
+   "at": [
+    7.6943,
+    6.0755,
+    -28.4573
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady3",
+   "start": 266.6,
+   "end": 266.8,
+   "n": 2,
+   "worst": 0.0433,
+   "tWorst": 266.8,
+   "detail": "LForearm x RForearm 4cm",
+   "at": [
+    7.6504,
+    6.0758,
+    -28.4564
+   ],
+   "dur": 0.4,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady2",
+   "start": 242,
+   "end": 242,
+   "n": 1,
+   "worst": 0.06,
+   "tWorst": 242,
+   "detail": "LHand x RUpperArm 6cm; LForearm x RUpperArm 5cm; LForearm x RForearm 4cm",
+   "at": [
+    7.5754,
+    6.2935,
+    -29.0204
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "lady1",
+   "wg": "ladies/ladies",
+   "obj": "lady2",
+   "start": 264.6,
+   "end": 264.6,
+   "n": 1,
+   "worst": 0.0618,
+   "tWorst": 264.6,
+   "detail": "RHand x LUpperArm 6cm; RForearm x LUpperArm 5cm; RForearm x LForearm 4cm",
+   "at": [
+    7.5414,
+    6.2698,
+    -29.0219
+   ],
+   "dur": 0.2,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 254,
+   "end": 256.8,
+   "n": 15,
+   "worst": 0.0774,
+   "tWorst": 256.4,
+   "detail": "head x head 8cm; head x torso 5cm",
+   "at": [
+    -0.1996,
+    6.3242,
+    -31.7591
+   ],
+   "dur": 3,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Poppy",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 258,
+   "end": 258.8,
+   "n": 5,
+   "worst": 0.1588,
+   "tWorst": 258.6,
+   "detail": "LForearm x torso 16cm; LUpperArm x torso 16cm; head x torso 14cm",
+   "at": [
+    0.0176,
+    5.7974,
+    -31.9443
+   ],
+   "dur": 1,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 254.2,
+   "end": 256.8,
+   "n": 14,
+   "worst": 0.0625,
+   "tWorst": 256.4,
+   "detail": "head x head 6cm",
+   "at": [
+    0.2026,
+    6.3583,
+    -31.7499
+   ],
+   "dur": 2.8,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Juno",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 287.2,
+   "end": 288.6,
+   "n": 8,
+   "worst": 0.3198,
+   "tWorst": 288,
+   "detail": "head x head 32cm; torso x head 30cm; torso x torso 23cm",
+   "at": [
+    1.5807,
+    6.3696,
+    -31.5179
+   ],
+   "dur": 1.6,
+   "exempt": "ALLOW2 (declared contact)"
+  },
+  {
+   "cls": "actor-actor",
+   "who": "Bo",
+   "wg": "kids/Nana",
+   "obj": "Nana",
+   "start": 283,
+   "end": 284,
+   "n": 6,
+   "worst": 0.2026,
+   "tWorst": 283.4,
+   "detail": "torso x LForearm 20cm; torso x LHand 20cm; torso x LUpperArm 15cm",
+   "at": [
+    0.648,
+    5.7243,
+    -31.8925
+   ],
+   "dur": 1.2,
+   "exempt": "ALLOW2 (declared contact)"
+  }
+ ],
+ "mapping": [
+  36510,
+  9717
+ ]
+}

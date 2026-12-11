@@ -47,7 +47,7 @@ The four engineering roles from the brief are skills, not extra agents: they run
 Make the context package with `node tools/orchestration/context.mjs <role> <projectDir> "<objective>" [--version v2] [--accept "..."] [--inputs a,b]`, then pass the file path to the helper.
 - **What the package contains:**
   - project, version and task id;
-  - the "Always true" rules copied in full (this fixes learnings that existed but were not loaded);
+  - the learnings rules of the role's stages, with their ids (`docs/learnings/INDEX.md` is tagged by stage; the helper cites the ids it applied);
   - the standards headings;
   - the files that role needs;
   - the project files;

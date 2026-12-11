@@ -1,0 +1,95 @@
+{
+ "name": "rose",
+ "label": "rose",
+ "height": 1.4,
+ "headRatio": 0.38,
+ "build": 0.95,
+ "hipRatio": 0.3,
+ "sleeves": "long",
+ "outfit": "dress",
+ "eyeSize": 1.22,
+ "colors": {
+  "skin": "#f6d2bc",
+  "noseSkin": "#eeb4a0",
+  "hair": "#d8964e",
+  "brow": "#c58444",
+  "eyes": "#5a8a62",
+  "top": "#7ea87f",
+  "bottom": "#5f4a7a",
+  "shoes": "#f1e6d4",
+  "accent": "#ffffff",
+  "lips": "#d0776c",
+  "cheek": "#f59c8c",
+  "lash": "#8a5a3a"
+ },
+ "v2": {
+  "kind": "rose",
+  "freckles": [
+   [
+    -0.4,
+    -0.3,
+    0.085
+   ],
+   [
+    -0.28,
+    -0.24,
+    0.075
+   ],
+   [
+    -0.52,
+    -0.22,
+    0.065
+   ],
+   [
+    -0.34,
+    -0.4,
+    0.07
+   ],
+   [
+    0.4,
+    -0.3,
+    0.085
+   ],
+   [
+    0.28,
+    -0.24,
+    0.075
+   ],
+   [
+    0.52,
+    -0.22,
+    0.065
+   ],
+   [
+    0.34,
+    -0.4,
+    0.07
+   ],
+   [
+    0.0,
+    -0.22,
+    0.06
+   ]
+  ],
+  "freckleK": 1.2,
+  "handChub": 1.45
+ },
+ "headWide": 1.12,
+ "headDeep": 1.0,
+ "eyeLow": 0.14,
+ "eyeGap": 0.4,
+ "irisK": 1.1,
+ "glintK": 1.45,
+ "lashK": 1.6,
+ "cheekK": 1.25,
+ "cheekY": -0.5,
+ "cheekX": 0.6,
+ "blush": 1.5,
+ "noseY": -0.42,
+ "noseK": 0.8,
+ "mouthY": -0.64,
+ "mouthK": 0.85,
+ "restSmile": 0.1,
+ "limbK": 1.1,
+ "earK": 1.15
+}
