@@ -1,0 +1,132 @@
+{
+ "made": "2026-12-11T21:22:11.933Z",
+ "retries_allowed": 2,
+ "ref_f0": 126,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.907,
+   "f0_median_hz": 126,
+   "duration_s": 14.25,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஒரு நாள் காலையில் நீயும் உன்னுடைய பொண்ணு நிலாவும் வீட்டுக்கு வெளியே நடந்துக்கிறீங்க. ரோட்டுல ஒருத்தர் குப்பையை சுத்தம் பண்ணிட்டு இருக்காரு. நிலா அவரை பார்த்துட்டு உன்னிடம் கேட்கிறா. அப்பா, அவர் என்ன வேலை பார்க்கிறார்?"
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.957,
+   "f0_median_hz": 112,
+   "duration_s": 5.89,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நம்ம தெருவை எல்லாம் சுத்தம் பண்றாரும்மா, அவர் உங்களை விட பெரிய ஆளா, சின்ன ஆளா."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.901,
+   "f0_median_hz": 149,
+   "duration_s": 16.13,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ லேசா சிரிச்சிட்டு, அவை பக்கத்தில் குணிஞ்சு உட்காருகிறேன். அப்படி எல்லாம் யாரும் பெரிய ஆளு, சின்ன ஆளு கிடையாதுமா, அப்பா ஒரு வேலை பார்க்கிறேன். அவர் இன்னொரு வேலை பார்க்கிறார். அவர் இந்த வேலையை பார்க்கவில்லை என்றால் நம் திருவெல்லாம் சுத்தமா இருக்காது இல்லை?"
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.972,
+   "f0_median_hz": 109,
+   "duration_s": 6.49,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நிலா தலையாட்டுறா, அப்ப எல்லாரும் ஒரே மாதிரிதானா அப்ப? ஆமாம் அம்மா, எல்லாரையும் மதிக்கணும்."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.959,
+   "f0_median_hz": 131,
+   "duration_s": 9.22,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நிலா அவரைப் பார்த்து கையை ஆட்டிச் சிரிக்கிறா. அவரும் சிரிச்சு கையை ஆட்டுறாரு. அதைப் பார்த்ததும் உனக்கு ஒரு சந்தோஷம் வருது."
+  },
+  {
+   "id": 5,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.776,
+   "f0_median_hz": 125,
+   "duration_s": 8.45,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "கத்துக்"
+    }
+   ],
+   "transcript": "உன் பொண்ணுக்கு பெரிய சுத்து சேர்த்து வைக்கிறதை விட மனிஷங்களை மதிக்கிற ஒரு நல்ல குணத்தை கற்றுக்கொடுக்கிறதும் முக்கியம்னு உனக்கு புரியுது."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.907,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.957,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.901,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.972,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.959,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.776,
+   "issues": [
+    "possibly_missing_words"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

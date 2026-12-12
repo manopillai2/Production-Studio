@@ -1,0 +1,11 @@
+{
+ "name": "beat-03-s11",
+ "prompt": "Edit image 1. The same young man from image 1 (light stubble, tousled black hair, thin tired face, plain navy t-shirt). Waist-up, standing at a bus stop in warm evening light, looking down at the phone in his hand, a very small quiet smile, minimal expression. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:41:41.345Z",
+ "seconds": 22.6
+}

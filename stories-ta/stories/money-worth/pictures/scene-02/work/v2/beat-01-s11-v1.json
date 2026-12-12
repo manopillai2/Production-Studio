@@ -1,0 +1,11 @@
+{
+ "name": "beat-01-s11",
+ "prompt": "Edit image 1. The same young man from image 1 (light stubble, tousled black hair, thin tired face, plain navy t-shirt). Wide establishing shot: he is a small distant figure seen from behind, walking toward the entrance of a modern glass office building in soft morning light, carrying a plain shoulder bag; lots of sky and building around him. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:40:19.805Z",
+ "seconds": 27.2
+}

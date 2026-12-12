@@ -1,0 +1,13 @@
+{
+ "name": "beat-02-s22",
+ "prompt": "Image 1 shows the mother (red bindi, hair in a bun, gold earrings, green saree with a white border, gold bangles), exactly as in the reference, medium fair wheatish skin. Image 2 shows her elder son Karthik (clean shaven, light blue formal shirt, grey trousers, silver watch). Image 3 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: in the hall of the village house she holds up a bright shiny silk saree with both hands and an excited admiring smile, Karthik stands beside her with an easy proud smile, relatives softly blurred behind. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/mother.png",
+  "stories-ta/stories/money-worth/characters/masters/cast-new2/karthik-final.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:49:21.268Z",
+ "seconds": 45.3
+}

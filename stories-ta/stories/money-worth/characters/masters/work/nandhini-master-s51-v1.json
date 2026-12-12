@@ -1,0 +1,14 @@
+{
+ "name": "nandhini-master-s51",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Close-up of the face and shoulders, front view. a 30 year old Tamil woman, oval face, slim, long black plait over one shoulder, small red bindi, gentle warm smile, small gold stud earrings, maroon cotton saree with a thin gold border. plain light cream background, no text, no letters, no watermark, no signature, exactly one person",
+ "seed": 51,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T05:02:12.476Z",
+ "seconds": 12.1,
+ "sha256": "91845985a7f2d149e2bc099e3dfdf0ec163de1bc7b1f0d50efcfa049057add51",
+ "approval": "not approved"
+}

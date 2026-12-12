@@ -1,0 +1,11 @@
+{
+ "name": "beat-08-s11",
+ "prompt": "Image 1 is an empty canvas: draw on it an old blue plastic chair in the corner of a village hall, a small plain unopened saree packet lying on a shelf beside it, soft evening light through a window, no people. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:56:15.511Z",
+ "seconds": 22.6
+}

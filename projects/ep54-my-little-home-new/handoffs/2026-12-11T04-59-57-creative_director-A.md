@@ -1,0 +1,96 @@
+# Handoff 2026-12-11T04-59-57-creative_director-A
+
+| Field | Value |
+|---|---|
+| Project | projects/ep54-my-little-home-new |
+| Version | current |
+| Task id | 2026-12-11T04-59-57-creative_director-A |
+| Assigned role | Creative Director (agent `bunny-meadow-creative-director`, model opus) |
+| Objective | PARALLEL SPECIALIST PASS A (concept, story and set (the locked concept)) for: A brand-new direction of the toddler song My Little Home / What Is This? (episode 54, 164.6 s; Mommy, Little Leo, sofa, TV, bed, fan, fridge, cup; cast cards in the episode). Old versions (episodes 18-31, see projects/ep18-20-my-little-home/) were rated as not homely, with broken mouths and stiff walking; apply ALL current learnings (docs/learnings/INDEX.md). Kids first, one action per shot, a small film with a story arc.. You are the CONCEPT OWNER. Deliver ONLY the locked concept, as short as quality allows: evaluate at least five really different concepts and choose one (why it beats earlier versions), story map with times per act, set map with real dimensions and coordinates (every place, prop and clue object with x/y/z, facing and size), where each character starts and ends each act, how and when each reveal happens, the code-built asset list (Meshy only with exact calls and credits), risks and what to cut first, and a split of the song into 3-5 acts at natural section boundaries. Do NOT write the shot list: parallel shot-list passes will do it from your locked concept. Pass A wins conflicts with B and C. |
+| Direction mode | COMPLETE NEW WORK: the Opus director never directed this production. Treat the rework as a brand-new film direction (new concept, world, camera language, choreography, performance); do not polish the old version. Keep only the song and approved identities. |
+| Cost boundary | No paid Meshy calls are approved for this task. If an asset is needed, list it with the exact call count and credits and stop; the user decides. Claude: one focused pass; do not loop or re-plan settled decisions. |
+
+## Mandatory rules (from docs/learnings/INDEX.md, the stages of this role; they override anything below)
+In your reply, under Evidence, list the rule ids you applied and how. Detail on a rule: Grep in docs/learnings/ (or: node tools/learnings/find.mjs <words>).
+- [PROC-01] One delivered preview (v1) per production: build with our own checks and `--draft` previews, deliver once, report, STOP. No reviewer-driven or self-driven fixing. A further version only with `--feedback "<the user's own words>"` or `--new-direction`. More: CLAUDE.md 0a.
+- [PROC-02] Preview first: every round ends with a low-quality preview; 4K, channel package and publishing files only after the user approves AND asks for 4K. More: export.md "Preview first".
+- [PROC-03] Learnings every round: load the stage brief before the work, follow it, and record each new lesson (topic file, plus a rule line here if permanent) or "none" before reporting done. Check: `node tools/learnings/gate.mjs <ep>`.
+- [PROC-04] Delivered videos never change: a rework is a new duplicated version; engine changes are opt-in per shot; freeze the old engine first. More: story.md "Reworking a delivered video".
+- [PROC-05] Sessions share the server, the build and the GPU: message the other session before builds, previews and renders.
+- [PROC-06] Creative plans (new and rework) come from the Opus creative director, split into parallel specialist passes by free memory (`node tools/orchestration/passes.mjs`), never one big call.
+- [PROC-07] Direction mode: a rework of an Opus-directed film gets corrections only; a rework of a never-directed film is a complete new work (only the song and approved identities stay). More: `tools/orchestration/context.mjs` states the mode.
+- [PROC-08] Keep a numbered feedback register; fix every instance of each problem in one round; end with a status for every item, partly done included.
+- [PROC-09] Times the user gives: "1:15" is 1 min 15 s of the film (minutes:seconds first). Compare the RENDERED previous and new files at those times before reporting a fix. More: scenes.md "Ep 50 v10".
+- [PROC-10] "Fixed" needs a measurement against a real rule (anatomy, collision, loudness) plus close-ups from the rendered file, never a reading of the code.
+- [PROC-11] Public videos use only cleared sources: check `docs/local-studio/COMMERCIAL-LICENSING-REGISTER.md` first; Hunyuan3D outputs and BRIA RMBG are not usable.
+- [STORY-01] Every rhyme is a small film: story progression, singer map, per-character performance, each chorus its own purpose; teaching actions, musical props, scenery jobs and character arcs are written before any render. More: story.md "Where Is Santa? Version 2", "Ring Your Little Bells, Version 2".
+- [STORY-02] Kids first: few props, one action per shot, timed to the lyric word; the named object fully in frame.
+- [STORY-03] The user's song stays untouched; move shots to the song. Nobody mouths a solo line the song lacks; the heard singer is in the picture; only the named singer's mouth moves (everyone in a chorus).
+- [CAST-01] Baby-film cast: young soft joyful faces, a round baby-friendly Santa, several children and pets, a rich colourful outdoor world; faces big, close, bright, at child eye height. Check: a close crop of every face against the liked toddler films.
+- [CAST-02] Unique cast, one world: characters differ in age, build, face, hair and silhouette, not only colour; pets and people share one style and level of detail; houses, trees and props differ from each other. Check: children's clothes front-on and close.
+- [CAST-03] Local characters need a standing reference picture (the model copies the pose). Show the user the character in the studio with no viewer overrides before My World; never approve it for them. More: local-ai.md.
+- [CAST-04] Local AI and GPU jobs are sized by measured free RAM, VRAM, GPU % and CPU % (`tools/resources.mjs`), never a fixed count; queue the rest. More: local-ai.md.
+- [CAST-05] Asset quality gate before animating: code-built assets beside our best character in close-up; every character has a `rig` clip row in `assets` before the first draft (the engine dies silently otherwise).
+- [CAM-01] Cameras face the faces: a still per shot first; the camera on the side the performers face; no back of a head, tree or prop within 1.5 m of the lens; singers face the lens on their lines. Check: stills of every shot. More: scenes.md "Ep 52".
+- [CAM-03] Every shot shows every character in the scene, faces to the lens; no head behind another head, Mommy or the tree; no `solo` hiding. Check: `projects/ep33-where-is-santa/v6/check-vis.js` on every group shot.
+- [SCENE-01] Continuity: characters keep their places across cuts; a change of place is a shown walk; nobody appears from nowhere (no hide, unhide or jump inside a shot); entrances are walks from outside the frame, shown in the shot that carries them; hugs come from the front.
+- [SCENE-02] White light, not orange: near-white light and a neutral grade in every scene, sunset, dusk and indoor too; warmth only on small objects; night films darken the hemisphere. Check: frame red/blue ratio 0.85-1.3, never 1.5+. More: scenes.md "White light".
+- [SCENE-04] Hiding is measured: sightline check (searchers' head cones against 9 body points, the real set as occluder); fix with gaze, heading, crouch or a real occluder before any camera trick; re-measure contact after moving the hider. More: scenes.md "Where Is Santa V5".
+- [SCENE-05] Every character has a station and a role, and the village its own life; prams and bystanders never on the children's path; emotional moments show the faces of giver and receiver.
+- [SCENE-06] A character emerging from an opening (chimney, hatch) is judged from the REAL shot camera: the waist and both legs must be visible by the end (feet on something), or the rim reads as a half body in the floor. Check: stills of the emerge shot every 0.25 s. More: scenes.md "Ep 52 final 4K review".
+- [MOVE-01] Collisions are measured: a capsule-vs-OBSTACLES gate and a route self-test before any preview; nothing passes through anything; doors are walked through their centre. More: scenes.md "Ep 52 v2".
+- [MOVE-02] Walks are measured: arm swing opposite the legs, pelvis and bob in phase, heading <= 95 deg/s through one planner, <= 0.6 m/s where a toddler follows, no foot slip, no full-body action while walking, no frozen-doll idles. More: movement.md "Ep 52 v5".
+- [MOVE-03] Getting into or over anything is a staged climb on visible steps with planted feet, never an arc or a float. Check: frame by frame.
+- [MOVE-04] Hands: keep the bind pose (never roll from an assumed neutral); gesture hand = the side of the target; palm flips are fixed with forearm-twist `palmLevel` after arm IK; a new Bells engine copy must not reuse the old hand-away-from-face line. Check: `tools/checks/anatomy.js`, `check-hand-body.js`, `check-hand-head.js`.
+- [MOVE-05] Adults are not machines: no pose or gaze switched by a time test without a blend; when something tips or falls, everyone present reacts. Check: palm speed and head turn rate. More: movement.md "Ep 43 final v2".
+- [MOVE-06] Pets: a calm diagonal-pair walk; they arrive before they matter and are out of frame at the emotional climax.
+- [FACE-02] Lip-sync uses the voice, not only word times: blend vocal loudness into the visemes; no mouth smaller than 85% of the sung amplitude. Check: `tools/checks/check-lipsync.js` on every line.
+- [FACE-03] Face layers (eyelid and mouth copies) get the same receiveShadow as the face mesh (false), or a dark ring appears round the eye. More: faces.md "ep 42 eye patch".
+
+## Studio standards (docs/standards/STUDIO-STANDARDS.md; open the sections you need)
+## Preview first, 4K only on explicit approval (added 1 December 2026 on the user's instruction; permanent)
+## Learnings are updated every time (added 1 December 2026 on the user's instruction; permanent)
+## Philosophy
+## Before animating (project → Release & Archive → Plan)
+## Lyrics
+## Music
+## Characters, animation, contact
+## Pictures and camera
+## Cinematic storytelling (added 28 November 2026 on the user's instruction; applies to every rhyme)
+## Character quality (added 29 November 2026, version 3 of the Christmas rhyme)
+## Professional studio quality and artistic authenticity (added 29 November 2026 on the user's instruction; permanent)
+## Engagement, emotion, stories
+## Originality, rights, publishing
+## Approval, preservation, incidents
+## Money and safety
+## Reference material to re-check periodically
+## Channel package (29 November 2026; final production only, never in previews)
+## Thumbnails (user decision, 6 Dec 2026; permanent, every new thumbnail of every project)
+
+## Files for this role
+- docs/learnings/INDEX.md#Always true
+- docs/standards/STUDIO-STANDARDS.md
+- docs/standards/MODEL-ORCHESTRATION.md
+- docs/learnings/story.md
+- docs/learnings/scenes.md
+- docs/learnings/movement.md
+- docs/learnings/faces.md
+- docs/guides/PRODUCTION-CAPABILITIES.md
+- server/src/standards/libraries.js
+- MY WORLD (studio /api/world, guide)
+- projects/ep18-20-my-little-home/STORYBOARD.md (task input)
+- projects/ep18-20-my-little-home/FINAL-REPORT.md (task input)
+- projects/ep18-20-my-little-home/REWORK-REVIEW.md (task input)
+
+## Project files
+- import-from-branch.mjs
+
+## Known limits
+See docs/guides/PRODUCTION-CAPABILITIES.md; say plainly when a requirement needs something the engine cannot do.
+
+## Acceptance criteria
+PLAN with per-line shot list, cast looks, home world, camera, performance; each pass only its own section
+
+## Reply format (required)
+1. Completed work  2. Recommendations or results  3. Evidence (files, times, measurements)  4. Assumptions
+5. Unresolved issues  6. Technical dependencies  7. Next actions  8. Validation status (what you inspected, what you could not)

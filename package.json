@@ -6,9 +6,10 @@
   "scripts": {
     "setup": "npm install --prefix server && npm install --prefix client",
     "build": "npm run build --prefix client",
-    "start": "npm run build --prefix client && npm start --prefix server",
-    "dev": "concurrently -n api,web -c magenta,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "reset-sample": "npm run reset-sample --prefix server"
+    "start": "npm run build --prefix client && concurrently -n api,dash -c magenta,yellow \"npm start --prefix server\" \"npm run dashboard\"",
+    "dev": "concurrently -n api,web,dash -c magenta,cyan,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\" \"npm run dashboard\"",
+    "reset-sample": "npm run reset-sample --prefix server",
+    "dashboard": "node tools/dashboard/server.mjs"
   },
   "devDependencies": {
     "concurrently": "^9.2.5",

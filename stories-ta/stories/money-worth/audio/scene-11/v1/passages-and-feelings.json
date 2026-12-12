@@ -1,0 +1,692 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "இப்ப மறுபடியும் உன்னோட அப்பாவோட எழுபதாவது பிறந்தநாளுக்கு வருவோம். வீட்டுல எல்லாரும் சந்தோஷமா பேசிட்டு இருக்காங்க. நீ அந்தப் பழைய பிளாஸ்டிக் சேரைப் பார்த்துட்டு கொஞ்ச நேரம் யோசிச்சுட்டு இருக்க.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easing back into the party scene",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend bringing the listener back to the birthday party and painting the room in one easy flow.",
+    "words": [
+     "relaxed",
+     "casual",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "new person enters the scene",
+    "fixed": false
+   },
+   "words": 22,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "speaker": "narrator",
+   "text": "அப்ப உனக்குப் பக்கத்துல ஒரு பையன் வந்து உட்காருறான். அவன் பெயர் பிரகாஷ். சொந்தக்காரப் பையன். இப்பதான் படிச்சு முடிச்சு வேலைக்குச் சேர்ந்திருக்கான்.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "casual introduction of Prakash",
+   "native": {
+    "direction": "Relaxed, casual and continuous; introduce the boy in one easy breath, like mentioning someone the listener half knows.",
+    "words": [
+     "easy",
+     "casual",
+     "friendly"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "uncle starts talking",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    7,
+    8,
+    9
+   ],
+   "speaker": "மாமா",
+   "text": "உன்னோட மாமா அவன்கிட்ட கேட்கிறாரு. “என்னப்பா பிரகாஷ், வேலைக்குப் போறியாமே? எவ்வளவு சம்பளம்?”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "uncle's casual, nosy question",
+   "native": {
+    "direction": "Relaxed, casual and continuous; the uncle's question tumbles out in one go, chatty and a little nosy, the way relatives ask at a function.",
+    "words": [
+     "chatty",
+     "casual",
+     "nosy"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "quick reply",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    10
+   ],
+   "speaker": "பிரகாஷ்",
+   "text": "“பதினாறாயிரம் மாமா.”",
+   "joins": [],
+   "moment": null,
+   "feeling": "simple, slightly shy answer",
+   "native": {
+    "direction": "Relaxed and plain, a simple honest answer said quietly without any drama.",
+    "words": [
+     "plain",
+     "quiet",
+     "simple"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "uncle reacts immediately",
+    "fixed": false
+   },
+   "words": 2,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "speaker": "மாமா",
+   "text": "“பதினாறாயிரமா? அதெல்லாம் என்னத்துக்கு ஆகும்? இங்க பாரு, நம்ம அருண் மாசம் மூணு லட்சம் வாங்குறான். அவனைப் பார்த்து கத்துக்கப்பா.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 3,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from dismissing Prakash's salary to showing off Arun"
+    },
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "pride",
+    "intensity": 0.3,
+    "why": "the uncle casually belittles Prakash while boasting about Arun"
+   },
+   "feeling": "careless, boastful dismissal",
+   "native": {
+    "direction": "Casual and continuous, with a light careless boastfulness; the uncle doesn't think he is hurting anyone, so keep it breezy, not villainous.",
+    "words": [
+     "boastful",
+     "careless",
+     "breezy"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the room reacts",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    15,
+    16
+   ],
+   "speaker": "narrator",
+   "text": "சில பேர் சிரிக்கிறாங்க. பிரகாஷ் தலையைக் குனிஞ்சுக்கிறான்.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the laughter to Prakash quietly lowering his head"
+    }
+   ],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.45,
+    "why": "Prakash is laughed at in front of the family"
+   },
+   "feeling": "quiet sting of embarrassment",
+   "native": {
+    "direction": "Low and understated; the laughter is mentioned plainly and the bowed head lands softly, letting the listener feel it without acting.",
+    "words": [
+     "quiet",
+     "heavy",
+     "understated"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "let the humiliation sink in before the memory",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "speaker": "narrator",
+   "text": "அந்த ஒரு நிமிஷம் உனக்கு எட்டு வருஷத்துக்கு முன்னாடி நடந்த எல்லாமே ஞாபகத்துக்கு வருது. அதே வீடு. அதே மாதிரியான கேள்வி. அதே சிரிப்பு. அன்னைக்கு அந்த இடத்துல நீ இருந்த. இன்னைக்கு பிரகாஷ் இருக்கான்.",
+   "joins": [
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the echoes of the past to who stood there then"
+    },
+    {
+     "after_word": 22,
+     "kind": "emotional",
+     "keep_ms": 500,
+     "why": "the listener realises Prakash now stands where they once stood"
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.6,
+    "why": "the same humiliation the listener suffered eight years ago is repeating"
+   },
+   "feeling": "old hurt coming back",
+   "native": {
+    "direction": "Slower and inward, like remembering something that still stings; the short 'same' lines are spoken simply, and the last line lands quietly, never dramatic.",
+    "words": [
+     "inward",
+     "wistful",
+     "restrained"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "a beat before the listener decides to speak up",
+    "fixed": false
+   },
+   "words": 26,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    21,
+    22
+   ],
+   "speaker": "அருண்",
+   "text": "“மாமா, ஒரு நிமிஷம்.” எல்லாரும் உன்னைப் பார்க்கிறாங்க.",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 2,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from speaking up to the room turning towards you"
+    }
+   ],
+   "moment": {
+    "type": "conflict",
+    "intensity": 0.3,
+    "why": "the listener calmly interrupts the elder"
+   },
+   "feeling": "calm, firm interruption",
+   "native": {
+    "direction": "Calm and steady, a polite but firm interruption without raising the voice; the narration after it stays casual.",
+    "words": [
+     "calm",
+     "firm",
+     "polite"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "everyone waits for what you say",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    23,
+    24
+   ],
+   "speaker": "அருண்",
+   "text": "“நானும் முதல் முதல்ல பதினாலாயிரத்து ஐநூறுதான் வாங்கிட்டு இருந்தேன். அப்ப என்னைவிட இவன் இப்ப அதிகமாத்தான் வாங்குறான்.”",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, slightly smiling honesty",
+   "native": {
+    "direction": "Relaxed, casual and continuous, almost with a small smile; an honest, light-hearted point made gently.",
+    "words": [
+     "easy",
+     "honest",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "continues the same point",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "speaker": "அருண்",
+   "text": "“இப்பதான் வேலைக்குச் சேர்ந்திருக்கான். அவனுக்கு முன்னாடி இன்னும் நிறைய வருஷம் இருக்கு. அவனை ஊக்கப்படுத்தணும் மாமா. சம்பளத்தைச் சொல்லி அவனைக் கஷ்டப்படுத்தக்கூடாது.”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "conflict",
+    "intensity": 0.4,
+    "why": "gently correcting an elder in front of the family"
+   },
+   "feeling": "respectful but firm",
+   "native": {
+    "direction": "Respectful and firm, speaking to an elder with calm conviction; keep it conversational and steady, no lecturing tone.",
+    "words": [
+     "respectful",
+     "firm",
+     "steady"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "uncle brushes it off",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    29
+   ],
+   "speaker": "மாமா",
+   "text": "“அட, நான் சும்மா சொன்னேன்பா.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "defensive brush-off",
+   "native": {
+    "direction": "Casual and quick, a slightly awkward brush-off, laughing it away.",
+    "words": [
+     "dismissive",
+     "awkward",
+     "quick"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "you answer right back",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 11,
+   "lines": [
+    30,
+    31
+   ],
+   "speaker": "அருண்",
+   "text": "“நீங்க சும்மா சொல்லலாம் மாமா. ஆனா அவன் அதை எவ்வளவு நாள் மனசுல வச்சிருப்பான்னு நமக்குத் தெரியாதுல்ல?”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the 'but' that carries the real point"
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.5,
+    "why": "the core message: careless words stay with people for years"
+   },
+   "feeling": "quiet weight of experience",
+   "native": {
+    "direction": "Soft and sincere, spoken from experience; the second sentence carries quiet weight without any preaching.",
+    "words": [
+     "sincere",
+     "quiet",
+     "knowing"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "the room and the listener take in the point",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 12,
+   "lines": [
+    32,
+    33
+   ],
+   "speaker": "narrator",
+   "text": "அந்த இடத்துல கொஞ்ச நேரம் யாரும் எதுவும் பேசல. நீ பிரகாஷோட தோள்ல கையை வைக்கிற.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "emotional",
+     "keep_ms": 600,
+     "why": "let the room's silence be felt before the gesture"
+    }
+   ],
+   "moment": null,
+   "feeling": "hushed room, gentle gesture",
+   "native": {
+    "direction": "Relaxed and quiet, continuous and unhurried; describe the silence plainly and the hand on the shoulder warmly.",
+    "words": [
+     "hushed",
+     "gentle",
+     "calm"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "you speak to Prakash",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 13,
+   "lines": [
+    34,
+    35,
+    36,
+    37
+   ],
+   "speaker": "அருண்",
+   "text": "“நல்லா வேலை பாரு பிரகாஷ். தொடர்ந்து கத்துக்கோ. ஏதாவது உதவி வேணும்னா என்கிட்ட கேளு. நான் இருக்கேன்.”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.35,
+    "why": "elder-brother warmth and support"
+   },
+   "feeling": "warm encouragement",
+   "native": {
+    "direction": "Warm and reassuring, like an elder brother talking softly; simple and natural, with no speech-giving.",
+    "words": [
+     "warm",
+     "reassuring",
+     "soft"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "Prakash's response",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 14,
+   "lines": [
+    38,
+    39,
+    40
+   ],
+   "speaker": "narrator",
+   "text": "பிரகாஷ் உன்னைப் பார்த்து லேசா சிரிக்கிறான். அந்தச் சிரிப்புல உனக்கு என்ன தெரியுதுன்னா, எட்டு வருஷத்துக்கு முன்னாடி யாராவது உன்கிட்ட இப்படி ஒரு வார்த்தை சொல்லியிருக்கலாமேங்கிற ஏக்கம்.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.6,
+    "why": "the listener sees his own old longing in Prakash's smile"
+   },
+   "feeling": "tender longing",
+   "native": {
+    "direction": "Gentle and reflective, slowing slightly towards the end; the longing in the last word is felt softly, understated and sincere.",
+    "words": [
+     "tender",
+     "reflective",
+     "wistful"
+    ]
+   },
+   "after": {
+    "ms": 1300,
+    "kind": "emotional",
+    "why": "scene closes on the longing",
+    "fixed": false
+   },
+   "words": 20,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into casual narration blocks and complete dialogue turns, with the uncle's question kept together with who asks it and each speaker's lines spoken in one flow. The real moments are Prakash's humiliation, the painful memory of eight years ago, the listener's quiet lesson to the uncle, and the closing realisation of longing in Prakash's smile.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

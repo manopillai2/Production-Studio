@@ -1,0 +1,14 @@
+{
+ "name": "beat-04-try1",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Wide shot, a small simple middle-class Tamil house with a front veranda and a coconut tree, a family car parked in front, exactly one man stepping out of the car, a few small shadowy figures of relatives far behind on the veranda, no faces visible on them. a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, teal half-sleeve collared shirt, dark grey trousers. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 401,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:53:12.756Z",
+ "seconds": 10.1,
+ "sha256": "a9daefa5b9fc275872ddb0bfa0cdef0e41d872a2631c025667eb88bc821115f4",
+ "approval": "not approved"
+}

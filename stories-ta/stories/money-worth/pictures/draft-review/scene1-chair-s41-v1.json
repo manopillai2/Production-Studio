@@ -1,0 +1,14 @@
+{
+ "name": "scene1-chair-s41",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Medium shot from the waist up, camera slightly low, exactly one person. ONE single man only: a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, wearing a teal half-sleeve collared shirt and dark grey trousers, standing in a simple home, face turned toward the camera-left, mouth closed with only the ghost of a smile, eyes heavy and thoughtful, brows slightly raised and sad, looking at an old blue plastic chair alone in the corner of the room. Lighting: soft warm afternoon window light. The blue plastic chair is clearly visible next to him. cinematic framing, simple clean uncluttered background, no text, no letters, no captions, no watermark, no signature",
+ "seed": 41,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:37:06.955Z",
+ "seconds": 10.1,
+ "sha256": "3e6e0cf13a8ac26af1f3dacb5aa3cc2e7db55ab98bf1cac91f880af4408a0606",
+ "approval": "not approved"
+}

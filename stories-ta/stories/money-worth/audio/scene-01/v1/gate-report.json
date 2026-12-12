@@ -1,0 +1,280 @@
+{
+ "made": "2026-12-11T04:09:57.566Z",
+ "retries_allowed": 2,
+ "ref_f0": 117,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.965,
+   "f0_median_hz": 113,
+   "duration_s": 9.39,
+   "numbers_expected": [],
+   "numbers_heard": [
+    1000
+   ],
+   "issues": [],
+   "transcript": "உனக்கு எப்பவாவது இப்படி நடந்திருக்கா, நீ எவ்வளவு நல்லவனா இருந்தாலும், எவ்வளவு அன்பா இருந்தாலும், உன்னுடைய சம்பளம் கம்மியா இருக்குங்கற ஒரே காரணத்துக்காக,"
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.952,
+   "f0_median_hz": 119,
+   "duration_s": 3.24,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உனக்கு ரொம்ப பிடிச்சவங்களே உன்னை மதிக்காமல் இருந்திருக்காங்களா?"
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.9,
+   "f0_median_hz": 104,
+   "duration_s": 2.99,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அப்படி நடந்திருந்தா, இந்த கதை உனக்காகத்தான்."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.969,
+   "f0_median_hz": 130,
+   "duration_s": 20.82,
+   "numbers_expected": [
+    70
+   ],
+   "numbers_heard": [
+    70
+   ],
+   "issues": [],
+   "transcript": "ஒரு நியாயிற்றுக்கிழமை மதியம் நீ குடும்பத்தோட கார்ல உருக்கு போய்ட்டு இருக்க பக்கத்தில உன்னோட மனைவி நந்தினி இருக்க பின்னாடி உன்னோட பொண்ணு ஜென்னல் வழியா வேடிக்கை பார்த்துட்டு இருக்க இம்மைக்கு உன்னோட அப்பாவுக்கு எழுபதாவது பிறந்த நாள் அதனால் சொந்தக்காரங்கள் எல்லாரும் வீட்டுக்கு வந்திருக்காங்க."
+  },
+  {
+   "id": 4,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.811,
+   "f0_median_hz": 149,
+   "duration_s": 15.02,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 149 Hz against 117 Hz for the other passages"
+    }
+   ],
+   "transcript": "நீ வீட்டுக்கு முன்னாடி காரை நிறுத்திட்டு இறங்கிறாய். உன்னை பார்த்த உடனே உன்னுடைய மாமா எழுந்து வரார். ஏய், வாப்பா அருண், எப்படி இருக்கிறாய்? உனக்காகத்தான் எல்லாரும் வெய்ப் பண்ணிட்டு இருக்கும். வா, என் பக்கத்தில் வந்து உட்கார்."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.922,
+   "f0_median_hz": 135,
+   "duration_s": 5.8,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அம்மாவும் சமையலரையிலிருந்து வெளிய வராங்க, அரும் உனக்கு பிடிக்குமென்னு பால்பாயசம் செஞ்சிருக்கேன் வா."
+  },
+  {
+   "id": 6,
+   "verdict": "review",
+   "take_used": "try2",
+   "score": 0.771,
+   "f0_median_hz": 128,
+   "duration_s": 11.18,
+   "numbers_expected": [
+    10,
+    300000
+   ],
+   "numbers_heard": [
+    100000,
+    300000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "உன்னுடைய அப்பா, அந்த எல்லார் கிட்டையும் உன்னைப் பற்றி பெருமையா பேசிக்கொண்டு இருக்காரு. என் பையன் இப்ப பெரிய கம்பனியில வேலை பார்க்கிறான். மாசம் மூனு லட்சரூபாய் சம்பளம்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 111,
+   "duration_s": 3.5,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீயும் லேசா சிரிக்கிற, ஆனா நீ எதுவும் சொல்லலு."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.991,
+   "f0_median_hz": 117,
+   "duration_s": 14.59,
+   "numbers_expected": [
+    8
+   ],
+   "numbers_heard": [
+    8
+   ],
+   "issues": [],
+   "transcript": "அப்பதான் அந்த வீட்டோட ஒரு மூலையில இருக்கிற பழைய ப்ளாஸ்டிக் சேரை நீ பார்க்கிற. எட்டு வருஷத்துக்கு முன்னாடி இதே வீட்டுல இதே சொந்தக்காரங்க எல்லாரும் இருந்தப்ப, நீ அந்த சேர்ல தனியா உட்கார்ந்து சாப்பெட்டுட்டு இருந்த."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.88,
+   "f0_median_hz": 117,
+   "duration_s": 6.83,
+   "numbers_expected": [
+    14500,
+    300000
+   ],
+   "numbers_heard": [
+    14500,
+    300000
+   ],
+   "issues": [],
+   "transcript": "அன்னைக்கி உன்னோட சம்பளம் 14,500 ரூபை, இன்னைக்கி 3,00,000 ரூபை."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.886,
+   "f0_median_hz": 116,
+   "duration_s": 8.02,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஆனா, அன்னைக்கு இருந்ததும் நீதான், இன்னைக்கு இருக்கிறதும் நீதான், நீ மாரல. உன்னை பார்க்கிறவங்களுடைய பார்வைதான் மாறி இருக்கு."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.965,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.952,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.9,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.969,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.811,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.922,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "fail",
+   "score": 0.175,
+   "issues": [
+    "number",
+    "number",
+    "possibly_missing_words"
+   ]
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.991,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.88,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.886,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try1",
+   "verdict": "fail",
+   "score": 0.056,
+   "issues": [
+    "number",
+    "number",
+    "possibly_missing_words",
+    "voice_change"
+   ]
+  },
+  {
+   "id": 6,
+   "take": "try2",
+   "verdict": "review",
+   "score": 0.771,
+   "issues": [
+    "number"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

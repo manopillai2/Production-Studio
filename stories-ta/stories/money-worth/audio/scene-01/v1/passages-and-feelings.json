@@ -1,0 +1,541 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு எப்பவாவது இப்படி நடந்திருக்கா? நீ எவ்வளவு நல்லவனா இருந்தாலும், எவ்வளவு அன்பா இருந்தாலும், உன்னோட சம்பளம் கம்மியா இருக்குங்கிற ஒரே காரணத்துக்காக,",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "curiosity",
+    "intensity": 0.25,
+    "why": "An opening question that draws the listener in and builds towards the painful part"
+   },
+   "feeling": "a friend leaning in with a personal question",
+   "native": {
+    "direction": "Ask it the way a friend would, casually and directly, with the build-up flowing on without stopping at the commas. A light touch of curiosity pulls the listener in, and the voice stays conversational.",
+    "words": [
+     "inviting",
+     "conversational",
+     "curious"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "the author fixed this pause (700 ms)",
+    "fixed": true
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு ரொம்பப் பிடிச்சவங்களே உன்னை மதிக்காம இருந்திருக்காங்களா?",
+   "joins": [],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.45,
+    "why": "Names the hurt of being disrespected by the people you love most"
+   },
+   "feeling": "a quiet, knowing sting",
+   "native": {
+    "direction": "Say it softly and simply, as if you know this hurt yourself. A little weight comes in on the people you love most, but keep it understated and don't act it out.",
+    "words": [
+     "gentle",
+     "knowing",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 2000,
+    "kind": "reflection",
+    "why": "the author fixed this pause (2000 ms)",
+    "fixed": true
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    4
+   ],
+   "speaker": "narrator",
+   "text": "அப்படி நடந்திருந்தா, இந்தக் கதை உனக்காகத்தான்.",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "warm, easy invitation",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend saying 'then this one's for you' with a small warm smile before starting the story.",
+    "words": [
+     "warm",
+     "relaxed",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 650,
+    "kind": "reflection",
+    "why": "A short settle from the hook into the story itself",
+    "fixed": false
+   },
+   "words": 5,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு ஞாயிற்றுக்கிழமை மதியம் நீ குடும்பத்தோட கார்ல ஊருக்குப் போயிட்டு இருக்க. பக்கத்துல உன்னோட மனைவி நந்தினி இருக்கா, பின்னாடி உன்னோட பொண்ணு ஜன்னல் வழியா வேடிக்கை பார்த்துட்டு இருக்கா. இன்னைக்கு உன்னோட அப்பாவுக்கு எழுபதாவது பிறந்தநாள், அதனால சொந்தக்காரங்க எல்லாரும் வீட்டுக்கு வந்திருக்காங்க.",
+   "joins": [
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 21,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 26,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy scene-setting",
+   "native": {
+    "direction": "Relaxed, casual and continuous, painting the car ride as one flowing picture, the way a friend sets the scene without any drama.",
+    "words": [
+     "relaxed",
+     "flowing",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "From the journey to arriving at the house",
+    "fixed": false
+   },
+   "words": 32,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "நீ வீட்டுக்கு முன்னாடி காரை நிறுத்திட்டு இறங்குற. உன்னைப் பார்த்த உடனே உன்னோட மாமா எழுந்து வராரு. “ஏய், வாப்பா அருண்! எப்படி இருக்க? உனக்காகத்தான் எல்லாரும் வெயிட் பண்ணிட்டு இருக்கோம். வா, என் பக்கத்துல வந்து உட்காரு.”",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 22,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 23,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "The uncle's welcome is a bit too sweet, and that matters later in the story"
+   },
+   "feeling": "a hearty, slightly overdone welcome",
+   "native": {
+    "direction": "Tell the arrival in a relaxed, casual way, then let the uncle's words come out warm and a little too eager, the way a friend lightly imitates someone. Keep it natural and don't act it out.",
+    "words": [
+     "casual",
+     "hearty",
+     "light"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "Moves on to the mother",
+    "fixed": false
+   },
+   "words": 28,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    14,
+    15
+   ],
+   "speaker": "narrator",
+   "text": "அம்மாவும் சமையலறையிலிருந்து வெளியே வராங்க. “அருண், உனக்குப் பிடிக்குமேன்னு பால் பாயசம் செஞ்சிருக்கேன்பா.”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.25,
+    "why": "A mother's fond words, made sweeter by the new respect"
+   },
+   "feeling": "soft, homely fondness",
+   "native": {
+    "direction": "Relaxed and continuous, with the mother's line said softly and fondly, a small homely warmth that stays understated.",
+    "words": [
+     "fond",
+     "soft",
+     "homely"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "Moves on to the father",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    16,
+    17,
+    18
+   ],
+   "speaker": "narrator",
+   "text": "உன்னோட அப்பா அங்க எல்லார்கிட்டயும் உன்னைப் பத்தி பெருமையா பேசிட்டு இருக்காரு. “என் பையன் இப்ப பெரிய கம்பெனியில வேலை பார்க்கிறான். மாசம் மூணு லட்ச ரூபாய் சம்பளம்!”",
+   "joins": [
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "pride",
+    "intensity": 0.35,
+    "why": "The father boasting about the salary in front of everyone"
+   },
+   "feeling": "a proud, showing-off father",
+   "native": {
+    "direction": "Casual and continuous narration, then the father's words carry a light, showy pride that lifts a little on the salary figure, without turning into a performance.",
+    "words": [
+     "proud",
+     "light",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "Shifts from the father's boasting to your quiet reaction",
+    "fixed": false
+   },
+   "words": 21,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    19,
+    20
+   ],
+   "speaker": "narrator",
+   "text": "நீயும் லேசா சிரிக்கிற. ஆனா நீ எதுவும் சொல்லல.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.2,
+    "why": "A small smile that hides something you aren't saying"
+   },
+   "feeling": "quiet, something unsaid",
+   "native": {
+    "direction": "Say it simply and a little quieter, a small hint that something sits underneath the smile. Keep it light and understated.",
+    "words": [
+     "quiet",
+     "simple",
+     "restrained"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "Leads into the turn towards the memory",
+    "fixed": false
+   },
+   "words": 7,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    21,
+    22,
+    23
+   ],
+   "speaker": "narrator",
+   "text": "அப்பதான் அந்த வீட்டோட ஒரு மூலையில இருக்கிற பழைய பிளாஸ்டிக் சேரை நீ பார்க்கிற. எட்டு வருஷத்துக்கு முன்னாடி இதே வீட்டுல, இதே சொந்தக்காரங்க எல்லாரும் இருந்தப்ப, நீ அந்த சேர்ல தனியா உட்கார்ந்து சாப்பிட்டுட்டு இருந்த.",
+   "joins": [
+    {
+     "after_word": 10,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "The eye lands on the chair and the thought turns back eight years"
+    },
+    {
+     "after_word": 15,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 19,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.5,
+    "why": "Remembering eating alone in the corner in front of the same relatives"
+   },
+   "feeling": "an old hurt coming back",
+   "native": {
+    "direction": "Slow down a little as the memory surfaces, and let a quiet ache come in on eating alone in that chair. Keep it conversational and understated, without any melodrama.",
+    "words": [
+     "wistful",
+     "quiet",
+     "aching"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "Let the image of eating alone settle before the numbers",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    24,
+    25
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு உன்னோட சம்பளம் பதினாலாயிரத்து ஐநூறு ரூபாய். இன்னைக்கு மூணு லட்ச ரூபாய்.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "Sets the then-salary against the now-salary"
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.4,
+    "why": "The bare contrast between the two salaries"
+   },
+   "feeling": "plain, telling contrast",
+   "native": {
+    "direction": "Say both figures plainly and evenly, letting the contrast speak for itself. Keep it understated and matter-of-fact.",
+    "words": [
+     "plain",
+     "measured",
+     "telling"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "Let the listener weigh the gap before the conclusion",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    26,
+    27
+   ],
+   "speaker": "narrator",
+   "text": "ஆனா அன்னைக்கு இருந்ததும் நீதான், இன்னைக்கு இருக்கிறதும் நீதான். நீ மாறல. உன்னைப் பார்க்கிறவங்களோட பார்வைதான் மாறியிருக்கு.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 8,
+     "kind": "emotional",
+     "keep_ms": 600,
+     "why": "Let 'you haven't changed' land before naming what really changed"
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.6,
+    "why": "The central message of the scene: you stayed the same, only their eyes changed"
+   },
+   "feeling": "calm, firm truth",
+   "native": {
+    "direction": "Say it calmly and with quiet conviction, like a friend stating a simple truth. Keep 'நீ மாறல' short and firm, then finish gently, without preaching.",
+    "words": [
+     "calm",
+     "firm",
+     "sincere"
+    ]
+   },
+   "after": {
+    "ms": 1200,
+    "kind": "emotional",
+    "why": "End of the scene; let the message sit",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "I grouped the scene by real thought units: the hook question split only at the author's two fixed pauses, the car ride as one flowing picture, and each relative's greeting kept together with who says it. The real moments are the hook's sting, the memory of the plastic chair, the salary contrast and the closing line 'நீ மாறல'. The family's warmth and pride are marked only lightly.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

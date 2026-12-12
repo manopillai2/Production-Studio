@@ -1,0 +1,12 @@
+{
+ "name": "beat-03-s22",
+ "prompt": "Image 1 shows the younger version of the hero (light stubble, thin tired face, tousled black hair, no chain, plain navy t-shirt, medium fair wheatish skin). Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: night, in his small rented room, he sits at a small desk under a lamp writing in a notebook, quiet determination, a steel tea glass and a few books, a window with city lights. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T02:00:35.404Z",
+ "seconds": 30.3
+}

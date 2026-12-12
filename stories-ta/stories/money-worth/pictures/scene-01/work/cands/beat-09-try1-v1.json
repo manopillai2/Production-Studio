@@ -1,0 +1,14 @@
+{
+ "name": "beat-09-try1",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Insert shot, no people, one old faded blue plastic chair alone in the corner of a simple home, afternoon sunlight from a window falling on it, dust motes, empty floor around it.. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 901,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:54:49.653Z",
+ "seconds": 11.1,
+ "sha256": "5b666a456ec1c5d8482a0b1a1b24390a0085add6afede57e26cb109410a29f60",
+ "approval": "not approved"
+}

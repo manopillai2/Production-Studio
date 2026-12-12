@@ -1,0 +1,14 @@
+{
+ "name": "beat-12-try2",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Wide shot, exactly one man standing in the centre of a living room in the same calm pose, around him blurred silhouettes of relatives looking at him, the old blue plastic chair visible in the corner. a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, teal half-sleeve collared shirt, dark grey trousers. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 1202,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:55:56.547Z",
+ "seconds": 9.3,
+ "sha256": "7bb53bfc9efc4ef6324c5133376ebe81f0da079f66fa316dd0101cad36fce23f",
+ "approval": "not approved"
+}

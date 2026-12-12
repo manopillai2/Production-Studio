@@ -1,0 +1,136 @@
+{
+ "made": "2026-12-11T05:25:14.216Z",
+ "retries_allowed": 2,
+ "ref_f0": 122,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.967,
+   "f0_median_hz": 122,
+   "duration_s": 9.47,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "தீபாவளி முடிஞ்சி நீ வேலைக்குத் திரும்புற. உன்னோட நண்பன் சதீஷ் கிட்ட வீட்டுல நடந்ததை சொல்ற. சதீஷ் கொஞ்ச நேரம் நீ சொல்றதை அமைதியா கேட்கிறான்."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.974,
+   "f0_median_hz": 129,
+   "duration_s": 9.98,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "டேயாருன் ஒரு விஷயம் புரிஞ்சுக்கோ, உன்னோட சம்பளம் கம்மியா இருக்கு, அதுக்காக நீ கம்மியான ஆள் கிடையாது, இரண்டுக்கும் வித்தியாசம் இருக்கு."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.907,
+   "f0_median_hz": 121,
+   "duration_s": 14.93,
+   "numbers_expected": [
+    14000,
+    40000,
+    100000
+   ],
+   "numbers_heard": [
+    14000,
+    40000,
+    100000
+   ],
+   "issues": [],
+   "transcript": "நீ அவனைப் பார்க்கிறேன், இன்னைக்கு 14,000 வாங்குறேன், நாளைக்கு 40,000 வாங்கலாம், அதுக்கப்புறம் 1,00,000 வாங்கலாம், ஆனா சம்பளம் ஏறுறப்பதான் மீ நல்ல மனிஷனா மாறிடுவியா, இல்லையே, அவன் சொன்னது உனக்கு யோசிக்க வைக்கிறது."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.932,
+   "f0_median_hz": 113,
+   "duration_s": 6.83,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அன்னைக்கு ராத்திரி ரூமுக்கு போய் ஒரு நோட்டு புத்தகத்தை எடுக்கிறேன் அதில உனக்காக ஒரு விஷயத்தை எழுதி வைக்கிறேன்"
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 125,
+   "duration_s": 5.72,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "விதி நம்பர் இகன் உன்னோடு சம்பளம் உன்னோட மதிப்பு கிடையாது."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.966,
+   "f0_median_hz": 109,
+   "duration_s": 11.09,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "காசு சம்பாதிக்கணும், வாழ்க்கையில முன்னேறணும், அது எல்லாமே முக்கியம் தான். ஆனா காசு இல்லாத நேரத்தில் கூட உன்னை நீ மதிக்கக் கத்துக்கணும்."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.967,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.974,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.907,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.932,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.966,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

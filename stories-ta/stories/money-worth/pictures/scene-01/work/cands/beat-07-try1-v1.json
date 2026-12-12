@@ -1,0 +1,14 @@
+{
+ "name": "beat-07-try1",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Medium shot, exactly one man in front, proud beaming face, one arm lifted gesturing, standing among a few blurred silhouettes of relatives with no faces. a 70 year old thin Tamil man, grey hair, grey moustache, white vibhuti line on forehead, white full-sleeve shirt and white veshti. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 701,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:54:10.244Z",
+ "seconds": 10.1,
+ "sha256": "06164cad5558a03cb613af84a2be2b2056f54c34fcd9823d2525dd0afdf2959c",
+ "approval": "not approved"
+}

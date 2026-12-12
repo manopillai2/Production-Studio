@@ -1,0 +1,249 @@
+{
+ "made": "2026-12-11T19:58:20.733Z",
+ "retries_allowed": 2,
+ "ref_f0": 120,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.81,
+   "f0_median_hz": 119,
+   "duration_s": 13.57,
+   "numbers_expected": [
+    68000
+   ],
+   "numbers_heard": [
+    68000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "long_pause",
+     "detail": "2.0 s of silence inside the passage"
+    }
+   ],
+   "transcript": "நாட்கள் போகுது, நீ தொடர்ந்து படிக்கிற, வேலை மாறுற. உன்னுடைய திரமையை வளர்த்துக்கிற, ஒரு கட்டத்தில, உன்னுடைய சம்பளம் 68,000 ரூபாயா வீருது."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.95,
+   "f0_median_hz": 123,
+   "duration_s": 15.79,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "முதல் முறையா உனக்கு கொஞ்சம் வசதியா வாழ முடியுதுன்னு தோனுது. புதுசா ஒரு போன் வாங்குற, வீட்டுக்கு நல்ல தீவி வாங்குற, ஷோபா வாங்குற, இது வரைக்கும் வாங்க முடியாத பொருட்களை ஒவ்வொன்னா வாங்க ஆரம்பிக்குற. சில பொருட்களை EMIல வாங்குற."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.935,
+   "f0_median_hz": 120,
+   "duration_s": 10.41,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஆரம்பத்தில் எல்லாமே நல்லாத்தான் போகுது. ஆனா சில மாதங்கள் கழிச்சு ஒரு விஷயம் கவனிக்கிறேன். சம்பளம் ஏறியிருக்கு. ஆனா மாதம் கடைசியில் கையில் காசை இல்லை."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.956,
+   "f0_median_hz": 120,
+   "duration_s": 16.38,
+   "numbers_expected": [
+    22000,
+    68000
+   ],
+   "numbers_heard": [
+    22000,
+    68000
+   ],
+   "issues": [],
+   "transcript": "ஒரு நாள் பேன்க் அக்கோண்ட்டைப் பார்த்துட்டு நந்தினிக்கிட்டே சொல்றேன். என்ன நந்து, முன்னாடி 22,000 வாங்கும்போதுகூட காசி இருந்த மாதிரி இருக்கு. இப்ப 68,000 வாங்குறேன். ஆனா இதுவுமே மிச்சர்மிருக்க மாட்டேங்கது."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.899,
+   "f0_median_hz": 111,
+   "duration_s": 8.28,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நம்ம சம்பளம் மட்டும் ஏறலங்க, நம்ம செலவும் ஏறியிருக்கு, ஒன்னு பண்ணலாம் இந்த மாசத்திலிருந்து எல்லா செலவையும் எழுதிப் பார்ப்போம்"
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.969,
+   "f0_median_hz": 128,
+   "duration_s": 11.43,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "அன்றிக்கு ராத்திரி, இரண்டு பேரும் உட்கார்ந்து கணக்குப் பார்க்கிறீங்க. வாடகை, சாப்பாடு, EMI, வீட்டுக்கு அனுப்புற காசு, தேவையில்லாமல் வாங்கின பொருட்கள் எல்லாத்தையும் எழுதுறீங்க."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.924,
+   "f0_median_hz": 111,
+   "duration_s": 6.74,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "அப்பதான் உனக்கு புரியுது, அதிகமா சம்பாதிக்கிறதும் அந்த பணத்தை உழுங்கா நிர்வகிக்கிறதும் இரண்டு வேற விஷயங்கள்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.974,
+   "f0_median_hz": 122,
+   "duration_s": 8.19,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நாளைக்கு திடீரென்று ஏதாவது பிரச்சினை வந்தா, என்ன பண்ணுவோம்? அதுக்காக வாவது கொஞ்சம் காசு தனியா எடுத்து வைக்கணும்ல, நீ தலை ஆட்டுற."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.959,
+   "f0_median_hz": 133,
+   "duration_s": 18.6,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அந்த நாள்லருந்து சம்பளம் வந்த உடனே, ஒரு பகுதியை சேமிப்புக்கு எடுத்து வைக்க ஆரம்பிக்கிறீங்க. தேவை இல்லாத கடனை குறைக்கிறீங்க. அவசரத்துக்காக ஒரு தனி சேம்பு, குடும்பத்துக்கு தேவையான இன்சூரன்ஸ், எதிர்காலத்துக்கான நீண்டகாலம் முதலிடு, ஒவ்வொன்னா திட்டமிட ஆரம்பிக்கிறீங்க."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.928,
+   "f0_median_hz": 107,
+   "duration_s": 9.05,
+   "numbers_expected": [
+    3
+   ],
+   "numbers_heard": [
+    3
+   ],
+   "issues": [],
+   "transcript": "நீ உன்னுடைய நோட்டுப் புத்தகத்தில் மூனாவது விதியை எழுதுற. விதி நம்பர் 3 சம்பாதிக்கிற பணத்தைவிட, அதை எப்படி நிர்வகிக்கிறேன் என்கிறது முக்கியம்."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.969,
+   "f0_median_hz": 116,
+   "duration_s": 11.61,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சம்பளம் அதிகமா இருக்கிறதால மட்டும் பணக்காரனா ஆகிட முடியாது. கடனை புரிஞ்சு சேமிப்பை வளர்த்து எதிர்காலத்துக்காக ஒழுங்கா திட்டமிடும்போதுதான் பணம் உனக்கு ஒரு பாதுகாப்பை கொடுக்கும்."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.81,
+   "issues": [
+    "long_pause"
+   ]
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.95,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.935,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.956,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.899,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.969,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.924,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.974,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.959,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.928,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.969,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

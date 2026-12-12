@@ -1,0 +1,11 @@
+{
+ "name": "beat-02-s11",
+ "prompt": "Edit image 1. Extreme close-up of only two hands (medium fair wheatish skin) holding a plain white envelope against a plain navy t-shirt. No face visible, no text on the envelope. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:41:00.576Z",
+ "seconds": 22.6
+}

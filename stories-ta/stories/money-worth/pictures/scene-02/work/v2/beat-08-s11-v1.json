@@ -1,0 +1,11 @@
+{
+ "name": "beat-08-s11",
+ "prompt": "Edit image 1. Close-up of hands only (medium fair wheatish skin) counting a few banknotes on a small wooden table, next to a steel tumbler. No face, no visible numbers. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:45:08.795Z",
+ "seconds": 22.8
+}

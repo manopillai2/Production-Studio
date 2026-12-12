@@ -1,0 +1,359 @@
+{
+ "made": "2026-12-11T20:58:13.519Z",
+ "retries_allowed": 2,
+ "ref_f0": 117,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.888,
+   "f0_median_hz": 121,
+   "duration_s": 11.35,
+   "numbers_expected": [
+    70
+   ],
+   "numbers_heard": [
+    70
+   ],
+   "issues": [],
+   "transcript": "இப்ப மறுபடியும் உன்னுடைய அப்பாவோட 70 ஆவது பிறந்த நாளுக்கு வருவோம் வீட்டில எல்லாரும் சந்தோஷமா பேசித்திருக்காங்க நீ அந்த பழைய பிளாஸ்டிக் சேரை பார்த்துட்டு கொஞ்ச நேரம் யோசிச்சிட்டிருக்க"
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.917,
+   "f0_median_hz": 112,
+   "duration_s": 8.79,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அப்ப உனக்கு பக்கத்தில் ஒரு பையன் வந்து உட்காரதான் அவன் பையர் பிரகாஷ் சொந்தக்கார பையன் இப்பதான் படிச்சு முடிச்சு வேலைக்குச் சேர்ந்திருக்கான்"
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.964,
+   "f0_median_hz": 119,
+   "duration_s": 6.49,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உன்னோட மாமா அவன் கிட்ட கேட்கிறார். என்னப்பா, பிரகாஷ், வேலைக்குப் போறியாமே, எவ்வளவு சம்பளம்?"
+  },
+  {
+   "id": 3,
+   "verdict": "review",
+   "take_used": "try1",
+   "score": 0.35,
+   "f0_median_hz": 114,
+   "duration_s": 1.37,
+   "numbers_expected": [
+    14000
+   ],
+   "numbers_heard": [
+    1000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 14000; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "பதி நாராயிரம் மாமா"
+  },
+  {
+   "id": 4,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.809,
+   "f0_median_hz": 116,
+   "duration_s": 9.3,
+   "numbers_expected": [
+    14000,
+    300000
+   ],
+   "numbers_heard": [
+    3,
+    14000,
+    100000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 300000; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "பதினாராயிரமா, அதெல்லாம் எண்ணத்துக்கு ஆகும். இங்க பாரு, நம்ம அரும்மாசம் மூனுலட்சம் வாங்கிறான். அவனைப் பார்த்து கத்துக்கப்பா."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.963,
+   "f0_median_hz": 134,
+   "duration_s": 4.52,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சிலபேர் சிறிக்கிறாங்க, பிரகாஷ் தலையை குணிஞ்சுக்கிறான்."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.979,
+   "f0_median_hz": 110,
+   "duration_s": 14.08,
+   "numbers_expected": [
+    8
+   ],
+   "numbers_heard": [
+    8
+   ],
+   "issues": [],
+   "transcript": "அந்த ஒரு நிமிஷம் உனக்கு எட்டு வருஷத்துக்கு முன்னாடி நடந்த எல்லாமே நியாபகத்துக்கு வருது. அதே வீடு, அதே மாதிரியான கேள்வி, அதே சிரிப்பு. அன்னைக்கு அந்த இடத்தில் நீ இருந்த, இன்னைக்கு பிரகாஷ் இருக்கான்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.948,
+   "f0_median_hz": 105,
+   "duration_s": 3.5,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "மாமா, ஒரு நிமிஷம், எல்லாரும் உன்னை பார்க்கிறாங்க."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.969,
+   "f0_median_hz": 114,
+   "duration_s": 8.87,
+   "numbers_expected": [
+    14500
+   ],
+   "numbers_heard": [
+    500,
+    14500
+   ],
+   "issues": [],
+   "transcript": "நானும் முதல் முதல்ல 14500 தான் வாங்கிட்டு இருந்தேன் அப்ப என்னை விட இவன் இப்ப அதிகமா தான் வாங்குறான்"
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.903,
+   "f0_median_hz": 120,
+   "duration_s": 8.87,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "இப்பதான் வேலைக்குச் சேர்ந்திருக்கான். அவனுக்கு முன்னாடி இன்னும் நிறைய வருஷம் இருக்கு. அவனை ஊக்கப்படுத்தணும் மாமா. சம்பளத்தைச் சொல்லி அவனை கஷ்டப்படுத்தக் கூடாது."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.833,
+   "f0_median_hz": 111,
+   "duration_s": 1.88,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அட, நா சும்மா சொன்னேன் பா."
+  },
+  {
+   "id": 11,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.927,
+   "f0_median_hz": 106,
+   "duration_s": 5.89,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீங்க சும்மா சொல்லலாம் மாமா, ஆனா அவன் அதை எவ்வளவு நாள் மனசில வைச்சிருப்பான்னு நமக்கு தெரியாது இல்லை?"
+  },
+  {
+   "id": 12,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.967,
+   "f0_median_hz": 124,
+   "duration_s": 6.14,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அந்த இடத்தில் கொஞ்ச நேரம் யாரும் எதுவும் பேசல. நீ பிரகாஷோட தோள்ள கையே வைக்கிற."
+  },
+  {
+   "id": 13,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.866,
+   "f0_median_hz": 148,
+   "duration_s": 7.42,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 148 Hz against 117 Hz for the other passages"
+    }
+   ],
+   "transcript": "நல்லா வேலைப் பாரு, பிரகாஷ். தொடர்ந்த கத்துக்கோ, ஏதாவது உதவி வேணும்னா, என்னிடம் கேளு. நான் இருக்கேன்."
+  },
+  {
+   "id": 14,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.944,
+   "f0_median_hz": 117,
+   "duration_s": 10.75,
+   "numbers_expected": [
+    8
+   ],
+   "numbers_heard": [
+    8
+   ],
+   "issues": [],
+   "transcript": "பிரகாஷ் உன்னைப் பார்த்து லேசா சிரிக்கிறான் அந்தச் சிரிப்புல உனக்கு என்ன தெரியுதுன்னா எட்டு வருஷத்துக்கு முன்னாடி யாராவது உன்னிடம் இப்படி ஒரு வார்த்தை சொல்லியிருக்கலாமே என்கிற ஏக்கம்"
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.888,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.917,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.964,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "fail",
+   "score": -1,
+   "issues": [
+    "number",
+    "missing_sentence",
+    "truncated_end",
+    "weak_start"
+   ]
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.809,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.963,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.979,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.948,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.969,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.903,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.833,
+   "issues": []
+  },
+  {
+   "id": 11,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.927,
+   "issues": []
+  },
+  {
+   "id": 12,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.967,
+   "issues": []
+  },
+  {
+   "id": 13,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.866,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 14,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.944,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try1",
+   "verdict": "review",
+   "score": 0.35,
+   "issues": [
+    "number"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

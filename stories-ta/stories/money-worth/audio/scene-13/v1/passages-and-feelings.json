@@ -1,0 +1,317 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு நாள் காலையில நீயும் உன்னோட பொண்ணு நிலாவும் வீட்டுக்கு வெளியே நடந்துட்டு இருக்கீங்க. ரோட்டுல ஒருத்தர் குப்பையைச் சுத்தம் பண்ணிட்டு இருக்காரு. நிலா அவரைப் பார்த்துட்டு உன்கிட்ட கேட்கிறா. “அப்பா, அவரு என்ன வேலை பார்க்கிறாரு?”",
+   "joins": [
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 16,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 21,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 22,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy morning walk, a child's simple question",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend painting an ordinary morning scene; the daughter's question comes out light and innocent, not acted.",
+    "words": [
+     "relaxed",
+     "casual",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "father answers",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    4,
+    5
+   ],
+   "speaker": "narrator",
+   "text": "“நம்ம தெருவையெல்லாம் சுத்தம் பண்றாரும்மா.” “அவரு உங்களைவிட பெரிய ஆளா, சின்ன ஆளா?”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the child comes back with a new, trickier question"
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "curiosity",
+    "intensity": 0.2,
+    "why": "the child innocently asks who is bigger, the question the whole story turns on"
+   },
+   "feeling": "plain answer, then an innocent but loaded question",
+   "native": {
+    "direction": "Relaxed, casual and continuous; the father's answer is plain and gentle, and the child's question carries a little innocent curiosity without any drama.",
+    "words": [
+     "gentle",
+     "curious",
+     "light"
+    ]
+   },
+   "after": {
+    "ms": 500,
+    "kind": "transition",
+    "why": "a small beat before the father smiles and kneels",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "speaker": "narrator",
+   "text": "நீ லேசா சிரிச்சுட்டு அவ பக்கத்துல குனிஞ்சு உட்காருற. “அப்படியெல்லாம் யாரும் பெரிய ஆள், சின்ன ஆள் கிடையாதும்மா. அப்பா ஒரு வேலை பார்க்கிறேன். அவரு இன்னொரு வேலை பார்க்கிறாரு. அவரு இந்த வேலையைப் பார்க்கலைன்னா நம்ம தெருவெல்லாம் சுத்தமா இருக்காதுல்ல?”",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 21,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "a father kneeling to explain dignity of work to his daughter"
+   },
+   "feeling": "warm, patient explaining to a child",
+   "native": {
+    "direction": "Warm and patient, like a parent kneeling down to explain something simple to a child; conversational and continuous, the affection felt softly rather than performed.",
+    "words": [
+     "warm",
+     "patient",
+     "soft"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "the child takes it in and responds",
+    "fixed": false
+   },
+   "words": 30,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "நிலா தலையாட்டுறா. “அப்ப எல்லாரும் ஒரே மாதிரிதானாப்பா?” “ஆமாம்மா. எல்லாரையும் மதிக்கணும்.”",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the father answers the child's conclusion"
+    },
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.3,
+    "why": "the simple core value: respect everyone"
+   },
+   "feeling": "child understands, father affirms simply",
+   "native": {
+    "direction": "Easy and natural; the child's question sounds like a small discovery and the father's reply is simple and sure, quietly meaningful, not preachy.",
+    "words": [
+     "simple",
+     "sure",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "moves to the little gesture on the road",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    14,
+    15,
+    16
+   ],
+   "speaker": "narrator",
+   "text": "நிலா அவரைப் பார்த்து கையை ஆட்டி சிரிக்கிறா. அவரும் சிரிச்சு கையை ஆட்டுறாரு. அதைப் பார்த்ததும் உனக்கு ஒரு சந்தோஷம் வருது.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.35,
+    "why": "the small exchange of smiles gives the father quiet joy"
+   },
+   "feeling": "gentle, quiet joy",
+   "native": {
+    "direction": "Relaxed and continuous with a light smile in the voice; the happiness is quiet and natural, never overplayed.",
+    "words": [
+     "smiling",
+     "light",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 600,
+    "kind": "reflection",
+    "why": "let the joy settle before the closing realisation",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    17,
+    18
+   ],
+   "speaker": "narrator",
+   "text": "உன் பொண்ணுக்கு பெரிய சொத்து சேர்த்து வைக்கிறதைவிட, மனுஷங்களை மதிக்கிற ஒரு நல்ல குணத்தைக் கத்துக் கொடுக்கிறதும் முக்கியம்னு உனக்குப் புரியுது.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.45,
+    "why": "the scene's message: teaching respect matters as much as leaving wealth"
+   },
+   "feeling": "calm, meaningful realisation",
+   "native": {
+    "direction": "Calm and reflective, said as one connected thought; the realisation lands with quiet conviction, understated and sincere, not a speech.",
+    "words": [
+     "reflective",
+     "sincere",
+     "calm"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "scene closes on its lesson; let it sink in",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into six passages: the morning walk with the child's first question, the quick answer and her loaded question, the father kneeling to explain, the short lesson exchange, the shared smile, and the closing realisation. The scene stays casual throughout; the real moments are light warmth while the father explains, quiet joy at the waving, and a restrained closing realisation about teaching respect.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

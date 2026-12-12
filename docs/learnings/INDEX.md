@@ -64,6 +64,7 @@ The wording before this format (all the original lines, 10 Dec 2026): `archive/I
 - [FINAL-05] final | export | Thumbnails use the B5c sticker style through `tools/render/thumbnail-style.mjs`. More: STUDIO-STANDARDS "Thumbnails".
 - [FINAL-06] final | export | A scheduled 4K start: record the approval at the start time with the user's exact words; chain 1-hour wakeups until then.
 - [SHORT-01] shorts | shorts | Shorts follow `docs/standards/SHORTS-STANDARDS.md` and shorts.md: native vertical re-render, 1-2 s hook, no intro or outro, seamless loop, synced lyrics, own SEO, QA before review; previews only (540x960).
+- [MOVE-09] build,check,rework | movement | The user's repeated complaints are measured on every film before delivery: five-finger hands (close still), no body part inside furniture (3-D joint depth), walk <=0.6 m/s and turn <=95 deg/s, staged sit/climb, cup gripped and lifted by both hands, people face what they sing about, hands/nods/bounce on words and beat, detailed furniture. More: scenes.md "Ep 54 v3".
 
 ## Topics
 Search them with `node tools/learnings/find.mjs <words>`; list their sections with `--headings [file.md]`. Do not read a topic file whole.

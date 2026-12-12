@@ -1,0 +1,12 @@
+{
+ "name": "beat-07-s11",
+ "prompt": "Image 1 shows the younger version of the hero (light stubble, thin tired face, tousled black hair, no chain, plain navy t-shirt, medium fair wheatish skin). Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: a very wide shot of a rooftop terrace at dusk, a small lone figure standing and looking at the lit city skyline, orange and violet sky, water tank and a few clothes lines on the terrace, a still quiet mood. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:41:34.827Z",
+ "seconds": 35
+}

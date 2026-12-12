@@ -1,0 +1,478 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "வீட்டுல உனக்குப் பொண்ணு பார்க்க ஆரம்பிக்கிறாங்க. ஒரு குடும்பத்துல இருந்து வந்து உன்கிட்ட வேலை, சம்பளம் எல்லாம் விசாரிக்கிறாங்க. அப்புறம் அவங்களுக்குச் சம்மதம் இல்லன்னு சொல்லிடுறாங்க.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "matter-of-fact, everyday family business",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend telling a story and running through the usual marriage-hunting routine without making a fuss about it.",
+    "words": [
+     "relaxed",
+     "casual",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "the reason for the rejection comes next",
+    "fixed": false
+   },
+   "words": 19,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "speaker": "narrator",
+   "text": "அதுக்குக் காரணம் உன்னோட சம்பளம்னு உனக்குத் தெரிய வருது. அது உனக்குக் கொஞ்சம் கஷ்டமாத்தான் இருக்கு. ஆனா இப்ப முன்னாடி மாதிரி உன்னை நீ தாழ்வா நினைக்கிறதில்ல.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the sting gives way to his new self-respect"
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.3,
+    "why": "rejected for his salary again, but he no longer feels small"
+   },
+   "feeling": "a small sting, then quiet steadiness",
+   "native": {
+    "direction": "Still conversational. Let a light disappointment touch the first part, then turn calmly steady on 'ஆனா', understated and without self-pity.",
+    "words": [
+     "understated",
+     "steady",
+     "honest"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "let his growth land before time moves on",
+    "fixed": false
+   },
+   "words": 20,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "speaker": "narrator",
+   "text": "சில நாள் கழிச்சு நந்தினியைப் பார்க்கப் போற. அவ ஒரு ஸ்கூல்ல டீச்சரா வேலை பார்க்கிறா. மாசம் பதினெட்டாயிரம் ரூபாய் சம்பளம். ரெண்டு பேருக்கும் தனியா பேச வாய்ப்பு கிடைக்குது.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, introducing someone new",
+   "native": {
+    "direction": "Relaxed, casual and continuous, simply introducing Nandhini like a friend filling in the details.",
+    "words": [
+     "relaxed",
+     "easy",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "her question follows",
+    "fixed": false
+   },
+   "words": 22,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    10
+   ],
+   "speaker": "நந்தினி",
+   "text": "“உங்களுக்கு இந்த வேலை பிடிச்சிருக்கா?”",
+   "joins": [],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.2,
+    "why": "a gentle, genuine question that surprises him"
+   },
+   "feeling": "simple, sincere interest",
+   "native": {
+    "direction": "A plain, gentle and sincere question asked naturally, with a little genuine interest and no acting.",
+    "words": [
+     "gentle",
+     "sincere",
+     "natural"
+    ]
+   },
+   "after": {
+    "ms": 650,
+    "kind": "reflection",
+    "why": "the listener takes in how unexpected the question is",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "நீ அந்தக் கேள்வியை எதிர்பார்க்கல. இதுவரைக்கும் உன்கிட்ட பேசினவங்க எல்லாரும் எவ்வளவு சம்பளம் வாங்குறன்னுதான் கேட்டாங்க. ஆனா இவ உனக்கு வேலை பிடிச்சிருக்கான்னு கேட்கிறா.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "contrast between everyone else and her"
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.4,
+    "why": "for the first time someone asks about him, not his salary"
+   },
+   "feeling": "quiet surprise, a soft realisation",
+   "native": {
+    "direction": "Conversational, with quiet surprise growing into a soft realisation on the contrast. Keep it understated, the way you'd mention something that really touched you.",
+    "words": [
+     "surprised",
+     "soft",
+     "understated"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "his answer follows",
+    "fixed": false
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    14,
+    15,
+    16
+   ],
+   "speaker": "அருண்",
+   "text": "“பிடிச்சிருக்குங்க. ஆனா இன்னும் நிறைய கத்துக்கணும். நல்ல நிலைமைக்கு வரணும்னு ஆசை இருக்கு.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "honest, modest hope",
+   "native": {
+    "direction": "Relaxed, casual and continuous, an honest, modest answer spoken plainly with a little hope in it.",
+    "words": [
+     "honest",
+     "modest",
+     "relaxed"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "she replies",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    17,
+    18,
+    19
+   ],
+   "speaker": "நந்தினி",
+   "text": "“அது நல்ல விஷயம்தானே. எனக்கும் பெரிய ஆசையெல்லாம் கிடையாது. ரெண்டு பேரும் வேலை பார்த்து, இருக்கிறதை வச்சு சந்தோஷமா வாழ்ந்தா போதும்.”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "her simple, warm outlook on life"
+   },
+   "feeling": "warm, simple contentment",
+   "native": {
+    "direction": "Warm and easy, spoken simply and kindly, flowing naturally with gentle contentment and no sweetness overdone.",
+    "words": [
+     "warm",
+     "simple",
+     "content"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "his reaction",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    20,
+    21
+   ],
+   "speaker": "narrator",
+   "text": "நீ லேசா சிரிக்கிற. “இவகிட்ட பேசும்போது மட்டும் நான் யாருக்காகவும் என்னை நிரூபிக்க வேண்டியதில்லை போல இருக்கே.”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "moves from the smile into his inner thought"
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.45,
+    "why": "the relief of being accepted without proving himself"
+   },
+   "feeling": "quiet relief, gentle happiness",
+   "native": {
+    "direction": "Soft and intimate, a light smile in the voice and a gentle wonder in the inner thought. Restrained and natural, not dramatic.",
+    "words": [
+     "relieved",
+     "gentle",
+     "intimate"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "let the feeling settle before the time jump to marriage",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "speaker": "narrator",
+   "text": "கொஞ்ச மாசத்துல உனக்கும் நந்தினிக்கும் கல்யாணம் நடக்குது. ஒரு சின்ன வாடகை வீட்டுல உங்க வாழ்க்கையை ஆரம்பிக்கிறீங்க. பெருசா ஃபர்னிச்சர் கிடையாது, ஆடம்பரமான பொருள் கிடையாது. இருக்கிறதை வச்சு உங்களால முடிஞ்ச அளவுக்கு சந்தோஷமா வாழ ஆரம்பிக்கிறீங்க.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 18,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, content storytelling",
+   "native": {
+    "direction": "Relaxed, casual and continuous, painting the simple new home like a friend smiling at the memory.",
+    "words": [
+     "relaxed",
+     "content",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "moves into their daily life",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    26,
+    27,
+    28
+   ],
+   "speaker": "narrator",
+   "text": "வேலை முடிச்சுட்டு ராத்திரி ரெண்டு பேரும் சேர்ந்து சமைக்கிறீங்க. சாப்பிட்டுட்டு கொஞ்ச நேரம் பேசிட்டு இருக்கீங்க. அந்தச் சின்ன வீட்டுல உனக்குக் கிடைச்ச நிம்மதி, நீ முன்னாடி ரொம்ப நாள் தேடிக்கிட்டு இருந்த ஒரு விஷயம்.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from everyday routine to the reflection on peace"
+    },
+    {
+     "after_word": 17,
+     "kind": "emotional",
+     "keep_ms": 450,
+     "why": "let 'நிம்மதி' rest before the closing thought"
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.45,
+    "why": "he finally has the peace he had been searching for"
+   },
+   "feeling": "calm, deep contentment",
+   "native": {
+    "direction": "Starts easy and casual over the evening routine, then slows gently into a warm, quiet closing thought. Heartfelt but understated.",
+    "words": [
+     "calm",
+     "warm",
+     "settled"
+    ]
+   },
+   "after": {
+    "ms": 1300,
+    "kind": "emotional",
+    "why": "end of the scene on his found peace",
+    "fixed": false
+   },
+   "words": 26,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into ten passages: the rejection and his steadier self-view, meeting Nandhini, her question and his surprise, their two short exchanges, his smile and inner thought, and the married life in the small house. The few real moments are the light disappointment over salary, the realisation that she asked about him rather than his pay, his quiet relief while talking to her, and the closing line about the peace he finally found.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

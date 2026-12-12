@@ -1,0 +1,12 @@
+{
+ "name": "beat-05-s11",
+ "prompt": "Edit image 1 and image 2. Image 1 is a jolly uncle and image 2 is the hero. Draw the uncle on the left with both arms wide open, welcoming, laughing, and the hero (image 2) seen only from behind on the right, being welcomed, in his dark navy shirt with rolled sleeves. Plain warm cream wall. Keep the uncle looking exactly like image 1.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/uncle.png",
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:07:30.351Z",
+ "seconds": 34.8
+}

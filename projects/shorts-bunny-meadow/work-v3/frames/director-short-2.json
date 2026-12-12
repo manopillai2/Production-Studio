@@ -1,0 +1,174 @@
+[
+ {
+  "shot": 11,
+  "title": "Song tonight, all together",
+  "from": 38.66,
+  "to": 39,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.46,
+  "d": 1.9
+ },
+ {
+  "shot": 12,
+  "title": "Chorus one: jingle bells",
+  "from": 39,
+  "to": 42.6,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.42,
+  "d": 2
+ },
+ {
+  "shot": 13,
+  "title": "Jingle all the way",
+  "from": 42.6,
+  "to": 45.5,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 14,
+  "title": "Oh what fun it is",
+  "from": 45.5,
+  "to": 48.7,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.42,
+  "d": 2
+ },
+ {
+  "shot": 15,
+  "title": "One horse open sleigh",
+  "from": 48.7,
+  "to": 50.4,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.39,
+  "d": 2.2
+ },
+ {
+  "shot": 16,
+  "title": "Rosa and Milo at the duck pond",
+  "from": 50.4,
+  "to": 52.9,
+  "focus": [],
+  "note": "no character in frame: authored camera"
+ },
+ {
+  "shot": 17,
+  "title": "First haystack, they sweep past",
+  "from": 52.9,
+  "to": 55.3,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.41,
+  "d": 2
+ },
+ {
+  "shot": 18,
+  "title": "Arlo sings it high",
+  "from": 55.3,
+  "to": 56.9,
+  "focus": [
+   "arlo"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 19,
+  "title": "The pond joins in",
+  "from": 56.9,
+  "to": 58.7,
+  "focus": [
+   "arlo",
+   "tilly",
+   "puppy"
+  ],
+  "hide": [
+   "santa",
+   "fanny"
+  ]
+ },
+ {
+  "shot": 20,
+  "title": "Leaning through the bends",
+  "from": 58.7,
+  "to": 61.6,
+  "focus": [
+   "arlo"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "tilly",
+   "puppy"
+  ],
+  "fill": 0.35,
+  "d": 2.7
+ },
+ {
+  "shot": 21,
+  "title": "Bells high past the last stack",
+  "from": 61.6,
+  "to": 64.4,
+  "focus": [
+   "puppy"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "tilly"
+  ],
+  "fill": 0.31,
+  "d": 3.4
+ }
+]

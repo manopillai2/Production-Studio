@@ -1,0 +1,12 @@
+{
+ "name": "beat-12-s11",
+ "prompt": "Image 1 shows the hero from image 1 (full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy shirt with the top button open and sleeves rolled to the elbows, jeans). Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: he stands calmly in the middle of a village house hall; relatives (four or five people of different ages and clothes) sit and stand around looking at him with respect and surprise, each with a different small reaction; a gentle knowing smile on him. Overlapping figures, a ceiling fan, a wooden door. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. No text, no extra people, no extra objects unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:05:30.378Z",
+ "seconds": 40.8
+}

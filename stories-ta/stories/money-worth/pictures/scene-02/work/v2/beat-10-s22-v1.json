@@ -1,0 +1,11 @@
+{
+ "name": "beat-10-s22",
+ "prompt": "Edit image 1. The same young man from image 1 (light stubble, tousled black hair, thin tired face, plain navy t-shirt). Close-up of his face from the side at a window in the evening, a quiet faraway look, minimal expression, soft warm window light. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:46:50.335Z",
+ "seconds": 18.2
+}

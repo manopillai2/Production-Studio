@@ -1,0 +1,3 @@
+# Scene 2, v2 (younger Arun, subtle emotion, varied shots)
+01 wide: small figure walking into the office | 02 hands with the offer envelope | 03 bus stop, small quiet smile at the phone | 04 phone with a green tick | 05 Mother in her kitchen on the phone | 06 phone at ear, smile fading | 07 very wide, alone on the terrace at dusk | 08 hands counting notes | 09 eating plain rice alone on the floor | 10 side face at the window.
+Known: 08 the notes look like US dollars (must be Indian rupee notes); 05 Mother holds an old corded handset and is not yet matched to the new skin tone. Povpanam-style pass (place cues, tent number card) comes next as v3. Tries: ../work/v2.

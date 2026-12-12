@@ -1,0 +1,437 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "கொஞ்ச நேரம் கழிச்சு அம்மா உன்னைத் தனியா கூப்பிடுறாங்க. அவங்க ரூமுக்குள்ள போய் ஒரு பழைய புடவையை எடுத்துட்டு வராங்க. அது நீ உன்னோட முதல் தீபாவளிக்கு வாங்கிக் கொடுத்த புடவை.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "natural intake between two connected actions"
+    },
+    {
+     "after_word": 14,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake before saying what the saree is"
+    }
+   ],
+   "moment": null,
+   "feeling": "quiet, ordinary setting of the scene",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend quietly setting up the next bit of the story; let the last line about the first Diwali saree land softly without dramatising it.",
+    "words": [
+     "relaxed",
+     "casual",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "moving into the mother's question",
+    "fixed": false
+   },
+   "words": 23,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4
+   ],
+   "speaker": "அம்மா",
+   "text": "“இது ஞாபகம் இருக்காப்பா?” நீ அந்தப் புடவையைப் பார்க்கிற.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "short beat after her question before your reaction"
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.25,
+    "why": "a mother's soft, hesitant question about an old gift"
+   },
+   "feeling": "soft, a little hesitant",
+   "native": {
+    "direction": "The question is asked softly and simply, then the narration flows on casually; warm but understated, no acting.",
+    "words": [
+     "soft",
+     "warm",
+     "simple"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "your reply follows naturally",
+    "fixed": false
+   },
+   "words": 7,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    5
+   ],
+   "speaker": "அருண்",
+   "text": "“இருக்கும்மா. நான் வாங்கிக் கொடுத்ததுதானே?”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "plain, easy answer",
+   "native": {
+    "direction": "Relaxed, casual and continuous, an easy everyday reply said in one go without weight.",
+    "words": [
+     "easy",
+     "casual",
+     "plain"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "mother begins her confession",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    6,
+    7
+   ],
+   "speaker": "அம்மா",
+   "text": "“ஆமாப்பா. அன்னைக்கு நீ வாங்கிட்டு வந்ததை நான் ஒழுங்கா பிரிச்சுக்கூட பார்க்கல. உன்னோட அண்ணன் வாங்கிக் கொடுத்ததை எல்லார்கிட்டயும் காட்டிட்டு இருந்தேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "she gathers herself before admitting it"
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake between the two halves of one confession"
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.45,
+    "why": "the mother admits she ignored your gift and praised your brother's"
+   },
+   "feeling": "quiet guilt, an old hurt surfacing",
+   "native": {
+    "direction": "Spoken as one continuous admission, quietly and a little heavily; the guilt colours the voice but it stays understated and conversational.",
+    "words": [
+     "quiet",
+     "regretful",
+     "honest"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "leads into her silence",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "speaker": "அம்மா",
+   "text": "அம்மா கொஞ்ச நேரம் பேசாம இருக்காங்க. “இப்ப யோசிச்சுப் பார்த்தா புரியுதுப்பா. உன்னோட சம்பளத்துல நீ எவ்வளவு கஷ்டப்பட்டு இதை வாங்கியிருப்பன்னு.”",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "emotional",
+     "keep_ms": 600,
+     "why": "the narration says she falls silent; let the listener feel that silence"
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "the sentence continues straight into what she understood"
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.5,
+    "why": "the mother finally understands what that gift cost you"
+   },
+   "feeling": "slow, dawning understanding",
+   "native": {
+    "direction": "Narration is calm, then her words come slowly and gently as one continuous thought of realisation; heartfelt but restrained.",
+    "words": [
+     "gentle",
+     "reflective",
+     "heartfelt"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "the author fixed this pause (800 ms)",
+    "fixed": true
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    11
+   ],
+   "speaker": "அம்மா",
+   "text": "“நான் உன்னை நிறைய கஷ்டப்படுத்திட்டேன்ல?”",
+   "joins": [],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.6,
+    "why": "a direct apology-question from mother to son"
+   },
+   "feeling": "vulnerable, asking forgiveness",
+   "native": {
+    "direction": "A soft, vulnerable question asked almost under the breath; the feeling is real but kept simple and unforced.",
+    "words": [
+     "vulnerable",
+     "soft",
+     "sincere"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "let her question sit before you respond",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "நீ அம்மாவைப் பார்க்கிற. அவங்க கண்ணு கலங்கியிருக்கு.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small beat before noticing her tears"
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "you see your mother's eyes filling up"
+   },
+   "feeling": "tender noticing",
+   "native": {
+    "direction": "Calm and close, told simply like a friend describing what you see; tender but not dramatic.",
+    "words": [
+     "tender",
+     "calm",
+     "close"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "your reply follows",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    14,
+    15,
+    16
+   ],
+   "speaker": "அருண்",
+   "text": "“அம்மா, அதெல்லாம் எதுக்கு இப்ப? இந்தப் புடவை இன்னும் உன்கிட்ட இருக்குல்ல. அதுவே எனக்குப் போதும்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake before the reassurance"
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "brief beat before the closing line"
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.4,
+    "why": "you gently brush aside the past and comfort her"
+   },
+   "feeling": "warm reassurance",
+   "native": {
+    "direction": "Warm and gentle, spoken as one reassuring flow to comfort her; affectionate but understated and natural.",
+    "words": [
+     "warm",
+     "reassuring",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "moving to her gesture and your inner thoughts",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    17,
+    18,
+    19
+   ],
+   "speaker": "narrator",
+   "text": "அம்மா உன்னோட தலையைத் தடவிக் கொடுக்கிறாங்க. உனக்குள்ள இருந்த பழைய வலி முழுசா மறைஞ்சிடல. ஆனா அதையே பிடிச்சுக்கிட்டு இன்னும் எத்தனை வருஷம் வாழப்போற?",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "shift from her gesture to what is going on inside you"
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake before the question"
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.45,
+    "why": "you admit the old pain remains, and question carrying it"
+   },
+   "feeling": "honest, inward questioning",
+   "native": {
+    "direction": "Quiet and inward, like a friend thinking aloud with you; the final question is asked plainly and honestly, not preached.",
+    "words": [
+     "inward",
+     "honest",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "the listener answers the question inside",
+    "fixed": false
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    20,
+    21
+   ],
+   "speaker": "narrator",
+   "text": "அவங்க செய்தது சரின்னு நீ நினைக்கல. ஆனா அவங்களை மன்னிச்சு, உன்னோட வாழ்க்கையை நிம்மதியா வாழணும்னு நினைக்கிற.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake before the turn to forgiveness"
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.5,
+    "why": "choosing forgiveness and peace without excusing the past"
+   },
+   "feeling": "settled, quiet resolve",
+   "native": {
+    "direction": "Calm and settled, spoken as one continuous thought arriving at peace; meaningful but understated, no speech-making.",
+    "words": [
+     "settled",
+     "calm",
+     "resolved"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "the author fixed this pause (1000 ms)",
+    "fixed": true
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into ten passages following the exchange between you and your mother, with her confession and realisation kept as whole flowing thoughts and the closing reflection split into a question and a resolution. The real moments are her admission and apology, your gentle reassurance, and the final choice to forgive, while the opening setup and simple replies stay relaxed and casual.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

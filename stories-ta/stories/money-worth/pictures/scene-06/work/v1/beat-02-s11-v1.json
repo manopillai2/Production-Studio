@@ -1,0 +1,13 @@
+{
+ "name": "beat-02-s11",
+ "prompt": "Image 1 shows the hero a few years later (short neat trimmed beard, short black hair, plain navy shirt with sleeves rolled, no chain, medium fair wheatish skin). Image 2 shows Nandhini (long black plait, red bindi, gold earrings). Image 3 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: she wears a light green cotton saree (teacher); they sit apart on a bench in a temple courtyard with stone pillars and a flowering tree, talking, she has a friendly curious face, he listens surprised and pleased. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png",
+  "stories-ta/stories/money-worth/characters/masters/nandhini-NEW-candidate.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T02:13:05.700Z",
+ "seconds": 49.9
+}

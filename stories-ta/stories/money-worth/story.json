@@ -1,0 +1,18 @@
+{
+ "title": "Salary vs Worth (Story 1)",
+ "input": "auto",
+ "captions": "both",
+ "voice": "ta-IN-ValluvarNeural",
+ "notes": "",
+ "voiceMode": "native",
+ "ttsEngine": "indic-speak",
+ "ttsVoice": "arun",
+ "spokenAdaptation": true,
+ "performanceBaseline": {
+  "rate": 6,
+  "pitch": -24
+ },
+ "voiceProfile": "none",
+ "keepWords": [],
+ "characters": ""
+}

@@ -1,0 +1,739 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு நாள் ராத்திரி நீயும் நந்தினியும் தூங்கிட்டு இருக்கீங்க. ரெண்டு மணி இருக்கும். திடீர்னு உன்னோட போன் அடிக்குது. அம்மா கால் பண்றாங்க.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "quiet night, then a sudden call",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend setting the scene of a quiet night; the phone ringing is told plainly, without alarm.",
+    "words": [
+     "relaxed",
+     "casual",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the call is answered",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "speaker": "அம்மா",
+   "text": "“அருண்... அப்பாவுக்கு திடீர்னு நெஞ்சு வலிக்குதுப்பா. ஹாஸ்பிட்டலுக்குக் கூட்டிட்டு வந்திருக்கோம். எனக்கு என்ன பண்றதுன்னே தெரியலப்பா.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "worried, helpless",
+   "native": {
+    "direction": "A worried mother on a late-night call, spoken naturally and continuously; the worry is in the voice but it stays real and unexaggerated.",
+    "words": [
+     "worried",
+     "natural",
+     "hushed"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "son responds immediately",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    7,
+    8,
+    9
+   ],
+   "speaker": "அருண்",
+   "text": "“என்னம்மா ஆச்சு? எந்த ஹாஸ்பிட்டல்ல இருக்கீங்க? டாக்டர் என்ன சொன்னாங்க?”",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "urgent concern",
+   "native": {
+    "direction": "Quick, natural questions tumbling out one after another, concerned but conversational, not theatrical.",
+    "words": [
+     "urgent",
+     "natural",
+     "quick"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "back to narration",
+    "fixed": false
+   },
+   "words": 8,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "speaker": "narrator",
+   "text": "நீ வேகமா எழுந்து உட்காருற. நந்தினியும் எழுந்துடுறா. அப்பாவுக்கு உடனடியா சிகிச்சை தேவைப்படுது. கிட்டத்தட்ட ரெண்டு லட்ச ரூபாய் ஏற்பாடு பண்ண வேண்டிய நிலைமை. உனக்கு அப்ப எதுவுமே பெருசா யோசிக்கத் தோணல.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the bedroom to the situation at the hospital"
+    },
+    {
+     "after_word": 9,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "matter-of-fact urgency",
+   "native": {
+    "direction": "Relaxed, casual and continuous storytelling, simply laying out what is happening; the amount is said plainly, no drama.",
+    "words": [
+     "relaxed",
+     "steady",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "he speaks to his mother",
+    "fixed": false
+   },
+   "words": 24,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    15,
+    16,
+    17
+   ],
+   "speaker": "அருண்",
+   "text": "“அம்மா, நீங்க காசைப் பத்தி கவலைப்படாதீங்க. டாக்டர்கிட்ட பேசுங்க. நான் பார்த்துக்கறேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.25,
+    "why": "calm reassurance to a frightened mother"
+   },
+   "feeling": "calm, reassuring",
+   "native": {
+    "direction": "Calm and reassuring, the way a son steadies his mother; warm but understated.",
+    "words": [
+     "calm",
+     "reassuring",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "call ends",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    18
+   ],
+   "speaker": "narrator",
+   "text": "போனை வச்சுட்டு நந்தினியைப் பார்க்கிற.",
+   "joins": [],
+   "moment": null,
+   "feeling": "simple action",
+   "native": {
+    "direction": "Relaxed, casual and continuous, a simple linking line told lightly.",
+    "words": [
+     "relaxed",
+     "casual",
+     "light"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "Nandini answers",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    19,
+    20,
+    21
+   ],
+   "speaker": "நந்தினி",
+   "text": "“நம்ம அவசரத்துக்காக சேர்த்து வச்சிருக்கிற காசு இருக்குல்ல? அதை அனுப்புங்க. அதுக்காகத்தானே சேர்த்து வச்சோம்?”",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "wife's quiet, unhesitating support"
+   },
+   "feeling": "supportive, matter-of-fact",
+   "native": {
+    "direction": "Simple and supportive, said without hesitation as if it is obvious; gentle, natural, understated.",
+    "words": [
+     "supportive",
+     "gentle",
+     "steady"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "narration resumes",
+    "fixed": false
+   },
+   "words": 11,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "speaker": "narrator",
+   "text": "நீ ரெண்டு லட்ச ரூபாயை அனுப்புற. ஒரு காலத்துல படிக்கிறதுக்கு ஐந்தாயிரம் ரூபாய் கேட்டு நின்ன நீ, இன்னைக்கு உன்னோட அப்பாவோட சிகிச்சைக்காக ரெண்டு லட்ச ரூபாய் அனுப்பியிருக்க. ஆனா அந்தப் பழைய விஷயத்தை நீ இப்ப நினைவுபடுத்தல. அப்பா நல்லபடியா வீட்டுக்கு வரணும். அதுதான் உனக்கு முக்கியமா இருக்கு.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the action turns into the past-versus-present contrast"
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 20,
+     "kind": "emotional",
+     "keep_ms": 500,
+     "why": "let the five-thousand versus two-lakh contrast land"
+    },
+    {
+     "after_word": 27,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 31,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.4,
+    "why": "the quiet reversal of the old humiliation, without bitterness"
+   },
+   "feeling": "quiet weight, then simple love",
+   "native": {
+    "direction": "Conversational and continuous; the contrast between then and now gets a little quiet weight, then it softens into a plain, sincere wish for the father to come home.",
+    "words": [
+     "quiet",
+     "sincere",
+     "reflective"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "time passes; listener absorbs the contrast",
+    "fixed": false
+   },
+   "words": 36,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    28,
+    29,
+    30
+   ],
+   "speaker": "narrator",
+   "text": "சிகிச்சை முடிஞ்சு அப்பா கொஞ்சம் கொஞ்சமா குணமாகிறாரு. நீ அவரைப் பார்க்க ஊருக்குப் போற. ஒரு நாள் ரெண்டு பேரும் தனியா உட்கார்ந்திருக்கும்போது அப்பா உன்கிட்ட பேச ஆரம்பிக்கிறாரு.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, calm",
+   "native": {
+    "direction": "Relaxed, casual and continuous, moving the story along through recovery and the visit home.",
+    "words": [
+     "relaxed",
+     "casual",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "father speaks",
+    "fixed": false
+   },
+   "words": 21,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    31
+   ],
+   "speaker": "அப்பா",
+   "text": "“அருண்... முன்னாடி உன்னை நிறைய தடவை கஷ்டப்படுத்தியிருக்கேன்லப்பா?”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.5,
+    "why": "father admits the old hurt"
+   },
+   "feeling": "hesitant, regretful",
+   "native": {
+    "direction": "Slow and hesitant, an old man admitting something hard; soft and understated, not tearful.",
+    "words": [
+     "hesitant",
+     "regretful",
+     "soft"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "son looks at him",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    32
+   ],
+   "speaker": "narrator",
+   "text": "நீ அவரைப் பார்க்கிற.",
+   "joins": [],
+   "moment": null,
+   "feeling": "simple, still",
+   "native": {
+    "direction": "Relaxed and simple, a quiet small line told casually.",
+    "words": [
+     "quiet",
+     "simple",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "father continues",
+    "fixed": false
+   },
+   "words": 3,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 11,
+   "lines": [
+    33,
+    34,
+    35
+   ],
+   "speaker": "அப்பா",
+   "text": "“உன்னை உன்னோட அண்ணன்கூட ஒப்பிட்டுப் பேசியிருக்கேன். உனக்கு ஐந்தாயிரம் ரூபாய் கொடுக்கக்கூட யோசிச்சிருக்கேன். ஆனா நீ இன்னைக்கு எனக்காக ரெண்டு லட்ச ரூபாய் கொடுத்திருக்க.”",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from his past mistakes to what the son did now"
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.6,
+    "why": "father names the comparison and the refused money"
+   },
+   "feeling": "regret turning to humbled gratitude",
+   "native": {
+    "direction": "Regretful and low, an honest confession; the last line carries quiet wonder and shame, still restrained.",
+    "words": [
+     "regretful",
+     "humbled",
+     "low"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "the author fixed this pause (800 ms)",
+    "fixed": true
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 12,
+   "lines": [
+    36
+   ],
+   "speaker": "அப்பா",
+   "text": "“என்னை மன்னிச்சிடுப்பா.”",
+   "joins": [],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.65,
+    "why": "the father's apology, the heart of the scene"
+   },
+   "feeling": "humble apology",
+   "native": {
+    "direction": "A soft, simple apology, said gently and sincerely; let it be small, not dramatic.",
+    "words": [
+     "soft",
+     "sincere",
+     "humble"
+    ]
+   },
+   "after": {
+    "ms": 600,
+    "kind": "reflection",
+    "why": "let the apology settle",
+    "fixed": false
+   },
+   "words": 2,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 13,
+   "lines": [
+    37
+   ],
+   "speaker": "narrator",
+   "text": "நீ அப்பாவோட கையைப் பிடிக்கிற.",
+   "joins": [],
+   "moment": null,
+   "feeling": "gentle",
+   "native": {
+    "direction": "Relaxed, gentle and casual, a small tender action told simply.",
+    "words": [
+     "gentle",
+     "simple",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "son speaks",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 14,
+   "lines": [
+    38,
+    39
+   ],
+   "speaker": "அருண்",
+   "text": "“என்னப்பா இதெல்லாம் இப்ப பேசிட்டு இருக்கீங்க? நீங்க நல்லா இருந்தா போதும்.”",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.45,
+    "why": "the son lets go of the past"
+   },
+   "feeling": "warm, brushing it aside",
+   "native": {
+    "direction": "Warm and gently dismissive of the past, like a son not wanting his father to carry it; natural and understated.",
+    "words": [
+     "warm",
+     "gentle",
+     "forgiving"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "back to narration",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 15,
+   "lines": [
+    40,
+    41
+   ],
+   "speaker": "narrator",
+   "text": "அப்பா உன்னோட கையை இறுக்கமா பிடிச்சுக்கிறாரு. நீ எதுவும் பேசாம அவரோட பக்கத்துலயே உட்கார்ந்திருக்க.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.5,
+    "why": "silent reconciliation between father and son"
+   },
+   "feeling": "tender, quiet",
+   "native": {
+    "direction": "Slow, quiet and tender, told softly like a friend lowering their voice; understated.",
+    "words": [
+     "tender",
+     "quiet",
+     "soft"
+    ]
+   },
+   "after": {
+    "ms": 1200,
+    "kind": "reflection",
+    "why": "the author fixed this pause (1200 ms)",
+    "fixed": true
+   },
+   "words": 11,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 16,
+   "lines": [
+    42
+   ],
+   "speaker": "narrator",
+   "text": "சில நேரம் வாழ்க்கையில நம்ம ஜெயிச்சிட்டோம்னு நிரூபிக்க, நம்மை கஷ்டப்படுத்தினவங்களைத் திருப்பிக் கஷ்டப்படுத்தணும்னு அவசியமில்ல.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.55,
+    "why": "the scene's life lesson"
+   },
+   "feeling": "calm conviction",
+   "native": {
+    "direction": "Calm, sincere and grounded, a friend sharing something they truly believe; clear but never preachy.",
+    "words": [
+     "calm",
+     "sincere",
+     "grounded"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "end of scene, let the lesson sit",
+    "fixed": false
+   },
+   "words": 11,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The night call, the arrangement of money and the visit home are told in relaxed, flowing narrator passages, with each character's quote kept as its own short passage and the author's fixed pauses after lines 35 and 41 respected. The real moments are the quiet five-thousand versus two-lakh contrast, the father's confession and apology, the silent hand-holding, and the closing lesson.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

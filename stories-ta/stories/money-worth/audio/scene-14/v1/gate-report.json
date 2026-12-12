@@ -1,0 +1,201 @@
+{
+ "made": "2026-12-11T21:44:54.889Z",
+ "retries_allowed": 2,
+ "ref_f0": 120,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.939,
+   "f0_median_hz": 111,
+   "duration_s": 9.47,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "மருஷங்கள் வேகமா ஓடுது. நிலா மளர்ந்துட்டா. அவளும் படிச்சு, அவளுக்கு பிடிச்ச வேலையை தேர்ந்தெடுத்து, அவளோட வாழ்க்கையை வாழ ஆரம்பிச்சுத்தா."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.948,
+   "f0_median_hz": 127,
+   "duration_s": 14.59,
+   "numbers_expected": [
+    58
+   ],
+   "numbers_heard": [
+    58
+   ],
+   "issues": [],
+   "transcript": "உனக்கு இப்ப 58 வயது, நீ வேலையிலிருந்து ஓய்வு பெற்றுட்ட, எதிர்காலத்துக்காக நீயும் நந்தினியும் கொஞ்சம் கொஞ்சமா சேர்த்து வைத்த சேமிப்பு இருக்கு, இருக்கிறதை வைத்து நிம்மதியா வாழ முடியும் கிற நம்பிக்கையும் இருக்கு."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.915,
+   "f0_median_hz": 129,
+   "duration_s": 13.48,
+   "numbers_expected": [
+    14500
+   ],
+   "numbers_heard": [
+    14500
+   ],
+   "issues": [],
+   "transcript": "ஒரு நாள் சாயங்காலம் வீட்டில இருக்கிற பழைய புருட்களை எல்லாம் எடுத்து சுத்தம் பண்ணிட்டு இருக்க. அப்ப உன்னுடைய பழைய நோட்டு புத்தகம் கிடைக்கிறது. அதை திறந்து பார்க்கிறேன். அதுக்குள்ள ஒரு பழைய சம்பலச்சீட்டு இருக்கு. 14,500 ரூபாய்."
+  },
+  {
+   "id": 3,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.842,
+   "f0_median_hz": 157,
+   "duration_s": 11.86,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 157 Hz against 120 Hz for the other passages"
+    }
+   ],
+   "transcript": "நீ அதை பார்த்து சிரிக்கிற, நந்தினி உன் பக்கத்தில வந்து உட்காரு, என்னங்க, என்ன பார்த்துட்டு சிரிக்கிறீங்க, நீ அந்தச் சம்பளச்சீட்டை அவகிட்டு காட்டுற, என்னோட முதல் சம்பளம் நந்து."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.939,
+   "f0_median_hz": 114,
+   "duration_s": 8.7,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அவளும் அதைப் பார்த்து சிரிக்கிறா, அட, இன்னுமா இதை வச்சிருக்கீங்க, ஆமா நந்து, கொஞ்ச நேரம் அந்த பழைய சம்பளச்சீட்டையே பார்த்துக்கொண்டு இருக்க."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.956,
+   "f0_median_hz": 107,
+   "duration_s": 23.04,
+   "numbers_expected": [
+    5000
+   ],
+   "numbers_heard": [
+    5000
+   ],
+   "issues": [],
+   "transcript": "உனக்கு அந்த முதல் வேலை நியாபகத்துக்கு வருது. தீபாவளி என்னைக்கு நீ தனியா உட்காந்திருந்த அந்தச்சேரு, நியாபகத்துக்கு வருது. அப்பாகிட்ட 5000 ரூபாய் கேட்டது. நந்தினியோட அந்த சின்ன வாடகை வீடு, அப்பாவுக்கு உடம்பு சரியில்லாம போனது. முருகனோட பொன்னு, பிரகாஷ், எல்லாமே ஒவ்வொன்னான் ஞாபகத்துக்கு வருது."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.963,
+   "f0_median_hz": 120,
+   "duration_s": 4.86,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ நந்தினியை பார்க்கிறேன். நந்து ஒரு விஷயம் சொல்லட்டுமா?"
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.968,
+   "f0_median_hz": 116,
+   "duration_s": 13.65,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சொல்லுங்க, நான் பெரிய ஆளா ஆனேனான்னு எனக்குத் தெரியலே. நந்து, ஆனா அன்னைக்கு என்னை சின்ன ஆளா நடத்தின மாதிரி, என்னால, இன்னொரு தரை நடத்தாம வாழ முடிஞ்சிருக்கு. அது போதும் நந்து."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.897,
+   "f0_median_hz": 137,
+   "duration_s": 8.53,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நந்தினி எதுவும் சொல்லல. லேசா சிரிச்சிட்டு உன்னுடைய கையை பிடிச்சுக்கிறா. நீயும் அவை கையை பிடிச்சுக்கிட்டு அமைதியா உட்காந்திருக்க."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.939,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.948,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.915,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.842,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.939,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.956,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.963,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.968,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.897,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

@@ -1,0 +1,354 @@
+{
+ "made": "2026-12-11T05:19:38.669Z",
+ "retries_allowed": 2,
+ "ref_f0": 124,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.964,
+   "f0_median_hz": 126,
+   "duration_s": 17.49,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சில மாதங்கள் கழிச்சு தீபா வளி வருது. வீட்டில எல்லாருக்கும் ஏதாவது வாங்கிட்டு போகணும்னு ஆசைப்படுற. உன்கிட்ட பெரிய சேமிப்பு எதுவும் கிடையாது. இருந்தாலும் அம்மாவுக்கு ஒரு புடவை, அப்பாவுக்கு ஒரு சட்டை வாங்குற. அதை எடுத்துட்டு சந்தோஷமா ஊருக்கு போற."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 123,
+   "duration_s": 8.62,
+   "numbers_expected": [
+    8000
+   ],
+   "numbers_heard": [
+    8000
+   ],
+   "issues": [],
+   "transcript": "உன் அண்ணன் கார்த்திக்கும் அன்னைக்கு வீட்டுக்கு வரான். அவனும் அம்மாவுக்கு ஒரு புடவை வாங்கிட்டு வந்திருக்கான். 8000 ரூபாய் கொடுத்து வாங்கியிருக்கான்."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try1",
+   "score": 0.982,
+   "f0_median_hz": 145,
+   "duration_s": 5.55,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அடடா, என்ன அழகா இருக்கு, கார்த்திக்கு, எவ்வளவு காசுடா இதுக்கு?"
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.86,
+   "f0_median_hz": 115,
+   "duration_s": 2.73,
+   "numbers_expected": [
+    8000
+   ],
+   "numbers_heard": [
+    8000
+   ],
+   "issues": [],
+   "transcript": "8000 மா உனக்கு பிடிக்கும் என்று நினைத்தேன்."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.941,
+   "f0_median_hz": 122,
+   "duration_s": 6.83,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அம்மா அந்த புடவையை எல்லாருக்கிட்டையும் காட்டிட்டு இருக்காங்க. நீ வாங்கிட்டு வந்த புடவையையும் அவங்குக்கிட்டு குடுக்கிறேன்."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 125,
+   "duration_s": 2.82,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அம்மா, நானும் உனக்கு ஒன்னு வாங்கிட்டு வந்திருக்கேன்."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 133,
+   "duration_s": 2.39,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சரிப்பா, அங்க வை, அப்புறம் பார்க்கிறேன்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.967,
+   "f0_median_hz": 122,
+   "duration_s": 3.16,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீயும் சரி என்று சொல்லிட்டு அதை அங்க வைக்கிறாய்."
+  },
+  {
+   "id": 8,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.761,
+   "f0_median_hz": 117,
+   "duration_s": 6.57,
+   "numbers_expected": [
+    10
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "கொஞ்ச நேரத்தில் சொந்தக்காரங்க எல்லாரும் சாப்பிட உட்காராங்க, அப்ப உன்னுடைய மாமா உன்னிடம் சம்பளம் பற்றி கேட்கிறார்."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.876,
+   "f0_median_hz": 129,
+   "duration_s": 8.7,
+   "numbers_expected": [
+    14500
+   ],
+   "numbers_heard": [
+    4500,
+    14500
+   ],
+   "issues": [],
+   "transcript": "என்னப்பா ஆரும் இன்னும் அந்த 14500 தானா, இந்தக் காலத்துல அதை வச்சி எப்படி குடும்பம் நடத்தப் போற?"
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.887,
+   "f0_median_hz": 115,
+   "duration_s": 2.13,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "பக்கத்திலிருந்த சில பேர் சிரிக்கிறாங்க."
+  },
+  {
+   "id": 11,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.8,
+   "f0_median_hz": 124,
+   "duration_s": 5.63,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "long_pause",
+     "detail": "1.3 s of silence inside the passage"
+    }
+   ],
+   "transcript": "நானும் சொல்லிட்டுத்தான் இருக்கேன், அண்ணனைப் பார்த்து இவனும் முன்னேறணும்ல."
+  },
+  {
+   "id": 12,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.924,
+   "f0_median_hz": 134,
+   "duration_s": 9.39,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ எதுவுமே பேசலே, தலையை குணிஞ்சு சாப்பிடுற. உனக்கு கோவம் வருது. ஆனா அந்த கோவத்தை யார் கிட்ட காட்டுவதுன்னு தெரியலே."
+  },
+  {
+   "id": 13,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.944,
+   "f0_median_hz": 110,
+   "duration_s": 5.29,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சாப்பிட்டு முடிச்சதும் வீட்டோட ஒரு மூலையில இருந்த அந்த பழைய பிராஸ்டிக் சேர்ல போய் உட்காருட."
+  },
+  {
+   "id": 14,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.981,
+   "f0_median_hz": 145,
+   "duration_s": 8.11,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நான் என்ன தப்பு பண்ணேன்? சம்பளம் கம்மியா வாங்குறது அவ்வளவு பெரிய தப்பா, என்னால முடிஞ்சதைதானே வீட்டுக்கு பண்டுறேன்."
+  },
+  {
+   "id": 15,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.963,
+   "f0_median_hz": 139,
+   "duration_s": 4.61,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அன்னைக்கு உன்னை விட உன்னோட சம்பலத்தைத்தான் எல்லாரும் பார்த்தாங்கன்னு உனக்கு தோனுது."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.964,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "fail",
+   "score": 0.5,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.86,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.941,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.967,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.761,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.876,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.887,
+   "issues": []
+  },
+  {
+   "id": 11,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.8,
+   "issues": [
+    "long_pause"
+   ]
+  },
+  {
+   "id": 12,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.924,
+   "issues": []
+  },
+  {
+   "id": 13,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.944,
+   "issues": []
+  },
+  {
+   "id": 14,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.981,
+   "issues": []
+  },
+  {
+   "id": 15,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.963,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try1",
+   "verdict": "pass",
+   "score": 0.982,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

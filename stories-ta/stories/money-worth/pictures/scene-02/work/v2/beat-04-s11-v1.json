@@ -1,0 +1,11 @@
+{
+ "name": "beat-04-s11",
+ "prompt": "Edit image 1. Close-up of a hand holding a smartphone whose screen shows only a soft green circle with a white tick mark, no words or numbers, soft warm background. No face. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:42:22.067Z",
+ "seconds": 22.6
+}

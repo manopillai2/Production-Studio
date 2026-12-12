@@ -1,0 +1,214 @@
+{
+ "made": "2026-12-11T19:41:39.975Z",
+ "retries_allowed": 2,
+ "ref_f0": 124,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.936,
+   "f0_median_hz": 118,
+   "duration_s": 13.48,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "வீட்டில் உனக்கு பொன்னு பார்க்க ஆரம்பிக்கிறாங்க. ஒரு குடும்பத்தில் இருந்து வந்து உன்கிட்ட வேலை, சம்பளம் எல்லாம் விசாரிக்கிறாங்க. அப்புறம் அவங்களுக்கு சம்மதம் இல்லன்னு சொல்லிடுறாங்க."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.941,
+   "f0_median_hz": 124,
+   "duration_s": 9.39,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அதுக்குக் காரணம் உன்னோட சம்பளம்னு உனக்குத் தெரியவருது, அது உனக்குக் கொஞ்சம் கஷ்டமாத்தான் இருக்கு. ஆனா இப்ப முன்னாடி மாதிரி உன்னை நீ தாழ்வா நினைக்கிறது இல்ல."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.958,
+   "f0_median_hz": 124,
+   "duration_s": 11.86,
+   "numbers_expected": [
+    18000,
+    2
+   ],
+   "numbers_heard": [
+    2,
+    18000
+   ],
+   "issues": [],
+   "transcript": "சில நாள் கடிச்சு நந்தினியை பார்க்கப் போற. அவள் ஒரு ஸ்கூல்லே டீச்சரா வேலை பார்க்கிறா. மாசம் 18,000 ரூபாய் சம்பளம். இரண்டு பேருக்கும் தனியா பேச வாய்ப்பு கிடைக்கிறது."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 126,
+   "duration_s": 1.54,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உங்களுக்கு இந்த வேலை பிடிச்சிருக்கா?"
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.963,
+   "f0_median_hz": 118,
+   "duration_s": 11.01,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ அந்தக் கேள்வியை எதிர்பார்க்கவில்ல. இதுவரைக்கும் உன்னிடம் பேசினவங்க எல்லாரும் எவ்வளவு சம்பளம் வாங்குறன்னு தான் கேட்டாங்க. ஆனா இவை உனக்கு வேலை பிடிச்சிருக்கான்னு கேட்கிறா."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 127,
+   "duration_s": 6.31,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "பிடிச்சிருக்குங்க, ஆனா இன்னும் நிறைய கத்துக்கணும், நல்ல நிலைமைக்கு வரணும்னு ஆசை இருக்கு."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.964,
+   "f0_median_hz": 138,
+   "duration_s": 8.79,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "அது நல்ல விஷயம்தானே, எனக்கும் பெரிய ஆசை எல்லாம் கிடையாது. இரண்டு பேரும் வேலை பார்த்து, இருக்கிறதை வைத்து, சந்தோஷமா வாழ்ந்தா போதும்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.993,
+   "f0_median_hz": 110,
+   "duration_s": 7.68,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ லேசா சிரிக்கிறே, இவைக்கிட்ட பேசும்போது மட்டும் நான் யாருக்காகவும் என்னை நிருபிக்க வேண்டியது இல்லை போல இருக்கே."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.961,
+   "f0_median_hz": 123,
+   "duration_s": 15.79,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "கொஞ்ச மாசத்துல உனக்கும் நந்தினிக்கும் கல்யாணம் நடக்குது. ஒரு சின்ன வாடகை வீட்டுல உங்க வாழ்க்கையை ஆரம்பிக்கிறீங்க. பெருசா பர்னிச்சர் கடையாது, ஆடம்பரமான பொருள் கடையாது. இருக்கிறதை வைச்சி உங்களால முடிஞ்ச அளவுக்கு சந்தோஷமா வாழ ஆரம்பிக்கிறீங்க."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.944,
+   "f0_median_hz": 124,
+   "duration_s": 12.37,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "வேலை முடிச்சிட்டு ராத்திரி இரண்டு பேரும் சேர்ந்து சமைக்கிறீங்க, சாப்பிட்டுட்டு கொஞ்ச நேரம் பேசிட்டு இருக்கீங்க, அந்த சின்ன வீட்டில உனக்கு கிடைச்ச நிம்மதி, நீ முன்னாடி ரொம்ப நாள் தேடிக்கிட்டிருந்த ஒரு விஷயம்."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.936,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.941,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.958,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.963,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.964,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.993,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.961,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.944,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

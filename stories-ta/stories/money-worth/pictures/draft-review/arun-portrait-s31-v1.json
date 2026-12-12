@@ -1,0 +1,14 @@
+{
+ "name": "arun-portrait-s31",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Close-up of the face and shoulders, front view, calm neutral expression, plain light cream background, exactly one person in the picture. ONE single man only: a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, wearing a teal half-sleeve collared shirt and dark grey trousers. cinematic framing, simple clean uncluttered background, no text, no letters, no captions, no watermark, no signature",
+ "seed": 31,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:36:47.793Z",
+ "seconds": 11.1,
+ "sha256": "4c24eeafce05fc76101fa6d05ec7f6c05597c772e26939cfa59edbd91443ee77",
+ "approval": "not approved"
+}

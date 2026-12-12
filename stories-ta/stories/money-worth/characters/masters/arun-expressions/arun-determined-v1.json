@@ -1,0 +1,11 @@
+{
+ "name": "arun-determined",
+ "prompt": "Edit image 1. Keep exactly the same man: same face with the full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy shirt, flat 2D cartoon style with bold outlines. Redraw as a close-up portrait of his face and shoulders, plain warm cream background, with a strongly readable emotion: determined: eyebrows lowered and straight, eyes sharp and steady looking straight ahead, jaw firm. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 505,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:18:41.728Z",
+ "seconds": 24.2
+}

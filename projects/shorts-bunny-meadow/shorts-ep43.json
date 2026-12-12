@@ -1,0 +1,14 @@
+{
+  "film": "ring-your-little-bells",
+  "episode": 43,
+  "introOffset": 5,
+  "source_srt": "storage/media/exports/episode-43/final-v3/ring-your-little-bells-v4-4k-final-v3.srt",
+  "audio": "storage-ep41/media/episode/34/1796087508118-Ring_Your_Little_Bells.mp3",
+  "shorts": [
+    { "id": 1, "slug": "ding-a-ling-toy-shop", "title": "Ding-a-Ling! A Bell for Everyone", "film_start": 11.5, "film_end": 26.45, "lead": 0 },
+    { "id": 2, "slug": "little-bell-so-bright", "title": "Little Bell So Bright and Small", "film_start": 26.6, "film_end": 44.6, "lead": 0.08 },
+    { "id": 3, "slug": "ring-it-high-ring-it-low", "title": "Ring It High, Ring It Low", "film_start": 44.7, "film_end": 62.9, "lead": 0.08 },
+    { "id": 4, "slug": "ring-it-left-and-right", "title": "Ring It Left and Right", "film_start": 72.9, "film_end": 90.3, "lead": 0.08 },
+    { "id": 5, "slug": "ring-it-softly-christmas-tree", "title": "Ring It Softly by the Christmas Tree", "film_start": 90.4, "film_end": 108.3, "lead": 0.08 }
+  ]
+}

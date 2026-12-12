@@ -1,0 +1,405 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "speaker": "narrator",
+   "text": "எட்டு வருஷத்துக்கு முன்னாடி உனக்கு முதல் முதலா ஒரு கம்பெனியில வேலை கிடைக்குது. மாசம் பதினாலாயிரத்து ஐநூறு ரூபாய் சம்பளம். இன்னைக்கு அதை நினைச்சுப் பார்த்தா கம்மியாத் தெரியலாம். ஆனா அன்னைக்கு உனக்கு அது பெரிய விஷயம்.",
+   "joins": [
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 14,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 20,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "today's view turns to how big it felt back then"
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, setting the scene",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend leaning back and starting a memory; the salary figure is said plainly, with a light warm smile on the last line.",
+    "words": [
+     "relaxed",
+     "casual",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "from the job to what it meant to him",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "speaker": "narrator",
+   "text": "அதுவரைக்கும் அப்பாகிட்டயும் அம்மாகிட்டயும் காசு வாங்கிட்டு இருந்த நீ, முதல் முறையா உன்னோட சொந்தக் கால்ல நிக்க ஆரம்பிச்சிருக்க. முதல் மாச சம்பளம் வந்த உடனே உனக்கு அவ்வளவு சந்தோஷம். போனை எடுத்து அம்மாவுக்கு கால் பண்ற.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 21,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.3,
+    "why": "standing on his own feet, first salary joy"
+   },
+   "feeling": "quiet pride and excitement",
+   "native": {
+    "direction": "Casual and continuous, with a gentle lift of happiness about standing on your own feet; understated, the phone call line just rolls on naturally.",
+    "words": [
+     "proud",
+     "light",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "straight into the call",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    8,
+    9,
+    10
+   ],
+   "speaker": "அருண்",
+   "text": "“அம்மா, சம்பளம் வந்துடுச்சும்மா! உனக்கு ஆறாயிரம் ரூபாய் அனுப்பியிருக்கேன். பார்த்துக்கோ.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.4,
+    "why": "eager joy of sending money home from the first salary"
+   },
+   "feeling": "excited, eager to please",
+   "native": {
+    "direction": "Said in one happy rush like a son calling home with good news; bright but natural, not performed.",
+    "words": [
+     "eager",
+     "bright",
+     "natural"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "mother answers",
+    "fixed": false
+   },
+   "words": 8,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "speaker": "அம்மா",
+   "text": "“சரிப்பா. நல்லது. ஆனா உன்னோட அண்ணன் கார்த்திக்குக்கு இருபதாயிரம் சம்பளம் வருதாமே? நீயும் கொஞ்சம் முயற்சி பண்ணுப்பா.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 1,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "brief approval turns into the comparison"
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.35,
+    "why": "the comparison deflates his joy, though she says it casually"
+   },
+   "feeling": "offhand, matter-of-fact",
+   "native": {
+    "direction": "Matter-of-fact and offhand, as if it is ordinary advice; the sting is in the words, not in the voice, so keep it plain and unhurried.",
+    "words": [
+     "offhand",
+     "plain",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 600,
+    "kind": "reflection",
+    "why": "the author fixed this pause (600 ms)",
+    "fixed": true
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    14,
+    15
+   ],
+   "speaker": "narrator",
+   "text": "உன்னோட முகத்துல இருந்த சிரிப்பு கொஞ்சம் கொஞ்சமா குறையுது. “சரிம்மா, பார்த்துக்கறேன்.”",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "emotional",
+     "keep_ms": 500,
+     "why": "the smile fades before the quiet reply"
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.55,
+    "why": "his happiness quietly drains away"
+   },
+   "feeling": "deflated, swallowing it",
+   "native": {
+    "direction": "Softer and slower as the smile fades; the reply is small and polite, hiding the hurt, kept understated.",
+    "words": [
+     "quiet",
+     "deflated",
+     "restrained"
+    ]
+   },
+   "after": {
+    "ms": 650,
+    "kind": "reflection",
+    "why": "a moment after hanging up",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    16,
+    17,
+    18
+   ],
+   "speaker": "narrator",
+   "text": "போனை வைக்கிற. உனக்கு வந்த பதினாலாயிரத்து ஐநூறுல ஆறாயிரம் ரூபாயை வீட்டுக்கு அனுப்பியிருக்க. மீதி காசுலதான் நீ அடுத்த மாசம் வரைக்கும் சாப்பிடணும், ரூம் வாடகை கொடுக்கணும், வேலைக்குப் போயிட்டு வரணும். ஆனா அதைப் பத்தி நீ அம்மாகிட்ட எதுவும் சொல்லல.",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 16,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 19,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 22,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the arithmetic to what he kept to himself"
+    }
+   ],
+   "moment": null,
+   "feeling": "plain facts of a quiet sacrifice",
+   "native": {
+    "direction": "Relaxed, casual and continuous, laying out the money like a friend doing simple maths; the list runs together, and the last line is a touch quieter.",
+    "words": [
+     "relaxed",
+     "matter-of-fact",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "into his unspoken thought",
+    "fixed": false
+   },
+   "words": 30,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    19,
+    20
+   ],
+   "speaker": "அருண்",
+   "text": "“நான் முதல் சம்பளத்துல காசு அனுப்பியிருக்கேனே... அதுக்கு ஒரு வார்த்தை சந்தோஷமா சொல்லியிருக்கலாமே.”",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.6,
+    "why": "the unspoken wish for one word of appreciation"
+   },
+   "feeling": "hurt, said only to himself",
+   "native": {
+    "direction": "An inner thought, soft and a little wistful, trailing off after the first half; hurt but restrained, never self-pitying.",
+    "words": [
+     "wistful",
+     "soft",
+     "inward"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "let the unspoken hurt sit",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    21,
+    22
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு உனக்குத் தெரியாது. இதுமாதிரி நிறைய விஷயங்களை நீ அடுத்தடுத்து சந்திக்கப் போறன்னு.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.45,
+    "why": "foreshadowing that this was only the beginning"
+   },
+   "feeling": "knowing, gently ominous",
+   "native": {
+    "direction": "Calm and knowing, like a friend hinting at what comes next; low-key, letting the last line close the scene without drama.",
+    "words": [
+     "knowing",
+     "calm",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "scene ends on the foreshadowing",
+    "fixed": false
+   },
+   "words": 10,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into eight passages: the job and salary as one easy picture, the first-salary joy and call, the son's call and the mother's reply each kept whole, then the sacrifice arithmetic told together and the closing foreshadowing. The real moments are the fading smile after the brother comparison, the unspoken wish for a happy word, and the quiet realisation at the end, with the rest told relaxed and casual.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

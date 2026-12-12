@@ -1,0 +1,11 @@
+{
+ "name": "option-07",
+ "prompt": "Edit image 1 and redraw the same man from a waist-up view, zoomed out so his shoulders, both arms and both hands are visible, hands relaxed in front. Keep the same man: same eyes, eyebrows, nose, round black glasses, short black hair, worried expression, background and flat cartoon style. Change his face: a slim lean face, not chubby, with a clearly visible sharp jawline; a full dense beard slightly longer under the chin and a full moustache; skin a medium warm brown, only a little lighter than now, not pale or pink; a small silver stud earring in the visible ear; a thin stylish silver chain necklace visible at the neck. Change his clothes: a casual dark navy blue shirt, plain, no check, no pattern, with the top button open and a relaxed rugged collar. His shirt sleeves are rolled up to the elbows. A silver ring on one finger. He wears dark blue jeans with a brown belt. Do not add any other objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 202,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T16:50:30.964Z",
+ "seconds": 30.2
+}

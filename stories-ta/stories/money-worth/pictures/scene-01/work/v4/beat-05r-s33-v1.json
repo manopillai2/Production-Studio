@@ -1,0 +1,12 @@
+{
+ "name": "beat-05r-s33",
+ "prompt": "Edit image 1 and image 2. Image 1 is a jolly uncle and image 2 is the hero. Draw the uncle on the left with both arms wide open, welcoming, laughing, exactly like image 1, and the hero (image 2) seen ONLY FROM BEHIND on the right: only the back of his short black hair and his dark navy shirt with rolled sleeves, no face, absolutely no glasses. Plain warm cream wall, clean clothes with no stains.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/uncle.png",
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 33,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:15:57.340Z",
+ "seconds": 37.8
+}

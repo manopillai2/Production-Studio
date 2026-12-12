@@ -1,0 +1,14 @@
+{
+ "name": "arun-sheet-s11",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Character reference sheet, full body standing front view, relaxed arms at sides, both hands visible, plain light cream background. a 32 year old Tamil man, medium build, short black hair, warm brown skin, light stubble, thin black-rimmed glasses, kind tired eyes, wearing a teal half-sleeve shirt and dark grey trousers. cinematic framing, simple clean uncluttered background, no text, no letters, no captions, no watermark, no signature",
+ "seed": 11,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:35:39.530Z",
+ "seconds": 16.2,
+ "sha256": "d8866eec6d6678ac01cf025bdf2d601cdf41531cab6195d11c5679c5659ecc5e",
+ "approval": "not approved"
+}

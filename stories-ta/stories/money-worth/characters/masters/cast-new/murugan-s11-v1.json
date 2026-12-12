@@ -1,0 +1,11 @@
+{
+ "name": "murugan-s11",
+ "prompt": "Draw a new man: Murugan, an office security guard in his fifties, thin grey-black moustache, tired kind eyes, short greying hair, grey guard uniform shirt with a small shoulder badge and navy trousers, a navy cap on his head, medium wheatish skin. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, warm natural light. Waist-up portrait on a plain warm cream background, calm neutral friendly expression, exactly two arms. No text, no extra objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:10:59.719Z",
+ "seconds": 22.7
+}

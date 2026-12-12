@@ -1,0 +1,12 @@
+{
+ "name": "arun58-s22",
+ "prompt": "Image 1 shows the hero. Image 2 is an empty wide canvas: draw the same man at age 58 on it: the same face, grey hair and a grey and black full beard and moustache, a few gentle wrinkles near the eyes, the same thin silver chain, a soft dark navy casual shirt, relaxed retired look. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, warm natural light. Waist-up portrait on a plain warm cream background, calm neutral friendly expression, exactly two arms. No text, no extra objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:13:05.410Z",
+ "seconds": 30.2
+}

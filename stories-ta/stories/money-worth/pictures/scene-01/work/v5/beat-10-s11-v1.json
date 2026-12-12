@@ -1,0 +1,11 @@
+{
+ "name": "beat-10-s11",
+ "prompt": "Edit image 1. Keep exactly the same man: same face with the full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with the top button open and sleeves rolled to the elbows, flat 2D cartoon style with bold outlines and warm colours. Make the emotion clearly readable in his eyes, eyebrows and mouth. Sitting alone on a blue plastic chair eating from a steel plate, only the legs of standing people blurred around him. Emotion: lonely and hurt, head bowed, eyes lowered, shoulders sunk. No other people, no text, no extra objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:24:16.237Z",
+ "seconds": 24.2
+}

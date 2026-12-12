@@ -1,0 +1,11 @@
+{
+ "name": "beat-08-s11",
+ "prompt": "Keep exactly the same man from image 1: the same face with the full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with top button open and sleeves rolled to the elbows, flat 2D cartoon style with bold outlines, warm colours. Redraw as a close-up of his face and shoulders with a faint, quiet closed-mouth smile and heavy sad eyes, saying nothing, soft cream background.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:08:23.261Z",
+ "seconds": 22.7
+}

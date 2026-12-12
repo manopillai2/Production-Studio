@@ -1,0 +1,13 @@
+{
+ "name": "beat-03r-s22",
+ "prompt": "Edit image 1. Keep exactly the same man from image 1: the same face with the full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with rolled sleeves, flat 2D cartoon style. Image 2 is his wife and image 3 is his little daughter. Draw all three inside a car on a sunny Sunday drive: the man in the driver seat at left with both hands on the steering wheel, calm; his wife in the front passenger seat beside him smiling gently, wearing exactly the maroon saree with a thin gold border and the gold earrings from image 2; his little daughter, exactly ONE child, in the back seat in the middle, wearing exactly the yellow frock with white dots and the two ponytails with red ribbons from image 3. Palm trees through the windows. Keep each person looking exactly like their reference image. Only three people in total.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/nandhini-NEW-candidate.png",
+  "stories-ta/stories/money-worth/characters/masters/nila-NEW-candidate.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:13:47.222Z",
+ "seconds": 54.4
+}

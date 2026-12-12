@@ -1,0 +1,12 @@
+{
+ "name": "beat-06-s11",
+ "prompt": "Image 1 shows the reference woman. Image 2 is the scene to edit. Replace the face of the woman in image 2 with exactly the face of the woman in image 1: same face shape, eyes, nose, mouth, eyebrows, hair bun, big bindi and earrings. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/mother.png",
+  "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-06.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T16:27:58.997Z",
+ "seconds": 37.8
+}

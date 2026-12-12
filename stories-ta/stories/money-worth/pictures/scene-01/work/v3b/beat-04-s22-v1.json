@@ -1,0 +1,12 @@
+{
+ "name": "beat-04-s22",
+ "prompt": "Image 1 shows the reference man face. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, no glasses, full black beard and moustache, short black hair, medium fair wheatish skin colour on face, neck, ears and hands. Also dress him in a dark navy blue shirt with the top button open and sleeves rolled to the elbows, with a thin silver chain at the neck. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-face.png",
+  "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-04.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T17:39:57.464Z",
+ "seconds": 33.2
+}

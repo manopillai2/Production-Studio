@@ -1,0 +1,11 @@
+{
+ "name": "beat-02-s11",
+ "prompt": "Edit image 1. Keep exactly the same man from image 1: the same face with the full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with top button open and sleeves rolled, flat 2D cartoon style with bold outlines. Redraw as a medium shot from the waist up, standing in a plain small room with a window and a bookshelf, head slightly bowed, sad eyes looking down, hands clasped together in front of his chest. Do not add any other people or objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T22:05:24.286Z",
+ "seconds": 25.7
+}

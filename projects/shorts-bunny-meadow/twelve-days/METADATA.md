@@ -2,7 +2,7 @@
 
 Copy and paste each block into YouTube Studio. Nothing is published or scheduled; the user decides. Previews only so far (540x960); the 1080x1920 final render needs the user's explicit approval.
 
-**For every Short:** Audience = **Made for Kids: Yes**. Playlist: **The 12 Days of Christmas Shorts**. Category: Music or Education. Language: English. Replace `<FULL FILM LINK>` with the full film's link (not known, so it stays a placeholder). Hashtags: 3 visible, none of them asks anything of children; `#Shorts` is left out on purpose (the vertical format under 3 min is detected automatically; add it only if the user wants).
+**For every Short:** Audience = **Made for Kids: Yes**. Playlist: **The 12 Days of Christmas Shorts**. Category: Music or Education. Language: English. Replace `https://youtu.be/jG0Q5Ouh-V0` with the full film's link (not known, so it stays a placeholder). Hashtags: 3 visible, none of them asks anything of children; `#Shorts` is left out on purpose (the vertical format under 3 min is detected automatically; add it only if the user wants).
 
 **Facts used (only what is in the video):** the number n is sung (header "The nth day of Christmas, my true love sent to me, <gift>" and the countdown of gifts after it); a big colour number badge pops in the corner each time the number is sung; karaoke lyrics; Juno, Poppy and Bo with their toboggan in a snowy Christmas village; Pip the bunny only as a small end teaser in the last 2.6 s ("Sing with Pip! More songs on Bunny Meadow"), never as a character in the story. Short 1 (9.6 s) and Short 2 (11.2 s) are short because their verses are short.
 
@@ -45,7 +45,7 @@ A partridge in a pear tree.
 
 The big colour number 1 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -79,7 +79,7 @@ And a partridge in a pear tree.
 
 The big colour number 2 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -114,7 +114,7 @@ And a partridge in a pear tree.
 
 The big colour number 3 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -150,7 +150,7 @@ And a partridge in a pear tree.
 
 The big colour number 4 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -187,7 +187,7 @@ And a partridge in a pear tree.
 
 The big colour number 5 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -224,7 +224,7 @@ Two turtle doves,
 
 The big colour number 6 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -261,7 +261,7 @@ Three French hens,
 
 The big colour number 7 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -298,7 +298,7 @@ Four colly birds,
 
 The big colour number 8 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -335,7 +335,7 @@ Five gold rings,
 
 The big colour number 9 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -372,7 +372,7 @@ Six geese a-laying,
 
 The big colour number 10 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -409,7 +409,7 @@ Seven swans a-swimming,
 
 The big colour number 11 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids
@@ -446,7 +446,7 @@ Seven swans a-swimming,
 
 The big colour number 12 pops up each time it is sung, so little ones learn to count while they sing. The lyrics are on screen too.
 
-Watch the full film (all twelve days): <FULL FILM LINK>
+Watch the full film (all twelve days): https://youtu.be/jG0Q5Ouh-V0
 Bunny Meadow: nursery rhymes and Christmas songs for kids.
 
 #TwelveDaysOfChristmas #CountingSongs #ChristmasSongsForKids

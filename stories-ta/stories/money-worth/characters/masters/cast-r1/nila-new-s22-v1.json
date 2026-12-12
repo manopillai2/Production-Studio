@@ -1,0 +1,11 @@
+{
+ "name": "nila-new-s22",
+ "prompt": "Edit image 1. Keep exactly the same person: same face shape, eyes, nose, mouth, expression, hair, clothes, jewellery, framing, background and flat cartoon style. Change only the skin tone to a medium fair natural Indian wheatish tone, matching the hero of the story (a clean neat modern look), not pale, not pink, no heavy rosy cheek blush. Make the face look neat and good-looking for their age. Do not add any objects. The person is a sweet five year old girl.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/nila.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T17:32:36.655Z",
+ "seconds": 21.1
+}

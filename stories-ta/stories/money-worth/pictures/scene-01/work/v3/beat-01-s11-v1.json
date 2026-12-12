@@ -1,0 +1,13 @@
+{
+ "name": "beat-01-s11",
+ "prompt": "Image 1 shows the reference man full length and image 2 a close-up of his face. Image 3 is the scene to edit. Replace the man in image 3 with exactly this reference man: his face with no glasses, his full black beard and moustache, his hair, his medium fair wheatish skin, thin silver chain, and his outfit: a dark navy blue shirt with the top button open and sleeves rolled to the elbows, and dark blue jeans. Keep everything else in image 3 exactly unchanged: the framing and zoom, pose, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/arun-face.png",
+  "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-01.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T17:08:07.922Z",
+ "seconds": 57.4
+}

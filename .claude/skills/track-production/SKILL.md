@@ -2,6 +2,8 @@
 name: track-production
 description: Keep the status dashboard truthful - register every new production, map its folders/episodes, and verify the dashboard shows no UNTRACKED work. Use when a production starts, changes episode id, or is delivered, and before reporting status.
 ---
+**UPDATE 11 Dec 2026 (automatic discovery):** the dashboard no longer depends on `coverage.json` to notice a production. Any `projects/ep<N>-<name>/` or `logs/ep<N>-<name>/` folder is linked to its register row by title words (or episode number) and shown ACTIVE with the last line of its `EXECUTION-LOG.md`; the page refreshes when anything under `logs/` or `projects/` changes. A folder that matches no row appears as its own "NEW PRODUCTION" card. So: name the folder `ep<N>-<rhyme-title-words>` and keep `logs/<same name>/EXECUTION-LOG.md` current. `coverage.json` is still honoured and is only needed when a folder name does not contain the rhyme title.
+
 The dashboard (`node tools/dashboard/server.mjs`, http://localhost:5180) reads `registry/RHYME-STATUS.md` and scans the disk. It shows a red UNTRACKED banner for any `projects/` folder or `storage/media/previews|exports/episode-N` that `tools/dashboard/coverage.json` does not map to a rhyme. A hand-kept log (`docs/WORK-IN-PROGRESS.md`) can be stale; the disk cannot. Never report status from the log alone.
 
 **When a production starts (right after `new-rhyme` creates the folders):**

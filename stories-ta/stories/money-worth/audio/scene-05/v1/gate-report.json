@@ -1,0 +1,314 @@
+{
+ "made": "2026-12-11T19:17:27.677Z",
+ "retries_allowed": 2,
+ "ref_f0": 124,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.923,
+   "f0_median_hz": 123,
+   "duration_s": 19.63,
+   "numbers_expected": [
+    10,
+    5000
+   ],
+   "numbers_heard": [
+    10,
+    5000
+   ],
+   "issues": [],
+   "transcript": "உனக்கு அந்த வேலையிலேயே இருந்தா, சம்பளம் பெருசா ஏறாதுன்னு புரிய ஆரம்பிக்குது. புதுசா ஏதாவது கத்துக்கணும்னு நினைக்கிற. ஒரு கம்பியூடர் ட்ரேணிங் கோர்ஸ் பத்தி உன்னுடைய நண்பன் சொல்றான். அதுக்கு ஐந்தாயிரும் ரூபை கட்டணும். உன்னிடம் அப்பா அவ்வளவு காசி இல்லை. சரி, அப்பாயிடம் கேட்டு பார்க்கலாம் என்று போன் பண்டுகிறேன்."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.986,
+   "f0_median_hz": 131,
+   "duration_s": 7.68,
+   "numbers_expected": [
+    5000,
+    2
+   ],
+   "numbers_heard": [
+    2,
+    5000
+   ],
+   "issues": [],
+   "transcript": "அப்பா, ஒரு கோர்ஸ் படிக்கணும்பா, 5,000 ருபாய் தேவைப்படுது. இப்ப நீங்க கொடுத்தா, அடுத்த இரண்டு மாசத்துல திருப்பி கொடுத்துடுறேன்."
+  },
+  {
+   "id": 2,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.963,
+   "f0_median_hz": 132,
+   "duration_s": 5.46,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "இப்பு எதுக்குப்பா, அதெல்லாம் இருக்கிற வேலையை உழுங்கா பாரு, சம்பளம் வருது இல்ல?"
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.943,
+   "f0_median_hz": 120,
+   "duration_s": 3.41,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "இல்லைப்பா, இது படிச்சா, வேற நல்ல வேலைக்கு போக முடியும்."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.778,
+   "f0_median_hz": 108,
+   "duration_s": 3.16,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "இப்ப என்னிடம் காசி இல்லப்பா, அப்புறம் பார்க்கலாம்."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.956,
+   "f0_median_hz": 109,
+   "duration_s": 11.01,
+   "numbers_expected": [
+    20000
+   ],
+   "numbers_heard": [
+    20000
+   ],
+   "issues": [],
+   "transcript": "மீ சரின்னு சொல்லிட்டு போனை வைக்கிறேன் அடுத்த வாரம் கார்த்திக்குக்கு புதுசா ஒரு போன் வாங்கிக் கொடுத்திருக்கார்ன்னு அம்மா சொல்றாங்க இருபதாயிரம் ரூபாய் போன்"
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.93,
+   "f0_median_hz": 125,
+   "duration_s": 9.64,
+   "numbers_expected": [
+    20000,
+    5000
+   ],
+   "numbers_heard": [
+    5000,
+    20000
+   ],
+   "issues": [],
+   "transcript": "உனக்கு கோபம் வருது. அப்பாகிட்ட போன் பண்ணி கேட்கணும் நு தோனுது. அண்ணனுக்கு போன் வாங்க இருபதாயிரம் இருக்கு. எனக்கு படிக்க ஐந்தாயிரம் இல்லையா?"
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.961,
+   "f0_median_hz": 124,
+   "duration_s": 9.81,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஆனா, நீ போன் பண்ணலே, கொஞ்ச நேரம் கழிச்சு, இன்னொரு விஷயம் யோசிக்கிறேன். என்னுடைய வாழ்க்கை மாறணும்னா, அதுக்கு நான் ஏன் இன்னொருத்தர் காசுக்காக காத்திருக்கணும்?"
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.964,
+   "f0_median_hz": 126,
+   "duration_s": 12.12,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அடுத்த வாரத்திலிருந்து சணி, நியாயிற்று கிளமைகள்ல, பக்கத்துல இருக்கிற பசங்களுக்கு கம்பியூடர் க்ளாஸ் எடுக்க ஆரம்பிக்கிற. அதுல கொஞ்சம் கொஞ்சமா காசு சேர்த்து, அந்த கோர்ஸ்ல சேருற."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.977,
+   "f0_median_hz": 124,
+   "duration_s": 10.67,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "தினமும் ஆபிஸ் முடிச்சிட்டு ரூமுக்கு வந்து படிக்கிறேன். சில நாள் ரொம்ப அசதியா இருக்கும். படுத்து தூங்கலாம் என்று தோனும். ஆனாலும் உன்னால முடிஞ்ச அளவுக்கு தொடர்ந்து படிக்கிறேன்."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.973,
+   "f0_median_hz": 132,
+   "duration_s": 9.05,
+   "numbers_expected": [
+    22000,
+    14500,
+    22000
+   ],
+   "numbers_heard": [
+    14500,
+    22000
+   ],
+   "issues": [],
+   "transcript": "ஒரு சில மாதங்களுக்குப் பிறகு, புதுசா ஒரு வேலை கிடைக்கிது, 22,000 ரூபாய் சம்பளம், 14,500ல இருந்து 22,000."
+  },
+  {
+   "id": 11,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.96,
+   "f0_median_hz": 115,
+   "duration_s": 7,
+   "numbers_expected": [
+    7500
+   ],
+   "numbers_heard": [
+    7000,
+    7500
+   ],
+   "issues": [],
+   "transcript": "உனக்கு அது வெறும் 7500 ருபாய் அதிகம் கிடையாது. உன்னாலையும் முடியும்கிற நம்பிக்கை."
+  },
+  {
+   "id": 12,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.898,
+   "f0_median_hz": 128,
+   "duration_s": 6.66,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "அன்னிக்கு உன்னுடைய நோட்டு புத்தகத்தை கிரும்ப எடுக்கிற, விதி நம்பர் 2, உன் மேல நீயே முதலிடு பண்ணு."
+  },
+  {
+   "id": 13,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.909,
+   "f0_median_hz": 113,
+   "duration_s": 6.83,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உன்னுடைய அறிவு, திரமை, உடல் நல்லம், அனுபவம் இதெல்லாம் வளர வளர உன்னுடைய வாழ்க்கையும் வளரும்"
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.923,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.986,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.963,
+   "issues": []
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.943,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.778,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.956,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.93,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.961,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.964,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.977,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.973,
+   "issues": []
+  },
+  {
+   "id": 11,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.96,
+   "issues": []
+  },
+  {
+   "id": 12,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.898,
+   "issues": []
+  },
+  {
+   "id": 13,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.909,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

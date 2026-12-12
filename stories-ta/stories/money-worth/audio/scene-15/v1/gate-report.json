@@ -1,0 +1,231 @@
+{
+ "made": "2026-12-11T22:02:39.224Z",
+ "retries_allowed": 2,
+ "ref_f0": 116,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.903,
+   "f0_median_hz": 110,
+   "duration_s": 18.26,
+   "numbers_expected": [
+    15000,
+    20000,
+    100000,
+    5
+   ],
+   "numbers_heard": [
+    5,
+    15000,
+    20000,
+    100000
+   ],
+   "issues": [],
+   "transcript": "இந்த கதையில் வர்ற அருண் நீயாகவும் இருக்கலாம் இன்னைக்கு நீ 15,000 ரூபாய் சம்பாதிக்கலாம் 20,000 சம்பாதிக்கலாம் 1,00,000 சம்பாதிக்கலாம் இல்லை, இப்போதைக்கு வேலை இல்லாமக்கூட இருக்கலாம் உன்னுடைய நிலமை என்னவா இருந்தாலும் இந்த 5 விஷயத்தை மட்டும் நியாபகம் வச்சுக்கு."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.983,
+   "f0_median_hz": 118,
+   "duration_s": 10.84,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "விதி நம்பர் ஒன் உன்னோட சம்பளம் உன்னோட மதிப்பு கிடையாது. மத்தவங்க உன்னை எப்படி நடத்துறாங்கன்னு வச்சு உன்னோட மதிப்பை நீ முடிவு பண்ணாதே. உன்னை நீ மதிக்க கத்துக்கோ."
+  },
+  {
+   "id": 2,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.862,
+   "f0_median_hz": 114,
+   "duration_s": 14.17,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 2; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "விதி நம்பர் டூ உன் மேல நீயே முதலிடு பண்ணு. தொடர்ந்து புதுசா கத்துக்கோ. உன்னுடை திரமையை வளர்த்துக்கோ. உடம்பை பார்த்துக்கோ. இன்னைக்கு நீ கத்துக்கிற ஒரு விஷயம் நாளைக்கு உனக்கு ஒரு நல்ல வாய்ப்பை கொடுக்கலாம்."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.955,
+   "f0_median_hz": 124,
+   "duration_s": 14.42,
+   "numbers_expected": [
+    3
+   ],
+   "numbers_heard": [
+    3
+   ],
+   "issues": [],
+   "transcript": "விதி நம்பர் 3 பணத்தை சம்பாதிக்கிறதோட, அதை நிறுவகிக்கவும் கத்துக்கோ. தேவை இல்லாத கடனை குறை, அவசரத்துக்காக காசு சேர்த்துவை, குடும்பத்துக்கான பாதுகாப்பை ஏற்படுத்திக்கோ. எதிர்காலத்துக்காக புரிஞ்சு முதலீடு பண்ணு."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.874,
+   "f0_median_hz": 113,
+   "duration_s": 16.3,
+   "numbers_expected": [
+    4
+   ],
+   "numbers_heard": [
+    4
+   ],
+   "issues": [],
+   "transcript": "விதி நம்பர் 4 அந்தஸ்தைவிட நிம்மதியை தேர்ந்துடு. உனக்கு பிடிச்சதை வாங்குறதுல தப்பு கிடையாது. ஆனா மற்றவர்கள் உன்னை பார்த்து புராமைப்படணுங்குறதுக்காக உன்னுடைய வாழ்க்கையை சிக்கலாக்கிக்காதே. உன்னுடைய நேரம், குடும்பம், உடல் நலம், மன நிம்மதி, இதெல்லாமே மதிப்புள்ள சொத்துக்கள்தான்"
+  },
+  {
+   "id": 5,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.843,
+   "f0_median_hz": 122,
+   "duration_s": 23.72,
+   "numbers_expected": [
+    5
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 5; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "விதி நம்பர் மார் முடிந்த அளவுக்கு இன்னொருத்தரை மேலே தூக்கிவிடு. ஆனா அவருடைய சொய்யமரியாதையை ஒருபோதும் காயப்படுத்தாதே. இன்னைக்கு உன்கிட்டே இருக்கிற வாய்ப்பு நாளைக்கு இன்னொருத்தருக்கும் கிடைக்க நீ உதவி பண்ணலாம். அதுக்கு எப்போவுமே காசு தேவினு இல்ல. சில நேரம் ஒரு நல்ல வார்த்தை, ஒரு வேலை வாய்ப்பு, ஒரு வழிகாட்டுதல் இதுவே ஒருத்தருடை வாழ்க்கையை மாற்றலாம்."
+  },
+  {
+   "id": 6,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.808,
+   "f0_median_hz": 113,
+   "duration_s": 12.89,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "long_pause",
+     "detail": "1.2 s of silence inside the passage"
+    }
+   ],
+   "transcript": "ஒரு நாள் நீயும் நல்ல நிலமைக்கு வரலாம். உன்னுடைய கனவிலிருந்த வீட்டு வாங்கலாம். நீ ஆசைப்பட்ட காரை வாங்கலாம். உன்னுடைய குடும்பத்தை நல்லா பார்த்துக்கலாம். எல்லாமே நடக்கலாம்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.93,
+   "f0_median_hz": 116,
+   "duration_s": 20.74,
+   "numbers_expected": [
+    20
+   ],
+   "numbers_heard": [
+    20
+   ],
+   "issues": [],
+   "transcript": "ஆனா அப்படி ஒரு நாள் வரும்போது, நீ காசி இல்லாமல் கஷ்டப்பட்ட அந்த நாட்களை மட்டும் மறந்துடாதே. ஏன்னா, நீ இன்னைக்கு எந்த இடத்தில் இருக்கியோ, அந்த இடத்துக்கு வரணும் என்று ஆசைப்பட்டு, இன்னுருத்தன் எங்கேயோ கஷ்டப்பட்டுக்கொண்டு இருப்பான். அவனி பார்த்து சிரிக்காதே, அவனி தாழ்வா நினைக்காதே, உன்னால முடுஞ்சா அவனுக்கு ஒரு வாய்ப்பு கொடு."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.9,
+   "f0_median_hz": 128,
+   "duration_s": 9.56,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ எவ்வளவு சம்பாதித்தே என்கிறது மட்டும் உன்னுடைய வெற்றி கிடையாது. நீ சம்பாதித்த பிறகும் எப்படிப்பட்ட மனிஷனா இருந்தே என்கிறதுதான் உன்னுடைய உண்மையான வெற்றி."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.903,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.983,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.862,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.955,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.874,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.843,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.808,
+   "issues": [
+    "long_pause"
+   ]
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.93,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.9,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

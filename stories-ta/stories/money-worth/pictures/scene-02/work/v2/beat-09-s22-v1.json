@@ -1,0 +1,11 @@
+{
+ "name": "beat-09-s22",
+ "prompt": "Edit image 1. The same young man from image 1 (light stubble, tousled black hair, thin tired face, plain navy t-shirt). He sits on the floor of a tiny bare rented room on a thin mat, side view, eating a plain plate of rice with one side dish; a single bag and a folded bedsheet in the corner; minimal expression. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:46:09.464Z",
+ "seconds": 18.3
+}

@@ -1,0 +1,412 @@
+{
+ "made": "2026-12-11T20:17:38.245Z",
+ "retries_allowed": 2,
+ "ref_f0": 123,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.947,
+   "f0_median_hz": 123,
+   "duration_s": 8.87,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "ஒரு நாள் ராத்திரி நீயும் நந்தினியும் தூங்கிட்டு இருக்கீங்க. இரண்டு மணி இருக்கும். திடீரென்று உன்னுடைய போன் அடிக்கிறது. அம்மா கால் பண்றாங்க."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.94,
+   "f0_median_hz": 130,
+   "duration_s": 8.36,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அருண் அப்பாவுக்கு திடீரென்று நெஞ்சு வலிக்கிறதுப்பா. ஹாஸ்பிட்டலுக்கு கூட்டிட்டு வந்திருக்கும். எனக்கு என்ன பண்றதுனே தெரியலப்பா."
+  },
+  {
+   "id": 2,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.508,
+   "f0_median_hz": 121,
+   "duration_s": 4.61,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "weak_sentence",
+     "detail": "\"டாக்டர் என்ன சொன்னாங்க?\" only partly recognised (0.57)"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "ஹாஸ்பிட்டல்ல டாக்டர்"
+    }
+   ],
+   "transcript": "என்னமா ஆச்சி, எந்த hospitalல் இருக்கீங்க, doctor என்ன சொன்னாங்க,"
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.968,
+   "f0_median_hz": 125,
+   "duration_s": 15.1,
+   "numbers_expected": [
+    200000
+   ],
+   "numbers_heard": [
+    200000
+   ],
+   "issues": [],
+   "transcript": "நீ வேகமாய் எழுந்து உட்காருடை, நந்தினியும் எழுந்தெடுறா. அப்பாவுக்கு உடனடியா சிகிச்சை தேவைப்படுது. கிட்டத்தட்ட இரண்டு லட்சரூபாய் ஏர்பாடு பண்ட வேண்டிய நிலைமை. உனக்கு அப்ப இதுவுமே பெருசா யோசிக்க தோனல."
+  },
+  {
+   "id": 4,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.743,
+   "f0_median_hz": 149,
+   "duration_s": 6.23,
+   "numbers_expected": [
+    10
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    },
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 149 Hz against 123 Hz for the other passages"
+    }
+   ],
+   "transcript": "அம்மா, நீங்கள் காசைப்பத்தி கவலைப்படாதீங்க. டாக்டருக்கிட்ட பேசுங்க. நான் பார்த்துக்கிறேன்."
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.936,
+   "f0_median_hz": 111,
+   "duration_s": 2.3,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "போனை வச்சுட்டு நந்தினியைப் பார்க்கிற."
+  },
+  {
+   "id": 6,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.825,
+   "f0_median_hz": 156,
+   "duration_s": 6.06,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 156 Hz against 123 Hz for the other passages"
+    }
+   ],
+   "transcript": "நம்ம அவசரத்துக்காக சேர்த்து வைத்திருக்கிற காச் இருக்கு இல்லை, அதை அனுப்புங்க. அதுக்காகத்தானே சேர்த்து வைத்தோம்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.966,
+   "f0_median_hz": 112,
+   "duration_s": 19.29,
+   "numbers_expected": [
+    200000,
+    5000,
+    200000
+   ],
+   "numbers_heard": [
+    5000,
+    200000
+   ],
+   "issues": [],
+   "transcript": "நீ 2,00,000 ரூபாயை அனுப்புற. ஒரு காலத்தில் படிக்கிறதுக்கு 5,000 ரூபாய் கேட்டு நின்ன நீ. இன்னைக்கு உன்னுடைய அப்பாவோடு சிகிச்சைக்காக 2,00,000 ரூபாய் அனுப்பியிருக்க. ஆனா அந்த பழைய விஷயத்தை நீ இப்ப நினைவு படுத்தல. அப்பா நல்லபடியா வீட்டுக்கு வரணும். அதுதான் உனக்கு முக்கியமா இருக்கு."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.932,
+   "f0_median_hz": 132,
+   "duration_s": 13.4,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "சிகிச்சை முடிஞ்சி அப்பா கொஞ்சு கொஞ்சுமா குணமாக்கிறார். நீ அவரை பார்க்க, ஊருக்கு போற. ஒரு நாள் இரண்டு பேரும் தனியா உட்கார்ந்திருக்கும்போது, அப்பா உன்கிட்ட பேச ஆரம்பிக்கிறார்."
+  },
+  {
+   "id": 9,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.958,
+   "f0_median_hz": 123,
+   "duration_s": 4.18,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அருண் முன்னாடி உன்னை நிறைய தடவு கஷ்டப்பிடுத்தியிருக்கேன்லப்பா."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.889,
+   "f0_median_hz": 117,
+   "duration_s": 1.37,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ அவரைப் பார்க்கிற."
+  },
+  {
+   "id": 11,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.956,
+   "f0_median_hz": 128,
+   "duration_s": 11.35,
+   "numbers_expected": [
+    5000,
+    200000
+   ],
+   "numbers_heard": [
+    5000,
+    200000
+   ],
+   "issues": [],
+   "transcript": "உன்னை உன்னுடைய அண்ணன் கூட ஒப்பிட்டு பேசியிருக்கேன். உனக்கு ஐந்தாயிரும் ரூபாய் கொடுக்கக்கூட யோசிச்சிருக்கேன். ஆனா நீ இன்னைக்கு எனக்காக ரெண்டு லட்சரூபாய் கொடுத்திருக்க."
+  },
+  {
+   "id": 12,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.875,
+   "f0_median_hz": 118,
+   "duration_s": 1.62,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "என்னை மன்னித்துடுப்பா."
+  },
+  {
+   "id": 13,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.817,
+   "f0_median_hz": 118,
+   "duration_s": 1.79,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ அப்பாவுடைய கையைப் பிடிக்கிறாய்."
+  },
+  {
+   "id": 14,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.868,
+   "f0_median_hz": 156,
+   "duration_s": 4.61,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 156 Hz against 123 Hz for the other passages"
+    }
+   ],
+   "transcript": "என்னப்பா, இதெல்லாம் இப்ப பேசிட்டிருக்கீங்க, நீங்க நல்லா இருந்தா போதும்."
+  },
+  {
+   "id": 15,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.784,
+   "f0_median_hz": 162,
+   "duration_s": 6.14,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 162 Hz against 123 Hz for the other passages"
+    }
+   ],
+   "transcript": "அப்பா உன்னுடைய கையை இருக்கமா பிடிச்சுக்கிறார். நீ எதுவும் பேசாமல் அவருடைய பக்கத்திலேயே உட்கார்ந்திருக்க."
+  },
+  {
+   "id": 16,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.911,
+   "f0_median_hz": 116,
+   "duration_s": 6.74,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "சில நேரம் வாழ்க்கையில் நம்மை ஜெயிச்சிட்டோம் என்று நிறுவிக்க, நம்மை கஷ்டப்படுத்தினவங்களை திருப்பி கஷ்டப்படுத்தணும் என்று அவசியம் இல்லை."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.947,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.94,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.508,
+   "issues": [
+    "weak_sentence",
+    "possibly_missing_words"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.968,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.743,
+   "issues": [
+    "number",
+    "voice_change"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.936,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.825,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.966,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.932,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.958,
+   "issues": []
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.889,
+   "issues": []
+  },
+  {
+   "id": 11,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.956,
+   "issues": []
+  },
+  {
+   "id": 12,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.875,
+   "issues": []
+  },
+  {
+   "id": 13,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.817,
+   "issues": []
+  },
+  {
+   "id": 14,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.868,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 15,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.784,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 16,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.911,
+   "issues": []
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

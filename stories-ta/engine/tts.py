@@ -32,7 +32,15 @@ async def main():
     out = []
     for i, s in enumerate(sentences):
         f = os.path.join(outdir, f"{i:03}.mp3")
-        await edge_tts.Communicate(s, voice, rate=rate).save(f)
+        for attempt in range(6):  # the Microsoft service sometimes closes the connection (throttling): wait and retry
+            try:
+                await edge_tts.Communicate(s, voice, rate=rate).save(f)
+                break
+            except Exception as e:  # noqa: BLE001
+                if attempt == 5:
+                    raise
+                print(f"[tts] sentence {i + 1}: {type(e).__name__}, retry {attempt + 1} in {3 * (attempt + 1)} s", flush=True)
+                await asyncio.sleep(3 * (attempt + 1))
         out.append({"text": s, "file": f})
         print(f"[tts] {i + 1}/{len(sentences)}")
     json.dump(out, open(os.path.join(outdir, "sentences.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)

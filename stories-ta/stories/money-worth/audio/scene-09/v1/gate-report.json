@@ -1,0 +1,333 @@
+{
+ "made": "2026-12-11T20:30:48.953Z",
+ "retries_allowed": 2,
+ "ref_f0": 119,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "fail",
+   "take_used": "try2",
+   "score": -1.005,
+   "f0_median_hz": 119,
+   "duration_s": 15.62,
+   "numbers_expected": [
+    68000,
+    120000,
+    200008,
+    14500,
+    300000
+   ],
+   "numbers_heard": [
+    8,
+    14500,
+    68000,
+    120000,
+    200000,
+    300000
+   ],
+   "issues": [
+    {
+     "severity": "fail",
+     "kind": "number",
+     "detail": "expected 200008; the recogniser heard [200000]"
+    },
+    {
+     "severity": "review",
+     "kind": "weak_sentence",
+     "detail": "\"உன்னோட சம்பளம் அறுபத்தெட்டாயிரத்துல இருந்து ஒரு லட்சத்து இரு\" only partly recognised (0.44)"
+    },
+    {
+     "severity": "fail",
+     "kind": "missing_sentence",
+     "detail": "\"அப்புறம் ரெண்டு லட்சம்.\" was mostly not recognised (0.33)"
+    },
+    {
+     "severity": "fail",
+     "kind": "missing_words",
+     "detail": "9 words not recognised: அறுபத்தெட்டாயிரத்துல லட்சத்து இருபதாயிரம் ரெண்டு லட்சம் பதினாலாயிரத்து ஐநூறு மூணு"
+    }
+   ],
+   "transcript": "வருஷங்கள் போகுது. உன்னோட சம்பளம் 68,000ல இருந்து 1,20,000 ஆகுது. அப்புறம் 2,00,000. 8 வருஷத்துக்கு முன்னாடி 14,500 வாங்கிட்டு இருந்த நீ, இன்னைக்கு மாசம் 3,00,000 ரூபாய் சம்பாதிக்கிற."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.941,
+   "f0_median_hz": 120,
+   "duration_s": 9.98,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நந்தினிக்கும் உனக்கும் நிலா என்ற அழகான பெண்ணு பிறந்திருக்கா, உங்களுக்கு மசதியான வீடி இருக்கு, காரி இருக்கு, ஒரெளவுக்கு நல்ல சேமிப்பும் இருக்கு."
+  },
+  {
+   "id": 2,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.709,
+   "f0_median_hz": 123,
+   "duration_s": 13.14,
+   "numbers_expected": [
+    4000000
+   ],
+   "numbers_heard": [
+    40,
+    100000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 4000000; the recogniser heard no clear number"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "நாப்பது"
+    }
+   ],
+   "transcript": "ஒரு நாள் ஆபிஸ்ல உன்னுடைய நண்பன் புதுசா ஒரு பெரிய கார் வாங்கியிருக்கான் அதை பார்த்ததும் உனக்கும் ஆசை வருது வீட்டுக்கு வந்து அந்த காரோட விளை எல்லாம் பான்லைன்ல பார்க்கிறேன் 40 லட்ச ரூபாய்"
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.924,
+   "f0_median_hz": 124,
+   "duration_s": 14.59,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உனக்கு அதை வாங்க முடியாதுன்னு இல்லை, EMIல வாங்க முடியும் அந்த காரை எடுத்துட்டு ஊருக்கு போனா எல்லாரும் உன்னை எப்படி பார்ப்பாங்கன்னு கர்ப்பனை பண்ணி பார்க்குறே மாமாவெல்லாம் பார்த்தா என்ன சொல்வாரு, அருண் என்னமா வளந்துட்டான்னு சொல்வாரு இல்ல"
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.905,
+   "f0_median_hz": 109,
+   "duration_s": 5.97,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நந்தனி உன்னுடைய போனை பார்த்துட்டு கேட்கிறா. என்னங்க, கார் பார்க்கிறீங்களா? ஆமா நந்து, நல்லா இருக்கு இல்ல?"
+  },
+  {
+   "id": 5,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.902,
+   "f0_median_hz": 119,
+   "duration_s": 13.48,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நல்லாத்தான் இருக்கு, ஆனா நமக்கிட்டே இருக்கிற கார் நல்லா போய்ட்டு தானே இருக்கு, உங்களுக்கு இந்த கார் ரொம்ப பிடிச்சிருக்கா, இல்லை இதை வாங்கினா மத்தவங்க நம்மை பெரிசா நினைப்பாங்கன்னு ஆசை பட்டுறீங்கலா,"
+  },
+  {
+   "id": 6,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.824,
+   "f0_median_hz": 114,
+   "duration_s": 15.96,
+   "numbers_expected": [
+    10
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "நீ உடனே பதில் சொல்லல, அந்த கேள்வி உனக்குள் எங்கேயோ போய் தங்குது. அன்னைக்கு ராத்திரி நிலாவோட விளையாடிட்டு இருக்கும்போது, இதைப்பற்றி யோசிக்கிறேன். அவள் உன்னிடம் ஒரு காரும் கேட்கல. அவளுக்கு நீ பக்கத்தில் உட்கார்ந்து விளையாடினாலே, அவ்வளவு சந்தோஷம்."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.894,
+   "f0_median_hz": 110,
+   "duration_s": 11.78,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஒரு பெரிய கார் வாங்கிறதுக்காக, இன்னும் அதிக நேரம் வேலை பார்த்து, கடம் கட்டிக்கிட்டு, குடும்பத்தோட இருக்கிற நேரத்தை குறைக்கணுமா? உனக்கு தேவையானது உண்மையிலேயே அந்த காரா?"
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.906,
+   "f0_median_hz": 130,
+   "duration_s": 16.47,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ அந்த காரை இப்போதைக்கு வாங்க வேண்டாம் என்று முடிவு பண்ற. கார் வாங்குவது தப்புன்னு இல்ல. உனக்கு உண்மையாவே பிடிச்சிருந்து, உன்னுடைய வசதிக்கு ஏற்ற மாதிரி இருந்தா, வாங்கலாம். ஆனால் இன்னொருவர் கண்ணில, பெரிய ஆளா தெரியணும்கிற ஒரே காரணத்துக்காக, உன்னுடைய நிம்மதியை வித்திடக் கூடாது."
+  },
+  {
+   "id": 9,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.792,
+   "f0_median_hz": 106,
+   "duration_s": 7.34,
+   "numbers_expected": [
+    4
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 4; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "நீ உன்னுடைய நோட்டுப் புத்தகத்தில் நாலாவது விதியை எழுதுற. விதி நம்பர் பரித் அந்தஸ்தைவிட நிம்மதியை தேர்ந்தடு."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.738,
+   "f0_median_hz": 115,
+   "duration_s": 4.35,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "உன்னுடைய வாழ்க்கையை நீ வாழணும் மற்றவர்கள் பார்ப்பதற்காக வாழக்கூடாது"
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "fail",
+   "score": -1.453,
+   "issues": [
+    "number",
+    "missing_sentence",
+    "missing_sentence",
+    "missing_words"
+   ]
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.941,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.709,
+   "issues": [
+    "number",
+    "possibly_missing_words"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.924,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.905,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.902,
+   "issues": []
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.824,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.894,
+   "issues": []
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.906,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.792,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.738,
+   "issues": []
+  },
+  {
+   "id": 0,
+   "take": "try1",
+   "verdict": "fail",
+   "score": -1.023,
+   "issues": [
+    "number",
+    "weak_sentence",
+    "missing_sentence",
+    "missing_words"
+   ]
+  },
+  {
+   "id": 0,
+   "take": "try2",
+   "verdict": "fail",
+   "score": -1.005,
+   "issues": [
+    "number",
+    "weak_sentence",
+    "missing_sentence",
+    "missing_words"
+   ]
+  },
+  {
+   "id": 0,
+   "take": "split",
+   "verdict": "fail",
+   "score": -1.443,
+   "issues": [
+    "number",
+    "missing_sentence",
+    "missing_sentence",
+    "missing_words"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

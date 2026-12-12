@@ -1,0 +1,12 @@
+{
+ "name": "nandhini58-s55",
+ "prompt": "Image 1 shows his wife. Image 2 is an empty plain cream canvas: draw the same woman at age 58 on it, waist-up, the same face and bindi, long black plait with a grey streak, a few soft wrinkles, gold earrings, a simple maroon cotton saree with a thin gold border, calm gentle expression, plain flat cream background with nothing behind her, exactly two arms. No ghost, faint or double figures. No text. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/nandhini-NEW-candidate.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 55,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:24:31.385Z",
+ "seconds": 30.2
+}

@@ -1,0 +1,12 @@
+{
+ "name": "beat-05-s44",
+ "prompt": "Image 1 is a jolly uncle (thick moustache, grey hair, gold chain, cream shirt, white veshti). Image 2 is an empty wide canvas: draw a brand new wide scene on it. Scene: on the veranda of a village house with a carved wooden pillar and a tiled roof edge, the uncle on the left spreads both arms wide in a laughing welcome, looking exactly like image 1, clean clothes, no stains; on the right a man stands seen fully FROM BEHIND, facing away from the camera toward the uncle: short black hair, a dark navy shirt with rolled sleeves, blue jeans, his face and beard not visible at all, no glasses. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/uncle.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 44,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:16:53.438Z",
+ "seconds": 30.2
+}

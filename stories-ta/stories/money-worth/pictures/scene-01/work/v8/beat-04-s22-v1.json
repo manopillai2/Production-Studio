@@ -1,0 +1,12 @@
+{
+ "name": "beat-04-s22",
+ "prompt": "Image 1 shows the hero from image 1 (full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy shirt with the top button open and sleeves rolled to the elbows, jeans). Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: wide-medium shot, he stands beside a parked grey hatchback at the front gate of his parents village home at golden hour: a tiled red-roof house with a carved wooden pillar on the veranda, an open door showing a brass lamp and a framed deity picture, a palm tree, low golden sun. A gentle glad smile, one hand lightly on the car door. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. No text, no extra people, no extra objects unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:56:01.037Z",
+ "seconds": 30.2
+}

@@ -1,0 +1,679 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு அந்த வேலையிலேயே இருந்தா சம்பளம் பெருசா ஏறாதுன்னு புரிய ஆரம்பிக்குது. புதுசா ஏதாவது கத்துக்கணும்னு நினைக்கிற. ஒரு கம்ப்யூட்டர் ட்ரெயினிங் கோர்ஸ் பத்தி உன்னோட நண்பன் சொல்றான். அதுக்கு ஐந்தாயிரம் ரூபாய் கட்டணும். உன்கிட்ட அப்ப அவ்வளவு காசு இல்ல. சரி, அப்பாகிட்ட கேட்டுப் பார்க்கலாம்னு போன் பண்ற.",
+   "joins": [
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 20,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 24,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 29,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 30,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "matter-of-fact setup, everyday thinking",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend explaining how things were going. The money detail is said plainly, without weight.",
+    "words": [
+     "relaxed",
+     "casual",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the call begins",
+    "fixed": false
+   },
+   "words": 36,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    6,
+    7,
+    8
+   ],
+   "speaker": "Arun",
+   "text": "“அப்பா, ஒரு கோர்ஸ் படிக்கணும்பா. ஐந்தாயிரம் ரூபாய் தேவைப்படுது. இப்ப நீங்க கொடுத்தா அடுத்த ரெண்டு மாசத்துல திருப்பிக் கொடுத்துடுறேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "polite, slightly hesitant request",
+   "native": {
+    "direction": "Relaxed, casual and continuous, an ordinary phone request with a touch of politeness. Asking, not pleading.",
+    "words": [
+     "polite",
+     "casual",
+     "hopeful"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the father replies",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "speaker": "father",
+   "text": "“இப்ப எதுக்குப்பா அதெல்லாம்? இருக்கிற வேலையை ஒழுங்கா பாரு. சம்பளம் வருதுல்ல?”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "dismissive, offhand",
+   "native": {
+    "direction": "Casual and continuous, brushing the idea aside without any anger. Offhand rather than harsh.",
+    "words": [
+     "offhand",
+     "casual",
+     "dismissive"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "quick reply",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    12
+   ],
+   "speaker": "Arun",
+   "text": "“இல்லப்பா, இது படிச்சா வேற நல்ல வேலைக்குப் போக முடியும்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "gently insisting",
+   "native": {
+    "direction": "Relaxed and continuous, gently explaining once more. Earnest without pushing.",
+    "words": [
+     "earnest",
+     "gentle",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the father closes it",
+    "fixed": false
+   },
+   "words": 8,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    13,
+    14
+   ],
+   "speaker": "father",
+   "text": "“இப்ப என்கிட்ட காசு இல்லப்பா. அப்புறம் பார்க்கலாம்.”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "flat refusal, closing the topic",
+   "native": {
+    "direction": "Casual and continuous, a flat everyday refusal that ends the conversation. No drama.",
+    "words": [
+     "flat",
+     "brief",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "back to the narrator",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    15,
+    16,
+    17
+   ],
+   "speaker": "narrator",
+   "text": "நீ சரின்னு சொல்லிட்டு போனை வைக்கிற. அடுத்த வாரம் கார்த்திக்குக்கு புதுசா ஒரு போன் வாங்கிக் கொடுத்திருக்காருன்னு அம்மா சொல்றாங்க. இருபதாயிரம் ரூபாய் போன்.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "time jumps to the next week"
+    },
+    {
+     "after_word": 14,
+     "kind": "emotional",
+     "keep_ms": 450,
+     "why": "let the listener sense the comparison before the figure lands"
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.45,
+    "why": "the brother gets a 20,000 phone while 5,000 for studies was refused"
+   },
+   "feeling": "quiet sting",
+   "native": {
+    "direction": "Starts relaxed and casual, then the last short line is said plainly and a little slower, letting the hurt sit underneath. Understated.",
+    "words": [
+     "quiet",
+     "stung",
+     "plain"
+    ]
+   },
+   "after": {
+    "ms": 600,
+    "kind": "reflection",
+    "why": "the author fixed this pause (600 ms)",
+    "fixed": true
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "speaker": "narrator",
+   "text": "உனக்குக் கோவம் வருது. அப்பாகிட்ட போன் பண்ணி கேட்கணும்னு தோணுது. “அண்ணனுக்கு போன் வாங்க இருபதாயிரம் இருக்கு. எனக்குப் படிக்க ஐந்தாயிரம் இல்லையா?”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "conflict",
+    "intensity": 0.5,
+    "why": "anger at the unfair treatment within the family"
+   },
+   "feeling": "rising, held-back anger",
+   "native": {
+    "direction": "Continuous, with restrained frustration coming through in the imagined question. Felt, not shouted.",
+    "words": [
+     "frustrated",
+     "restrained",
+     "tense"
+    ]
+   },
+   "after": {
+    "ms": 650,
+    "kind": "reflection",
+    "why": "a beat before the turn: he doesn't call",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    22,
+    23,
+    24
+   ],
+   "speaker": "narrator",
+   "text": "ஆனா நீ போன் பண்ணல. கொஞ்ச நேரம் கழிச்சு இன்னொரு விஷயம் யோசிக்கிற. “என்னோட வாழ்க்கை மாறணும்னா, அதுக்கு நான் ஏன் இன்னொருத்தர் காசுக்காகக் காத்திருக்கணும்?”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "anger gives way to thought"
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.55,
+    "why": "he decides not to depend on anyone else"
+   },
+   "feeling": "calm resolve",
+   "native": {
+    "direction": "Calmer and steady, the anger settling into a quiet, clear thought. The question is said with resolve, understated.",
+    "words": [
+     "calm",
+     "resolved",
+     "steady"
+    ]
+   },
+   "after": {
+    "ms": 600,
+    "kind": "reflection",
+    "why": "the author fixed this pause (600 ms)",
+    "fixed": true
+   },
+   "words": 19,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    25,
+    26,
+    27
+   ],
+   "speaker": "narrator",
+   "text": "அடுத்த வாரத்திலிருந்து சனி, ஞாயிற்றுக்கிழமைகள்ல பக்கத்துல இருக்கிற பசங்களுக்கு கம்ப்யூட்டர் கிளாஸ் எடுக்க ஆரம்பிக்கிற. அதுல கொஞ்சம் கொஞ்சமா காசு சேர்த்து அந்தக் கோர்ஸ்ல சேருற.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "practical, moving forward",
+   "native": {
+    "direction": "Relaxed, casual and continuous, simply telling what you started doing. Light and easy.",
+    "words": [
+     "relaxed",
+     "practical",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "next part of the routine",
+    "fixed": false
+   },
+   "words": 19,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    28,
+    29,
+    30,
+    31
+   ],
+   "speaker": "narrator",
+   "text": "தினமும் ஆபீஸ் முடிச்சுட்டு ரூமுக்கு வந்து படிக்கிற. சில நாள் ரொம்ப அசதியா இருக்கும். படுத்துத் தூங்கலாம்னு தோணும். ஆனாலும் உன்னால முடிஞ்ச அளவுக்கு தொடர்ந்து படிக்கிற.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "tired but steady",
+   "native": {
+    "direction": "Relaxed, casual and continuous, with a hint of everyday tiredness. Honest and unhurried.",
+    "words": [
+     "casual",
+     "steady",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "time skips ahead",
+    "fixed": false
+   },
+   "words": 20,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    32,
+    33,
+    34
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு சில மாசங்களுக்குப் பிறகு புதுசா ஒரு வேலை கிடைக்குது. இருபத்திரெண்டாயிரம் ரூபாய் சம்பளம். பதினாலாயிரத்து ஐநூறுல இருந்து இருபத்திரெண்டாயிரம்!",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.5,
+    "why": "the effort pays off with a real salary jump"
+   },
+   "feeling": "quiet joy",
+   "native": {
+    "direction": "Warm and continuous, a gentle lift of happiness on the salary lines. Pleased, not shouting.",
+    "words": [
+     "warm",
+     "pleased",
+     "bright"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "moving to what it meant",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 11,
+   "lines": [
+    35,
+    36
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு அது வெறும் ஏழாயிரத்து ஐநூறு ரூபாய் அதிகம் கிடையாது. உன்னாலயும் முடியும்ங்கிற நம்பிக்கை.",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "emotional",
+     "keep_ms": 500,
+     "why": "a beat before the real meaning: self-belief"
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.55,
+    "why": "the raise means confidence in himself"
+   },
+   "feeling": "quiet pride and belief",
+   "native": {
+    "direction": "Softer and sincere, the final words carrying quiet conviction. Understated.",
+    "words": [
+     "sincere",
+     "soft",
+     "proud"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "let the meaning settle",
+    "fixed": false
+   },
+   "words": 11,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 12,
+   "lines": [
+    37,
+    38
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு உன்னோட நோட்டுப் புத்தகத்தைத் திரும்ப எடுக்கிற. விதி நம்பர் 2: உன் மேல நீயே முதலீடு பண்ணு.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the action to the rule itself"
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.5,
+    "why": "the second rule of the story"
+   },
+   "feeling": "clear, deliberate",
+   "native": {
+    "direction": "Casual on the notebook line, then the rule is said clearly and firmly, like a friend sharing something that matters. Not preachy.",
+    "words": [
+     "clear",
+     "firm",
+     "sincere"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "the author fixed this pause (800 ms)",
+    "fixed": true
+   },
+   "words": 14,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 13,
+   "lines": [
+    39,
+    40
+   ],
+   "speaker": "narrator",
+   "text": "உன்னோட அறிவு, திறமை, உடல்நலம், அனுபவம்... இதெல்லாம் வளர வளர உன்னோட வாழ்க்கையும் வளரும்.",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.45,
+    "why": "closing thought of the scene"
+   },
+   "feeling": "warm conviction",
+   "native": {
+    "direction": "The list flows easily in one breath, then the closing line is warm and assured. Understated, not motivational-speaker.",
+    "words": [
+     "warm",
+     "assured",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "end of scene",
+    "fixed": false
+   },
+   "words": 11,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into narration blocks around a short phone exchange, with each speaker's lines kept together and the routine of teaching and studying told casually. The real moments are the 20,000-rupee phone sting, the quiet resolve not to wait for anyone's money, the salary jump and its meaning, and the second rule with its closing line.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

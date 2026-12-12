@@ -1,0 +1,581 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "speaker": "narrator",
+   "text": "இந்தக் கதையில வர்ற அருண் நீயாகவும் இருக்கலாம். இன்னைக்கு நீ பதினைந்தாயிரம் ரூபாய் சம்பாதிக்கலாம். இருபதாயிரம் சம்பாதிக்கலாம். ஒரு லட்சம் சம்பாதிக்கலாம். இல்ல, இப்போதைக்கு வேலை இல்லாமகூட இருக்கலாம். உன்னோட நிலைமை என்னவா இருந்தாலும், இந்த அஞ்சு விஷயத்தை மட்டும் ஞாபகம் வச்சுக்கோ.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 16,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 20,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from listing possible situations to the point: whatever yours is, remember these five"
+    },
+    {
+     "after_word": 24,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy, friendly opening, drawing the listener in",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend turning to you and saying this could be your story, rolling through the salary figures lightly without stopping at each one.",
+    "words": [
+     "relaxed",
+     "friendly",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "moving into the first rule",
+    "fixed": false
+   },
+   "words": 31,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    6,
+    7,
+    8
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 1 உன்னோட சம்பளம் உன்னோட மதிப்பு கிடையாது. மத்தவங்க உன்னை எப்படி நடத்துறாங்கன்னு வச்சு உன்னோட மதிப்பை நீ முடிவு பண்ணாதே. உன்னை நீ மதிக்கக் கத்துக்கோ.",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.4,
+    "why": "the core message of the whole story, salary is not worth"
+   },
+   "feeling": "quiet conviction",
+   "native": {
+    "direction": "Conversational and warm, with a quiet, settled conviction on the first rule; understated, like a friend saying something they truly believe, not preaching.",
+    "words": [
+     "sincere",
+     "steady",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "next rule",
+    "fixed": false
+   },
+   "words": 22,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 2 உன் மேல நீயே முதலீடு பண்ணு. தொடர்ந்து புதுசா கத்துக்கோ. உன்னோட திறமையை வளர்த்துக்கோ. உடம்பைப் பார்த்துக்கோ. இன்னைக்கு நீ கத்துக்கிற ஒரு விஷயம் நாளைக்கு உனக்கு ஒரு நல்ல வாய்ப்பைக் கொடுக்கலாம்.",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "practical, encouraging advice",
+   "native": {
+    "direction": "Relaxed, casual and continuous, the short tips running together as one friendly piece of advice, ending with an easy, hopeful lift.",
+    "words": [
+     "casual",
+     "encouraging",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "next rule",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 3 பணத்தைச் சம்பாதிக்கிறதோட, அதை நிர்வகிக்கவும் கத்துக்கோ. தேவையில்லாத கடனைக் குறை. அவசரத்துக்காக காசு சேர்த்து வை. குடும்பத்துக்கான பாதுகாப்பை ஏற்படுத்திக்கோ. எதிர்காலத்துக்காக புரிஞ்சு முதலீடு பண்ணு.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 14,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "sensible, down-to-earth",
+   "native": {
+    "direction": "Relaxed, casual and continuous, practical money advice said plainly like a friend over tea, the list flowing as one thought.",
+    "words": [
+     "practical",
+     "casual",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "next rule",
+    "fixed": false
+   },
+   "words": 22,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 4 அந்தஸ்தைவிட நிம்மதியைத் தேர்ந்தெடு. உனக்குப் பிடிச்சதை வாங்குறதுல தப்பு கிடையாது. ஆனா மத்தவங்க உன்னைப் பார்த்துப் பொறாமைப்படணும்ங்கிறதுக்காக உன்னோட வாழ்க்கையைச் சிக்கலாக்கிக்காதே. உன்னோட நேரம், குடும்பம், உடல்நலம், மனநிம்மதி... இதெல்லாமே மதிப்புள்ள சொத்துக்கள்தான்.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 18,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "shifts from the warning to naming what really counts"
+    },
+    {
+     "after_word": 20,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 21,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 22,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 23,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "gentle, a little wry about showing off",
+   "native": {
+    "direction": "Relaxed, casual and continuous, with a light knowing tone about buying things to impress others, then softening naturally on the list of real treasures.",
+    "words": [
+     "relaxed",
+     "wry",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "last rule",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 5 உன்னால முடிஞ்ச அளவுக்கு இன்னொருத்தரை மேலே தூக்கிவிடு. ஆனா அவரோட சுயமரியாதையை ஒருபோதும் காயப்படுத்தாதே. இன்னைக்கு உன்கிட்ட இருக்கிற வாய்ப்பு நாளைக்கு இன்னொருத்தருக்கும் கிடைக்க நீ உதவி பண்ணலாம். அதுக்கு எப்பவுமே காசு தேவைன்னு இல்ல. சில நேரம் ஒரு நல்ல வார்த்தை, ஒரு வேலை வாய்ப்பு, ஒரு வழிகாட்டுதல்... இதுவே ஒருத்தரோட வாழ்க்கையை மாற்றலாம்.",
+   "joins": [
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the rule itself to how you can actually help"
+    },
+    {
+     "after_word": 23,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 28,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 33,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 36,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 38,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.3,
+    "why": "lifting others without hurting their dignity, the story's heart"
+   },
+   "feeling": "warm, kind",
+   "native": {
+    "direction": "Conversational and continuous with a soft warmth, the care for another person's dignity coloring it gently; understated, never sermon-like.",
+    "words": [
+     "warm",
+     "kind",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 450,
+    "kind": "transition",
+    "why": "moving to the imagined future",
+    "fixed": false
+   },
+   "words": 43,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு நாள் நீயும் நல்ல நிலைமைக்கு வரலாம். உன்னோட கனவுல இருந்த வீட்டை வாங்கலாம். நீ ஆசைப்பட்ட காரை வாங்கலாம். உன்னோட குடும்பத்தை நல்லா பார்த்துக்கலாம். எல்லாமே நடக்கலாம்.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 14,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 18,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.2,
+    "why": "a light, hopeful picture of the good days ahead"
+   },
+   "feeling": "hopeful, easy",
+   "native": {
+    "direction": "Relaxed, casual and continuous, painting the good future with a small hopeful smile, the dreams flowing together without stops.",
+    "words": [
+     "hopeful",
+     "easy",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "the 'but' follows naturally",
+    "fixed": false
+   },
+   "words": 21,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "speaker": "narrator",
+   "text": "ஆனா அப்படி ஒரு நாள் வரும்போது, நீ காசில்லாம கஷ்டப்பட்ட அந்த நாட்களை மட்டும் மறந்துடாதே. ஏன்னா நீ இன்னைக்கு எந்த இடத்துல இருக்கியோ, அந்த இடத்துக்கு வரணும்னு ஆசைப்பட்டு இன்னொருத்தன் எங்கேயோ கஷ்டப்பட்டுக்கிட்டு இருப்பான். அவனைப் பார்த்து சிரிக்காதே. அவனைத் தாழ்வா நினைக்காதே. உன்னால முடிஞ்சா அவனுக்கு ஒரு வாய்ப்புக் கொடு.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "emotional",
+     "keep_ms": 550,
+     "why": "let the memory of the hard days land before explaining why"
+    },
+    {
+     "after_word": 17,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 25,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 28,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 31,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.45,
+    "why": "remembering your own struggling days and the person still struggling"
+   },
+   "feeling": "tender, earnest",
+   "native": {
+    "direction": "Still conversational, but quieter and more earnest, the memory of hard days giving it a soft weight; restrained, like a friend speaking from experience.",
+    "words": [
+     "tender",
+     "earnest",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "let the plea sink in before the closing line",
+    "fixed": false
+   },
+   "words": 38,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    41,
+    42
+   ],
+   "speaker": "narrator",
+   "text": "நீ எவ்வளவு சம்பாதிச்சேங்கிறது மட்டும் உன்னோட வெற்றி கிடையாது. நீ சம்பாதிச்ச பிறகும் எப்படிப்பட்ட மனுஷனா இருந்தேங்கிறதுதான் உன்னோட உண்மையான வெற்றி.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from what success is not to what it really is"
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.55,
+    "why": "the closing statement of the story"
+   },
+   "feeling": "calm, firm conclusion",
+   "native": {
+    "direction": "Calm and grounded, a firm but understated closing thought said directly to you, letting the last words settle without drama.",
+    "words": [
+     "calm",
+     "firm",
+     "sincere"
+    ]
+   },
+   "after": {
+    "ms": 1200,
+    "kind": "reflection",
+    "why": "end of the scene, let the message rest",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The opening possibilities and the 'remember these five' line form one passage, each rule with its explanation is one passage, and the closing reflections are grouped into the future dream, the reminder not to forget hard days, and the final statement. Real moments are reserved for rule 1, a light warmth in rule 5, the remembered struggle with its one emotional silence, and the concluding line; rules 2 to 4 stay casual.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

@@ -1,0 +1,12 @@
+{
+ "name": "beat-06-s11",
+ "prompt": "Image 1 shows a mother (red bindi, hair in a bun, gold earrings, green saree with a white border, gold bangles, chain); keep her exactly, but her skin a medium fair natural wheatish tone. Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: she stands in the veranda doorway of a village house holding a steel bowl of white payasam with both hands, a gentle warm smile, looking toward someone off-frame; behind her an open door and a kitchen with steel vessels; evening light. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. No text, no extra people, no extra objects unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/mother.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:58:11.187Z",
+ "seconds": 34.9
+}

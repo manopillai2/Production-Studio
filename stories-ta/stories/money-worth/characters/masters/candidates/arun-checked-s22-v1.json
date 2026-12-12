@@ -1,0 +1,11 @@
+{
+ "name": "arun-checked-s22",
+ "prompt": "Edit image 1: keep exactly the same man, the same face shape, eyes, eyebrows, nose, round black glasses, short black hair, expression, framing, background and flat cartoon style. Make only these changes: the skin tone slightly fairer, a medium warm brown that is lighter than now but still clearly brown, not pale or pink; a neat gentle short beard along the jaw and chin and a gentle soft moustache joined to it; and change his shirt into a collared full-sleeve button-up shirt with a blue and white check pattern, sleeves down to the wrist. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T16:42:44.964Z",
+ "seconds": 21.5
+}

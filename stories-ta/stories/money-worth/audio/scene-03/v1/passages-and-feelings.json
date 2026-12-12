@@ -1,0 +1,660 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "speaker": "narrator",
+   "text": "சில மாசங்கள் கழிச்சு தீபாவளி வருது. வீட்டுல எல்லாருக்கும் ஏதாவது வாங்கிட்டுப் போகணும்னு ஆசைப்படுற. உன்கிட்ட பெரிய சேமிப்பு எதுவும் கிடையாது. இருந்தாலும் அம்மாவுக்கு ஒரு புடவை, அப்பாவுக்கு ஒரு சட்டை வாங்குற. அதை எடுத்துட்டு சந்தோஷமா ஊருக்குப் போற.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 19,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 23,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "light, warm festive anticipation",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend telling a story; a small easy warmth on the festival shopping, nothing dramatic.",
+    "words": [
+     "relaxed",
+     "warm",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "moves from your preparations to the brother's arrival",
+    "fixed": false
+   },
+   "words": 29,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "speaker": "narrator",
+   "text": "உன் அண்ணன் கார்த்திக்கும் அன்னைக்கு வீட்டுக்கு வரான். அவனும் அம்மாவுக்கு ஒரு புடவை வாங்கிட்டு வந்திருக்கான். எட்டாயிரம் ரூபாய் கொடுத்து வாங்கியிருக்கான்.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 11,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "matter-of-fact, the price quietly noted",
+   "native": {
+    "direction": "Relaxed, casual and continuous; the price is mentioned plainly, letting the listener notice it on their own.",
+    "words": [
+     "casual",
+     "plain",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "into the mother's reaction",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    8,
+    9
+   ],
+   "speaker": "அம்மா",
+   "text": "“அடடா! என்ன அழகா இருக்கு கார்த்திக்! எவ்வளவு காசுடா இதுக்கு?”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "the mother's delighted, slightly gushing praise for the elder son"
+   },
+   "feeling": "delighted, fond",
+   "native": {
+    "direction": "Natural and conversational, with a bright fond delight in it; keep it light and believable, no acting.",
+    "words": [
+     "delighted",
+     "fond",
+     "natural"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "quick reply follows",
+    "fixed": false
+   },
+   "words": 8,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    10,
+    11
+   ],
+   "speaker": "கார்த்திக்",
+   "text": "“எட்டாயிரம்மா. உனக்குப் பிடிக்கும்னு நினைச்சேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "pride",
+    "intensity": 0.2,
+    "why": "a small easy pride in the expensive gift"
+   },
+   "feeling": "casually pleased with himself",
+   "native": {
+    "direction": "Easy and conversational, a faint satisfied pride under a casual tone; understated.",
+    "words": [
+     "casual",
+     "pleased",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "back to the narrator painting the room",
+    "fixed": false
+   },
+   "words": 4,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    12,
+    13
+   ],
+   "speaker": "narrator",
+   "text": "அம்மா அந்தப் புடவையை எல்லார்கிட்டயும் காட்டிட்டு இருக்காங்க. நீ வாங்கிட்டு வந்த புடவையையும் அவங்ககிட்ட கொடுக்கிற.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "ordinary, a little hopeful",
+   "native": {
+    "direction": "Relaxed, casual and continuous, simply describing what is happening in the house.",
+    "words": [
+     "relaxed",
+     "casual",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "your words follow directly",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    14
+   ],
+   "speaker": "அருண்",
+   "text": "“அம்மா, நானும் உனக்கு ஒண்ணு வாங்கிட்டு வந்திருக்கேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "simple, gently hopeful",
+   "native": {
+    "direction": "Plain and conversational, a soft hopeful offering said simply, not pleading.",
+    "words": [
+     "simple",
+     "gentle",
+     "hopeful"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "the mother answers at once",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    15,
+    16
+   ],
+   "speaker": "அம்மா",
+   "text": "“சரிப்பா, அங்க வை. அப்புறம் பார்க்கிறேன்.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "distracted, offhand",
+   "native": {
+    "direction": "Casual and offhand, said in passing without much attention; the dismissal lives in how ordinary it sounds.",
+    "words": [
+     "offhand",
+     "distracted",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "your quiet response",
+    "fixed": false
+   },
+   "words": 5,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    17
+   ],
+   "speaker": "narrator",
+   "text": "நீயும் சரின்னு சொல்லிட்டு அதை அங்க வைக்கிற.",
+   "joins": [],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.4,
+    "why": "your gift is set aside without a look"
+   },
+   "feeling": "quietly let down",
+   "native": {
+    "direction": "Still conversational, a touch slower and softer, the disappointment felt but left unspoken.",
+    "words": [
+     "quiet",
+     "subdued",
+     "understated"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "let the small hurt land before the meal scene",
+    "fixed": false
+   },
+   "words": 6,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    18,
+    19
+   ],
+   "speaker": "narrator",
+   "text": "கொஞ்ச நேரத்துல சொந்தக்காரங்க எல்லாரும் சாப்பிட உட்காருறாங்க. அப்ப உன்னோட மாமா உன்கிட்ட சம்பளம் பத்தி கேட்கிறாரு.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "ordinary family meal",
+   "native": {
+    "direction": "Relaxed, casual and continuous, setting the meal scene like an everyday detail.",
+    "words": [
+     "relaxed",
+     "casual",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 250,
+    "kind": "transition",
+    "why": "the uncle's question follows",
+    "fixed": false
+   },
+   "words": 13,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    20,
+    21
+   ],
+   "speaker": "மாமா",
+   "text": "“என்னப்பா அருண், இன்னும் அந்தப் பதினாலாயிரத்து ஐநூறுதானா? இந்தக் காலத்துல அதை வச்சு எப்படி குடும்பம் நடத்தப் போற?”",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.45,
+    "why": "your salary is mocked in front of the family"
+   },
+   "feeling": "casually condescending",
+   "native": {
+    "direction": "Conversational and loose, a careless condescension in front of others; no exaggerated sneer.",
+    "words": [
+     "condescending",
+     "casual",
+     "careless"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "the laughter follows",
+    "fixed": false
+   },
+   "words": 14,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    22
+   ],
+   "speaker": "narrator",
+   "text": "பக்கத்துல இருந்த சில பேர் சிரிக்கிறாங்க.",
+   "joins": [],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.5,
+    "why": "people laugh at you"
+   },
+   "feeling": "stung",
+   "native": {
+    "direction": "Plain and conversational, a little quieter, letting the sting sit in the simple statement.",
+    "words": [
+     "quiet",
+     "stung",
+     "plain"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "another voice piles on",
+    "fixed": false
+   },
+   "words": 5,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 11,
+   "lines": [
+    23,
+    24
+   ],
+   "speaker": "family member",
+   "text": "“நானும் சொல்லிட்டுதான் இருக்கேன். அண்ணனைப் பார்த்து இவனும் முன்னேறணும்ல.”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.55,
+    "why": "being compared with the elder brother in front of everyone"
+   },
+   "feeling": "complaining, comparing",
+   "native": {
+    "direction": "Casual, a mildly complaining tone, said as if it were obvious; restrained.",
+    "words": [
+     "complaining",
+     "casual",
+     "comparing"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "the author fixed this pause (700 ms)",
+    "fixed": true
+   },
+   "words": 7,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 12,
+   "lines": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "speaker": "narrator",
+   "text": "நீ எதுவுமே பேசல. தலையைக் குனிஞ்சு சாப்பிடுற. உனக்குக் கோவம் வருது. ஆனா அந்தக் கோவத்தை யார்கிட்ட காட்டுறதுன்னு தெரியல.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 5,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from your outward silence to the anger inside"
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "humiliation",
+    "intensity": 0.6,
+    "why": "swallowed anger with nowhere to go"
+   },
+   "feeling": "silent, helpless anger",
+   "native": {
+    "direction": "Conversational but lower and heavier, the anger held in rather than shown; understated.",
+    "words": [
+     "heavy",
+     "restrained",
+     "helpless"
+    ]
+   },
+   "after": {
+    "ms": 500,
+    "kind": "transition",
+    "why": "time moves to after the meal",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 13,
+   "lines": [
+    29
+   ],
+   "speaker": "narrator",
+   "text": "சாப்பிட்டு முடிச்சதும் வீட்டோட ஒரு மூலையில இருந்த அந்தப் பழைய பிளாஸ்டிக் சேர்ல போய் உட்காருற.",
+   "joins": [],
+   "moment": null,
+   "feeling": "withdrawn, quiet",
+   "native": {
+    "direction": "Relaxed, casual and continuous, a little quieter, simply describing where you go to sit.",
+    "words": [
+     "quiet",
+     "continuous",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "into your own thoughts",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 14,
+   "lines": [
+    30,
+    31,
+    32
+   ],
+   "speaker": "அருண்",
+   "text": "“நான் என்ன தப்பு பண்ணேன்? சம்பளம் கம்மியா வாங்குறது அவ்வளவு பெரிய தப்பா? என்னால முடிஞ்சதைதானே வீட்டுக்குப் பண்றேன்?”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.65,
+    "why": "hurt self-questioning after being belittled"
+   },
+   "feeling": "hurt, questioning",
+   "native": {
+    "direction": "Inward and conversational, like thinking aloud; the hurt colours it softly without breaking into drama.",
+    "words": [
+     "hurt",
+     "inward",
+     "soft"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "the author fixed this pause (1000 ms)",
+    "fixed": true
+   },
+   "words": 14,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 15,
+   "lines": [
+    33
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு உன்னை விட உன்னோட சம்பளத்தைத்தான் எல்லாரும் பார்த்தாங்கன்னு உனக்குத் தோணுது.",
+   "joins": [],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.55,
+    "why": "you feel you were seen only as your salary"
+   },
+   "feeling": "quiet painful realisation",
+   "native": {
+    "direction": "Calm and conversational, slightly slower, letting the realisation settle plainly without underlining it.",
+    "words": [
+     "calm",
+     "reflective",
+     "understated"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "scene closes on the realisation",
+    "fixed": false
+   },
+   "words": 9,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into relaxed narration passages (festival shopping, the brother's arrival, the meal) with each spoken quote kept as its own short passage, honouring the two author-fixed pauses after the comparison and after your questions. The real moments are the set-aside gift, the public mockery of your salary and the comparison with your brother, and the closing realisation that everyone saw your salary instead of you.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

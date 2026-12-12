@@ -1,0 +1,19 @@
+{
+ "_update_11Dec2026": "FINAL Arun look chosen by the author: characters/masters/arun.png (ARUN-FINAL.md): no glasses, medium fair wheatish skin, full black beard and moustache, silver chain, ring, dark navy shirt top button open sleeves rolled, dark blue jeans. Early-life pictures use a younger rougher reference (arun-young). The other characters are being matched to this look; the old stages below are superseded for Arun.",
+ "_status": "PROPOSED by Claude after reading all 15 scenes; locked only after the author approves the character sheets. Same clothes from first to last appearance. Age shown by 1-2 marks only, never by a costume change.",
+ "style": "flat 2D cartoon, bold outlines, warm Tamil Nadu feel (style/style.json), no writing in pictures except the single words listed in the visual plan",
+ "main": [
+  {"id": "arun", "name": "Arun", "role": "hero ('you')", "look": "medium build, short black hair, warm brown skin, kind tired eyes", "clothes": "teal half-sleeve shirt, dark grey trousers, black belt, plain black shoes", "stages": {"young (flashbacks, scenes 2-6)": "clean shaven", "adult (scenes 1, 7-13, 11-12 present day)": "light stubble + thin black glasses", "age 58 (scene 14)": "same glasses, grey hair and grey stubble"}},
+  {"id": "nandhini", "name": "Nandhini", "role": "wife, schoolteacher", "look": "slim, long black plait, small red bindi, gentle smile", "clothes": "maroon cotton saree with a thin gold border, small gold stud earrings", "stages": {"58": "grey streak in the plait"}},
+  {"id": "father", "name": "Father (Appa)", "role": "traditional, proud, later regretful", "look": "thin, grey hair, grey moustache, vibhuti line on forehead", "clothes": "white full-sleeve shirt, white veshti"},
+  {"id": "mother", "name": "Mother (Amma)", "role": "loving, unaware, later regretful", "look": "plump, hair in a bun, big kumkum, kind eyes", "clothes": "green cotton saree with a white border"},
+  {"id": "uncle", "name": "Uncle (Mama)", "role": "enthusiastic, status-minded, not a villain", "look": "round belly, thick black moustache, loud friendly face", "clothes": "light brown half-sleeve shirt, white veshti, gold chain"},
+  {"id": "nila", "name": "Nila", "role": "Arun's daughter, about 5-6", "look": "two ponytails with red ribbons, round cheeks", "clothes": "yellow frock with white dots"}
+ ],
+ "supporting_one_scene": [
+  {"id": "satish", "name": "Satish", "scene": 4, "look": "friend, round glasses, short beard", "clothes": "grey t-shirt, blue jeans"},
+  {"id": "murugan", "name": "Murugan", "scene": 10, "look": "office security guard, 50s, thin moustache, tired kind eyes", "clothes": "grey guard shirt, navy trousers, cap"},
+  {"id": "prakash", "name": "Prakash", "scene": 11, "look": "young relative, about 22, nervous", "clothes": "light blue checked shirt, black trousers"}
+ ],
+ "not_drawn": ["Karthik (one line: shown by a saree and a phone in the frame)", "relatives and crowds (shown as shadows, feet, laughter shapes or a zoom on Arun)", "the street cleaner in scene 13 (back view, small, far)"]
+}

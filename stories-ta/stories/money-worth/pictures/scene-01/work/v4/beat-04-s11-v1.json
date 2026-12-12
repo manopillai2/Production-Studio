@@ -1,0 +1,11 @@
+{
+ "name": "beat-04-s11",
+ "prompt": "Edit image 1. Redraw him standing beside an open car door in front of a small village house with palm trees, a tired thoughtful look, one hand on the car roof. No other people.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:06:37.408Z",
+ "seconds": 27.2
+}

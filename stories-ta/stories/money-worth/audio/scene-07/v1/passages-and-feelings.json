@@ -1,0 +1,610 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "நாட்கள் போகுது. நீ தொடர்ந்து படிக்கிற, வேலை மாறுற, உன்னோட திறமையை வளர்த்துக்கிற. ஒரு கட்டத்துல உன்னோட சம்பளம் அறுபத்தெட்டாயிரம் ரூபாயா உயருது.",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small intake after the time-skip opener"
+    },
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "natural breath before the salary jump"
+    }
+   ],
+   "moment": null,
+   "feeling": "easy montage of time passing and growth",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend quickly filling in how the years went by; the list of efforts rolls together without stopping.",
+    "words": [
+     "relaxed",
+     "flowing",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "next thought: what the raise feels like",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "speaker": "narrator",
+   "text": "முதல் முறையா உனக்குக் கொஞ்சம் வசதியா வாழ முடியுதுன்னு தோணுது. புதுசா ஒரு போன் வாங்குற, வீட்டுக்கு நல்ல டிவி வாங்குற, சோஃபா வாங்குற. இதுவரைக்கும் வாங்க முடியாத பொருட்களை ஒவ்வொண்ணா வாங்க ஆரம்பிக்கிற. சில பொருட்களை EMI-ல வாங்குற.",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small breath before the shopping list"
+    },
+    {
+     "after_word": 11,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "list done, summary follows"
+    },
+    {
+     "after_word": 24,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small aside about EMI"
+    }
+   ],
+   "moment": {
+    "type": "happiness",
+    "intensity": 0.25,
+    "why": "first taste of comfort, a light pleased glow"
+   },
+   "feeling": "light, pleased, a little indulgent",
+   "native": {
+    "direction": "Relaxed and continuous, with a light smile in the voice as the purchases tumble out one after another; keep it understated, the EMI line said almost offhand.",
+    "words": [
+     "pleased",
+     "easy",
+     "light"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "the mood is about to turn",
+    "fixed": false
+   },
+   "words": 29,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "speaker": "narrator",
+   "text": "ஆரம்பத்துல எல்லாமே நல்லாத்தான் போகுது. ஆனா சில மாசங்கள் கழிச்சு ஒரு விஷயம் கவனிக்கிற. சம்பளம் ஏறியிருக்கு. ஆனா மாசக் கடைசியில கையில காசு இல்ல.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "shift from 'all good' to the catch"
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "setting up the two short contrasting lines"
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "short pairing of salary up / money gone"
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.35,
+    "why": "the quiet discovery that more salary hasn't meant more money"
+   },
+   "feeling": "quiet puzzlement turning into mild letdown",
+   "native": {
+    "direction": "Casual and continuous at first, then the two short salary lines land plainly with a slight drop of disappointment, kept understated and conversational.",
+    "words": [
+     "puzzled",
+     "plain",
+     "understated"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "move into the conversation with Nandhini",
+    "fixed": false
+   },
+   "words": 19,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு நாள் பேங்க் அக்கவுண்ட்டை பார்த்துட்டு நந்தினிகிட்ட சொல்ற. “என்ன நந்து, முன்னாடி இருபத்திரெண்டாயிரம் வாங்கும்போதுகூட காசு இருந்த மாதிரி இருக்கு. இப்ப அறுபத்தெட்டாயிரம் வாங்குறேன். ஆனா எதுவுமே மிச்சமிருக்க மாட்டேங்குது.”",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "into the spoken line"
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 15,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "then versus now"
+    },
+    {
+     "after_word": 18,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "before the frustrated conclusion"
+    }
+   ],
+   "moment": {
+    "type": "disappointment",
+    "intensity": 0.4,
+    "why": "honest bewildered frustration shared with his wife"
+   },
+   "feeling": "bewildered, mildly frustrated, talking to someone close",
+   "native": {
+    "direction": "Casual and natural, like venting to your spouse at home; a touch of bewildered frustration in the quote, never dramatic.",
+    "words": [
+     "bewildered",
+     "frank",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "Nandhini answers",
+    "fixed": false
+   },
+   "words": 23,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    15,
+    16,
+    17
+   ],
+   "speaker": "நந்தினி",
+   "text": "“நம்ம சம்பளம் மட்டும் ஏறலங்க. நம்ம செலவும் ஏறியிருக்கு. ஒண்ணு பண்ணலாம், இந்த மாசத்துல இருந்து எல்லாச் செலவையும் எழுதிப் பார்ப்போம்.”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from naming the problem to proposing a plan"
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "calm, practical, gently sensible",
+   "native": {
+    "direction": "Relaxed, casual and continuous; calm and practical, a gentle matter-of-fact reply with a small lift when suggesting the plan.",
+    "words": [
+     "calm",
+     "practical",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "scene moves to that night",
+    "fixed": false
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    18,
+    19,
+    20
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு ராத்திரி ரெண்டு பேரும் உட்கார்ந்து கணக்குப் பார்க்கிறீங்க. வாடகை, சாப்பாடு, EMI, வீட்டுக்கு அனுப்புற காசு, தேவையில்லாமல் வாங்கின பொருட்கள் எல்லாத்தையும் எழுதுறீங்க.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "before the list"
+    },
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "ordinary evening, sitting and listing",
+   "native": {
+    "direction": "Relaxed, casual and continuous; the list of expenses rolls out in one easy run, like someone ticking items off a page.",
+    "words": [
+     "relaxed",
+     "steady",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "leads into the realisation",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    21,
+    22
+   ],
+   "speaker": "narrator",
+   "text": "அப்பதான் உனக்குப் புரியுது. அதிகமா சம்பாதிக்கிறதும், அந்தப் பணத்தை ஒழுங்கா நிர்வகிக்கிறதும் ரெண்டு வேற விஷயங்கள்.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small beat before the insight"
+    },
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.5,
+    "why": "the core insight of the scene dawns"
+   },
+   "feeling": "quiet clarity",
+   "native": {
+    "direction": "Conversational and unhurried; a quiet sense of something clicking, said simply and clearly without preaching.",
+    "words": [
+     "clear",
+     "thoughtful",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "let the insight sink in",
+    "fixed": false
+   },
+   "words": 12,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    23,
+    24,
+    25
+   ],
+   "speaker": "narrator",
+   "text": "“நாளைக்கு திடீர்னு ஏதாவது பிரச்சினை வந்தா என்ன பண்ணுவோம்? அதுக்காகவாவது கொஞ்சம் காசு தனியா எடுத்து வைக்கணும்ல?” நீ தலையாட்டுற.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "question then its follow-up"
+    },
+    {
+     "after_word": 12,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "back from her words to your silent nod"
+    }
+   ],
+   "moment": null,
+   "feeling": "gentle, sensible concern; simple agreement",
+   "native": {
+    "direction": "Relaxed, casual and continuous; the questions asked gently and sensibly, then the nod told plainly in an easy narrator tone.",
+    "words": [
+     "gentle",
+     "sensible",
+     "easy"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "moves into the changes they make",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "speaker": "narrator",
+   "text": "அந்த நாள்ல இருந்து சம்பளம் வந்தவுடனே ஒரு பகுதியை சேமிப்புக்கு எடுத்து வைக்க ஆரம்பிக்கிறீங்க. தேவையில்லாத கடனைக் குறைக்கிறீங்க. அவசரத்துக்காக ஒரு தனி சேமிப்பு, குடும்பத்துக்கு தேவையான இன்சூரன்ஸ், எதிர்காலத்துக்கான நீண்டகால முதலீடு... ஒவ்வொண்ணா திட்டமிட ஆரம்பிக்கிறீங்க.",
+   "joins": [
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "next step"
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "before the list of plans"
+    },
+    {
+     "after_word": 17,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 20,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 23,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "trailing list resolves into the summary"
+    }
+   ],
+   "moment": null,
+   "feeling": "steady, quietly constructive",
+   "native": {
+    "direction": "Relaxed, casual and continuous; a steady, quietly purposeful run through the changes, the list flowing as one picture.",
+    "words": [
+     "steady",
+     "relaxed",
+     "purposeful"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "into writing the rule",
+    "fixed": false
+   },
+   "words": 27,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 9,
+   "lines": [
+    31,
+    32
+   ],
+   "speaker": "narrator",
+   "text": "நீ உன்னோட நோட்டுப் புத்தகத்துல மூணாவது விதியை எழுதுற. விதி நம்பர் 3: சம்பாதிக்கிற பணத்தைவிட, அதை எப்படி நிர்வகிக்கிறேங்கிறது முக்கியம்.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "from the act of writing to the rule itself"
+    },
+    {
+     "after_word": 9,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "small beat after the rule number"
+    },
+    {
+     "after_word": 11,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.5,
+    "why": "the scene's rule, stated plainly"
+   },
+   "feeling": "calm conviction",
+   "native": {
+    "direction": "Easy narration into the notebook, then the rule read with calm, clear conviction, understated rather than preachy.",
+    "words": [
+     "clear",
+     "calm",
+     "firm"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "the author fixed this pause (700 ms)",
+    "fixed": true
+   },
+   "words": 16,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 10,
+   "lines": [
+    33,
+    34,
+    35
+   ],
+   "speaker": "narrator",
+   "text": "சம்பளம் அதிகமா இருக்கிறதால மட்டும் பணக்காரனா ஆகிட முடியாது. கடனைப் புரிஞ்சு, சேமிப்பை வளர்த்து, எதிர்காலத்துக்காக ஒழுங்கா திட்டமிடும்போதுதான் பணம் உனக்கு ஒரு பாதுகாப்பைக் கொடுக்கும்.",
+   "joins": [
+    {
+     "after_word": 6,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "statement then explanation"
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 10,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.45,
+    "why": "closing takeaway of the scene"
+   },
+   "feeling": "warm, settled wisdom",
+   "native": {
+    "direction": "Like a friend leaning in to share what really matters; warm, grounded and continuous, the final clause landing gently rather than dramatically.",
+    "words": [
+     "grounded",
+     "warm",
+     "sincere"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "end of scene, let the message settle",
+    "fixed": false
+   },
+   "words": 19,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into eleven passages following the arc of the raise, the spending, the empty account, the talk with Nandhini, the night of accounts and the new plan, each spoken in one natural breath-flow. The few real moments are the light pleasure of buying, the quiet disappointment and frustration over the empty account, the realisation that earning and managing differ, and Rule 3 with its concluding lesson; the rest is relaxed and casual.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

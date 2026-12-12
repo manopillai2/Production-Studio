@@ -1,0 +1,14 @@
+{
+ "name": "nila-master-s61",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Close-up of the face and shoulders, front view. a 5 year old Tamil girl, round cheeks, big bright eyes, two ponytails tied with red ribbons, yellow frock with white dots, cheerful. plain light cream background, no text, no letters, no watermark, no signature, exactly one person",
+ "seed": 61,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T05:02:29.644Z",
+ "seconds": 9.1,
+ "sha256": "3e924da1815a2bb49c38aa9ea543933452f449ffa323413268a15ac1dcbe6003",
+ "approval": "not approved"
+}

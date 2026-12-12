@@ -1,0 +1,11 @@
+{
+ "name": "satish-s22",
+ "prompt": "Draw a new man: Satish, a friendly office colleague about 30 years old, round glasses, short neat beard, short black hair, plain grey t-shirt and blue jeans, medium fair wheatish skin, honest encouraging face. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, warm natural light. Waist-up portrait on a plain warm cream background, calm neutral friendly expression, exactly two arms. No text, no extra objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:10:37.067Z",
+ "seconds": 30.3
+}

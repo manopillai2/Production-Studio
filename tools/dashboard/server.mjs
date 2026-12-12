@@ -77,26 +77,62 @@ function newestMp4(dir, depth = 0) {
   return t;
 }
 let discCache = null, discAt = 0;
-function discover() {
-  if (discCache && Date.now() - discAt < 20000) return discCache;
-  const cov = COV(), act = {}, deliv = {}, untracked = [];
-  const bump = (n, t) => { if (t > (act[n] || 0)) act[n] = t; };
-  for (const f of fs.readdirSync(path.join(ROOT, 'projects'), { withFileTypes: true })) {
-    if (!f.isDirectory() || cov.ignore.includes(f.name)) continue;
-    const t = newest(path.join(ROOT, 'projects', f.name));
-    if (cov.folders[f.name]) bump(cov.folders[f.name], t); else untracked.push({ kind: 'project folder', name: f.name, last: t });
+// ---- automatic linking (11 Dec 2026): a production is found on disk even when nobody listed it in coverage.json ----
+const epNums = (txt) => { const out = []; for (const m of String(txt).matchAll(/(\d+)(?:\s*-\s*(\d+))?/g)) { const a = +m[1], b = m[2] ? +m[2] : a; for (let i = a; i <= b && i < a + 30; i++) out.push(i); } return out; };
+const words = (t) => String(t).toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((w) => w && !['hq', 'new', 'the', 'a', 'and', 'of', 'v2', 'v3', 'final'].includes(w));
+// folder "ep54-my-little-home-new" -> { eps:[54], slug:['my','little','home'] }
+function folderInfo(name) { const m = name.match(/^ep([\d-]+?)-(?=[a-z])/i); return { eps: m ? epNums(m[1]) : [], slug: words(name.replace(/^ep[\d-]+-?/i, '').replace(/-/g, ' ')) }; }
+function matchRow(name, rows) {
+  const fi = folderInfo(name); let best = null, score = 0;
+  for (const r of rows) {
+    const tw = new Set(words(r['Rhyme title'])); if (!fi.slug.length) break;
+    const hit = fi.slug.filter((w) => tw.has(w)).length;
+    if (hit === fi.slug.length && hit >= 2 && hit > score) { best = r; score = hit; }
   }
+  if (!best) best = rows.find((r) => fi.eps.length && fi.eps.some((e) => epNums(r['Episode']).includes(e))) || null;
+  return best ? +best['#'] : null;
+}
+const hasFile = (dir, re, depth = 0) => { try { return fs.readdirSync(dir, { withFileTypes: true }).some((e) => (e.isDirectory() ? depth < 3 && hasFile(path.join(dir, e.name), re, depth + 1) : re.test(e.name))); } catch { return false; } };
+function lastLogLine(folder) {
+  try { const l = fs.readFileSync(path.join(ROOT, 'logs', folder, 'EXECUTION-LOG.md'), 'utf8').split(/\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith('#')); return (l.pop() || '').replace(/^[-*]\s*/, '').replace(/[`*]/g, '').slice(0, 220); } catch { return ''; }
+}
+function discover(rows = []) {
+  if (discCache && Date.now() - discAt < 5000) return discCache;
+  const cov = COV(), act = {}, deliv = {}, untracked = [], prod = {}, fresh = [];
+  const bump = (n, t) => { if (t > (act[n] || 0)) act[n] = t; };
+  const epRow = { ...cov.episodes };                       // episode number -> rhyme #
+  const P = path.join(ROOT, 'projects'), LG = path.join(ROOT, 'logs');
+  const names = new Set(fs.readdirSync(P, { withFileTypes: true }).filter((f) => f.isDirectory()).map((f) => f.name));
+  try { for (const f of fs.readdirSync(LG, { withFileTypes: true })) if (f.isDirectory() && /^ep\d/i.test(f.name)) names.add(f.name); } catch {}
+  for (const name of names) {
+    if (cov.ignore.includes(name)) continue;
+    const fi = folderInfo(name);
+    // every place this production writes to: its project folder, its log folder, the learnings of its episodes
+    let t = Math.max(newest(path.join(P, name)), newest(path.join(LG, name)), ...fi.eps.map((e) => newest(path.join(LG, 'learnings', 'episode-' + e))), 0);
+    let n = cov.folders[name], auto = false;
+    if (!n) { n = matchRow(name, rows); auto = !!n; }
+    if (n) {
+      bump(n, t);
+      if (auto) fi.eps.forEach((e) => { if (!epRow[e]) epRow[e] = n; });
+      if (!prod[n] || t > prod[n].last) prod[n] = { folder: name, last: t, auto, eps: fi.eps, log: lastLogLine(name) };
+    } else if (/^ep\d/i.test(name)) fresh.push({ folder: name, last: t, eps: fi.eps, log: lastLogLine(name), title: fi.slug.map((w) => w[0].toUpperCase() + w.slice(1)).join(' ') });
+    else untracked.push({ kind: 'project folder', name, last: t });
+  }
+  const evid = {};                                          // rhyme # (or fresh folder) -> furthest stage proved by files of an auto-linked episode
   for (const base of ['previews', 'exports']) {
     const b = path.join(ROOT, 'storage/media', base);
     if (!fs.existsSync(b)) continue;
     for (const f of fs.readdirSync(b, { withFileTypes: true })) {
       const m = f.name.match(/^episode-(\d+)$/); if (!m || !f.isDirectory()) continue;
-      const t = newest(path.join(b, f.name));
-      if (base === 'exports' && cov.episodes[m[1]]) { const dv = newestMp4(path.join(b, f.name)); if (dv > (deliv[cov.episodes[m[1]]] || 0)) deliv[cov.episodes[m[1]]] = dv; }
-      if (cov.episodes[m[1]]) bump(cov.episodes[m[1]], t); else untracked.push({ kind: base.slice(0, -1) + ' of episode', name: m[1], last: t });
+      const t = newest(path.join(b, f.name)), n = epRow[m[1]], fr = fresh.find((x) => x.eps.includes(+m[1]));
+      if (base === 'exports' && n) { const dv = newestMp4(path.join(b, f.name)); if (dv > (deliv[n] || 0)) deliv[n] = dv; }
+      const st = base === 'exports' ? (hasFile(path.join(b, f.name), /\.mp4$/i) ? 4 : 0) : (hasFile(path.join(b, f.name), /^preview-v\d+\.mp4$/i) ? 3 : 0);
+      if (n) { bump(n, t); if (!cov.episodes[m[1]]) evid[n] = Math.max(evid[n] || 0, st); }
+      else if (fr) { fr.last = Math.max(fr.last, t); fr.stage = Math.max(fr.stage || 0, st); }
+      else untracked.push({ kind: base.slice(0, -1) + ' of episode', name: m[1], last: t });
     }
   }
-  discCache = { act, deliv, untracked: untracked.sort((a, b) => b.last - a.last), at: Date.now() }; discAt = Date.now();
+  discCache = { act, deliv, prod, evid, fresh, untracked: untracked.sort((a, b) => b.last - a.last), at: Date.now() }; discAt = Date.now();
   return discCache;
 }
 // ---- system performance (read-only) ----
@@ -162,8 +198,16 @@ function parse() {
     enrich(row);
     cur.rows.push(row);
   }
-  const d = discover();
-  for (const row of sections[0]?.rows || []) { const t = d.act[row['#']]; row._last = t ? new Date(t).toISOString() : null; row._active = !!t && Date.now() - t < 12 * 3600e3; const dv = d.deliv[row['#']]; row._delivered = dv ? new Date(dv).toISOString() : null; }
+  const rows0 = sections[0]?.rows || [];
+  const d = discover(rows0);
+  for (const row of rows0) {
+    const t = d.act[row['#']]; row._last = t ? new Date(t).toISOString() : null; row._active = !!t && Date.now() - t < 12 * 3600e3;
+    const dv = d.deliv[row['#']]; row._delivered = dv ? new Date(dv).toISOString() : null;
+    const pr = d.prod[row['#']]; if (pr) { row._prod = pr.folder; row._log = pr.log; row._auto = pr.auto; }
+    if (row._stage != null && row._stage < 5 && d.evid[row['#']]) row._stage = Math.max(row._stage, d.evid[row['#']]);   // files of the running production; "Completed" still comes only from the user
+  }
+  // a production that matches no register row is still shown, as its own live card (the register itself is never written)
+  for (const f of d.fresh) rows0.push({ '#': 'NEW-' + f.folder, 'Rhyme title': f.title || f.folder, 'Episode': f.eps.join(', '), 'Latest version': 'Not in the register yet', 'Location': '`projects/' + f.folder + '/`', 'Status': '', 'My remarks': '', _virtual: true, _exists: true, _stage: Math.max(f.stage || 0, hasFile(path.join(ROOT, 'projects', f.folder), /direction|plan/i) ? 2 : 1), _thumb: null, _last: f.last ? new Date(f.last).toISOString() : null, _active: !!f.last && Date.now() - f.last < 12 * 3600e3, _delivered: null, _prod: f.folder, _log: f.log });
   return { updated: fs.statSync(REG).mtime.toISOString(), sections, wip: wip(), untracked: d.untracked.map((u) => ({ ...u, last: u.last ? new Date(u.last).toISOString() : null })) };
 }
 
@@ -205,6 +249,23 @@ function mdTables(text) {
   }
   return out;
 }
+// Folder map of a story: audio/ (per scene), pictures/ (per scene) and final/ (combined film), each with its versions (v1, v2 ...). Compact, read-only.
+function locData(dir) {
+  const out = [];
+  for (const kind of ['audio', 'pictures', 'final']) {
+    const base = path.join(dir, kind); if (!ex(base)) { out.push({ kind, path: relp(base), items: [], missing: true }); continue; }
+    const vn = (n) => +(n.match(/^v(\d+)/)?.[1] || 0), cnt = (p) => dirs(p).filter((e) => e.isFile()).length;
+    const items = []; const kids = dirs(base).filter((e) => e.isDirectory());
+    const direct = kids.filter((e) => /^v\d+/.test(e.name));
+    if (direct.length) items.push({ name: kind === 'final' ? 'film' : '', versions: direct.map((e) => ({ v: e.name, n: cnt(path.join(base, e.name)) })).sort((a, b) => vn(a.v) - vn(b.v)) });
+    for (const k of kids.filter((e) => !/^v\d+/.test(e.name))) {
+      const vs = dirs(path.join(base, k.name)).filter((e) => e.isDirectory() && /^v\d+/.test(e.name)).map((e) => ({ v: e.name, n: cnt(path.join(base, k.name, e.name)) })).sort((a, b) => vn(a.v) - vn(b.v));
+      items.push({ name: k.name, versions: vs.length ? vs : [{ v: '-', n: cnt(path.join(base, k.name)) }] });
+    }
+    out.push({ kind, path: relp(base), items });
+  }
+  return out;
+}
 function storiesData() {
   const root = path.join(STO, 'stories');
   if (!ex(root)) return { present: false, groups: [], rules: [], last: null };
@@ -233,7 +294,7 @@ function storiesData() {
     vers.push({
       name: d.name, title: sj.title || d.name, notes: sj.notes || '', captions: sj.captions || null, voice: sj.voiceBackend ? sj.voiceBackend + (sj.voice ? ' · ' + sj.voice : '') : (sj.voice || null), inputKind, hasStoryJson: ex(path.join(dir, 'story.json')),
       lines: segs.length, narrDur, beatCount: beats.length, picsDone, cast: (plan?.characters || []).map((c) => c.name || c.id), places: (plan?.places || []).map((c) => c.id), voiceBy: plan?.voice_by || null,
-      beats, videos, subs, stages, stage: stages.filter(Boolean).length, last: iso(newest(dir)),
+      beats, videos, subs, stages, stage: stages.filter(Boolean).length, last: iso(newest(dir)), loc: locData(dir),
       thumb: beats.find((b) => b.img)?.img || null,
     });
   }
@@ -271,7 +332,7 @@ function uploadPack(film, id) {
 }
 function shortsData() {
   if (!ex(SHP)) return { present: false, films: [] };
-  const specs = dirs(SHP).filter((e) => e.isFile() && /^shorts(-v\d+)?\.json$/.test(e.name)).map((e) => ({ v: +(e.name.match(/-v(\d+)/)?.[1] || 1), spec: rj(path.join(SHP, e.name)), file: e.name })).filter((x) => x.spec).sort((a, b) => a.v - b.v);
+  const specs = dirs(SHP).filter((e) => e.isFile() && /^shorts(-v\d+|-ep\d+)?\.json$/.test(e.name)).map((e) => ({ v: +(e.name.match(/-v(\d+)/)?.[1] || 1), spec: rj(path.join(SHP, e.name)), file: e.name })).filter((x) => x.spec).sort((a, b) => a.v - b.v);
   const filmsSet = [...new Set(specs.map((x) => x.spec.film))];
   const films = filmsSet.map((film) => {
     const sp = specs.filter((x) => x.spec.film === film), latest = sp[sp.length - 1].spec;
@@ -348,6 +409,10 @@ function workspaces() {
 
 const clients = new Set();
 let timer;
+let liveT;
+for (const d of ['logs', 'projects']) {
+  try { fs.watch(path.join(ROOT, d), { recursive: true }, () => { clearTimeout(liveT); liveT = setTimeout(() => { discCache = null; clients.forEach((r) => r.write('data: change\n\n')); }, 1500); }); } catch {}
+}
 fs.watch(path.dirname(REG), (_e, f) => {
   if (f !== path.basename(REG)) return;
   clearTimeout(timer);

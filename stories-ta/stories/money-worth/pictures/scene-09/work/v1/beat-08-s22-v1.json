@@ -1,0 +1,13 @@
+{
+ "name": "beat-08-s22",
+ "prompt": "Image 1 shows the hero (full black beard and moustache, no glasses, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with top button open and sleeves rolled to the elbows, dark jeans). Image 2 shows their little daughter Nila (two ponytails with red ribbons, yellow frock with white dots), exactly as in the reference, about three years old. Image 3 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: he holds the child in his arms in a close warm moment, both smiling, soft evening light through a window. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. Each person appears ONCE: no faint, transparent, ghost or double figures or faces, nothing overlaid. No text except where stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/nila-NEW-candidate.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T02:49:42.192Z",
+ "seconds": 68
+}

@@ -1,0 +1,11 @@
+{
+ "name": "young-s11",
+ "prompt": "Edit image 1. This is the same man but years younger, in the early struggling part of his life: remove the full beard and keep only a short light stubble, a slightly thinner and more tired face, plain slightly messy hair, a little less handsome and more ordinary, no chain, a plain simple navy shirt. Clearly the same person. Close-up portrait of his face and shoulders, cream background, a neutral calm expression. natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed, not over-polished. No other objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 611,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:33:37.891Z",
+ "seconds": 25.8
+}

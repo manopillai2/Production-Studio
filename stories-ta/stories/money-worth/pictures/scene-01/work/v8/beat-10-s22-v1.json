@@ -1,0 +1,12 @@
+{
+ "name": "beat-10-s22",
+ "prompt": "Image 1 shows the same man years younger and rougher (light stubble, thin tired face, tousled black hair, plain navy t-shirt). Image 2 is an empty wide canvas: draw a brand new wide cinematic scene on it. Scene: a crowded function hall; he sits alone on a blue plastic chair eating from a steel plate, head slightly bowed, a quiet lonely look; around him only the legs and feet of standing relatives, blurred, two legs each. 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, no gloss or airbrush, natural realistic proportions, one warm natural light source, a calm detailed background with specific cues of the place. Subtle small expressions only. Every person has exactly two arms, two hands with five fingers each, two legs, two feet. No text, no extra people, no extra objects unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun-young/arun-young.png",
+  "stories-ta/stories/money-worth/characters/masters/canvas-16x9.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T01:03:42.928Z",
+ "seconds": 31.8
+}

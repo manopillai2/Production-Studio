@@ -1,0 +1,517 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "வருஷங்கள் வேகமா ஓடுது. நிலா வளர்ந்துட்டா. அவளும் படிச்சு, அவளுக்குப் பிடிச்ச வேலையைத் தேர்ந்தெடுத்து அவளோட வாழ்க்கையை வாழ ஆரம்பிச்சுட்டா.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 6,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "easy time-skip, a little fond",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend quickly moving the story forward through the years, with a light warm smile on the daughter.",
+    "words": [
+     "relaxed",
+     "flowing",
+     "warm"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "new thought: the listener's own life now",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு இப்ப ஐம்பத்தெட்டு வயசு. நீ வேலையிலிருந்து ஓய்வு பெற்றுட்ட. எதிர்காலத்துக்காக நீயும் நந்தினியும் கொஞ்சம் கொஞ்சமா சேர்த்து வச்ச சேமிப்பு இருக்கு. இருக்கிறதை வச்சு நிம்மதியா வாழ முடியும்ங்கிற நம்பிக்கையும் இருக்கு.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 16,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "settled, content",
+   "native": {
+    "direction": "Relaxed, casual and continuous, painting a calm settled life in one easy flow, quietly content.",
+    "words": [
+     "calm",
+     "casual",
+     "content"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "moves into a specific evening",
+    "fixed": false
+   },
+   "words": 24,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "speaker": "narrator",
+   "text": "ஒரு நாள் சாயங்காலம் வீட்டுல இருக்கிற பழைய பொருட்களையெல்லாம் எடுத்துச் சுத்தம் பண்ணிட்டு இருக்க. அப்ப உன்னோட பழைய நோட்டுப் புத்தகம் கிடைக்குது. அதைத் திறந்து பார்க்கிற. அதுக்குள்ள ஒரு பழைய சம்பளச் சீட்டு இருக்கு. பதினாலாயிரத்து ஐநூறு ரூபாய்.",
+   "joins": [
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 16,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 19,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 25,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "a tiny beat before the figure so it lands on its own"
+    }
+   ],
+   "moment": {
+    "type": "curiosity",
+    "intensity": 0.2,
+    "why": "the old first-salary slip surfaces; a gentle, intriguing find"
+   },
+   "feeling": "everyday chore turning into a small discovery",
+   "native": {
+    "direction": "Relaxed, casual and continuous through the cleaning and finding the notebook, then a touch of quiet interest on the salary figure, kept understated.",
+    "words": [
+     "casual",
+     "curious",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 700,
+    "kind": "reflection",
+    "why": "the author fixed this pause (700 ms)",
+    "fixed": true
+   },
+   "words": 29,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "speaker": "narrator",
+   "text": "நீ அதைப் பார்த்து சிரிக்கிற. நந்தினி உன் பக்கத்துல வந்து உட்காருறா. “என்னங்க, என்ன பார்த்துட்டு சிரிக்கிறீங்க?” நீ அந்தச் சம்பளச் சீட்டை அவகிட்ட காட்டுற. “என்னோட முதல் சம்பளம் நந்து.”",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 12,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "her question done, back to you showing the slip"
+    },
+    {
+     "after_word": 18,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.25,
+    "why": "easy warmth between husband and wife over an old memento"
+   },
+   "feeling": "light, smiling, intimate",
+   "native": {
+    "direction": "Relaxed, casual and continuous everyday chat between a couple, with a soft smile in the voice; the first-salary line is said fondly, not dramatised.",
+    "words": [
+     "warm",
+     "easy",
+     "smiling"
+    ]
+   },
+   "after": {
+    "ms": 300,
+    "kind": "transition",
+    "why": "conversation continues naturally",
+    "fixed": false
+   },
+   "words": 23,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    17,
+    18,
+    19
+   ],
+   "speaker": "narrator",
+   "text": "அவளும் அதைப் பார்த்து சிரிக்கிறா. “அட, இன்னுமா இதை வச்சிருக்கீங்க?” “ஆமா நந்து.” கொஞ்ச நேரம் அந்தப் பழைய சம்பளச் சீட்டையே பார்த்துட்டு இருக்க.",
+   "joins": [
+    {
+     "after_word": 3,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 9,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "the light banter quietens into you gazing at the slip"
+    }
+   ],
+   "moment": null,
+   "feeling": "playful then quietly thoughtful",
+   "native": {
+    "direction": "Relaxed, casual and continuous, a little playful in her surprise, then the pace softens naturally as you keep looking at the slip.",
+    "words": [
+     "casual",
+     "playful",
+     "softening"
+    ]
+   },
+   "after": {
+    "ms": 650,
+    "kind": "reflection",
+    "why": "drifting into memory",
+    "fixed": false
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "speaker": "narrator",
+   "text": "உனக்கு அந்த முதல் வேலை ஞாபகத்துக்கு வருது. தீபாவளியன்னைக்கு நீ தனியா உட்கார்ந்திருந்த அந்தச் சேர் ஞாபகத்துக்கு வருது. அப்பாகிட்ட ஐந்தாயிரம் ரூபாய் கேட்டது, நந்தினியோட அந்தச் சின்ன வாடகை வீடு, அப்பாவுக்கு உடம்பு சரியில்லாம போனது, முருகனோட பொண்ணு, பிரகாஷ்... எல்லாமே ஒவ்வொண்ணா ஞாபகத்துக்கு வருது.",
+   "joins": [
+    {
+     "after_word": 5,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 13,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 17,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 22,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 26,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 28,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 29,
+     "kind": "emotional",
+     "keep_ms": 500,
+     "why": "the list trails off; a lifetime of moments settles before it all comes back at once"
+    }
+   ],
+   "moment": {
+    "type": "painful_memory",
+    "intensity": 0.45,
+    "why": "the hard years flash back one after another"
+   },
+   "feeling": "wistful, memories crowding in",
+   "native": {
+    "direction": "Told softly and steadily, the memories flowing one into the next like they are coming back on their own; a quiet wistfulness colours it but it stays understated.",
+    "words": [
+     "wistful",
+     "soft",
+     "reflective"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "let the weight of the memories sit before you turn to her",
+    "fixed": false
+   },
+   "words": 34,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 6,
+   "lines": [
+    25,
+    26
+   ],
+   "speaker": "narrator",
+   "text": "நீ நந்தினியைப் பார்க்கிற. “நந்து, ஒரு விஷயம் சொல்லட்டுமா?”",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    }
+   ],
+   "moment": null,
+   "feeling": "gentle, about to open up",
+   "native": {
+    "direction": "Relaxed, casual and continuous, a gentle, quiet ask, like someone about to share something from the heart.",
+    "words": [
+     "gentle",
+     "quiet",
+     "casual"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "she answers and he speaks",
+    "fixed": false
+   },
+   "words": 7,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 7,
+   "lines": [
+    27,
+    28,
+    29
+   ],
+   "speaker": "அருண்",
+   "text": "“சொல்லுங்க.” “நான் பெரிய ஆளா ஆனேனான்னு எனக்குத் தெரியல நந்து...” “ஆனா அன்னைக்கு என்னைச் சின்ன ஆளா நடத்தின மாதிரி, என்னால இன்னொருத்தரை நடத்தாம வாழ முடிஞ்சிருக்கு.” “அது போதும் நந்து.”",
+   "joins": [
+    {
+     "after_word": 0,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "her short reply, then he begins"
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 14,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": ""
+    },
+    {
+     "after_word": 19,
+     "kind": "emotional",
+     "keep_ms": 600,
+     "why": "the realisation lands before the quiet closing line"
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.55,
+    "why": "the story's core: worth is in how you treated others, not in becoming big"
+   },
+   "feeling": "quiet peace, earned wisdom",
+   "native": {
+    "direction": "Spoken simply and honestly, without any speech-making; a calm, settled conviction under the words, and the last line said softly, at peace.",
+    "words": [
+     "sincere",
+     "calm",
+     "heartfelt"
+    ]
+   },
+   "after": {
+    "ms": 1200,
+    "kind": "emotional",
+    "why": "let the lesson sit with the listener",
+    "fixed": false
+   },
+   "words": 23,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 8,
+   "lines": [
+    30,
+    31,
+    32
+   ],
+   "speaker": "narrator",
+   "text": "நந்தினி எதுவும் சொல்லல. லேசா சிரிச்சுட்டு உன்னோட கையைப் பிடிச்சுக்கிறா. நீயும் அவ கையைப் பிடிச்சுக்கிட்டு அமைதியா உட்கார்ந்திருக்க.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    },
+    {
+     "after_word": 7,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": ""
+    }
+   ],
+   "moment": {
+    "type": "affection",
+    "intensity": 0.3,
+    "why": "wordless understanding between the couple closes the scene"
+   },
+   "feeling": "tender, quiet closure",
+   "native": {
+    "direction": "Soft and unhurried but still natural, a gentle tenderness in the voice as the scene settles into silence, kept understated.",
+    "words": [
+     "tender",
+     "quiet",
+     "settled"
+    ]
+   },
+   "after": {
+    "ms": 1000,
+    "kind": "reflection",
+    "why": "scene closes in stillness",
+    "fixed": false
+   },
+   "words": 14,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into nine breath-flow passages: the time-skip and retirement told casually, the slip discovery ending exactly at the author's fixed 700 ms pause, the light couple banter, a flowing memory montage, and the closing words. The real moments are the soft painful memory montage and Arun's quiet lesson to Nandini, framed by light affection, with everything else kept relaxed and conversational.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

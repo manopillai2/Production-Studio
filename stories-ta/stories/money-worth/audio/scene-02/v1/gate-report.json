@@ -1,0 +1,256 @@
+{
+ "made": "2026-12-11T05:10:09.835Z",
+ "retries_allowed": 2,
+ "ref_f0": 125,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.952,
+   "f0_median_hz": 124,
+   "duration_s": 15.19,
+   "numbers_expected": [
+    8,
+    14500
+   ],
+   "numbers_heard": [
+    8,
+    14500
+   ],
+   "issues": [],
+   "transcript": "8 வருஷத்துக்கு முன்னாடி உனக்கு முதல் முதலா ஒரு கம்பெணியில வேலை கிடைக்குது. மாசம் 14,500 ரூபாய் சம்பளம். இன்னைக்கு அதை நினைச்சு பார்த்தா கம்மியா தெரியலாம். ஆனா அன்னைக்கு உனக்காது பெரிய விஷயம்."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.978,
+   "f0_median_hz": 126,
+   "duration_s": 14.17,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அதுவரைக்கும் அப்பாக்கிட்டையும் அம்மாக்கிட்டையும் காசு வாங்கிட்டிருந்த நீ முதல் முறையா உன்னோட சொந்த கால்ல நிக்க ஆரம்பிச்சிருக்க. முதல் மாச சம்பளம் வந்த உடனே உனக்கு அவ்வளவு சந்தோஷம். போனை எடுத்து அம்மாவுக்கு கால் பண்ற."
+  },
+  {
+   "id": 2,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.856,
+   "f0_median_hz": 128,
+   "duration_s": 5.46,
+   "numbers_expected": [
+    6000
+   ],
+   "numbers_heard": [
+    1000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 6000; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "அம்மா, சம்பளம் வந்துடித்தும்மா, உனக்கு ஆராயிரம் ரூபாய் அனுப்பிருக்கேன், பார்த்துக்கோ."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.94,
+   "f0_median_hz": 141,
+   "duration_s": 8.36,
+   "numbers_expected": [
+    20000
+   ],
+   "numbers_heard": [
+    20000
+   ],
+   "issues": [],
+   "transcript": "சரிப்பா, நல்லது. ஆனா உன்னுடைய அண்ணன் கார்த்திக்குக்கு இருபதாயிரம் சம்பளம் வருதாமே, நீயும் கொஞ்சம் முயற்சி பண்ணுப்பா."
+  },
+  {
+   "id": 4,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.778,
+   "f0_median_hz": 102,
+   "duration_s": 6.49,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 102 Hz against 125 Hz for the other passages"
+    }
+   ],
+   "transcript": "உன்னுடைய முகத்திலிருந்த சிறிப்பு கொஞ்சம் கொஞ்சமாக் குறையுது, சரிமா ஆர்த்துக்கிறேன்."
+  },
+  {
+   "id": 5,
+   "verdict": "fail",
+   "take_used": "try0",
+   "score": 0.162,
+   "f0_median_hz": 120,
+   "duration_s": 17.58,
+   "numbers_expected": [
+    20000,
+    10
+   ],
+   "numbers_heard": [
+    10,
+    6000,
+    14500
+   ],
+   "issues": [
+    {
+     "severity": "fail",
+     "kind": "number",
+     "detail": "expected 20000; the recogniser heard [14500, 6000]"
+    },
+    {
+     "severity": "review",
+     "kind": "weak_sentence",
+     "detail": "\"உனக்கு வந்த பதினாலாயிரத்து ஐநூறுல ஆறாயிரம் ரூபாயை வீட்டுக்கு\" only partly recognised (0.56)"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "பதினாலாயிரத்து ஐநூறுல ஆறாயிரம்"
+    }
+   ],
+   "transcript": "போனை வைக்கிறே, உனக்கு வந்த 14,500 ல 6,000 ரூபாயை வீட்டுக்கு அனுப்பியிருக்க. மீதி காசுல தான் நீ அடுத்த மாசம் வரைக்கும் சாப்பிடனும், ரூம் வாடகை கொடுக்கனும், வேலைக்கு போய்ட்டு வரனும். ஆனா, அதைப் பத்தி நீ அம்மா கிட்ட எதுவும் சொல்லல."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.91,
+   "f0_median_hz": 127,
+   "duration_s": 6.66,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நான் முதல் சம்பளத்தில் காசை அனுப்பி இருக்கேனே, அதுக்கு ஒரு வார்த்தை சந்தோஷமா சொல்லி இருக்கலாமே."
+  },
+  {
+   "id": 7,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.914,
+   "f0_median_hz": 116,
+   "duration_s": 6.06,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அன்னிக்கு உனக்கு தெரியாது, இது மாதிரி நிறைய விஷயங்களை நீ அடுத்தடுத்து சந்திக்கப் போறன்னு,"
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.952,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.978,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.856,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.94,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.778,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "fail",
+   "score": 0.162,
+   "issues": [
+    "number",
+    "weak_sentence",
+    "possibly_missing_words"
+   ]
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.91,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.914,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try1",
+   "verdict": "fail",
+   "score": -0.059,
+   "issues": [
+    "number",
+    "number",
+    "weak_sentence",
+    "possibly_missing_words",
+    "long_pause"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "try2",
+   "verdict": "fail",
+   "score": 0.04,
+   "issues": [
+    "number",
+    "number",
+    "weak_sentence",
+    "possibly_missing_words"
+   ]
+  },
+  {
+   "id": 5,
+   "take": "split",
+   "verdict": "fail",
+   "score": 0.062,
+   "issues": [
+    "number",
+    "number",
+    "weak_sentence",
+    "possibly_missing_words"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

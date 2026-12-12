@@ -1,0 +1,34 @@
+{
+ "film": "jolly-old-saint-nicholas",
+ "episode": 52,
+ "introOffset": 5,
+ "source_srt": "storage/media/exports/episode-52/final/jolly-old-saint-nicholas-final-4k.srt",
+ "audio": "storage/media/episode/52/1796870987383-Jolly_Old_Saint_Nicholas.mp3",
+ "note": "times: film seconds for captions/audio; video segments and framing are SCENE seconds (film - 5). framing = [from_scene, zoom, pan_x, pan_y] as fractions of the frame, applied per shot; no engine change.",
+ "framing": [
+  [0,1,0,0],[6.2,0.85,0.07,0],[8,0.85,0.03,0],[9.9,0.85,-0.05,0],[12,0.9,0,0],[14.6,0.82,0.06,0],[15.8,1.5,0.28,-0.05],[18.6,0.85,0.03,0],[31.3,1,0,0],
+  [33.3,0.85,-0.08,0],[36.7,1.45,0,-0.22],[39.2,1.1,-0.05,0],[43.2,0.9,0,0],[46.2,0.85,-0.18,0],[49.8,1.1,-0.12,-0.05],[52.3,1,0,0],
+  [111.2,0.82,-0.12,0],[117.5,1,0.18,0],[119.4,0.9,0,0],[123.4,0.82,-0.12,0],[125.9,1,0.18,0],[127.8,0.82,-0.12,0],[130.1,1,0.2,0],
+  [152.2,1,0,0],[154.6,1.25,0,0],[160,0.82,0,0],[163.6,1,0,0],[169.6,1.3,0,0],[172,1.2,0,0],[174.6,0.92,0,0]
+ ],
+ "shorts": [
+  { "id": 1, "slug": "lean-your-ear", "title": "Jolly Old Saint Nicholas, Lean Your Ear", "film_start": 11.2, "film_end": 36.3, "segments": [[6.2, 31.3]] },
+  { "id": 2, "slug": "clock-strikes-twelve", "title": "When the Clock Strikes Twelve", "film_start": 38.3, "film_end": 57.1, "segments": [[33.3, 52.1]] },
+  { "id": 3, "slug": "christmas-wish-list", "title": "Skates, a Dolly and a Story Book", "film_start": 57.2, "film_end": 77.15, "segments": [[52.2, 72.15]], "clamp": [52.3, 72.25] },
+  { "id": 4, "slug": "santa-brings-the-gifts", "title": "Shh... Santa Brings the Gifts", "film_start": 116.2, "film_end": 138.4, "segments": [[111.2, 133.4]],
+    "extraCaptions": [
+     { "text": "Shh... Santa is here! 🎅", "film_from": 116.2, "film_to": 119.4 },
+     { "text": "Skates for Johnny! ⛸️", "film_from": 119.6, "film_to": 122.6 },
+     { "text": "A dolly for Susy! 🎀", "film_from": 122.8, "film_to": 128.2 },
+     { "text": "A story book for Nelly! 📘", "film_from": 128.6, "film_to": 132.6 },
+     { "text": "And a teddy too! 🧸", "film_from": 133.2, "film_to": 138.2 }
+    ] },
+  { "id": 5, "slug": "christmas-morning-surprise", "title": "Christmas Morning Surprise", "film_start": 161.0, "film_end": 176.0, "segments": [[156.0, 163.6], [169.6, 177.0]],
+    "extraCaptions": [
+     { "text": "It's Christmas morning! 🎄", "film_from": 161.0, "film_to": 164.6 },
+     { "text": "Look what Santa left! 🎁", "film_from": 164.8, "film_to": 168.4 },
+     { "text": "Wait... who is that? 👀", "film_from": 168.8, "film_to": 173.4 },
+     { "text": "Bye bye, Santa! 👋", "film_from": 173.6, "film_to": 176.0 }
+    ] }
+ ]
+}

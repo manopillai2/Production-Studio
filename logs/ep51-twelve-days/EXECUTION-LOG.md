@@ -28,3 +28,6 @@
 
 ## 10 Dec 2026: Shorts previews
 Built 12 Shorts (one per number) with tools/twelve/shorts-twelve.mjs + projects/shorts-bunny-meadow/build-ep51.mjs on the private server :5193. Sonnet built and reviewed; a Sonnet helper wrote METADATA/PUBLISHING-PLAN; Meshy 0 calls; Artistic Reviewer off. Fixes: two-group focus, 2-column caption sheet, film-dolly decoupling, occlusion overrides (shots 43, 87). QA: QA-v1.md. Learnings: docs/learnings/shorts.md "Ep 51 Twelve Days". Not published, not committed.
+
+## 10 Dec 2026 Shorts finals
+User approved ("i approve..", then "complete all"). Short 1 then 2-12 rendered 1080x1920 (Sonnet only, Meshy 0 calls), ritard on 6-12, QA via shorts-qa.mjs (LUFS -14.0/-14.1, true peak <= -1.5 dB), thumbnails, upload folders. Learnings: docs/learnings/shorts.md. Not published or committed.

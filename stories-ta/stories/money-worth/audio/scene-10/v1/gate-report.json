@@ -1,0 +1,300 @@
+{
+ "made": "2026-12-11T20:42:36.484Z",
+ "retries_allowed": 2,
+ "ref_f0": 128,
+ "blocks": [
+  {
+   "id": 0,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.971,
+   "f0_median_hz": 126,
+   "duration_s": 17.66,
+   "numbers_expected": [
+    2
+   ],
+   "numbers_heard": [
+    2
+   ],
+   "issues": [],
+   "transcript": "நீ வேலைப் பார்க்கிற ஆபிஸ்ல முருகன்னு ஒரு செக்கியுரிட்டி இருக்காரு. தினமும் காலையில ஆபிஸுக்கு போகும்போது அவர்கிட்ட இரண்டு வார்த்தை பேசுவே. அவரும் உன்னை பார்த்து சிரிச்சி வணக்கம் சொல்லுவாரு. ஒரு நாள் அவர் வழக்கம் போல இல்லாமல் கொஞ்சம் கவலையா இருக்காரு."
+  },
+  {
+   "id": 1,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.978,
+   "f0_median_hz": 138,
+   "duration_s": 5.12,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "என்னனே, இன்னுக்கு ஒரு மாதிரி இருக்கீங்க, வீட்டுல எல்லாரும் நல்லா இருக்காங்களா?"
+  },
+  {
+   "id": 2,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.723,
+   "f0_median_hz": 130,
+   "duration_s": 10.24,
+   "numbers_expected": [
+    12000
+   ],
+   "numbers_heard": [
+    12000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "recogniser_unsure",
+     "detail": "whisper confidence -0.24, compression 4.4: possible babble or noise"
+    }
+   ],
+   "transcript": "அதெல்லாம் நல்லாத்தான் இருக்காங்க ஐயா, பொண்ணு நர்சிங் காலேஜில சேரணும். ஃபீஸ் கட்டை இன்னும் 12,000 ரூபாய் குறையிது. எப்படியாவது ஏற்பாடு செய்யவேண்டும் ஐயா."
+  },
+  {
+   "id": 3,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.94,
+   "f0_median_hz": 117,
+   "duration_s": 7.68,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "நீ அவர்க்கிட்ட கொஞ்ச நேரம் பேசுறே, எப்ப பணம் கட்டணும் என்று கேட்கிறே, அவர் சொல்லிட்டு வழக்கம் போல தன்னுடைய வேலையைப் பார்க்க ஆரம்பிக்கிறார்."
+  },
+  {
+   "id": 4,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.908,
+   "f0_median_hz": 115,
+   "duration_s": 11.95,
+   "numbers_expected": [
+    5000
+   ],
+   "numbers_heard": [
+    5000
+   ],
+   "issues": [],
+   "transcript": "உனக்கு உடனே பழைய நியாபகம் வருகிறது. ஒரு காலத்தில் நீயும் படிப்பதற்காக ஐந்தாயிரம் ரூபாய் கேட்டிருந்த, அன்றைக்கு அந்தக் காசு கிடைக்காம, நீ எவ்வளவு கஷ்டப்பட்டன் என்று நினைத்துப் பார்க்கிறேன்."
+  },
+  {
+   "id": 5,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.831,
+   "f0_median_hz": 155,
+   "duration_s": 7.08,
+   "numbers_expected": [
+    12000
+   ],
+   "numbers_heard": [
+    12000
+   ],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 155 Hz against 128 Hz for the other passages"
+    }
+   ],
+   "transcript": "அடுத்த நாள் முருகனை தனியா கூப்பிடுறேன். அண்ணே, பொண்ணோட காலேஜ் பீஸ் கட்டிடுங்க, பன்னிருண்டாயிரும் ருபை நான் கொடுக்கிறேன்."
+  },
+  {
+   "id": 6,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 1,
+   "f0_median_hz": 122,
+   "duration_s": 6.23,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஐயோ சர் வேண்டாம் சர் நான் எப்படியாவது பார்த்துக்கிறேன் உங்குக்கிட்ட எப்படி வாங்குறது"
+  },
+  {
+   "id": 7,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.828,
+   "f0_median_hz": 142,
+   "duration_s": 7.34,
+   "numbers_expected": [
+    10
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "அண்ணே, உங்க பொண்ணு நல்ல படிக்கணும். அதுதான் முக்கியம். இதைப் பற்றி நீங்க சங்கடப்படாதீங்க. திருப்பி கொடுக்கணும்னு அவசியம் இல்லை."
+  },
+  {
+   "id": 8,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.902,
+   "f0_median_hz": 143,
+   "duration_s": 7.77,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "அவர் கொஞ்ச நேரம் எதுவுமே பேச முடியாமல் நிக்கிறார். கண்ண கலங்குது. ரொம்ப நன்றி ஐயா, நீ லேசா சிரிக்கிறாய்."
+  },
+  {
+   "id": 9,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.811,
+   "f0_median_hz": 121,
+   "duration_s": 14.42,
+   "numbers_expected": [
+    10
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "அதுக்கப்புறம் நீ அபிஸுக்குள்ள போய் உன்னுடைய வேலையைப் பார்க்க ஆரம்பிக்கிறேன். நீ யார்க்கிட்டையும் இதைப்பற்றி சொல்லலேன். போட்டோ எடுத்து போடலேன். நீ அவருக்கு உதவி பண்ணி இருக்கேன் என்கிறது அபிஸுல இருக்கிற மத்தவங்களுக்கு தெரியணும்னும் நீ நினைக்கவில்லை."
+  },
+  {
+   "id": 10,
+   "verdict": "pass",
+   "take_used": "try0",
+   "score": 0.886,
+   "f0_median_hz": 131,
+   "duration_s": 9.9,
+   "numbers_expected": [],
+   "numbers_heard": [],
+   "issues": [],
+   "transcript": "ஏன்னா ஒருவருக்கு உதவி பண்டுவது அவரை சின்ன ஆளாக்கிறதுக்கான வாய்ப்பு கிடையாது. அவரும் உன்னை மாதிரியே வாழ்க்கையில் முன்னேறணும் அசைதான்."
+  },
+  {
+   "id": 11,
+   "verdict": "review",
+   "take_used": "try0",
+   "score": 0.872,
+   "f0_median_hz": 114,
+   "duration_s": 14.34,
+   "numbers_expected": [
+    5
+   ],
+   "numbers_heard": [],
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 5; the recogniser heard no clear number"
+    }
+   ],
+   "transcript": "அன்னைக்கு உன்னோட நோட்டுப் புத்தகத்தில் ஐந்தாவது விதியை எழுதுற விதி நம்பர் பாஸ் பி, உன்னால முடிஞ்ச அளவுக்கு இன்னொரு தரை மேலே தூக்கி விடு, ஆனா அவரோட சுயமரியாதையை ஒருபோதும் காயப்படுத்தாதே."
+  }
+ ],
+ "history": [
+  {
+   "id": 0,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.971,
+   "issues": []
+  },
+  {
+   "id": 1,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.978,
+   "issues": []
+  },
+  {
+   "id": 2,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.723,
+   "issues": [
+    "recogniser_unsure"
+   ]
+  },
+  {
+   "id": 3,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.94,
+   "issues": []
+  },
+  {
+   "id": 4,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.908,
+   "issues": []
+  },
+  {
+   "id": 5,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.831,
+   "issues": [
+    "voice_change"
+   ]
+  },
+  {
+   "id": 6,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 1,
+   "issues": []
+  },
+  {
+   "id": 7,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.828,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 8,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.902,
+   "issues": []
+  },
+  {
+   "id": 9,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.811,
+   "issues": [
+    "number"
+   ]
+  },
+  {
+   "id": 10,
+   "take": "try0",
+   "verdict": "pass",
+   "score": 0.886,
+   "issues": []
+  },
+  {
+   "id": 11,
+   "take": "try0",
+   "verdict": "review",
+   "score": 0.872,
+   "issues": [
+    "number"
+   ]
+  }
+ ],
+ "note": "pass = no sign of a problem; review = uncertain (the recogniser is weak on colloquial Tamil), a person should listen; fail = strong evidence after all retries. The gate never judges whether the speech sounds natural."
+}

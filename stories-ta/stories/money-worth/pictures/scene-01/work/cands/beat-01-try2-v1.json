@@ -1,0 +1,14 @@
+{
+ "name": "beat-01-try2",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Close-up of the face and shoulders, looking straight at the viewer, curious open eyes, eyebrows slightly raised, plain warm background. Exactly one person. a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, teal half-sleeve collared shirt, dark grey trousers. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 102,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:52:20.248Z",
+ "seconds": 9.1,
+ "sha256": "3ea5397ee49ae7684ef844308f6875c32afc0458991b4c9c9136f456bd03830f",
+ "approval": "not approved"
+}

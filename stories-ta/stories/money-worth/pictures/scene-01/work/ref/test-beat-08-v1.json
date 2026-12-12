@@ -1,0 +1,12 @@
+{
+ "name": "test-beat-08",
+ "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the man's face in image 2 with exactly the face of the man in image 1: the same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. Keep everything else in image 2 unchanged: his pose, body, teal shirt, expression, camera angle, background and flat cartoon style.",
+ "images": [
+  "C:\\Users\\manop\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth/characters/masters/arun.png",
+  "C:\\Users\\manop\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth/pictures/scene-01/v1/beat-08.png"
+ ],
+ "seed": 7,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T05:29:35.145Z",
+ "seconds": 37.8
+}

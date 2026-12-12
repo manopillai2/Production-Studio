@@ -1,0 +1,14 @@
+{
+ "name": "beat-06-try2",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Medium shot, exactly one woman, smiling lovingly, holding a steel bowl of sweet milk pudding with both hands clearly visible, kitchen doorway behind her. a 62 year old plump Tamil woman, hair in a bun, big red kumkum, kind eyes, green cotton saree with a white border. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 602,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:54:00.173Z",
+ "seconds": 9.1,
+ "sha256": "02cbf3ea38e3ac3b5542792ff54e61d790ec1568e036c3a13381ebdf4f02ff77",
+ "approval": "not approved"
+}

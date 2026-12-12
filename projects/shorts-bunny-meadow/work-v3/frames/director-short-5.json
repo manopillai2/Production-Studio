@@ -1,0 +1,74 @@
+[
+ {
+  "shot": 45,
+  "title": "Crack! You'll take the lead",
+  "from": 129.07,
+  "to": 132,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 46,
+  "title": "Over the brow and away",
+  "from": 132,
+  "to": 135.2,
+  "focus": [
+   "arlo"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "tilly",
+   "puppy"
+  ],
+  "fill": 0.43,
+  "d": 2.5
+ },
+ {
+  "shot": 47,
+  "title": "Jingle bells in the sky",
+  "from": 135.2,
+  "to": 138.9,
+  "focus": [
+   "fanny"
+  ],
+  "hide": [
+   "santa",
+   "arlo",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 48,
+  "title": "Waving goodbye",
+  "from": 138.9,
+  "to": 141.6,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.38,
+  "d": 2.4
+ },
+ {
+  "shot": 49,
+  "title": "Across the moon",
+  "from": 141.6,
+  "to": 144.5,
+  "focus": [],
+  "note": "authored camera (override)"
+ }
+]

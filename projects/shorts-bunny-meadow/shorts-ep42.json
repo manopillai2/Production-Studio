@@ -1,0 +1,49 @@
+{
+ "film": "where-is-santa",
+ "episode": 42,
+ "introOffset": 5,
+ "source_srt": "storage/media/exports/episode-42/final/Where-Is-Santa-4K-final-v2.srt",
+ "audio": "storage/media/episode/33/1796087630750-Where_Is_Santa.mp3",
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "where-is-santa",
+   "title": "Where Is Santa?",
+   "film_start": 13.2,
+   "film_end": 31.9,
+   "lead": 0
+  },
+  {
+   "id": 2,
+   "slug": "red-hat-black-boots",
+   "title": "Red Hat, Black Boots",
+   "film_start": 42.98,
+   "film_end": 60.7,
+   "lead": 0
+  },
+  {
+   "id": 3,
+   "slug": "reindeer-munching-hay",
+   "title": "Santa’s Reindeer Munching Hay",
+   "film_start": 62.2,
+   "film_end": 79.68,
+   "lead": 0
+  },
+  {
+   "id": 4,
+   "slug": "the-soft-red-mitten",
+   "title": "See That Mitten, Soft and Red?",
+   "film_start": 81,
+   "film_end": 98.95,
+   "lead": 0
+  },
+  {
+   "id": 5,
+   "slug": "santas-here-presents",
+   "title": "Santa’s Here! Presents Time",
+   "film_start": 117.12,
+   "film_end": 143,
+   "lead": 0
+  }
+ ]
+}

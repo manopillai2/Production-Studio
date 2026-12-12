@@ -1,0 +1,11 @@
+{
+ "name": "beat-02-s11",
+ "prompt": "Edit image 1. Keep exactly the same man: same face, short black hair, medium fair wheatish skin, thin silver chain, dark navy casual shirt with the top button open and sleeves rolled to the elbows, bold-outline flat cartoon style with warm colours. natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed, not over-polished. Medium shot from the waist up in a plain small room with a window. Emotion: subtle quiet sadness only, a slightly lowered gaze, relaxed closed mouth, no tears at all, natural relaxed posture with hands loosely together. No other people, no text.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 11,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:34:38.450Z",
+ "seconds": 24.2
+}

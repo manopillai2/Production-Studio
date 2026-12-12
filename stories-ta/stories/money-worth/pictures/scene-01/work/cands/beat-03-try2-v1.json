@@ -1,0 +1,14 @@
+{
+ "name": "beat-03-try2",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Inside a small family car seen from the side, exactly three people: the man driving, his wife beside him, a small girl in the back seat looking out of the window, sunny road with coconut trees outside. a 32 year old Tamil man, medium build, short neat black hair, warm brown skin, light stubble, thin round black-rimmed glasses, kind tired eyes, teal half-sleeve collared shirt, dark grey trousers. Wife: a 30 year old Tamil woman, slim, long black plait, small red bindi, gentle smile, maroon cotton saree with a thin gold border. Girl: a 5 year old Tamil girl, two ponytails with red ribbons, round cheeks, yellow frock with white dots. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 302,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:53:02.654Z",
+ "seconds": 9.1,
+ "sha256": "e392f9d4e6dacc3b3a37451f6bf922daed67198bff0a4271085d56dbd4852bbe",
+ "approval": "not approved"
+}

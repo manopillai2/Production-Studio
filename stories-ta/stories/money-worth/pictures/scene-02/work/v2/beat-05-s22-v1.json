@@ -1,0 +1,11 @@
+{
+ "name": "beat-05-s22",
+ "prompt": "Edit image 1. Image 1 is a mother in her fifties. Draw her in her small village kitchen holding an old phone to her ear, listening calmly with a neutral face, steel vessels on a shelf behind her. Keep her looking exactly like image 1. Medium shot. Natural hand-drawn storybook illustration, soft simple shading, slightly imperfect lines, not glossy, not airbrushed. Minimal, subtle emotion only, no tears. No text, no extra people unless stated.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/mother.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-12T00:43:22.722Z",
+ "seconds": 18.3
+}

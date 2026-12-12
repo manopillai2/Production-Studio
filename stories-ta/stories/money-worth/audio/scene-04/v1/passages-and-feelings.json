@@ -1,0 +1,314 @@
+{
+ "passages": [
+  {
+   "id": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "speaker": "narrator",
+   "text": "தீபாவளி முடிஞ்சு நீ வேலைக்குத் திரும்புற. உன்னோட நண்பன் சதீஷ்கிட்ட வீட்டுல நடந்ததைச் சொல்ற. சதீஷ் கொஞ்ச நேரம் நீ சொல்றதை அமைதியா கேட்கிறான்.",
+   "joins": [
+    {
+     "after_word": 4,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "Returning to work and telling Sathish is one continuous picture."
+    },
+    {
+     "after_word": 10,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "Natural intake before Sathish's reaction."
+    }
+   ],
+   "moment": null,
+   "feeling": "ordinary, back to routine, quietly sharing",
+   "native": {
+    "direction": "Relaxed, casual and continuous, like a friend simply telling you what happened next. No weight on any line.",
+    "words": [
+     "relaxed",
+     "casual",
+     "flowing"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "Move from setting the scene into Sathish speaking.",
+    "fixed": false
+   },
+   "words": 18,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 1,
+   "lines": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "speaker": "சதீஷ்",
+   "text": "“டேய் அருண், ஒரு விஷயம் புரிஞ்சுக்கோ. உன்னோட சம்பளம் கம்மியா இருக்கு. அதுக்காக நீ கம்மியான ஆள் கிடையாது. ரெண்டுக்கும் வித்தியாசம் இருக்கு.”",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "Calling his name flows straight into the point."
+    },
+    {
+     "after_word": 4,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "Small breath before the actual message."
+    },
+    {
+     "after_word": 8,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "The salary fact and its counterpoint are linked, so only a light breath."
+    },
+    {
+     "after_word": 13,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "A small shift into the summing-up line that names the difference."
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.3,
+    "why": "A friend's plain, caring advice that separates salary from self-worth."
+   },
+   "feeling": "warm, frank friendly advice",
+   "native": {
+    "direction": "Casual and warm, like a close friend talking straight to you over tea. There is quiet conviction in it, but it stays understated and never sounds like a speech.",
+    "words": [
+     "warm",
+     "frank",
+     "steady"
+    ]
+   },
+   "after": {
+    "ms": 350,
+    "kind": "transition",
+    "why": "The conversation continues with only a glance in between.",
+    "fixed": false
+   },
+   "words": 17,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 2,
+   "lines": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "speaker": "சதீஷ்",
+   "text": "நீ அவனைப் பார்க்கிற. “இன்னைக்கு பதினாலாயிரம் வாங்குற. நாளைக்கு நாப்பதாயிரம் வாங்கலாம். அதுக்கப்புறம் ஒரு லட்சம் வாங்கலாம். ஆனா சம்பளம் ஏறுறப்பதான் நீ நல்ல மனுஷனா மாறிடுவியா? இல்லையே?” அவன் சொன்னது உனக்கு யோசிக்க வைக்குது.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "Your glance, then Sathish goes on talking."
+    },
+    {
+     "after_word": 5,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "The salary figures form one climbing list."
+    },
+    {
+     "after_word": 8,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "The list keeps climbing without a stop."
+    },
+    {
+     "after_word": 12,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "Breath before the 'but' question."
+    },
+    {
+     "after_word": 19,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "The question is answered by himself right away."
+    },
+    {
+     "after_word": 20,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "Back from his words to the effect they have on you."
+    }
+   ],
+   "moment": {
+    "type": "realisation",
+    "intensity": 0.35,
+    "why": "The question makes you rethink tying your worth to money."
+   },
+   "feeling": "easy reasoning that lands as a thought",
+   "native": {
+    "direction": "Relaxed and conversational; the figures roll out lightly, and the question is asked plainly like a friend making a point. The last line settles gently as you start to think, without being dramatized.",
+    "words": [
+     "easy",
+     "thoughtful",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 800,
+    "kind": "reflection",
+    "why": "The listener takes in the question before the scene moves to night.",
+    "fixed": false
+   },
+   "words": 26,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 3,
+   "lines": [
+    13,
+    14
+   ],
+   "speaker": "narrator",
+   "text": "அன்னைக்கு ராத்திரி ரூமுக்குப் போய் ஒரு நோட்டுப் புத்தகத்தை எடுக்கிற. அதுல உனக்காக ஒரு விஷயத்தை எழுதி வைக்கிற.",
+   "joins": [
+    {
+     "after_word": 7,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "Picking up the notebook and writing in it is one action."
+    }
+   ],
+   "moment": null,
+   "feeling": "quiet, ordinary night",
+   "native": {
+    "direction": "Relaxed, casual and continuous, simply narrating what you do that night.",
+    "words": [
+     "calm",
+     "casual",
+     "continuous"
+    ]
+   },
+   "after": {
+    "ms": 400,
+    "kind": "transition",
+    "why": "Leads into what is written.",
+    "fixed": false
+   },
+   "words": 14,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 4,
+   "lines": [
+    15
+   ],
+   "speaker": "narrator",
+   "text": "விதி நம்பர் 1: உன்னோட சம்பளம் உன்னோட மதிப்பு கிடையாது.",
+   "joins": [
+    {
+     "after_word": 2,
+     "kind": "breath",
+     "keep_ms": 180,
+     "why": "A small breath after the heading, before the rule itself."
+    }
+   ],
+   "moment": {
+    "type": "lesson",
+    "intensity": 0.5,
+    "why": "The first rule, the core message of the story."
+   },
+   "feeling": "firm, personal resolve",
+   "native": {
+    "direction": "Said simply and clearly, with quiet firmness, as if reading out something important you wrote for yourself. Understated, no grandness.",
+    "words": [
+     "clear",
+     "firm",
+     "quiet"
+    ]
+   },
+   "after": {
+    "ms": 900,
+    "kind": "reflection",
+    "why": "Let the rule sink in.",
+    "fixed": false
+   },
+   "words": 8,
+   "added": 0,
+   "cover": 1
+  },
+  {
+   "id": 5,
+   "lines": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "speaker": "narrator",
+   "text": "காசு சம்பாதிக்கணும். வாழ்க்கையில முன்னேறணும். அது எல்லாமே முக்கியம்தான். ஆனா காசு இல்லாத நேரத்துலகூட உன்னை நீ மதிக்கக் கத்துக்கணும்.",
+   "joins": [
+    {
+     "after_word": 1,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "Earning and growing are one acknowledged list."
+    },
+    {
+     "after_word": 3,
+     "kind": "flow",
+     "keep_ms": 100,
+     "why": "The list continues into the acknowledgement."
+    },
+    {
+     "after_word": 6,
+     "kind": "turn",
+     "keep_ms": 320,
+     "why": "The 'but' turns into the real lesson."
+    }
+   ],
+   "moment": {
+    "type": "conclusion",
+    "intensity": 0.5,
+    "why": "The concluding statement of the scene's lesson."
+   },
+   "feeling": "grounded, sincere conclusion",
+   "native": {
+    "direction": "Relaxed at first, granting that money matters, then the last line comes with gentle sincerity. Keep it understated and human, like a friend saying what they truly believe.",
+    "words": [
+     "sincere",
+     "grounded",
+     "gentle"
+    ]
+   },
+   "after": {
+    "ms": 1200,
+    "kind": "emotional",
+    "why": "End of the scene's lesson; let it rest.",
+    "fixed": false
+   },
+   "words": 15,
+   "added": 0,
+   "cover": 1
+  }
+ ],
+ "edits": [],
+ "summary": "The scene is grouped into six passages: the return to work, Sathish's two blocks of advice (the second carrying your glance and your reaction), the night with the notebook, the rule alone, and the closing thought. The few real moments are Sathish's advice and question, lightly marked, and the written rule with its conclusion as the restrained emotional peak.",
+ "model": "claude-cli:claude-opus-5-5",
+ "adaptation": null
+}

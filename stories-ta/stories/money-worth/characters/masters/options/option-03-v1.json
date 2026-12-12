@@ -1,0 +1,11 @@
+{
+ "name": "option-03",
+ "prompt": "Edit image 1. Keep the same man: same eyes, eyebrows, nose, round black glasses, short black hair, worried expression, background and flat cartoon style. Change his face: a slim lean face, not chubby, with a clearly visible sharp jawline; a full short boxed beard with a full bushy moustache; skin a medium warm brown, only a little lighter than now, not pale or pink; a small silver stud earring in the visible ear; a thin stylish silver chain necklace visible at the neck. Change his clothes: a casual dark navy blue shirt, plain, no check, no pattern, with the top button open and a relaxed rugged collar. Do not add any objects.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png"
+ ],
+ "seed": 103,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T16:48:16.193Z",
+ "seconds": 28.8
+}

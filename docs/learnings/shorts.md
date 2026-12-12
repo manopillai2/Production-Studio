@@ -49,3 +49,13 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - A Short cut before "...a partridge in a pear tree" (ep 51: Shorts 6-12) gets a ritardando: last 3 s slowed in 4 steps (0.92/0.82/0.72/0.62, video blended, music pitch kept via atempo) plus a 0.9 s music fade, +1 s length (`tools/twelve/shorts-ritard.mjs`). Complete Shorts (1-5) stay untouched.
 - BUG found by looking at frame 0 and the last frame, not the strip: the lyric line starts 0.03-0.15 s BEFORE the film cut, so frame 0 and the loop-dissolve target showed the previous verse (partridge tree), and the 0.25 s tail leaked into the next shot (colly-bird stall behind the dissolve). Fix in `shorts-twelve.mjs`: hold the first frame of the right shot until the cut, hold the last frame of the final shot. Always check frame 0, the last frame and the loop target of every Short.
 - A time strip at 1 frame per 1.5 s hides single-frame defects; use `select=eq(n,0)+eq(n,5)` pairs for the first frames.
+
+### Ep 51 Short 1 final (user approved 10 Dec 2026: "i approve..")
+- Finalize ONE Short first: Short 1 at 1080x1920 (`SHORTS_FINAL_APPROVED=1 FINAL=1 node projects/shorts-bunny-meadow/build-ep51.mjs 1`, 54 s, 11.3 MB, -14.0 LUFS, peak -2.0). The tool refuses 1080x1920 without that env var; set it only after the user's own approval and record the words in `shorts-ep51.json` approved_words.
+- Thumbnail source frame must have NO number badge (the badge is baked into the engine frame and collides with the title/subtitle): pick a frame after the badge has gone (frame 245 of Short 1).
+- Package folder: `storage/media/shorts/The Twelve Days of Christmas/Short 1 - One Partridge in a Pear Tree/` (video v1, thumbnail, upload details with Windows line endings).
+
+## Ep 51 Shorts finals (10 Dec 2026)
+- All 12 number Shorts rendered at 1080x1920 (one at a time, ~1 min each; build-ep51.mjs takes ONE id, a list of ids renders only the first). The slow-down ending (`shorts-ritard.mjs`) is a post-process and must be run again on the FINAL files for Shorts that do not finish the verse (6-12); Shorts 1-5 end naturally.
+- Upload folders per Short in `storage/media/shorts/The Twelve Days of Christmas/Short n - <Title>/` (video v1, B5c thumbnail, upload details, CRLF). Thumbnail frame: take a badge-free raw frame; the corner number badge collides with the title/subtitle (still slightly in Shorts 3 and 5).
+- Lesson: after a ritard the first-vs-last frame loop diff is 14-20; the end frame is the dissolve into frame 0 by design.

@@ -1,0 +1,14 @@
+{
+ "name": "beat-10-try1",
+ "prompt": "2D flat cartoon illustration, bold black outlines, flat colours with soft cel shading, expressive hand-drawn faces, clean modern animation style, Tamil Nadu India setting. Medium shot, exactly one person: a 24 year old thin Tamil man, short black hair, clean shaven, no glasses, worn teal half-sleeve collared shirt, dark grey trousers, sitting alone on an old blue plastic chair, a steel plate on his lap, eating with his head lowered, feet and legs of other people blurred and out of focus around him. Mood: lonely, slightly dim light.. cinematic framing, simple clean uncluttered background, no text, no letters, no numbers, no captions, no watermark, no signature",
+ "seed": 1001,
+ "width": 1344,
+ "height": 768,
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-11T04:55:08.834Z",
+ "seconds": 10.1,
+ "sha256": "fc6950c3d896306fa292068444efb864e2349056d384876155dfb5969435da80",
+ "approval": "not approved"
+}

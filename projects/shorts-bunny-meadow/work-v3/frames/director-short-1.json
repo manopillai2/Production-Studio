@@ -1,0 +1,142 @@
+[
+ {
+  "shot": 3,
+  "title": "Up the steps",
+  "from": 12.32,
+  "to": 12.6,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ],
+  "fill": 0.43,
+  "d": 3.7
+ },
+ {
+  "shot": 4,
+  "title": "Setting off",
+  "from": 12.6,
+  "to": 16.2,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ],
+  "fill": 0.4,
+  "d": 4
+ },
+ {
+  "shot": 5,
+  "title": "One horse open sleigh, side",
+  "from": 16.2,
+  "to": 19.2,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ],
+  "fill": 0.37,
+  "d": 3.7
+ },
+ {
+  "shot": 6,
+  "title": "O'er the fields",
+  "from": 19.2,
+  "to": 22,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.46,
+  "d": 1.8
+ },
+ {
+  "shot": 7,
+  "title": "Laughing all the way",
+  "from": 22,
+  "to": 26,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 8,
+  "title": "Bells on bobtail ring",
+  "from": 26,
+  "to": 28.4,
+  "focus": [],
+  "note": "no character in frame: authored camera"
+ },
+ {
+  "shot": 9,
+  "title": "Spirits bright in the birches",
+  "from": 28.4,
+  "to": 32.1,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.45,
+  "d": 1.9
+ },
+ {
+  "shot": 10,
+  "title": "What fun to ride and sing",
+  "from": 32.1,
+  "to": 36,
+  "focus": [
+   "santa"
+  ],
+  "hide": [
+   "fanny",
+   "arlo",
+   "tilly",
+   "puppy"
+  ]
+ },
+ {
+  "shot": 11,
+  "title": "Song tonight, all together",
+  "from": 36,
+  "to": 38.4,
+  "focus": [
+   "tilly"
+  ],
+  "hide": [
+   "santa",
+   "fanny",
+   "arlo",
+   "puppy"
+  ],
+  "fill": 0.46,
+  "d": 1.9
+ }
+]

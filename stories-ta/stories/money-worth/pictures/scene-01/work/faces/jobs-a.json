@@ -1,0 +1,283 @@
+{
+ "jobs": [
+  {
+   "name": "beat-01-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-01.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-01-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-01.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-01-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-01.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-02-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-02.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-02-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-02.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-02-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-02.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-04-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-04.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-04-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-04.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-04-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-04.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-08-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-08.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-08-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-08.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-08-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-08.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-10-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-10.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-10-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-10.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-10-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-10.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-11-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-11.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-11-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-11.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-11-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-11.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-12-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-12.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-12-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-12.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-12-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-12.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-05-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, hair, thick moustache and round friendly face. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/uncle.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-05.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-05-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, hair, thick moustache and round friendly face. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/uncle.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-05.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-05-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, hair, thick moustache and round friendly face. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/uncle.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-05.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-06-s11",
+   "prompt": "Image 1 shows the reference woman. Image 2 is the scene to edit. Replace the face of the woman in image 2 with exactly the face of the woman in image 1: same face shape, eyes, nose, mouth, eyebrows, hair bun, big bindi and earrings. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/mother.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-06.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-06-s22",
+   "prompt": "Image 1 shows the reference woman. Image 2 is the scene to edit. Replace the face of the woman in image 2 with exactly the face of the woman in image 1: same face shape, eyes, nose, mouth, eyebrows, hair bun, big bindi and earrings. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/mother.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-06.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-06-s33",
+   "prompt": "Image 1 shows the reference woman. Image 2 is the scene to edit. Replace the face of the woman in image 2 with exactly the face of the woman in image 1: same face shape, eyes, nose, mouth, eyebrows, hair bun, big bindi and earrings. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/mother.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-06.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-07-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, grey hair, grey moustache and the mark on the forehead. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/father.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-07.png"
+   ],
+   "seed": 11
+  },
+  {
+   "name": "beat-07-s22",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, grey hair, grey moustache and the mark on the forehead. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/father.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-07.png"
+   ],
+   "seed": 22
+  },
+  {
+   "name": "beat-07-s33",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, grey hair, grey moustache and the mark on the forehead. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/father.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-07.png"
+   ],
+   "seed": 33
+  },
+  {
+   "name": "beat-03-s11",
+   "prompt": "Image 1 shows the reference man. Image 2 is the scene to edit. Replace the face of the man in image 2 with exactly the face of the man in image 1: same face shape, eyes, nose, mouth, eyebrows, round black glasses, light stubble and short black hair, the driver. The skin must keep the same warm brown colour as image 1 on the face, neck, ears and hands; never lighter, paler or pinker. Keep everything else in image 2 exactly unchanged: the framing and zoom, pose, body, clothes, hands, facial expression, camera angle, background, any other people and the flat cartoon style. Do not add any objects.",
+   "images": [
+    "stories-ta/stories/money-worth/characters/masters/arun.png",
+    "stories-ta/stories/money-worth/pictures/scene-01/v1/beat-03.png"
+   ],
+   "seed": 11
+  }
+ ]
+}

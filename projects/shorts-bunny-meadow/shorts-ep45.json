@@ -1,0 +1,25 @@
+{
+ "film": "up-on-the-housetop",
+ "episode": 45,
+ "introOffset": 5,
+ "source_srt": "storage/media/exports/episode-45/final/up-on-the-housetop-v5-FINAL-4k.srt",
+ "audio": "storage/media/episode/45/1796709144396-Up_on_the_Housetop.mp3",
+ "shorts": [
+  { "id": 1, "slug": "ho-ho-ho-who-wouldnt-go", "title": "Ho Ho Ho! Who Wouldn't Go!", "film_start": 13.18, "film_end": 30.40, "lead": 0 },
+  { "id": 2, "slug": "reindeer-pause-santa-jumps-out", "title": "Reindeer Pause! Santa Jumps Out", "film_start": 32.46, "film_end": 45.60, "lead": 0 },
+  { "id": 3, "slug": "santa-pops-out-of-the-hearth", "title": "Santa Pops Out of the Hearth", "film_start": 45.60, "film_end": 58.96, "lead": 0 },
+  { "id": 4, "slug": "a-carrot-for-the-reindeer", "title": "A Carrot for the Reindeer", "film_start": 86.0, "film_end": 100.62, "lead": 0,
+    "extraCaptions": [
+      { "text": "Shh... a reindeer is listening 🦌", "film_from": 86.0, "film_to": 88.0 },
+      { "text": "Mia has a carrot! 🥕", "film_from": 88.1, "film_to": 92.1 },
+      { "text": "Hello, reindeer friends! 👋", "film_from": 92.3, "film_to": 96.0 },
+      { "text": "Crunch, crunch! Yum! 🥕", "film_from": 96.2, "film_to": 100.4 } ] },
+  { "id": 5, "slug": "goodbye-santa-lift-off", "title": "Goodbye, Santa! Lift Off!", "film_start": 122.20, "film_end": 142.18, "lead": 0,
+    "extraCaptions": [
+      { "text": "Up into the sleigh! 🛷", "film_from": 122.3, "film_to": 126.3 },
+      { "text": "Lift off! ✨", "film_from": 126.5, "film_to": 128.4 },
+      { "text": "Over the roof we go! 🏠", "film_from": 128.6, "film_to": 132.8 },
+      { "text": "Bye-bye, Santa! 👋", "film_from": 133.1, "film_to": 137.2 },
+      { "text": "Merry Christmas! 🎄", "film_from": 137.5, "film_to": 141.9 } ] }
+ ]
+}

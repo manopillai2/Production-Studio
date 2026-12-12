@@ -1,0 +1,13 @@
+{
+ "name": "beat-03-s22",
+ "prompt": "Edit image 1. Image 2 is his wife and image 3 is his little daughter. Draw all three inside a car on a sunny Sunday drive: the man in the driver seat at left with both hands on the steering wheel, calm, his wife in the front seat beside him smiling gently, his little daughter in the back seat in the middle, palm trees seen through the windows. Keep each person looking exactly like their reference image.",
+ "images": [
+  "stories-ta/stories/money-worth/characters/masters/arun.png",
+  "stories-ta/stories/money-worth/characters/masters/nandhini-NEW-candidate.png",
+  "stories-ta/stories/money-worth/characters/masters/nila-NEW-candidate.png"
+ ],
+ "seed": 22,
+ "model": "Qwen-Image-Edit-2511 fp8 + Lightning 4-step (Apache-2.0)",
+ "made": "2026-12-11T22:08:05.612Z",
+ "seconds": 50
+}
