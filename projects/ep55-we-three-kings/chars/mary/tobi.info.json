@@ -1,0 +1,64 @@
+{
+ "name": "tobi",
+ "label": "Tobi",
+ "kind": "human",
+ "animal": null,
+ "legs": 2,
+ "wings": false,
+ "height": 1.0,
+ "triangles": 61152,
+ "bones": 26,
+ "morphs": [
+  "browDownLeft",
+  "browDownRight",
+  "browInnerUp",
+  "browOuterUpLeft",
+  "browOuterUpRight",
+  "cheekSquintLeft",
+  "cheekSquintRight",
+  "eyeBlinkLeft",
+  "eyeBlinkRight",
+  "eyeSquintLeft",
+  "eyeSquintRight",
+  "eyeWideLeft",
+  "eyeWideRight",
+  "jawOpen",
+  "mouthFrownLeft",
+  "mouthFrownRight",
+  "mouthSmileLeft",
+  "mouthSmileRight",
+  "viseme_E",
+  "viseme_FF",
+  "viseme_I",
+  "viseme_O",
+  "viseme_PP",
+  "viseme_TH",
+  "viseme_U",
+  "viseme_aa",
+  "viseme_kk",
+  "viseme_nn"
+ ],
+ "bytes": 2379356,
+ "builder": "projects/ep55-we-three-kings/chars/build_cartoon.py",
+ "licence": "Own geometry made by this project; no third-party assets.",
+ "handLeft": [
+  0.2488,
+  0.3263,
+  0.0
+ ],
+ "footLeft": [
+  0.0612,
+  0.045,
+  0.0
+ ],
+ "headCentre": [
+  0.0,
+  0.785,
+  0.012
+ ],
+ "headRadii": [
+  0.2365,
+  0.215,
+  0.215
+ ]
+}

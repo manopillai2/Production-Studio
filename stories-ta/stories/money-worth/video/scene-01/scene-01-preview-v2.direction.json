@@ -1,0 +1,199 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v6/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "hook: Arun on the balcony, curious, the question is to the viewer"
+  },
+  {
+   "file": "v6/beat-02.png",
+   "line": 1,
+   "camera": "hold",
+   "note": "'people you love did not respect you': quiet sadness, no big emotion"
+  },
+  {
+   "file": "v6/beat-03.png",
+   "line": 3,
+   "camera": "pan-right",
+   "note": "the Sunday drive with the family, happy and contented"
+  },
+  {
+   "file": "v6/beat-04.png",
+   "line": 4,
+   "word": 0,
+   "camera": "push-in",
+   "note": "arriving at the village gate"
+  },
+  {
+   "file": "v6/beat-05.png",
+   "line": 4,
+   "word": 13,
+   "camera": "hold",
+   "note": "the uncle's loud welcome, 'vaappa Arun'"
+  },
+  {
+   "file": "v6/beat-06.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "Mother with the payasam"
+  },
+  {
+   "file": "v6/beat-07.png",
+   "line": 6,
+   "word": 0,
+   "camera": "push-in",
+   "note": "Father proudly telling everyone"
+  },
+  {
+   "file": "v6/beat-07b-family-group.png",
+   "line": 6,
+   "word": 9,
+   "camera": "pan-left",
+   "note": "the family group conversation, Father the only one speaking"
+  },
+  {
+   "file": "v6/beat-08.png",
+   "line": 7,
+   "camera": "push-in",
+   "note": "Arun smiles politely and says nothing"
+  },
+  {
+   "file": "v6/beat-09.png",
+   "line": 8,
+   "word": 0,
+   "camera": "pull-out",
+   "note": "the old plastic chair in the corner"
+  },
+  {
+   "file": "v6/beat-10.png",
+   "line": 8,
+   "word": 11,
+   "camera": "drift-down",
+   "note": "eight years ago: young Arun eating alone on that chair"
+  },
+  {
+   "file": "v6/card-13-then-14500.png",
+   "line": 9,
+   "word": 0,
+   "camera": "push-in",
+   "note": "then: 14,500"
+  },
+  {
+   "file": "v6/card-14-today-300000.png",
+   "line": 9,
+   "word": 6,
+   "camera": "push-in",
+   "note": "today: 3,00,000"
+  },
+  {
+   "file": "v6/beat-11.png",
+   "line": 10,
+   "word": 0,
+   "camera": "hold",
+   "note": "'you were the same person then and now'"
+  },
+  {
+   "file": "v6/beat-12.png",
+   "line": 10,
+   "word": 9,
+   "camera": "pull-out",
+   "note": "only the way people look at you has changed"
+  }
+ ],
+ "built": "2026-12-12T04:43:33.594Z",
+ "seconds": 107.88,
+ "timing": [
+  {
+   "file": "v6/beat-01.png",
+   "from": 0,
+   "to": 9.8,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-02.png",
+   "from": 9.8,
+   "to": 18.29,
+   "camera": "hold"
+  },
+  {
+   "file": "v6/beat-03.png",
+   "from": 18.29,
+   "to": 39.18,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v6/beat-04.png",
+   "from": 39.18,
+   "to": 45.77,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-05.png",
+   "from": 45.77,
+   "to": 54.3,
+   "camera": "hold"
+  },
+  {
+   "file": "v6/beat-06.png",
+   "from": 54.3,
+   "to": 60.14,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-07.png",
+   "from": 60.14,
+   "to": 64.29,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-07b-family-group.png",
+   "from": 64.29,
+   "to": 71.53,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v6/beat-08.png",
+   "from": 71.53,
+   "to": 75.35,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-09.png",
+   "from": 75.35,
+   "to": 80.85,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v6/beat-10.png",
+   "from": 80.85,
+   "to": 90.58,
+   "camera": "drift-down"
+  },
+  {
+   "file": "v6/card-13-then-14500.png",
+   "from": 90.58,
+   "to": 94.84,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/card-14-today-300000.png",
+   "from": 94.84,
+   "to": 97.9,
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-11.png",
+   "from": 97.9,
+   "to": 102.15,
+   "camera": "hold"
+  },
+  {
+   "file": "v6/beat-12.png",
+   "from": 102.15,
+   "to": 107.88,
+   "camera": "pull-out"
+  }
+ ]
+}

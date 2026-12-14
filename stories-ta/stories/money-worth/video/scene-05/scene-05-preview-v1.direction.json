@@ -1,0 +1,142 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-04.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "salary will not rise here; a friend tells him about a course"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 1,
+   "camera": "push-in",
+   "note": "he phones Father: I need 5,000 for a course"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "camera": "hold",
+   "note": "Father: why that now"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 3,
+   "camera": "pan-left",
+   "note": "Arun explains"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 4,
+   "camera": "push-in",
+   "note": "Father: no money now"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 5,
+   "word": 8,
+   "camera": "push-in",
+   "note": "next week his brother gets a new phone"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 6,
+   "camera": "pull-out",
+   "note": "angry, but he does not call"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "weekend part-time teaching"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 9,
+   "camera": "push-in",
+   "note": "studying at night after office"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 10,
+   "camera": "push-in",
+   "note": "a new job: 22,000"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 12,
+   "camera": "push-in",
+   "note": "rule 2: invest in yourself"
+  }
+ ],
+ "built": "2026-12-12T05:18:40.251Z",
+ "seconds": 127.08,
+ "timing": [
+  {
+   "file": "v1/beat-04.png",
+   "from": 0,
+   "to": 19.68,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 19.68,
+   "to": 27.44,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 27.44,
+   "to": 32.83,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 32.83,
+   "to": 36.4,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 36.4,
+   "to": 44.48,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 44.48,
+   "to": 50.94,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 50.94,
+   "to": 71.03,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 71.03,
+   "to": 83.16,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 83.16,
+   "to": 94.11,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 94.11,
+   "to": 110.87,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 110.87,
+   "to": 127.08,
+   "camera": "push-in"
+  }
+ ]
+}

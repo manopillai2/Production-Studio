@@ -1,0 +1,6 @@
+{
+ "_note": "13 Dec 2026 (author's review 2): ONE voice for the whole story. Arun speaks the narration and every character's words; a longer pause before (and a shorter one after) marks that someone else is talking. The earlier 12-voice cast is kept in work/voice-cast.multivoice.json.",
+ "cast": {"narrator": "Arun", "arun": "Arun", "appa": "Arun", "mama": "Arun", "satish": "Arun", "murugan": "Arun", "karthik": "Arun", "prakash": "Arun", "amma": "Arun", "nandhini": "Arun", "nila": "Arun"},
+ "pauseBeforeQuoteMs": 900,
+ "pauseAfterQuoteMs": 700
+}

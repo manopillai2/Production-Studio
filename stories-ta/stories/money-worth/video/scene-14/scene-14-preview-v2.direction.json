@@ -1,0 +1,195 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-07.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/retired.png",
+   "at": "உனக்கு இப்ப",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "at": "ஒரு நாள் சாயங்காலம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "அதுக்குள்ள ஒரு பழைய",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "நீ அதைப் பார்த்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "அவளும் அதைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-02/r2/joy.png",
+   "at": "உனக்கு அந்த முதல்",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-03/r2/why-me.png",
+   "at": "தீபாவளியன்னைக்கு",
+   "camera": "pan-right"
+  },
+  {
+   "file": "../scene-05/r2/call-ends.png",
+   "at": "அப்பாகிட்ட ஐந்தாயிரம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-06/r2/dinner.png",
+   "at": "நந்தினியோட அந்தச்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "../scene-08/r2/hospital.png",
+   "at": "அப்பாவுக்கு உடம்பு",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/nurse-future.png",
+   "at": "முருகனோட பொண்ணு",
+   "camera": "pan-left"
+  },
+  {
+   "file": "../scene-11/r2/hand-shoulder.png",
+   "at": "பிரகாஷ்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/turns.png",
+   "at": "நீ நந்தினியைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/humble.png",
+   "at": "நான் பெரிய ஆளா",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "நந்தினி எதுவும்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hand-in-hand.png",
+   "at": "நீயும் அவ கையைப்",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:20:59.321Z",
+ "seconds": 118.94,
+ "timing": [
+  {
+   "file": "v1/beat-07.png",
+   "from": 0,
+   "to": 10.03,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/retired.png",
+   "from": 10.03,
+   "to": 24.78,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 24.78,
+   "to": 34.97,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 34.97,
+   "to": 40.24,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 40.24,
+   "to": 55.02,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 55.02,
+   "to": 65.04,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-02/r2/joy.png",
+   "from": 65.04,
+   "to": 67,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-03/r2/why-me.png",
+   "from": 67,
+   "to": 71.27,
+   "camera": "pan-right"
+  },
+  {
+   "file": "../scene-05/r2/call-ends.png",
+   "from": 71.27,
+   "to": 74.48,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-06/r2/dinner.png",
+   "from": 74.48,
+   "to": 77.31,
+   "camera": "pull-out"
+  },
+  {
+   "file": "../scene-08/r2/hospital.png",
+   "from": 77.31,
+   "to": 80.05,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/nurse-future.png",
+   "from": 80.05,
+   "to": 81.12,
+   "camera": "pan-left"
+  },
+  {
+   "file": "../scene-11/r2/hand-shoulder.png",
+   "from": 81.12,
+   "to": 85.13,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/turns.png",
+   "from": 85.13,
+   "to": 92.03,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/humble.png",
+   "from": 92.03,
+   "to": 106.77,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 106.77,
+   "to": 112.39,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hand-in-hand.png",
+   "from": 112.39,
+   "to": 118.94,
+   "camera": "pull-out"
+  }
+ ]
+}

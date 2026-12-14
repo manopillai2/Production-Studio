@@ -1,0 +1,184 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/study-on.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/raise.png",
+   "at": "ஒரு கட்டத்துல",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/new-sofa.png",
+   "at": "முதல் முறையா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/new-things.png",
+   "at": "புதுசா ஒரு போன்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/good-days.png",
+   "at": "ஆரம்பத்துல",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "ஆனா சில மாசங்கள்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/worry-phone.png",
+   "at": "ஒரு நாள் பேங்க்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/tells-her.png",
+   "at": "என்ன நந்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-answers.png",
+   "at": "நம்ம சம்பளம் மட்டும்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/accounts.png",
+   "at": "அன்னைக்கு ராத்திரி",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/understands.png",
+   "at": "அப்பதான் உனக்குப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-worries.png",
+   "at": "நாளைக்கு திடீர்னு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/saving.png",
+   "at": "அந்த நாள்ல இருந்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "தேவையில்லாத கடனைக்",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/rule-three.png",
+   "at": "நீ உன்னோட நோட்டுப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/secure.png",
+   "at": "சம்பளம் அதிகமா",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:18:43.859Z",
+ "seconds": 136.83,
+ "timing": [
+  {
+   "file": "r2/study-on.png",
+   "from": 0,
+   "to": 5.53,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/raise.png",
+   "from": 5.53,
+   "to": 11.09,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/new-sofa.png",
+   "from": 11.09,
+   "to": 14.62,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/new-things.png",
+   "from": 14.62,
+   "to": 25.31,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/good-days.png",
+   "from": 25.31,
+   "to": 27.66,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 27.66,
+   "to": 37.3,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/worry-phone.png",
+   "from": 37.3,
+   "to": 40.93,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/tells-her.png",
+   "from": 40.93,
+   "to": 52.94,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-answers.png",
+   "from": 52.94,
+   "to": 62.52,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/accounts.png",
+   "from": 62.52,
+   "to": 73.28,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/understands.png",
+   "from": 73.28,
+   "to": 81.15,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-worries.png",
+   "from": 81.15,
+   "to": 90.79,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/saving.png",
+   "from": 90.79,
+   "to": 95.68,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 95.68,
+   "to": 110.01,
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/rule-three.png",
+   "from": 110.01,
+   "to": 121.34,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/secure.png",
+   "from": 121.34,
+   "to": 136.83,
+   "camera": "pull-out"
+  }
+ ]
+}

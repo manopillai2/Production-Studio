@@ -804,3 +804,20 @@ The Opus director compared v4 with the Christmas sheets and found causes in OUR 
 - **Proportions**: adult headRatio 0.28 (36% made Mommy a giant toddler next to Leo at 0.46).
 - Dark wood beams and grade contrast 1.1 fix the foggy pastel look; red/blue stayed 1.11-1.27.
 - NOT done in v5 (director items 5 and half of 2): the staged lie (sit, lean on elbow, legs swing up) and recline sofa pose, and a key pose per lyric line with anticipation/settle.
+
+## Ep 55 We Three Kings (12 Dec 2026)
+- On animal faces check a front still: nostrils, smile and a ring noseband read as a second face that hides the eyes; deer-style catchlights poke through closed lids.
+- An instanced blade built 1 m long with a bend must scale the bend (z) with the length (y); scaling y alone turned 10 cm straw into 45 cm spikes.
+- A headless esbuild + node run of a one-stage film with the real GLBs finds gaze spins, walker crossings and out-of-frame givers before any GPU job. Cross-fade gaze as yaw and pitch, not as a quaternion between near-opposite directions.
+
+## Ep 55 v7: a more colourful world (12 Dec 2026)
+User on v6: "Perfect.. can you now make the world more colourful". The ivory sand, grey wood, stone and pale plaster read as washed out. Fix (opt-in `kings1World: 'colour'`, `buildKings1({ colour })`): golden sand, purple mountains, saturated sky keys, green plants, turquoise water, warm wood and straw, pastel houses with bright doors, flowers in seven colours. Colour comes from the surfaces; lights stay white (frame R/B 0.99).
+
+## Ep 56 v6: shelter, trees, devotional set (user, 2026-12-13)
+- A sleeping baby is never shown in open sun: give the place a period-fitting shelter (cloth tent on posts), soft bedding (fleece, linen pillow, woven cloth), lamps and a soft halo.
+- Distant trees are not one repeated shape: mostly round many-coloured crowns, a few pines.
+- A roof or garland hides heads and fills the lens from high or back-side cameras: keep such cameras below the back edge (`v6/direction6.mjs`) and run the hidden-head check after adding any structure.
+- A garland strung behind the family crossed the cradle in views from the other side: check every camera side before adding set pieces between posts.
+
+## Ep 55 carried back from ep 56 (13 Dec 2026)
+- Ep 55 v7 "more colourful" held up as the base for ep 56, but ep 56 still needed two more rounds: repeated cone trees read as plain, and a baby in the open read as unprotected. Plan both from the start: varied coloured trees, and shelter, bedding and lamps around a nativity baby.

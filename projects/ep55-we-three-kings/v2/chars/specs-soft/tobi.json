@@ -1,0 +1,73 @@
+{
+ "name": "tobi",
+ "seed": 6,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": [],
+ "eyebrows": "eyebrow012/eyebrow012.mhclo",
+ "macro": {
+  "gender": 1,
+  "age": 0.1,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.35,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.6,
+   "asian": 0.4,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.8,
+  "cheek/l-cheek-volume-incr": 0.3,
+  "cheek/r-cheek-volume-incr": 0.3,
+  "mouth/mouth-angles-up": 0.28,
+  "nose/nose-point-up": 0.3,
+  "head/head-age-decr": 1.0,
+  "eyes/l-eye-scale-incr": 1.45,
+  "eyes/r-eye-scale-incr": 1.45,
+  "eyes/l-eye-height2-incr": 0.6,
+  "eyes/r-eye-height2-incr": 0.6,
+  "neck/neck-scale-horiz-incr": 0.7,
+  "neck/neck-scale-depth-incr": 0.6,
+  "neck/neck-scale-vert-decr": 0.45,
+  "nose/nose-scale-vert-decr": 0.2,
+  "nose/nose-scale-depth-decr": 0.15,
+  "chin/chin-height-decr": 0.1,
+  "chin/chin-prominent-decr": 0.0,
+  "chin/chin-width-decr": 0.0
+ },
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "stage": {
+  "height": 1.0,
+  "headRatio": 0.254
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 200
+ },
+ "handCurl": 0.6,
+ "kings": {
+  "who": "tobi",
+  "dyes": {
+   "eyebrows": "#8a5a34",
+   "eyelashes": "#7a543e"
+  }
+ },
+ "skinTint": "#efd2bc",
+ "blush": {
+  "colour": "#d86a60",
+  "amount": 0.4,
+  "nose": false
+ },
+ "freckles": {
+  "count": 40,
+  "colour": "#b86a3c",
+  "amount": 0.22,
+  "radius": 0.0022
+ },
+ "soft": {
+  "skin": 0.6
+ }
+}

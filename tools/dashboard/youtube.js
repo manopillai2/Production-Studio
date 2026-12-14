@@ -10,6 +10,7 @@
       box = document.createElement('div');
       box.id = 'ytissues';
       box.className = 'panel';
+      box.style.margin = '14px 0';
       document.querySelector('nav.nav').after(box);
       box.addEventListener('click', (e) => { if (e.target.closest('#ytnow')) { e.preventDefault(); refresh(true); } });
     }
@@ -34,7 +35,33 @@
         : f.key ? '<br>' + esc(f.file) + ' · ' + f.mb + ' MB<br>' + esc(f.heading) + '<div class="yt" data-f="' + esc(f.key) + '"></div>'
         : ' · not on YouTube · no final video with publishing notes yet') + '</div>').join('') + '</details>');
   }
+  // Compare page: the register on the left, the YouTube channel on the right, one row per video.
+  let kind = 'videos';
+  const done = /^(completed|uploaded|published)$/i;
+  const flag = (row) => !row.studio ? (/collection/i.test(row.youtube.title) ? ['wait', 'COMPILATION'] : ['warn', 'NOT IN REGISTER'])
+    : !row.youtube ? (done.test(row.studio.status) ? ['bad', 'REGISTER SAYS DONE, NOT ON YOUTUBE'] : ['wait', 'NOT ON YOUTUBE YET'])
+    : row.youtube.privacy !== 'public' ? ['warn', 'NOT PUBLIC'] : !row.youtube.kids ? ['bad', 'NOT MADE FOR KIDS']
+    : !done.test(row.studio.status) ? ['warn', 'REGISTER NOT UPDATED'] : ['ok', 'MATCH'];
+  const COLOR = { bad: '#ff5d6c', warn: '#ffb020', wait: '#8aa0b8', ok: '#3ddc97' };
+  const RANK = { bad: 0, warn: 1, wait: 2, ok: 3 };
+  function compareView() {
+    const view = document.getElementById('v-compare');
+    if (!view) return;
+    if (!st || !st.connected || !st.compare) return set(view, '<div class="ptitle">Compare</div><div class="empty">' + (st && st.error ? esc(st.error) : 'Waiting for YouTube…') + '</div>');
+    const rows = st.compare[kind].slice().sort((a, b) => RANK[flag(a)[0]] - RANK[flag(b)[0]]);
+    const count = (k) => rows.filter((r) => flag(r)[0] === k).length;
+    const left = (s) => s ? '<b>' + esc(s.name) + '</b>' + (s.sub ? '<div>' + esc(s.sub) + '</div>' : '') + '<div class="lg">' + esc(s.status || 'no status') + (s.version ? ' · ' + esc(s.version) : '') + '</div>' : '<span class="lg">—</span>';
+    const right = (y) => y ? '<div style="display:flex;gap:10px"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(y.id) + '/mqdefault.jpg" style="width:112px;height:63px;object-fit:cover;border-radius:6px"><div><a target="_blank" rel="noreferrer" href="https://studio.youtube.com/video/' + esc(y.id) + '/edit" style="color:inherit"><b>' + esc(y.title) + '</b></a><div class="lg">'
+      + esc(y.privacy.toUpperCase()) + ' · ' + esc(y.date) + ' · ' + Math.floor(y.seconds / 60) + ':' + String(y.seconds % 60).padStart(2, '0') + (y.kids ? ' · made for kids' : '') + '</div></div></div>' : '<span class="lg">—</span>';
+    set(view, '<div class="ptitle">Studio register ⇆ YouTube</div>'
+      + '<div style="margin:10px 0;display:flex;gap:8px">' + [['videos', 'VIDEOS'], ['shorts', 'SHORTS']].map(([k, t]) => '<button class="chip ' + (kind === k ? 'on' : '') + '" data-kind="' + k + '" style="cursor:pointer;width:auto">' + t + ' <b>' + st.compare[k].length + '</b></button>').join('') + '</div>'
+      + '<div class="lg">' + count('ok') + ' match · ' + (count('bad') + count('warn')) + ' need your attention · ' + count('wait') + ' not on YouTube yet · checked ' + new Date(st.checkedAt).toLocaleTimeString() + '</div>'
+      + '<table class="tbl" style="width:100%;table-layout:fixed"><tr><th style="width:36%">PRODUCTION STUDIO (REGISTER)</th><th style="width:18%">RESULT</th><th>YOUTUBE</th></tr>'
+      + rows.map((r) => { const [k, text] = flag(r); return '<tr><td>' + left(r.studio) + '</td><td><b style="color:' + COLOR[k] + '">' + text + '</b></td><td>' + right(r.youtube) + '</td></tr>'; }).join('') + '</table>');
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest('#v-compare [data-kind]'); if (b) { kind = b.dataset.kind; compareView(); } });
   function paint() {
+    compareView();
     issuesBox();
     filmsBox();
     const bar = document.getElementById('ytbar');

@@ -1,0 +1,113 @@
+{
+ "name": "ren",
+ "seed": 41,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": [],
+ "macro": {
+  "gender": 1.0,
+  "age": 0.12,
+  "height": 0.68,
+  "muscle": 0.35,
+  "weight": 0.32,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.02,
+   "asian": 0.98,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.85,
+  "cheek/l-cheek-volume-incr": 0.14,
+  "cheek/r-cheek-volume-incr": 0.14,
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.45,
+  "head/head-age-decr": 0.7,
+  "chin/chin-height-decr": 0.55,
+  "chin/chin-prominent-decr": 0.45,
+  "chin/chin-width-decr": 0.2,
+  "nose/nose-scale-vert-decr": 0.5,
+  "nose/nose-scale-horiz-decr": 0.25,
+  "nose/nose-scale-depth-decr": 0.3,
+  "forehead/forehead-scale-vert-incr": 0.35,
+  "mouth/mouth-scale-horiz-incr": 0.18
+ },
+ "skin": "young_asian_female/young_asian_female.mhmat",
+ "stage": {
+  "height": 1.14,
+  "headScale": 1.199
+ },
+ "eyes4": {
+  "colour": "brownlight",
+  "irisR": 180
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.3
+ },
+ "hair": "bob01/bob01.mhclo",
+ "hairClear": 0.034,
+ "glasses": {
+  "colour": "#2b3f7a",
+  "r": 0.022
+ },
+ "w4": {
+  "coat": {
+   "colour": "#2C3E72",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.014,
+   "smooth": 24,
+   "skirt": {
+    "drop": 0.35,
+    "flare": 0.02
+   },
+   "buttons": {
+    "colour": "#d9d4c8",
+    "rough": 0.4,
+    "count": 4,
+    "gap": 0.06
+   },
+   "collar": {
+    "colour": "#F4F4EF",
+    "kind": "weave"
+   },
+   "plain": true
+  },
+  "legs": {
+   "colour": "#6E7682",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.0105,
+   "loose": 0.008,
+   "overBoot": 0.02
+  },
+  "shoes": {
+   "colour": "#3a3330",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "up": 0.035,
+   "thick": 0.013,
+   "soleGrow": 0.012
+  },
+  "dyes": {
+   "hair": "#141014",
+   "eyebrows": "#3a2c28"
+  }
+ },
+ "toon": {
+  "eyes": 1.17
+ },
+ "skinSoft": 0.75,
+ "browSoft": [
+  0.55,
+  0.006
+ ]
+}

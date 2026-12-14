@@ -223,7 +223,7 @@ button.play:hover{background:var(--lem);color:#0a0a02}button.play.dim{color:var(
  <section class="view" id="v-home"></section>
  <section class="view" id="v-all"></section>
  <section class="view" id="v-stories"></section>
- <section class="view" id="v-shorts"></section>
+ <section class="view" id="v-shorts"></section><section class="view" id="v-compare"></section>
  <section class="view" id="v-tracker"></section>
  <section class="view" id="v-rhymes">
  <div class="hud">
@@ -335,8 +335,8 @@ async function load(){
 
 /* ---------- workspaces: home, all-on-one-screen, Tamil stories, Shorts ---------- */
 let WS=null,UNT=[],SELV=localStorage.getItem('bm-selv')||'';
-const VIEWS=['home','all','rhymes','stories','shorts','tracker'];
-const TABS=[['home','◈ HOME'],['all','▦ ALL ON ONE SCREEN'],['rhymes','♫ RHYMES'],['stories','☰ TAMIL STORIES'],['shorts','▶ SHORTS'],['tracker','✓ PUBLISH TRACKER']];
+const VIEWS=['home','compare','all','rhymes','stories','shorts','tracker'];
+const TABS=[['home','◈ HOME'],['compare','⇆ COMPARE'],['all','▦ ALL ON ONE SCREEN'],['rhymes','♫ RHYMES'],['stories','☰ TAMIL STORIES'],['shorts','▶ SHORTS'],['tracker','✓ PUBLISH TRACKER']];
 const WNAME={rhymes:'RHYMES',stories:'TAMIL STORIES',shorts:'SHORTS'};
 const fu=rel=>'/f/'+String(rel).split('/').map(encodeURIComponent).join('/');
 const mdx=t=>esc(String(t??'').replace(/\*\*|`/g,''));

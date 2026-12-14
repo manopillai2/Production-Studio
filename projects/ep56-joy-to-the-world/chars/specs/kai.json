@@ -1,0 +1,34 @@
+{
+ "name": "kai",
+ "label": "kai",
+ "height": 0.9,
+ "headRatio": 0.47,
+ "build": 1.22,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 1.24,
+ "colors": {
+  "skin": "#8a5634",
+  "noseSkin": "#7c4a2c",
+  "hair": "#2a160c",
+  "brow": "#2a160c",
+  "eyes": "#2b1608",
+  "top": "#4fae5a",
+  "bottom": "#2b3f7a",
+  "shoes": "#f2b90f",
+  "accent": "#d4202f",
+  "lips": "#a85a50",
+  "cheek": "#cc6a60"
+ },
+ "accessories": [
+  "cap"
+ ],
+ "xmas": {
+  "hem": true,
+  "trimColour": "#3a8f46",
+  "buttons": "#ffe27a"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.4,
+ "handOut": 0.3
+}

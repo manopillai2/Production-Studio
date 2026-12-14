@@ -1,0 +1,147 @@
+{
+ "name": "lumi",
+ "seed": 9,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.05,
+  "height": 0.62,
+  "muscle": 0.35,
+  "weight": 0.52,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 1.0,
+   "asian": 0.0,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.85,
+  "cheek/l-cheek-volume-incr": 0.14,
+  "cheek/r-cheek-volume-incr": 0.14,
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.45,
+  "legs/upperlegs-height-decr": 0.3,
+  "legs/lowerlegs-height-decr": 0.3,
+  "head/head-age-decr": 0.7,
+  "chin/chin-height-decr": 0.55,
+  "chin/chin-prominent-decr": 0.45,
+  "chin/chin-width-decr": 0.2,
+  "nose/nose-scale-vert-decr": 0.5,
+  "nose/nose-scale-horiz-decr": 0.25,
+  "nose/nose-scale-depth-decr": 0.3,
+  "forehead/forehead-scale-vert-incr": 0.35,
+  "mouth/mouth-scale-horiz-incr": 0.18
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "stage": {
+  "height": 0.86,
+  "headScale": 1.288
+ },
+ "eyes4": {
+  "colour": "blue",
+  "irisR": 180
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.3
+ },
+ "skinTint": "#f7d3c0",
+ "scarf": {
+  "colour": "#E2508F",
+  "r": 0.013
+ },
+ "w4": {
+  "coat": {
+   "colour": "#F08CB4",
+   "kind": "knit",
+   "sheen": 0.35,
+   "thick": 0.014,
+   "smooth": 24,
+   "skirt": {
+    "drop": 0.45,
+    "flare": 0.035
+   },
+   "buttons": {
+    "colour": "#fbfaf5",
+    "rough": 0.4,
+    "count": 3,
+    "gap": 0.055
+   },
+   "cuff": {
+    "colour": "#ffffff",
+    "kind": "knit"
+   },
+   "collar": {
+    "colour": "#ffffff",
+    "kind": "knit"
+   },
+   "plain": true
+  },
+  "tights": {
+   "colour": "#C46A8A",
+   "kind": "knit",
+   "sheen": 0.2
+  },
+  "boots": {
+   "colour": "#E9B93C",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "bootTop": 0.42,
+   "thick": 0.012,
+   "soleGrow": 0.01
+  },
+  "hat": {
+   "colour": "#5F8FE0",
+   "kind": "knit",
+   "sheen": 0.45,
+   "brim": 0.046,
+   "crown": 0.03,
+   "trim": {
+    "colour": "#8fb2ee",
+    "kind": "knit",
+    "sheen": 0.5
+   },
+   "pom": {
+    "colour": "#FFFFFF",
+    "kind": "knit",
+    "r": 0.034
+   }
+  },
+  "curls": {
+   "colour": "#E2BE6E",
+   "rough": 0.75,
+   "sheen": 0.2,
+   "sheenColour": "#fff0c0",
+   "off": 0.012,
+   "r": 0.0085,
+   "count": 420,
+   "hairline": 0.04,
+   "voxel": 0.003,
+   "fluff": 0.0018,
+   "sideLow": 0.0,
+   "napeLow": 0.04,
+   "zmax": 0.045,
+   "kind": "curl"
+  },
+  "dyes": {
+   "eyebrows": "#C99A4A"
+  }
+ },
+ "toon": {
+  "eyes": 1.17
+ },
+ "skinSoft": 0.75,
+ "browSoft": [
+  0.55,
+  0.006
+ ]
+}

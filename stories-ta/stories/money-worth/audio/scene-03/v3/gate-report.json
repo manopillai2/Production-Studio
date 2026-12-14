@@ -1,0 +1,29 @@
+{
+ "takes": 18,
+ "to_listen_to": [
+  {
+   "i": 0,
+   "who": "narrator",
+   "text": "சில மாசங்கள் கழிச்சு தீபாவளி வருது. வீட்டுல எல்லாருக்கும் ஏதாவது வாங்கிட்டுப் போகணும்னு ஆசைப்படுற.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "voice_change",
+     "detail": "median pitch 156 Hz against 122 Hz for the other passages"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "narrator",
+   "text": "கொஞ்ச நேரத்துல சொந்தக்காரங்க எல்லாரும் சாப்பிட உட்காருறாங்க. அப்ப உன்னோட மாமா உன்கிட்ட சம்பளம் பத்தி கேட்கிறாரு.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ]
+  }
+ ]
+}

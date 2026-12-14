@@ -62,6 +62,13 @@ for bi, b in enumerate(spec["blocks"]):
     x = load(b["wav"]); a, e = speech_span(x)
     s0, s1 = max(0, a - int(LEAD * SR)), min(len(x), e + int(TAIL * SR))
     seg = x[s0:s1].copy(); n = int(0.006 * SR)
+    if spec.get("level"):   # every take at the same speaking level, so no character is louder than another; peaks stay below full scale
+        h = int(0.02 * SR); m = len(seg) // h
+        if m:
+            e = np.sqrt((seg[: m * h].reshape(m, h) ** 2).mean(axis=1) + 1e-12)
+            v = float(np.sqrt((e[e > e.max() * 0.1] ** 2).mean()))
+            g = min(spec["level"] / max(v, 1e-4), 0.89 / max(float(np.abs(seg).max()), 1e-4))
+            seg = (seg * g).astype(np.float32)
     if len(seg) > 2 * n:
         seg[:n] *= np.linspace(0, 1, n, dtype=np.float32); seg[-n:] *= np.linspace(1, 0, n, dtype=np.float32)
     rec = []

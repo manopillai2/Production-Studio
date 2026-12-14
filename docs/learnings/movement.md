@@ -336,3 +336,34 @@ User brief: one pet in the family, reused if good enough, meaningful but never t
 
 ## Ep 54 v3: recurring user complaints about bodies (11 Dec 2026)
 Hands must have five fingers (cast built with v2 hands); no limb inside floor, sofa, bed, table or stool (3-D joint check); walking is slow, straight and faces where it goes (max 0.6 m/s with a toddler, turn limit 95 deg/s: still not met in ep 54 v3, peak 0.70 m/s and 145 deg/s; treat as open); sits are staged (stool, lift, turn, sit); a held cup is gripped by both hands; singers move on the words and on the beat. Detail: scenes.md "Ep 54 v3".
+
+## Ep 56 Joy to the World: turning, carrying, followers (12 Dec 2026)
+- A turn-rate limit alone made characters walk backwards or sideways (measured 99-167 deg between travel and facing): the walk started before the turn was done. Generate the turn key BEFORE each walk (angle / 85 deg/s), turn back afterwards, and gate on travel-vs-facing <= 75 deg while moving.
+- An item picked up or laid down snapped the hand at 3-4 m/s because "carry" switched on and off in one frame. Ramp carry in and reach out over ~0.9 s at both ends; gate hand speed.
+- Followers on one path overlap at the start and at the end: stagger starts by 1.5 s or more and check each route past anyone already standing at their mark.
+- `check-all.mjs` prints "nothing to report" for a one-stage toy film (shots have no actors[]): that is not a pass. Write stage gates that read the posed rigs (walk, turn, hands, heads, hidden heads): `projects/ep56-joy-to-the-world/check.mjs`.
+- Copying an older cast builder silently brought back mitten hands (the MOVE-09 complaint). Take `build_cartoon.py` + `v2lib.py` from the newest film, set `v2hands`, and check a close crop; on big-head toddlers also `handScale` 1.4 and `handOut` 0.3 or the sleeve swallows the hand (`projects/ep56-joy-to-the-world/chars/`).
+
+## Ep 55 v3: natural movement (user: "Correct all the movements of characters.. walking, turning, dancing, every movements...")
+
+- **What looked wrong in v2 although every number passed.** Footfalls came from a fixed formula: at wide steps the hips dropped into a lunge; a standing turn spun the whole body on planted feet; hips bobbed high at double support (inverted); arms straight; a kneel slid both feet; "dance" was a spine wobble; all three kings gestured in the same frame.
+- **Fix (`client/src/engine/Kings3Gait.js`, `Kings3Move.js`, opt-in `setting.kings1Move: 'natural'`).** Footsteps are simulated once from the route at 60 Hz (planted or swinging, landing where the body will be mid-stance); hips, arm swing and lean are derived from the feet; head leads chest leads feet in a turn; gestures offset about 0.1 s per person with a small overshoot; step-touch on the beat.
+- **Measure what the eye sees.** Walk speed, turn rate and foot slip all passed in v2. A side-view skeleton plot of 13 frames (`stage-check.mjs sticks`, no GPU) showed the lunge at once. `stage-check.mjs planted` gives planted-foot travel (now 0.00 m/s).
+- **Looking straight up.** Near the zenith the look yaw is unstable (head snapped 3000 deg/s): suppress yaw when the target is overhead, AFTER the target-behind suppression.
+- **Camels** pace (both legs of one side nearly together) and need a phase offset each, or a caravan steps as one.
+
+## Ep 56 v3 (user: "correct all the movements of characters: walking, turning, dancing, every movement", 12 Dec 2026)
+v2 swapped short-legged cartoon people (leg 0.17-0.30 m) for natural ones (0.36-0.75 m) and kept the walker. Every speed gate passed; the film still lunged, barely danced and made claw hands. It had only been checked on stills.
+- Walk: step was speed/1.3 up to 0.8 of hips height: crouched lunges. Now speed/2.3, at most 0.6 of the leg, hips raised to 0.997 of leg length. Planted-foot travel: median 0.000, 95th 0.003 m/s.
+- Arms: a straight lerp of the hand target passed through the chest. Now an arc about the shoulder, elbow pole by pose, wrist straightened, palm turned, fingers opened round the true palm normal.
+- Turns: feet rotated with the body. Now alternate step-turns, head and chest leading. Kneel: back foot steps first, then the body lowers; lengths from thigh and shin.
+- Dance: 3 cm of sway could not be seen. Knee bounce 14% of leg, sway 8.5% of height, step-touch, joined hands swinging. Gestures offset up to 0.2 s per person.
+- Pup: belly vertices bound to leg bones sagged when trotting; leg weights limited to the leg columns at load.
+- Frame strips: a follow camera, 8-12 frames per clip, one sheet per movement. Code `client/src/engine/Joy3.js`. A lighter alternative for feet: `Kings3Gait.js` (Ep 55 v3).
+- The earlier lesson "never change cast and movement in one version" (Ep 50 v5) was known and the walk sheet was skipped.
+
+## Ep 56 v4: less robotic (user: "it still feels like robotic", 12 Dec 2026)
+- v3 had correct steps and arcs but: the same A-shaped arm hang on everyone, frozen held poses, mirrored two-hand gestures, one dance for five children, heads turning on still shoulders, one face.
+- Fix (`client/src/engine/Joy4.js`): changing resting habits (clasp, behind, wrist, skirt, pockets), weight on one leg then the other, chest takes 45% of the look yaw, damped-spring gesture ramps with 17% elbow bend mid-way, second hand 0.09 s late with small offsets and drift, shoulder rises with the arm, five dance styles.
+- Forearm twist over 1.9 rad pinches the wrist to a spike: clamp it and give the forearm 72%.
+- Raised hands still read claw-like: changing the open-curl from -0.55 to -0.2 made little visible difference, so the cause is elsewhere (likely the mesh rest curl; not yet measured). Checks on the v4 build: peak hand speed 1.63-1.96 m/s (guide 1.6).

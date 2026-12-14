@@ -1,0 +1,96 @@
+{
+ "name": "joseph",
+ "seed": 61,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow003/eyebrow003.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 1.0,
+  "age": 0.55,
+  "height": 0.62,
+  "muscle": 0.35,
+  "weight": 0.5,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.6,
+   "asian": 0.15,
+   "african": 0.25
+  }
+ },
+ "targets": {
+  "head/head-round": 0.2,
+  "cheek/l-cheek-volume-incr": 0.15,
+  "cheek/r-cheek-volume-incr": 0.15,
+  "eyes/l-eye-scale-incr": 0.45,
+  "eyes/r-eye-scale-incr": 0.45,
+  "mouth/mouth-angles-up": 0.45,
+  "nose/nose-point-up": 0.1
+ },
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "stage": {
+  "height": 1.74,
+  "headScale": 1.03
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 152
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.14
+ },
+ "hair": "short04/short04.mhclo",
+ "skinTint": "#dfbaa0",
+ "beard": {
+  "soft": false,
+  "length": 0.018,
+  "count": 2200,
+  "colours": [
+   "#3a2416",
+   "#4a2e1c",
+   "#2e1c11"
+  ]
+ },
+ "scarf": {
+  "colour": "#6F8A3F",
+  "grow": 0.022,
+  "r": 0.015
+ },
+ "w4": {
+  "dress": {
+   "colour": "#C9B083",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.013,
+   "drop": 1.6,
+   "flare": 0.05,
+   "folds": 0.04,
+   "trim": {
+    "colour": "#8a6a42",
+    "kind": "weave",
+    "sheen": 0.2
+   },
+   "belt": {
+    "colour": "#5a3c26",
+    "kind": "leather",
+    "sheen": 0
+   }
+  },
+  "boots": {
+   "colour": "#5C3A21",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "bootTop": 0.45,
+   "thick": 0.013,
+   "soleGrow": 0.012
+  },
+  "dyes": {
+   "hair": "#2a190e",
+   "eyebrows": "#2a190e"
+  }
+ }
+}

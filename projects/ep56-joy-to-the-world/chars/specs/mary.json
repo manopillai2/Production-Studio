@@ -1,0 +1,37 @@
+{
+ "name": "mary",
+ "label": "mary",
+ "height": 1.55,
+ "headRatio": 0.27,
+ "build": 0.92,
+ "hair": "long",
+ "sleeves": "long",
+ "eyeSize": 1.0,
+ "colors": {
+  "skin": "#d8a27a",
+  "noseSkin": "#cc946c",
+  "hair": "#3a2214",
+  "brow": "#3a2214",
+  "eyes": "#3a2214",
+  "top": "#4f7fd0",
+  "bottom": "#f7f7f2",
+  "shoes": "#a9805a",
+  "accent": "#f7f7f2",
+  "lips": "#b8655c",
+  "cheek": "#e8917f",
+  "veil": "#b9d8fb"
+ },
+ "outfit": "dress",
+ "accessories": [
+  "veil"
+ ],
+ "xmas": {
+  "cuffs": true,
+  "collar": true,
+  "hem": true,
+  "trimColour": "#f7f7f2"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.15,
+ "handOut": 0.12
+}

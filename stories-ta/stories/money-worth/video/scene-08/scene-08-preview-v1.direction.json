@@ -1,0 +1,141 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "2 a.m., the couple asleep, the phone lights up"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 1,
+   "camera": "hold",
+   "note": "Mother on the phone in the hospital corridor: Father has chest pain"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "Arun and Nandhini sit up, alarmed"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 4,
+   "camera": "push-in",
+   "note": "'do not worry about the money': he arranges it"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 6,
+   "camera": "push-in",
+   "note": "Nandhini nods: use the emergency savings"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 7,
+   "camera": "pull-out",
+   "note": "he sends two lakh rupees (same phone, new camera)"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "Father recovering at the village house"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 11,
+   "camera": "hold",
+   "note": "Father's regret, Arun listens silently"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 13,
+   "camera": "push-in",
+   "note": "Arun takes Father's hand"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 15,
+   "camera": "drift-up",
+   "note": "Father holds his hand tightly"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 16,
+   "camera": "pull-out",
+   "note": "two of them sit together in silence: winning is not proven by comparison"
+  }
+ ],
+ "built": "2026-12-12T04:53:12.144Z",
+ "seconds": 128.12,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 8.88,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 8.88,
+   "to": 17.39,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 17.39,
+   "to": 37.15,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 37.15,
+   "to": 45.76,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 45.76,
+   "to": 51.91,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 51.91,
+   "to": 71.81,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 71.81,
+   "to": 90.97,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 90.97,
+   "to": 104.94,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 104.94,
+   "to": 111.75,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 111.75,
+   "to": 118.96,
+   "camera": "drift-up"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 118.96,
+   "to": 128.12,
+   "camera": "pull-out"
+  }
+ ]
+}

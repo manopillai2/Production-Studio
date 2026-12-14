@@ -1,6 +1,6 @@
 # Deck the Halls: creative self-review of the final 4K (10 Dec 2026)
 
-Final: `storage/media/exports/episode-50/2026-12-10T19-20-47-2160p/deck-the-halls-final.mp4` (4K, 30 fps, 184.08 s = intro 5 s + film 174.08 s + end card 5 s). Film = preview v12, unchanged.
+Final: `storage/media/exports/episode-50/final/deck-the-halls-final.mp4` (4K, 30 fps, 184.08 s = intro 5 s + film 174.08 s + end card 5 s). Film = preview v12, unchanged.
 
 Singer map / vocal responsibility: see PLAN.md and PLAN-B-performance.md (lead voice assumed = Auntie Lu; unconfirmed by the user).
 

@@ -1,0 +1,206 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/many-lives.png",
+   "at": "இன்னைக்கு நீ பதினைந்தாயிரம்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "விதி நம்பர் ஒன்று",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/young-alone.png",
+   "at": "மத்தவங்க உன்னை",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "விதி நம்பர் இரண்டு",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-05/r2/tired.png",
+   "at": "தொடர்ந்து புதுசா",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "விதி நம்பர் மூன்று",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-07/r2/accounts.png",
+   "at": "தேவையில்லாத கடனைக்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "at": "விதி நம்பர் நான்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-09/r2/play.png",
+   "at": "ஆனா மத்தவங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "at": "விதி நம்பர் ஐந்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/overwhelmed.png",
+   "at": "ஆனா அவரோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-11/r2/encourages.png",
+   "at": "சில நேரம் ஒரு",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/dreams.png",
+   "at": "ஒரு நாள் நீயும்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "at": "ஆனா அப்படி ஒரு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/helps.png",
+   "at": "உன்னால முடிஞ்சா",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "at": "நீ எவ்வளவு சம்பாதிச்சேங்கிறது",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-14/r2/hand-in-hand.png",
+   "at": "நீ சம்பாதிச்ச பிறகும்",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:21:24.534Z",
+ "seconds": 165.84,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 3.77,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/many-lives.png",
+   "from": 3.77,
+   "to": 20.63,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 20.63,
+   "to": 25.89,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/young-alone.png",
+   "from": 25.89,
+   "to": 34.38,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 34.38,
+   "to": 38.97,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-05/r2/tired.png",
+   "from": 38.97,
+   "to": 51.11,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 51.11,
+   "to": 57.72,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-07/r2/accounts.png",
+   "from": 57.72,
+   "to": 68.53,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 68.53,
+   "to": 76.49,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-09/r2/play.png",
+   "from": 76.49,
+   "to": 90.9,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 90.9,
+   "to": 96.67,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/overwhelmed.png",
+   "from": 96.67,
+   "to": 109.11,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-11/r2/encourages.png",
+   "from": 109.11,
+   "to": 118.55,
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/dreams.png",
+   "from": 118.55,
+   "to": 129.77,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 129.77,
+   "to": 148.7,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/helps.png",
+   "from": 148.7,
+   "to": 152.82,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 152.82,
+   "to": 157.43,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-14/r2/hand-in-hand.png",
+   "from": 157.43,
+   "to": 165.84,
+   "camera": "pull-out"
+  }
+ ]
+}

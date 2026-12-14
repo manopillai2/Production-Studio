@@ -1,0 +1,117 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "Diwali: he comes home"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 1,
+   "camera": "hold",
+   "note": "brother Karthik arrives with an expensive saree"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "the saree: eight thousand"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 4,
+   "camera": "pan-right",
+   "note": "Mother shows it to everyone"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "Arun gives his own gift: keep it there"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 8,
+   "camera": "pull-out",
+   "note": "everyone sits to eat; the question about 14,500"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 11,
+   "camera": "push-in",
+   "note": "Father compares him with his brother; he eats with head down"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 13,
+   "camera": "push-in",
+   "note": "alone on the chair in a corner: what did I do wrong?"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 15,
+   "camera": "pull-out",
+   "note": "they looked at your salary more than at you: the empty chair"
+  }
+ ],
+ "built": "2026-12-12T05:02:15.085Z",
+ "seconds": 105.69,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 17.65,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 17.65,
+   "to": 31.92,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 31.92,
+   "to": 34.69,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 34.69,
+   "to": 41.61,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 41.61,
+   "to": 50.85,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 50.85,
+   "to": 68.42,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 68.42,
+   "to": 84.22,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 84.22,
+   "to": 98.72,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 98.72,
+   "to": 105.69,
+   "camera": "pull-out"
+  }
+ ]
+}

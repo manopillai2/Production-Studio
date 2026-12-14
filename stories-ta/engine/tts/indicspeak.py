@@ -64,7 +64,7 @@ for j in spec["jobs"]:
     for attempt in range(1 + int(cfg.get("runawayRetries", 3))):          # a take that runs to the token limit is a runaway (lost the script): take again with another seed
         with warnings.catch_warnings(record=True) as w:
             warnings.simplefilter("always")
-            wav = tts(j["text"], speaker=cfg["speaker"], style=style, temperature=cfg["temperature"], top_p=cfg["top_p"], top_k=cfg["top_k"], max_new_tokens=mx, seed=seed, stock=False)
+            wav = tts(j["text"], speaker=j.get("speaker") or cfg["speaker"], style=style, temperature=cfg["temperature"], top_p=cfg["top_p"], top_k=cfg["top_k"], max_new_tokens=mx, seed=seed, stock=False)
             hit = any("max_new_tokens" in str(x.message) for x in w)
         if not hit: break
         print(f"[indic-speak] block {j['id']}: runaway take (seed {seed}), taking it again", flush=True); seed += 101

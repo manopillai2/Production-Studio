@@ -1,0 +1,133 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "a family asks about his job and salary"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "he goes to meet Nandhini"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "'do you like your work?'"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 4,
+   "camera": "pan-right",
+   "note": "he did not expect that question"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 6,
+   "camera": "hold",
+   "note": "'that is a good thing'"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 7,
+   "camera": "push-in",
+   "note": "with her he need not prove himself"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 8,
+   "word": 0,
+   "camera": "pull-out",
+   "note": "the wedding"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 8,
+   "word": 12,
+   "camera": "push-in",
+   "note": "life in a small rented house"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 9,
+   "word": 0,
+   "camera": "push-in",
+   "note": "after work they eat together"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 9,
+   "word": 14,
+   "camera": "pull-out",
+   "note": "the peace of that small house"
+  }
+ ],
+ "built": "2026-12-12T05:18:57.077Z",
+ "seconds": 103,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 23.23,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 23.23,
+   "to": 35.31,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 35.31,
+   "to": 37.35,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 37.35,
+   "to": 55.03,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 55.03,
+   "to": 63.94,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 63.94,
+   "to": 72.35,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 72.35,
+   "to": 78.01,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 78.01,
+   "to": 88.34,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 88.34,
+   "to": 95.45,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 95.45,
+   "to": 103,
+   "camera": "pull-out"
+  }
+ ]
+}

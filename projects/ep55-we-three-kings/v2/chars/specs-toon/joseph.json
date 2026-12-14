@@ -1,0 +1,74 @@
+{
+ "name": "joseph",
+ "seed": 9,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": [],
+ "eyebrows": "eyebrow012/eyebrow012.mhclo",
+ "macro": {
+  "gender": 1,
+  "age": 0.5,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.45,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.7,
+   "asian": 0.0,
+   "african": 0.3
+  }
+ },
+ "targets": {
+  "head/head-round": 0.9,
+  "cheek/l-cheek-volume-incr": 0.4,
+  "cheek/r-cheek-volume-incr": 0.4,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.35,
+  "head/head-age-decr": 0.85,
+  "eyes/l-eye-scale-incr": 1.1,
+  "eyes/r-eye-scale-incr": 1.1,
+  "eyes/l-eye-height2-incr": 0.75,
+  "eyes/r-eye-height2-incr": 0.75,
+  "eyebrows/eyebrows-trans-up": 0.45,
+  "nose/nose-scale-vert-decr": 0.45,
+  "nose/nose-scale-depth-decr": 0.35,
+  "chin/chin-height-decr": 0.35,
+  "chin/chin-prominent-decr": 0.25,
+  "chin/chin-width-decr": 0.15,
+  "nose/nose-scale-horiz-decr": 0.15,
+  "eyes/l-eye-bag-decr": 1.0,
+  "eyes/r-eye-bag-decr": 1.0,
+  "neck/neck-scale-horiz-incr": 0.5,
+  "neck/neck-scale-depth-incr": 0.4,
+  "neck/neck-scale-vert-decr": 0.35
+ },
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "stage": {
+  "height": 1.64,
+  "headRatio": 0.22
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 164
+ },
+ "handCurl": 0.6,
+ "kings": {
+  "who": "joseph",
+  "dyes": {
+   "eyebrows": "#7a5434",
+   "eyelashes": "#4a3228"
+  }
+ },
+ "skinTint": "#e2c4b0",
+ "blush": {
+  "colour": "#d86a60",
+  "amount": 0.3,
+  "nose": false
+ },
+ "soft": {
+  "skin": 0.9
+ },
+ "toon": {
+  "eyes": 1.24
+ }
+}

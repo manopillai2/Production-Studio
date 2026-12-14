@@ -1,0 +1,153 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "every morning Arun greets Murugan the security guard"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 1,
+   "camera": "hold",
+   "note": "one day Murugan looks worried; Arun asks"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "the daughter's nursing college"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "Murugan goes back to his work"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 4,
+   "camera": "pull-out",
+   "note": "the old memory: he once asked for 5,000 rupees"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "next day, the envelope (sleeve to be redrawn in navy)"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 6,
+   "camera": "hold",
+   "note": "Murugan: no sir"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 7,
+   "camera": "drift-up",
+   "note": "her studies matter most"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "he cannot speak; thank you sir"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 9,
+   "camera": "push-in",
+   "note": "Arun goes inside and tells nobody"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 10,
+   "camera": "pull-out",
+   "note": "helping is not making someone small"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 11,
+   "camera": "push-in",
+   "note": "rule 5 in the notebook"
+  }
+ ],
+ "built": "2026-12-12T05:01:20.675Z",
+ "seconds": 124.4,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 17.69,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 17.69,
+   "to": 22.88,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 22.88,
+   "to": 33.16,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 33.16,
+   "to": 41.03,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 41.03,
+   "to": 53.56,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 53.56,
+   "to": 60.78,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 60.78,
+   "to": 67.04,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 67.04,
+   "to": 74.68,
+   "camera": "drift-up"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 74.68,
+   "to": 82.89,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 82.89,
+   "to": 97.43,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 97.43,
+   "to": 107.76,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 107.76,
+   "to": 124.4,
+   "camera": "push-in"
+  }
+ ]
+}

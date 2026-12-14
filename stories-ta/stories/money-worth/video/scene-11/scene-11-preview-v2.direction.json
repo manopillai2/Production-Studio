@@ -1,0 +1,250 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/party.png",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/looks-chair.png",
+   "at": "நீ அந்தப் பழைய",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-sits.png",
+   "at": "அப்ப உனக்குப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-turns.png",
+   "at": "உன்னோட மாமா அவன்கிட்ட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-asks.png",
+   "at": "என்னப்பா பிரகாஷ்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-answers.png",
+   "at": "பதினாறாயிரம் மாமா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-harsh.png",
+   "at": "பதினாறாயிரமா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/some-laugh.png",
+   "at": "சில பேர் சிரிக்கிறாங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/it-returns.png",
+   "at": "அந்த ஒரு நிமிஷம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/young-alone.png",
+   "at": "அதே வீடு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/now-prakash.png",
+   "at": "இன்னைக்கு பிரகாஷ்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/stands-up.png",
+   "at": "மாமா ஒரு நிமிஷம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/all-turn.png",
+   "at": "எல்லாரும் உன்னைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/speaks.png",
+   "at": "நானும் முதல் முதல்ல",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/firm.png",
+   "at": "இப்பதான் வேலைக்குச்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-shrugs.png",
+   "at": "அட நான் சும்மா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/quiet-strength.png",
+   "at": "நீங்க சும்மா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/silent-room.png",
+   "at": "அந்த இடத்துல",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/hand-shoulder.png",
+   "at": "நீ பிரகாஷோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/encourages.png",
+   "at": "நல்லா வேலை பாரு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-smiles.png",
+   "at": "பிரகாஷ் உன்னைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/longing.png",
+   "at": "எட்டு வருஷத்துக்கு முன்னாடி யாராவது",
+   "camera": "push-in"
+  }
+ ],
+ "built": "2026-12-13T04:20:15.652Z",
+ "seconds": 121.93,
+ "timing": [
+  {
+   "file": "r2/party.png",
+   "from": 0,
+   "to": 6.84,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/looks-chair.png",
+   "from": 6.84,
+   "to": 11.82,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-sits.png",
+   "from": 11.82,
+   "to": 20.88,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-turns.png",
+   "from": 20.88,
+   "to": 23.38,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-asks.png",
+   "from": 23.38,
+   "to": 27.15,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-answers.png",
+   "from": 27.15,
+   "to": 29.06,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-harsh.png",
+   "from": 29.06,
+   "to": 37.82,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/some-laugh.png",
+   "from": 37.82,
+   "to": 42.66,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/it-returns.png",
+   "from": 42.66,
+   "to": 47.41,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/young-alone.png",
+   "from": 47.41,
+   "to": 53.52,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/now-prakash.png",
+   "from": 53.52,
+   "to": 56.5,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/stands-up.png",
+   "from": 56.5,
+   "to": 59.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/all-turn.png",
+   "from": 59.17,
+   "to": 61.15,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/speaks.png",
+   "from": 61.15,
+   "to": 69.67,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/firm.png",
+   "from": 69.67,
+   "to": 80.33,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/uncle-shrugs.png",
+   "from": 80.33,
+   "to": 82.63,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/quiet-strength.png",
+   "from": 82.63,
+   "to": 90.29,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/silent-room.png",
+   "from": 90.29,
+   "to": 93.71,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/hand-shoulder.png",
+   "from": 93.71,
+   "to": 97.52,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/encourages.png",
+   "from": 97.52,
+   "to": 106.7,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/prakash-smiles.png",
+   "from": 106.7,
+   "to": 113.24,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/longing.png",
+   "from": 113.24,
+   "to": 121.93,
+   "camera": "push-in"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/promotion.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/then-now.png",
+   "at": "எட்டு வருஷத்துக்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/family.png",
+   "at": "நந்தினிக்கும்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/dad-nila.png",
+   "at": "உங்களுக்கு வசதியான",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "ஒரு நாள் ஆபீஸ்ல",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "வீட்டுக்கு வந்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/considering.png",
+   "at": "உனக்கு அதை வாங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/imagine.png",
+   "at": "அந்தக் காரை எடுத்துட்டு",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/she-sees.png",
+   "at": "நந்தினி உன்னோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-asks-car.png",
+   "at": "நல்லாத்தான் இருக்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/no-answer.png",
+   "at": "நீ உடனே பதில்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/play.png",
+   "at": "அன்னைக்கு ராத்திரி",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nila-happy.png",
+   "at": "அவளுக்கு நீ",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/weighs-it.png",
+   "at": "ஒரு பெரிய கார்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/decides.png",
+   "at": "நீ அந்தக் காரை",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/old-car.png",
+   "at": "ஆனா இன்னொருத்தர்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/rule-four.png",
+   "at": "நீ உன்னோட நோட்டுப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "at": "விதி நம்பர் நான்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-09/r2/family.png",
+   "at": "உன்னோட வாழ்க்கையை நீ",
+   "camera": "push-in"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "name": "mary",
+ "seed": 51,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.5,
+  "height": 0.55,
+  "muscle": 0.35,
+  "weight": 0.42,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.75,
+   "asian": 0.2,
+   "african": 0.05
+  }
+ },
+ "targets": {
+  "head/head-round": 0.51,
+  "cheek/l-cheek-volume-incr": 0.2,
+  "cheek/r-cheek-volume-incr": 0.2,
+  "eyes/l-eye-scale-incr": 0.45,
+  "eyes/r-eye-scale-incr": 0.45,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.27,
+  "head/head-age-decr": 0.42,
+  "chin/chin-height-decr": 0.33,
+  "chin/chin-prominent-decr": 0.27,
+  "chin/chin-width-decr": 0.12,
+  "nose/nose-scale-vert-decr": 0.3,
+  "nose/nose-scale-horiz-decr": 0.15,
+  "nose/nose-scale-depth-decr": 0.18,
+  "forehead/forehead-scale-vert-incr": 0.21,
+  "mouth/mouth-scale-horiz-incr": 0.108
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "stage": {
+  "height": 1.58,
+  "headScale": 1.113
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 168
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.18
+ },
+ "hair": "short01/short01.mhclo",
+ "skinTint": "#e6bc9c",
+ "veil": {
+  "colour": "#A9CBF2"
+ },
+ "w4": {
+  "dress": {
+   "colour": "#4A74C4",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.012,
+   "drop": 1.82,
+   "flare": 0.085,
+   "folds": 0.05,
+   "trim": {
+    "colour": "#F4F1EA",
+    "kind": "weave",
+    "sheen": 0.3
+   },
+   "belt": {
+    "colour": "#E9DFC8",
+    "kind": "weave"
+   }
+  },
+  "shoes": {
+   "colour": "#8a6038",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "up": 0.032,
+   "thick": 0.012,
+   "soleGrow": 0.01
+  },
+  "dyes": {
+   "hair": "#3a2214",
+   "eyebrows": "#6a4428"
+  }
+ },
+ "toon": {
+  "eyes": 1.08
+ },
+ "skinSoft": 0.5,
+ "browSoft": [
+  0.55,
+  0.004
+ ]
+}

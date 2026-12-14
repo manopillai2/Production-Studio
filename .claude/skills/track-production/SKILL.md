@@ -21,3 +21,5 @@ The dashboard (`node tools/dashboard/server.mjs`, http://localhost:5180) reads `
 **Verification:** `untracked` is `[]`; every `_active` rhyme is in the register.
 
 **Workspaces (dashboard home page):** the dashboard also reads `stories-ta/stories/*` (Tamil stories) and `projects/shorts-bunny-meadow/` + `storage/media/shorts/<film>/` (Shorts) straight from disk; no registration is needed. A new Shorts film appears when its `shorts*.json` exists; a new story when it has a folder in `stories-ta/stories/`. Server: `tools/dashboard/server.mjs` (`/api/workspaces`), restart it after changing the dashboard code.
+
+**Publish Tracker (12 Dec 2026):** http://localhost:5180/#tracker lists every Short from the register S rows, the `shorts*.json` specs and the upload folders. Dates and published marks set by the user live in `registry/publish-tracker.json`; like the register, do not edit that file unless the user asks.

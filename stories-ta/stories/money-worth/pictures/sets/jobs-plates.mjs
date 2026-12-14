@@ -1,0 +1,22 @@
+// Fixed references for the whole story (rework of 12 Dec 2026): calm-smile hero faces, Nandhini's natural braid, and ONE background plate per place.
+import fs from 'node:fs';
+const R = 'stories-ta/stories/money-worth', M = R + '/characters/masters', C = M + '/canvas-16x9.png';
+const STYLE = ' 2D cartoon with a thick even dark outline, flat cel shading with one or two soft shadow tones, natural proportions, warm daylight. No text, no logos, no letters.';
+const face = (n, src, extra) => ({ name: n, images: [src], prompt: `Keep exactly the same person, same hair, same face shape, same skin, same clothes and same drawing style. Change only the expression: a gentle, warm, closed-mouth small smile, relaxed level eyebrows, calm kind eyes. No worry lines, no raised inner eyebrows. ${extra}` });
+const plate = (n, d) => ({ name: n, images: [C], prompt: `Draw an empty room or place with NO people at all. ${d}${STYLE}` });
+const jobs = [
+  face('arun-smile', M + '/arun.png', ''),
+  face('young-smile', M + '/arun-young/arun-young.png', ''),
+  face('arun58-smile', M + '/cast-new/arun58-final.png', ''),
+  { name: 'nandhini-hair', images: [M + '/nandhini-NEW-candidate.png'], prompt: 'Keep exactly the same woman, same face, same red bindi, same earrings, same maroon saree and same drawing style. Change only the hair: soft smooth black hair parted in the middle and lying flat close to the head, one neat long braid hanging straight DOWN naturally over her left shoulder, resting against the body. No hair sticking up or sticking out, no stray strands.' },
+  plate('hall', 'The living hall of a modest Tamil Nadu village house, wide straight-on view from eye level. Back wall in warm cream colour with one carved teak wooden double door in the centre and one barred window with wooden shutters on the right of the door. Against the left wall a long brown teak wooden sofa with dark maroon cushions. On the right side two matching teak wooden armchairs with maroon cushions. In the far right corner a single old light-blue plastic chair next to a small wooden side table. Polished red oxide floor, a ceiling fan, a framed landscape picture high on the back wall, a brass lamp.'),
+  plate('mroom', 'A small bedroom in the same Tamil Nadu village house: warm cream walls, one teak wooden cot with a plain white sheet and two pillows along the left, a tall dark teak wooden cupboard on the right, one barred window with wooden shutters in the centre of the back wall, red oxide floor.'),
+  plate('broom', 'A small single bachelor room in a city, simple and bare: pale green walls, a narrow cot with a thin mattress on the left, a small wooden study table with one chair and a table lamp on the right, one window in the centre showing city buildings, a shirt on a wall hook, grey stone floor.'),
+  plate('home', 'A comfortable modern Indian apartment living room, wide view: soft beige walls, one large dark blue fabric sofa with two mustard cushions in the centre, a low wooden coffee table, a floor lamp on the left, a potted plant on the right, a wall-mounted television on the left wall, a window with cream curtains behind the sofa.'),
+  plate('bedroom', 'A comfortable Indian apartment bedroom at night, wide view: a double bed with a dark wooden headboard in the centre with white pillows and a grey blanket, a bedside table with a warm lamp on the left, dark blue curtains on a window on the right, soft blue night light.'),
+  plate('kitchen', 'A tiny rented-house kitchen and dining corner in a Tamil home: pale yellow walls, a stone counter with a two-burner gas stove and steel vessels on the left, a steel plate rack on the wall, a woven floor mat in the front, one small window, simple and clean.'),
+  plate('office', 'The entrance of a modern office building in an Indian city, wide straight-on view in the morning: glass double doors in the centre, a small security guard cabin with a wooden chair on the left, potted plants on both sides, clean paved ground.'),
+  plate('street', 'A quiet residential street in a Tamil Nadu town in the morning, wide view at eye level: two-storey houses with compound walls and small gates on both sides, a few green trees, coconut palms, clean paved road going into the distance.'),
+].map((j, i) => [11, 23].map((s) => ({ ...j, name: `${j.name}-s${s}`, seed: s + i * 100 }))).flat();
+fs.writeFileSync(R + '/pictures/sets/work/jobs-plates.json', JSON.stringify({ jobs }, null, 1));
+console.log(jobs.length);

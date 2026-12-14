@@ -1,0 +1,8 @@
+[
+{"name":"camel0_side","view":"side"},{"name":"camel0_front","view":"front"},{"name":"camel0_quarter","view":"quarter"},{"name":"camel0_head","view":"headquarter"},{"name":"camel0_walk","view":"side","walk":0.15,"walkK":1},
+{"name":"camel0_legs_walk","view":"legs","walk":0.4,"walkK":1},{"name":"camel0_neck_dip","view":"side","headDip":0.6},
+{"name":"camel1_quarter","variant":1,"view":"quarter","walk":0.4,"walkK":1},{"name":"camel1_rear","variant":1,"view":"rear"},{"name":"camel2_quarter","variant":2,"view":"quarter","walk":0.85,"walkK":1},{"name":"camel2_head_sleepy","variant":2,"view":"headquarter"},
+{"name":"donkey_side","kind":"donkey","view":"side"},{"name":"donkey_front","kind":"donkey","view":"front"},{"name":"donkey_quarter","kind":"donkey","view":"quarter"},{"name":"donkey_head","kind":"donkey","view":"headquarter"},{"name":"donkey_walk","kind":"donkey","view":"side","walk":0.62,"walkK":1},
+{"name":"lamb_side","kind":"lamb","view":"side"},{"name":"lamb_front","kind":"lamb","view":"front"},{"name":"lamb_quarter","kind":"lamb","view":"quarter"},{"name":"lamb_head","kind":"lamb","view":"headquarter"},{"name":"lamb_walk","kind":"lamb","view":"side","walk":0.15,"walkK":1},
+{"name":"v1_camel_side","view":"side","old":true},{"name":"v1_donkey_quarter","kind":"donkey","view":"quarter","old":true}
+]

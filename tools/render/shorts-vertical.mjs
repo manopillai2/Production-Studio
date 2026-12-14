@@ -14,12 +14,14 @@ const args = process.argv.slice(2); const ep = args[0];
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: shorts-vertical.mjs <episodeId> --probe t1,t2 | --plan plan.json');
 const [W, H] = opt('--size', '540x960').split('x').map(Number);
-const approved = opt('--approved', null); const Q = Number(opt('--q', 0.92));
+const approved = opt('--approved', null); const approved4k = opt('--approved-4k', null);
+// --approved-4k is opt-in: true vertical 4K, only on the user's own 4K approval
+const Q = Number(opt('--q', 0.92));
 if (W > 540 || H > 960) {
   // Upload-size render (1080x1920 at most): only on the user's own words, which are logged. 4K vertical (2160x3840) is NOT allowed here.
-  if (W > 1080 || H > 1920) throw new Error('At most 1080x1920 here; a 4K vertical render needs the user\'s explicit 4K approval (CLAUDE.md rule 0).');
+  if ((W > 1080 || H > 1920) && !(approved4k && W <= 2160 && H <= 3840)) throw new Error('At most 1080x1920 here; a 4K vertical render needs the user\'s explicit 4K approval (CLAUDE.md rule 0).');
   if (!approved) throw new Error('A 1080x1920 render needs --approved "<the user\'s own words>" (CLAUDE.md rule 0). Previews are 540x960.');
-  fs.mkdirSync('logs/shorts-bunny-meadow', { recursive: true }); fs.appendFileSync('logs/shorts-bunny-meadow/approvals.jsonl', JSON.stringify({ at: new Date().toISOString(), episode: ep, size: `${W}x${H}`, words: approved }) + '\n');
+  fs.mkdirSync('logs/shorts-bunny-meadow', { recursive: true }); fs.appendFileSync('logs/shorts-bunny-meadow/approvals.jsonl', JSON.stringify({ at: new Date().toISOString(), episode: ep, size: `${W}x${H}`, words: approved, ...(approved4k ? { approved4k } : {}) }) + '\n');
 }
 const fps = Number(opt('--fps', 30)); const OUT = opt('--out', path.join(os.tmpdir(), 'shorts-vertical')); fs.mkdirSync(OUT, { recursive: true });
 const B = process.env.STUDIO_URL || 'http://localhost:5175';

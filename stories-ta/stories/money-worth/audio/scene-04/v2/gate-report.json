@@ -1,0 +1,46 @@
+{
+ "takes": 10,
+ "to_listen_to": [
+  {
+   "i": 1,
+   "who": "satish",
+   "text": "டேய் அருண், ஒரு விஷயம் புரிஞ்சுக்கோ. உன்னோட சம்பளம் கம்மியா இருக்கு. அதுக்காக நீ கம்மியான ஆள் கிடையாது. ரெண்டுக்கும் வித்தியாசம் இருக்கு.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "டேய்"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "satish",
+   "text": "இன்னைக்கு பதினாலாயிரம் வாங்குற. நாளைக்கு நாப்பதாயிரம் வாங்கலாம். அதுக்கப்புறம் ஒரு லட்சம் வாங்கலாம். ஆனா சம்பளம் ஏறுறப்பதான் நீ நல்ல மனுஷனா மாறிடுவியா? இல்லையே?",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 14000; the recogniser heard no clear number"
+    },
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 40000; the recogniser heard no clear number"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "narrator",
+   "text": "விதி நம்பர் ஒன்று.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "ஒன்று"
+    }
+   ]
+  }
+ ]
+}

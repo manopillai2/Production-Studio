@@ -1,0 +1,38 @@
+{
+ "name": "mira",
+ "label": "mira",
+ "height": 0.98,
+ "headRatio": 0.45,
+ "build": 1.1,
+ "hair": "curly",
+ "sleeves": "long",
+ "eyeSize": 1.22,
+ "colors": {
+  "skin": "#7a4a2c",
+  "noseSkin": "#6e4128",
+  "hair": "#241208",
+  "brow": "#241208",
+  "eyes": "#2b1608",
+  "top": "#ffd23f",
+  "bottom": "#f7f4ee",
+  "shoes": "#d4202f",
+  "accent": "#ffd23f",
+  "lips": "#a0524a",
+  "cheek": "#c4625a"
+ },
+ "accessories": [
+  "bow"
+ ],
+ "bowX": 0.55,
+ "bowLift": 0.1,
+ "bowScale": 1.45,
+ "xmas": {
+  "scarf": "#1f9e94",
+  "hem": true,
+  "cuffs": true,
+  "trimColour": "#ffe27a"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.4,
+ "handOut": 0.3
+}

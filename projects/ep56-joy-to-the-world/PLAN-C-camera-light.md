@@ -1,0 +1,39 @@
+# Ep 56 "Joy to the World": PASS C, camera, light and render tier (creative director, 12 Dec 2026)
+The shot list is `shots.json` (89 shots, 0-289.6 s, sorted by t). It is read by `Joy1Stage.camera()` as `camera.toy`. The camera move uses smoothstep blended 60/40 with linear easing; `fov` is vertical; the frame is 16:9. PLAN (A) and PLAN-B win conflicts. Positions are checked against the journeys in `Joy1.js`, not against the plan text.
+
+## 1. Grammar
+- **Two lens sides, chosen by where the faces point.** When the children face the cradle (V1/V3 of passes 2-3, the quarrel, the hush), we shoot from the *north lens*: the corridor x -0.35..0.3, z -22.3..-22.9 (it stays >= 1.5 m from Mary and Joseph), at three heights. *Eye* is y 1.95-2.1 for close-ups. *Bough* is y 2.9-3.7 for groups, and also for the "glories" up-looks, where the faces turn to the lens. *Top* is y 4.6-5.2, from the south of the cradle, for the baby and the gift counts. When the children face the valley (V2 of each pass, pass-3 V1, the outro wave), we shoot from the *south lens* on the lawn and brow, z -12.6..-16.6. Mary and Joseph face the cradle, so we see them in 3/4 only from the south. Their singing shots in pass 3 sit west of x -1.6, so Ren does not hide Mary.
+- **Never** put the lens within 1.6 m of the trunk, under the canopy shell (y >= 5 for z -28..-18.5), inside the cradle or its hood, less than 0.45 m above the ground (one shared `groundY`), or within 1.2 m of a body. We never shoot over a near back of a head.
+- **Shot families**: (W) the landscape wide, which shows the named landforms. (M) the group medium, with heads 14-22 % of the frame height. (C) the close-up, with heads 30-45 %. (T) the top insert, for the gifts 1-2-3 and 4-5 and the ring round the baby. (H) the high crane: the terrace "map" at the hard cut, the tree view, and the arrival view.
+- **Moves**: mostly locked or a slow drift, with the lens moving <= 0.5 m per shot. Only four shots move a lot. The opening and final cranes (`to` 7-22 m over 4-13 s). The pass-1 "fields/floods" pan from Anaya to Ren. The outro slide across the arc. No whip pans, no roll, and no fov zooms except in the two final shots.
+- **Cuts** fall on line starts or beats from `beats.json`, often one beat before the key word, so the gesture rises in the shot. The shortest shot is 1.67 s. Consecutive shots change lens side, height or size class. Where the geometry forces a run of north-lens shots (Act 3 V3-V4, Act 4 V3-V4), the height and size alternate eye/bough/close/top.
+- **The echo is taught by the land.** A beat lasts 0.67 s, so the five landform words cannot each get their own shot. Each pass shows them a new way. Pass 1: a pan over Anaya in the field and Ren by the river, then one brow wide of rocks, hill and plain (PLAN 10). Pass 2: two high valley wides that split the five words three and two, with the children's faces before and after. Pass 3: one high wide from the west of the whole valley in full bloom. The children are tiny in these wides (head < 6 %), on purpose: the named place is the subject (STORY-02).
+- **The hard cut at 59.44** goes to a near-vertical crane over the Meeting Stone (fov 22). Checked: all four entry points are out of frame at 59.5, so each child visibly walks in (SCENE-01). Their faces come in the next shot (south-east, 64.06), as they turn to the valley.
+
+## 2. Light story (white light throughout, SCENE-02: r/b 0.85-1.3 on stills of every act)
+| Section | Time (s) | Light and colour script |
+|---|---|---|
+| Intro, P1 V1 | 0-24.8 | Clear cool-white morning, sun elevation 38. The world is neutral frost white #EEF1EE with grey-brown bark. The only colour is Mira's sunflower coat, the robins and the family's blue and olive. |
+| P1 V2 "nature sing" | 24.84-43.2 | Sage green spreads from the trunk. Each landform pops from frost to green on its word, with a small white sparkle. The palette is white plus sage, with first snowdrops. |
+| P1 V3-V4, break | 43.2-96.7 | Plum bramble on a frosty bank, then pink-white roses at 55.88, the first warm-pink note. The terrace and path are green. Verge tufts pop as each child passes. |
+| Pass 2 | 96.7-161.5 | Fresh green. The tree has leaves and white buds. Bands of buttercup yellow, cornflower blue and hillock pink appear on their words (119.8-123.0). At 160.58 the canopy bursts into white-pink blossom: the brightest frame so far. Hold the exposure; do not let the white blossom clip. |
+| Pass 3 | 161.5-228.1 | Full bloom, sun elevation ~50. The rainbow (opacity 0.35) is behind the knoll from 175.14. It is in frame only in the south wides (175.14 shot, outro). The rainbow and blossom carry the saturation; skin stays neutral. |
+| Outro | 228.1-289.6 | The same noon white and full colour. The petal drift and the robins circling are the only motion in the final wide. Fade at 285.6. |
+No golden hour, no orange grade, no dusk. Warmth stays on small objects only.
+
+## 3. Render tier (`look.hq` is already on in setup)
+- The whole film uses the default `hq` (ss 2, MSAA 8, shadow 4096, AO 0.55, aniso 16). AO grounds the kneelers on the moss and the cradle on the mat.
+- Live reflections (`lighting.hq.env`) only where the river is large in frame: the 43.22, 45.20, 48.30, 55.30 and 57.32 bridge shots and the 119.48 wide (`envAt` [0, 0.6, 16], `envRate` 2). Everywhere else, use the static white environment (`environmentWhite`).
+- Light shafts (`lighting.hq.shaft`, k 0.35, colour #FFFDF4, near-white not amber) in three shots only: 24.33 (the tree wakes), 159.68 (the blossom burst) and 175.14 (the rainbow). Each has `pos` at the canopy top [0, 10.5, -23].
+- Instanced particles: the sparkle bursts (12-20 sprites), petals and verge flowers stay instanced, as Joy1Set builds them. Do not add more.
+- **Preview budget**: preview size (960x540, ss 2 gives 1920x1080 internally) is well under `maxPx` 16e6. Expect about 1.5-2x the frame time of a non-hq preview, and keep `envSize` 256. If the GPU is shared (PROC-05), drop to `ss: 1.5` for `--draft` previews only. The delivered preview keeps the defaults. No 4K without approval (PROC-02).
+
+## 4. Known risks for the builder (please check on draft stills)
+- Ren at 57.3: his faces key [33.3, 30] is followed by [57.3, 180]. When his walk ends he may swing through east before settling south (by about 58.9), in the 57.32 shot. Check the stills; if he spins, make his stop heading 180.
+- The 64.06 shot catches the four children mid-turn (faces keys [64, 180] take about 1.9 s). That is intended: they turn toward the lens. Their gaze to Mira caps the head yaw, so expect 3/4 faces.
+- In south shots, Mary sits right behind Ren (K1). The pass-3 singing wides are offset west (161.48, 171.16). Run check-vis on them.
+- The top inserts (109.17, 142.96, 220.28) show the tops of heads by design. Each is the counting or "ring" picture, not a singing face.
+- The baby's face tilts south, so the north lens sees it edge-on. The baby faces read best in the top or south-high shots (16.25, 99.74, 164.39, 220.28).
+
+## 5. Evidence and rules
+I checked every shot with a scratch replay of the `Joy1.js` journeys, kneels and headings, and `Joy1World.groundY`. The checks: the named targets are inside the 16:9 frame at their words; heads cover 14-50 % in groups and close-ups; camera clearance from the ground, trunk, cradle and bodies; head-behind-head; and the entry points out of frame at 59.5. The shots have 0 hard failures. The only face-yaw warnings left are the turns above. Rules applied: CAM-01, CAM-03, STORY-02, STORY-03 (singers framed on their lines), SCENE-01 (the cut-in walks), SCENE-02 (white light), MOVE-06 (no animals in frame in the 196-228 climax), PROC-02 and PROC-05. Not verified: real rendered stills, the robins' loop path near the 192.0 bough-height lens, and the exact baby visibility under the hood before 16.4 s.

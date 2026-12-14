@@ -1,0 +1,151 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v3/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-02.png",
+   "at": "மாசம் பதினாலாயிரத்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/card-14500.png",
+   "at": "இன்னைக்கு அதை",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-04.png",
+   "at": "அதுவரைக்கும்",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/joy.png",
+   "at": "முதல் மாச சம்பளம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-03.png",
+   "at": "போனை எடுத்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-05.png",
+   "at": "அம்மா சம்பளம்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "v3/beat-06.png",
+   "at": "சரிப்பா நல்லது",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/smile-fades.png",
+   "at": "உன்னோட முகத்துல",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-08.png",
+   "at": "உனக்கு வந்த",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-09.png",
+   "at": "மீதி காசுலதான்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v3/beat-07.png",
+   "at": "நான் முதல் சம்பளத்துல",
+   "camera": "pan-left"
+  },
+  {
+   "file": "v3/beat-10.png",
+   "at": "அன்னைக்கு உனக்குத்",
+   "camera": "push-in"
+  }
+ ],
+ "built": "2026-12-13T01:07:40.772Z",
+ "seconds": 86.55,
+ "timing": [
+  {
+   "file": "v3/beat-01.png",
+   "from": 0,
+   "to": 4.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-02.png",
+   "from": 4.17,
+   "to": 8.79,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/card-14500.png",
+   "from": 8.79,
+   "to": 15.13,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-04.png",
+   "from": 15.13,
+   "to": 22.51,
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/joy.png",
+   "from": 22.51,
+   "to": 27.1,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-03.png",
+   "from": 27.1,
+   "to": 29.82,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-05.png",
+   "from": 29.82,
+   "to": 35.98,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v3/beat-06.png",
+   "from": 35.98,
+   "to": 45.67,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/smile-fades.png",
+   "from": 45.67,
+   "to": 52.45,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-08.png",
+   "from": 52.45,
+   "to": 60.01,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-09.png",
+   "from": 60.01,
+   "to": 70.89,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v3/beat-07.png",
+   "from": 70.89,
+   "to": 78.68,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v3/beat-10.png",
+   "from": 78.68,
+   "to": 86.55,
+   "camera": "push-in"
+  }
+ ]
+}

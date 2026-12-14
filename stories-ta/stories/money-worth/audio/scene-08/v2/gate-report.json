@@ -1,0 +1,17 @@
+{
+ "takes": 20,
+ "to_listen_to": [
+  {
+   "i": 5,
+   "who": "arun",
+   "text": "அம்மா, நீங்க காசைப் பத்தி கவலைப்படாதீங்க. டாக்டர்கிட்ட பேசுங்க. நான் பார்த்துக்கறேன்.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ]
+  }
+ ]
+}

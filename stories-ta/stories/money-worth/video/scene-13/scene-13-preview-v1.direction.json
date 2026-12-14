@@ -1,0 +1,95 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "a morning walk, Arun and his daughter Nila outside the house"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 0,
+   "word": 11,
+   "camera": "pan-right",
+   "note": "a street sweeper cleaning the road"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 0,
+   "word": 17,
+   "camera": "push-in",
+   "note": "Nila looks up and asks her question"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 2,
+   "camera": "hold",
+   "note": "Arun crouches to her level and explains, warm and calm"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "Nila nods and asks: so everyone is the same? (same place, new camera)"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 4,
+   "camera": "pull-out",
+   "note": "Nila waves and the sweeper waves back"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "Arun watches with a quiet happy smile: teach her to respect people"
+  }
+ ],
+ "built": "2026-12-12T04:45:29.017Z",
+ "seconds": 63.36,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 5.79,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 5.79,
+   "to": 8.78,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 8.78,
+   "to": 20.32,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 20.32,
+   "to": 36.58,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 36.58,
+   "to": 43.22,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 43.22,
+   "to": 52.79,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 52.79,
+   "to": 63.36,
+   "camera": "push-in"
+  }
+ ]
+}

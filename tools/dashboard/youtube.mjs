@@ -193,7 +193,7 @@ export function makeYoutube(root, port) {
         let error = '';
         const name = connected ? await channelName().catch((e) => { error = e.message; return null; }) : null;
         const r = name ? await sync(url.searchParams.has('fresh')).catch((e) => { error = e.message; return null; }) : null;
-        return send(res, 200, { onChannel: r?.onChannel || null, channelVideos: r?.videos ?? null, issues: r?.issues || [], changes: r?.changes || [], checkedAt: r?.at || null, configured: !!client(), connected: !!readJson(TOKEN), channel: name, error, jobs, uploads: readJson(DONE, {}), published: published(), films: r?.films || [], updates: updates() });
+        return send(res, 200, { onChannel: r?.onChannel || null, channelVideos: r?.videos ?? null, issues: r?.issues || [], changes: r?.changes || [], checkedAt: r?.at || null, configured: !!client(), connected: !!readJson(TOKEN), channel: name, error, jobs, uploads: readJson(DONE, {}), published: published(), films: r?.films || [], updates: updates(), compare: r?.compare || null });
       }
       if (url.pathname === '/api/youtube/connect') {
         if (!client()) return page(res, 'The key file is missing: ~/.bunny-meadow/youtube-client.json');

@@ -1,0 +1,60 @@
+{
+ "name": "lila",
+ "seed": 7,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow012/eyebrow012.mhclo",
+ "macro": {
+  "gender": 0,
+  "age": 0.06,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.35,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 1,
+   "asian": 0.0,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.5,
+  "cheek/l-cheek-volume-incr": 0.3,
+  "cheek/r-cheek-volume-incr": 0.3,
+  "mouth/mouth-angles-up": 0.28,
+  "nose/nose-point-up": 0.45,
+  "head/head-age-decr": 0.3,
+  "eyes/l-eye-scale-incr": 1.35,
+  "eyes/r-eye-scale-incr": 1.35,
+  "eyes/l-eye-height2-incr": 0.45,
+  "eyes/r-eye-height2-incr": 0.45,
+  "mouth/mouth-scale-horiz-incr": 0.25,
+  "neck/neck-scale-horiz-incr": 0.7,
+  "neck/neck-scale-depth-incr": 0.6,
+  "neck/neck-scale-vert-decr": 0.45
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "stage": {
+  "height": 0.92,
+  "headRatio": 0.26
+ },
+ "eyes4": {
+  "colour": "green",
+  "irisR": 195
+ },
+ "handCurl": 0.6,
+ "kings": {
+  "who": "lila",
+  "dyes": {
+   "eyebrows": "#86512a",
+   "eyelashes": "#8a6450"
+  }
+ },
+ "skinTint": "#f7d5c0",
+ "blush": {
+  "colour": "#d86a60",
+  "amount": 0.65,
+  "nose": false
+ }
+}

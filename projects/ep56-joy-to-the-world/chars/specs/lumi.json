@@ -1,0 +1,35 @@
+{
+ "name": "lumi",
+ "label": "lumi",
+ "height": 0.84,
+ "headRatio": 0.49,
+ "build": 1.24,
+ "hair": "pigtails",
+ "sleeves": "long",
+ "eyeSize": 1.26,
+ "colors": {
+  "skin": "#fbe0d0",
+  "noseSkin": "#f4c4b2",
+  "hair": "#f3dc9a",
+  "brow": "#f3dc9a",
+  "eyes": "#3f78b8",
+  "top": "#f6efdc",
+  "bottom": "#ff9fc2",
+  "shoes": "#c46a8a",
+  "accent": "#ffd23f",
+  "lips": "#dd8a80",
+  "cheek": "#ff9d9d",
+  "knit": "#6c9bea"
+ },
+ "accessories": [
+  "knit"
+ ],
+ "xmas": {
+  "scarf": "#ff86b9",
+  "hem": true,
+  "trimColour": "#ffffff"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.4,
+ "handOut": 0.3
+}

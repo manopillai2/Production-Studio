@@ -1,0 +1,1445 @@
+[
+ {
+  "t": 0,
+  "title": "Frosty valley, the knoll and the bare tree from the plain",
+  "from": [
+   5,
+   6.5,
+   44
+  ],
+  "to": [
+   4.6,
+   6,
+   37
+  ],
+  "look": [
+   0,
+   2,
+   -16
+  ],
+  "look2": [
+   0,
+   2.6,
+   -18
+  ],
+  "fov": 42
+ },
+ {
+  "t": 4.124,
+  "title": "Mira and Pip climb the last bend",
+  "from": [
+   -1.15,
+   1.85,
+   -18.95
+  ],
+  "to": [
+   -1,
+   1.85,
+   -19.1
+  ],
+  "look": [
+   3.5,
+   1.35,
+   -15.2
+  ],
+  "look2": [
+   2,
+   1.4,
+   -16.9
+  ],
+  "fov": 30
+ },
+ {
+  "t": 7.491,
+  "title": "The family resting under the tree",
+  "from": [
+   -1.8,
+   2.15,
+   -16.3
+  ],
+  "look": [
+   0.1,
+   1.55,
+   -21.1
+  ],
+  "fov": 38
+ },
+ {
+  "t": 9.511,
+  "title": "Joy! Mira sees them (close)",
+  "from": [
+   -0.2,
+   1.8,
+   -19.72
+  ],
+  "look": [
+   0.9,
+   1.55,
+   -18.3
+  ],
+  "fov": 34
+ },
+ {
+  "t": 11.532,
+  "title": "Mira walks to the cradle (family view)",
+  "from": [
+   0.35,
+   2.2,
+   -22.6
+  ],
+  "look": [
+   0.4,
+   1.35,
+   -18.9
+  ],
+  "look2": [
+   0.2,
+   1.35,
+   -19.5
+  ],
+  "fov": 40
+ },
+ {
+  "t": 13.552,
+  "title": "The Lord is come: Mira, the cradle and the baby",
+  "from": [
+   -0.5,
+   2.3,
+   -22.65
+  ],
+  "look": [
+   -0.05,
+   1.35,
+   -19.6
+  ],
+  "fov": 34
+ },
+ {
+  "t": 16.245,
+  "title": "Mary turns back the hood: the baby (high, from Mira)",
+  "from": [
+   0.3,
+   3.8,
+   -18.6
+  ],
+  "look": [
+   -0.15,
+   1.42,
+   -20.4
+  ],
+  "fov": 30
+ },
+ {
+  "t": 18.939,
+  "title": "Her King: Mira kneeling, joy (north lens)",
+  "from": [
+   0.2,
+   2,
+   -22.35
+  ],
+  "look": [
+   -0.05,
+   1.42,
+   -19.5
+  ],
+  "fov": 28
+ },
+ {
+  "t": 21.632,
+  "title": "Let every heart prepare him room (heart, then open arms)",
+  "from": [
+   0.25,
+   2.1,
+   -22.7
+  ],
+  "to": [
+   0.2,
+   2.05,
+   -22.3
+  ],
+  "look": [
+   0,
+   1.5,
+   -19.3
+  ],
+  "fov": 34
+ },
+ {
+  "t": 24.326,
+  "title": "Heaven and nature sing: the tree wakes, robins fly in, Mira turns",
+  "from": [
+   0.8,
+   2.3,
+   -13.6
+  ],
+  "to": [
+   0.8,
+   2.15,
+   -14
+  ],
+  "look": [
+   0,
+   4.9,
+   -22.5
+  ],
+  "look2": [
+   0.1,
+   3.8,
+   -21.5
+  ],
+  "fov": 54
+ },
+ {
+  "t": 27.019,
+  "title": "Joy to the earth: Mira walks to the brow, the knoll greening",
+  "from": [
+   1.8,
+   2.3,
+   -13
+  ],
+  "to": [
+   1.6,
+   2.2,
+   -13.3
+  ],
+  "look": [
+   0.2,
+   3.4,
+   -19.5
+  ],
+  "look2": [
+   0.4,
+   2.3,
+   -17
+  ],
+  "fov": 46
+ },
+ {
+  "t": 30.386,
+  "title": "Let men their songs employ: Mira at the brow with Pip",
+  "from": [
+   -0.4,
+   1.9,
+   -13.6
+  ],
+  "look": [
+   0.6,
+   1.55,
+   -16.2
+  ],
+  "fov": 28
+ },
+ {
+  "t": 33.08,
+  "title": "Fields and floods: Anaya in the field, then Ren by the river",
+  "from": [
+   -4.6,
+   2.8,
+   -3
+  ],
+  "look": [
+   -9,
+   0.8,
+   4
+  ],
+  "look2": [
+   -3.5,
+   0.7,
+   12.5
+  ],
+  "fov": 30
+ },
+ {
+  "t": 35.1,
+  "title": "Rocks, hills and plains: the valley answers (from the brow)",
+  "from": [
+   1,
+   3.4,
+   -13.4
+  ],
+  "look": [
+   10,
+   0.4,
+   18
+  ],
+  "fov": 38
+ },
+ {
+  "t": 37.12,
+  "title": "Repeat: Mira cups her hands and calls, then listens",
+  "from": [
+   1,
+   1.9,
+   -13.8
+  ],
+  "look": [
+   0.4,
+   1.6,
+   -16.3
+  ],
+  "fov": 30
+ },
+ {
+  "t": 39.14,
+  "title": "Lumi calls back from her hillock",
+  "from": [
+   8.1,
+   1.45,
+   0.8
+  ],
+  "look": [
+   11.6,
+   1.3,
+   4
+  ],
+  "fov": 36
+ },
+ {
+  "t": 41.16,
+  "title": "Anaya smells her two field flowers",
+  "from": [
+   -7.7,
+   1.45,
+   0.6
+  ],
+  "look": [
+   -9,
+   0.75,
+   4
+  ],
+  "fov": 26
+ },
+ {
+  "t": 43.22,
+  "title": "No more let sins: Ren with his pebble, the bridge, Kai beyond",
+  "from": [
+   2.7,
+   1.9,
+   9.4
+  ],
+  "look": [
+   -0.6,
+   0.7,
+   15.2
+  ],
+  "fov": 42
+ },
+ {
+  "t": 45.201,
+  "title": "Kai worried at the thorny tangle (cap habit)",
+  "from": [
+   1.6,
+   1.35,
+   17
+  ],
+  "look": [
+   1.9,
+   0.75,
+   20.4
+  ],
+  "fov": 28
+ },
+ {
+  "t": 48.3,
+  "title": "Nor thorns infest the ground: the tangle blocks Kai",
+  "from": [
+   3.6,
+   1.55,
+   16.1
+  ],
+  "look": [
+   0.7,
+   0.5,
+   19.1
+  ],
+  "fov": 36
+ },
+ {
+  "t": 51.934,
+  "title": "Ren walks the bridge to help",
+  "from": [
+   -2.1,
+   1.5,
+   20.4
+  ],
+  "look": [
+   0,
+   0.9,
+   16.3
+  ],
+  "look2": [
+   0,
+   0.95,
+   17.3
+  ],
+  "fov": 28
+ },
+ {
+  "t": 55.301,
+  "title": "Blessings flow: the tangle blooms into roses (high)",
+  "from": [
+   3.8,
+   1.6,
+   17.6
+  ],
+  "look": [
+   1.3,
+   0.6,
+   19.7
+  ],
+  "fov": 36
+ },
+ {
+  "t": 57.321,
+  "title": "Far as the curse is found: Kai through the rose arch, Ren takes his hand",
+  "from": [
+   -2,
+   2,
+   21.1
+  ],
+  "look": [
+   0.3,
+   0.8,
+   19.2
+  ],
+  "fov": 34
+ },
+ {
+  "t": 59.44,
+  "title": "Terrace: four children walk in toward us to the Meeting Stone",
+  "from": [
+   6.6,
+   4.2,
+   -13.0
+  ],
+  "look": [
+   6.4,
+   0.5,
+   -5.4
+  ],
+  "fov": 44,
+  "to": [
+   6.6,
+   3.8,
+   -12.2
+  ],
+  "look2": [
+   6.4,
+   0.6,
+   -5.8
+  ],
+  "fov2": 44
+ },
+ {
+  "t": 64.055,
+  "title": "Nations prove: together at the stone, they turn, look up and wave back",
+  "from": [
+   7.6,
+   1.6,
+   -2.2
+  ],
+  "look": [
+   6.2,
+   0.8,
+   -6.3
+  ],
+  "fov": 36
+ },
+ {
+  "t": 66.749,
+  "title": "Glories: Mira waves them up from the brow",
+  "from": [
+   -1.2,
+   1.9,
+   -13.6
+  ],
+  "look": [
+   0.4,
+   1.6,
+   -16.3
+  ],
+  "fov": 28
+ },
+ {
+  "t": 69.68,
+  "title": "And wonders of his love: Ren and Kai lead the climb",
+  "from": [
+   6.6,
+   2.9000000000000004,
+   -12.6
+  ],
+  "look": [
+   6.7,
+   0.9,
+   -8
+  ],
+  "fov": 30
+ },
+ {
+  "t": 72.136,
+  "title": "All four climb toward us (high, up the path)",
+  "from": [
+   5.6,
+   3.4,
+   -14.2
+  ],
+  "look": [
+   6.6,
+   0.9,
+   -9
+  ],
+  "fov": 36
+ },
+ {
+  "t": 75.503,
+  "title": "Break: two lanes on the knoll path, flowers pop (wide, from the east)",
+  "from": [
+   11.5,
+   3.3,
+   -9.4
+  ],
+  "look": [
+   5.6,
+   0.9,
+   -11.6
+  ],
+  "fov": 40
+ },
+ {
+  "t": 79.543,
+  "title": "Pip runs down to meet Ren and Kai",
+  "from": [
+   3.3,
+   1.65,
+   -12.3
+  ],
+  "look": [
+   5.3,
+   1.1,
+   -13.2
+  ],
+  "fov": 40
+ },
+ {
+  "t": 83.583,
+  "title": "Up the last bend with Pip",
+  "from": [
+   1.1,
+   2,
+   -14.7
+  ],
+  "look": [
+   3.6,
+   1.2,
+   -14.6
+  ],
+  "fov": 38
+ },
+ {
+  "t": 86.277,
+  "title": "Mira finds a white feather",
+  "from": [
+   2.0,
+   1.75,
+   -13.8
+  ],
+  "look": [
+   0.35,
+   1.4,
+   -16.1
+  ],
+  "fov": 40
+ },
+ {
+  "t": 89.644,
+  "title": "The children arrive on the lawn (family view)",
+  "from": [
+   0.2,
+   2.6,
+   -22.6
+  ],
+  "look": [
+   0.7,
+   1.45,
+   -17.2
+  ],
+  "fov": 34
+ },
+ {
+  "t": 93.684,
+  "title": "Joseph nods to each child",
+  "from": [
+   0.55,
+   1.95,
+   -19.1
+  ],
+  "look": [
+   1.35,
+   2.55,
+   -21.2
+  ],
+  "fov": 32
+ },
+ {
+  "t": 96.66,
+  "title": "Joy to the world: Mira leads them to the cradle",
+  "from": [
+   0,
+   1.95,
+   -22.5
+  ],
+  "look": [
+   0.2,
+   1.45,
+   -18.4
+  ],
+  "look2": [
+   0.1,
+   1.4,
+   -19
+  ],
+  "fov": 40
+ },
+ {
+  "t": 99.744,
+  "title": "The Lord is come: the baby, seen over the children",
+  "from": [
+   0.6,
+   5.2,
+   -18.8
+  ],
+  "look": [
+   -0.12,
+   1.42,
+   -20.4
+  ],
+  "fov": 22
+ },
+ {
+  "t": 102.46,
+  "title": "Let earth receive her King: they kneel in the arc",
+  "from": [
+   0,
+   2.2,
+   -22.65
+  ],
+  "look": [
+   0,
+   1.25,
+   -19.5
+  ],
+  "fov": 40
+ },
+ {
+  "t": 106.94,
+  "title": "Let every heart: hands on hearts (Ren, Kai, Mira)",
+  "from": [
+   -0.35,
+   2.05,
+   -22.4
+  ],
+  "look": [
+   -0.45,
+   1.45,
+   -19.5
+  ],
+  "fov": 28
+ },
+ {
+  "t": 109.172,
+  "title": "Prepare him room: gifts 1, 2, 3 laid on the moss (top)",
+  "from": [
+   -0.3,
+   5,
+   -18.3
+  ],
+  "look": [
+   -0.3,
+   1.05,
+   -19.95
+  ],
+  "fov": 30
+ },
+ {
+  "t": 110.84,
+  "title": "Lumi looks at her empty hands",
+  "from": [
+   0.3,
+   1.98,
+   -22.35
+  ],
+  "look": [
+   0.57,
+   1.4,
+   -19.4
+  ],
+  "fov": 22
+ },
+ {
+  "t": 113.32,
+  "title": "Joy to the earth: they stand and turn to the valley",
+  "from": [
+   0.2,
+   1.9,
+   -15.4
+  ],
+  "look": [
+   0,
+   1.55,
+   -19.5
+  ],
+  "fov": 40
+ },
+ {
+  "t": 117.1,
+  "title": "Let men their songs employ: bouncing (south-east)",
+  "from": [
+   2.3,
+   1.75,
+   -16.3
+  ],
+  "look": [
+   -0.1,
+   1.55,
+   -19.5
+  ],
+  "fov": 32
+ },
+ {
+  "t": 119.48,
+  "title": "Fields and floods answer: buttercups and a sparkling river",
+  "from": [
+   2,
+   4.6,
+   -2.5
+  ],
+  "look": [
+   -5.5,
+   0,
+   9.5
+  ],
+  "fov": 40
+ },
+ {
+  "t": 121.292,
+  "title": "Rocks, hills, plains: blue flowers, pink hillock, birds rise",
+  "from": [
+   -4,
+   5.5,
+   -6
+  ],
+  "look": [
+   6.6,
+   0.5,
+   11
+  ],
+  "fov": 40
+ },
+ {
+  "t": 124.02,
+  "title": "Repeat the sounding joy: the call",
+  "from": [
+   -0.2,
+   1.75,
+   -16.5
+  ],
+  "look": [
+   0,
+   1.55,
+   -19.5
+  ],
+  "fov": 34
+ },
+ {
+  "t": 126.679,
+  "title": "Listen... joy! (south-west low)",
+  "from": [
+   -2,
+   2.3,
+   -16.6
+  ],
+  "look": [
+   0.1,
+   1.5,
+   -19.5
+  ],
+  "fov": 32
+ },
+ {
+  "t": 129.36,
+  "title": "No more let sins: they turn back and kneel (tree view)",
+  "from": [
+   0,
+   3.3,
+   -22.65
+  ],
+  "look": [
+   0,
+   1.25,
+   -19.2
+  ],
+  "fov": 42
+ },
+ {
+  "t": 132.066,
+  "title": "Lumi is sad: no gift",
+  "from": [
+   0.3,
+   1.95,
+   -22.4
+  ],
+  "look": [
+   0.57,
+   1.45,
+   -19.4
+  ],
+  "fov": 20
+ },
+ {
+  "t": 134.48,
+  "title": "Thorns: Anaya notices Lumi",
+  "from": [
+   -0.5,
+   2.1,
+   -22.4
+  ],
+  "look": [
+   0.8,
+   1.5,
+   -19.6
+  ],
+  "fov": 28
+ },
+ {
+  "t": 138.98,
+  "title": "Blessings flow: Anaya gives Lumi a flower",
+  "from": [
+   0.3,
+   2.75,
+   -22.35
+  ],
+  "look": [
+   0.79,
+   1.4,
+   -19.6
+  ],
+  "fov": 22
+ },
+ {
+  "t": 142.96,
+  "title": "Found: gifts 4 and 5 laid, Mary smiles (top)",
+  "from": [
+   0.75,
+   5,
+   -18.35
+  ],
+  "look": [
+   0.45,
+   1.05,
+   -19.95
+  ],
+  "fov": 30
+ },
+ {
+  "t": 145.46,
+  "title": "He rules the world: they stand",
+  "from": [
+   -0.3,
+   2.25,
+   -22.7
+  ],
+  "look": [
+   0,
+   1.4,
+   -19.4
+  ],
+  "fov": 40
+ },
+ {
+  "t": 149,
+  "title": "Nations: hands held in the arc (high)",
+  "from": [
+   0,
+   3.5,
+   -22.8
+  ],
+  "look": [
+   0,
+   1.3,
+   -19.5
+  ],
+  "fov": 36
+ },
+ {
+  "t": 151.68,
+  "title": "Glories: faces up to the tree (from under the boughs)",
+  "from": [
+   0.2,
+   3.6,
+   -22.3
+  ],
+  "look": [
+   0,
+   1.6,
+   -19.4
+  ],
+  "fov": 38
+ },
+ {
+  "t": 154.288,
+  "title": "Back to the baby: Mira, Kai and Lumi",
+  "from": [
+   0.1,
+   1.98,
+   -22.3
+  ],
+  "look": [
+   0,
+   1.5,
+   -19.3
+  ],
+  "fov": 26
+ },
+ {
+  "t": 156.2,
+  "title": "And wonders of his love: hands to hearts (west of the cradle)",
+  "from": [
+   -0.45,
+   2.15,
+   -22.5
+  ],
+  "look": [
+   0.3,
+   1.5,
+   -19.5
+  ],
+  "fov": 34
+ },
+ {
+  "t": 159.675,
+  "title": "Love: the tree bursts into blossom, petals fall",
+  "from": [
+   0.8,
+   2,
+   -13.4
+  ],
+  "look": [
+   0,
+   6,
+   -22.5
+  ],
+  "fov": 56
+ },
+ {
+  "t": 161.48,
+  "title": "Joy to the world: everyone turns to the valley, Mary and Joseph sing",
+  "from": [
+   -1.7,
+   2.3,
+   -15.5
+  ],
+  "look": [
+   -0.2,
+   1.75,
+   -19.9
+  ],
+  "fov": 42
+ },
+ {
+  "t": 164.389,
+  "title": "The Lord is come: arms open, the baby behind them (high)",
+  "from": [
+   0.35,
+   4.4,
+   -15.8
+  ],
+  "look": [
+   0,
+   1.35,
+   -19.9
+  ],
+  "fov": 34
+ },
+ {
+  "t": 166.6,
+  "title": "Let earth receive her King: Lumi claps (south-east, high)",
+  "from": [
+   2.2,
+   3.6,
+   -16.4
+  ],
+  "look": [
+   0,
+   1.4,
+   -20
+  ],
+  "fov": 34
+ },
+ {
+  "t": 171.16,
+  "title": "Let every heart prepare him room: everyone, Mary and Joseph too",
+  "from": [
+   -2.1,
+   2.5,
+   -15.3
+  ],
+  "look": [
+   -0.2,
+   1.7,
+   -19.9
+  ],
+  "fov": 44
+ },
+ {
+  "t": 175.14,
+  "title": "A rainbow! Lumi points up behind the knoll",
+  "from": [
+   1.5,
+   2.2,
+   -12.2
+  ],
+  "look": [
+   -3.5,
+   8,
+   -36
+  ],
+  "fov": 58
+ },
+ {
+  "t": 177.52,
+  "title": "Joy to the earth: Lumi and Anaya (close)",
+  "from": [
+   1.9,
+   1.8,
+   -16.5
+  ],
+  "look": [
+   0.75,
+   1.6,
+   -19.5
+  ],
+  "fov": 26
+ },
+ {
+  "t": 181.22,
+  "title": "Let men their songs employ: swaying (low, from the brow)",
+  "from": [
+   2.4,
+   1.55,
+   -13.4
+  ],
+  "look": [
+   0,
+   1.6,
+   -19.5
+  ],
+  "fov": 32
+ },
+ {
+  "t": 183.72,
+  "title": "Fields, floods, rocks, hills, plains: the whole valley in full bloom (high, from the west)",
+  "from": [
+   -14,
+   9,
+   -6
+  ],
+  "to": [
+   -13.6,
+   9,
+   -5
+  ],
+  "look": [
+   -0.4,
+   0,
+   8.6
+  ],
+  "fov": 42
+ },
+ {
+  "t": 188.18,
+  "title": "Repeat the sounding joy: the robins loop the tree",
+  "from": [
+   0.6,
+   2,
+   -15.8
+  ],
+  "look": [
+   0,
+   3,
+   -20.5
+  ],
+  "fov": 44
+ },
+ {
+  "t": 191.997,
+  "title": "They turn back to the baby (tree view)",
+  "from": [
+   0,
+   2.9,
+   -22.7
+  ],
+  "look": [
+   0,
+   1.35,
+   -19
+  ],
+  "fov": 44
+ },
+ {
+  "t": 194.22,
+  "title": "No more let sins: Mira and Kai shoulder to shoulder, frowning",
+  "from": [
+   0.15,
+   2.1,
+   -22.3
+  ],
+  "look": [
+   -0.15,
+   1.65,
+   -19.3
+  ],
+  "fov": 22
+ },
+ {
+  "t": 198.96,
+  "title": "Nor thorns: pouting; Lumi worried, Mary gentle",
+  "from": [
+   -0.1,
+   3,
+   -22.65
+  ],
+  "look": [
+   -0.2,
+   1.35,
+   -19.8
+  ],
+  "fov": 46
+ },
+ {
+  "t": 204.22,
+  "title": "He comes to make: Mira makes room and pats the grass",
+  "from": [
+   0.3,
+   2.05,
+   -22.2
+  ],
+  "look": [
+   -0.05,
+   1.45,
+   -19.25
+  ],
+  "fov": 28
+ },
+ {
+  "t": 207.16,
+  "title": "Found: the hug",
+  "from": [
+   -0.1,
+   2.55,
+   -22
+  ],
+  "look": [
+   0,
+   1.45,
+   -19.3
+  ],
+  "fov": 22
+ },
+ {
+  "t": 209.72,
+  "title": "He rules the world: everyone stands, Mary and Joseph smile",
+  "from": [
+   0,
+   3.5,
+   -22.8
+  ],
+  "look": [
+   0,
+   1.35,
+   -19.5
+  ],
+  "fov": 42
+ },
+ {
+  "t": 213.3,
+  "title": "Nations: hands held around the cradle",
+  "from": [
+   -0.3,
+   2.3,
+   -22.7
+  ],
+  "look": [
+   0,
+   1.4,
+   -19.5
+  ],
+  "fov": 36
+ },
+ {
+  "t": 215.98,
+  "title": "Glories: faces up to the blossom",
+  "from": [
+   -0.15,
+   3.7,
+   -22.4
+  ],
+  "look": [
+   0,
+   1.6,
+   -19.4
+  ],
+  "fov": 40
+ },
+ {
+  "t": 218.259,
+  "title": "Mira, Kai and Lumi sing to the baby",
+  "from": [
+   0.3,
+   2,
+   -22.3
+  ],
+  "look": [
+   0,
+   1.5,
+   -19.3
+  ],
+  "fov": 26
+ },
+ {
+  "t": 220.28,
+  "title": "Wonders of his love: the ring of children round the baby (from above)",
+  "from": [
+   0.1,
+   4.6,
+   -19.4
+  ],
+  "look": [
+   -0.05,
+   1.2,
+   -20.2
+  ],
+  "fov": 52
+ },
+ {
+  "t": 224.319,
+  "title": "Love: heads tilted to the baby (north lens)",
+  "from": [
+   0,
+   2.05,
+   -22.45
+  ],
+  "look": [
+   0,
+   1.5,
+   -19.5
+  ],
+  "fov": 32
+ },
+ {
+  "t": 228.36,
+  "title": "Outro: they sway holding hands (slow slide)",
+  "from": [
+   -0.5,
+   2.25,
+   -22.5
+  ],
+  "to": [
+   0.5,
+   2.25,
+   -22.5
+  ],
+  "look": [
+   0,
+   1.45,
+   -19.5
+  ],
+  "fov": 36
+ },
+ {
+  "t": 232.4,
+  "title": "Lumi the happiest dancer",
+  "from": [
+   0.3,
+   1.95,
+   -22.35
+  ],
+  "look": [
+   0.6,
+   1.5,
+   -19.4
+  ],
+  "fov": 24
+ },
+ {
+  "t": 236.44,
+  "title": "Hush: they kneel, Mary rocks the cradle, a robin lands on the hood",
+  "from": [
+   -0.3,
+   2.1,
+   -22.45
+  ],
+  "look": [
+   -0.7,
+   1.55,
+   -20.6
+  ],
+  "fov": 34
+ },
+ {
+  "t": 240.48,
+  "title": "Lumi delighted by the robin",
+  "from": [
+   0.3,
+   2,
+   -22.4
+  ],
+  "look": [
+   0.65,
+   1.45,
+   -19.5
+  ],
+  "fov": 28
+ },
+ {
+  "t": 243.847,
+  "title": "Pip comes back and sits by Lumi",
+  "from": [
+   0.1,
+   3.4,
+   -22.7
+  ],
+  "look": [
+   0.5,
+   1.2,
+   -19.6
+  ],
+  "fov": 40
+ },
+ {
+  "t": 248.561,
+  "title": "The doe and fawn come up; Lumi points",
+  "from": [
+   6.4,
+   3,
+   -20.2
+  ],
+  "look": [
+   1.6,
+   1.4,
+   -18
+  ],
+  "fov": 40
+ },
+ {
+  "t": 254.621,
+  "title": "They walk to the brow",
+  "from": [
+   0.6,
+   2,
+   -12.6
+  ],
+  "look": [
+   0.3,
+   1.6,
+   -17.3
+  ],
+  "fov": 38
+ },
+ {
+  "t": 258.662,
+  "title": "Everyone on the knoll: deer, Pip, the family",
+  "from": [
+   6.6,
+   3,
+   -12.7
+  ],
+  "look": [
+   1,
+   1.5,
+   -17.6
+  ],
+  "fov": 42
+ },
+ {
+  "t": 262.028,
+  "title": "They wave to the valley (to us)",
+  "from": [
+   0.2,
+   1.9,
+   -12.7
+  ],
+  "look": [
+   0,
+   1.6,
+   -16.4
+  ],
+  "fov": 38
+ },
+ {
+  "t": 265.395,
+  "title": "Lumi waves with both hands, Kai beside her",
+  "from": [
+   0.75,
+   1.72,
+   -14.2
+  ],
+  "look": [
+   0.15,
+   1.55,
+   -16.2
+  ],
+  "fov": 28
+ },
+ {
+  "t": 268.089,
+  "title": "Final wide: from the plain over the river toward the knoll",
+  "from": [
+   1,
+   3,
+   36
+  ],
+  "to": [
+   1,
+   7.5,
+   14
+  ],
+  "look": [
+   0,
+   1.5,
+   -16
+  ],
+  "look2": [
+   0,
+   3.2,
+   -18
+  ],
+  "fov": 34,
+  "fov2": 30
+ },
+ {
+  "t": 276.169,
+  "title": "Up to the knoll: everyone waving, robins circling, petals drift (to the end card)",
+  "from": [
+   1,
+   6,
+   4
+  ],
+  "to": [
+   0.8,
+   3.6,
+   -9
+  ],
+  "look": [
+   0,
+   4,
+   -18
+  ],
+  "look2": [
+   0,
+   3.4,
+   -19
+  ],
+  "fov": 36,
+  "fov2": 44
+ }
+]

@@ -118,10 +118,10 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
     const c = cells(line);
     if (!/^\d+$/.test(c[1] || '') || c.length < 10) continue;
     const key = Object.keys(packs).find((k) => packs[k].rhyme === c[2]);
-    const want = words(c[2].replace(/\(.*?\)/g, ''));
+    const want = [...new Set(words(c[2].replace(/\(.*?\)/g, '')))];
     const need = want.length > 3 ? want.length - 1 : want.length;
     const sure = byId.get(links['film|' + c[1]]) || (key && byId.get(uploads[key]?.id)) || (key && bigger.find((x) => norm(x.title) === norm(packs[key].title)));
-    const v = sure || bigger.find((x) => { const has = words(x.title); return want.filter((w) => has.includes(w)).length >= need; });
+    const v = sure || bigger.find((x) => { if (films.some((f) => f.videoId === x.id)) return false; const has = words(x.title.replace(/bunny meadow/ig, '')); return want.filter((w) => has.includes(w)).length >= need; });
     if (sure) links['film|' + c[1]] = sure.id;
     films.push({ title: c[2], status: c[6], key: key || null, videoId: v?.id || null, privacy: v?.privacy || null,
       file: key ? path.basename(packs[key].video) : null, mb: key ? packs[key].mb : null, heading: key ? packs[key].title : null });
@@ -161,5 +161,24 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
   const onChannel = {};
   for (const s of shorts) if (s.video && s.folder) onChannel[s.folder] = s.video.id;
   for (const f of films) if (f.videoId && f.key) onChannel[f.key] = f.videoId;
-  return { issues, changes, onChannel, films, matched: used.size, videos: videos.length, total };
+  // Side by side for the Compare page: register on the left, YouTube on the right.
+  const studio = (i) => cells(lines[i]);
+  const yt = (v) => v && { id: v.id, title: v.title, privacy: v.privacy, kids: v.kids, seconds: v.seconds, date: new Date(v.publishedAt).toLocaleDateString('en-CA') };
+  const compare = { videos: [], shorts: [] };
+  const taken = new Set();
+  for (const line of lines) {
+    const c = cells(line);
+    if (!/^\d+$/.test(c[1] || '') || c.length < 10) continue;
+    const f = films.find((x) => x.title === c[2]);
+    if (f?.videoId) taken.add(f.videoId);
+    compare.videos.push({ studio: { name: c[2], episode: c[3], version: c[4], status: c[6] }, youtube: yt(byId.get(f?.videoId)) || null });
+  }
+  for (const s of shorts) {
+    const c = studio(s.i);
+    if (s.video) taken.add(s.video.id);
+    compare.shorts.push({ studio: { name: s.rhyme + ' · Short ' + s.n, sub: s.name, version: c[4], status: c[6] }, youtube: yt(s.video) || null });
+  }
+  for (const v of videos) if (!taken.has(v.id)) compare[v.seconds > 90 ? 'videos' : 'shorts'].push({ studio: null, youtube: yt(v) });
+
+  return { compare, issues, changes, onChannel, films, matched: used.size, videos: videos.length, total };
 }

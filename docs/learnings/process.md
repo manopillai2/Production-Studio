@@ -26,3 +26,8 @@
 - Measurement: session-start text 44 KB -> 4 KB; a stage brief is 2.5-4.7 KB; a creative-director handoff carried all 59 lines (14 KB) -> the 33 rules of its stages (whole handoff 11.5 KB).
 - Rule (INDEX PROC-03): rules are one checkable line with an id, stages and a check; each stage loads only its rules (`tools/learnings/brief.mjs`); the delivered preview and the release gate refuse until every `check` rule (plus `rework` rules after v1) has a line of evidence or `n/a: why` and the NEW line is filled (`tools/learnings/gate.mjs`). At most 60 rules of 420 characters: merge or retire before adding.
 - Detail is searched by section (`tools/learnings/find.mjs`), never read whole.
+
+## Ep 55 gates on a one-stage film (12 Dec 2026)
+- The shared check-all reports 0 on a one-stage film because shots carry no actors: count it "not applied" and run a stage gate (`projects/ep55-we-three-kings/checks/stage-check.mjs`: frame, solve, motion, hands; node only, no GPU).
+- A node-only projection gate plus a camera search fixes most framing faults before any render. Shots where the gate relaxes back-of-head still need a frame check, and thin posts slip between occlusion rays (check "post across mid-frame" separately).
+- Blending stance to footfall without lifting the foot skates at every walk start and stop.

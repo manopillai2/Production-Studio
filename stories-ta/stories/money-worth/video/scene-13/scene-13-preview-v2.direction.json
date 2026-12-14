@@ -1,0 +1,107 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/walk.png",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "ரோட்டுல ஒருத்தர்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nila-points.png",
+   "at": "அப்பா அவரு என்ன",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "நம்ம தெருவையெல்லாம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/kneels.png",
+   "at": "நீ லேசா சிரிச்சுட்டு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/explains.png",
+   "at": "அப்பா ஒரு வேலை",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/nods.png",
+   "at": "நிலா தலையாட்டுறா",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "at": "நிலா அவரைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/proud-dad.png",
+   "at": "உன் பொண்ணுக்கு",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:20:40.174Z",
+ "seconds": 67.09,
+ "timing": [
+  {
+   "file": "r2/walk.png",
+   "from": 0,
+   "to": 5.43,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 5.43,
+   "to": 12.41,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nila-points.png",
+   "from": 12.41,
+   "to": 15.37,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 15.37,
+   "to": 22.81,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/kneels.png",
+   "from": 22.81,
+   "to": 30.43,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/explains.png",
+   "from": 30.43,
+   "to": 39.16,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/nods.png",
+   "from": 39.16,
+   "to": 46.9,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 46.9,
+   "to": 55.86,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/proud-dad.png",
+   "from": 55.86,
+   "to": 67.09,
+   "camera": "pull-out"
+  }
+ ]
+}

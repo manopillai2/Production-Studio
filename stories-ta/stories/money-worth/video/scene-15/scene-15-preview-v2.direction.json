@@ -1,0 +1,118 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "Arun at his desk in the evening: this could be you, here is what to remember"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 1,
+   "camera": "push-in",
+   "note": "rule 1: your salary is not your worth"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "rule 2: invest in yourself (books and a seedling)"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "rule 3: manage the money (piggy bank)"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 4,
+   "camera": "push-in",
+   "note": "rule 4: peace of mind over status (a sunlit house)"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "rule 5: help someone else up (two hands)"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 6,
+   "camera": "pull-out",
+   "note": "one day you may reach a good place: a house, a car (same room, new camera)"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 7,
+   "word": 12,
+   "camera": "push-in",
+   "note": "another young person is struggling right now: do not look down on him"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "closing: what kind of person you were after you earned"
+  }
+ ],
+ "built": "2026-12-12T05:25:18.888Z",
+ "seconds": 144.44,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 18.24,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 18.24,
+   "to": 29.25,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 29.25,
+   "to": 43.5,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 43.5,
+   "to": 58.1,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 58.1,
+   "to": 74.59,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 74.59,
+   "to": 98.46,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 98.46,
+   "to": 116.35,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 116.35,
+   "to": 132.54,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 132.54,
+   "to": 144.44,
+   "camera": "push-in"
+  }
+ ]
+}

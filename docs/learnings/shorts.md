@@ -59,3 +59,47 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - All 12 number Shorts rendered at 1080x1920 (one at a time, ~1 min each; build-ep51.mjs takes ONE id, a list of ids renders only the first). The slow-down ending (`shorts-ritard.mjs`) is a post-process and must be run again on the FINAL files for Shorts that do not finish the verse (6-12); Shorts 1-5 end naturally.
 - Upload folders per Short in `storage/media/shorts/The Twelve Days of Christmas/Short n - <Title>/` (video v1, B5c thumbnail, upload details, CRLF). Thumbnail frame: take a badge-free raw frame; the corner number badge collides with the title/subtitle (still slightly in Shorts 3 and 5).
 - Lesson: after a ritard the first-vs-last frame loop diff is 14-20; the end frame is the dissolve into frame 0 by design.
+
+## Ep 43 Ring Your Little Bells Shorts (11 Dec 2026, previews in progress)
+- The final was made in scratch storage `storage-ep41`, not the live DB: render from a COPY of it (scratch `STORAGE_DIR`, own API and Vite ports).
+- Five parallel Shorts sessions ran the machine out of memory and the background servers and render were killed after 3 of 5 previews. Run one Shorts render at a time across sessions.
+- OneDrive moved the Desktop project mid-session; SQLite files held open stayed in the old folder. If files "vanish", look under OneDrive\Desktop and check the DB files before starting any server (a server creates an empty DB).
+
+## Up on the Housetop (ep 45) Shorts preview (11 Dec 2026)
+- **Ranges came from the engine's shot list** (`--eval "window.__E.times..."`, film = scene + 5.0 s) instead of the SRT alone: cut on shot boundaries and the story arc (carrot, farewell) gave two instrumental Shorts when the sung part ended at 67 s. `lead: 0` for lyric Shorts whose vocal starts on a shot boundary.
+- **Emoji in karaoke/extra captions:** Edge headless renders 🥕 👋 ✨ ⭐ but not 🦌 🛷 🏠 (box or blank). Check one caption frame per Short before delivery; use ⭐ ✨ 🥕 👋 🎄.
+- **Instrumental Shorts need our own caption lines** (`extraCaptions`), 4-5 per Short, short and child-friendly.
+- **Process incident:** OneDrive "Desktop backup" moved the whole project folder to `C:\Users\manop\OneDrive\Desktop\Projects\Bunny Meadow` mid-session, files looked deleted, and the live SQLite databases (in use) stayed behind in the old folder while servers created EMPTY ones at the new path. Fix = check no process holds the old DBs (open with FileShare.None), move the empty DBs aside, copy db + -wal (not -shm), then start the server. Never start the 5175 server on a moved folder before checking the DBs.
+
+## Ep 39 What's Beneath the Christmas Tree (11 Dec 2026)
+- The live database no longer held ep 39 and the old copies held Version 5 shots, not the 4K look. Rebuild in a private copy (`storage-ep39`, own port, absolute `STORAGE_DIR`), run `v7/direction.mjs`, then compare 16:9 frames with the final film before cutting anything.
+- A vertical director needs no engine or tool edit: inject it with `shorts-vertical.mjs --eval` (wraps `E._camera`; `director-ep39.page.js`). Fit mesh boxes of the characters and their props; prop type is `equip.spec.type`; three.js points take `applyMatrix4`.
+- Far 9:16 shots show the ceiling: raise the camera (`elev` 15-19) per shot rather than moving closer and cutting the train.
+- A caption sheet taller than the screenshot limit loses its last lyric row: lay the rows out in two columns.
+
+- Ep 43: a lead of 0.08 s before the lyric put 4 frames of the previous shot at the start of 3 of 5 Shorts (frame-difference jump at 0.1 s). Hold the right shot's first frame over them, then re-encode with `--skip-render`. Run `tools/twelve/shorts-qa.mjs` and compare phase medians with cuts left out (means are distorted by cuts).
+
+## Ep 52 Jolly Old Saint Nicholas: 5 Shorts preview (11 Dec 2026)
+- **Per-shot zoom and pan without touching the engine:** wrap the page's `__shoot` through `shorts-vertical.mjs --eval` and set `camera.zoom` + `camera.setViewOffset` per shot start (`shorts-ep52.json` "framing"). Zoom 0.8-0.85 brought Santa and the child fully into 9:16; a y offset lowered a foreground head. Probe the change on stills before rendering (`build-ep52.mjs`).
+- **A line-time filter can silently drop the first lyric:** `film_start` 64.3 excluded the SRT line starting at 64.2 (Short 3 lost "Johnny wants a pair of skates"). Set the start 0.05 s before the line and check the lyric-line count the build prints.
+- **Time captions on a no-lyric Short from the shot list, not by dividing the length evenly:** "Skates for Johnny" ran over the dolly shots.
+- **When a moving shot cannot be framed, shorten the range** to the previous phrase boundary (Short 2 now ends before the chimney-to-stockings shot that cut Santa's face).
+- **Verify a chained render by its files:** a `timeout` inside a piped command still exits 0; Short 5 was missing although the job "succeeded". Render one Short per command in the background.
+- **The motion check's higher third phase is in the source film too** (same 3-frame pattern in the approved 720p); compare with the film before calling it judder.
+- **Ep 45 finals (11 Dec 2026, user: "proceed with 4k")**: `shorts-vertical.mjs` refuses anything above 1080x1920, so "4k" for Shorts means the 1080x1920 final; say so in the report. `FINAL=1 build-ep45.mjs all` renders the five in 95-170 s each (OneDrive-synced folder, slower than before). Covers: a title + subtitle block covers about 380 px at the top; when a character's hat sits there, shift the raw frame down 150 px and smear the top rows (`crop` + `pad` + `fillborders=smear`), works on sky and plain walls. Package script: `projects/shorts-bunny-meadow/up-on-the-housetop/make-package.py`.
+
+## Ep 42 Where Is Santa: 5 Shorts previews (11 Dec 2026)
+- Portrait reframe that keeps the authored camera position and changes only pan and lens (`tools/render/shorts-reframe-santa.page.js`, per-shot subjects in `reframe-ep42.json`) fixed most cut-off people without new wall or prop occlusion. It cannot reveal something hidden in the film's own angle.
+- Sample camera plans just inside the shot (t0+0.02 to t1-0.02): a sample on the boundary reads the neighbouring shot's pose and pans the opening frames away.
+- A karaoke word-state column over about 7 words was cut by the screenshot limit (lost the last words): render the states in two columns. Clamp each lyric line to end before the next starts, or two lines draw on top of each other. Check a frame late in every long line.
+- On this PC a five-Short render is stopped when memory is short and other sessions are rendering: render one id at a time.
+- Vertical 4K (2160x3840) works on the user's own 4K approval: `shorts-vertical.mjs --approved "<words>" --approved-4k "<words>"`; `UHD=1` in build-ep43.mjs doubles the overlay device scale; keep the frames outside OneDrive (`FRAMES_DIR`). About 3 min render + 1 min encode per Short, 90-150 MB each; the raw frames serve directly as thumbnail sources.
+- Vertical 4K (first time): `--approved-4k "<words>"`, Edge overlays at `--force-device-scale-factor=2`, frames in a local temp folder (not OneDrive), one Short at a time (`run-ep39-4k.mjs`). About 3 s of render per 10 frames at 2160x3840, files 60-78 MB; make a 7.5 Mbps 1080p share copy.
+- After editing a shared render tool, run it once before anyone else does: a trailing `//` comment inserted mid-line swallowed the next statement and broke `shorts-vertical.mjs` for every session (`node --check` passes on this).
+
+
+## Ep 52 final 4K (12 Dec 2026)
+- **4K vertical came out black (lyrics only):** the render tool loads the page at preview size and then resizes, so the engine keeps 2x supersampling (4320x7680, 8x MSAA). Call `window.__E._applyHq()` in the `--eval` before rendering (ss drops to 1.39). Always check picture brightness on the first 4K Short before queuing the rest.
+- **A comment typed into a code line swallows the rest of it** (`fs.mkdirSync(WORK)` in build-ep52.mjs, never run until 4K). `node --check` does not catch this; read the edited line.
+
+- Ep 42 4K (12 Dec 2026): a 4K Short needs about 1 to 2 min of engine frames plus a few minutes of ffmpeg. The first two tries were stopped for low memory while other sessions held the GPU; frames stay in `work-ep42/frames-4k`, so `--skip-render` encodes without re-rendering. Run 4K one Short at a time, only when other sessions are idle.

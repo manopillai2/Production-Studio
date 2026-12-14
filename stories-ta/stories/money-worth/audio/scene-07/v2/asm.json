@@ -1,0 +1,1208 @@
+{
+ "level": 0.09,
+ "blocks": [
+  {
+   "id": 0,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-00-aa5437d8.wav",
+   "after_ms": 300,
+   "words": [
+    {
+     "line": 0,
+     "idx": 0,
+     "text": "நாட்கள்"
+    },
+    {
+     "line": 0,
+     "idx": 1,
+     "text": "போகுது."
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-01-c943df19.wav",
+   "after_ms": 500,
+   "words": [
+    {
+     "line": 1,
+     "idx": 0,
+     "text": "நீ"
+    },
+    {
+     "line": 1,
+     "idx": 1,
+     "text": "தொடர்ந்து"
+    },
+    {
+     "line": 1,
+     "idx": 2,
+     "text": "படிக்கிற,"
+    },
+    {
+     "line": 1,
+     "idx": 3,
+     "text": "வேலை"
+    },
+    {
+     "line": 1,
+     "idx": 4,
+     "text": "மாறுற,"
+    },
+    {
+     "line": 1,
+     "idx": 5,
+     "text": "உன்னோட"
+    },
+    {
+     "line": 1,
+     "idx": 6,
+     "text": "திறமையை"
+    },
+    {
+     "line": 1,
+     "idx": 7,
+     "text": "வளர்த்துக்கிற."
+    },
+    {
+     "line": 1,
+     "idx": 8,
+     "text": "ஒரு"
+    },
+    {
+     "line": 1,
+     "idx": 9,
+     "text": "கட்டத்துல"
+    },
+    {
+     "line": 1,
+     "idx": 10,
+     "text": "உன்னோட"
+    },
+    {
+     "line": 1,
+     "idx": 11,
+     "text": "சம்பளம்"
+    },
+    {
+     "line": 1,
+     "idx": 12,
+     "text": "அறுபத்தெட்டாயிரம்"
+    },
+    {
+     "line": 1,
+     "idx": 13,
+     "text": "ரூபாயா"
+    },
+    {
+     "line": 1,
+     "idx": 14,
+     "text": "உயருது."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-02-8f2e1080.wav",
+   "after_ms": 500,
+   "words": [
+    {
+     "line": 2,
+     "idx": 0,
+     "text": "முதல்"
+    },
+    {
+     "line": 2,
+     "idx": 1,
+     "text": "முறையா"
+    },
+    {
+     "line": 2,
+     "idx": 2,
+     "text": "உனக்குக்"
+    },
+    {
+     "line": 2,
+     "idx": 3,
+     "text": "கொஞ்சம்"
+    },
+    {
+     "line": 2,
+     "idx": 4,
+     "text": "வசதியா"
+    },
+    {
+     "line": 2,
+     "idx": 5,
+     "text": "வாழ"
+    },
+    {
+     "line": 2,
+     "idx": 6,
+     "text": "முடியுதுன்னு"
+    },
+    {
+     "line": 2,
+     "idx": 7,
+     "text": "தோணுது."
+    },
+    {
+     "line": 2,
+     "idx": 8,
+     "text": "புதுசா"
+    },
+    {
+     "line": 2,
+     "idx": 9,
+     "text": "ஒரு"
+    },
+    {
+     "line": 2,
+     "idx": 10,
+     "text": "போன்"
+    },
+    {
+     "line": 2,
+     "idx": 11,
+     "text": "வாங்குற,"
+    },
+    {
+     "line": 2,
+     "idx": 12,
+     "text": "வீட்டுக்கு"
+    },
+    {
+     "line": 2,
+     "idx": 13,
+     "text": "நல்ல"
+    },
+    {
+     "line": 2,
+     "idx": 14,
+     "text": "டிவி"
+    },
+    {
+     "line": 2,
+     "idx": 15,
+     "text": "வாங்குற,"
+    },
+    {
+     "line": 2,
+     "idx": 16,
+     "text": "சோஃபா"
+    },
+    {
+     "line": 2,
+     "idx": 17,
+     "text": "வாங்குற."
+    },
+    {
+     "line": 2,
+     "idx": 18,
+     "text": "இதுவரைக்கும்"
+    },
+    {
+     "line": 2,
+     "idx": 19,
+     "text": "வாங்க"
+    },
+    {
+     "line": 2,
+     "idx": 20,
+     "text": "முடியாத"
+    },
+    {
+     "line": 2,
+     "idx": 21,
+     "text": "பொருட்களை"
+    },
+    {
+     "line": 2,
+     "idx": 22,
+     "text": "ஒவ்வொண்ணா"
+    },
+    {
+     "line": 2,
+     "idx": 23,
+     "text": "வாங்க"
+    },
+    {
+     "line": 2,
+     "idx": 24,
+     "text": "ஆரம்பிக்கிற."
+    },
+    {
+     "line": 2,
+     "idx": 25,
+     "text": "சில"
+    },
+    {
+     "line": 2,
+     "idx": 26,
+     "text": "பொருட்களை"
+    },
+    {
+     "line": 2,
+     "idx": 27,
+     "text": "EMI-ல"
+    },
+    {
+     "line": 2,
+     "idx": 28,
+     "text": "வாங்குற."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-03-1ce4215e.wav",
+   "after_ms": 300,
+   "words": [
+    {
+     "line": 3,
+     "idx": 0,
+     "text": "ஆரம்பத்துல"
+    },
+    {
+     "line": 3,
+     "idx": 1,
+     "text": "எல்லாமே"
+    },
+    {
+     "line": 3,
+     "idx": 2,
+     "text": "நல்லாத்தான்"
+    },
+    {
+     "line": 3,
+     "idx": 3,
+     "text": "போகுது."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-04-80215c15.x93.wav",
+   "after_ms": 600,
+   "words": [
+    {
+     "line": 4,
+     "idx": 0,
+     "text": "ஆனா"
+    },
+    {
+     "line": 4,
+     "idx": 1,
+     "text": "சில"
+    },
+    {
+     "line": 4,
+     "idx": 2,
+     "text": "மாசங்கள்"
+    },
+    {
+     "line": 4,
+     "idx": 3,
+     "text": "கழிச்சு"
+    },
+    {
+     "line": 4,
+     "idx": 4,
+     "text": "ஒரு"
+    },
+    {
+     "line": 4,
+     "idx": 5,
+     "text": "விஷயம்"
+    },
+    {
+     "line": 4,
+     "idx": 6,
+     "text": "கவனிக்கிற."
+    },
+    {
+     "line": 4,
+     "idx": 7,
+     "text": "சம்பளம்"
+    },
+    {
+     "line": 4,
+     "idx": 8,
+     "text": "ஏறியிருக்கு."
+    },
+    {
+     "line": 4,
+     "idx": 9,
+     "text": "ஆனா"
+    },
+    {
+     "line": 4,
+     "idx": 10,
+     "text": "மாசக்"
+    },
+    {
+     "line": 4,
+     "idx": 11,
+     "text": "கடைசியில"
+    },
+    {
+     "line": 4,
+     "idx": 12,
+     "text": "கையில"
+    },
+    {
+     "line": 4,
+     "idx": 13,
+     "text": "காசு"
+    },
+    {
+     "line": 4,
+     "idx": 14,
+     "text": "இல்ல."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-05-87fa5555.wav",
+   "after_ms": 480,
+   "words": [
+    {
+     "line": 5,
+     "idx": 0,
+     "text": "ஒரு"
+    },
+    {
+     "line": 5,
+     "idx": 1,
+     "text": "நாள்"
+    },
+    {
+     "line": 5,
+     "idx": 2,
+     "text": "பேங்க்"
+    },
+    {
+     "line": 5,
+     "idx": 3,
+     "text": "அக்கவுண்ட்டை"
+    },
+    {
+     "line": 5,
+     "idx": 4,
+     "text": "பார்த்துட்டு"
+    },
+    {
+     "line": 5,
+     "idx": 5,
+     "text": "நந்தினிகிட்ட"
+    },
+    {
+     "line": 5,
+     "idx": 6,
+     "text": "சொல்ற."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "who": "arun",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-06-69cc53d3.wav",
+   "after_ms": 550,
+   "words": [
+    {
+     "line": 6,
+     "idx": 0,
+     "text": "“என்ன"
+    },
+    {
+     "line": 6,
+     "idx": 1,
+     "text": "நந்து,"
+    },
+    {
+     "line": 6,
+     "idx": 2,
+     "text": "முன்னாடி"
+    },
+    {
+     "line": 6,
+     "idx": 3,
+     "text": "இருபத்திரெண்டாயிரம்"
+    },
+    {
+     "line": 6,
+     "idx": 4,
+     "text": "வாங்கும்போதுகூட"
+    },
+    {
+     "line": 6,
+     "idx": 5,
+     "text": "காசு"
+    },
+    {
+     "line": 6,
+     "idx": 6,
+     "text": "இருந்த"
+    },
+    {
+     "line": 6,
+     "idx": 7,
+     "text": "மாதிரி"
+    },
+    {
+     "line": 6,
+     "idx": 8,
+     "text": "இருக்கு."
+    },
+    {
+     "line": 6,
+     "idx": 9,
+     "text": "இப்ப"
+    },
+    {
+     "line": 6,
+     "idx": 10,
+     "text": "அறுபத்தெட்டாயிரம்"
+    },
+    {
+     "line": 6,
+     "idx": 11,
+     "text": "வாங்குறேன்."
+    },
+    {
+     "line": 6,
+     "idx": 12,
+     "text": "ஆனா"
+    },
+    {
+     "line": 6,
+     "idx": 13,
+     "text": "எதுவுமே"
+    },
+    {
+     "line": 6,
+     "idx": 14,
+     "text": "மிச்சமிருக்க"
+    },
+    {
+     "line": 6,
+     "idx": 15,
+     "text": "மாட்டேங்குது.”"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "who": "nandhini",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-07-914710b5.wav",
+   "after_ms": 600,
+   "words": [
+    {
+     "line": 7,
+     "idx": 0,
+     "text": "“நம்ம"
+    },
+    {
+     "line": 7,
+     "idx": 1,
+     "text": "சம்பளம்"
+    },
+    {
+     "line": 7,
+     "idx": 2,
+     "text": "மட்டும்"
+    },
+    {
+     "line": 7,
+     "idx": 3,
+     "text": "ஏறலங்க."
+    },
+    {
+     "line": 7,
+     "idx": 4,
+     "text": "நம்ம"
+    },
+    {
+     "line": 7,
+     "idx": 5,
+     "text": "செலவும்"
+    },
+    {
+     "line": 7,
+     "idx": 6,
+     "text": "ஏறியிருக்கு."
+    },
+    {
+     "line": 7,
+     "idx": 7,
+     "text": "ஒண்ணு"
+    },
+    {
+     "line": 7,
+     "idx": 8,
+     "text": "பண்ணலாம்,"
+    },
+    {
+     "line": 7,
+     "idx": 9,
+     "text": "இந்த"
+    },
+    {
+     "line": 7,
+     "idx": 10,
+     "text": "மாசத்துல"
+    },
+    {
+     "line": 7,
+     "idx": 11,
+     "text": "இருந்து"
+    },
+    {
+     "line": 7,
+     "idx": 12,
+     "text": "எல்லாச்"
+    },
+    {
+     "line": 7,
+     "idx": 13,
+     "text": "செலவையும்"
+    },
+    {
+     "line": 7,
+     "idx": 14,
+     "text": "எழுதிப்"
+    },
+    {
+     "line": 7,
+     "idx": 15,
+     "text": "பார்ப்போம்.”"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-08-42693122.wav",
+   "after_ms": 500,
+   "words": [
+    {
+     "line": 8,
+     "idx": 0,
+     "text": "அன்னைக்கு"
+    },
+    {
+     "line": 8,
+     "idx": 1,
+     "text": "ராத்திரி"
+    },
+    {
+     "line": 8,
+     "idx": 2,
+     "text": "ரெண்டு"
+    },
+    {
+     "line": 8,
+     "idx": 3,
+     "text": "பேரும்"
+    },
+    {
+     "line": 8,
+     "idx": 4,
+     "text": "உட்கார்ந்து"
+    },
+    {
+     "line": 8,
+     "idx": 5,
+     "text": "கணக்குப்"
+    },
+    {
+     "line": 8,
+     "idx": 6,
+     "text": "பார்க்கிறீங்க."
+    },
+    {
+     "line": 8,
+     "idx": 7,
+     "text": "வாடகை,"
+    },
+    {
+     "line": 8,
+     "idx": 8,
+     "text": "சாப்பாடு,"
+    },
+    {
+     "line": 8,
+     "idx": 9,
+     "text": "EMI,"
+    },
+    {
+     "line": 8,
+     "idx": 10,
+     "text": "வீட்டுக்கு"
+    },
+    {
+     "line": 8,
+     "idx": 11,
+     "text": "அனுப்புற"
+    },
+    {
+     "line": 8,
+     "idx": 12,
+     "text": "காசு,"
+    },
+    {
+     "line": 8,
+     "idx": 13,
+     "text": "தேவையில்லாமல்"
+    },
+    {
+     "line": 8,
+     "idx": 14,
+     "text": "வாங்கின"
+    },
+    {
+     "line": 8,
+     "idx": 15,
+     "text": "பொருட்கள்"
+    },
+    {
+     "line": 8,
+     "idx": 16,
+     "text": "எல்லாத்தையும்"
+    },
+    {
+     "line": 8,
+     "idx": 17,
+     "text": "எழுதுறீங்க."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-09-1d4bd7d5.x93.wav",
+   "after_ms": 900,
+   "words": [
+    {
+     "line": 9,
+     "idx": 0,
+     "text": "அப்பதான்"
+    },
+    {
+     "line": 9,
+     "idx": 1,
+     "text": "உனக்குப்"
+    },
+    {
+     "line": 9,
+     "idx": 2,
+     "text": "புரியுது."
+    },
+    {
+     "line": 9,
+     "idx": 3,
+     "text": "அதிகமா"
+    },
+    {
+     "line": 9,
+     "idx": 4,
+     "text": "சம்பாதிக்கிறதும்,"
+    },
+    {
+     "line": 9,
+     "idx": 5,
+     "text": "அந்தப்"
+    },
+    {
+     "line": 9,
+     "idx": 6,
+     "text": "பணத்தை"
+    },
+    {
+     "line": 9,
+     "idx": 7,
+     "text": "ஒழுங்கா"
+    },
+    {
+     "line": 9,
+     "idx": 8,
+     "text": "நிர்வகிக்கிறதும்"
+    },
+    {
+     "line": 9,
+     "idx": 9,
+     "text": "ரெண்டு"
+    },
+    {
+     "line": 9,
+     "idx": 10,
+     "text": "வேற"
+    },
+    {
+     "line": 9,
+     "idx": 11,
+     "text": "விஷயங்கள்."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "who": "nandhini",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-10-29253f88.wav",
+   "after_ms": 500,
+   "words": [
+    {
+     "line": 10,
+     "idx": 0,
+     "text": "“நாளைக்கு"
+    },
+    {
+     "line": 10,
+     "idx": 1,
+     "text": "திடீர்னு"
+    },
+    {
+     "line": 10,
+     "idx": 2,
+     "text": "ஏதாவது"
+    },
+    {
+     "line": 10,
+     "idx": 3,
+     "text": "பிரச்சினை"
+    },
+    {
+     "line": 10,
+     "idx": 4,
+     "text": "வந்தா"
+    },
+    {
+     "line": 10,
+     "idx": 5,
+     "text": "என்ன"
+    },
+    {
+     "line": 10,
+     "idx": 6,
+     "text": "பண்ணுவோம்?"
+    },
+    {
+     "line": 10,
+     "idx": 7,
+     "text": "அதுக்காகவாவது"
+    },
+    {
+     "line": 10,
+     "idx": 8,
+     "text": "கொஞ்சம்"
+    },
+    {
+     "line": 10,
+     "idx": 9,
+     "text": "காசு"
+    },
+    {
+     "line": 10,
+     "idx": 10,
+     "text": "தனியா"
+    },
+    {
+     "line": 10,
+     "idx": 11,
+     "text": "எடுத்து"
+    },
+    {
+     "line": 10,
+     "idx": 12,
+     "text": "வைக்கணும்ல?”"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-11-572fd1ae.wav",
+   "after_ms": 500,
+   "words": [
+    {
+     "line": 11,
+     "idx": 0,
+     "text": "நீ"
+    },
+    {
+     "line": 11,
+     "idx": 1,
+     "text": "தலையாட்டுற."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-12-7564beb9.wav",
+   "after_ms": 400,
+   "words": [
+    {
+     "line": 12,
+     "idx": 0,
+     "text": "அந்த"
+    },
+    {
+     "line": 12,
+     "idx": 1,
+     "text": "நாள்ல"
+    },
+    {
+     "line": 12,
+     "idx": 2,
+     "text": "இருந்து"
+    },
+    {
+     "line": 12,
+     "idx": 3,
+     "text": "சம்பளம்"
+    },
+    {
+     "line": 12,
+     "idx": 4,
+     "text": "வந்தவுடனே"
+    },
+    {
+     "line": 12,
+     "idx": 5,
+     "text": "ஒரு"
+    },
+    {
+     "line": 12,
+     "idx": 6,
+     "text": "பகுதியை"
+    },
+    {
+     "line": 12,
+     "idx": 7,
+     "text": "சேமிப்புக்கு"
+    },
+    {
+     "line": 12,
+     "idx": 8,
+     "text": "எடுத்து"
+    },
+    {
+     "line": 12,
+     "idx": 9,
+     "text": "வைக்க"
+    },
+    {
+     "line": 12,
+     "idx": 10,
+     "text": "ஆரம்பிக்கிறீங்க."
+    },
+    {
+     "line": 12,
+     "idx": 11,
+     "text": "தேவையில்லாத"
+    },
+    {
+     "line": 12,
+     "idx": 12,
+     "text": "கடனைக்"
+    },
+    {
+     "line": 12,
+     "idx": 13,
+     "text": "குறைக்கிறீங்க."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-13-efc780f3.try1.wav",
+   "after_ms": 700,
+   "words": [
+    {
+     "line": 13,
+     "idx": 0,
+     "text": "அவசரத்துக்காக"
+    },
+    {
+     "line": 13,
+     "idx": 1,
+     "text": "ஒரு"
+    },
+    {
+     "line": 13,
+     "idx": 2,
+     "text": "தனி"
+    },
+    {
+     "line": 13,
+     "idx": 3,
+     "text": "சேமிப்பு,"
+    },
+    {
+     "line": 13,
+     "idx": 4,
+     "text": "குடும்பத்துக்கு"
+    },
+    {
+     "line": 13,
+     "idx": 5,
+     "text": "தேவையான"
+    },
+    {
+     "line": 13,
+     "idx": 6,
+     "text": "இன்சூரன்ஸ்,"
+    },
+    {
+     "line": 13,
+     "idx": 7,
+     "text": "எதிர்காலத்துக்கான"
+    },
+    {
+     "line": 13,
+     "idx": 8,
+     "text": "நீண்டகால"
+    },
+    {
+     "line": 13,
+     "idx": 9,
+     "text": "முதலீடு..."
+    },
+    {
+     "line": 13,
+     "idx": 10,
+     "text": "ஒவ்வொண்ணா"
+    },
+    {
+     "line": 13,
+     "idx": 11,
+     "text": "திட்டமிட"
+    },
+    {
+     "line": 13,
+     "idx": 12,
+     "text": "ஆரம்பிக்கிறீங்க."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-14-7337e728.wav",
+   "after_ms": 600,
+   "words": [
+    {
+     "line": 14,
+     "idx": 0,
+     "text": "நீ"
+    },
+    {
+     "line": 14,
+     "idx": 1,
+     "text": "உன்னோட"
+    },
+    {
+     "line": 14,
+     "idx": 2,
+     "text": "நோட்டுப்"
+    },
+    {
+     "line": 14,
+     "idx": 3,
+     "text": "புத்தகத்துல"
+    },
+    {
+     "line": 14,
+     "idx": 4,
+     "text": "மூணாவது"
+    },
+    {
+     "line": 14,
+     "idx": 5,
+     "text": "விதியை"
+    },
+    {
+     "line": 14,
+     "idx": 6,
+     "text": "எழுதுற."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-15-1a3c8efc.x93.wav",
+   "after_ms": 700,
+   "words": [
+    {
+     "line": 15,
+     "idx": 0,
+     "text": "விதி"
+    },
+    {
+     "line": 15,
+     "idx": 1,
+     "text": "நம்பர்"
+    },
+    {
+     "line": 15,
+     "idx": 2,
+     "text": "மூன்று."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-16-4dc08bb2.x93.wav",
+   "after_ms": 1200,
+   "words": [
+    {
+     "line": 16,
+     "idx": 0,
+     "text": "சம்பாதிக்கிற"
+    },
+    {
+     "line": 16,
+     "idx": 1,
+     "text": "பணத்தைவிட,"
+    },
+    {
+     "line": 16,
+     "idx": 2,
+     "text": "அதை"
+    },
+    {
+     "line": 16,
+     "idx": 3,
+     "text": "எப்படி"
+    },
+    {
+     "line": 16,
+     "idx": 4,
+     "text": "நிர்வகிக்கிறேங்கிறது"
+    },
+    {
+     "line": 16,
+     "idx": 5,
+     "text": "முக்கியம்."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\take-17-1e2c8647.x93.wav",
+   "after_ms": 900,
+   "words": [
+    {
+     "line": 17,
+     "idx": 0,
+     "text": "சம்பளம்"
+    },
+    {
+     "line": 17,
+     "idx": 1,
+     "text": "அதிகமா"
+    },
+    {
+     "line": 17,
+     "idx": 2,
+     "text": "இருக்கிறதால"
+    },
+    {
+     "line": 17,
+     "idx": 3,
+     "text": "மட்டும்"
+    },
+    {
+     "line": 17,
+     "idx": 4,
+     "text": "பணக்காரனா"
+    },
+    {
+     "line": 17,
+     "idx": 5,
+     "text": "ஆகிட"
+    },
+    {
+     "line": 17,
+     "idx": 6,
+     "text": "முடியாது."
+    },
+    {
+     "line": 17,
+     "idx": 7,
+     "text": "கடனைப்"
+    },
+    {
+     "line": 17,
+     "idx": 8,
+     "text": "புரிஞ்சு,"
+    },
+    {
+     "line": 17,
+     "idx": 9,
+     "text": "சேமிப்பை"
+    },
+    {
+     "line": 17,
+     "idx": 10,
+     "text": "வளர்த்து,"
+    },
+    {
+     "line": 17,
+     "idx": 11,
+     "text": "எதிர்காலத்துக்காக"
+    },
+    {
+     "line": 17,
+     "idx": 12,
+     "text": "ஒழுங்கா"
+    },
+    {
+     "line": 17,
+     "idx": 13,
+     "text": "திட்டமிடும்போதுதான்"
+    },
+    {
+     "line": 17,
+     "idx": 14,
+     "text": "பணம்"
+    },
+    {
+     "line": 17,
+     "idx": 15,
+     "text": "உனக்கு"
+    },
+    {
+     "line": 17,
+     "idx": 16,
+     "text": "ஒரு"
+    },
+    {
+     "line": 17,
+     "idx": 17,
+     "text": "பாதுகாப்பைக்"
+    },
+    {
+     "line": 17,
+     "idx": 18,
+     "text": "கொடுக்கும்."
+    }
+   ]
+  }
+ ],
+ "out_wav": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\work\\voice2\\s07\\performed.wav",
+ "out_words": "C:\\Users\\manop\\OneDrive\\Desktop\\Projects\\Bunny Meadow\\stories-ta\\stories\\money-worth\\audio\\scene-07\\v2\\words.json",
+ "align": true,
+ "lastTailMs": 1500
+}

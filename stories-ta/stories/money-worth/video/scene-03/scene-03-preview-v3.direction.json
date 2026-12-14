@@ -1,0 +1,162 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/shopping.png",
+   "at": "உன்கிட்ட பெரிய",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/karthik-comes.png",
+   "at": "உன் அண்ணன்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/karthik-saree.png",
+   "at": "அடடா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/karthik-proud.png",
+   "at": "எட்டாயிரம்மா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/your-saree.png",
+   "at": "நீ வாங்கிட்டு வந்த",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/put-aside.png",
+   "at": "சரிப்பா அங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/feast.png",
+   "at": "கொஞ்ச நேரத்துல",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/uncle-asks.png",
+   "at": "என்னப்பா அருண்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/laughing.png",
+   "at": "பக்கத்துல இருந்த",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/eats-quietly.png",
+   "at": "நீ எதுவுமே பேசல",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/chair.png",
+   "at": "சாப்பிட்டு முடிச்சதும்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/why-me.png",
+   "at": "நான் என்ன தப்பு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/far-corner.png",
+   "at": "அன்னைக்கு உன்னை விட",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-14T04:03:48.787Z",
+ "seconds": 108.6,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 7.04,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/shopping.png",
+   "from": 7.04,
+   "to": 16.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/karthik-comes.png",
+   "from": 16.17,
+   "to": 24.72,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/karthik-saree.png",
+   "from": 24.72,
+   "to": 29.55,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/karthik-proud.png",
+   "from": 29.55,
+   "to": 36.59,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/your-saree.png",
+   "from": 36.59,
+   "to": 43.72,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/put-aside.png",
+   "from": 43.72,
+   "to": 51.05,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/feast.png",
+   "from": 51.05,
+   "to": 59.35,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/uncle-asks.png",
+   "from": 59.35,
+   "to": 68.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/laughing.png",
+   "from": 68.17,
+   "to": 76.32,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/eats-quietly.png",
+   "from": 76.32,
+   "to": 85.89,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/r2/chair.png",
+   "from": 85.89,
+   "to": 92.46,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/why-me.png",
+   "from": 92.46,
+   "to": 100.91,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/far-corner.png",
+   "from": 100.91,
+   "to": 108.6,
+   "camera": "pull-out"
+  }
+ ]
+}

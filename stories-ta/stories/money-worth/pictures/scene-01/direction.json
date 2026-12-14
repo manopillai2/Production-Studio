@@ -1,0 +1,94 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/balcony.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/ignored.png",
+   "at": "உனக்கு ரொம்பப் பிடிச்சவங்களே",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/to-you.png",
+   "at": "அப்படி நடந்திருந்தா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/car.png",
+   "at": "ஒரு ஞாயிற்றுக்கிழமை",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/car-nila.png",
+   "at": "பின்னாடி உன்னோட பொண்ணு",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/birthday.png",
+   "at": "இன்னைக்கு உன்னோட அப்பாவுக்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-04.png",
+   "at": "நீ வீட்டுக்கு முன்னாடி",
+   "camera": "pan-right"
+  },
+  {
+   "file": "v6/beat-05.png",
+   "at": "உன்னைப் பார்த்த உடனே",
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-06.png",
+   "at": "அம்மாவும்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/father-proud.png",
+   "at": "உன்னோட அப்பா அங்க",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/father-close.png",
+   "at": "என் பையன் இப்ப",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/slight-smile.png",
+   "at": "நீயும் லேசா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/chair.png",
+   "at": "அப்பதான் அந்த வீட்டோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/young-alone.png",
+   "at": "எட்டு வருஷத்துக்கு முன்னாடி",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v6/card-13-then-14500.png",
+   "at": "அன்னைக்கு உன்னோட சம்பளம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/card-14-today-300000.png",
+   "at": "இன்னைக்கு மூணு லட்ச",
+   "camera": "push-in"
+  },
+  {
+   "file": "v6/beat-11.png",
+   "at": "ஆனா அன்னைக்கு இருந்ததும்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/all-look.png",
+   "at": "உன்னைப் பார்க்கிறவங்களோட",
+   "camera": "pull-out"
+  }
+ ]
+}

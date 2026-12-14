@@ -1,0 +1,68 @@
+{
+ "name": "melchior",
+ "seed": 3,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": [],
+ "eyebrows": "eyebrow009/eyebrow009.mhclo",
+ "macro": {
+  "gender": 1,
+  "age": 0.8,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.75,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 1,
+   "asian": 0.0,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.7,
+  "cheek/l-cheek-volume-incr": 0.4,
+  "cheek/r-cheek-volume-incr": 0.4,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.35,
+  "head/head-age-decr": 0.7,
+  "eyes/l-eye-scale-incr": 1.45,
+  "eyes/r-eye-scale-incr": 1.45,
+  "eyes/l-eye-height2-incr": 0.75,
+  "eyes/r-eye-height2-incr": 0.75,
+  "nose/nose-scale-vert-decr": 0.5,
+  "nose/nose-scale-depth-decr": 0.4,
+  "chin/chin-height-decr": 0.35,
+  "chin/chin-prominent-decr": 0.25,
+  "chin/chin-width-decr": 0.15
+ },
+ "skin": "middleage_caucasian_male/middleage_caucasian_male.mhmat",
+ "stage": {
+  "height": 1.55,
+  "headRatio": 0.184
+ },
+ "eyes4": {
+  "colour": "deepblue",
+  "irisR": 188
+ },
+ "handCurl": 0.6,
+ "kings": {
+  "who": "melchior",
+  "dyes": {
+   "eyebrows": [
+    "#eceae2",
+    0.85,
+    0.5
+   ],
+   "eyelashes": "#6a4a3a"
+  }
+ },
+ "skinTint": "#fdf0ea",
+ "blush": {
+  "colour": "#d86a60",
+  "amount": 0.3,
+  "nose": false
+ },
+ "soft": {
+  "skin": 0.6
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "tail": 1.8,
+ "pictures": [
+  {
+   "file": "v1/beat-07.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "years run by: Nila grown, graduation photo on the wall"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 1,
+   "camera": "pull-out",
+   "note": "Arun at 58, retired"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "cleaning old things one evening"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "word": 11,
+   "camera": "push-in",
+   "note": "the old notebook with the 14,500 salary slip"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "he smiles at it; Nandhini sits beside him"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 4,
+   "camera": "hold",
+   "note": "'you still kept this?'"
+  },
+  {
+   "file": "../scene-03/v1/beat-07.png",
+   "line": 5,
+   "camera": "pull-out",
+   "note": "the memory: alone on that chair (picture from Scene 3)"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 6,
+   "camera": "push-in",
+   "note": "'Nandhu, shall I tell you something'"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 7,
+   "camera": "pan-left",
+   "note": "'I do not know if I became a big man'"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "she takes his hand; they sit quietly"
+  }
+ ],
+ "built": "2026-12-12T05:15:20.596Z",
+ "seconds": 113.1,
+ "timing": [
+  {
+   "file": "v1/beat-07.png",
+   "from": 0,
+   "to": 9.48,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 9.48,
+   "to": 23.98,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 23.98,
+   "to": 28.28,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 28.28,
+   "to": 37.94,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 37.94,
+   "to": 49.9,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 49.9,
+   "to": 59.01,
+   "camera": "hold"
+  },
+  {
+   "file": "../scene-03/v1/beat-07.png",
+   "from": 59.01,
+   "to": 82.52,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 82.52,
+   "to": 87.57,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 87.57,
+   "to": 102.08,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 102.08,
+   "to": 113.1,
+   "camera": "push-in"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "joseph",
+ "label": "joseph",
+ "height": 1.72,
+ "headRatio": 0.25,
+ "build": 1.12,
+ "hair": "short",
+ "sleeves": "long",
+ "eyeSize": 0.95,
+ "colors": {
+  "skin": "#b97f55",
+  "noseSkin": "#ad744c",
+  "hair": "#3a2214",
+  "brow": "#3a2214",
+  "eyes": "#2a160c",
+  "top": "#d9c49a",
+  "bottom": "#d9c49a",
+  "shoes": "#6a4630",
+  "accent": "#6f8a3f",
+  "lips": "#9a5a4a",
+  "cheek": "#cc7a68"
+ },
+ "outfit": "dress",
+ "xmas": {
+  "scarf": "#6f8a3f",
+  "hem": true,
+  "trimColour": "#6f8a3f"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.15,
+ "handOut": 0.12
+}

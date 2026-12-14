@@ -1,0 +1,56 @@
+{
+ "name": "caspar",
+ "seed": 4,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "eyebrows": "eyebrow012/eyebrow012.mhclo",
+ "macro": {
+  "gender": 1,
+  "age": 0.45,
+  "height": 0.5,
+  "muscle": 0.4,
+  "weight": 0.35,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.5,
+   "asian": 0.5,
+   "african": 0.0
+  }
+ },
+ "targets": {
+  "head/head-round": 0.35,
+  "cheek/l-cheek-volume-incr": 0.3,
+  "cheek/r-cheek-volume-incr": 0.3,
+  "mouth/mouth-angles-up": 0.5,
+  "nose/nose-point-up": 0.3,
+  "head/head-age-decr": 0.3,
+  "eyes/l-eye-scale-incr": 0.65,
+  "eyes/r-eye-scale-incr": 0.65,
+  "eyes/l-eye-height2-incr": 0.15,
+  "eyes/r-eye-height2-incr": 0.15
+ },
+ "skin": "young_asian_male/young_asian_male.mhmat",
+ "stage": {
+  "height": 1.68,
+  "headRatio": 0.16
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 178
+ },
+ "handCurl": 0.6,
+ "kings": {
+  "who": "caspar",
+  "dyes": {
+   "eyebrows": "#2a1a10",
+   "eyelashes": "#4a3228"
+  }
+ },
+ "skinTint": "#e2c0a8",
+ "blush": {
+  "colour": "#d86a60",
+  "amount": 0.25,
+  "nose": false
+ }
+}

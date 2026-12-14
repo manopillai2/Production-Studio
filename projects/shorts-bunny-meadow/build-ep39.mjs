@@ -14,8 +14,11 @@ const BRAND = path.join(ROOT, 'assets/brand/v1');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const PROF = path.join(process.env.TEMP || WORK, 'edgeprof-shorts2');
 const cfg = JSON.parse(fs.readFileSync(path.join(HERE, 'shorts-ep39.json'), 'utf8'));
-const FINAL = !!process.env.FINAL; const OUT = path.join(ROOT, 'storage/media/shorts', cfg.film, FINAL ? 'ep39-final' : 'ep39-preview'); fs.mkdirSync(OUT, { recursive: true });
-const FPS = 30, PW = FINAL ? 1080 : 540, PH = FINAL ? 1920 : 960, K = FINAL ? 1 : 0.5; // preview canvas; overlays are designed at 1080x1920 and scaled by K
+const FINAL = !!process.env.FINAL; const UHD = FINAL && !!process.env.UHD;
+// UHD = vertical 4K 2160x3840
+const OUT = path.join(ROOT, 'storage/media/shorts', cfg.film, UHD ? 'ep39-final-4k' : FINAL ? 'ep39-final' : 'ep39-preview'); fs.mkdirSync(OUT, { recursive: true });
+const FPS = 30, PW = UHD ? 2160 : FINAL ? 1080 : 540, PH = UHD ? 3840 : FINAL ? 1920 : 960, K = UHD ? 2 : FINAL ? 1 : 0.5, SS = UHD ? 2 : 1;
+const FR = process.env.FRAMES_DIR || path.join(WORK, 'frames'); // 4K frames go outside the OneDrive folder // preview canvas; overlays are designed at 1080x1920 and scaled by K
 const arg = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : 'all';
 const url = (p) => pathToFileURL(p).href;
 const FACE = `@font-face{font-family:Fredoka;src:url("${url(path.join(BRAND, 'fonts/Fredoka-Variable.ttf'))}");font-weight:300 700}`;
@@ -25,7 +28,7 @@ const run = (bin, args, opt = {}) => execFileSync(bin, args, { stdio: ['ignore',
 
 function shot(html, out, w, h) {
   const f = out.replace(/\.png$/, '.html'); fs.writeFileSync(f, html); fs.mkdirSync(PROF, { recursive: true });
-  execFileSync(EDGE, ['--headless=new', '--disable-gpu', `--user-data-dir=${PROF}`, '--hide-scrollbars', '--default-background-color=00000000', `--window-size=${w},${h}`, '--virtual-time-budget=3000', `--screenshot=${out}`, url(f)], { stdio: 'ignore', timeout: 90000 });
+  execFileSync(EDGE, ['--headless=new', '--disable-gpu', `--force-device-scale-factor=${SS}`, `--user-data-dir=${PROF}`, '--hide-scrollbars', '--default-background-color=00000000', `--window-size=${w},${h}`, '--virtual-time-budget=3000', `--screenshot=${out}`, url(f)], { stdio: 'ignore', timeout: 90000 });
   if (!fs.existsSync(out)) throw new Error('no png ' + out);
 }
 const parseSrt = (file) => { const t = (s) => { const m = s.match(/(\d+):(\d+):(\d+)[,.](\d+)/); return +m[1] * 3600 + +m[2] * 60 + +m[3] + +m[4] / 1000; };
@@ -37,19 +40,19 @@ const CAPCSS = `.row{height:300px;display:flex;align-items:flex-end;justify-cont
 .t{font:700 78px/1.1 Fredoka,'Segoe UI Emoji',sans-serif;color:#fff;-webkit-text-stroke:17px #23305F;paint-order:stroke fill;text-shadow:0 9px 0 rgba(35,48,95,.5)}
 .on{color:#FFD23F}`;
 function captionSheet(words, hash) {
-  const png = path.join(WORK, `cap2-${hash}.png`); const per = Math.ceil(words.length / 2); if (fs.existsSync(png)) return png;
+  const png = path.join(WORK, `cap2-${SS}x-${hash}.png`); const per = Math.ceil(words.length / 2); if (fs.existsSync(png)) return png;
   const rows = words.map((_, k) => `<div class=row><div class=t>${words.map((w, i) => `<span class="${i <= k ? 'on' : ''}">${esc(w)}</span>`).join(' ')}</div></div>`).join('');
   shot(`<!doctype html><meta charset=utf-8><style>${base(2160, 300 * per)}${CAPCSS}.g{display:grid;grid-auto-flow:column;grid-template-rows:repeat(${per},300px);grid-template-columns:1080px 1080px}</style><div class=g>${rows}</div>`, png, 2160, 300 * per); return png;
 }
 function staticOverlay(badge) {
-  const png = path.join(WORK, 'static-logo.png');
+  const png = path.join(WORK, `static-logo-${SS}x.png`);
   shot(`<!doctype html><meta charset=utf-8><style>${base(1080, 1920)}
 img{position:absolute;left:34px;top:205px;width:250px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
 </style>
 <img src="${url(path.join(BRAND, '01-primary/bunny-meadow-horizontal.png'))}">`, png, 1080, 1920); return png;
 }
 function mascot() {
-  const png = path.join(WORK, 'mascot.png');
+  const png = path.join(WORK, `mascot-${SS}x.png`);
   shot(`<!doctype html><meta charset=utf-8><style>${base(1080, 1920)}
 .w{position:absolute;left:0;top:0;width:600px;height:330px}
 .bub{position:absolute;left:0;top:30px;width:400px;background:#FFF9F0;border:7px solid #FFC53D;border-radius:44px;padding:20px 26px;font:700 40px/1.12 Fredoka,'Segoe UI Emoji',sans-serif;color:#23305F;text-align:center;box-shadow:0 8px 0 rgba(35,48,95,.3)}
@@ -68,13 +71,13 @@ for (const s of list) {
   const lines = T.lines.slice(s.lines[0], s.lines[1] + 1);
   const start = s.start; const D = +(s.end - start).toFixed(3);
   console.log(`\n== Short ${s.id} ${s.title}: scene ${start}-${s.end} (${D} s), ${lines.length} lyric lines`);
-  const fdir = path.join(WORK, 'frames', `short-${s.id}`);
+  const fdir = path.join(FR, `short-${s.id}`);
   if (!process.argv.includes('--skip-render')) {
     const plan = path.join(WORK, `plan-${s.id}.json`); fs.writeFileSync(plan, JSON.stringify({ shorts: [{ id: s.id, start, end: s.end }] }));
     const dcfg = `window.__DCFG=${JSON.stringify({ lo: s.clampLo ?? start, hi: s.end - 0.01, shots: cfg.directions })};`;
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
-        run('node', [path.join(ROOT, 'tools/render/shorts-vertical.mjs'), String(cfg.episode), '--eval', dcfg + DIRECTOR, '--plan', plan, '--out', path.join(WORK, 'frames'), '--size', `${PW}x${PH}`, '--fps', String(FPS), ...(FINAL ? ['--q', '0.97', '--approved', process.env.SHORTS_APPROVED_WORDS] : ['--q', '0.92'])], { env: { ...process.env, STUDIO_URL: process.env.STUDIO_URL || 'http://localhost:5199' }, stdio: ['ignore', 'inherit', 'inherit'], timeout: 420000 });
+        run('node', [path.join(ROOT, 'tools/render/shorts-vertical.mjs'), String(cfg.episode), '--eval', dcfg + DIRECTOR, '--plan', plan, '--out', FR, '--size', `${PW}x${PH}`, '--fps', String(FPS), ...(FINAL ? ['--q', '0.97', '--approved', process.env.SHORTS_APPROVED_WORDS, ...(UHD ? ['--approved-4k', process.env.SHORTS_APPROVED_WORDS] : [])] : ['--q', '0.92'])], { env: { ...process.env, STUDIO_URL: process.env.STUDIO_URL || 'http://localhost:5199' }, stdio: ['ignore', 'inherit', 'inherit'], timeout: UHD ? 1500000 : 420000 });
         break;
       } catch (e) { if (attempt === 3) throw e; console.log('   render attempt', attempt, 'failed; retrying'); }
     }
@@ -112,7 +115,7 @@ for (const s of list) {
   g.push(`[1:a]${pre},loudnorm=I=-14:TP=-2:LRA=11:measured_I=${mj.input_i}:measured_TP=${mj.input_tp}:measured_LRA=${mj.input_lra}:measured_thresh=${mj.input_thresh}:offset=${mj.target_offset}:linear=true[aout]`);
   const gf = path.join(WORK, `graph-${s.id}.txt`); fs.writeFileSync(gf, g.join(';\n'));
   const out = path.join(OUT, `short-${s.id}-${s.slug}-ep39-${FINAL ? 'final' : 'preview'}.mp4`);
-  run('ffmpeg', ['-v', 'error', '-y', '-threads', '4', ...inputs, '-/filter_complex', gf, '-map', '[vout]', '-map', '[aout]', '-c:v', 'libx264', '-preset', 'slow', '-crf', FINAL ? '14' : '20', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS),
+  run('ffmpeg', ['-v', 'error', '-y', '-threads', '4', ...inputs, '-/filter_complex', gf, '-map', '[vout]', '-map', '[aout]', '-c:v', 'libx264', '-preset', 'slow', '-crf', UHD ? '16' : FINAL ? '14' : '20', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS),
     '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', String(D), '-movflags', '+faststart', out]);
   const dur = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString().trim();
   console.log(`   -> ${path.relative(ROOT, out)}  ${(+dur).toFixed(1)} s  ${(fs.statSync(out).size / 1048576).toFixed(1)} MB`);

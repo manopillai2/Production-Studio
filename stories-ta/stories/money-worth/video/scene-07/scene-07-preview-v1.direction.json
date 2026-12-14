@@ -1,0 +1,117 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "salary rises to 68,000: the new sofa and TV, pleased"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "camera": "hold",
+   "note": "a few months later the phone shows the month-end balance falling"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "night at the table with Nandhini, working it out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 4,
+   "camera": "hold",
+   "note": "Nandhini: our salary rose, our spending rose too"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 5,
+   "camera": "pan-right",
+   "note": "they go through rent, food, EMI together"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 7,
+   "camera": "push-in",
+   "note": "Nandhini: what if a problem comes tomorrow"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "saving a part of every salary, an emergency fund"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 9,
+   "camera": "push-in",
+   "note": "he writes rule number 3"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 10,
+   "camera": "pull-out",
+   "note": "closing thought: manage the money you earn"
+  }
+ ],
+ "built": "2026-12-12T04:44:49.763Z",
+ "seconds": 133.92,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 29.51,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 29.51,
+   "to": 40.1,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 40.1,
+   "to": 56.56,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 56.56,
+   "to": 64.87,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 64.87,
+   "to": 83.71,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 83.71,
+   "to": 92.03,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 92.03,
+   "to": 110.63,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 110.63,
+   "to": 120.22,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 120.22,
+   "to": 133.92,
+   "camera": "pull-out"
+  }
+ ]
+}

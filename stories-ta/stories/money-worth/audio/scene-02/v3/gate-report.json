@@ -1,0 +1,56 @@
+{
+ "takes": 12,
+ "to_listen_to": [
+  {
+   "i": 4,
+   "who": "arun",
+   "text": "அம்மா, சம்பளம் வந்துடுச்சும்மா! உனக்கு ஆறாயிரம் ரூபாய் அனுப்பியிருக்கேன். பார்த்துக்கோ.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 6000; the recogniser heard no clear number"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "ரூபாய்"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "narrator",
+   "text": "போனை வைக்கிற. உனக்கு வந்த பதினாலாயிரத்து ஐநூறுல ஆறாயிரம் ரூபாயை வீட்டுக்கு அனுப்பியிருக்க. மீதி காசுலதான் நீ அடுத்த மாசம் வரைக்கும் சாப்பிடணும், ரூம் வாடகை கொடுக்கணும், வேலைக்குப் போயிட்டு வரணும்.",
+   "issues": [
+    {
+     "severity": "fail",
+     "kind": "number",
+     "detail": "expected 20000; the recogniser heard [14500, 6000]"
+    },
+    {
+     "severity": "review",
+     "kind": "weak_sentence",
+     "detail": "\"உனக்கு வந்த பதினாலாயிரத்து ஐநூறுல ஆறாயிரம் ரூபாயை வீட்டுக்கு\" only partly recognised (0.56)"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "பதினாலாயிரத்து ஐநூறுல ஆறாயிரம்"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "narrator",
+   "text": "ஆனா அதைப் பத்தி நீ அம்மாகிட்ட எதுவும் சொல்லல.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/proposal.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/they-leave.png",
+   "at": "அப்புறம் அவங்களுக்குச்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hurt-but-ok.png",
+   "at": "அதுக்குக் காரணம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/school.png",
+   "at": "சில நாள் கழிச்சு",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/bench.png",
+   "at": "ரெண்டு பேருக்கும்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/she-asks.png",
+   "at": "உங்களுக்கு இந்த",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/surprised.png",
+   "at": "நீ அந்தக் கேள்வியை",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/he-answers.png",
+   "at": "பிடிச்சிருக்குங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-content.png",
+   "at": "அது நல்ல விஷயம்தானே",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/both-smile.png",
+   "at": "நீ லேசா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/wedding.png",
+   "at": "கொஞ்ச மாசத்துல",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/new-house.png",
+   "at": "ஒரு சின்ன வாடகை",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/cooking.png",
+   "at": "வேலை முடிச்சுட்டு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/dinner.png",
+   "at": "சாப்பிட்டுட்டு",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "at": "அந்தச் சின்ன வீட்டுல",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:18:22.711Z",
+ "seconds": 107.27,
+ "timing": [
+  {
+   "file": "r2/proposal.png",
+   "from": 0,
+   "to": 9.29,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/they-leave.png",
+   "from": 9.29,
+   "to": 13.78,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hurt-but-ok.png",
+   "from": 13.78,
+   "to": 25.12,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/school.png",
+   "from": 25.12,
+   "to": 34.55,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/bench.png",
+   "from": 34.55,
+   "to": 38.12,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/she-asks.png",
+   "from": 38.12,
+   "to": 41.02,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/surprised.png",
+   "from": 41.02,
+   "to": 51.27,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/he-answers.png",
+   "from": 51.27,
+   "to": 57.81,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/she-content.png",
+   "from": 57.81,
+   "to": 67.31,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/both-smile.png",
+   "from": 67.31,
+   "to": 76.15,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/wedding.png",
+   "from": 76.15,
+   "to": 79.7,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/new-house.png",
+   "from": 79.7,
+   "to": 92.81,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/cooking.png",
+   "from": 92.81,
+   "to": 96.23,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/dinner.png",
+   "from": 96.23,
+   "to": 99.38,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 99.38,
+   "to": 107.27,
+   "camera": "pull-out"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/salute.png",
+   "at": "அவரும் உன்னைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/worried.png",
+   "at": "ஒரு நாள் அவர்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/asks-murugan.png",
+   "at": "என்னண்ணே",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/murugan-tells.png",
+   "at": "அதெல்லாம் நல்லாத்தான்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/daughter.png",
+   "at": "பொண்ணு நர்சிங்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/talking.png",
+   "at": "நீ அவர்கிட்ட",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/memory.png",
+   "at": "உனக்கு உடனே பழைய",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-05/r2/call-ends.png",
+   "at": "ஒரு காலத்துல நீயும்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/calls-aside.png",
+   "at": "அடுத்த நாள்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/gives.png",
+   "at": "அண்ணே பொண்ணோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/refuses.png",
+   "at": "ஐயோ சார்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/insists.png",
+   "at": "அண்ணே உங்க",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/overwhelmed.png",
+   "at": "அவர் கொஞ்ச நேரம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/small-smile.png",
+   "at": "நீ லேசா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/back-to-work.png",
+   "at": "அதுக்கப்புறம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nurse-future.png",
+   "at": "ஏன்னா ஒருத்தருக்கு",
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/rule-five.png",
+   "at": "அன்னைக்கு உன்னோட",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "at": "விதி நம்பர் ஐந்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/small-smile.png",
+   "at": "ஆனா அவரோட சுயமரியாதையை",
+   "camera": "pull-out"
+  }
+ ],
+ "built": "2026-12-13T04:19:54.928Z",
+ "seconds": 141.38,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 9.54,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/salute.png",
+   "from": 9.54,
+   "to": 13.24,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/worried.png",
+   "from": 13.24,
+   "to": 17.68,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/asks-murugan.png",
+   "from": 17.68,
+   "to": 23.26,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/murugan-tells.png",
+   "from": 23.26,
+   "to": 24.97,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/daughter.png",
+   "from": 24.97,
+   "to": 35.26,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/talking.png",
+   "from": 35.26,
+   "to": 45.34,
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/memory.png",
+   "from": 45.34,
+   "to": 47.41,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-05/r2/call-ends.png",
+   "from": 47.41,
+   "to": 60.8,
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/calls-aside.png",
+   "from": 60.8,
+   "to": 63.35,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/gives.png",
+   "from": 63.35,
+   "to": 69.12,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/refuses.png",
+   "from": 69.12,
+   "to": 75.56,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/insists.png",
+   "from": 75.56,
+   "to": 86.31,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/overwhelmed.png",
+   "from": 86.31,
+   "to": 94.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/small-smile.png",
+   "from": 94.17,
+   "to": 96.12,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/back-to-work.png",
+   "from": 96.12,
+   "to": 113.36,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nurse-future.png",
+   "from": 113.36,
+   "to": 124.06,
+   "camera": "pan-right"
+  },
+  {
+   "file": "r2/rule-five.png",
+   "from": 124.06,
+   "to": 128.49,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 128.49,
+   "to": 134.96,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-10/r2/small-smile.png",
+   "from": 134.96,
+   "to": 141.38,
+   "camera": "pull-out"
+  }
+ ]
+}

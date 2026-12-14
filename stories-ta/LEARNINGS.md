@@ -250,3 +250,20 @@ What the reference does that we should match in FEEL: (1) expressions are small 
 * **Brand marks:** laptops get a fruit logo; prompt "plain laptop with no logo".
 * **Cost:** with 2-3 references one picture takes 20-36 s. Whole story (about 230 pictures) is about 90 minutes of GPU; reviewing is the real cost, so review in contact sheets of 4 beats x 2 seeds.
 * **One GPU queue:** only one refedit run at a time (it owns ComfyUI). Windows can kill background jobs when free RAM is low (5-8 GB): keep other programs closed during a run.
+
+## 11 Dec 2026: per-scene previews and the last redraws
+* **Per-scene previews** (author: one video per scene, compile only after all 15 are approved): `engine/scene-preview.mjs <story> <scene>` builds `review/Scene NN - vK.mp4` (older versions move to `review/versions/`, rule 19) from `pictures/scene-NN/direction.json`; `--lines` prints the narration lines. Change the direction file and rebuild for the next version. Never a 1080p/final render without the author's word.
+* **Captions:** 6 Tamil words overflow the frame; chunk at most 4 words / 34 characters.
+* **Numbers:** the edit model cannot reliably draw digits with commas (22:0:000, 14.500). Draw the card or slip without worrying about it, then set the number with ffmpeg `drawtext` on the clean picture.
+* **Object-only shots:** a whole empty room gets ghost arms and figures; ask for a tight still life with no walls in frame.
+* **Check hands-only close-ups for costume:** the model gives a grey suit sleeve where Arun wears a rolled navy shirt. Check cars for brand grilles (a BMW-like one got through the first check).
+
+## Rework after review 1 (12 Dec 2026)
+- Build one fixed room plate and one fixed "seated relatives" plate first; draw every indoor shot on top of them.
+- A character master that holds an object (Amma's bowl) or frowns (Arun) carries it into every shot. Make clean, neutral-smile references first.
+- Two or three takes per picture; reject ghosts, doubled people and extra hands. Editing one detail of a good picture works better than re-prompting.
+- Speak rule numbers as words; cast one voice per character; record each segment separately; retry lines with stalls.
+- Generation is memory-hungry: run short resumable batches and coordinate with other sessions on this PC.
+
+## 13 Dec 2026: one voice for the whole story (author's review 2)
+- A separate voice per character (12 Dec) broke the flow of the audio in the author's ears. One narrator voice for every line; another speaker is marked by silence (900 ms before, 700 ms after), with no style tag on the quoted line.

@@ -1,0 +1,118 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "சதீஷ் கொஞ்ச",
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "at": "டேய் அருண்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/listening.png",
+   "at": "நீ அவனைப் பார்க்கிற",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "at": "ஆனா சம்பளம் ஏறுறப்பதான்",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/thinking.png",
+   "at": "அவன் சொன்னது",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "அன்னைக்கு ராத்திரி",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "விதி நம்பர் ஒன்று",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "at": "காசு சம்பாதிக்கணும்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/self-respect.png",
+   "at": "ஆனா காசு இல்லாத",
+   "camera": "push-in"
+  }
+ ],
+ "built": "2026-12-14T04:07:33.934Z",
+ "seconds": 66.45,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 6.03,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 6.03,
+   "to": 10.48,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 10.48,
+   "to": 20.94,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/listening.png",
+   "from": 20.94,
+   "to": 32.04,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 32.04,
+   "to": 36.77,
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/thinking.png",
+   "from": 36.77,
+   "to": 39.78,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 39.78,
+   "to": 47.32,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 47.32,
+   "to": 53.48,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 53.48,
+   "to": 59.98,
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/self-respect.png",
+   "from": 59.98,
+   "to": 66.45,
+   "camera": "push-in"
+  }
+ ]
+}

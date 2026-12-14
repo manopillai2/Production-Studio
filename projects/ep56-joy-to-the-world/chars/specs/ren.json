@@ -1,0 +1,35 @@
+{
+ "name": "ren",
+ "label": "ren",
+ "height": 1.1,
+ "headRatio": 0.4,
+ "build": 0.9,
+ "hair": "bobfringe",
+ "sleeves": "long",
+ "eyeSize": 1.05,
+ "colors": {
+  "skin": "#f1c9a4",
+  "noseSkin": "#e6ba94",
+  "hair": "#141014",
+  "brow": "#141014",
+  "eyes": "#241812",
+  "top": "#2b3f7a",
+  "bottom": "#7d8794",
+  "shoes": "#f7f7f2",
+  "accent": "#7d8794",
+  "lips": "#c8756c",
+  "cheek": "#f59a8c"
+ },
+ "accessories": [
+  "glasses"
+ ],
+ "fringe": 0.52,
+ "xmas": {
+  "hem": true,
+  "trimColour": "#22325f",
+  "collar": true
+ },
+ "v2hands": 1.15,
+ "handScale": 1.4,
+ "handOut": 0.3
+}

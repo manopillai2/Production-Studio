@@ -4,3 +4,52 @@
 - A word the aligner gave no time (start null: 'cosy', 'robin') closed the mouth for that word AND the word before it: actor.fill9 fills the gap (wordMouth7). Check every new oak6-data for null word times.
 - add() helpers that copy an actor from another shot also copy sing5:false: the singer went silent for a whole line. Never copy singing flags.
 - Lip gate for scene-engine films: during loud audio the singer's mouth must not be shut (share of loud frames < 0.15 per line). Loudness correlation alone is misleading with word-driven mouths (tools/checks/check-lipsync-scene.js reports it for information).
+
+## Ep 56 v2: "move the realism from 1 to 5 of 10" (user, 12 Dec 2026)
+The user liked v1 and asked for grade 5 realism in surroundings, characters and living beings, still for kids.
+- What gave the step up: MPFB people with photo skins, real eyes and five-finger rigs at near-real head size; CC0 Poly Haven photo textures and an HDR sky; instanced 3D grass, branching trees with leaf cards, reflective water; shell fur on the deer. Recipe: `projects/ep56-joy-to-the-world/v2/`, `client/src/engine/Joy2*.js`.
+- Tight shell clothes over an anatomical child body showed chest contours in close shots. Fix: `plain_front` on every child's top, then `relax_front`, thickness at least 0.014.
+- Short skirts weighted to the hips let the thigh through when a child knelt. Fix: front vertices follow the thighs from high up.
+- With full finger bones the engine's grip adds to the baked curl and makes claws: relaxed hands get no extra grip.
+- A baby lying in a crib: tuck the limbs inside a lathe wrap, cap on the head, roll the face about 35 degrees toward the lens, pale the skin; judge from a top-down still.
+
+## Ep 55 v2 realism 5 (12 Dec 2026)
+User on v1 (code-built cartoon cast): "So much cartoonated ... I want the grade number 5 ... we are migrating, we are transforming slowly"; direction, places and camera "perfect".
+- Swap only the cast, opt-in per shot (`kings1Cast: 'real'`); the v1 film stays reproducible and the direction is untouched.
+- MPFB people at head ratio about 0.165 (adults) keep the old heights and load on the same stage; smaller heads raise the eyes, so re-check tents and kneeling frames.
+- Animals: one smooth skinned mesh per animal generated in three.js on the old pose groups keeps every walk, rope and hoof contact unchanged (`Kings2Beast.js`).
+- Children at head ratio 0.25-0.28 on thin necks read as dolls in mid shots; thicken and shorten the neck and lower the ratio before the first draft.
+- Sleeve cuff trims wider than the wrist read as rings at 640x360.
+
+## Ep 55 v4: softer faces (12 Dec 2026)
+User on v3: "Work on everyones face, kids shows are very matured suttle it down.. also other characters face suttle it down as these for kids".
+- What read grown-up: narrow lidded eyes, long spiky lashes, strong brows, long nose and chin, drawn moustache strands, painted skin creases, half-lidded animals.
+- Fix (opt-in `kings1Cast: 'soft'`, cast folder episode-55-cast-v3, `specs-soft/`, `SoftBeast`): eye scale 1.45, head ratio +8%, skin picture blurred 0.6 and faded to its mean, brows lighter, lashes removed, moustache removed, beard length halved, animals eyes 1.32x with bigger catchlights and open lids, head 1.08x.
+- Do not push chin and nose as hard on children (chin-height-decr 0.6 gave a pinched muzzle; 0.1 is right), and do not shorten lash meshes by moving their vertices (they broke into lines across the face): remove them.
+
+## Ep 55 v5: expressions (12 Dec 2026)
+User on v4: "Also improve the expressions". A fixed smile with a few short joy windows reads as blank. Now (`Kings3Face.js`, opt-in `kings1Face: 'lively'`): a mood timeline from the lyrics (wonder, delight, tender, sad, happy) with a per-person scale and reaction delay, brow lifts on sung words, lowered lids for tenderness. Faces are small in wide shots: expressions mostly read in the closer ones.
+
+## Ep 56 v4: younger faces (user: "suttle down the maturity in everyone face and improve the expression as these are for kids", 12 Dec 2026)
+- What read as adult: dark arched brows, male skin maps on boys (beard shadow), long heavy lashes on boys, small eyes on a long chin.
+- Fix (`projects/ep56-joy-to-the-world/v4/chars`): head-age-decr, round head, chin/nose targets down, eyes grown 1.17 (adults 1.08), larger iris, head scale x1.11, brows thinned to 55% and raised 6 mm, skin map blended 75% toward a blur, female skin maps for Kai and Ren.
+- Full cheek targets made pouches beside a small mouth: kids 0.14. The short chin let teeth poke through the lip in open shapes: teeth scaled 0.84 and set back 5 mm.
+- Cycles on the CPU renders a 14-face before/after sheet in about a minute without taking the graphics card.
+- The movement checks also run on the CPU (`--use-angle=swiftshader`), about 9 minutes, when another session holds the card.
+
+## Ep 55 v6: a step more cartoon (12 Dec 2026)
+User on v5: "What is meant is less the maturity in reality, to make it slightly more cartoony.. but not extreme like v1". "Too mature" meant too realistic, not too old. Level about 3.5 of 10 (v1 = 1, v2 = 5). Opt-in `kings1Cast: 'toon'` (episode-55-cast-v4, `specs-toon/`, `ToonBeast`): head ratio 0.22-0.335, eyes warped larger with smaller irises (more white), smooth skin, smaller noses, animals with white big eyes and 1.22x heads. Cutting the nose by 0.85 gave snub muzzles: 0.45 adults, 0.15 children.
+
+## Ep 55 v8: children's faces must not look scary (12 Dec 2026)
+User on v7: "Kids faces looks scary". What did it: a realistic MPFB child face (painted skin, dark-rimmed staring eyes with white all round the iris, a small jutting mouth) on an oversized cartoon head. Fix: the two children only, on the code-built smooth face of v1 (`chars/build_cartoon.py`), heads and eyes smaller than v1 (`chars/make_kids_v5.py`, episode-55-cast-v5), opt-in `kings1Kids: 'cute'`; the expression track stops widening their eyes. Do not warp a realistic child face towards cartoon: between the two it turns uncanny.
+User on the new children: "New faces looks great, also do the similar changes for all characters". All seven people and the baby now use the drawn face, adults with smaller heads (0.245-0.27) and eyes than v1. One face style for the whole cast.
+
+## Ep 56 v6: hands (user, 2026-12-13)
+- User pointed at 3:20: thin dark fingers, nails and crossed arms read as claws stuck in the dress. Fix: fingers short, round and close together, no nails or knuckle tint (`v6/chars/v2lib.py`).
+- `Joy6Hands.js` measures each body at rest and keeps hand targets outside it; near the middle the hands turn forward and up, side by side. Check: `v6/check-hands.mjs` (share of film with a hand more than 2 cm inside clothes).
+- The "folded" pose must not cross the arms over the chest of a short-armed child.
+
+## Ep 55 carried back from ep 56 (13 Dec 2026)
+- Ep 55's drawn cast uses the same hand builder ep 56 started from (`projects/ep55-we-three-kings/chars/v2lib.py`: long thin fingers, pale nails). Its delivered 4K shows it (king with the jar, 2:30). The film is approved and stays unchanged.
+- For any new ep 55 version, or a new film copied from ep 55: take the hands from `ep56 v6/chars/v2lib.py` and `Joy6Hands.js` (soft short fingers, one skin tone, clear of clothes), then check the hands holding the gifts.
+- What ep 55 v8 gave ep 56 and the user accepted: the drawn face on every character, colour from the surfaces under white light. Start a new nativity film from the ep 56 v6 cast and set, not from ep 55's.

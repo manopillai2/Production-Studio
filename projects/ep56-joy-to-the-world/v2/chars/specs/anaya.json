@@ -1,0 +1,100 @@
+{
+ "name": "anaya",
+ "seed": 13,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.105,
+  "height": 0.65,
+  "muscle": 0.35,
+  "weight": 0.36,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.45,
+   "asian": 0.3,
+   "african": 0.25
+  }
+ },
+ "targets": {
+  "head/head-round": 0.5,
+  "cheek/l-cheek-volume-incr": 0.4,
+  "cheek/r-cheek-volume-incr": 0.4,
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "mouth/mouth-angles-up": 0.45,
+  "nose/nose-point-up": 0.25
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "stage": {
+  "height": 1.05,
+  "headScale": 1.09
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 152
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.22
+ },
+ "hair": "ponytail01/ponytail01.mhclo",
+ "skinTint": "#dbb596",
+ "scarf": {
+  "colour": "#F2E6CE",
+  "r": 0.012
+ },
+ "w4": {
+  "dress": {
+   "colour": "#E2634F",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.014,
+   "drop": 0.95,
+   "flare": 0.065,
+   "trim": {
+    "colour": "#1F9E94",
+    "kind": "knit",
+    "sheen": 0.3
+   },
+   "belt": {
+    "colour": "#1F9E94",
+    "kind": "weave"
+   },
+   "plain": true
+  },
+  "tights": {
+   "colour": "#EFE4CC",
+   "kind": "knit",
+   "sheen": 0.2
+  },
+  "shoes": {
+   "colour": "#6b3f22",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "up": 0.032,
+   "thick": 0.013,
+   "soleGrow": 0.01,
+   "strap": {
+    "colour": "#6b3f22",
+    "rough": 0.4,
+    "sheen": 0
+   }
+  },
+  "dyes": {
+   "hair": "#1c100a",
+   "eyebrows": "#1c100a"
+  },
+  "accessories": {
+   "scrunchie": {
+    "colour": "#1F9E94",
+    "kind": "weave"
+   }
+  }
+ }
+}

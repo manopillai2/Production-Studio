@@ -1,0 +1,130 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-08.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "the years pass, salary rises; Arun with his little daughter"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 1,
+   "camera": "pan-right",
+   "note": "a comfortable life: the house, the old family car"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "a colleague's new big car in the office parking lot (to be redrawn without the brand grille)"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "at home he checks the price on his phone"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 4,
+   "camera": "hold",
+   "note": "Nandhini asks gently: are you looking at a car?"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 6,
+   "camera": "pan-left",
+   "note": "he does not answer; the question stays with him"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 6,
+   "word": 10,
+   "camera": "push-in",
+   "note": "that night with Nila: she only wants him beside her"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "line": 7,
+   "camera": "pull-out",
+   "note": "a bigger car means more hours at work, less time with her"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "he decides not to buy it now; calm and content"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "line": 9,
+   "camera": "push-in",
+   "note": "rule 4: choose peace of mind over status"
+  }
+ ],
+ "built": "2026-12-12T04:57:31.715Z",
+ "seconds": 133.2,
+ "timing": [
+  {
+   "file": "v1/beat-08.png",
+   "from": 0,
+   "to": 15.68,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 15.68,
+   "to": 25.77,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 25.77,
+   "to": 38.93,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 38.93,
+   "to": 53.63,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 53.63,
+   "to": 73.61,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 73.61,
+   "to": 78.6,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 78.6,
+   "to": 89.81,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-08.png",
+   "from": 89.81,
+   "to": 102.06,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 102.06,
+   "to": 118.7,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-07.png",
+   "from": 118.7,
+   "to": 133.2,
+   "camera": "push-in"
+  }
+ ]
+}

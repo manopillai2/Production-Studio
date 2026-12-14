@@ -1,0 +1,29 @@
+{
+ "takes": 18,
+ "to_listen_to": [
+  {
+   "i": 4,
+   "who": "prakash",
+   "text": "பதினாறாயிரம் மாமா.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 14000; the recogniser heard no clear number"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "mama",
+   "text": "பதினாறாயிரமா? அதெல்லாம் என்னத்துக்கு ஆகும்? இங்க பாரு, நம்ம அருண் மாசம் மூணு லட்சம் வாங்குறான். அவனைப் பார்த்து கத்துக்கப்பா.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 300000; the recogniser heard no clear number"
+    }
+   ]
+  }
+ ]
+}

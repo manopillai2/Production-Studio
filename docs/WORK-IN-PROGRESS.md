@@ -1,3 +1,38 @@
+**13 Dec 2026: ep 57 We Wish You a Merry Christmas STARTED (user: "Apply all the learnings and create"). Episode 57 created, song timed (the recording does not sing the sheet's bells or dancing verses), creative plan in progress. `projects/ep57-we-wish-you-a-merry-christmas/`; own server :5197 on the shared storage, build in `client/dist-xmas`. No preview yet; not published, not committed.**
+
+**13 Dec 2026: ep 56 Joy to the World 4K FINAL done (user: "proceed with 4k"): `storage/media/exports/episode-56/final/Joy-to-the-World-4K.mp4` (299.6 s), release gate all PASS, PUBLISHING.txt, captions and two thumbnails beside it. Lessons also carried back to ep 55 (its film unchanged). Not published.**
+
+**13 Dec 2026: channel welcome poster v1 made (`projects/welcome-poster/review/Welcome poster - v1.png`, 2160x2160; art from local FLUX.1 schnell, wording in `work/compose.mjs`). Waiting for the user's feedback; not published.**
+
+**13 Dec 2026: ep 56 Joy to the World PREVIEW v6 DELIVERED (`storage/media/previews/episode-56/preview-v6.mp4`, 640x360, 4:50) on the user's five-point feedback (`docs/feedback/2026-12-13-ep56-v6.txt`): softer hands kept out of clothes (cast `storage/media/episode-56-cast-v6/`, `Joy6Hands.js`), tent over the cradle, decorated cradle, coloured round trees (`Joy6.js`, `Joy6Set.js`, `v6/direction6.mjs`, shot setting `joy6`). v5 untouched. Waiting for the user's review; no 4K.**
+
+**13 Dec 2026: ep 55 We Three Kings 4K FINAL done (user: "proceed with 4k"): `storage/media/exports/episode-55/final/We-Three-Kings-4K.mp4` (279.3 s), release gate all PASS, PUBLISHING.txt and thumbnails beside it. Open: background stars fainter than in preview v8 (user to decide). Not published.**
+
+**13 Dec 2026: ep 56 Joy to the World PREVIEW v5 DELIVERED (`storage/media/previews/episode-56/preview-v5.mp4`, 640x360, 4:50) on the user's words "match ep 55's latest preview": drawn cast `storage/media/episode-56-cast-v5/` (builder `projects/ep56-joy-to-the-world/v5/chars/`), `Joy5.js` + `Joy5Set.js` (setting.joy5), shots `v5/direction5.mjs` (stored for ep 56; `v4/direction4.mjs` restores v4). Open: hand speed over guide, kneel reads weakly on short legs. Waiting for the user's review; no 4K, no further version without their words. Shared `client/dist` NOT rebuilt. Not published, not committed.**
+
+**12 Dec 2026: ep 55 We Three Kings preview v8 delivered (`storage/media/previews/episode-55/preview-v8.mp4`, 640x360), waiting for the user's feedback. Details in the v8 section below.**
+
+**12 Dec 2026: ep 56 Joy to the World: PREVIEW v4 DELIVERED (`storage/media/previews/episode-56/preview-v4.mp4`, 640x360) on the user's feedback (less robotic movement, younger faces, better expression): `Joy4.js` (shot setting `joy4`), cast `storage/media/episode-56-cast-v4/`. Raised hands still read claw-like. Waiting for the user's review; no 4K, no further version without their words. Shared `client/dist` not rebuilt. Not published, not committed.**
+
+**12 Dec 2026: ep 55 We Three Kings preview v3 delivered (`storage/media/previews/episode-55/preview-v3.mp4`, 640x360) on the user's feedback "Correct all the movements": new movement (`Kings3Gait.js`, `Kings3Move.js`, shot setting `kings1Move: 'natural'`); look, cameras and timing as v2. Waiting for the user's review; no 4K, no further version without their words. Shared `client/dist` not rebuilt. Not published, not committed.**
+
+**12 Dec 2026: ep 55 We Three Kings preview v2 delivered (`storage/media/previews/episode-55/preview-v2.mp4`, 640x360): realism 5 people, baby and animals (`storage/media/episode-55-cast-v2/`, `Kings2Beast.js`, shot setting `kings1Cast: 'real'`). Direction unchanged. Waiting for the user's review. Not published, not committed.**
+
+**12 Dec 2026: ep 55 We Three Kings preview v1 (640x360, 269.3 s) DELIVERED: `storage/media/previews/episode-55/preview-v1.mp4`, stage `kings1` (opt-in), project `projects/ep55-we-three-kings/`. Awaiting the user's review; no further version without the user's feedback, 4K only when they ask. The :5175 app needs a client rebuild to play it (preview was built in `client/dist-kings`). Not published, not committed.**
+
+**12 Dec 2026: ep 42 Where Is Santa: 5 Shorts FINAL vertical 4K 2160x3840 done (user: "proceed with 4k"), upload folders in `storage/media/shorts/Where Is Santa/`, register S43-S47 (Created, not published). QA `projects/shorts-bunny-meadow/where-is-santa/QA-final-4k.md`. Not published, not committed. This replaces the earlier "NOT finished" note below.**
+
+**12 Dec 2026: ep 42 Where Is Santa: 5 Shorts PREVIEWS listed in the register (S43-S47, Created, not published). Vertical 4K approved by the user ("proceed with 4k") but NOT finished: the render was stopped for low memory. Short 1 frames are complete in `projects/shorts-bunny-meadow/work-ep42/frames-4k/short-1` (encode only: `FINAL4K=1 node projects/shorts-bunny-meadow/build-ep42.mjs 1 --skip-render`); Shorts 2-5 not rendered. Not published, not committed.**
+
+**12 Dec 2026: ep 56 Joy to the World: PREVIEW v3 DELIVERED on the user's movement feedback: `storage/media/previews/episode-56/preview-v3.mp4` (4:50, 640x360). STOPPED: waiting for the user's review; no 4K, no further version without their words. Opt-in engine `client/src/engine/Joy3.js` (setting.joy3; set and cast are v2's), shots `projects/ep56-joy-to-the-world/v3/direction3.mjs` (the episode's stored shots are now v3; `v2/direction2.mjs` and `direction.mjs` restore earlier ones; previews v1 and v2 kept). Shared `client/dist` NOT rebuilt: build before opening ep 56 on :5175. Not published, not committed.**
+**12 Dec 2026: ep 52 Jolly Old Saint Nicholas: 5 Shorts FINAL vertical 4K (user: "complete it"), upload folders in `storage/media/shorts/Jolly Old Saint Nicholas/`. Not published, not committed.**
+
+**12 Dec 2026: dashboard PUBLISH TRACKER tab (`#tracker`, user request): every Short, views all / not published / scheduled / published, date planning. Code `tools/dashboard/tracker.mjs` + `tracker.js`; what the user sets on the page is stored in `registry/publish-tracker.json` (created on first save; it overrides the register status in the tracker only). Ep 39's 5 Shorts added to the register as "Created, not published" (user command).**
+
+**11 Dec 2026: ep 39 What's Beneath the Christmas Tree: 5 Shorts FINAL vertical 4K 2160x3840 (user: "proceed with 4k"), upload folders in `storage/media/shorts/Whats Beneath the Christmas Tree/`. Not published, not committed. `shorts-vertical.mjs` gained an opt-in `--approved-4k`.**
+**11 Dec 2026: ep 43 Ring Your Little Bells: 5 Shorts FINAL vertical 4K (user: "proceed with 4k"), upload folders in `storage/media/shorts/Ring Your Little Bells/`, QA and metadata in `projects/shorts-bunny-meadow/ring-your-little-bells/`. NOT published; waiting for the user (phone check, song rights). Project now lives under OneDrive\Desktop; storage-ep31/39/41 DBs may still be only in the old Desktop folder.**
+**11 Dec 2026: ep 52 Jolly Old Saint Nicholas: 5 YouTube Shorts PREVIEWS (540x960): `storage/media/shorts/jolly-old-saint-nicholas/ep52-preview/`; QA, METADATA and PUBLISHING-PLAN in `projects/shorts-bunny-meadow/jolly-old-saint-nicholas/`; build `build-ep52.mjs` + `shorts-ep52.json`. Awaiting the user's review; the final render and publishing need their approval. Project now lives in OneDrive\Desktop\Projects. Not committed.**
+**11 Dec 2026: ep 39 What's Beneath the Christmas Tree: 5 YouTube Shorts PREVIEWS (540x960) built and checked: `storage/media/shorts/whats-beneath-the-christmas-tree/ep39-preview/`; METADATA, PUBLISHING-PLAN, QA-v1 in `projects/shorts-bunny-meadow/whats-beneath-the-christmas-tree/`. Builder `build-ep39.mjs` + `director-ep39.page.js`, private storage copy `storage-ep39` (:5199). Waiting for the user's approval; 1080x1920 / 4K not started. Not published, not committed.**
 **10 Dec 2026: ep 51 The Twelve Days: all 12 Shorts FINAL 1080x1920 (user: "complete all"), upload folders in `storage/media/shorts/The Twelve Days of Christmas/Short n - .../` (video, thumbnail, upload details). Shorts 6-12 have the slow-down ending. NOT published; waiting for the user (film link in descriptions, copyright check, phone check). Not committed.**
 **10 Dec 2026: stories-ta V5 comparison DELIVERED (`Desktop/scene1-engine-comparison/V5-B/`): Indic-Speak Arun and Anitha (local, offline, hardened adapter, gate 7/7 pass), Indic Parler-TTS x3, existing-engine reference, report. New reusable narration quality gate (`engine/tts/gate.py`, `quality.mjs`). WAITING for the user's listening verdict; no narrator selected, scenes 2+ NOT started, no paid services. User will revoke the exposed HF token and put a new one in stories-ta/.env. Nothing committed or published.**
 **10 Dec 2026: ep 51 The Twelve Days: 12 YouTube Shorts PREVIEWS (one per number 1-12, 540x960) built and QA'd: `storage/media/shorts/the-twelve-days-of-christmas/ep51-preview/`, QA `projects/shorts-bunny-meadow/twelve-days/QA-v1.md`, METADATA.md and PUBLISHING-PLAN.md next to it. Waiting for the user: finalize ONE Short first, then the 1080x1920 final render and publishing (both need explicit approval). Not published, not committed.**
@@ -88,6 +123,15 @@
 
 **Standing rule (1 Dec): preview first. No 4K without the user's explicit approval and request (`docs/standards/STUDIO-STANDARDS.md` "Preview first"). Queued and ongoing work ends at a low-quality preview.**
 
+## Ep 55 We Three Kings: preview v8 delivered (12 Dec 2026), waiting for the user's feedback
+`storage/media/previews/episode-55/preview-v8.mp4` (640x360). Drawn faces for all seven and the baby (`kings1Kids: 'cute'`, cast `storage/media/episode-55-cast-v5`, `chars/make_cute_v5.py`, `chars/run_cute.sh`), on the user's words "Kids faces looks scary" and "do the similar changes for all characters". Caspar holds the frankincense lower. No 4K until the user approves and asks. Shared client/dist not rebuilt. Not published, not committed.
+
+## Ep 55 We Three Kings: preview v7 delivered (12 Dec 2026), waiting for the user's feedback
+v7 = v6 (user: "Perfect") plus a more colourful world (opt-in `kings1World: 'colour'`). GPU held by the Tamil story session until it says it is finished (about 23:00).
+v6 = a step more cartoon (opt-in `kings1Cast: 'toon'`, cast `episode-55-cast-v4`, `ToonBeast`).
+v5 = v4 plus lively expressions (opt-in `kings1Face: 'lively'`, `Kings3Face.js`).
+Softer faces (opt-in `kings1Cast: 'soft'`, cast `storage/media/episode-55-cast-v3`, specs `projects/ep55-we-three-kings/v2/chars/specs-soft`, `SoftBeast`). v3 is `kings1Cast: 'real'`. Movement as v3. No 4K until the user approves and asks. Shared client/dist not rebuilt.
+
 ## "Where Is Santa?" VERSION 3 (episode 37): 4K delivered 1 Dec, awaiting the user's review
 Report and open limits: `projects/ep33-where-is-santa/v3/V3-REPORT.md`; video `storage/media/exports/episode-37/final/Where-Is-Santa-V3-4K.mp4`. Engine `Santa3*.js` (setting.santa3). Release gate passed. Meshy about 38 credits; keep card 168. Not approved, locked or committed.
 
@@ -150,3 +194,9 @@ Folder restructure, skills and agents (29 Nov). Done; see `docs/FOLDERS.md`.
 **11 Dec 2026: ep 54 My Little Home preview v4 delivered (`storage/media/previews/episode-54/preview-v4.mp4`) after the user compared it with the Christmas films. Waiting for the user. Open: walk speed/turn, back-of-head shots. Not published, not committed.**
 
 **11 Dec 2026: ep 54 My Little Home preview v5 delivered (`storage/media/previews/episode-54/preview-v5.mp4`) following the Opus director plan. Waiting for the user. Open: staged lie/sofa poses, per-line pose table, 17 back-of-head shots, two turn peaks. Not published, not committed.**
+
+**11 Dec 2026: ep 31 My Little Home Starlight v2 recreated preview v1 delivered (`storage-ep31/media/previews/episode-31/preview-v1.mp4`). Waiting for the user review before any 4K. Not published, not committed.**
+
+**12 Dec 2026: ep 31 My Little Home 4K recreated (`storage-ep31/media/exports/episode-31/final/`). Waiting for the user to watch it. Not published, not committed.**
+
+**12 Dec 2026: final films moved to `storage/media/exports/episode-<n>/final/` on the user request: ep 31 (from storage-ep31), ep 50 Deck the Halls and ep 51 Twelve Days (from their dated render folders). Shorts configs and self-reviews updated; registry/RHYME-STATUS.md not edited (rows 6, 12, 13 still show the old locations).**

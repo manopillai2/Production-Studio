@@ -1,0 +1,34 @@
+{
+ "takes": 19,
+ "to_listen_to": [
+  {
+   "i": 10,
+   "who": "narrator",
+   "text": "உன்னோட அப்பா அங்க எல்லார்கிட்டயும் உன்னைப் பத்தி பெருமையா பேசிட்டு இருக்காரு.",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 10; the recogniser heard no clear number"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "who": "appa",
+   "text": "என் பையன் இப்ப பெரிய கம்பெனியில வேலை பார்க்கிறான். மாசம் மூணு லட்ச ரூபாய் சம்பளம்!",
+   "issues": [
+    {
+     "severity": "review",
+     "kind": "number",
+     "detail": "expected 300000; the recogniser heard no clear number"
+    },
+    {
+     "severity": "review",
+     "kind": "possibly_missing_words",
+     "detail": "மூணு"
+    }
+   ]
+  }
+ ]
+}

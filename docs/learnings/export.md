@@ -300,3 +300,31 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 - A phone/chat download copy must stay under the 30 MiB upload limit: 314.8 s needs about 650 kbit/s in total (854x480, H.264 `-b:v 600k -maxrate 760k`, AAC 96k, `+faststart`) = 25.7 MB; 720p at CRF 23 was 54 MB and was refused. Make it with ffmpeg from the final, never a new render.
 - The 4K of a 304.8 s film with about 7 000 objects took 748 s on 4 browsers (about 15 frames/s) plus encode: far faster than the old 40 min estimates.
 - Release gate order that worked: SELF-REVIEW-final.md (singer map line + "creative self-review" + "muted") and logs/learnings/episode-N/applied-final.md BEFORE running release-gate.mjs; both were missing and gave 3 FAILs on the first run.
+
+## Recreating a lost final from the old database (ep 31, 12 Dec 2026)
+- Copy studio.branch-full.sqlite + linked media into a private STORAGE_DIR, serve it on its own port, preview with STUDIO_URL, approve, export-segments 4k, then add-intro.mjs (intro + end card, +10 s).
+- When another GPU job holds memory, poll tools/resources.mjs plan() and start only after several free checks.
+
+## Preview cache does not see changed asset files (ep 56, 12 Dec 2026)
+- `preview.mjs` keeps every cached shot when the app build and the direction are unchanged, without comparing pictures. After a GLB or texture under `storage/media/` is rebuilt, the next preview silently shows the OLD model (ep 56: preview-v1 first came out with the old mitten hands, `shots_rendered: 0`). After rebuilding any asset run `--draft --force` first, then the delivered preview; check `shots_rendered` in the report.
+
+## Starting a server kills running renders (ep 56 session against ep 55 4K, 13 Dec 2026)
+- A second studio server on the same storage (another `PORT`, own `CLIENT_DIST`) runs the startup cleanup in `server/src/db.js`, which marks EVERY queued or running job as failed. It did so to the ep 55 4K at 89% of its frames; the export's fail route then deleted the frames.
+- Rule: before starting or restarting any studio server, look for a running render job (`GET /api/episodes/<ep>` renders, or a node `export-segments.mjs` process) and ask that session. For work beside a render, give the server its own `STORAGE_DIR` copy.
+
+
+## Ep 55 final 4K (13 Dec 2026)
+- A studio server START on the shared storage marks every queued or running job as failed (server/src/db.js startup), even on another port. Another session's private server killed a 4K at 89% and the frames were deleted. Before a 4K, message the other sessions: no server start, restart or client/dist rebuild until "render done".
+- Points sized with a fixed gl_PointSize (the Kings1Set starfield) look much smaller at 4K than in the 640x360 preview: the background stars nearly vanish. For new shots scale the point size by the drawing-buffer height, and compare a 4K still with the preview.
+
+## Ep 56 final 4K (13 Dec 2026)
+- The shared app on 5175 was not answering (only its watch process was left), so the 4K went through a private server with its own build (`PORT=5196`, `CLIENT_DIST=client/dist-joy`, `STUDIO_URL` for approve, export-segments, finish and release-gate). Check the port answers before starting a 4K.
+- 8,688 frames with `MAX_WORKERS=2`: 1002 s including encode (about 4 frames/s at the start in the snow section, 11-12 frames/s later). Quote from the later rate, not the first minute.
+- When the user gives the 4K first priority, message every peer session to hold GPU work and tell each one "render done" after the gate.
+- `finish.mjs` reports the last second as dark when the film ends on a fade: look at it, it is not lost textures.
+
+## Thumbnails: bright, not washed out (user, ep 56, 13 Dec 2026)
+- `thumbnail-style.mjs` defaults to `--soft 0.6` (bloom, low contrast): the user rejected it ("the 4K frame itself is fine, but the thumbnail is not"). Use `--soft 0`, keep the B5c sticker title, and lift the frame first with neutral light: `eq=gamma=1.14:brightness=0.025:contrast=1.06:saturation=1.1,unsharp=5:5:0.5`.
+- Look at the thumbnail beside the source frame before delivering: it must be at least as clear and as bright.
+- Offer the film's big picture (ep 56: blossoming tree, rainbow, everyone waving, 4:44-4:47) rather than only a close group; use the time the user names, read as minutes and seconds in the final file.
+- Ep 55's two thumbnails were made with the old soft default; unchanged unless the user asks.

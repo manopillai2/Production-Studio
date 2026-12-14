@@ -1,0 +1,118 @@
+{
+ "name": "kai",
+ "seed": 33,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": [],
+ "macro": {
+  "gender": 1.0,
+  "age": 0.075,
+  "height": 0.6,
+  "muscle": 0.35,
+  "weight": 0.55,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.25,
+   "asian": 0.05,
+   "african": 0.7
+  }
+ },
+ "targets": {
+  "head/head-round": 0.85,
+  "cheek/l-cheek-volume-incr": 0.14,
+  "cheek/r-cheek-volume-incr": 0.14,
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.45,
+  "head/head-age-decr": 0.7,
+  "chin/chin-height-decr": 0.55,
+  "chin/chin-prominent-decr": 0.45,
+  "chin/chin-width-decr": 0.2,
+  "nose/nose-scale-vert-decr": 0.5,
+  "nose/nose-scale-horiz-decr": 0.25,
+  "nose/nose-scale-depth-decr": 0.3,
+  "forehead/forehead-scale-vert-incr": 0.35,
+  "mouth/mouth-scale-horiz-incr": 0.18
+ },
+ "skin": "young_african_female/young_african_female.mhmat",
+ "stage": {
+  "height": 0.92,
+  "headScale": 1.265
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 180
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#e8766a",
+  "amount": 0.3
+ },
+ "hair": "short02/short02.mhclo",
+ "w4": {
+  "top": {
+   "colour": "#3E8E4E",
+   "kind": "knit",
+   "sheen": 0.35,
+   "thick": 0.014,
+   "smooth": 18,
+   "lo": 0.0,
+   "cuff": {
+    "colour": "#2f6f3c",
+    "kind": "knit"
+   },
+   "collar": {
+    "colour": "#2f6f3c",
+    "kind": "knit"
+   },
+   "plain": true
+  },
+  "legs": {
+   "colour": "#2B3F7A",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.0105,
+   "loose": 0.008,
+   "overBoot": 0.02,
+   "turnup": {
+    "colour": "#4a62a8",
+    "kind": "weave"
+   }
+  },
+  "boots": {
+   "colour": "#C58B2E",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "bootTop": 0.45,
+   "thick": 0.013,
+   "soleGrow": 0.012
+  },
+  "hat": {
+   "colour": "#C8252F",
+   "kind": "weave",
+   "brim": 0.047,
+   "crown": 0.024,
+   "sheen": 0.2,
+   "trim": {
+    "colour": "#8f1a22",
+    "kind": "weave"
+   }
+  },
+  "dyes": {
+   "hair": "#1a0e08",
+   "eyebrows": "#4a3120"
+  }
+ },
+ "toon": {
+  "eyes": 1.17
+ },
+ "skinSoft": 0.75,
+ "browSoft": [
+  0.55,
+  0.006
+ ]
+}

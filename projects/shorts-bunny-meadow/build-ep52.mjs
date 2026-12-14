@@ -9,13 +9,15 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
-const WORK = path.join(HERE, 'work-ep52'); fs.mkdirSync(WORK, { recursive: true });
+const FOURK = !!process.env.FOURK; // 2160x3840: only with approved_4k_words in the plan
+const WORK = FOURK ? path.join(process.env.LOCALAPPDATA, 'Temp/bm-shorts-ep52-4k') : path.join(HERE, 'work-ep52'); // 4K frames stay outside OneDrive
+fs.mkdirSync(WORK, { recursive: true });
 const BRAND = path.join(ROOT, 'assets/brand/v1');
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const PROF = path.join(process.env.TEMP || WORK, 'edgeprof-shorts52');
 const cfg = JSON.parse(fs.readFileSync(path.join(HERE, 'shorts-ep52.json'), 'utf8'));
-const FINAL = !!process.env.FINAL; const OUT = path.join(ROOT, 'storage/media/shorts', cfg.film, FINAL ? 'ep52-final' : 'ep52-preview'); fs.mkdirSync(OUT, { recursive: true });
-const FPS = 30, PW = FINAL ? 1080 : 540, PH = FINAL ? 1920 : 960, K = FINAL ? 1 : 0.5; // preview canvas; overlays are designed at 1080x1920 and scaled by K
+const FINAL = FOURK || !!process.env.FINAL; const OUT = path.join(ROOT, 'storage/media/shorts', cfg.film, FOURK ? 'ep52-final-4k' : FINAL ? 'ep52-final' : 'ep52-preview'); fs.mkdirSync(OUT, { recursive: true });
+const FPS = 30, PW = FOURK ? 2160 : FINAL ? 1080 : 540, PH = PW * 16 / 9, K = PW / 1080; // preview canvas; overlays are designed at 1080x1920 and scaled by K
 const arg = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : 'all';
 const url = (p) => pathToFileURL(p).href;
 const FACE = `@font-face{font-family:Fredoka;src:url("${url(path.join(BRAND, 'fonts/Fredoka-Variable.ttf'))}");font-weight:300 700}`;
@@ -25,7 +27,7 @@ const run = (bin, args, opt = {}) => execFileSync(bin, args, { stdio: ['ignore',
 
 function shot(html, out, w, h) {
   const f = out.replace(/\.png$/, '.html'); fs.writeFileSync(f, html); fs.mkdirSync(PROF, { recursive: true });
-  execFileSync(EDGE, ['--headless=new', '--disable-gpu', `--user-data-dir=${PROF}`, '--hide-scrollbars', '--default-background-color=00000000', `--window-size=${w},${h}`, '--virtual-time-budget=3000', `--screenshot=${out}`, url(f)], { stdio: 'ignore', timeout: 90000 });
+  execFileSync(EDGE, ['--headless=new', '--disable-gpu', `--user-data-dir=${PROF}`, '--hide-scrollbars', `--force-device-scale-factor=${FOURK ? 2 : 1}`, '--default-background-color=00000000', `--window-size=${w},${h}`, '--virtual-time-budget=3000', `--screenshot=${out}`, url(f)], { stdio: 'ignore', timeout: 90000 });
   if (!fs.existsSync(out)) throw new Error('no png ' + out);
 }
 const parseSrt = (file) => { const t = (s) => { const m = s.match(/(\d+):(\d+):(\d+)[,.](\d+)/); return +m[1] * 3600 + +m[2] * 60 + +m[3] + +m[4] / 1000; };
@@ -71,10 +73,10 @@ for (const s of list) {
     const plan = path.join(WORK, `plan-${s.id}.json`); fs.writeFileSync(plan, JSON.stringify({ shorts: s.segments.map(([x, y], i) => ({ id: `${s.id}-${i}`, start: x, end: y })) }));
     const clamp = s.clamp || [0, 1e9];
     // per-shot zoom/pan and first/last-shot hold, wrapped around the page's frame grabber (the engine is untouched)
-    const ev = `(()=>{const L=${JSON.stringify(cfg.framing)};const C=${JSON.stringify(clamp)};const base=window.__shoot;window.__shoot=(ts,q)=>ts.map(t0=>{const t=Math.min(Math.max(t0,C[0]),C[1]);let o=L[0];for(const a of L)if(t>=a[0]-0.001)o=a;const c=window.__E.camera;c.zoom=o[1];c.setViewOffset(${PW},${PH},o[2]*${PW},o[3]*${PH},${PW},${PH});return base([t],q)[0];});return 1})()`;
+    const ev = `(()=>{window.__E._applyHq&&window.__E._applyHq();const L=${JSON.stringify(cfg.framing)};const C=${JSON.stringify(clamp)};const base=window.__shoot;window.__shoot=(ts,q)=>ts.map(t0=>{const t=Math.min(Math.max(t0,C[0]),C[1]);let o=L[0];for(const a of L)if(t>=a[0]-0.001)o=a;const c=window.__E.camera;c.zoom=o[1];c.setViewOffset(${PW},${PH},o[2]*${PW},o[3]*${PH},${PW},${PH});return base([t],q)[0];});return 1})()`;
     for (let attempt = 1; attempt <= 4; attempt++) {
       try {
-        run('node', [path.join(ROOT, 'tools/render/shorts-vertical.mjs'), String(cfg.episode), '--plan', plan, '--eval', ev, '--out', path.join(WORK, 'frames'), '--size', `${PW}x${PH}`, '--fps', String(FPS), ...(FINAL ? ['--q', '0.97', '--approved', cfg.approved_words] : ['--q', '0.92'])], { env: { ...process.env, STUDIO_URL: process.env.STUDIO_URL || 'http://localhost:5184' }, stdio: ['ignore', 'inherit', 'inherit'], timeout: 420000 });
+        run('node', [path.join(ROOT, 'tools/render/shorts-vertical.mjs'), String(cfg.episode), '--plan', plan, '--eval', ev, '--out', path.join(WORK, 'frames'), '--size', `${PW}x${PH}`, '--fps', String(FPS), ...(FINAL ? ['--q', '0.97', '--approved', FOURK ? cfg.approved_4k_words : cfg.approved_words, ...(FOURK ? ['--approved-4k', cfg.approved_4k_words] : [])] : ['--q', '0.92'])], { env: { ...process.env, STUDIO_URL: process.env.STUDIO_URL || 'http://localhost:5184' }, stdio: ['ignore', 'inherit', 'inherit'], timeout: FOURK ? 3600000 : 420000 });
         break;
       } catch (e) { if (attempt === 4) throw e; console.log('   render attempt', attempt, 'failed (page load race); retrying'); }
     }
@@ -116,7 +118,7 @@ for (const s of list) {
   g.push(`[1:a]${pre},loudnorm=I=-14:TP=-2:LRA=11:measured_I=${mj.input_i}:measured_TP=${mj.input_tp}:measured_LRA=${mj.input_lra}:measured_thresh=${mj.input_thresh}:offset=${mj.target_offset}:linear=true[aout]`);
   const gf = path.join(WORK, `graph-${s.id}.txt`); fs.writeFileSync(gf, g.join(';\n'));
   const out = path.join(OUT, `short-${s.id}-${s.slug}-ep52-${FINAL ? 'final' : 'preview'}.mp4`);
-  run('ffmpeg', ['-v', 'error', '-y', '-threads', '4', ...inputs, '-/filter_complex', gf, '-map', '[vout]', '-map', '[aout]', '-c:v', 'libx264', '-preset', 'slow', '-crf', FINAL ? '14' : '20', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS),
+  run('ffmpeg', ['-v', 'error', '-y', '-threads', '4', ...inputs, '-/filter_complex', gf, '-map', '[vout]', '-map', '[aout]', '-c:v', 'libx264', '-preset', 'slow', '-crf', FOURK ? '16' : FINAL ? '14' : '20', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(FPS),
     '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', String(D), '-movflags', '+faststart', out]);
   const dur = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString().trim();
   console.log(`   -> ${path.relative(ROOT, out)}  ${(+dur).toFixed(1)} s  ${(fs.statSync(out).size / 1048576).toFixed(1)} MB`);

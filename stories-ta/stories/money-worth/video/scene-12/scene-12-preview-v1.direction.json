@@ -1,0 +1,105 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "Mother takes him to her room and brings out the old saree"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 1,
+   "camera": "push-in",
+   "note": "'remember this?'"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 2,
+   "camera": "hold",
+   "note": "'I bought it for you'"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "she did not value it that day"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 4,
+   "camera": "push-in",
+   "note": "she falls quiet: now I understand"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 7,
+   "camera": "pan-left",
+   "note": "'why that now, ma'"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "she strokes his head"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 9,
+   "camera": "pull-out",
+   "note": "the saree: forgiving, and living in peace"
+  }
+ ],
+ "built": "2026-12-12T05:11:42.199Z",
+ "seconds": 70.51,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 10.07,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 10.07,
+   "to": 14.2,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 14.2,
+   "to": 16.82,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 16.82,
+   "to": 27.48,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 27.48,
+   "to": 44.17,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 44.17,
+   "to": 50.2,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 50.2,
+   "to": 61.2,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 61.2,
+   "to": 70.51,
+   "camera": "pull-out"
+  }
+ ]
+}

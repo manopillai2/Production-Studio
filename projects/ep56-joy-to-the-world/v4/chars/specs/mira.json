@@ -1,0 +1,141 @@
+{
+ "name": "mira",
+ "seed": 21,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.09,
+  "height": 0.62,
+  "muscle": 0.35,
+  "weight": 0.48,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.02,
+   "asian": 0.0,
+   "african": 0.98
+  }
+ },
+ "targets": {
+  "head/head-round": 0.85,
+  "cheek/l-cheek-volume-incr": 0.14,
+  "cheek/r-cheek-volume-incr": 0.14,
+  "eyes/l-eye-scale-incr": 0.8,
+  "eyes/r-eye-scale-incr": 0.8,
+  "mouth/mouth-angles-up": 0.6,
+  "nose/nose-point-up": 0.45,
+  "head/head-age-decr": 0.7,
+  "chin/chin-height-decr": 0.55,
+  "chin/chin-prominent-decr": 0.45,
+  "chin/chin-width-decr": 0.2,
+  "nose/nose-scale-vert-decr": 0.5,
+  "nose/nose-scale-horiz-decr": 0.25,
+  "nose/nose-scale-depth-decr": 0.3,
+  "forehead/forehead-scale-vert-incr": 0.35,
+  "mouth/mouth-scale-horiz-incr": 0.18
+ },
+ "skin": "young_african_female/young_african_female.mhmat",
+ "stage": {
+  "height": 1.0,
+  "headScale": 1.243
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 180
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#e8766a",
+  "amount": 0.3
+ },
+ "scarf": {
+  "colour": "#1f9e94",
+  "r": 0.014
+ },
+ "w4": {
+  "coat": {
+   "colour": "#F2B820",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.014,
+   "smooth": 24,
+   "skirt": {
+    "drop": 0.55,
+    "flare": 0.045
+   },
+   "buttons": {
+    "colour": "#7a5418",
+    "rough": 0.4,
+    "count": 4,
+    "gap": 0.055
+   },
+   "collar": {
+    "colour": "#FFE08A",
+    "kind": "knit"
+   },
+   "cuff": {
+    "colour": "#FFE08A",
+    "kind": "knit"
+   },
+   "plain": true
+  },
+  "tights": {
+   "colour": "#F4F1EA",
+   "kind": "knit",
+   "sheen": 0.2
+  },
+  "shoes": {
+   "colour": "#B81E28",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "up": 0.035,
+   "thick": 0.013,
+   "soleGrow": 0.01
+  },
+  "curls": {
+   "colour": "#1d100b",
+   "rough": 0.62,
+   "sheen": 0.25,
+   "sheenColour": "#6a4a3a",
+   "off": 0.03,
+   "r": 0.0095,
+   "count": 620,
+   "hairline": 0.046,
+   "voxel": 0.0032,
+   "fluff": 0.0014,
+   "sideLow": 0.02,
+   "napeLow": 0.05,
+   "kind": "curl"
+  },
+  "dyes": {
+   "eyebrows": "#4a3120"
+  },
+  "accessories": {
+   "flower": {
+    "side": 1,
+    "petal": {
+     "colour": "#FFD23F",
+     "sheen": 0.3,
+     "rough": 0.7
+    },
+    "centre": {
+     "colour": "#F08C2E",
+     "rough": 0.6,
+     "sheen": 0
+    }
+   }
+  }
+ },
+ "toon": {
+  "eyes": 1.17
+ },
+ "skinSoft": 0.75,
+ "browSoft": [
+  0.55,
+  0.006
+ ]
+}

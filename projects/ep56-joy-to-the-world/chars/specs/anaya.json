@@ -1,0 +1,32 @@
+{
+ "name": "anaya",
+ "label": "anaya",
+ "height": 1.02,
+ "headRatio": 0.43,
+ "build": 0.94,
+ "hair": "ponytail",
+ "sleeves": "long",
+ "eyeSize": 1.15,
+ "colors": {
+  "skin": "#c98f62",
+  "noseSkin": "#bd8156",
+  "hair": "#1c100a",
+  "brow": "#1c100a",
+  "eyes": "#2a160c",
+  "top": "#ff7a66",
+  "bottom": "#1f9e94",
+  "shoes": "#f3ead8",
+  "accent": "#f7e7c6",
+  "lips": "#b8655c",
+  "cheek": "#ee8a7c"
+ },
+ "outfit": "dress",
+ "xmas": {
+  "scarf": "#f6efdc",
+  "hem": true,
+  "trimColour": "#1f9e94"
+ },
+ "v2hands": 1.15,
+ "handScale": 1.4,
+ "handOut": 0.3
+}

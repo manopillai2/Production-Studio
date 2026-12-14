@@ -1,0 +1,146 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v3/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "eight years ago: his first job, walking into the office"
+  },
+  {
+   "file": "v3/beat-02.png",
+   "line": 0,
+   "word": 12,
+   "camera": "push-in",
+   "note": "the offer letter in his hands"
+  },
+  {
+   "file": "v3/card-14500.png",
+   "line": 1,
+   "word": 0,
+   "camera": "push-in",
+   "note": "14,500: it does not seem small to him"
+  },
+  {
+   "file": "v3/beat-04.png",
+   "line": 1,
+   "word": 12,
+   "camera": "push-in",
+   "note": "the first salary arrives"
+  },
+  {
+   "file": "v3/beat-03.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "happy, he calls his mother from the bus stop"
+  },
+  {
+   "file": "v3/beat-05.png",
+   "line": 3,
+   "camera": "hold",
+   "note": "Mother at the gate: but your brother..."
+  },
+  {
+   "file": "v3/beat-06.png",
+   "line": 4,
+   "camera": "pull-out",
+   "note": "his smile slowly fades"
+  },
+  {
+   "file": "v3/beat-08.png",
+   "line": 5,
+   "word": 0,
+   "camera": "push-in",
+   "note": "he divides the notes"
+  },
+  {
+   "file": "v3/beat-09.png",
+   "line": 5,
+   "word": 15,
+   "camera": "pull-out",
+   "note": "plain rice on the floor; he tells his mother nothing"
+  },
+  {
+   "file": "v3/beat-07.png",
+   "line": 6,
+   "camera": "push-in",
+   "note": "alone on the terrace at dusk"
+  },
+  {
+   "file": "v3/beat-10.png",
+   "line": 7,
+   "camera": "push-in",
+   "note": "he did not know then that there would be many such things"
+  }
+ ],
+ "built": "2026-12-12T05:01:57.934Z",
+ "seconds": 83.68,
+ "timing": [
+  {
+   "file": "v3/beat-01.png",
+   "from": 0,
+   "to": 7.56,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-02.png",
+   "from": 7.56,
+   "to": 15.27,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/card-14500.png",
+   "from": 15.27,
+   "to": 21.13,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-04.png",
+   "from": 21.13,
+   "to": 29.39,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-03.png",
+   "from": 29.39,
+   "to": 35.01,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-05.png",
+   "from": 35.01,
+   "to": 43.68,
+   "camera": "hold"
+  },
+  {
+   "file": "v3/beat-06.png",
+   "from": 43.68,
+   "to": 50.61,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v3/beat-08.png",
+   "from": 50.61,
+   "to": 60.5,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-09.png",
+   "from": 60.5,
+   "to": 68.37,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v3/beat-07.png",
+   "from": 68.37,
+   "to": 75.53,
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-10.png",
+   "from": 75.53,
+   "to": 83.68,
+   "camera": "push-in"
+  }
+ ]
+}

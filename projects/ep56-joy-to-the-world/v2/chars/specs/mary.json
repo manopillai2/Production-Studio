@@ -1,0 +1,83 @@
+{
+ "name": "mary",
+ "seed": 51,
+ "fingers": true,
+ "eyes": "high-poly/high-poly.mhclo",
+ "teeth": "teeth_base/teeth_base.mhclo",
+ "eyebrows": "eyebrow001/eyebrow001.mhclo",
+ "eyelashes": "eyelashes01/eyelashes01.mhclo",
+ "macro": {
+  "gender": 0.0,
+  "age": 0.5,
+  "height": 0.55,
+  "muscle": 0.35,
+  "weight": 0.42,
+  "proportions": 0.55,
+  "race": {
+   "caucasian": 0.75,
+   "asian": 0.2,
+   "african": 0.05
+  }
+ },
+ "targets": {
+  "head/head-round": 0.2,
+  "cheek/l-cheek-volume-incr": 0.15,
+  "cheek/r-cheek-volume-incr": 0.15,
+  "eyes/l-eye-scale-incr": 0.45,
+  "eyes/r-eye-scale-incr": 0.45,
+  "mouth/mouth-angles-up": 0.45,
+  "nose/nose-point-up": 0.1
+ },
+ "skin": "young_caucasian_female/young_caucasian_female.mhmat",
+ "stage": {
+  "height": 1.58,
+  "headScale": 1.04
+ },
+ "eyes4": {
+  "colour": "brown",
+  "irisR": 152
+ },
+ "handCurl": 0.7,
+ "blush": {
+  "colour": "#ff918c",
+  "amount": 0.14
+ },
+ "hair": "short01/short01.mhclo",
+ "skinTint": "#e6bc9c",
+ "veil": {
+  "colour": "#A9CBF2"
+ },
+ "w4": {
+  "dress": {
+   "colour": "#4A74C4",
+   "kind": "weave",
+   "sheen": 0.35,
+   "thick": 0.012,
+   "drop": 1.82,
+   "flare": 0.085,
+   "folds": 0.05,
+   "trim": {
+    "colour": "#F4F1EA",
+    "kind": "weave",
+    "sheen": 0.3
+   },
+   "belt": {
+    "colour": "#E9DFC8",
+    "kind": "weave"
+   }
+  },
+  "shoes": {
+   "colour": "#8a6038",
+   "kind": "leather",
+   "rough": 0.45,
+   "sheen": 0,
+   "up": 0.032,
+   "thick": 0.012,
+   "soleGrow": 0.01
+  },
+  "dyes": {
+   "hair": "#3a2214",
+   "eyebrows": "#2f1c10"
+  }
+ }
+}

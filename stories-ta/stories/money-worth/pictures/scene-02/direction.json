@@ -1,0 +1,69 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v3/beat-01.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-02.png",
+   "at": "மாசம் பதினாலாயிரத்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/card-14500.png",
+   "at": "இன்னைக்கு அதை",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-04.png",
+   "at": "அதுவரைக்கும்",
+   "camera": "pan-left"
+  },
+  {
+   "file": "r2/joy.png",
+   "at": "முதல் மாச சம்பளம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-03.png",
+   "at": "போனை எடுத்து",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-05.png",
+   "at": "அம்மா சம்பளம்",
+   "camera": "pan-right"
+  },
+  {
+   "file": "v3/beat-06.png",
+   "at": "சரிப்பா நல்லது",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/smile-fades.png",
+   "at": "உன்னோட முகத்துல",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-08.png",
+   "at": "உனக்கு வந்த",
+   "camera": "push-in"
+  },
+  {
+   "file": "v3/beat-09.png",
+   "at": "மீதி காசுலதான்",
+   "camera": "pull-out"
+  },
+  {
+   "file": "v3/beat-07.png",
+   "at": "நான் முதல் சம்பளத்துல",
+   "camera": "pan-left"
+  },
+  {
+   "file": "v3/beat-10.png",
+   "at": "அன்னைக்கு உனக்குத்",
+   "camera": "push-in"
+  }
+ ]
+}

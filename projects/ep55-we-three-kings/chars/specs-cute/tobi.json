@@ -1,0 +1,79 @@
+{
+ "name": "tobi",
+ "label": "Tobi",
+ "height": 1.0,
+ "headRatio": 0.37,
+ "build": 1.06,
+ "hair": "curly",
+ "sleeves": "long",
+ "headWide": 1.1,
+ "headDeep": 1.0,
+ "eyeLow": 0.12,
+ "eyeGap": 0.39,
+ "irisK": 1.08,
+ "glintK": 1.45,
+ "lashK": 1.25,
+ "cheekK": 1.1,
+ "cheekY": -0.46,
+ "cheekX": 0.6,
+ "blush": 1.1,
+ "noseY": -0.4,
+ "noseK": 0.8,
+ "mouthY": -0.62,
+ "mouthK": 0.95,
+ "restSmile": 0.12,
+ "limbK": 1.08,
+ "earK": 1.12,
+ "colors": {
+  "skin": "#e9b48c",
+  "noseSkin": "#e0a07c",
+  "hair": "#5a3119",
+  "brow": "#5a3119",
+  "eyes": "#5a3618",
+  "top": "#f2ad12",
+  "bottom": "#f2ad12",
+  "shoes": "#f2ad12",
+  "accent": "#ffd23f",
+  "lips": "#c8665c",
+  "cheek": "#ee7f72",
+  "lash": "#2b1a10"
+ },
+ "v2": {
+  "kind": "tobi",
+  "freckles": [
+   [
+    0.3,
+    -0.3,
+    0.03
+   ],
+   [
+    0.4,
+    -0.26,
+    0.025
+   ],
+   [
+    0.36,
+    -0.36,
+    0.025
+   ],
+   [
+    -0.3,
+    -0.3,
+    0.03
+   ],
+   [
+    -0.4,
+    -0.26,
+    0.025
+   ],
+   [
+    -0.36,
+    -0.36,
+    0.025
+   ]
+  ],
+  "handChub": 1.5
+ },
+ "legs": "shorts",
+ "eyeSize": 1.08
+}

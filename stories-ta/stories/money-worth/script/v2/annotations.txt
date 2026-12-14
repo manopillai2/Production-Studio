@@ -1,0 +1,265 @@
+# Segment annotation for the 12 Dec 2026 audio rework. One line per spoken take.
+# range(raw segment numbers from segments-raw.txt) | speaker | emotion (intent) | intensity 0-1 | pace slow/normal/quick | pause after ms | style tag (-/happy/sad/anger/surprise) | words to stress
+# n = narrator. Style tags are the only emotion control the speech model offers; intent and stress words are direction notes for the listener check.
+## 1
+0|n|curiosity, drawing the listener in|0.4|normal|400|-|
+1|n|quiet concern|0.4|normal|250|-|சம்பளம் கம்மியா
+2|n|a tender, direct question|0.5|slow|700|-|மதிக்காம
+3|n|warm invitation|0.4|normal|1000|-|உனக்காகத்தான்
+4|n|relaxed scene setting|0.2|normal|300|-|
+5-6|n|easy, homely warmth|0.3|normal|450|-|எழுபதாவது
+7-8|n|light anticipation|0.3|normal|450|-|
+9|mama|hearty welcome|0.6|normal|550|happy|
+10|n|warmth|0.3|normal|450|-|
+11|amma|loving, motherly|0.5|normal|600|happy|
+12|n|setting up the father's pride|0.4|normal|450|-|
+13|appa|genuine, beaming pride|0.7|normal|900|happy|மூணு லட்ச
+14-15|n|outwardly smiling, holding it inside|0.5|slow|700|-|எதுவும் சொல்லல
+16|n|a memory surfacing|0.5|slow|500|-|
+17|n|old hurt, restrained|0.6|slow|600|sad|தனியா
+18|n|plain fact that stings|0.4|slow|500|-|பதினாலாயிரத்து
+19|n|the contrast lands|0.4|slow|900|-|மூணு லட்ச
+20|n|calm realisation|0.6|slow|400|-|
+21-22|n|quiet conclusion|0.7|slow|900|-|நீ மாறல
+## 2
+0-1|n|relaxed, looking back|0.3|normal|400|-|
+2-3|n|fond|0.3|normal|500|-|
+4|n|proud of him|0.4|normal|400|-|சொந்தக் கால்ல
+5-6|n|joy rising|0.5|normal|450|-|
+7|arun|excited, happy son|0.7|quick|550|happy|
+8|amma|polite, then comparing; not cruel|0.5|normal|700|-|இருபதாயிரம்
+9|n|the smile fading|0.5|slow|500|sad|
+10|arun|hurt, keeping it polite|0.4|slow|700|-|
+11-13|n|plain hardship, no self-pity|0.3|normal|450|-|
+14|n|he keeps it to himself|0.4|slow|600|-|
+15|arun|private disappointment, soft but steady|0.5|normal|900|sad|ஒரு வார்த்தை
+16-17|n|foreshadowing|0.4|slow|600|-|
+## 3
+0-1|n|festive, light|0.4|normal|400|happy|
+2-4|n|modest but happy|0.3|normal|500|-|சந்தோஷமா
+5-7|n|neutral, sets the contrast|0.3|normal|450|-|எட்டாயிரம்
+8|amma|delighted|0.6|quick|500|happy|
+9|karthik|pleased with himself|0.4|normal|600|-|
+10-11|n|hopeful|0.3|normal|450|-|
+12|arun|gentle, hopeful|0.4|normal|500|-|உனக்கு ஒண்ணு
+13|amma|distracted, not unkind|0.3|normal|700|-|
+14|n|swallowing it|0.5|slow|800|sad|
+15-16|n|easy narration, tension coming|0.3|normal|450|-|
+17|mama|mocking curiosity, casual arrogance|0.6|normal|600|-|பதினாலாயிரத்து
+18|n|embarrassment|0.5|slow|500|-|
+19|appa|agreeing with the judgment|0.4|normal|700|-|
+20-21|n|silent humiliation|0.6|slow|500|sad|
+22-23|n|controlled anger inside|0.5|normal|600|-|
+24|n|withdrawing|0.4|slow|600|-|
+25|arun|hurt asking himself, not crying|0.7|slow|900|sad|
+26|n|realisation|0.6|slow|900|-|சம்பளத்தைத்தான்
+## 4
+0-2|n|everyday|0.2|normal|450|-|
+3|satish|warm, frank friend|0.5|normal|600|-|
+4|n|listening|0.2|normal|350|-|
+5|satish|encouraging, clear|0.5|normal|600|-|நல்ல மனுஷனா
+6|n|it sinks in|0.4|slow|800|-|
+7-8|n|quiet resolve|0.4|normal|600|-|
+9|n|rule, clear and confident|0.6|slow|1200|-|சம்பளம்,மதிப்பு
+10-12|n|grounded|0.3|normal|350|-|
+13|n|encouraging lesson|0.6|slow|900|-|மதிக்க
+## 5
+0-2|n|thoughtful|0.3|normal|400|-|
+3-5|n|a practical hope|0.3|normal|500|-|
+6|arun|respectful, hopeful request|0.5|normal|550|-|
+7|appa|dismissive, practical father|0.5|normal|550|-|
+8|arun|earnest, gently insisting|0.5|normal|500|-|
+9|appa|brushing it off|0.4|normal|650|-|
+10|n|accepting quietly|0.4|slow|600|sad|
+11-12|n|the news that stings|0.4|normal|600|-|இருபதாயிரம்
+13-14|n|anger rising|0.5|normal|450|-|
+15|arun|controlled anger|0.7|normal|700|anger|
+16-17|n|holding back, then turning|0.4|slow|600|-|
+18|arun|quiet determination|0.6|slow|900|-|நான் ஏன்
+19-20|n|steady effort|0.3|normal|450|-|
+21-23|n|tiredness|0.4|slow|400|-|
+24|n|persistence|0.5|normal|700|-|
+25-26|n|good news|0.6|normal|400|happy|இருபத்திரெண்டாயிரம்
+27|n|delight|0.7|normal|550|happy|
+28-29|n|confidence growing|0.6|slow|800|-|நம்பிக்கை
+30|n|quiet resolve|0.4|normal|600|-|
+31|n|rule, clear and confident|0.6|slow|1200|-|முதலீடு
+32-33|n|encouraging|0.5|slow|900|-|
+## 6
+0-2|n|matter of fact|0.3|normal|450|-|
+3-4|n|disappointment|0.4|slow|400|-|
+5|n|inner strength|0.5|normal|700|-|
+6-9|n|new warmth|0.3|normal|500|-|
+10|nandhini|sincere curiosity, soft|0.5|normal|800|-|பிடிச்சிருக்கா
+11-13|n|pleasant surprise|0.5|normal|550|-|வேலை பிடிச்சிருக்கான்னு
+14|arun|shy, honest|0.5|normal|550|-|
+15|nandhini|warm, content|0.5|normal|600|happy|
+16|n|a small smile|0.4|slow|450|-|
+17|arun|relief, to himself|0.5|slow|900|-|
+18-19|n|gentle joy|0.5|normal|450|happy|
+20-21|n|content with little|0.4|normal|600|-|
+22-23|n|cosy|0.4|normal|500|-|
+24|n|peace at last|0.6|slow|900|-|நிம்மதி
+## 7
+0|n|time passing|0.2|normal|300|-|
+1-2|n|steady progress|0.3|normal|500|-|அறுபத்தெட்டாயிரம்
+3-6|n|enjoying comfort|0.4|normal|500|happy|
+7|n|easy|0.2|normal|300|-|
+8-10|n|a worry appears|0.4|slow|600|-|கையில காசு இல்ல
+11|n|everyday|0.2|normal|400|-|
+12|arun|honest puzzlement, relaxed with his wife|0.4|normal|550|-|
+13|nandhini|calm, practical, supportive|0.4|normal|600|-|
+14-15|n|sitting down together|0.3|normal|500|-|
+16-17|n|realisation|0.6|slow|900|-|ரெண்டு வேற
+18|nandhini|gentle concern|0.4|normal|500|-|
+19|n|agreeing|0.3|normal|500|-|
+20-21|n|taking control|0.3|normal|400|-|
+22-23|n|careful planning|0.3|normal|700|-|
+24|n|quiet resolve|0.4|normal|600|-|
+25|n|rule, clear and confident|0.6|slow|1200|-|நிர்வகிக்கிறேங்கிறது
+26-27|n|wise, unhurried|0.5|slow|900|-|
+## 8
+0-3|n|night, then alarm|0.4|normal|500|-|
+4|amma|frightened, shaken|0.8|quick|550|fear|
+5|arun|alarmed concern, holding steady|0.6|quick|500|-|
+6-7|n|urgency|0.4|quick|350|-|
+8-10|n|serious|0.4|normal|500|-|
+11|arun|calm, strong reassurance|0.6|normal|600|-|நான் பார்த்துக்கறேன்
+12|n|turning to her|0.2|normal|450|-|
+13|nandhini|steady support|0.5|normal|600|-|
+14|n|he acts|0.4|normal|500|-|
+15|n|the old memory against today|0.6|slow|600|-|ஐந்தாயிரம்,ரெண்டு லட்ச
+16-18|n|no grudge|0.5|normal|700|-|
+19-21|n|relief, then quiet|0.4|normal|600|-|
+22|appa|ashamed, hesitant|0.7|slow|700|sad|
+23|n|waiting|0.3|slow|500|-|
+24|appa|regret|0.7|slow|700|sad|
+25|appa|apology from the heart|0.9|slow|1500|sad|
+26|n|tender|0.5|slow|500|-|
+27|arun|affectionate, lightly smiling it away|0.6|normal|700|-|நீங்க நல்லா இருந்தா
+28-29|n|closeness in silence|0.6|slow|900|-|
+30|n|life lesson|0.6|slow|1200|-|அவசியமில்ல
+## 9
+0-3|n|quiet achievement, not boasting|0.3|normal|500|-|மூணு லட்ச
+4-7|n|content|0.4|normal|600|happy|நிலா
+8-9|n|a want awakening|0.3|normal|400|-|
+10-11|n|impressed by the price|0.3|normal|600|-|நாப்பது லட்ச
+12-14|n|imagining|0.4|normal|450|-|
+15|arun|playful daydream|0.5|normal|700|happy|
+16|n|she notices|0.2|normal|350|-|
+17|nandhini|light question|0.3|normal|450|-|
+18|arun|eager, smiling|0.4|normal|500|happy|
+19|nandhini|gentle, searching question|0.5|slow|1100|-|மத்தவங்க
+20-21|n|it stays with him|0.5|slow|700|-|
+22-24|n|tender, with his daughter|0.6|normal|600|-|
+25-26|n|honest self questioning|0.5|slow|1000|-|
+27-29|n|clear decision|0.4|normal|500|-|
+30|n|firm conviction|0.6|slow|800|-|நிம்மதியை
+31|n|quiet resolve|0.4|normal|600|-|
+32|n|rule, clear and confident|0.6|slow|1200|-|நிம்மதியைத்
+33-34|n|warm advice|0.5|slow|900|-|
+## 10
+0-2|n|friendly daily routine|0.3|normal|450|-|
+3|n|noticing|0.3|slow|500|-|
+4|arun|kind, familiar concern|0.5|normal|600|-|
+5|murugan|worried, keeping his dignity|0.6|normal|700|sad|பன்னிரண்டாயிரம்
+6-8|n|quiet|0.2|normal|500|-|
+9-11|n|his own old pain returns|0.6|slow|700|sad|ஐந்தாயிரம்
+12|n|decision|0.3|normal|450|-|
+13|arun|warm, low-key generosity|0.5|normal|550|-|
+14|murugan|embarrassed, refusing|0.6|quick|550|-|
+15|arun|gentle, respectful insistence|0.6|normal|600|-|சங்கடப்படாதீங்க
+16-17|n|overwhelmed|0.6|slow|600|-|
+18|murugan|deep gratitude, voice full|0.8|slow|800|sad|
+19|n|a small smile|0.4|slow|700|-|
+20-23|n|humility|0.3|normal|500|-|
+24-25|n|the meaning of helping|0.6|slow|900|-|
+26|n|quiet resolve|0.4|normal|600|-|
+27|n|rule, clear and confident|0.6|slow|700|-|மேலே
+28|n|the heart of the rule|0.7|slow|1200|-|சுயமரியாதையை
+## 11
+0-2|n|back to the party, reflective|0.4|normal|500|-|
+3-6|n|introducing the boy|0.2|normal|450|-|
+7|n|here it comes|0.3|normal|350|-|
+8|mama|nosy, loud|0.5|normal|450|-|
+9|prakash|shy, small voice|0.4|slow|500|-|
+10|mama|belittling, showing off Arun|0.7|normal|600|-|என்னத்துக்கு ஆகும்
+11-12|n|discomfort|0.5|slow|600|sad|
+13-16|n|the same scene again|0.6|slow|500|-|அதே
+17-18|n|then and now|0.6|slow|900|-|
+19|arun|firm, respectful interruption|0.6|normal|800|-|
+20|n|all eyes|0.3|normal|500|-|
+21|arun|honest, standing with the boy|0.5|normal|450|-|
+22|arun|controlled, firm, still respectful|0.7|normal|700|-|ஊக்கப்படுத்தணும்
+23|mama|defensive, brushing off|0.4|quick|550|-|
+24|arun|quiet strength|0.6|slow|900|-|மனசுல
+25-26|n|silence, then kindness|0.5|slow|700|-|
+27|arun|warm encouragement|0.7|normal|900|happy|நான் இருக்கேன்
+28-29|n|longing, moving|0.7|slow|900|-|
+## 12
+0-2|n|private, tender|0.4|normal|600|-|முதல் தீபாவளிக்கு
+3|amma|soft, unsure|0.5|slow|500|-|
+4|n|looking|0.3|slow|500|-|
+5|arun|gentle smile, surprised|0.4|normal|600|-|
+6|amma|regret, confessing|0.7|slow|700|sad|
+7|n|silence|0.3|slow|700|-|
+8|amma|understanding at last|0.7|slow|700|sad|
+9|amma|asking forgiveness|0.8|slow|900|sad|
+10-11|n|seeing her|0.5|slow|500|-|
+12|arun|loving, easing her guilt|0.6|normal|900|-|அதுவே எனக்குப் போதும்
+13|n|her blessing|0.5|slow|700|-|
+14-15|n|honest inner question|0.6|slow|800|-|
+16-17|n|choosing peace|0.7|slow|900|-|நிம்மதியா
+## 13
+0-2|n|bright morning|0.3|normal|450|-|
+3|nila|curious child|0.5|normal|500|-|
+4|arun|easy, affectionate|0.4|normal|500|-|
+5|nila|innocent question|0.5|normal|800|-|
+6|n|tender|0.4|normal|500|-|
+7|arun|patient father, warm|0.6|normal|700|-|
+8|n|she understands|0.2|normal|350|-|
+9|nila|checking|0.5|normal|450|-|
+10|arun|gentle certainty|0.5|slow|700|-|மதிக்கணும்
+11-13|n|joy|0.5|normal|700|happy|
+14|n|lesson|0.6|slow|1000|-|
+## 14
+0-2|n|years flowing, fond|0.4|normal|600|-|
+3-6|n|contentment|0.4|normal|600|-|
+7-9|n|everyday, then curiosity|0.3|normal|450|-|
+10-11|n|the discovery|0.5|slow|700|-|பதினாலாயிரத்து
+12-13|n|a warm smile|0.4|normal|500|-|
+14|nandhini|affectionate teasing|0.4|normal|500|happy|
+15|n|showing it|0.2|normal|350|-|
+16|arun|fond|0.4|normal|500|-|
+17|n|shared smile|0.3|normal|350|-|
+18|nandhini|amused|0.5|normal|450|happy|
+19|arun|simple, warm|0.3|normal|500|-|
+20|n|drifting back|0.4|slow|700|-|
+21-24|n|memories one by one|0.6|slow|700|-|
+25|n|turning to her|0.3|normal|500|-|
+26|arun|quiet, mature|0.5|slow|600|-|
+27|nandhini|gentle|0.3|slow|600|-|
+28|arun|humble honesty|0.6|slow|900|-|
+29|arun|the meaning of his life|0.8|slow|900|-|சின்ன ஆளா
+30|arun|at peace|0.6|slow|1200|-|
+31-33|n|stillness together|0.6|slow|900|-|
+## 15
+0|n|turning to the listener|0.4|normal|500|-|
+1-4|n|including everyone|0.4|normal|450|-|
+5|n|promise of what matters|0.5|slow|900|-|அஞ்சு
+6|n|rule one, clear|0.6|slow|500|-|
+7-8|n|remembering the old chair|0.6|slow|1300|-|மதிக்கக்
+9|n|rule two, clear|0.6|slow|500|-|
+10-13|n|remembering the night study, hopeful|0.5|normal|1300|-|
+14|n|rule three, clear|0.6|slow|500|-|
+15-18|n|remembering the accounts, practical|0.4|normal|1300|-|
+19|n|rule four, clear|0.6|slow|500|-|
+20-23|n|remembering the car and his daughter, warm|0.5|slow|1300|-|மனநிம்மதி
+24|n|rule five, clear|0.6|slow|500|-|
+25|n|dignity|0.7|slow|600|-|சுயமரியாதையை
+26-29|n|remembering Murugan, generous|0.6|normal|1500|-|
+30-34|n|hope building|0.6|normal|600|happy|
+35-36|n|serious, sincere|0.7|slow|700|-|
+37-39|n|urging kindness|0.7|slow|900|-|
+40|n|the conclusion, rising|0.8|slow|600|-|
+41|n|inspiring, settled|0.9|slow|1500|-|உண்மையான வெற்றி

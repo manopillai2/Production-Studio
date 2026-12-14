@@ -1,1 +1,1 @@
-Scene 3 v1: beats 07 (alone on the chair) and 08 (chair and packet) failed the body check (duplicate man, ghost figures) and are being redrawn; they are added here when they pass. Tries: ../work/v1, v1b, v1c.
+Scene 3 v1: 8 beats, all body-checked (beat 07 and 08 are the redraws). Tries: ../work/v1, v1b, v1c

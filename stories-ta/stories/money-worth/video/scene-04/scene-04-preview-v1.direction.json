@@ -1,0 +1,81 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "after Diwali, Satish and Arun on the office stair landing"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 1,
+   "camera": "hold",
+   "note": "Satish speaks encouragingly (value is not salary)"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "line": 2,
+   "camera": "pan-left",
+   "note": "Arun looks at him; 14,500 now, the others earn more (same place, new camera)"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 3,
+   "camera": "push-in",
+   "note": "night: Arun begins his notebook"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 4,
+   "camera": "push-in",
+   "note": "rule number 1 in the notebook"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "he reads it back with a small calm smile"
+  }
+ ],
+ "built": "2026-12-12T04:44:25.827Z",
+ "seconds": 62.1,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 9.68,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 9.68,
+   "to": 19.79,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-01.png",
+   "from": 19.79,
+   "to": 35.37,
+   "camera": "pan-left"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 35.37,
+   "to": 42.39,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 42.39,
+   "to": 48.86,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 48.86,
+   "to": 62.1,
+   "camera": "push-in"
+  }
+ ]
+}

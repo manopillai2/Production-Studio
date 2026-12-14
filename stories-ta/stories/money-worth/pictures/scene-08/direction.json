@@ -1,0 +1,99 @@
+{
+ "tail": 1.4,
+ "pictures": [
+  {
+   "file": "r2/asleep.png",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/phone-rings.png",
+   "at": "திடீர்னு உன்னோட போன்",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "at": "அருண் அப்பாவுக்கு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/on-call.png",
+   "at": "என்னம்மா ஆச்சு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/both-up.png",
+   "at": "நீ வேகமா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hospital.png",
+   "at": "அப்பாவுக்கு உடனடியா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/reassures.png",
+   "at": "அம்மா நீங்க காசைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/nandhini-support.png",
+   "at": "நம்ம அவசரத்துக்காக",
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "at": "நீ ரெண்டு லட்ச",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/sends.png",
+   "at": "ஒரு காலத்துல",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/recovering.png",
+   "at": "சிகிச்சை முடிஞ்சு",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/two-alone.png",
+   "at": "ஒரு நாள் ரெண்டு",
+   "camera": "pull-out"
+  },
+  {
+   "file": "r2/father-asks.png",
+   "at": "அருண் முன்னாடி",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/father-confess.png",
+   "at": "உன்னை உன்னோட அண்ணன்கூட",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/sorry.png",
+   "at": "என்னை மன்னிச்சிடுப்பா",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/hands.png",
+   "at": "நீ அப்பாவோட கையைப்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/smiles-it-away.png",
+   "at": "என்னப்பா இதெல்லாம்",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/silence.png",
+   "at": "அப்பா உன்னோட கையை",
+   "camera": "push-in"
+  },
+  {
+   "file": "r2/peace.png",
+   "at": "சில நேரம் வாழ்க்கையில",
+   "camera": "pull-out"
+  }
+ ]
+}

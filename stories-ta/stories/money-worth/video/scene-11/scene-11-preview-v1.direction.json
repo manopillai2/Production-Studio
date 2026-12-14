@@ -1,0 +1,117 @@
+{
+ "tail": 1.6,
+ "pictures": [
+  {
+   "file": "v1/beat-01.png",
+   "line": 0,
+   "camera": "push-in",
+   "note": "Father's 70th birthday; a young man sits beside Arun"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "line": 2,
+   "camera": "push-in",
+   "note": "the uncle asks him about his salary"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "line": 5,
+   "camera": "push-in",
+   "note": "people laugh; Prakash lowers his head"
+  },
+  {
+   "file": "../scene-01/v6/beat-10.png",
+   "line": 6,
+   "camera": "pull-out",
+   "note": "eight years ago, Arun on that chair (picture from Scene 1)"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 7,
+   "camera": "hold",
+   "note": "'uncle, one minute'"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 8,
+   "camera": "push-in",
+   "note": "he tells everyone he also started at 14,500"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "line": 10,
+   "camera": "pan-right",
+   "note": "the uncle says he was only joking"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "line": 12,
+   "camera": "pull-out",
+   "note": "nobody speaks"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "line": 13,
+   "camera": "push-in",
+   "note": "his hand on Prakash's shoulder"
+  }
+ ],
+ "built": "2026-12-12T05:11:30.325Z",
+ "seconds": 114.4,
+ "timing": [
+  {
+   "file": "v1/beat-01.png",
+   "from": 0,
+   "to": 20.23,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-02.png",
+   "from": 20.23,
+   "to": 37.42,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-03.png",
+   "from": 37.42,
+   "to": 42.52,
+   "camera": "push-in"
+  },
+  {
+   "file": "../scene-01/v6/beat-10.png",
+   "from": 42.52,
+   "to": 57.3,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 57.3,
+   "to": 60.94,
+   "camera": "hold"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 60.94,
+   "to": 78.94,
+   "camera": "push-in"
+  },
+  {
+   "file": "v1/beat-04.png",
+   "from": 78.94,
+   "to": 87.45,
+   "camera": "pan-right"
+  },
+  {
+   "file": "v1/beat-05.png",
+   "from": 87.45,
+   "to": 93.72,
+   "camera": "pull-out"
+  },
+  {
+   "file": "v1/beat-06.png",
+   "from": 93.72,
+   "to": 114.4,
+   "camera": "push-in"
+  }
+ ]
+}
