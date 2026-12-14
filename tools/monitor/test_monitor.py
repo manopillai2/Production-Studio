@@ -8,6 +8,7 @@ import time
 import unittest
 
 import core
+import titles
 
 
 class Decide(unittest.TestCase):
@@ -34,6 +35,45 @@ class Decide(unittest.TestCase):
 
     def test_never_leaves_everything_paused(self):
         self.assertEqual(self.run_("", "bc", 95), ([], "b"))
+
+
+    def test_paused_job_dragged_to_top_swaps_in(self):
+        self.assertEqual(core.decide(["b", "a"], {"a", "b"}, {"b"}, 82, 85, 90, 78), ([], "b"))
+        self.assertEqual(core.decide(["b", "a"], {"a", "b"}, {"b"}, 93, 85, 90, 78), (["a"], "b"))
+
+    def test_reorder_among_lower_jobs_swaps_them(self):
+        self.assertEqual(core.decide(["a", "c", "b"], {"a", "b", "c"}, {"c"}, 87, 85, 90, 78), (["b"], "c"))
+
+
+class StatusAndOrder(unittest.TestCase):
+    def test_categories(self):
+        c = core.category
+        self.assertEqual(c("busy", False, False, False, False, None), "progress")
+        self.assertEqual(c("shell", True, False, False, False, "completed"), "progress")
+        self.assertEqual(c("shell", False, False, False, False, "review"), "review")
+        self.assertEqual(c("waiting", False, False, False, False, None), "command")
+        self.assertEqual(c("idle", False, False, False, False, "needs_you"), "command")
+        self.assertEqual(c("idle", False, False, False, False, "completed"), "completed")
+        self.assertEqual(c("busy", True, True, False, False, None), "paused")
+        self.assertEqual(c("idle", False, False, False, False, "running"), "progress")
+
+    def test_drag_keeps_other_sessions_in_place(self):
+        self.assertEqual(core.reorder(["done", "a", "b", "x", "c"], ["a", "b", "c"], "c", 0),
+                         ["done", "c", "a", "x", "b"])
+
+    def test_owner_prompts_only(self):
+        entry = lambda c, **k: dict(type="user", message={"content": c}, **k)
+        self.assertEqual(core.owner_prompt(entry("Make the poster")), "Make the poster")
+        self.assertEqual(core.owner_prompt(entry("[Verse 1] May your Christmas")), "[Verse 1] May your Christmas")
+        for not_typed in ("Tool loaded.", "<cross-session-message>hi", "Workspace manager check (x)"):
+            self.assertEqual(core.owner_prompt(entry(not_typed)), "", not_typed)
+        self.assertEqual(core.owner_prompt(entry("skill text", isMeta=True)), "")
+        self.assertEqual(core.owner_prompt(entry([{"type": "tool_result", "content": "x"}])), "")
+
+    def test_title_reply(self):
+        got = titles.parse_answer('```json\n{"title": "Tamil story audio redo", "state": "odd"}\n```')
+        self.assertEqual((got["title"], got["state"]), ("Tamil story audio redo", "review"))
+        self.assertIsNone(titles.parse_answer("sorry"))
 
 
 class Suspend(unittest.TestCase):
@@ -74,6 +114,24 @@ class HoldAndRelease(unittest.TestCase):
             self.assertEqual(core.load_state()["held"], {})
         finally:
             p.kill()
+
+
+class Detached(unittest.TestCase):
+    def test_job_is_traced_by_its_session_id(self):
+        sid = "11111111-2222-3333-4444-555555555555"
+        p = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(20)"], creationflags=core.NO_WINDOW,
+                             env=dict(os.environ, CLAUDE_CODE_SESSION_ID=sid))
+        try:
+            time.sleep(0.5)
+            self.assertEqual(core.session_of(p.pid, core.times(p.pid)[0]), sid)
+            procs = {p.pid: (0, "python.exe")}  # parent gone, as after a detached shell
+            jobs = core.find_jobs(procs, [{"sessionId": sid, "pid": 1}], own_pid=0)
+            self.assertEqual([j[0] for j in jobs[sid]], [p.pid])
+        finally:
+            p.kill()
+
+    def test_normal_browser_is_never_a_job(self):
+        self.assertFalse(core.headless_browser(0, {0: (0, "msedge.exe")}))
 
 
 class Reading(unittest.TestCase):

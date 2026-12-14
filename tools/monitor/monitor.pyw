@@ -8,9 +8,12 @@ import tkinter as tk
 import tkinter.font as tkfont
 
 import core
+import titles
 
 BG, CARD, EDGE, TEXT, DIM = "#15171c", "#20232b", "#2f3440", "#e8eaf0", "#9aa1b1"
 GREEN, AMBER, RED, BLUE, GREY = "#4cc38a", "#e5a54b", "#ef6461", "#6ea8fe", "#6b7280"
+COLOURS = {"progress": GREEN, "paused": AMBER, "command": RED, "review": BLUE, "completed": GREY}
+SECTIONS = ("ACTIVE  (your priority order)", "DONE, WAITING FOR YOU", "COMPLETED")
 
 
 class App:
@@ -22,10 +25,11 @@ class App:
         self.f_title = tkfont.Font(family="Segoe UI", size=10, weight="bold")
         self.f_body = tkfont.Font(family="Segoe UI", size=9)
         self.f_small = tkfont.Font(family="Segoe UI", size=8)
+        self.f_badge = tkfont.Font(family="Segoe UI", size=7, weight="bold")
 
         root.title("Session Monitor")
         root.configure(bg=BG)
-        root.geometry(f"{px(430)}x{px(620)}-{px(12)}+{px(12)}")
+        root.geometry(f"{px(480)}x{px(620)}-{px(12)}+{px(12)}")
         root.minsize(px(340), px(120))
         root.attributes("-topmost", monitor.state["topmost"])
 
@@ -40,6 +44,10 @@ class App:
             tk.Checkbutton(bar, text=text, variable=var, command=cmd, bg=BG, fg=DIM, selectcolor=CARD,
                            activebackground=BG, activeforeground=TEXT, font=self.f_small, bd=0,
                            highlightthickness=0).pack(side="left")
+        self.smart = tk.BooleanVar(value=monitor.state["smart"])
+        tk.Checkbutton(bar, text="Smart titles", variable=self.smart, command=self.set_smart, bg=BG, fg=DIM,
+                       selectcolor=CARD, activebackground=BG, activeforeground=TEXT, font=self.f_small, bd=0,
+                       highlightthickness=0).pack(side="left")
         self.mini = tk.Button(bar, text="Small", command=self.toggle_compact, bg=CARD, fg=TEXT, bd=0,
                               font=self.f_small, padx=px(8))
         self.mini.pack(side="right")
@@ -97,40 +105,34 @@ class App:
                 h.create_rectangle(x0, y - px(4), x0 + (x1 - x0) * val / 100, y + px(4), fill=col, width=0)
                 h.create_text(x1 + px(8), y, text=f"{val:.0f}%  {extra}", anchor="w", fill=TEXT, font=self.f_small)
 
-    def lines(self, row, rank):
-        """(text, font, colour) lines of one card."""
-        info, open_ = row["info"], row["id"] in self.expanded
-        out = [(f"{rank}.  {row['name']}", self.f_title, TEXT)]
-        state = row["status_text"]
-        colour = {"busy": GREEN, "shell": BLUE, "waiting": RED, "closed": RED, "idle": GREY}.get(row["status"], DIM)
+    def lines(self, row):
+        """(text, font, colour) lines of one card, under its title."""
+        info, open_, kind = row["info"], row["id"] in self.expanded, row["category"]
+        step = info.get("doing", "")
+        sub = row["name"]
+        if kind == "progress" and step:
+            sub += "  ·  now: " + (step if open_ else core.clean(step, 60))
+        out = [(sub, self.f_small, DIM)]
         if row["waiting_for"]:
-            state += f": answer the {row['waiting_for']} in its window"
+            out.append((f"Answer the {row['waiting_for']} in its window", self.f_body, RED))
+        elif row["stalled"] or row["closed"]:
+            out.append((row["status_text"] + (" (right-click to reopen)" if row["closed"] else ""), self.f_body, RED))
         if row["held"]:
-            state, colour = "ON HOLD (paused to protect memory)", AMBER
-            if row["mode"] == "hold":
-                state = "ON HOLD (by you)"
-        if row["mode"] == "run":
-            state += "  ·  never held"
-        if row["stalled"]:
-            colour = RED
-        out.append((state, self.f_body, colour))
+            out.append(("Paused by you" if row["mode"] == "hold" else "Paused to protect memory", self.f_body, AMBER))
         for job in row["jobs"]:
             out.append(("▶ " + job, self.f_body, BLUE))
-        now = info.get("doing") if row["status"] in ("busy", "shell", "waiting") else info.get("said")
-        if now:
-            out.append((("Now: " if row["status"] != "idle" else "Last: ") + (now if open_ else core.clean(now, 90)),
-                        self.f_body, TEXT))
-        if row["note"]:
-            out.append((f"{row['note']['text']}  ({row['note']['at']})", self.f_body, DIM))
-        if info.get("asked"):
-            out.append(("You asked: " + (info["asked"] if open_ else core.clean(info["asked"], 80)), self.f_small, DIM))
-        if open_ and info.get("summary"):
-            out.append(("Summary: " + info["summary"], self.f_small, DIM))
-        if open_ and info.get("doing") and row["status"] == "idle":
-            out.append(("Last step: " + info["doing"], self.f_small, DIM))
-        if self.compact:
-            out = out[:2] + [l for l in out[2:] if l[0].startswith("▶")]
-        return out, colour
+        if not self.compact:
+            if row["detail"]:
+                out.append((row["detail"], self.f_body, TEXT))
+            if row["mode"] == "run":
+                out.append(("Never paused (your choice)", self.f_small, DIM))
+            if open_ and info.get("asked"):
+                out.append(("You asked: " + info["asked"], self.f_small, DIM))
+            if open_ and info.get("said"):
+                out.append(("Last reply: " + info["said"], self.f_small, DIM))
+            if open_ and step:
+                out.append(("Last step: " + step, self.f_small, DIM))
+        return out
 
     def draw(self):
         if not self.data:
@@ -139,12 +141,29 @@ class App:
         c, px = self.canvas, self.px
         c.delete("all")
         w = c.winfo_width()
-        y, self.cards = px(2), []
-        for rank, row in enumerate(self.data["rows"], 1):
-            lines, colour = self.lines(row, rank)
-            tag = f"card{rank - 1}"
-            top, ty = y, y + px(6)
-            for text, font, fill in lines:
+        y, self.cards, section, rank = px(2), [], None, 0
+        for i, row in enumerate(self.data["rows"]):
+            group, kind = core.GROUP[row["category"]], row["category"]
+            if group != section:
+                section = group
+                c.create_text(px(8), y + px(2), text=SECTIONS[group], anchor="nw", fill=DIM, font=self.f_small)
+                y += px(20)
+            tag, colour = f"card{i}", COLOURS[kind]
+            top = y
+            # status badge at the right edge
+            badge = c.create_text(w - px(14), top + px(8), text=core.LABELS[kind], anchor="ne", fill=BG,
+                                  font=self.f_badge, tags=tag)
+            bx0, by0, bx1, by1 = c.bbox(badge)
+            pill = c.create_rectangle(bx0 - px(6), by0 - px(2), bx1 + px(4), by1 + px(2), fill=colour, width=0, tags=tag)
+            c.tag_lower(pill, badge)
+            number = ""
+            if group == 0:
+                rank += 1
+                number = f"{rank}.  "
+            item = c.create_text(px(20), top + px(6), text=number + row["title"], font=self.f_title, fill=TEXT,
+                                 anchor="nw", width=max(px(120), bx0 - px(34)), tags=tag)
+            ty = max(c.bbox(item)[3], by1) + px(2)
+            for text, font, fill in self.lines(row):
                 item = c.create_text(px(20), ty, text=text, font=font, fill=fill, anchor="nw",
                                      width=w - px(34), tags=tag)
                 ty = c.bbox(item)[3] + px(1)
@@ -158,11 +177,13 @@ class App:
         if not self.cards:
             c.create_text(w / 2, px(30), text="No Claude sessions are open", fill=DIM, font=self.f_body)
         c.configure(scrollregion=(0, 0, w, max(y, c.winfo_height())))
-        working = sum(r["status"] == "busy" for r in self.data["rows"])
-        held = sum(r["held"] for r in self.data["rows"])
-        need = sum(r["status"] in ("waiting", "closed") or r["stalled"] for r in self.data["rows"])
-        tail = self.mon.log[-1] if self.mon.log else "Drag a card to change priority · click for detail · right-click for actions"
-        self.foot.config(text=f"{working} working · {held} on hold · {need} need you\n{tail}")
+        count = lambda *k: sum(r["category"] in k for r in self.data["rows"])
+        tail = self.mon.log[-1] if self.mon.log else "Drag an active card to change priority · click for detail · right-click for actions"
+        if self.mon.titler and self.mon.titler.error:
+            tail = self.mon.titler.error
+        self.foot.config(text=f"{count('progress')} in progress · {count('paused')} paused · "
+                              f"{count('command')} need your command · {count('review')} your turn · "
+                              f"{count('completed')} completed\n{tail}")
 
     # ----- mouse -----
     def card_at(self, y):
@@ -189,9 +210,11 @@ class App:
         c.move(tag, 0, y - d["y"])
         c.tag_raise(tag)
         d["y"] = y
-        d["to"] = sum(1 for k, (top, bottom, *_) in enumerate(self.cards) if k != d["i"] and (top + bottom) / 2 < y)
+        # a card only moves among cards of its own group
+        group = core.GROUP[self.cards[d["i"]][2]["category"]]
+        others = [card for k, card in enumerate(self.cards) if k != d["i"] and core.GROUP[card[2]["category"]] == group]
+        d["to"] = sum(1 for top, bottom, *_ in others if (top + bottom) / 2 < y)
         c.delete("drop")
-        others = [card for k, card in enumerate(self.cards) if k != d["i"]]
         line = others[d["to"]][0] - self.px(3) if d["to"] < len(others) else others[-1][1] + self.px(3) if others else y
         c.create_line(self.px(6), line, c.winfo_width() - self.px(6), line, fill=BLUE, width=self.px(3), tags="drop")
 
@@ -201,16 +224,17 @@ class App:
             return
         sid = self.cards[d["i"]][2]["id"]
         if d["moved"]:
-            ids = [card[2]["id"] for card in self.cards]
-            ids.remove(sid)
-            ids.insert(d["to"], sid)
+            row = self.cards[d["i"]][2]
+            group = core.GROUP[row["category"]]
+            ids = [card[2]["id"] for card in self.cards if core.GROUP[card[2]["category"]] == group]
             order = self.mon.state["order"]
-            self.mon.state["order"] = ids + [s for s in order if s not in ids]
-            core.save_state(self.mon.state)
-            byid = {r["id"]: r for r in self.data["rows"]}
-            self.data["rows"] = [byid[s] for s in ids]
-            self.mon.last_step = 0
-            self.mon.note(f"Priority changed: {byid[sid]['name']} is now {d['to'] + 1}")
+            new = core.reorder(order, ids, sid, d["to"])
+            if new != order:
+                self.mon.state["order"] = new
+                core.save_state(self.mon.state)
+                self.data["rows"].sort(key=lambda r: (core.GROUP[r["category"]], new.index(r["id"])))
+                self.mon.last_step = 0  # apply the new priority on the next reading
+                self.mon.note(f"Priority changed: {row['title']}")
         else:
             self.expanded ^= {sid}
         self.draw()
@@ -252,6 +276,10 @@ class App:
         self.mon.state["auto"] = self.auto.get()
         core.save_state(self.mon.state)
 
+    def set_smart(self):
+        self.mon.state["smart"] = self.smart.get()
+        core.save_state(self.mon.state)
+
     def set_top(self):
         self.mon.state["topmost"] = self.top.get()
         self.root.attributes("-topmost", self.top.get())
@@ -260,7 +288,7 @@ class App:
     def toggle_compact(self):
         self.compact = not self.compact
         self.mini.config(text="Full" if self.compact else "Small")
-        self.root.geometry(f"{self.px(430)}x{self.px(360 if self.compact else 620)}")
+        self.root.geometry(f"{self.px(480)}x{self.px(360 if self.compact else 620)}")
         self.draw()
 
     def close(self):
@@ -272,14 +300,14 @@ class App:
 def main():
     if "--snapshot" in sys.argv:  # print what the window would show; changes nothing
         sys.stdout.reconfigure(encoding="utf-8")
-        mon = core.Monitor(act=False)
+        mon = core.Monitor(act=False, titler=titles.Titler(ask=lambda *a, **k: None))  # cached titles only
         core.cpu_percent()
         time.sleep(0.5)
         mon.gpu = core.gpu()
         d = mon.tick()
         print(f"memory {d['mem']['ram']:.0f}% cpu {d['cpu']:.0f}% gpu {d['gpu']}")
         for n, r in enumerate(d["rows"], 1):
-            print(f"{n}. {r['name']} [{r['status_text']}] jobs={r['jobs']}")
+            print(f"{n}. [{core.LABELS[r['category']]}] {r['title']}  (session: {r['name']}) jobs={r['jobs']}")
             print(f"     doing: {r['info'].get('doing')}\n     asked: {r['info'].get('asked')}")
         return
     ctypes.windll.kernel32.CreateMutexW(None, False, "BunnyMeadowSessionMonitor")
@@ -290,7 +318,7 @@ def main():
     except Exception:
         pass
     root = tk.Tk()
-    mon = core.Monitor()
+    mon = core.Monitor(titler=titles.Titler())
     try:
         App(root, mon)
         root.mainloop()

@@ -12,7 +12,6 @@ import time
 HOME = os.path.expanduser("~/.claude")
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(HERE, "state.json")
-NOTES_FILE = os.path.join(HERE, "notes.json")  # optional plain-English summaries written by a manager session
 NO_WINDOW = 0x08000000
 
 k32 = C.WinDLL("kernel32", use_last_error=True)
@@ -21,6 +20,7 @@ k32.OpenProcess.restype = W.HANDLE
 k32.OpenProcess.argtypes = [W.DWORD, W.BOOL, W.DWORD]
 k32.CloseHandle.argtypes = [W.HANDLE]
 k32.CreateToolhelp32Snapshot.restype = W.HANDLE
+k32.ReadProcessMemory.argtypes = [W.HANDLE, C.c_void_p, C.c_void_p, C.c_size_t, C.POINTER(C.c_size_t)]
 ntdll.NtSuspendProcess.argtypes = [W.HANDLE]
 ntdll.NtResumeProcess.argtypes = [W.HANDLE]
 ntdll.NtQueryInformationProcess.argtypes = [W.HANDLE, C.c_int, C.c_void_p, W.ULONG, C.POINTER(W.ULONG)]
@@ -83,6 +83,44 @@ def command_line(pid):
                 text = C.wstring_at(u.Buffer, u.Length // 2)
     k32.CloseHandle(h)
     return text
+
+
+_session_of = {}  # (pid, created) -> session id ('' when none)
+
+
+def session_of(pid, created):
+    """CLAUDE_CODE_SESSION_ID from the process's own environment. Claude gives it to everything it starts, so a job
+    whose parent shell has exited can still be traced. Only that one variable is kept."""
+    key = (pid, created)
+    if key not in _session_of:
+        _session_of[key] = _read_session_id(pid)
+    return _session_of[key]
+
+
+def _read_session_id(pid):
+    h = k32.OpenProcess(0x0410, False, pid)  # query information + read memory
+    if not h:
+        return ""
+
+    def read(address, size):
+        buf, got = C.create_string_buffer(size), C.c_size_t(0)
+        ok = k32.ReadProcessMemory(W.HANDLE(h), C.c_void_p(address), buf, size, C.byref(got))
+        return buf.raw[:got.value] if ok else b""
+
+    try:
+        basic = (C.c_void_p * 6)()  # PROCESS_BASIC_INFORMATION; [1] is the PEB address (64-bit Windows)
+        if ntdll.NtQueryInformationProcess(h, 0, basic, C.sizeof(basic), None) != 0 or not basic[1]:
+            return ""
+        params = int.from_bytes(read(basic[1] + 0x20, 8), "little")
+        env = int.from_bytes(read(params + 0x80, 8), "little") if params else 0
+        size = int.from_bytes(read(params + 0x3F0, 8), "little") if env else 0
+        if not 0 < size < 1_000_000:
+            return ""
+        block = read(env, size).decode("utf-16-le", "replace")
+        m = re.search(r"(?:^|\0)CLAUDE_CODE_SESSION_ID=([0-9a-f-]{36})", block)
+        return m.group(1) if m else ""
+    finally:
+        k32.CloseHandle(h)
 
 
 def set_suspended(pid, created, suspend):
@@ -167,8 +205,31 @@ def plain_step(tool, what):
     return f"{tool} {what}".strip()
 
 
+# things that arrive as "user" text but were not typed by the owner
+NOT_THE_OWNER = ("<", "[Request interrupted", "[Cross-session", "[Artifact", "[Image", "Tool loaded", "Workspace manager check",
+                 "This session is being continued", "Base directory for this skill", "Caveat:", "Another Claude session")
+
+
+def owner_prompt(entry):
+    """The text the owner typed in this transcript entry, or ''."""
+    if entry.get("isMeta") or entry.get("isCompactSummary"):
+        return ""
+    if entry.get("type") == "attachment":
+        a = entry.get("attachment") or {}
+        content = a.get("prompt") if a.get("type") == "queued_command" else None
+    else:
+        content = (entry.get("message") or {}).get("content")
+    if isinstance(content, list):
+        if any(isinstance(b, dict) and b.get("type") == "tool_result" for b in content):
+            return ""
+        content = " ".join(b.get("text", "") for b in content if isinstance(b, dict) and b.get("type") == "text")
+    text = re.sub(r"<(pasted_content|system-reminder)[^>]*>.*?</\1[^>]*>", " ", str(content or ""), flags=re.S).strip()
+    return "" if not text or text.startswith(NOT_THE_OWNER) else clean(text, 700)
+
+
 def parse_transcript(lines):
-    info = {"title": "", "asked": "", "doing": "", "said": "", "summary": "", "memory_error": False}
+    info = {"title": "", "asked": "", "doing": "", "said": "", "summary": "", "memory_error": False,
+            "prompts": [], "reply": ""}
     error_age = 99
     for line in lines:
         try:
@@ -182,11 +243,16 @@ def parse_transcript(lines):
             info["title"] = d.get("aiTitle", "")
         elif kind == "last-prompt":
             p = d.get("lastPrompt", "")
-            if not p.lstrip().startswith(("<", "[", "Workspace manager check")):
+            if not p.lstrip().startswith(NOT_THE_OWNER):
                 info["asked"] = clean(p)
         elif kind == "system" and d.get("subtype") == "away_summary":
             info["summary"] = clean(d.get("content"), 300)
-        elif kind in ("assistant", "user"):
+        elif kind in ("assistant", "user", "attachment"):
+            if kind != "assistant":
+                typed = owner_prompt(d)
+                if typed and typed not in info["prompts"][-1:]:
+                    info["prompts"].append(typed)
+                    info["asked"] = clean(typed)
             content = (d.get("message") or {}).get("content")
             if not isinstance(content, list):
                 continue
@@ -195,6 +261,7 @@ def parse_transcript(lines):
                     continue
                 if kind == "assistant" and b.get("type") == "text" and b.get("text", "").strip():
                     info["said"] = clean(b["text"])
+                    info["reply"] = b["text"].strip()[-1200:]
                     error_age += 1
                 elif kind == "assistant" and b.get("type") == "tool_use":
                     i = b.get("input") or {}
@@ -225,11 +292,16 @@ def transcript_info(session_id):
             f.seek(max(0, st.st_size - tail))
             lines = f.read().decode("utf-8", "replace").splitlines()
         info = parse_transcript([ln for ln in lines if not ln.startswith('{"type":"api-request')])
-        if (info["doing"] and info["asked"]) or tail >= st.st_size or old:
+        if (info["doing"] and info["prompts"]) or tail >= st.st_size or old:
             break
     if old:  # a long reply can push the title or question out of the tail: keep the earlier value
-        for k in ("title", "asked", "summary", "doing", "said"):
+        for k in ("title", "asked", "summary", "doing", "said", "reply"):
             info[k] = info[k] or old[1].get(k, "")
+        earlier = [p for p in old[1].get("prompts", []) if p not in info["prompts"]]
+        info["prompts"] = earlier + info["prompts"]
+    if not info["prompts"] and info["asked"]:
+        info["prompts"] = [info["asked"]]
+    info["prompts"] = info["prompts"][-5:]
     _cache[path] = (key, info)
     return info
 
@@ -249,6 +321,11 @@ def helpers(session_id):
     return sorted(out)
 
 
+def clean_env():
+    """Environment for a claude we start ourselves: drop the variables of whichever session launched the monitor."""
+    return {k: v for k, v in os.environ.items() if not k.upper().startswith("CLAUDE") or k.upper() == "CLAUDE_CONFIG_DIR"}
+
+
 def read_sessions(procs):
     out = []
     for rec in glob.glob(os.path.join(HOME, "sessions", "*.json")):
@@ -256,7 +333,7 @@ def read_sessions(procs):
             r = json.load(open(rec, encoding="utf-8"))
         except Exception:
             continue
-        if r.get("pid") not in procs or "claude" not in procs[r["pid"]][1]:
+        if r.get("pid") not in procs or "claude" not in procs[r["pid"]][1] or str(r.get("entrypoint")).startswith("sdk"):
             continue
         out.append(r)
     return out
@@ -315,31 +392,76 @@ def describe_job(cmd, exe, titles):
     return f"Script {m.group(1)}" if m else None
 
 
+BROWSERS = ("msedge.exe", "chrome.exe")
+
+
+def headless_browser(pid, procs):
+    """True only for a render browser. A normal browser window the owner is using must never be held."""
+    for _ in range(6):
+        if pid not in procs or procs[pid][1] not in BROWSERS:
+            return False
+        if "--headless" in command_line(pid):
+            return True
+        pid = procs[pid][0]
+    return False
+
+
 def find_jobs(procs, sessions, own_pid):
-    """{sessionId: [(pid, created, cpu_seconds, exe, cmd)]} for work started through a session's shell."""
+    """{sessionId: [(pid, created, cpu_seconds, exe, cmd)]} for work a session started."""
     kids = {}
     for pid, (ppid, _) in procs.items():
         kids.setdefault(ppid, []).append(pid)
     session_pids = {s["pid"] for s in sessions}
-    result = {}
+    result = {s["sessionId"]: [] for s in sessions}
+    seen = set()
+
+    def job(pid):
+        exe = procs[pid][1]
+        cmd, t = command_line(pid), times(pid)
+        if not t or PROTECTED.search(cmd) or (exe in BROWSERS and not headless_browser(pid, procs)):
+            return None
+        return pid, t[0], t[1], exe, cmd
+
+    # 1. through the process tree: anything below a shell that belongs to the session
     for s in sessions:
-        found, stack, seen = [], [(k, False) for k in kids.get(s["pid"], [])], set()
+        stack = [(k, False) for k in kids.get(s["pid"], [])]
         while stack:
             pid, under_shell = stack.pop()
             if pid in seen or pid in session_pids or pid == own_pid:
                 continue
             seen.add(pid)
             exe = procs[pid][1]
-            protected = False
             if under_shell and exe in JOB_EXES:
-                cmd, t = command_line(pid), times(pid)
-                protected = bool(PROTECTED.search(cmd))
-                if t and not protected:
-                    found.append((pid, t[0], t[1], exe, cmd))
-            if not protected:
-                stack += [(k, under_shell or exe in SHELLS) for k in kids.get(pid, [])]
-        result[s["sessionId"]] = found
+                if PROTECTED.search(command_line(pid)):
+                    # a server: leave it and everything it starts alone
+                    seen.update(_below(pid, kids))
+                    continue
+                found = job(pid)
+                if found:
+                    result[s["sessionId"]].append(found)
+            stack += [(k, under_shell or exe in SHELLS) for k in kids.get(pid, [])]
+
+    # 2. detached jobs (the parent shell has exited): trace them by the session id they carry
+    for pid, (_, exe) in procs.items():
+        if pid in seen or pid in session_pids or pid == own_pid or exe not in JOB_EXES:
+            continue
+        t = times(pid)
+        sid = session_of(pid, t[0]) if t else ""
+        if sid in result:
+            found = job(pid)
+            if found:
+                result[sid].append(found)
     return result
+
+
+def _below(pid, kids):
+    out, stack = set(), list(kids.get(pid, []))
+    while stack:
+        p = stack.pop()
+        if p not in out:
+            out.add(p)
+            stack += kids.get(p, [])
+    return out
 
 
 def job_labels(job_procs, titles):
@@ -357,17 +479,52 @@ def decide(order, running, held, level, high, critical, resume):
     Returns (ids_to_hold, id_to_release_or_None). The highest-priority job is never held."""
     ranked = [s for s in order if s in running or s in held]
     active = [s for s in ranked if s not in held]
+    waiting = [s for s in ranked if s in held]
+    first_waits = bool(ranked) and ranked[0] in held  # e.g. the owner just dragged a paused job to the top
     if level >= critical:
-        return active[1:], (ranked[0] if ranked and not active else None)
+        if first_waits or (ranked and not active):
+            return active, ranked[0]
+        return active[1:], None
     if level >= high:
+        if waiting and active and ranked.index(waiting[0]) < ranked.index(active[-1]):
+            return [active[-1]], waiting[0]  # priority changed: swap them
         return (active[-1:] if len(active) > 1 else []), None
-    if ranked and (level <= resume or not active):
-        waiting = [s for s in ranked if s in held]
-        return [], (waiting[0] if waiting else None)
+    if waiting and (level <= resume or not active or first_waits):
+        return [], waiting[0]
+    if waiting and active and ranked.index(waiting[0]) < ranked.index(active[-1]):
+        return [active[-1]], waiting[0]
     return [], None
 
 
-DEFAULTS = {"order": [], "modes": {}, "held": {}, "known": {}, "auto": True, "topmost": True,
+# ---------- status and order ----------
+LABELS = {"progress": "IN PROGRESS", "paused": "PAUSED", "command": "NEEDS YOUR COMMAND",
+          "review": "DONE · YOUR TURN", "completed": "COMPLETED ✓"}
+GROUP = {"progress": 0, "paused": 0, "command": 0, "review": 1, "completed": 2}
+
+
+def category(status, has_jobs, held, stalled, closed, label_state):
+    """label_state is the titler's reading of an idle session: running, needs_you, review, completed or None."""
+    if held:
+        return "paused"
+    if closed or stalled or status == "waiting":
+        return "command"
+    if status == "busy" or has_jobs:
+        return "progress"
+    return {"needs_you": "command", "completed": "completed", "running": "progress"}.get(label_state, "review")
+
+
+def reorder(order, group_ids, dragged, to):
+    """Move one session within its group; every other session keeps its place in the saved priority."""
+    ids = [s for s in group_ids if s != dragged]
+    ids.insert(max(0, min(to, len(ids))), dragged)
+    slots = sorted(order.index(s) for s in group_ids)
+    out = list(order)
+    for slot, sid in zip(slots, ids):
+        out[slot] = sid
+    return out
+
+
+DEFAULTS = {"order": [], "modes": {}, "held": {}, "known": {}, "auto": True, "topmost": True, "smart": True,
             "high": 85, "critical": 90, "resume": 78}
 
 
@@ -387,12 +544,18 @@ def save_state(state):
     os.replace(tmp, STATE_FILE)
 
 
+def core_title(prompts, name):
+    """Title when no model label exists: the newest request, shortened."""
+    return clean(prompts[-1], 70) if prompts else name
+
+
 class Monitor:
     """One tick() reads everything, applies holds/releases and returns rows for the window."""
 
     STEP_SECONDS = 12  # at most one automatic change per step, so memory readings can settle
 
-    def __init__(self, act=True):
+    def __init__(self, act=True, titler=None):
+        self.titler = titler
         self.state = load_state()
         self.act = act  # False = look only, never suspend (used by --snapshot)
         self.gpu = None
@@ -442,11 +605,6 @@ class Monitor:
                 st["order"].append(sid)
 
         titles = _episode_titles({s["cwd"] for s in sessions} | {os.path.dirname(os.path.dirname(HERE))})
-        try:
-            notes = json.load(open(NOTES_FILE, encoding="utf-8"))
-        except Exception:
-            notes = {}
-
         rows = {}
         for sid, s in live.items():
             info = transcript_info(sid)
@@ -456,7 +614,7 @@ class Monitor:
             rows[sid] = {"id": sid, "name": name, "status": status, "cwd": s.get("cwd", ""),
                          "status_text": "Stopped: memory error" if stalled else STATUS_TEXT.get(status, status),
                          "waiting_for": s.get("waitingFor", ""), "info": info, "jobs": job_labels(jobs[sid], titles) + helpers(sid),
-                         "note": notes.get(sid), "stalled": bool(stalled), "closed": False}
+                         "stalled": bool(stalled), "closed": False}
             st["known"][sid] = {"name": name, "cwd": s.get("cwd", ""), "status": status, "seen": now,
                                 "level": round(level), "asked": info.get("asked", "")}
 
@@ -466,7 +624,7 @@ class Monitor:
                 continue
             if k["status"] in ("busy", "shell") and now - k["seen"] < 86400:
                 rows[sid] = {"id": sid, "name": k["name"], "status": "closed", "cwd": k["cwd"],
-                             "status_text": "Closed while working", "waiting_for": "", "jobs": [], "note": notes.get(sid),
+                             "status_text": "Closed while working", "waiting_for": "", "jobs": [],
                              "info": {"asked": k.get("asked", "")}, "stalled": False, "closed": True}
                 if (st["auto"] and self.act and k["level"] >= st["critical"] and not k.get("reopened")
                         and level <= st["resume"]):
@@ -489,7 +647,20 @@ class Monitor:
         for sid, row in rows.items():
             row["held"] = sid in st["held"]
             row["mode"] = st["modes"].get(sid, "auto")
-        ordered = [rows[s] for s in st["order"] if s in rows]
+            busy = row["status"] == "busy" or bool(row["jobs"])
+            label = None
+            if self.titler:
+                if st["smart"] and not row["closed"]:
+                    context = f"Session name (may be out of date): {row['name']}\nRunning now: {', '.join(row['jobs']) or 'nothing'}\n"
+                    self.titler.want(sid, row["info"].get("prompts", []), row["info"].get("reply", ""), busy, context)
+                label = self.titler.get(sid)
+            prompts = row["info"].get("prompts") or []
+            row["title"] = label["title"] if label else core_title(prompts, row["name"])
+            row["detail"] = label["detail"] if label else ""
+            # a reading made while it was still working says nothing about how the turn ended
+            state = label["state"] if label and not label.get("working") else None
+            row["category"] = category(row["status"], bool(row["jobs"]), row["held"], row["stalled"], row["closed"], state)
+        ordered = sorted((rows[s] for s in st["order"] if s in rows), key=lambda r: GROUP[r["category"]])
         return {"rows": ordered, "mem": mem, "level": level, "cpu": cpu_percent(), "gpu": self.gpu}
 
     def govern(self, jobs, rows, level, now):
@@ -545,7 +716,7 @@ class Monitor:
         prompt = ("The session monitor reopened you after your work stopped. Continue only the work you were already "
                   "asked to do. This is not approval for any 4K render, publishing or new version.")
         subprocess.Popen(["cmd", "/k", "claude", "--resume", sid, prompt], cwd=k["cwd"],
-                         creationflags=subprocess.CREATE_NEW_CONSOLE)
+                         env=clean_env(), creationflags=subprocess.CREATE_NEW_CONSOLE)
         k["reopened"] = True
         self.note(f"Reopened: {k['name']}")
         save_state(self.state)

@@ -6,13 +6,23 @@ Start: double-click `Start Monitor.cmd`.
 
 | Do this | Result |
 |---|---|
-| Drag a card up or down | Changes priority (saved) |
+| Drag an active card up or down | Changes priority (saved) |
 | Click a card | Full text of what it is doing and what you asked |
 | Right-click a card | Hold now, never hold, automatic, reopen |
 | Small | Shorter window: names, status, jobs |
 
+## Status and titles
+Each card has a badge on the right: **In progress**, **Paused**, **Needs your command**, **Done · your turn** or
+**Completed**. Active cards come first in your order; "your turn" cards go below them and completed cards last. A session
+that starts working again returns to its saved place.
+
+"Smart titles" asks Claude Haiku to name the newest request and to judge how a finished turn ended. It runs only when a
+session gets a new request or finishes a turn, sends the last few requests and the end of the last reply, and uses a
+little of your plan's usage. Untick it to use the newest request's first words instead.
+
 ## Holding jobs
 Memory = the higher of RAM use and committed memory. Only jobs a session started from its shell are held
+(traced through the process tree, or by the session id they carry when detached; normal browser windows never)
 (renders, speech, encoding, headless browsers). Sessions, servers and MCP tools are never held.
 
 - 85% or more: the lowest-priority job is paused (one step every 12 s).
@@ -27,5 +37,4 @@ permission prompts. A session closed while working gets a "Reopen" action; it re
 was critical when it vanished.
 
 Change the limits in `state.json` (`high`, `critical`, `resume`).
-`notes.json` holds optional plain-English titles written by a manager session.
 Check: `python test_monitor.py`; `python monitor.pyw --snapshot` prints what it sees and changes nothing.
