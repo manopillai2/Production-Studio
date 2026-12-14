@@ -1,0 +1,552 @@
+"""Session monitor core (Windows, standard library only): reads Claude sessions, processes and resources,
+and holds (suspends) lower-priority jobs when memory gets tight. No window code here, so it can be tested."""
+import ctypes as C
+import ctypes.wintypes as W
+import glob
+import json
+import os
+import re
+import subprocess
+import time
+
+HOME = os.path.expanduser("~/.claude")
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(HERE, "state.json")
+NOTES_FILE = os.path.join(HERE, "notes.json")  # optional plain-English summaries written by a manager session
+NO_WINDOW = 0x08000000
+
+k32 = C.WinDLL("kernel32", use_last_error=True)
+ntdll = C.WinDLL("ntdll")
+k32.OpenProcess.restype = W.HANDLE
+k32.OpenProcess.argtypes = [W.DWORD, W.BOOL, W.DWORD]
+k32.CloseHandle.argtypes = [W.HANDLE]
+k32.CreateToolhelp32Snapshot.restype = W.HANDLE
+ntdll.NtSuspendProcess.argtypes = [W.HANDLE]
+ntdll.NtResumeProcess.argtypes = [W.HANDLE]
+ntdll.NtQueryInformationProcess.argtypes = [W.HANDLE, C.c_int, C.c_void_p, W.ULONG, C.POINTER(W.ULONG)]
+
+QUERY_LIMITED, SUSPEND_RESUME = 0x1000, 0x0800
+
+
+# ---------- processes ----------
+class PROCESSENTRY32(C.Structure):
+    _fields_ = [("dwSize", W.DWORD), ("cntUsage", W.DWORD), ("th32ProcessID", W.DWORD),
+                ("th32DefaultHeapID", C.c_size_t), ("th32ModuleID", W.DWORD), ("cntThreads", W.DWORD),
+                ("th32ParentProcessID", W.DWORD), ("pcPriClassBase", W.LONG), ("dwFlags", W.DWORD),
+                ("szExeFile", W.WCHAR * 260)]
+
+
+class UNICODE_STRING(C.Structure):
+    _fields_ = [("Length", W.USHORT), ("MaximumLength", W.USHORT), ("Buffer", C.c_void_p)]
+
+
+def list_processes():
+    """{pid: (parent_pid, exe_name_lower)}"""
+    snap = k32.CreateToolhelp32Snapshot(0x2, 0)
+    e = PROCESSENTRY32()
+    e.dwSize = C.sizeof(e)
+    out = {}
+    ok = k32.Process32FirstW(W.HANDLE(snap), C.byref(e))
+    while ok:
+        out[e.th32ProcessID] = (e.th32ParentProcessID, e.szExeFile.lower())
+        ok = k32.Process32NextW(W.HANDLE(snap), C.byref(e))
+    k32.CloseHandle(snap)
+    return out
+
+
+def times(pid):
+    """(creation_time, cpu_seconds) or None. Creation time guards against reused process ids."""
+    h = k32.OpenProcess(QUERY_LIMITED, False, pid)
+    if not h:
+        return None
+    c, x, kt, ut = W.FILETIME(), W.FILETIME(), W.FILETIME(), W.FILETIME()
+    ok = k32.GetProcessTimes(W.HANDLE(h), C.byref(c), C.byref(x), C.byref(kt), C.byref(ut))
+    k32.CloseHandle(h)
+    if not ok:
+        return None
+    val = lambda f: (f.dwHighDateTime << 32) | f.dwLowDateTime
+    return val(c), (val(kt) + val(ut)) / 1e7
+
+
+def command_line(pid):
+    h = k32.OpenProcess(QUERY_LIMITED, False, pid)
+    if not h:
+        return ""
+    size = W.ULONG(0)
+    ntdll.NtQueryInformationProcess(h, 60, None, 0, C.byref(size))
+    text = ""
+    if size.value:
+        buf = C.create_string_buffer(size.value)
+        if ntdll.NtQueryInformationProcess(h, 60, buf, size, C.byref(size)) == 0:
+            u = UNICODE_STRING.from_buffer(buf)
+            if u.Buffer:
+                text = C.wstring_at(u.Buffer, u.Length // 2)
+    k32.CloseHandle(h)
+    return text
+
+
+def set_suspended(pid, created, suspend):
+    """Suspend or resume one process, only if it is still the same process. Returns success."""
+    t = times(pid)
+    if not t or t[0] != created:
+        return False
+    h = k32.OpenProcess(SUSPEND_RESUME, False, pid)
+    if not h:
+        return False
+    status = (ntdll.NtSuspendProcess if suspend else ntdll.NtResumeProcess)(h)
+    k32.CloseHandle(h)
+    return status == 0
+
+
+# ---------- resources ----------
+class MEMSTAT(C.Structure):
+    _fields_ = [("dwLength", W.DWORD), ("dwMemoryLoad", W.DWORD), ("ullTotalPhys", C.c_ulonglong),
+                ("ullAvailPhys", C.c_ulonglong), ("ullTotalPageFile", C.c_ulonglong),
+                ("ullAvailPageFile", C.c_ulonglong), ("ullTotalVirtual", C.c_ulonglong),
+                ("ullAvailVirtual", C.c_ulonglong), ("ullAvailExtendedVirtual", C.c_ulonglong)]
+
+
+def memory():
+    m = MEMSTAT()
+    m.dwLength = C.sizeof(m)
+    k32.GlobalMemoryStatusEx(C.byref(m))
+    ram = 100 * (1 - m.ullAvailPhys / m.ullTotalPhys)
+    commit = 100 * (1 - m.ullAvailPageFile / m.ullTotalPageFile)
+    return {"ram": ram, "commit": commit, "free_gb": m.ullAvailPhys / 2**30}
+
+
+_cpu_last = None
+
+
+def cpu_percent():
+    global _cpu_last
+    i, kt, ut = W.FILETIME(), W.FILETIME(), W.FILETIME()
+    k32.GetSystemTimes(C.byref(i), C.byref(kt), C.byref(ut))
+    val = lambda f: (f.dwHighDateTime << 32) | f.dwLowDateTime
+    now = (val(i), val(kt) + val(ut))
+    prev, _cpu_last = _cpu_last, now
+    if not prev or now[1] == prev[1]:
+        return 0.0
+    return max(0.0, min(100.0, 100 * (1 - (now[0] - prev[0]) / (now[1] - prev[1]))))
+
+
+def gpu():
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used,memory.total",
+                              "--format=csv,noheader,nounits"], capture_output=True, text=True,
+                             timeout=5, creationflags=NO_WINDOW).stdout.splitlines()[0]
+        util, used, total = (float(x) for x in out.split(","))
+        return {"util": util, "vram": 100 * used / total}
+    except Exception:
+        return None
+
+
+# ---------- sessions ----------
+MEMORY_ERROR = re.compile(r"heap out of memory|CUDA out of memory|std::bad_alloc|\bMemoryError\b|Cannot allocate memory|"
+                          r"\bENOMEM\b|not enough memory resources|paging file is too small", re.I)
+STATUS_TEXT = {"busy": "Working", "idle": "Idle", "shell": "Background task running", "waiting": "NEEDS YOU"}
+
+
+def clean(text, limit=220):
+    text = re.sub(r"<[^>]{1,60}>", " ", str(text or ""))
+    text = re.sub(r"[*`#|>]+", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text if len(text) <= limit else text[:limit - 1].rstrip() + "…"
+
+
+def plain_step(tool, what):
+    """One readable phrase for a tool call."""
+    if tool in ("Bash", "PowerShell", "Agent") and what:
+        return what
+    verb = {"Read": "Reading", "Edit": "Editing", "Write": "Writing", "Grep": "Searching for", "Glob": "Finding files"}.get(tool)
+    if verb:
+        return f"{verb} {what}".strip()
+    if tool.startswith("mcp__"):
+        parts = tool.split("__")
+        return f"Using {parts[1].replace('-', ' ').replace('_', ' ')}: {parts[-1].replace('_', ' ')}"
+    return f"{tool} {what}".strip()
+
+
+def parse_transcript(lines):
+    info = {"title": "", "asked": "", "doing": "", "said": "", "summary": "", "memory_error": False}
+    error_age = 99
+    for line in lines:
+        try:
+            d = json.loads(line)
+        except Exception:
+            continue
+        kind = d.get("type")
+        if d.get("isSidechain"):
+            continue
+        if kind == "ai-title":
+            info["title"] = d.get("aiTitle", "")
+        elif kind == "last-prompt":
+            p = d.get("lastPrompt", "")
+            if not p.lstrip().startswith(("<", "[", "Workspace manager check")):
+                info["asked"] = clean(p)
+        elif kind == "system" and d.get("subtype") == "away_summary":
+            info["summary"] = clean(d.get("content"), 300)
+        elif kind in ("assistant", "user"):
+            content = (d.get("message") or {}).get("content")
+            if not isinstance(content, list):
+                continue
+            for b in content:
+                if not isinstance(b, dict):
+                    continue
+                if kind == "assistant" and b.get("type") == "text" and b.get("text", "").strip():
+                    info["said"] = clean(b["text"])
+                    error_age += 1
+                elif kind == "assistant" and b.get("type") == "tool_use":
+                    i = b.get("input") or {}
+                    what = i.get("description") or os.path.basename(str(i.get("file_path", ""))) or i.get("pattern") or ""
+                    info["doing"] = clean(plain_step(b.get("name", ""), str(what)))
+                    error_age += 1
+                elif b.get("type") == "tool_result" and b.get("is_error") and MEMORY_ERROR.search(json.dumps(b.get("content"))):
+                    error_age = 0
+    info["memory_error"] = error_age < 4
+    return info
+
+
+_cache = {}
+
+
+def transcript_info(session_id):
+    hits = glob.glob(os.path.join(HOME, "projects", "*", session_id + ".jsonl"))
+    if not hits:
+        return {}
+    path = hits[0]
+    st = os.stat(path)
+    key = (st.st_mtime, st.st_size)
+    old = _cache.get(path)
+    if old and old[0] == key:
+        return old[1]
+    for tail in (600_000, 8_000_000):  # request dumps can be huge: look further back only when needed
+        with open(path, "rb") as f:
+            f.seek(max(0, st.st_size - tail))
+            lines = f.read().decode("utf-8", "replace").splitlines()
+        info = parse_transcript([ln for ln in lines if not ln.startswith('{"type":"api-request')])
+        if (info["doing"] and info["asked"]) or tail >= st.st_size or old:
+            break
+    if old:  # a long reply can push the title or question out of the tail: keep the earlier value
+        for k in ("title", "asked", "summary", "doing", "said"):
+            info[k] = info[k] or old[1].get(k, "")
+    _cache[path] = (key, info)
+    return info
+
+
+def helpers(session_id):
+    """Descriptions of this session's helper agents that wrote something in the last two minutes."""
+    out = []
+    for path in glob.glob(os.path.join(HOME, "projects", "*", session_id, "subagents", "agent-*.jsonl")):
+        try:
+            if time.time() - os.path.getmtime(path) > 120:
+                continue
+            meta = json.load(open(path[:-6] + ".meta.json", encoding="utf-8"))
+        except Exception:
+            continue
+        if not meta.get("finished"):
+            out.append("Helper: " + clean(meta.get("description") or meta.get("agentType"), 60))
+    return sorted(out)
+
+
+def read_sessions(procs):
+    out = []
+    for rec in glob.glob(os.path.join(HOME, "sessions", "*.json")):
+        try:
+            r = json.load(open(rec, encoding="utf-8"))
+        except Exception:
+            continue
+        if r.get("pid") not in procs or "claude" not in procs[r["pid"]][1]:
+            continue
+        out.append(r)
+    return out
+
+
+# ---------- jobs ----------
+JOB_EXES = ("python.exe", "pythonw.exe", "node.exe", "ffmpeg.exe", "msedge.exe", "chrome.exe", "blender.exe")
+SHELLS = ("bash.exe", "powershell.exe", "pwsh.exe", "cmd.exe")
+# Long-running servers and tools that must never be held.
+PROTECTED = re.compile(r"vite|concurrently|npm-cli|server\.mjs|src[\\/]index\.js|mcp|monitor\.pyw|comfy.*main\.py", re.I)
+
+
+def _episode_titles(cwd_roots):
+    titles = {}
+    for root in cwd_roots:
+        for d in glob.glob(os.path.join(root, "projects", "ep*-*")):
+            m = re.match(r"ep(\d+)-(.+)$", os.path.basename(d))
+            if m:
+                titles[int(m.group(1))] = m.group(2).replace("-", " ").title()
+    return titles
+
+
+def describe_job(cmd, exe, titles):
+    """A short human name for one process, or None when it is only a helper of another job."""
+    low = cmd.lower().replace("\\", "/")
+
+    def ep(pattern):
+        m = re.search(pattern, low)
+        if not m:
+            return ""
+        n = int(m.group(1))
+        return f", episode {n}" + (f" ({titles[n]})" if n in titles else "")
+
+    if "scene-voice" in low:
+        m = re.search(r"scene-voice\.mjs\"?\s+(\S+)\s+(\d+)", low)
+        return f"Tamil story voice: {m.group(1)}, section {m.group(2)}" if m else "Tamil story voice"
+    if "shorts-vertical" in low or "build-ep" in low:
+        return "Shorts render" + (ep(r"build-ep\d+\.mjs\"?\s+(\d+)") or ep(r"shorts-vertical[^ ]*\.mjs\"?\s+(\d+)") or ep(r"build-ep(\d+)"))
+    if "export" in low and ".mjs" in low:
+        return "Final video render" + ep(r"export[^ ]*\.mjs\"?\s+(\d+)")
+    if "preview.mjs" in low:
+        return "Preview render" + ep(r"preview\.mjs\"?\s+(\d+)")
+    if "check-all" in low:
+        return "Quality checks"
+    if "indicspeak" in low:
+        return "Tamil speech generation"
+    if "gate.py" in low:
+        return "Tamil voice quality check"
+    if exe == "ffmpeg.exe":
+        return "Video encoding"
+    if exe == "blender.exe":
+        return "Blender 3D work"
+    if exe in ("msedge.exe", "chrome.exe"):
+        return None if "--type=" in low else "Browser drawing video frames"
+    m = re.search(r"([\w.-]+\.(?:mjs|cjs|js|py))", low)
+    return f"Script {m.group(1)}" if m else None
+
+
+def find_jobs(procs, sessions, own_pid):
+    """{sessionId: [(pid, created, cpu_seconds, exe, cmd)]} for work started through a session's shell."""
+    kids = {}
+    for pid, (ppid, _) in procs.items():
+        kids.setdefault(ppid, []).append(pid)
+    session_pids = {s["pid"] for s in sessions}
+    result = {}
+    for s in sessions:
+        found, stack, seen = [], [(k, False) for k in kids.get(s["pid"], [])], set()
+        while stack:
+            pid, under_shell = stack.pop()
+            if pid in seen or pid in session_pids or pid == own_pid:
+                continue
+            seen.add(pid)
+            exe = procs[pid][1]
+            protected = False
+            if under_shell and exe in JOB_EXES:
+                cmd, t = command_line(pid), times(pid)
+                protected = bool(PROTECTED.search(cmd))
+                if t and not protected:
+                    found.append((pid, t[0], t[1], exe, cmd))
+            if not protected:
+                stack += [(k, under_shell or exe in SHELLS) for k in kids.get(pid, [])]
+        result[s["sessionId"]] = found
+    return result
+
+
+def job_labels(job_procs, titles):
+    seen = []
+    for pid, _, _, exe, cmd in sorted(job_procs, key=lambda p: p[1]):
+        label = describe_job(cmd, exe, titles)
+        if label and label not in seen:
+            seen.append(label)
+    return seen
+
+
+# ---------- governor ----------
+def decide(order, running, held, level, high, critical, resume):
+    """Pure decision. order: session ids, highest priority first. running/held: sets of ids with jobs.
+    Returns (ids_to_hold, id_to_release_or_None). The highest-priority job is never held."""
+    ranked = [s for s in order if s in running or s in held]
+    active = [s for s in ranked if s not in held]
+    if level >= critical:
+        return active[1:], (ranked[0] if ranked and not active else None)
+    if level >= high:
+        return (active[-1:] if len(active) > 1 else []), None
+    if ranked and (level <= resume or not active):
+        waiting = [s for s in ranked if s in held]
+        return [], (waiting[0] if waiting else None)
+    return [], None
+
+
+DEFAULTS = {"order": [], "modes": {}, "held": {}, "known": {}, "auto": True, "topmost": True,
+            "high": 85, "critical": 90, "resume": 78}
+
+
+def load_state():
+    state = json.loads(json.dumps(DEFAULTS))
+    try:
+        state.update(json.load(open(STATE_FILE, encoding="utf-8")))
+    except Exception:
+        pass
+    return state
+
+
+def save_state(state):
+    tmp = STATE_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=1)
+    os.replace(tmp, STATE_FILE)
+
+
+class Monitor:
+    """One tick() reads everything, applies holds/releases and returns rows for the window."""
+
+    STEP_SECONDS = 12  # at most one automatic change per step, so memory readings can settle
+
+    def __init__(self, act=True):
+        self.state = load_state()
+        self.act = act  # False = look only, never suspend (used by --snapshot)
+        self.gpu = None
+        self.last_step = 0
+        self.cpu_seen = {}  # sessionId -> (cpu_seconds, time it last advanced)
+        self.log = []
+
+    def note(self, text):
+        self.log = (self.log + [time.strftime("%H:%M ") + text])[-30:]
+
+    def hold(self, sid, jobs, name):
+        held = self.state["held"].get(sid, [])
+        have = {(p, c) for p, c in held}
+        for pid, created, *_ in jobs:
+            if (pid, created) not in have and set_suspended(pid, created, True):
+                held.append([pid, created])
+        if held:
+            if sid not in self.state["held"]:
+                self.note(f"Held: {name}")
+            self.state["held"][sid] = held
+            save_state(self.state)  # on disk at once, so a restart can always release them
+
+    def release(self, sid, name=""):
+        held = self.state["held"].pop(sid, [])
+        for pid, created in held:
+            set_suspended(pid, created, False)
+        if held:
+            self.note(f"Released: {name or sid[:8]}")
+            save_state(self.state)
+
+    def release_all(self):
+        for sid in list(self.state["held"]):
+            self.release(sid)
+
+    def tick(self):
+        st = self.state
+        procs = list_processes()
+        sessions = read_sessions(procs)
+        jobs = find_jobs(procs, sessions, os.getpid())
+        mem = memory()
+        level = max(mem["ram"], mem["commit"])
+        now = time.time()
+
+        live = {s["sessionId"]: s for s in sessions}
+        for sid in live:
+            if sid not in st["order"]:
+                st["order"].append(sid)
+
+        titles = _episode_titles({s["cwd"] for s in sessions} | {os.path.dirname(os.path.dirname(HERE))})
+        try:
+            notes = json.load(open(NOTES_FILE, encoding="utf-8"))
+        except Exception:
+            notes = {}
+
+        rows = {}
+        for sid, s in live.items():
+            info = transcript_info(sid)
+            name = s.get("name") or info.get("title") or sid[:8]
+            status = s.get("status", "?")
+            stalled = info.get("memory_error") and status == "idle"
+            rows[sid] = {"id": sid, "name": name, "status": status, "cwd": s.get("cwd", ""),
+                         "status_text": "Stopped: memory error" if stalled else STATUS_TEXT.get(status, status),
+                         "waiting_for": s.get("waitingFor", ""), "info": info, "jobs": job_labels(jobs[sid], titles) + helpers(sid),
+                         "note": notes.get(sid), "stalled": bool(stalled), "closed": False}
+            st["known"][sid] = {"name": name, "cwd": s.get("cwd", ""), "status": status, "seen": now,
+                                "level": round(level), "asked": info.get("asked", "")}
+
+        # sessions that disappeared while they were working can be reopened
+        for sid, k in list(st["known"].items()):
+            if sid in live:
+                continue
+            if k["status"] in ("busy", "shell") and now - k["seen"] < 86400:
+                rows[sid] = {"id": sid, "name": k["name"], "status": "closed", "cwd": k["cwd"],
+                             "status_text": "Closed while working", "waiting_for": "", "jobs": [], "note": notes.get(sid),
+                             "info": {"asked": k.get("asked", "")}, "stalled": False, "closed": True}
+                if (st["auto"] and self.act and k["level"] >= st["critical"] and not k.get("reopened")
+                        and level <= st["resume"]):
+                    self.reopen(sid)
+            else:
+                del st["known"][sid]
+                if sid in st["order"]:
+                    st["order"].remove(sid)
+                st["modes"].pop(sid, None)
+
+        # a held session that vanished, or whose processes ended
+        for sid in list(st["held"]):
+            st["held"][sid] = [[p, c] for p, c in st["held"][sid] if (times(p) or (None,))[0] == c]
+            if not st["held"][sid] or (sid not in live and self.act):
+                self.release(sid)
+
+        if self.act:
+            self.govern(jobs, rows, level, now)
+
+        for sid, row in rows.items():
+            row["held"] = sid in st["held"]
+            row["mode"] = st["modes"].get(sid, "auto")
+        ordered = [rows[s] for s in st["order"] if s in rows]
+        return {"rows": ordered, "mem": mem, "level": level, "cpu": cpu_percent(), "gpu": self.gpu}
+
+    def govern(self, jobs, rows, level, now):
+        st = self.state
+        name = lambda sid: rows.get(sid, {}).get("name", sid[:8])
+        # manual choices come first
+        for sid, mode in st["modes"].items():
+            if mode == "hold" and jobs.get(sid):
+                self.hold(sid, jobs[sid], name(sid))
+            elif mode == "run" and sid in st["held"]:
+                self.release(sid, name(sid))
+        if not st["auto"]:
+            for sid in list(st["held"]):
+                if st["modes"].get(sid) != "hold":
+                    self.release(sid, name(sid))
+            return
+
+        # processes started after a hold belong to the hold too
+        for sid in list(st["held"]):
+            if jobs.get(sid):
+                self.hold(sid, jobs[sid], name(sid))
+
+        # if nothing that is allowed to run has used any CPU for 90 s (e.g. it waits for a lock a held job owns), let one go
+        active = [s for s, j in jobs.items() if j and s not in st["held"]]
+        advanced = False
+        for sid in active:
+            total = sum(p[2] for p in jobs[sid])
+            old = self.cpu_seen.get(sid)
+            if not old or total > old[0] + 0.5:
+                self.cpu_seen[sid] = (total, now)
+            advanced |= now - self.cpu_seen[sid][1] < 90
+
+        if now - self.last_step < self.STEP_SECONDS:
+            return
+        running = {s for s, j in jobs.items() if j and st["modes"].get(s) not in ("hold", "run")}
+        held = {s for s in st["held"] if st["modes"].get(s) != "hold"}
+        order = [s for s in st["order"] if s in running or s in held]
+        to_hold, to_release = decide(order, running, held, level, st["high"], st["critical"], st["resume"])
+        if not to_release and held and active and not advanced and level < st["critical"]:
+            to_release = next((s for s in order if s in held), None)
+        for sid in to_hold:
+            self.hold(sid, jobs[sid], name(sid))
+        if to_release and to_release in st["held"]:
+            self.release(to_release, name(to_release))
+        if to_hold or to_release:
+            self.last_step = now
+
+    def reopen(self, sid):
+        """Open a closed or stalled session again in its own terminal window."""
+        k = self.state["known"].get(sid)
+        if not k or not os.path.isdir(k["cwd"]):
+            return False
+        prompt = ("The session monitor reopened you after your work stopped. Continue only the work you were already "
+                  "asked to do. This is not approval for any 4K render, publishing or new version.")
+        subprocess.Popen(["cmd", "/k", "claude", "--resume", sid, prompt], cwd=k["cwd"],
+                         creationflags=subprocess.CREATE_NEW_CONSOLE)
+        k["reopened"] = True
+        self.note(f"Reopened: {k['name']}")
+        save_state(self.state)
+        return True

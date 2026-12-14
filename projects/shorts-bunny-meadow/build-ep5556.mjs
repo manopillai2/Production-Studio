@@ -76,7 +76,7 @@ for (const s of list) {
     const plan = path.join(WORK, `plan-${s.id}.json`); fs.writeFileSync(plan, JSON.stringify({ shorts: s.segments.map(([x, y], i) => ({ id: `${s.id}-${i}`, start: x, end: y })) }));
     const clamp = s.clamp || [0, 1e9];
     // per-shot zoom/pan and first/last-shot hold, wrapped around the page's frame grabber (the engine is untouched)
-    const ev = `(()=>{window.__E._applyHq&&window.__E._applyHq();const F=${JSON.stringify(cfg.framing)};const C=${JSON.stringify(clamp)};const base=window.__shoot;window.__shoot=(ts,q)=>ts.map(t0=>{const t=Math.min(Math.max(t0,C[0]),C[1]);const E=window.__E;let k=0;for(let i=0;i<E.times.length;i++)if(t>=E.times[i].start-0.0001)k=i;const s=E.times[k];const [a,b,z=1,cy=0.5]=F[k]||[0.5,0.5,1];let u=Math.min(1,Math.max(0,((t-s.start)/(s.end-s.start)-0.12)/0.76));u=u*u*(3-2*u);const cx=a+(b-a)*u;const c=E.camera;c.zoom=z;c.setViewOffset(${PW},${PH},(cx-0.5)*(256/81)*z*${PW},(cy-0.5)*z*${PH},${PW},${PH});return base([t],q)[0];});return 1})()`;
+    const ev = `(()=>{window.__E._applyHq&&window.__E._applyHq();const F=${JSON.stringify(cfg.framing)};const C=${JSON.stringify(clamp)};const base=window.__shoot;window.__shoot=(ts,q)=>ts.map(t0=>{const t=Math.min(Math.max(t0,C[0]),C[1]);const E=window.__E;let k=0;for(let i=0;i<E.times.length;i++)if(t>=E.times[i].start-0.0001)k=i;const s=E.times[k];const [a,b,z0=1,cy0=0.5,cy1=cy0,z1=z0]=F[k]||[0.5,0.5,1];let u=Math.min(1,Math.max(0,((t-s.start)/(s.end-s.start)-0.12)/0.76));u=u*u*(3-2*u);const cx=a+(b-a)*u;const cy=cy0+(cy1-cy0)*u;const z=z0+(z1-z0)*u;const c=E.camera;c.zoom=z;c.setViewOffset(${PW},${PH},(cx-0.5)*(256/81)*z*${PW},(cy-0.5)*z*${PH},${PW},${PH});return base([t],q)[0];});return 1})()`;
     for (let attempt = 1; attempt <= 4; attempt++) {
       try {
         run('node', [path.join(ROOT, 'tools/render/shorts-vertical.mjs'), String(cfg.episode), '--plan', plan, '--eval', ev, '--out', path.join(WORK, 'frames'), '--size', `${PW}x${PH}`, '--fps', String(FPS), ...(FINAL ? ['--q', '0.97', '--approved', FOURK ? cfg.approved_4k_words : cfg.approved_words, ...(FOURK ? ['--approved-4k', cfg.approved_4k_words] : [])] : ['--q', '0.92'])], { env: { ...process.env, STUDIO_URL: process.env.STUDIO_URL || 'http://localhost:5201' }, stdio: ['ignore', 'inherit', 'inherit'], timeout: FOURK ? 3600000 : 420000 });
@@ -102,7 +102,7 @@ for (const s of list) {
     const words = l.text.split(/\s+/).filter(Boolean); const hash = crypto.createHash('md5').update(words.join('|')).digest('hex').slice(0, 10);
     const sheet = captionSheet(words, hash); const dur = (l.end - l.start) * (l.extra ? 1 : 0.9); const w = words.map(syl); const tot = w.reduce((a, b) => a + b, 0);
     inputs.push('-loop', '1', '-framerate', String(FPS), '-t', String(D), '-i', sheet); n++;
-    const a0 = li === 0 && !l.extra ? 0 : l.start - start; const lineEnd = Math.min(D, l.end - start + 0.1);
+    const a0 = li === 0 && !l.extra ? 0 : l.start - start; const next = ls[li + 1]; const lineEnd = Math.min(D, l.end - start + 0.1, next ? next.start - start - 0.001 : D);
     g.push(`[${n}:v]scale=${2 * PW}:-1,split=${words.length}${words.map((_, k) => `[s${li}_${k}]`).join('')}`);
     let acc = 0;
     words.forEach((_, k) => {
