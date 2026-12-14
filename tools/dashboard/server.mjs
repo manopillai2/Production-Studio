@@ -6,6 +6,8 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFile, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { makeTracker } from './tracker.mjs';
+import { makeYoutube } from './youtube.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const REG = path.join(ROOT, 'registry', 'RHYME-STATUS.md');
@@ -100,7 +102,8 @@ function discover(rows = []) {
   if (discCache && Date.now() - discAt < 5000) return discCache;
   const cov = COV(), act = {}, deliv = {}, untracked = [], prod = {}, fresh = [];
   const bump = (n, t) => { if (t > (act[n] || 0)) act[n] = t; };
-  const epRow = { ...cov.episodes };                       // episode number -> rhyme #
+  const known = new Set(rows.map((r) => +r['#']));
+  const epRow = Object.fromEntries(Object.entries(cov.episodes).filter(([, v]) => known.has(v)));   // episode number -> rhyme #
   const P = path.join(ROOT, 'projects'), LG = path.join(ROOT, 'logs');
   const names = new Set(fs.readdirSync(P, { withFileTypes: true }).filter((f) => f.isDirectory()).map((f) => f.name));
   try { for (const f of fs.readdirSync(LG, { withFileTypes: true })) if (f.isDirectory() && /^ep\d/i.test(f.name)) names.add(f.name); } catch {}
@@ -109,7 +112,7 @@ function discover(rows = []) {
     const fi = folderInfo(name);
     // every place this production writes to: its project folder, its log folder, the learnings of its episodes
     let t = Math.max(newest(path.join(P, name)), newest(path.join(LG, name)), ...fi.eps.map((e) => newest(path.join(LG, 'learnings', 'episode-' + e))), 0);
-    let n = cov.folders[name], auto = false;
+    let n = known.has(cov.folders[name]) ? cov.folders[name] : null, auto = false;
     if (!n) { n = matchRow(name, rows); auto = !!n; }
     if (n) {
       bump(n, t);
@@ -179,6 +182,34 @@ function claudeUsage() {
   const lastRun = runs.length ? runs[runs.length - 1].ts : null;
   return { today, limit, maxAgents, totals: t, hours, sessions, recent, lastRun, activeSessions: sessions.filter((x) => x.active).length, runningHelpers: runs.filter((r) => now - Date.parse(r.ts) < 2 * 60e3).length };
 }
+function findFile(dir, name, depth = 0) {
+  try {
+    const list = fs.readdirSync(dir, { withFileTypes: true });
+    if (list.some((e) => e.isFile() && e.name === name)) return path.join(dir, name);
+    for (const e of list) if (e.isDirectory() && depth < 3) { const hit = findFile(path.join(dir, e.name), name, depth + 1); if (hit) return hit; }
+  } catch {}
+  return null;
+}
+// returns the path to show for a row's Location, and notes on the row what differs from the register
+function onDisk(row, loc) {
+  let p = path.join(ROOT, loc);
+  const ex = loc.match(/^storage\/media\/exports\/(episode-\d+)\//);
+  if (ex && !fs.existsSync(p)) {
+    const hit = findFile(path.join(EXP, ex[1]), path.basename(p));
+    if (hit) { p = hit; row['Location'] = '`' + path.relative(ROOT, hit).split(path.sep).join('/') + '`'; row._moved = true; }
+  }
+  const pv = loc.match(/^(storage\/media\/previews\/episode-\d+)\/preview-v(\d+)\.mp4$/);
+  if (pv && (row['Status'] || '').toLowerCase() !== 'completed') {
+    let top = +pv[2];
+    try { for (const n of fs.readdirSync(path.join(ROOT, pv[1]))) { const m = n.match(/^preview-v(\d+)\.mp4$/); if (m) top = Math.max(top, +m[1]); } } catch {}
+    if (top > +pv[2]) {
+      const newer = pv[1] + '/preview-v' + top + '.mp4';
+      row['Latest version'] = 'Preview v' + top + ' (on disk; register says v' + pv[2] + ')';
+      row['Location'] = '`' + newer + '`'; p = path.join(ROOT, newer);
+    }
+  }
+  return p;
+}
 function parse() {
   const md = fs.readFileSync(REG, 'utf8');
   const sections = [];
@@ -192,7 +223,7 @@ function parse() {
     const row = {};
     header.forEach((h, i) => (row[h] = c[i] || ''));
     const loc = (row['Location'] || '').match(/`([^`]+)`/);
-    const p = loc && !/^https?:/.test(loc[1]) ? path.join(ROOT, loc[1]) : null;
+    const p = loc && !/^https?:/.test(loc[1]) ? onDisk(row, loc[1]) : null;
     if (p && fs.existsSync(p)) { const st = fs.statSync(p); row._exists = true; row._mtime = st.mtime.toISOString(); row._mb = st.isFile() ? +(st.size / 1048576).toFixed(1) : null; }
     else if (p) row._exists = false;
     enrich(row);
@@ -345,7 +376,7 @@ function shortsData() {
       const ok = files.find((f) => f.w); const w = ok?.w, h = ok?.h;
       versions.push({ key: vd.key, label: vd.label, size: w ? w + 'x' + h : null, files, mb: +files.reduce((a, f) => a + f.mb, 0).toFixed(1), last: files.map((f) => f.mtime).sort().pop() });
     }
-    const vnum = (k) => +(k.match(/\d+/)?.[0] || 0);
+    const vnum = (k) => +(k.match(/\d+/)?.[0] || 0) + (/final/i.test(k) ? 0.5 : 0); // "ep45-final" outranks "ep45-preview"; "v3-final" outranks "v3"
     versions.sort((a, b) => vnum(a.key) - vnum(b.key));
     const ver = (k) => versions.find((v) => v.key === k);
     const shorts = latest.shorts.map((s) => {
@@ -407,10 +438,12 @@ function workspaces() {
   return wsCache;
 }
 
+const tracker = makeTracker(ROOT);
+const youtube = makeYoutube(ROOT, PORT);
 const clients = new Set();
 let timer;
 let liveT;
-for (const d of ['logs', 'projects']) {
+for (const d of ['logs', 'projects', 'storage/media/previews', 'storage/media/exports', 'storage/media/shorts']) {
   try { fs.watch(path.join(ROOT, d), { recursive: true }, () => { clearTimeout(liveT); liveT = setTimeout(() => { discCache = null; clients.forEach((r) => r.write('data: change\n\n')); }, 1500); }); } catch {}
 }
 fs.watch(path.dirname(REG), (_e, f) => {
@@ -421,7 +454,14 @@ fs.watch(path.dirname(REG), (_e, f) => {
 setInterval(() => clients.forEach((r) => r.write(': ping\n\n')), 20000);
 
 http.createServer((req, res) => {
-  if (req.url === '/api/register') {
+  if (youtube(req, res)) return;
+  if (req.url === '/youtube.js') {
+    res.writeHead(200, { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' }); res.end(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'youtube.js')));
+  } else if (req.url === '/api/tracker' || req.url.startsWith('/api/notepad?')) {
+    tracker(req, res);
+  } else if (req.url === '/tracker.js') {
+    res.writeHead(200, { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' }); res.end(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'tracker.js')));
+  } else if (req.url === '/api/register') {
     try { res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(parse())); }
     catch (e) { res.writeHead(500); res.end(String(e)); }
   } else if (req.url === '/api/system') {

@@ -1,6 +1,8 @@
 {
   "_note": "Maps every production folder and episode number to its rhyme # in registry/RHYME-STATUS.md. The dashboard flags any folder or episode that is NOT listed here as UNTRACKED. Add a line here whenever a production is created (skill: track-production).",
   "folders": {
+    "ep55-we-three-kings": 14,
+    "ep56-joy-to-the-world": 15,
     "ep02-little-by-little-hq": 4,
     "ep25-27-little-by-little": 4,
     "ep03-ring-your-little-bells-hq": 3,
@@ -21,6 +23,9 @@
     "ep52-jolly-old-saint-nicholas": 11
   },
   "episodes": {
+    "55": 14,
+    "56": 15,
+    "31": 6,
     "1": 4,
     "2": 4,
     "3": 3,
