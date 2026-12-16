@@ -1,0 +1,21 @@
+{
+  "episode": 57,
+  "note": "Validation manifest for the frozen v3 build (server :5198). Only contact the ep 57 plan intends (Xmas57Props.js poses); none of the reviewed problems is declared. Hand holds come from the stage's own grab records automatically.",
+  "contacts": [
+    { "a": "pip", "aPart": "torso|forearm|upperarm|hand", "b": "bundleRed", "from": 59.8, "to": 86.5, "maxDepthCm": 3, "reason": "Pip hugs the red bundle to her chest (hug pose)" },
+    { "a": "teo", "aPart": "torso|forearm|upperarm|hand", "b": "bundleGreen", "from": 61.9, "to": 117.0, "maxDepthCm": 3, "reason": "Teo hugs / carries the green bundle against his chest" },
+    { "a": "ama", "aPart": "torso|forearm|upperarm|hand", "b": "bundleYellow", "from": 64.0, "to": 98.1, "maxDepthCm": 3, "reason": "Ama hugs / carries the yellow bundle" },
+    { "a": "nico", "aPart": "torso|forearm|upperarm|hand", "b": "bundleYellow", "from": 98.0, "to": 102.4, "maxDepthCm": 3, "reason": "Nico hugs the yellow bundle before passing it to Bea" },
+    { "a": "ono", "aPart": "torso|thigh|forearm|hand", "b": "bundleRed", "from": 88.3, "to": 185, "maxDepthCm": 6, "reason": "the red bundle is tucked into Mr Ono's coat pocket" },
+    { "a": "bea", "aPart": "torso|thigh|forearm|hand", "b": "bundleYellow", "from": 102.0, "to": 185, "maxDepthCm": 6, "reason": "the yellow bundle is tucked into Auntie Bea's pocket" },
+    { "a": "santa", "aPart": "thigh|torso|forearm|hand", "b": "bundleGreen", "from": 117.3, "to": 185, "maxDepthCm": 4, "reason": "the green bundle rests on Santa's knee, then hangs on his belt" },
+    { "a": "santa", "aPart": "torso", "b": "bell1|bell2|bell3|bell4", "from": 0, "to": 134, "maxDepthCm": 3, "reason": "the hand bells hang on Santa's belt until he unhooks them" },
+    { "a": "santa", "aPart": "thigh|torso|shin", "b": "set", "near": [-1.1, 0.4, 3.4], "radius": 1.0, "from": 109.0, "to": 140.0, "maxDepthCm": 3, "reason": "Santa sits on the bench" },
+    { "a": "broom", "b": "ground", "from": 0, "to": 82, "maxDepthCm": 3, "reason": "Mr Ono's broom bristles press on the snow while he sweeps" },
+    { "a": "wreath", "b": "set", "near": [-4.9, 0.9, -0.3], "radius": 0.6, "from": 8.6, "to": 185, "maxDepthCm": 2.5, "reason": "Bea's wreath hangs on her gate post (its hook sits on the post)" },
+    { "a": "deer", "aPart": "head|other", "b": "halfA", "from": 122.7, "to": 123.95, "maxDepthCm": 3, "reason": "Clover takes the cookie half in his mouth" },
+    { "a": "pup", "aPart": "head|other", "b": "halfB", "from": 122.9, "to": 123.95, "maxDepthCm": 3, "reason": "Biscuit takes the cookie half in his mouth" },
+    { "a": "lantern", "b": "set", "near": [-1.68, 0.36, 3.2], "radius": 0.5, "from": 117.3, "to": 185, "maxDepthCm": 2, "reason": "Granny's lantern stands on the bench seat" }
+  ],
+  "waivers": []
+}

@@ -1,6 +1,6 @@
-// Ep 57 shot list: PLAN.md marks and story (wins), PLAN-C camera grammar and light. Stores shots.json into episode 57.
+// Ep 57 shot list (v5: 40 shots, PLAN section 1; v2 origin): PLAN.md story, v2/PLAN-C-camera.md cameras and formations, v2/PLAN-B-performance.md exchange marks and dance bars. Stores shots.json into episode 57.
 //   DRY=1 node direction.mjs     count and gate the list, store nothing
-//   CHECK=1 node direction.mjs   plus an estimate of who is in each frame, from the PLAN marks (not the posed rigs)
+//   CHECK=1 node direction.mjs   plus a projection pre-check of faces, overlaps and lens clearance from the v2 plan marks (not the posed rigs)
 //   node direction.mjs           replace episode 57's shots through the studio API (:5197)
 import fs from 'node:fs';
 const B = process.env.STUDIO_URL || 'http://localhost:5197'; const EP = 57;
@@ -25,95 +25,51 @@ const lightAt = (t) => { const i = KEYS.findIndex((k) => k[0] > t); if (i < 0) r
 // ---------- shots ----------
 // [start, family, title, from, look, fov, extra]; extra: { to, look2, fov2, linear, env: [x,y,z], rate, shaft: [x,y,z, k] }
 const BELL = [0.8, 3.6, -12]; const LAMP1 = [-5.75, 1.55, -5.05]; const LAMP2 = [-4.9, 1.35, -0.35]; const ARCH = [-1.4, 2.1, -7.2]; const STAR = [0.8, 4.75, 1.6];
+// the glade family picture: front on, the arc of Xmas57.js with the lit tree at the right
+const FAM = [-1.15, 1.75, 10.7]; const FAMLOOK = [-1.15, 0.9, 4.5];
+// v5 (v5/PLAN.md section 1, register 15): 70 shots become 40; median 4.2 s, no interaction cut under 4 s, cuts kept at 34.0, 42.4 and 59.26
+// (time ellipses where props legitimately change place). Marks: v5 kitchen order west to east Teo (-0.74), Ama (0), Pip (0.74).
 const S = [
-  // intro: the village, the dough, the pinch, the rope
-  [0, 'H', 'crane down over the village in the snow', [7, 10, 9], [-3, 0.6, -6], 44, { to: [5.6, 7.4, 5.4], shaft: [6, 9, -20, 0.3] }],
-  [6, 'G', 'Granny brings the dough bowl to the table', [-0.2, 1.45, -8.3], [-0.9, 0.75, -12.3], 36, { to: [-0.35, 1.4, -8.8] }],
-  [9.4, 'W', 'the puppy trots in from the east', [-0.9, 1.3, -8.2], [1.9, 0.55, -11.3], 40],
-  [12, 'P', 'Teo pinches the dough and Granny sees', [-0.2, 1.15, -9.9], [-0.75, 0.82, -12.5], 33, { to: [-0.22, 1.13, -10.15] }],
-  [14.4, 'P', 'Pip steps to the bell rope', [2.55, 1.15, -10.4], [1.25, 0.75, -13.1], 36],
-  // R1: hello. one face per line, the bell on every Christmas
-  [16.22, 'C', 'Granny starts the wish', [-0.45, 1.25, -10.95], [-1.62, 1.22, -12.2], 30, { to: [-0.55, 1.25, -11.05] }],
-  [18.4, 'W', 'Pip pulls and the roof bell rings', [2.3, 1.0, -7.8], [1.0, 2.0, -12.7], 44],
-  [20.68, 'P', 'Teo and Ama wish, the bell again', [-0.15, 1.05, -10.3], [-0.33, 0.83, -13.0], 32, { to: [-0.17, 1.04, -10.6] }],
-  [23.72, 'W', 'the neighbours look up and wave', [2.6, 3.4, -1.6], [-4.4, 0.8, -4.6], 44],
-  // R2: to each other, one shape per line
-  [25.5, 'C', 'Ama cuts the heart', [-0.6, 1.15, -11.0], [-0.69, 0.86, -12.9], 31],
-  [28.45, 'C', 'Teo cuts the tree', [0.2, 1.05, -11.1], [0.05, 0.72, -12.9], 31],
-  [30.3, 'C', 'Pip cuts the star', [1.05, 1.1, -11.05], [0.84, 0.79, -12.9], 31],
-  [31.96, 'G', 'three shapes lifted to the lens', [0.05, 1.2, -9.3], [0.03, 0.78, -12.9], 34, { to: [0.05, 1.19, -9.55] }],
-  // cheer: into the oven, counting, the golden light
-  [34, 'G', 'Granny takes the tray to the oven', [0.1, 1.55, -8.9], [-0.7, 0.8, -12.8], 36],
-  [36.5, 'P', 'the tray slides in on cheer', [-1.05, 1.15, -10.75], [-1.6, 0.82, -13.2], 36, { to: [-1.07, 1.13, -10.95] }],
-  [38.5, 'G', 'the children count one two three', [0.25, 1.15, -9.75], [0.05, 0.8, -13.0], 34],
-  [40.6, 'I', 'shine bright, the golden cookies', [-0.55, 1.15, -12.2], [-1.75, 0.75, -13.2], 34, { to: [-0.72, 1.1, -12.34], env: [-1.3, 0.9, -13], rate: 4 }],
-  // R3: decorating, one child per line
-  [42.4, 'P', 'Ama dots the heart pink', [-1.15, 1.2, -10.55], [-0.66, 0.73, -12.65], 33],
-  [44.66, 'C', 'Teo squeezes green and licks his finger', [0.3, 1.0, -11.15], [0.05, 0.72, -12.85], 32],
-  [46.82, 'P', 'Pip drizzles the star yellow', [1.35, 1.2, -10.6], [0.8, 0.73, -12.65], 33],
-  [48.86, 'T', 'three iced cookies side by side', [0, 1.55, -11.75], [0, 0.48, -12.3], 36, { to: [0, 1.48, -11.78] }],
-  // chorus: laughter, love, the first star, everyone, joy
-  [50.88, 'C', 'icing on Teo’s nose, they laugh', [0.25, 0.98, -10.75], [-0.1, 0.77, -13.0], 31, { to: [0.22, 0.97, -11.0] }],
-  [53.08, 'S', 'Pip lifts the star to the first star', [0.6, 0.6, -10.4], [0.83, 1.05, -13.0], 40, { look2: [0.55, 2.0, -15.5], to: [0.6, 0.6, -10.5], shaft: [0.3, 3.6, -20, 0.3] }],
-  [55.02, 'G', 'Granny wishes everyone', [-0.4, 1.35, -8.9], [-0.55, 0.85, -12.7], 36, { to: [-0.42, 1.33, -9.1] }],
-  [57.5, 'C', 'Ama holds the heart to her chest', [-0.55, 1.05, -11.1], [-0.7, 0.9, -13.0], 30],
-  // R4: three bundles in counting order, the lantern, setting off
-  [59.26, 'P', 'Ama puts in the red bundle', [-0.35, 1.3, -9.9], [0.05, 0.7, -12.5], 34],
-  [62.0, 'P', 'Teo puts in the green bundle', [-0.38, 1.05, -9.93], [0.44, 0.73, -12.18], 33],
-  [64.0, 'P', 'Pip lifts the basket, Granny lights her lantern', [-1.28, 1.3, -6.8], [0.07, 0.95, -9.7], 40, { to: [-1.2, 1.3, -6.95] }],
-  // break: the lane and the arch
-  [66.3, 'L', 'walking the lane to the arch', [0.83, 1.4, -3.75], [-0.3, 0.9, -9], 40, { to: [0.4, 1.4, -3.0], look2: [-1.0, 0.9, -8.0], linear: true }],
-  [70.3, 'W', 'the arch bulbs wake as the lantern passes', [1.14, 1.4, -1.29], [-1.18, 1.2, -7.68], 42, { env: ARCH, rate: 4 }],
-  [73.1, 'L', 'carrying the basket toward the lens', [-2.47, 1.1, -2.09], [-2.09, 0.9, -6.47], 40, { to: [-2.8, 1.1, -1.2], look2: [-2.8, 0.85, -5.6], linear: true }],
-  // cookies 1-2: Mr Ono, the red bundle, lamp one
-  [75.94, 'G', 'Mr Ono sweeping as they arrive', [-0.39, 1.5, -1.5], [-3.9, 0.9, -4.9], 40, { to: [-1.1, 1.4, -2.1] }],
-  [82.46, 'C', 'Mr Ono turns and smiles on friends', [-4.25, 1.3, -2.5], [-5.6, 1.3, -3.9], 31],
-  [84.34, 'P', 'Pip holds out the red bundle', [-3.9, 1.15, -1.45], [-5, 0.95, -3.83], 34, { to: [-4.0, 1.13, -1.7] }],
-  [86.76, 'C', 'Mr Ono sniffs the cookies and beams', [-4.4, 1.3, -2.35], [-5.55, 1.27, -3.9], 30],
-  [89.0, 'W', 'porch lamp one comes on', [-1.9, 1.4, -0.95], [-4.3, 1.05, -4.1], 40],
-  // cookies 3: Auntie Bea's gate, Nico, lantern two, the prints
-  [92.7, 'L', 'on down the lane to the yellow house', [-3.86, 1.3, 0.5], [-3.56, 0.9, -2.9], 40, { to: [-3.86, 1.3, 0.85], look2: [-3.56, 0.9, -2.3] }],
-  [95.1, 'P', 'Nico comes out of the gate', [-3.63, 2, 3.75], [-3.63, 0.9, -1.05], 36],
-  [97.2, 'P', 'Ama gives Nico the yellow bundle', [-2.93, 1.55, 1.61], [-3.6, 0.9, -0.9], 34],
-  [99.2, 'W', 'Auntie Bea lights the gate lantern', [-4.3, 2.35, 3.04], [-3.8, 1, -0.7], 40, { env: LAMP2, shaft: [...LAMP2, 0.25] }],
-  // R5: following the prints (Santa stays unseen)
-  [101.16, 'I', 'Biscuit and Teo find the prints', [-4.1, 1.35, -3.4], [-3.45, 0.45, -0.9], 40, { to: [-4.05, 1.33, -3.2] }],
-  [103.34, 'L', 'following the prints along the hedge', [-6.69, 1.1, 2.99], [-3.78, 0.85, 0.4], 40, { to: [-6.6, 1.1, 3.35], look2: [-3.8, 0.85, 1.2] }],
-  // cookies 4: the reveal and the gift to Santa
-  [109.4, 'G', 'round the hedge, they gasp', [-0.1, 1.9, 6.2], [-2.7, 0.85, 3.9], 36],
-  [111.0, 'C', 'Santa sleepy on the bench, the empty sack', [-0.75, 1.1, 5.7], [-1.15, 0.85, 3.4], 32, { to: [-0.78, 1.08, 5.5] }],
-  [114, 'P', 'Teo gives it to Santa', [-0.83, 1.1, 6.16], [-1.48, 0.85, 3.75], 32, { to: [-0.87, 1.09, 5.9] }],
-  // cookies 5: taste, belly laugh, share, friends arrive
-  [118.2, 'C', 'Santa tastes and laughs', [-0.65, 1.1, 5.7], [-1.1, 0.98, 3.4], 31],
-  [122.2, 'W', 'the star cookie shared with Clover and Biscuit', [1.6, 1.9, 6.8], [-1.45, 0.75, 3.9], 38],
-  [124.2, 'G', 'Mr Ono, Bea and Nico arrive', [-0.77, 2.15, 8.77], [-2.34, 0.95, 4.45], 40],
-  // cookies 6: the bells (no pets in frame)
-  [126.34, 'P', 'Santa unhooks a bell for Teo', [-1.04, 1.1, 6.21], [-1.48, 0.85, 3.75], 32],
-  [128.56, 'P', 'a bell for Pip', [-1.3, 1.1, 6.01], [-1.75, 0.85, 3.45], 32],
-  [130.58, 'G', 'bells for Ama and Nico', [-0.85, 2.2, 8.7], [-2.15, 0.9, 4.5], 33],
-  [132.5, 'G', 'every bell up, Santa stands', [-0.85, 2.2, 9.0], [-2.15, 0.95, 4.5], 36, { to: [-0.85, 2.2, 8.8], look2: [-2.1, 1.05, 4.4] }],
-  // R6: the tree wakes tier by tier
-  [134.26, 'W', 'the first ring wakes the tree', [-6.07, 1.5, 11.2], [-1.0, 2.0, 3.4], 42, { to: [-6.2, 1.55, 11.45], env: [0.8, 2, 1.6], rate: 4, shaft: [...STAR, 0.3] }],
-  [136.54, 'G', 'Mr Ono leads the wish', [-0.85, 2.2, 8.8], [-2.15, 0.95, 4.5], 34, { to: [-0.9, 2.18, 8.55] }],
-  [140.6, 'W', 'the star on top blazes', [-6.3, 1.4, 11.6], [-0.8, 2.4, 3.2], 44, { env: STAR, rate: 4, shaft: [...STAR, 0.4] }],
-  // R7: ring and dance under the lights
-  [142.58, 'I', 'bells ring on wish', [-2.77, 1.05, 6.64], [-2.15, 0.85, 4.32], 30, { env: [-1.9, 0.8, 4.3] }],
-  [144.74, 'G', 'everyone dances under the lights', [-0.7, 2.3, 9.0], [-2.15, 0.9, 4.5], 38, { to: [-0.95, 2.3, 9.0] }],
-  [146.8, 'P', 'Santa’s belly bounce', [-1.1, 1.1, 6.1], [-1.1, 1, 3.8], 30],
-  // breath: snow, everyone looks up
-  [150.9, 'G', 'snow begins, they look up', [-0.85, 2.0, 8.8], [-2.15, 1.05, 4.5], 36, { to: [-0.87, 2.0, 8.65] }],
-  [153.5, 'S', 'up to the snow and the tree', [-0.85, 2.0, 8.65], [-2.1, 1.1, 4.4], 46, { look2: [-1.3, 2.4, 3.4] }],
-  // finale
-  [156.12, 'G', 'everyone turns to the lens', [-0.85, 2.2, 8.8], [-2.15, 0.95, 4.5], 36, { to: [-0.93, 2.18, 8.55] }],
-  [159.08, 'P', 'Teo hugs Santa', [-0.6, 1.1, 6.1], [-1.35, 0.9, 3.85], 32],
-  [161.22, 'P', 'Mr Ono and Granny share a smile', [-2.96, 1.3, 7.39], [-3.2, 1.15, 4.6], 32],
-  [163.34, 'G', 'the children ring their bells to the lens', [-0.85, 2.2, 8.8], [-2.15, 0.9, 4.5], 34],
-  [165.08, 'W', 'shine bright, the tree star twinkles', [-6.0, 1.6, 11.0], [-1.0, 1.9, 3.4], 42, { to: [-6.18, 1.65, 11.25], look2: [-0.8, 2.3, 3.0], env: STAR, rate: 4, shaft: [...STAR, 0.5] }],
-  // outro
-  [167.4, 'G', 'Merry Christmas everyone, all wave', [-0.85, 2.2, 8.9], [-2.15, 0.95, 4.5], 36],
-  [169.44, 'P', 'Santa waves and turns to go', [1.48, 1.45, 5.6], [-1.64, 0.93, 3.8], 36, { look2: [-0.9, 0.95, 3.8] }],
-  [173.34, 'W', 'they wave him off past the pond', [1.4, 3.6, 14.0], [0.6, 0.8, 3.8], 42, { to: [1.4, 3.9, 14.55], env: STAR }],
-  [177.4, 'H', 'the lit village under the stars', [1.5, 3.2, 14.8], [0.0, 1.2, 2.0], 44, { to: [0.6, 11.2, 18.8], look2: [-1.6, 2.6, -5] }],
+  [0, 'G', 'HOOK: the three wave at the lens, the camera pulls back over the snowy village', [0.1, 1.05, -9.9], [0, 0.8, -12.7], 38, { to: [1.6, 3.2, -6.2], look2: [-0.6, 0.9, -11.5], fov2: 44 }],
+  [6, 'G', 'Granny brings the dough; Biscuit trots in from the east', [-0.2, 1.45, -8.3], [-0.9, 0.75, -12.3], 38, { look2: [0.8, 0.6, -11.6] }],
+  [12, 'P', 'Teo pinches the dough from his own place; Pip goes to the rope', [-0.3, 1.15, -9.9], [-0.7, 0.82, -12.5], 40, { to: [-0.1, 1.15, -10.05], look2: [0.2, 0.82, -12.7] }],
+  [16.22, 'C', 'Granny starts the wish, singing to the children', [-0.45, 1.25, -10.95], [-1.62, 1.22, -12.2], 30, { to: [-0.55, 1.25, -11.05] }],
+  [18.4, 'W', 'rings one and two; Teo and Ama wish to each other', [2.4, 1.5, -8.4], [0.4, 1.6, -12.6], 46],
+  [23.3, 'W', 'ring three; the neighbours look up and wave', [2.6, 3.4, -1.6], [-4.4, 0.8, -4.6], 44],
+  [25.5, 'C', 'cutting west to east: Teo, Ama, Pip, then the shapes to the lens', [-0.6, 1.1, -10.8], [-0.6, 0.75, -12.64], 30, { to: [0.6, 1.1, -10.8], look2: [0.6, 0.75, -12.64], fov2: 34, linear: true }],
+  [34, 'G', 'Granny takes the tray and slides it in on cheer', [-0.4, 1.6, -10.6], [-1.0, 0.8, -13.0], 40],
+  [38.5, 'G', 'the children count toward the oven; shine bright', [0.9, 1.2, -10.2], [-0.6, 0.85, -12.9], 40, { env: [-1.3, 0.9, -13], rate: 4 }],
+  [42.4, 'P', 'Teo squeezes green and licks his finger; Ama starts the pink dots', [-0.9, 1.15, -10.3], [-0.65, 0.8, -12.65], 42, { to: [-0.35, 1.15, -10.5], look2: [-0.2, 0.8, -12.65], fov2: 36 }],
+  [46.82, 'P', 'Pip drizzles yellow, the crane up to three iced cookies and three faces', [0.95, 1.15, -10.7], [0.7, 0.75, -12.65], 28, { to: [0.1, 2.0, -10.6], look2: [0, 0.62, -12.4], fov2: 44 }],
+  [50.88, 'C', 'icing on Teo’s nose, they laugh', [-0.45, 0.98, -10.75], [-0.55, 0.77, -13.0], 27, { to: [-0.47, 0.97, -11.0] }],
+  [53.08, 'S', 'the first star', [-2, 6.2, -5], [36.9, 2.5, -97.1], 34, { look2: [36.9, 20.5, -97.1], fov2: 27, shaft: [0.3, 3.6, -20, 0.2] }],
+  [55.02, 'G', 'Granny wishes everyone; Ama holds the heart to her chest', [-0.4, 1.35, -8.9], [-0.55, 0.85, -12.7], 36, { to: [-0.42, 1.33, -9.1] }],
+  [59.26, 'P', 'Pip, then Teo, pack their own cookie, fold, tie and hug', [0.6, 1.2, -10.0], [0.1, 0.75, -12.7], 40, { to: [0.1, 1.2, -10.1], look2: [-0.4, 0.75, -12.7] }],
+  [64.0, 'P', 'Ama packs her heart; Granny lights the lantern; they set off', [0.7, 1.2, -8.6], [-0.8, 0.9, -12], 46, { to: [0.65, 1.2, -8.85] }],
+  [67.98, 'L', 'down the lane, the arch wakes', [-1.4, 1.25, -5.3], [-0.6, 0.8, -9.5], 44, { to: [-3.0, 2.3, -0.9], look2: [-3.3, 0.8, -5.2], linear: true, env: ARCH, rate: 4 }],
+  [75.94, 'G', 'Mr Ono sweeping as they arrive', [-5.4, 1.3, -1.05], [-3.8, 0.9, -5.2], 44, { to: [-5.35, 1.3, -1.3], look2: [-4.7, 0.9, -4.3] }],
+  [82.46, 'P', 'Mr Ono turns; Pip offers; the hand-over, thanks and the sniff', [-6.3, 1.2, -1.9], [-5.25, 0.95, -4.2], 32, { to: [-6.1, 1.18, -2.4] }],
+  [88.9, 'W', 'porch lamp one; the goodbye wave', [-1.9, 1.4, -0.95], [-4.3, 1.05, -4.1], 40, { env: LAMP1, rate: 3 }],
+  [92.7, 'L', 'to the yellow house; Nico comes out of the gate', [-3.65, 2.6, 1.45], [-3.45, 0.7, -2.7], 39, { to: [-4.4, 2.6, 2.4], look2: [-3.9, 0.7, -0.7] }],
+  [97.2, 'P', 'Ama gives Nico; Bea lights her lamp; Nico gives Bea', [-3.95, 1.35, 1.9], [-4.05, 0.85, -0.45], 39, { to: [-3.95, 1.35, 1.6], env: LAMP2, shaft: [...LAMP2, 0.25] }],
+  [102.04, 'I', 'Biscuit and Teo find the prints, everyone follows along the hedge', [-4.3, 1.25, 2.2], [-3.7, 0.4, -0.9], 39, { to: [-5.0, 1.25, 6.4], look2: [-3.8, 0.8, 2.4], fov2: 36 }],
+  [109.4, 'G', 'round the hedge: the gasp, sleepy Santa', [-2.3, 2.15, 7.1], [-2.0, 0.9, 3.4], 44, { to: [-2.05, 2.0, 6.7] }], // v5 cam: higher, over the arrivals' heads
+  [114, 'P', 'Teo gives his bundle', [0.45, 1.55, 5.3], [-1.6, 0.85, 3.85], 40], // v5 cam: higher and further, Teo's hat no longer fills the frame
+  [118.2, 'C', 'Santa opens it, bites, chews, laughs, breaks the rest in two', [-0.61, 1.6, 4.92], [-1.0, 1.06, 3.4], 25],
+  [122.6, 'W', 'one half to Clover, one to Biscuit; the friends arrive', [0.9, 2.0, 6.7], [-1.45, 0.8, 3.9], 44], // v5 cam: three-quarter from Santa's left front (the children's faces, not their backs)
+  [126.34, 'G', 'four bells, one turn each, held', [0.75, 2.0, 6.45], [-1.3, 0.8, 3.85], 40, { to: [0.6, 1.95, 6.2] }], // v5 cam: three-quarter from Santa's left front: Santa and the takers' faces (the bench-axis camera showed their backs)
+  [134.26, 'W', 'Santa rises; the first ring wakes the tree', [-1.2, 1.9, 12.4], [-0.5, 1.95, 3.6], 42, { to: [-1.2, 1.95, 12.7], env: [0.8, 2, 1.6], rate: 4, shaft: [...STAR, 0.3] }],
+  [136.54, 'G', 'Mr Ono leads the wish', [-1.6, 2.15, 10.4], [-1.4, 0.95, 4.4], 33, { to: [-1.55, 2.1, 10.15] }],
+  [140.6, 'W', 'the star blazes; Santa beckons; everyone walks into the dance lines', [-0.9, 1.6, 12.9], [-0.9, 1.6, 4.4], 45, { env: STAR, rate: 4, shaft: [...STAR, 0.4] }],
+  [142.575, 'I', 'dance bars one and two', [-2.6, 2.1, 11.0], [-1.55, 0.85, 5.1], 34, { to: [-1.1, 1.9, 10.4] }],
+  [146.7, 'G', 'bars three and four', [-3.3, 1.6, 10.1], [-1.65, 0.8, 5.2], 35, { to: [0.0, 1.6, 10.1] }],
+  [150.88, 'G', 'snow: everyone looks up; spins staggered', [-1.7, 3.2, 10.9], [-1.7, 0.85, 5.0], 34, { to: [-1.7, 2.2, 10.1] }],
+  [155.06, 'P', 'bells; Teo and Santa step together', [-2.9, 1.25, 9.5], [-2.55, 0.8, 5.9], 32, { to: [-0.9, 1.6, 9.9], look2: [-1.4, 0.85, 5.1], fov2: 34 }],
+  [159.24, 'P', 'the high five, then across to Mr Ono and Granny joining hands', [0.65, 0.98, 8.05], [-0.05, 0.86, 5.3], 33, { to: [-2.4, 1.5, 8.0], look2: [-3.2, 1.1, 4.6], fov2: 34 }],
+  [163.42, 'G', 'bells to the lens; shine bright, the star twinkles', [-2.3, 1.1, 9.8], [-1.5, 0.75, 5.7], 36, { to: [-1.6, 1.3, 11.2], look2: [-0.9, 1.6, 4.5], fov2: 44, env: STAR, rate: 4, shaft: [...STAR, 0.5] }],
+  [167.6, 'G', 'Merry Christmas everyone; Santa waves and leaves, everyone waves him off', [-3.9, 1.85, 10.4], [-1.75, 0.85, 5.1], 34, { to: [0.8, 1.7, 10.0], look2: [0.3, 0.85, 5.1], fov2: 42 }],
+  [173.87, 'P', 'cheer jumps, then bunny hops', [-1.7, 0.85, 10.4], [-1.75, 0.9, 5.3], 37, { to: [-0.7, 1.3, 9.3], look2: [-1.15, 0.78, 5.5], env: STAR }],
+  [178.05, 'G', 'the sway, the last spin and jump, rising over the lit village', [-4.0, 1.7, 9.9], [-2.1, 0.9, 5.0], 34, { to: [0.6, 7.6, 17.2], look2: [-1.2, 2.0, -3], fov2: 44 }],
 ];
 const DOF = { H: 'off', S: 'off', W: 'off', L: 0.4, G: 0.4, P: 0.7, C: 1.3, I: 1.2, T: 1.2 };
 const lineAt = (t) => { let k = 0; T.lines.forEach((l, i) => { if (l.start <= t + 0.75) k = i; }); return k; };
@@ -130,42 +86,80 @@ const shots = S.map(([t, fam, title, from, look, fov, x = {}], k) => {
   return { title: `${String(k + 1).padStart(2, '0')} ${title}`, line_from: li, line_to: li, start_override: r3(t), end_override: r3(end), setting: { xmas57: true }, actors: [], camera: { toy, dof: DOF[fam], transition: 'cut' }, lighting: { preset: 'day', ...lightAt(t + D / 2), hq, ...(moving && { keys }) } };
 });
 
-// ---------- CHECK: where the PLAN marks put each head, against each camera ----------
+// ---------- CHECK: v2 marks (PLAN-B wins on exchange marks and distances, PLAN-C on formations) against each camera ----------
+const H = { Granny: 1.45, Pip: 1.0, Teo: 0.9, Ama: 1.15, Ono: 1.5, Bea: 1.6, Nico: 1.08, Santa: 1.4 };
+const HR = { Granny: 0.135, Pip: 0.175, Teo: 0.17, Ama: 0.17, Ono: 0.14, Bea: 0.15, Nico: 0.17, Santa: 0.17 };
+const BELLY = { Granny: 0.131, Pip: 0.082, Teo: 0.084, Ama: 0.085, Ono: 0.106, Bea: 0.118, Nico: 0.085, Santa: 0.172 };
+const NAMES = Object.keys(H);
+// v5: the marks are the live stage's own roots, dumped every 0.1 s (v5/marks.json, written by a probe of Xmas57Stage on :5197),
+// not a hand-typed table: [time, x, z, heading]
+const MARKS = JSON.parse(fs.readFileSync(new URL('v5/marks.json', import.meta.url)));
+const W = Object.fromEntries(NAMES.map((n) => [n, MARKS[n]]));
+const petAt = (k, t) => { const a = MARKS[k]; const i = Math.max(0, Math.min(a.length - 1, Math.round(t / 0.2))); return a[i]; };
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; const unit = (a) => { const l = Math.hypot(...a); return [a[0] / l, a[1] / l, a[2] / l]; }; const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const lerp3 = (a, b, w) => a.map((v, i) => v + (b[i] - v) * w);
+function person(n, t, over) {
+  if (over && over[n]) { const [x, z, h] = over[n]; return mk(n, x, z, h, t); }
+  const a = W[n]; if (t < a[0][0]) return null; let i = a.findIndex((p) => p[0] > t);
+  if (i < 0) { const p = a.at(-1); return mk(n, p[1], p[2], p[3], t); }
+  const [ta, xa, za, ha] = a[i - 1] || a[i]; const [tb, xb, zb, hb] = a[i]; const w = tb > ta ? (t - ta) / (tb - ta) : 0;
+  return mk(n, xa + (xb - xa) * w, za + (zb - za) * w, ha + (((hb - ha + 540) % 360) - 180) * w, t);
+}
+function mk(n, x, z, h, t) { const dip = n === 'Ono' && t > 84.7 && t < 87.2 ? 0.18 : n === 'Granny' && t > 36.6 && t < 37.6 ? 0.2 : 0; const top = -dip + (n === 'Santa' && t < 135.3 ? 1.25 : n === 'Santa' && t > 158.6 && t < 161.4 ? 1.2 : H[n]); return { n, x, z, h, r: HR[n], head: [x, top - HR[n], z], top, belly: BELLY[n] }; }
+// set: boxes [name, x0,x1, y0,y1, z0,z1], posts [name, x, z, r, h]
+const BOXES = [['hedge', -3.2, -2.6, 0, 1.15, 0.2, 2.8], ['backWall', -2.9, 2.9, 0, 1.17, -14.1, -13.98], ['table', -1.22, 1.22, 0.3, 0.46, -12.62, -11.78], ['oven', -2.86, -1.75, 0, 0.66, -13.72, -12.68], ['ovenDome', -2.8, -1.9, 0.62, 1.25, -13.6, -12.8], ['ovenArch', -1.87, -1.7, 0.58, 1.12, -13.51, -12.89], ['counter', -2.73, -1.87, 0, 0.9, -11.72, -11.08], ['H1', -8.15, -4.65, 0, 2.3, -8.15, -5.05], ['fenceN', -4.97, -4.83, 0, 0.75, -1.2, -0.3], ['fenceS', -4.97, -4.83, 0, 0.75, 0.7, 1.6]];
+const POSTS = [['lamp', -0.1, -3.9, 0.09, 2.75], ['lamp', 2.9, -2, 0.09, 2.75], ['lamp', 3.9, -8.9, 0.09, 2.75], ['post', -2.9, -10.1, 0.09, 2.6], ['post', 2.9, -10.1, 0.09, 2.6], ['post', -2.9, -13.9, 0.09, 2.6], ['post', 2.9, -13.9, 0.09, 2.6], ['arch', -2.27, -7.7, 0.09, 1.45], ['arch', -0.53, -6.7, 0.09, 1.45], ['gatePost', -4.9, -0.3, 0.08, 1.2], ['gatePost', -4.9, 0.7, 0.08, 0.9], ['cane', -4.66, -2.7, 0.08, 0.55], ['cane', -2.95, -3.1, 0.08, 0.55], ['cane', -0.3, -8.3, 0.08, 0.55], ['cane', -2.55, -7.95, 0.08, 0.55], ['snowman', 3.15, 5.8, 0.3, 1.1], ['mailbox', -4.55, -5.4, 0.13, 1]];
+const PETS = (t) => [['deer', 'clover', 0.22, 0.95], ['pup', 'pup', 0.16, 0.45]].map(([n, k, r, h]) => { const p = petAt(k, t); return [[t, t + 1], n, p[1], p[2], r, h]; });
+function hitBox(o, d, b) { let t0 = 0.02, t1 = 0.985; for (let i = 0; i < 3; i++) { const lo = b[1 + 2 * i], hi = b[2 + 2 * i]; if (Math.abs(d[i]) < 1e-9) { if (o[i] < lo || o[i] > hi) return false; continue; } let a = (lo - o[i]) / d[i], c = (hi - o[i]) / d[i]; if (a > c) [a, c] = [c, a]; t0 = Math.max(t0, a); t1 = Math.min(t1, c); if (t0 > t1) return false; } return true; }
+/** segment o -> o+d against a vertical cylinder of height h (tree: radius falls with height) */
+function hitPost(o, d, x, z, r, h, cone) { for (let i = 1; i < 120; i++) { const s = (i / 120) * 0.985; const y = o[1] + d[1] * s; if (y < (cone ? 0.38 : 0) || y > h) continue; const rr = cone ? 1.4 * Math.max(0.06, 1 - (y - 0.35) / 4.45) : r; if (Math.hypot(o[0] + d[0] * s - x, o[2] + d[2] * s - z) < rr) return true; } return false; }
+function hitSphere(o, d, c, r) { const m = sub(c, o); const s = Math.max(0, Math.min(0.985, dot(m, d) / dot(d, d))); return Math.hypot(o[0] + d[0] * s - c[0], o[1] + d[1] * s - c[1], o[2] + d[2] * s - c[2]) < r; }
+/** one camera instant: who is in frame, face size/angle, what hides each head, what is near the lens */
+function view(from, look, fov, t, over) {
+  const f = unit(sub(look, from)); const r = unit(cross(f, [0, 1, 0])); const up = cross(r, f); const th = Math.tan((fov * Math.PI) / 360);
+  const scr = (p) => { const d = sub(p, from); const z = dot(d, f); return { z, sx: dot(d, r) / (z * th * 16 / 9), sy: dot(d, up) / (z * th) }; };
+  const people = NAMES.map((n) => person(n, t, over)).filter(Boolean);
+  const pets = PETS(t);
+  const seen = [];
+  for (const p of people) {
+    const s = scr(p.head); if (s.z < 0.2) continue; const rad = p.r / (s.z * th);
+    if (Math.abs(s.sx) > 1 + rad * 0.5 || Math.abs(s.sy) > 1 + rad * 0.8) continue;
+    const blockers = new Map(); const off = [[0, 0], [0.65, 0], [-0.65, 0], [0, 0.65], [0, -0.65]];
+    for (const [a, b] of off) {
+      const q = p.head.map((v, i) => v + r[i] * a * p.r + up[i] * b * p.r); const d = sub(q, from); const hits = [];
+      for (const o of people) if (o !== p && (hitSphere(from, d, o.head, o.r * 0.95) || hitPost(from, d, o.x, o.z, o.belly, o.top - 2 * o.r))) hits.push(o.n);
+      for (const bx of BOXES) if (hitBox(from, d, bx)) hits.push(bx[0]);
+      for (const [n, x, z, pr, h] of POSTS) if (hitPost(from, d, x, z, pr, h)) hits.push(n);
+      for (const [, n, x, z, pr, h] of pets) if (hitPost(from, d, x, z, pr, h)) hits.push(n);
+      if (hitPost(from, d, 0.8, 1.6, 0, 4.6, true)) hits.push('tree');
+      for (const h of new Set(hits)) blockers.set(h, (blockers.get(h) || 0) + 0.2);
+    }
+    const c = sub(from, p.head); const ang = Math.abs((((Math.atan2(c[0], c[2]) * 180) / Math.PI - p.h + 540) % 360) - 180);
+    seen.push({ n: p.n, ...s, size: p.r / (s.z * th), ang, feet: scr([p.x, 0, p.z]).sy, blockers, dist: Math.hypot(...c), inFrame: Math.abs(s.sx) + rad * 0.56 <= 1.0 && s.sy + rad <= 1.02 && s.sy - rad >= -1.02 });
+  }
+  const near = [];
+  const nearTest = (n, x, z, h, rr) => { for (const y of [h, h * 0.6, h * 0.25]) { const p = [x, y, z]; const d = Math.hypot(...sub(p, from)) - rr; const s = scr(p); if (s.z > 0.05 && d < 1.5 && Math.abs(s.sx) < 1.05 && Math.abs(s.sy) < 1.05) { near.push(`${n} ${d.toFixed(2)}m`); return; } } };
+  for (const p of people) nearTest(p.n, p.x, p.z, p.top - p.r, p.r);
+  for (const [n, x, z, pr, h] of POSTS) nearTest(n, x, z, h, pr);
+  for (const bx of BOXES) if (bx[0] !== 'table') nearTest(bx[0], Math.max(bx[1], Math.min(bx[2], from[0])), Math.max(bx[5], Math.min(bx[6], from[2])), bx[4], 0);
+  for (const [, n, x, z, pr, h] of pets) nearTest(n, x, z, h, pr);
+  return { seen, near, scr };
+}
+const hidden = (a) => [...a.blockers].filter(([, v]) => v >= 0.39).map(([k, v]) => `${k} ${Math.round(v * 100)}%`);
+/** name[face height as a share of frame]/face angle to the lens, at mid shot; warnings at three instants */
 function check() {
-  const lerp = (a, b, w) => a.map((v, i) => v + (b[i] - v) * w);
-  // [time, x, z] per person; straight segments between entries
-  const W = {
-    Granny: [[0, -2.2, -10.9], [6, -2.1, -11], [11.5, -1.65, -12.2], [34, -1.65, -12.2], [36, -1.2, -13.15], [42.4, -1.2, -13.15], [44, -1.65, -12.2], [61, -1.65, -12.2], [64, 0, -9.8], [69.5, -1.4, -7.2], [76, -3.6, -4.8], [80, -3.2, -5.1], [90.8, -3.2, -5.1], [93, -3.75, -3.5], [97.4, -2.5, -1.6], [101, -2.5, -1.6], [104, -3.8, 0], [108.5, -3.9, 2.9], [113, -3.1, 4], [200, -3.1, 4]],
-    Pip: [[0, 0.85, -13], [15.5, 0.85, -13], [16.8, 1.55, -13.15], [25.5, 1.55, -13.15], [27, 0.85, -13], [62, 0.85, -13], [65.3, 0.6, -10.4], [67, 0, -9.6], [72, -1.4, -7.2], [78.5, -3.6, -4.8], [81, -4.4, -3.75], [91, -4.4, -3.75], [97.4, -3.25, -0.75], [102, -3.25, -0.75], [104.5, -3.85, 0.3], [110, -3.9, 2.9], [113, -2.4, 3.5], [200, -2.4, 3.5]],
-    Teo: [[0, 0.05, -13], [62, 0.05, -13], [65.3, 0.9, -11.2], [68, 0, -9.6], [73.5, -1.4, -7.2], [80, -3.6, -4.8], [82.5, -3.75, -3.5], [92, -3.75, -3.5], [97.4, -3, -0.2], [101, -3, -0.2], [103.5, -3.85, 0.6], [108.8, -3.9, 2.9], [113, -1.85, 4.1], [158.6, -1.85, 4.1], [160, -1.45, 3.8], [165, -1.85, 4.1], [200, -1.85, 4.1]],
-    Ama: [[0, -0.7, -13], [62, -0.7, -13], [65.3, 0.2, -11.8], [69.5, 0, -9.6], [75, -1.4, -7.2], [81.5, -3.5, -4.25], [93.5, -3.5, -4.25], [97.4, -3, -1.35], [103, -3, -1.35], [106, -3.85, 0.3], [111, -3.9, 2.9], [113, -2.45, 4.55], [200, -2.45, 4.55]],
-    Ono: [[0, -5.9, -4.3], [83, -5.9, -4.3], [85, -5.6, -3.9], [101.5, -5.6, -3.9], [106, -3.7, -3], [118, -3.9, 2.9], [121, -3.3, 5.2], [200, -3.3, 5.2]],
-    Bea: [[0, -5.1, -0.6], [97, -5.1, -0.6], [99, -4.75, -0.75], [111.5, -4.75, -0.75], [114, -3.85, 0.3], [120, -3.9, 2.9], [124.8, -2.6, 5.6], [200, -2.6, 5.6]],
-    Nico: [[0, -5.4, 0.6], [95, -5.4, 0.6], [97, -4.2, -0.45], [113, -4.2, -0.45], [115, -3.85, 0.6], [120, -3.9, 2.9], [124.8, -1.95, 5.25], [200, -1.95, 5.25]],
-    Santa: [[108, -1.1, 3.4], [132.3, -1.1, 3.4], [134.3, -1.1, 3.8], [170.5, -1.1, 3.8], [175, 5.5, 3.6], [180, 12, 4]],
-  };
-  const H = { Granny: 1.45, Pip: 1.0, Teo: 0.9, Ama: 1.15, Ono: 1.5, Bea: 1.6, Nico: 1.08, Santa: 1.4 };
-  const HR = { Granny: 0.135, Pip: 0.175, Teo: 0.17, Ama: 0.17, Ono: 0.14, Bea: 0.15, Nico: 0.17, Santa: 0.17 };
-  const at = (n, t) => { const a = W[n]; if (t < a[0][0]) return null; let i = a.findIndex((p) => p[0] > t); if (i < 0) i = a.length - 1; if (i === 0) i = 1; const [ta, ...p] = a[i - 1]; const [tb, ...q] = a[i]; const [x, z] = lerp(p, q, Math.max(0, Math.min(1, (t - ta) / (tb - ta)))); const hh = n === 'Santa' && t < 133 ? 1.25 : H[n]; return [x, hh - HR[n], z]; };
-  const sub = (a, b) => a.map((v, i) => v - b[i]); const dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0); const unit = (a) => { const l = Math.hypot(...a); return a.map((v) => v / l); }; const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
   S.forEach(([t, fam, title, from, look, fov, x = {}], k) => {
     const end = S[k + 1]?.[0] ?? T.duration;
-    for (const w of [0.1, 0.5, 0.9]) {
-      const u = x.linear ? w : w * w * (3 - 2 * w) * 0.6 + w * 0.4;
-      const c = lerp(from, x.to || from, u); const l = lerp(look, x.look2 || look, u); const f = unit(sub(l, c)); const r = unit(cross(f, [0, 1, 0])); const up = cross(r, f);
-      const th = Math.tan(((fov + ((x.fov2 || fov) - fov) * u) * Math.PI) / 360);
-      const seen = [];
-      for (const n of Object.keys(W)) {
-        const p = at(n, t + (end - t) * w); if (!p) continue; const d = sub(p, c); const z = dot(d, f); if (z < 0.2) continue;
-        const sx = dot(d, r) / (z * th * 16 / 9); const sy = dot(d, up) / (z * th);
-        if (Math.abs(sx) < 1 && Math.abs(sy) < 1) seen.push({ n, sx, sy, z, rad: HR[n] / (z * th) });
-      }
-      const warn = [];
-      for (const a of seen) { if (a.z < 1.5) warn.push(`${a.n} ${a.z.toFixed(1)} m from lens`); if (Math.abs(a.sx) + a.rad * 0.56 > 1.02 || Math.abs(a.sy) + a.rad > 1.02) warn.push(`${a.n} at edge`); for (const b of seen) if (a.z < b.z && Math.hypot((a.sx - b.sx) * 16 / 9, a.sy - b.sy) < (a.rad + b.rad) * 0.85) warn.push(`${a.n} covers ${b.n}`); }
-      const move = Math.hypot(...sub(x.to || from, from)) / (end - t);
-      if (w === 0.5) console.log(k + 1, t, fam, title, '|', seen.map((a) => `${a.n}:${(a.rad * 100).toFixed(0)}`).join(' '), move > 0.151 && !/[HL]/.test(fam) ? `| dolly ${move.toFixed(2)}` : '');
-      if (warn.length) console.log('    @', w, warn.join('; '));
+    const move = Math.hypot(...sub(x.to || from, from)) / (end - t);
+    const warn = []; let line = '';
+    for (const u of [0.08, 0.5, 0.95]) {
+      const at = t + (end - t) * u; const v = view(lerp3(from, x.to || from, u), lerp3(look, x.look2 || look, u), fov + ((x.fov2 || fov) - fov) * u, at);
+      if (u === 0.5) line = v.seen.map((a) => `${a.n}:${(a.size * 100).toFixed(0)}%/${a.ang.toFixed(0)}`).join(' ');
+      for (const a of v.seen) { const h = hidden(a); if (h.length) warn.push(`${u} ${a.n} behind ${h.join(',')}`); if (a.ang > 60 && a.size > 0.05) warn.push(`${u} ${a.n} face ${a.ang.toFixed(0)}`); if (!a.inFrame && a.size > 0.1) warn.push(`${u} ${a.n} cut at edge`); }
+      for (const n of v.near) warn.push(`${u} near ${n}`);
     }
+    console.log(k + 1, t, fam, title, '|', line, move > 0.6 ? `| dolly ${move.toFixed(2)}` : '');
+    if (warn.length) console.log('    @', warn.join('; '));
   });
 }
 

@@ -1,1 +1,118 @@
-{"_help":"Locked cast. One entry per character: id, name, role, age, face, hair, shirt (one colour), trouser (one colour), accessory, voice note. Never changed after the sheet is approved.","characters":[]}
+{
+ "_help": "SHARED cast for every Tamil story (author, 14 Dec 2026). Reuse these people with the same face, clothes and role. Add an entry only when a story needs someone new. Change an entry only when the author says so.",
+ "characters": [
+  {
+   "id": "arun",
+   "name": "Arun",
+   "role": "the hero ('you'); Nandhini's husband, Nila's father, Karthik's younger brother",
+   "look": "adult; full black beard and moustache, short black hair, wheatish skin, neat build, silver chain, ring",
+   "clothes": "dark navy shirt, sleeves rolled; dark blue jeans; brown belt",
+   "references": {
+    "adult": "characters/arun.png",
+    "young (flashbacks): thinner, lighter stubble, navy T-shirt, black trousers": "characters/arun-young.png",
+    "age 58: grey hair and beard": "characters/arun-58.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "nandhini",
+   "name": "Nandhini",
+   "role": "Arun's wife, schoolteacher; practical and supportive",
+   "look": "slim, long black plait, small red bindi, gold earrings, gentle smile",
+   "clothes": "maroon saree with gold border (light green saree before marriage)",
+   "references": {
+    "adult": "characters/nandhini.png",
+    "age 58": "characters/nandhini-58.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "nila",
+   "name": "Nila",
+   "role": "daughter of Arun and Nandhini, about 5-6; curious, affectionate",
+   "look": "two ponytails with red ribbons, round cheeks",
+   "clothes": "yellow frock with white dots",
+   "references": {
+    "child": "characters/nila.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "father",
+   "name": "Appa",
+   "role": "Arun's father; traditional, proud, later regretful",
+   "look": "thin, grey hair, white moustache, forehead mark",
+   "clothes": "white shirt, white veshti",
+   "references": {
+    "adult": "characters/father.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "mother",
+   "name": "Amma",
+   "role": "Arun's mother; loving, later regretful",
+   "look": "plump, hair in a bun, red bindi, gold earrings and chain",
+   "clothes": "green saree with white border",
+   "references": {
+    "adult": "characters/mother.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "uncle",
+   "name": "Mama",
+   "role": "Arun's uncle; loud, status-minded, not a villain",
+   "look": "big round belly, grey hair, thick black moustache",
+   "clothes": "cream shirt and veshti, gold chain",
+   "references": {
+    "adult": "characters/uncle.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "karthik",
+   "name": "Karthik",
+   "role": "Arun's elder brother; successful, casual pride",
+   "look": "tall, clean-shaven, neat short hair",
+   "clothes": "light blue shirt, grey trousers",
+   "references": {
+    "adult": "characters/karthik.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "satish",
+   "name": "Satish",
+   "role": "Arun's office friend; honest, encouraging",
+   "look": "round glasses, short beard",
+   "clothes": "grey T-shirt, blue jeans",
+   "references": {
+    "adult": "characters/satish.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "murugan",
+   "name": "Murugan",
+   "role": "security guard at Arun's office; hardworking, has a daughter studying",
+   "look": "50s, thin moustache, tired kind eyes",
+   "clothes": "grey guard shirt, navy trousers, cap",
+   "references": {
+    "adult": "characters/murugan.png"
+   },
+   "first_story": "money-worth"
+  },
+  {
+   "id": "prakash",
+   "name": "Prakash",
+   "role": "young relative, about 22; hesitant, later reassured",
+   "look": "clean-shaven, short black hair",
+   "clothes": "light blue checked shirt, black trousers",
+   "references": {
+    "adult": "characters/prakash.png"
+   },
+   "first_story": "money-worth"
+  }
+ ]
+}

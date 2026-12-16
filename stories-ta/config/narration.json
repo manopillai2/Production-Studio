@@ -1,0 +1,9 @@
+{
+  "_locked": "Author approved 14 Dec 2026 ('very good, lock this', money-worth Scene 1, audio v8). Used by engine/scene-voice.mjs for every story; a story's voice-cast.json may override only on the author's word. Voice itself: config/tts.json (Indic-Speak Arun).",
+  "tempo": 1.10,
+  "refF0": 122,
+  "refRate": 12.8,
+  "pauseBeforeQuoteMs": 600,
+  "pauseAfterQuoteMs": 500,
+  "maxPassageChars": 260
+}

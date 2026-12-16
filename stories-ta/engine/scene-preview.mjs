@@ -15,7 +15,10 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const FFMPEG = process.env.FFMPEG_PATH || 'ffmpeg';
 const FFPROBE = process.env.FFPROBE_PATH || 'ffprobe';
-const FPS = 30, FADE = 0.5, W = 1280, H = 720, STRENGTH = 0.09;
+// --4k: the FINAL picture size, only on the author's word (first given 14 Dec 2026). Writes final/4k/scene-NN.mp4 and leaves review/ alone.
+const UHD = process.argv.includes('--4k');
+const FPS = 30, FADE = 0.5, W = UHD ? 3840 : 1280, H = UHD ? 2160 : 720, STRENGTH = 0.09;
+const PRE = UHD ? 1.5 : 2; // room above the output size so the slow camera move does not jitter
 const story = process.argv[2], sceneNo = Number(process.argv[3]);
 if (!story || !sceneNo) { console.error('usage: scene-preview.mjs <story> <scene> [--lines]'); process.exit(2); }
 const nn = String(sceneNo).padStart(2, '0');
@@ -72,6 +75,8 @@ function startAt(phrase) {
 const items = dir.pictures.map((p, i) => ({ ...p, img: path.join(pics, p.file), start: i === 0 ? 0 : p.at ? startAt(p.at) : startOf(p.line, p.word ?? 0) }));
 for (const it of items) if (!fs.existsSync(it.img)) throw new Error(`missing picture ${it.img}`);
 for (let i = 0; i < items.length; i++) items[i].end = i === items.length - 1 ? audioLen + tail : items[i + 1].start;
+// a picture on screen for under a second (the new wording is quicker there) takes the time it needs from the one before it
+for (let i = items.length - 1; i > 0; i--) if (items[i].end - items[i].start < 1) items[i - 1].end = items[i].start = items[i].end - 1;
 for (const it of items) if (it.end - it.start < 1) throw new Error(`picture ${it.file} would show for only ${(it.end - it.start).toFixed(2)} s: move its anchor`);
 
 const outDir = path.join(S, 'video', `scene-${nn}`); fs.mkdirSync(outDir, { recursive: true });
@@ -100,8 +105,8 @@ for (const [i, it] of items.entries()) {
   const frames = Math.max(2, Math.round(len * FPS));
   const m = motion(it.camera || 'push-in', frames);
   const out = path.join(work, `clip-${String(i + 1).padStart(2, '0')}.mp4`);
-  const vf = `scale=${W * 2}:${H * 2}:flags=lanczos,zoompan=z='${m.z}':x='${m.x}':y='${m.y}':d=${frames}:s=${W}x${H}:fps=${FPS},format=yuv420p`;
-  await run(FFMPEG, ['-y', '-loglevel', 'error', '-i', it.img, '-vf', vf, '-frames:v', String(frames), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-r', String(FPS), out]);
+  const vf = `scale=${W * PRE}:${H * PRE}:flags=lanczos,${UHD ? 'unsharp=5:5:0.5:5:5:0,' : ''}zoompan=z='${m.z}':x='${m.x}':y='${m.y}':d=${frames}:s=${W}x${H}:fps=${FPS},format=yuv420p`;
+  await run(FFMPEG, ['-y', '-loglevel', 'error', '-i', it.img, '-vf', vf, '-frames:v', String(frames), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', UHD ? '16' : '17', '-r', String(FPS), out]);
   clips.push(path.basename(out)); lens.push(len);
   process.stdout.write(`clip ${i + 1}/${items.length} (${it.file}, ${len}s, ${it.camera || 'push-in'})\n`);
 }
@@ -130,9 +135,14 @@ lines.push(`[${clips.length}:a]highpass=f=70,loudnorm=I=${style.audio.loudness}:
 fs.writeFileSync(path.join(work, 'final.filter'), lines.join(';'));
 const total = (audioLen + tail).toFixed(2);
 const built = path.join(work, 'preview.mp4'); // built out of sight, so the review folder never holds a half-made video
-await run(FFMPEG, ['-y', '-loglevel', 'error', ...clips.flatMap((c) => ['-i', c]), '-i', audioFile, '-/filter_complex', 'final.filter', '-map', '[vout]', '-map', '[aout]', '-t', total,
-  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', built], { cwd: work });
+await run(FFMPEG, ['-y', '-loglevel', 'error', ...clips.flatMap((c) => ['-threads', '2', '-i', c]), '-i', audioFile, '-/filter_complex', 'final.filter', '-map', '[vout]', '-map', '[aout]', '-t', total,
+  '-c:v', 'libx264', '-preset', UHD ? 'medium' : 'veryfast', '-crf', UHD ? '19' : '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', UHD ? '192k' : '160k', '-ar', '48000', '-movflags', '+faststart', built], { cwd: work });
 fs.writeFileSync(path.join(outDir, `scene-${nn}-preview-v${ver}.direction.json`), JSON.stringify({ ...dir, built: new Date().toISOString(), seconds: Number(total), timing: items.map((i) => ({ file: i.file, from: +i.start.toFixed(2), to: +i.end.toFixed(2), camera: i.camera || 'push-in' })) }, null, 1));
+if (UHD) {
+  const d = path.join(S, 'final', '4k'); fs.mkdirSync(d, { recursive: true });
+  fs.renameSync(built, path.join(d, `scene-${nn}.mp4`)); fs.rmSync(work, { recursive: true, force: true });
+  console.log(`4k ${path.join(d, `scene-${nn}.mp4`)}  (${total} s)`); process.exit(0);
+}
 const outFile = path.join(reviewDir, `Scene ${nn} - v${ver}.mp4`);
 fs.renameSync(built, outFile);
 for (const f of fs.readdirSync(reviewDir).filter((f) => mine.test(f) && f !== path.basename(outFile))) {

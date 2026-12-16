@@ -1,0 +1,1121 @@
+{
+ "episode": 57,
+ "note": "Manifest for the v4 build (server :5197). Only contact the ep 57 plan intends (Xmas57Props.js poses); none of the reviewed problems is declared. Hand holds come from the stage's own grab records automatically. v4: green bundle rests on the bench beside Santa (117.2-125.55) then hangs on his belt; lantern moved to the bench slats at (-1.556, 0.362, 3.242); tray rests on the oven floor 37.0-40.6.",
+ "contacts": [
+  {
+   "a": "pip",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleRed",
+   "from": 59.8,
+   "to": 86.5,
+   "maxDepthCm": 3,
+   "reason": "Pip hugs the red bundle to her chest (hug pose)"
+  },
+  {
+   "a": "teo",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleGreen",
+   "from": 61.9,
+   "to": 117,
+   "maxDepthCm": 3,
+   "reason": "Teo hugs / carries the green bundle against his chest"
+  },
+  {
+   "a": "ama",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleYellow",
+   "from": 64,
+   "to": 98.1,
+   "maxDepthCm": 3,
+   "reason": "Ama hugs / carries the yellow bundle"
+  },
+  {
+   "a": "nico",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleYellow",
+   "from": 98,
+   "to": 102.4,
+   "maxDepthCm": 3,
+   "reason": "Nico hugs the yellow bundle before passing it to Bea"
+  },
+  {
+   "a": "ono",
+   "aPart": "torso|thigh|forearm|hand",
+   "b": "bundleRed",
+   "from": 88.3,
+   "to": 185,
+   "maxDepthCm": 6,
+   "reason": "the red bundle is tucked into Mr Ono's coat pocket"
+  },
+  {
+   "a": "bea",
+   "aPart": "torso|thigh|forearm|hand",
+   "b": "bundleYellow",
+   "from": 102,
+   "to": 185,
+   "maxDepthCm": 6,
+   "reason": "the yellow bundle is tucked into Auntie Bea's pocket"
+  },
+  {
+   "a": "santa",
+   "aPart": "thigh|torso|forearm|hand",
+   "b": "bundleGreen",
+   "from": 125,
+   "to": 185,
+   "maxDepthCm": 4,
+   "reason": "the green bundle hangs on Santa's belt (v4: before that it rests on the bench beside him, not on his knee)"
+  },
+  {
+   "a": "santa",
+   "aPart": "torso",
+   "b": "bell1|bell2|bell3|bell4",
+   "from": 0,
+   "to": 134,
+   "maxDepthCm": 3,
+   "reason": "the hand bells hang on Santa's belt until he unhooks them"
+  },
+  {
+   "a": "santa",
+   "aPart": "thigh|torso|shin",
+   "b": "set",
+   "near": [
+    -1.1,
+    0.4,
+    3.4
+   ],
+   "radius": 1,
+   "from": 109,
+   "to": 140,
+   "maxDepthCm": 3,
+   "reason": "Santa sits on the bench"
+  },
+  {
+   "a": "broom",
+   "b": "ground",
+   "from": 0,
+   "to": 82,
+   "maxDepthCm": 3,
+   "reason": "Mr Ono's broom bristles press on the snow while he sweeps"
+  },
+  {
+   "a": "wreath",
+   "b": "set",
+   "near": [
+    -4.9,
+    0.9,
+    -0.3
+   ],
+   "radius": 0.6,
+   "from": 8.6,
+   "to": 185,
+   "maxDepthCm": 2.5,
+   "reason": "Bea's wreath hangs on her gate post (its hook sits on the post)"
+  },
+  {
+   "a": "deer",
+   "aPart": "head|other",
+   "b": "halfA",
+   "from": 122.7,
+   "to": 123.95,
+   "maxDepthCm": 3,
+   "reason": "Clover takes the cookie half in his mouth"
+  },
+  {
+   "a": "pup",
+   "aPart": "head|other",
+   "b": "halfB",
+   "from": 122.9,
+   "to": 123.95,
+   "maxDepthCm": 3,
+   "reason": "Biscuit takes the cookie half in his mouth"
+  },
+  {
+   "a": "lantern",
+   "b": "set",
+   "near": [
+    -1.556,
+    0.36,
+    3.242
+   ],
+   "radius": 0.4,
+   "from": 117.3,
+   "to": 185,
+   "maxDepthCm": 2,
+   "reason": "Granny's lantern stands on the bench seat"
+  },
+  {
+   "a": "bundleGreen",
+   "b": "set",
+   "near": [
+    -1.1,
+    0.36,
+    3.4
+   ],
+   "radius": 0.9,
+   "from": 117.2,
+   "to": 125.6,
+   "maxDepthCm": 2,
+   "reason": "v4: the green bundle rests on the bench slats beside Santa's left hip"
+  },
+  {
+   "a": "tray",
+   "b": "set",
+   "near": [
+    -2,
+    0.64,
+    -13.2
+   ],
+   "radius": 0.5,
+   "from": 36.9,
+   "to": 40.7,
+   "maxDepthCm": 2,
+   "reason": "v4: the tray rests on the oven floor inside the new oven chamber"
+  },
+  {
+   "a": "rope",
+   "b": "ground|set",
+   "near": [
+    2,
+    3,
+    -13.3
+   ],
+   "radius": 0.5,
+   "from": 0,
+   "to": 185,
+   "maxDepthCm": 40,
+   "reason": "the bell rope runs up through the pavilion canopy to the bell-cote above it (built that way; the gate files the canopy as ground)"
+  }
+ ],
+ "waivers": [
+  {
+   "finding": "F:s2:hold:granny~lantern@6.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:cs:granny~set:xmas57@7.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s15:cs:granny~set:xmas57@37.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s28:hold:granny~lantern@64.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s32:cs:ono~set:xmas57@82.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:self:bea~bea@99.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:bea~set:xmas57@103.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:animal:kitten~nico@105.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s50:self:santa~santa@130.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s51:self:granny~granny@132.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s51:self:santa~santa@132.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s51:self:bea~bea@132.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s62:cc:granny~ono@161.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s63:self:santa~santa@163.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:hold:granny~doughBowl@7.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s5:hold:ama~cutterHeart@15.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s7:self:pip~pip@18.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s11:self:teo~teo@29.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s12:hold:pip~cutterStar@30.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s13:hold:pip~cutterStar@32.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s13:cs:pip~set:xmas57@32.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s13:hold:ama~cookieHeart@32.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s13:self:granny~granny@33.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s14:hold:granny~tray@36.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s14:hold:granny~cookieHeart@36.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s17:cs:granny~set:xmas57@41.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s18:hold:ama~bagPink@43.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s18:self:ama~ama@43.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s19:cs:pip~set:xmas57@45.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s19:hold:ama~bagPink@45.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s19:self:teo~teo@45.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s20:self:pip~pip@47.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s20:cs:pip~set:xmas57@48.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s21:hold:ama~bagPink@49.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s21:self:pip~pip@49.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s24:cs:pip~set:xmas57@55.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s24:cc:pip~teo@55.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s25:pp:bagGreen~cookieHeart@57.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s25:hold:ama~cookieHeart@57.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s25:hold:ama~bagPink@57.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s25:self:ama~ama@57.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s26:hold:pip~bundleRed@59.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s26:cs:ama~set:xmas57@59.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s26:hold:ama~bundleYellow@59.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s26:cs:pip~set:xmas57@60.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s27:self:teo~teo@62.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s27:cs:teo~set:xmas57@62.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s29:cs:pip~set:xmas57@70.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:hold:ono~broom@80.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:self:ono~ono@80.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:self:ono~ono@89.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:cs:bea~set:xmas57@92.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:cs:bea~set:xmas57@99.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s38:cc:ama~nico@98.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:self:nico~nico@101.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s40:animal:pup~set:xmas57@102.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:animal:kitten~set:xmas57@103.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:self:bea~bea@103.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:self:ama~ama@104.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:self:nico~nico@106.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:self:pip~pip@106.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s42:self:ama~ama@110.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s43:self:santa~santa@111.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s44:self:teo~teo@116.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s62:animal:kitten~set:xmas57@161.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s46:self:granny~granny@122.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s47:self:santa~santa@124.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s46:animal:deer~halfA@123.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s47:self:nico~nico@124.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s48:self:pip~pip@127.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s49:self:teo~teo@129.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s50:self:ama~ama@130.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s50:cc:ama~santa@131.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s54:cs:granny~set:xmas57@142.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s56:self:teo~teo@147.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s56:acc:granny~granny:m_g_skirt@148.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s58:self:granny~granny@154.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s60:hold:ama~bell3@157.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s61:cp:teo~bell1@159.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s61:self:teo~teo@159.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s61:hold:santa~bell1@160.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s61:cc:santa~teo@160.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s62:self:granny~granny@163.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s66:acc:granny~granny:m_g_skirt@173.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s66:self:teo~teo@173.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s67:hold:nico~bell4@174.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s67:hold:pip~bell2@174.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:self:pip~pip@178.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:hold:nico~bell4@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:hold:ama~bell3@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s1:hold:granny~lantern@0.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s1:hold:granny~lantern@1.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s1:cs:pip~set:xmas57@1.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:pp:basket~doughBowl@7.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:cs:pip~set:xmas57@7.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:pp:doughBowl~set:xmas57@7.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s2:hold:ama~cutterHeart@8.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s3:cp:teo~cutterTree@9.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s3:hold:teo~cutterTree@9.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s3:hold:pip~cutterStar@11.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s4:cs:pip~set:xmas57@13.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s7:cs:ama~set:xmas57@19.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s8:hold:ama~cutterHeart@23.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s9:cs:bea~set:xmas57@23.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s9:animal:kitten~set:xmas57@23.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s9:self:bea~bea@23.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s13:cs:teo~set:xmas57@32.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s28:cs:granny~set:xmas57@64.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s30:pp:doughBowl~set:xmas57@73.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s28:hold:teo~bundleGreen@65.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s29:cs:granny~set:xmas57@68.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s29:acc:granny~granny@68.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s29:cs:ama~set:xmas57@70.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s29:cs:teo~set:xmas57@72.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:cs:ama~set:xmas57@79.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s30:cs:pip~set:xmas57@73.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s30:cs:teo~set:xmas57@76.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s30:cs:pip~set:xmas57@75.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:cs:granny~set:xmas57@79.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:cs:pip~set:xmas57@76.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:cs:teo~set:xmas57@80.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:cs:pip~set:xmas57@78.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s31:self:granny~granny@81.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:cs:ono~set:xmas57@89.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s38:cp:ono~broom@97.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:cs:ama~set:xmas57@89.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:cs:granny~set:xmas57@91.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:cs:pip~set:xmas57@91.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s35:cs:granny~set:xmas57@92.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:pp:doughBowl~set:xmas57@92.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:animal:pup~set:xmas57@92.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:cs:pip~set:xmas57@94.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:cs:ama~set:xmas57@94.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s36:self:pip~pip@95.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s37:cs:granny~set:xmas57@95.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s38:pp:doughBowl~set:xmas57@97.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s38:animal:pup~set:xmas57@98.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:pp:doughBowl~set:xmas57@99.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:hold:bea~wreath@100.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:cs:ama~set:xmas57@100.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s39:hold:teo~bundleGreen@101.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:pp:doughBowl~set:xmas57@103.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:granny~set:xmas57@109.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cp:nico~wreath@104.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:teo~set:xmas57@104.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:pip~set:xmas57@105.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:ama~set:xmas57@106.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:teo~set:xmas57@107.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:ama~set:xmas57@108.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s41:cs:teo~set:xmas57@108.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s42:cs:teo~set:xmas57@110.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s44:cs:ono~set:xmas57@117.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s44:cs:granny~set:xmas57@114.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s53:pp:doughBowl~set:xmas57@136.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s52:self:pip~pip@134.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s54:self:santa~santa@141.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s54:cs:ono~set:xmas57@142.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s55:self:santa~santa@145.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s55:self:granny~granny@146.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s56:acc:ono~ono:m_Leftshaft@147.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s56:self:pip~pip@148.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s56:self:nico~nico@148.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s58:self:santa~santa@153.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s58:cc:granny~ono@152.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s60:hold:pip~bell2@157.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s60:hold:teo~bell1@157.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s60:hold:nico~bell4@157.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s61:hold:teo~bell1@161.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s65:pp:doughBowl~set:xmas57@167.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:hold:nico~bell4@166.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:self:ono~ono@166.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:self:santa~santa@166.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:self:granny~granny@166.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:self:pip~pip@167.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s64:self:nico~nico@167.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s66:self:ono~ono@171.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s66:self:pip~pip@173.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s67:hold:teo~bell1@174.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s67:hold:ama~bell3@175.50",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:self:granny~granny@179.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:hold:pip~bell2@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:hold:teo~bell1@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:self:nico~nico@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:self:teo~teo@179.25",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s69:self:ono~ono@179.75",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  },
+  {
+   "finding": "F:s70:cc:granny~ono@182.00",
+   "reason": "Open fault accepted for preview 4 only, listed for the user to judge; not valid for 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (preview 4 only)"
+  }
+ ]
+}

@@ -103,3 +103,9 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **A comment typed into a code line swallows the rest of it** (`fs.mkdirSync(WORK)` in build-ep52.mjs, never run until 4K). `node --check` does not catch this; read the edited line.
 
 - Ep 42 4K (12 Dec 2026): a 4K Short needs about 1 to 2 min of engine frames plus a few minutes of ffmpeg. The first two tries were stopped for low memory while other sessions held the GPU; frames stay in `work-ep42/frames-4k`, so `--skip-render` encodes without re-rendering. Run 4K one Short at a time, only when other sessions are idle.
+
+## Ep 55 We Three Kings and ep 56 Joy to the World: 10 Shorts preview (13 Dec 2026)
+- **Set vertical framing from the delivered 16:9 film, not by probing blind:** sheet each shot at 8/50/92 % with a 10 % grid, write the aim point as a fraction of the wide frame (`[cx_from, cx_to, zoom, cy]` per shot index, `build-ep5556.mjs`). pan = (cx-0.5)*(256/81)*zoom. Ten Shorts needed only one correction round each.
+- **A film shot title is not proof of what is visible:** ep 56 shot "a robin lands on the hood" shows no robin; captions and titles were rewritten after looking at the frames.
+- **Vertical thumbnails can be cropped from the approved 4K film** (captions sit below a 1900 px crop), so no extra high-resolution engine render is needed.
+- Clamp each caption line to the next line's start, or two lines draw over each other.

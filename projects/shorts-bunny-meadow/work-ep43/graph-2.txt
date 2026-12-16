@@ -67,4 +67,4 @@
 [o27][c5_5]overlay=0:585:enable='between(t,17.309,18.080)'[o28];
 [4:v]scale=540:960,crop=300:165:0:0,format=rgba[m];
 [o28][m]overlay=x='540-300*min(1,(t-15.48)/0.4)*(1+0.06*sin(3.1416*min(1,(t-15.48)/0.4)))+10*min(1,(t-15.48)/0.4)':y=215:enable='gte(t,15.48)'[vout];
-[1:a]aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:st=0:d=0.02,afade=t=out:st=18.040:d=0.04,loudnorm=I=-14:TP=-2:LRA=11:measured_I=-16.01:measured_TP=-3.19:measured_LRA=0.80:measured_thresh=-26.01:offset=0.03:linear=true[aout]
+[1:a]aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:st=0:d=0.02,afade=t=out:st=18.040:d=0.04,loudnorm=I=-14:TP=-2.5:LRA=11:measured_I=-16.01:measured_TP=-3.19:measured_LRA=0.80:measured_thresh=-26.01:offset=0.09:linear=true[aout]

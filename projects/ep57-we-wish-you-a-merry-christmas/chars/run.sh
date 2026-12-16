@@ -1,7 +1,9 @@
 #!/bin/bash
-# builds the ep 57 people into storage/media/episode-57-cast (specs from make.py); the pets are copies of existing ones
+# builds the ep 57 v4 people into storage/media/episode-57-cast-v4 (specs from make.py); the pets are copies of existing ones
+# v4 = v3 faces + Santa's belt bells on the belt's sides + snug, shorter sleeves on Granny and Mr Ono (joined hands).
+# The v4 folder started as a copy of episode-57-cast-v3 (never rebuild into v1-v3); `bash run.sh santa granny ono` rebuilds the changed three.
 cd "$(dirname "$0")"
-OUT="$(cd ../../.. && pwd -W)/storage/media/episode-57-cast"
+OUT="$(cd ../../.. && pwd -W)/storage/media/episode-57-cast-v4"
 mkdir -p "$OUT"
 for n in ${@:-pip teo ama nico granny ono bea santa}; do
   LOG="${TEMP:-.}/ep57_$n.log"

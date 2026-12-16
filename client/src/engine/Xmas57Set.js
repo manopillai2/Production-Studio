@@ -16,6 +16,9 @@ function rnd(seed) { let s = seed; return () => { s = (s * 16807) % 2147483647; 
 /** song-time light layers (PLAN.md wins over PLAN-C where they differ); value 0..1 */
 export const LIGHTS = { window: 41.92, houseBulbs: 67.2, street: 67.98, arch: 70.5, lamp1: 89.5, lamp2: 100.3, door: 101.72, big: 135.94, tier1: 136.0, tier2: 138.0, tier3: 140.0, star: 142.1, topStar: 158.52, shine: 166.44 };
 export const lit = (layer, t) => up(t, LIGHTS[layer], 0.35);
+/** v5: Santa's footstool, in the bench's frame (bench at -1.1, 3.4, heading -25; +z = in front of the seat): top height, front-back
+ *  extent and width. Sized from his legs: hip joint 0.48 m when seated, thigh 0.174, shin 0.141, sole 0.19 m long */
+export const FOOTSTOOL = { top: 0.285, z0: 0.205, z1: 0.40, w: 0.56 }; // toes overhang the front a little: a 0.46 front met his standing coat hem (139.9 s)
 const RINGS = [19.0, 21.1, 23.3, 136.0, 138.0, 140.0, 142.1];
 
 /** sky states S1..S4: [time, top, middle, horizon] */
@@ -29,7 +32,7 @@ export function skyAt(t) {
   let i = 0; while (i < SKY.length - 2 && t >= SKY[i + 1][0]) i++;
   const a = SKY[i], b = SKY[i + 1]; const k = smooth((t - a[0]) / (b[0] - a[0]));
   const mix = (j) => col(a[j]).lerp(col(b[j]), k);
-  return { top: mix(1), mid: mix(2), horizon: mix(3), firstStar: up(t, 53.5, 0.5), stars: up(t, 67.8, 3), moon: up(t, 134.3, 2.5), dusk: up(t, 34, 30) };
+  return { top: mix(1), mid: mix(2), horizon: mix(3), firstStar: up(t, 53.1, 0.35), stars: up(t, 67.8, 3), moon: up(t, 134.3, 2.5), dusk: up(t, 34, 30) };
 }
 
 const LANE = [[0, -9.6], [-1.4, -7.2], [-3.6, -4.8], [-3.8, -2.0], [-3.9, 2.9], [-3.3, 4.2]];
@@ -55,7 +58,18 @@ function terrain(x, z) {
 }
 const onBox = (x, z, x0, z0, x1, z1) => x >= x0 && x <= x1 && z >= z0 && z <= z1;
 const STEP1 = [-6.9, -5.1, -5.9, -4.65], STEP2 = [-5.6, -0.35, -5.15, 1.15];
-export const ground57 = (x, z) => (onBox(x, z, ...STEP1) || onBox(x, z, ...STEP2) ? 0.12 : terrain(x, z));
+// v4b: the snow verges and drifts are solid underfoot (v4a walked the feet through them: up to 8 cm, clipping gate): their
+// ellipsoid tops, registered as they are placed, raise the ground the feet are planted on
+const BUMPS = new Map(); const bkey = (i, k) => i * 4096 + k;
+function addBump(x, y0, z, sx, sy, sz, ry) { const b = { x, y0, z, sx, sy, sz, c: Math.cos(ry), s: Math.sin(ry) }; const r = Math.max(sx, sz);
+  for (let i = Math.floor((x - r) / 0.5); i <= Math.floor((x + r) / 0.5); i++) for (let k = Math.floor((z - r) / 0.5); k <= Math.floor((z + r) / 0.5); k++) { const key = bkey(i, k); (BUMPS.get(key) || BUMPS.set(key, []).get(key)).push(b); } }
+function bumpAt(x, z) { const L = BUMPS.get(bkey(Math.floor(x / 0.5), Math.floor(z / 0.5))); if (!L) return -1; let h = -1;
+  for (const b of L) { const dx = x - b.x, dz = z - b.z; const lx = (dx * b.c - dz * b.s) / b.sx, lz = (dx * b.s + dz * b.c) / b.sz; const q = 1 - lx * lx - lz * lz; if (q > 0) h = Math.max(h, b.y0 + b.sy * Math.sqrt(q)); }
+  return h; }
+// v5 gate: the lane's cobbles stand 1.3 cm proud (y -0.002, 3 cm thick): feet planted on the terrain sank 2 cm into them all along
+// the lane (67-125 s); the cobbled strip (6 rows, offsets -0.56..0.64 + stone radius) is ground at their top
+const COBBLE_TOP = 0.014;
+export const ground57 = (x, z) => (onBox(x, z, ...STEP1) || onBox(x, z, ...STEP2) ? 0.12 : Math.max(terrain(x, z), bumpAt(x, z), segDist(x, z, LANE) < 0.78 ? COBBLE_TOP : -1));
 
 // ------------------------------------------------------------------ materials and primitives
 const MATS = new Map();
@@ -225,6 +239,76 @@ function treeGeo(kind, a, b, seed) {
   return mergeGeometries(parts);
 }
 
+/** v4 kitchen layout shared with the props (Xmas57Props.js): dough patches under the cuts, the oven's floor */
+export const CUT_Z = -12.5, DOUGH_TOP = 0.474, OVEN_FLOOR = 0.64;
+const DOUGH = [[-0.5, 0.2], [-0.12, -0.3], [0.46, 0.1]];
+
+/** v5 (register 5, 16): each child packs their own box at the table, west to east singers' order. L: their iced cookie is laid in
+ *  (it lands at F), F: the two flaps fold (0.4 s), K: the ribbon is tied (bow grows under the hands), E: tied, lifted to the hug.
+ *  Every box holds two plain cookies plus its owner's iced cookie (v4: every box held star, heart and tree). */
+export const PACK = {
+  bundleRed: { who: 'pip', cookie: 'cookieStar', kind: 'Star', x: 0.70, L: 59.3, F: 59.7, K: 60.1, E: 60.5 },
+  bundleGreen: { who: 'teo', cookie: 'cookieTree', kind: 'Tree', x: -0.70, L: 61.4, F: 61.8, K: 62.2, E: 62.6 },
+  bundleYellow: { who: 'ama', cookie: 'cookieHeart', kind: 'Heart', x: 0.0, L: 63.1, F: 63.6, K: 64.1, E: 64.6 },
+};
+export const BOX_Z = -12.45; /** the boxes' places on the cloth (open, in front of each child) */
+/** Santa opens Teo's green box on the bench and takes the tree cookie out; he ties it again before hooking it on his belt */
+const GREEN_OPEN = [117.3, 117.5, 117.8, 125.0, 125.4];
+/** box state at t: open 0..1 (flaps), tie 0..1 (ribbon and bow), hero (the owner's iced cookie lies in the box) */
+export function boxAt(name, t) {
+  const B = PACK[name]; if (!B) return { open: 0, tie: 1, hero: false };
+  let open = t < B.F ? 1 : 1 - up(t, B.F, 0.4); let tie = up(t, B.K, 0.4); let hero = t >= B.F;
+  if (name === 'bundleGreen' && t >= GREEN_OPEN[0]) {
+    const [u0, o0, out, c0, c1] = GREEN_OPEN;
+    tie = t < c0 ? 1 - up(t, u0, o0 - u0) : up(t, c0 + 0.1, c1 - c0 - 0.1); open = t < c0 ? up(t, o0, out - o0) : 1 - up(t, c0, c1 - c0 - 0.15); hero = t < out;
+  }
+  return { open: clamp(open), tie: clamp(tie), hero };
+}
+/** v5 (register 9): eating, step by step. stage 0..3 (cookieTree: whole, bite 1, bite 2, broken in two; a half: whole, 0.6, 0.25,
+ *  eaten), crumbs 0..1: a little fall of crumbs after each bite, fading. Nothing scales to zero in one move. */
+const EAT = { cookieTree: [118.4, 119.8, 122.6], halfA: [123.2, 123.6, 124.0], halfB: [123.35, 123.7, 124.0] };
+export function eatAt(name, t) {
+  const s = EAT[name]; if (!s) return { stage: 0, crumbs: 0 };
+  let stage = 0, crumbs = 0;
+  s.forEach((b, i) => { if (t >= b) stage = i + 1; if (t >= b && t < b + 0.7 && (i < 2 || name !== 'cookieTree')) crumbs = max(crumbs, 1 - (t - b) / 0.7); });
+  return { stage, crumbs };
+}
+/** Bea's lamp switch on the south face of her gate post (palm onto it toward -z), for her left hand at 100.3 */
+export const SWITCH2 = { p: [-4.875, 0.72, -0.195], n: [0, 0, -1] }; // v5 gate: below the wreath (at 1.1 the switch sat inside the wreath's ring: her forearm went through it, 98.7-100.3 s)
+/** where Santa's right hand lets halfB fall on the footstool's right end for Biscuit (bench frame x -0.18, z 0.32, on the top) */
+export const STOOL_HALF = [-1.398, 0.285, 3.614];
+
+// ---- bitten and broken cookie outlines (2-D, the shape's own x/y; a bite is a circle whose centre lies outside the outline)
+const densify = (pts, step = 0.0015) => { const out = []; for (let i = 0; i < pts.length; i++) { const [ax, ay] = pts[i], [bx, by] = pts[(i + 1) % pts.length]; const n = max(1, Math.ceil(hypot(bx - ax, by - ay) / step)); for (let k = 0; k < n; k++) out.push([ax + (bx - ax) * k / n, ay + (by - ay) * k / n]); } return out; };
+/** the outline minus a union of circles: outline points inside a circle move onto its rim along the ray from its centre */
+function biteOutline(pts, circles) {
+  let P = densify(pts);
+  for (let it = 0; it < 3; it++) P = P.map(([x, y]) => { for (const [cx, cy, r] of circles) { const d = hypot(x - cx, y - cy); if (d < r) { const k = r / max(1e-6, d); x = cx + (x - cx) * k; y = cy + (y - cy) * k; } } return [x, y]; });
+  // drop points that bunched up on a rim
+  const out = []; for (const p of P) { const q = out[out.length - 1]; if (!q || hypot(p[0] - q[0], p[1] - q[1]) > 0.0007) out.push(p); } return out;
+}
+/** keep the side n.p >= d of a polygon (Sutherland-Hodgman, one half-plane); the cut edge gets a jagged break line */
+function breakOutline(pts, nx, ny, d, jag = 0) {
+  const P = densify(pts, 0.003); const f = ([x, y]) => x * nx + y * ny - d; const out = []; let cut = -1;
+  for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length]; const fa = f(a), fb = f(b);
+    if (fa >= 0) out.push(a);
+    if ((fa >= 0) !== (fb >= 0)) { const u = fa / (fa - fb); out.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]); if (fa >= 0) cut = out.length - 1; } }
+  if (!jag || cut < 0) return out;
+  // the edge from out[cut] (leaving) to the next point (entering) runs along the line: zig-zag it slightly into the kept side
+  const a = out[cut], b = out[(cut + 1) % out.length]; const n = 7; const zz = [];
+  for (let k = 1; k < n; k++) { const u = k / n; const s = (k % 2 ? 1 : 0.35) * jag; zz.push([a[0] + (b[0] - a[0]) * u + nx * s, a[1] + (b[1] - a[1]) * u + ny * s]); }
+  out.splice(cut + 1, 0, ...zz); return out;
+}
+const centroid = (pts) => { let x = 0, y = 0; for (const p of pts) { x += p[0]; y += p[1]; } return [x / pts.length, y / pts.length]; };
+const shrinkAbout = (pts, c, k) => pts.map(([x, y]) => [c[0] + (x - c[0]) * k, c[1] + (y - c[1]) * k]);
+/** Santa's two bites out of the tree cookie (shape units, r 0.056): the tip, then the upper right tier */
+const BITE1 = [[0, 0.078, 0.03], [-0.02, 0.07, 0.019], [0.02, 0.069, 0.019]];
+const BITE2 = [[0.058, 0.004, 0.032], [0.05, 0.026, 0.019], [0.06, -0.022, 0.017]];
+/** the break line between the halves (shape units): halfA keeps n.p >= d (the holder's left), halfB the rest */
+const BREAK = [0.988, 0.153, -0.004];
+/** the halves' own bites while Clover and Biscuit eat them (on their outer sides) */
+const HALF_BITES = { A: [[[0.045, -0.05, 0.026]], [[0.045, -0.05, 0.04], [0.02, 0.05, 0.03]]], B: [[[-0.064, -0.05, 0.026]], [[-0.064, -0.05, 0.04], [-0.03, 0.05, 0.03]]] };
+
 // ==================================================================
 export function buildXmas57() {
   GLOW = glowTexture();
@@ -249,12 +333,12 @@ export function buildXmas57() {
   const starM = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0, depthWrite: false, fog: false, toneMapped: false, side: THREE.DoubleSide });
   const stars = new THREE.InstancedMesh(starShape, starM, 620); stars.frustumCulled = false; G.add(stars);
   { const q = new THREE.Object3D(); for (let i = 0; i < 620; i++) { const a = R() * PI * 2, h = 0.07 + R() ** 1.3 * 0.86; const rr = sqrt(1 - h * h); q.position.set(cos(a) * rr * 330, h * 330, sin(a) * rr * 330); q.lookAt(0, 0, 0); q.scale.setScalar(i % 17 === 0 ? 1.8 : 0.45 + R() * 0.55); q.updateMatrix(); stars.setMatrixAt(i, q.matrix); } }
-  // the first star: north, just above the pavilion ridge from a low southern lens
-  S.firstStar = V(6, 52, -96);
+  // the first star (PLAN-C v2 F6): low in the north-north-east, seen out of the open back of the pavilion, under the valance
+  S.firstStar = V(41.3, 25.3, -107.5);
   const first = group(G, S.firstStar.x, S.firstStar.y, S.firstStar.z);
   const firstM = new THREE.MeshBasicMaterial({ color: '#fffbe8', transparent: true, opacity: 0, depthWrite: false, fog: false, toneMapped: false, side: THREE.DoubleSide });
-  const firstCore = new THREE.Mesh(starShape, firstM); firstCore.scale.setScalar(1.5); first.add(firstCore);
-  const firstGlow = glow(first, 0, 0, 0, 7, '#dfe8ff');
+  const firstCore = new THREE.Mesh(starShape, firstM); firstCore.scale.setScalar(4); first.add(firstCore);
+  const firstGlow = glow(first, 0, 0, 0, 20, '#dfe8ff');
   const moon = group(G, -70, 62, -150);
   const moonM = new THREE.MeshBasicMaterial({ color: '#fbfbff', transparent: true, opacity: 0, fog: false, toneMapped: false });
   moon.add(new THREE.Mesh(new THREE.SphereGeometry(6, 32, 20), moonM));
@@ -291,7 +375,7 @@ export function buildXmas57() {
     const q = new THREE.Object3D(); let n = 0, v = 0;
     for (let i = 1; i < LANE.length; i++) { const [ax, az] = LANE[i - 1], [bx, bz] = LANE[i]; const L = hypot(bx - ax, bz - az), ux = (bx - ax) / L, uz = (bz - az) / L;
       for (let d = 0, r = 0; d < L; d += 0.19, r++) for (let k = 0; k < 6; k++) { const off = -0.56 + k * 0.22 + (r % 2) * 0.09; q.position.set(ax + ux * d - uz * off + (R() - 0.5) * 0.03, -0.002, az + uz * d + ux * off + (R() - 0.5) * 0.03); q.rotation.set(0, R() * PI, 0); q.scale.set(0.85 + R() * 0.3, 1, 0.8 + R() * 0.3); q.updateMatrix(); if (n < 1500) { stone.setMatrixAt(n, q.matrix); stone.setColorAt(n++, tones[floor(R() * tones.length)]); } }
-      for (let d = 0.05; d < L; d += 0.17) for (const s of [-1, 1]) { const off = s * (0.74 + R() * 0.05); const x = ax + ux * d - uz * off, z = az + uz * d + ux * off; if (segDist(x, z, LANE) < 0.68 || v >= 420) continue; q.position.set(x, 0, z); q.rotation.set(0, R() * PI, 0); q.scale.set(0.7 + R() * 0.6, 0.28 + R() * 0.18, 0.7 + R() * 0.6); q.updateMatrix(); verge.setMatrixAt(v++, q.matrix); } }
+      for (let d = 0.05; d < L; d += 0.17) for (const s of [-1, 1]) { const off = s * (0.74 + R() * 0.05); const x = ax + ux * d - uz * off, z = az + uz * d + ux * off; if (segDist(x, z, LANE) < 0.68 || v >= 420) continue; q.position.set(x, 0, z); q.rotation.set(0, R() * PI, 0); q.scale.set(0.7 + R() * 0.6, 0.28 + R() * 0.18, 0.7 + R() * 0.6); q.updateMatrix(); verge.setMatrixAt(v++, q.matrix); addBump(x, 0, z, 0.11 * q.scale.x, 0.11 * q.scale.y, 0.11 * q.scale.z, q.rotation.y); } }
     stone.count = n; verge.count = v; G.add(stone, verge); }
 
   // ---------------------------------------------------------------- the bake pavilion
@@ -346,11 +430,15 @@ export function buildXmas57() {
     for (let i = 0; i < 17; i++) { const x = -1.16 + i * 0.145; ball(0.016, white, x, 0.262 - 0.02 * abs(sin(x * 11)), -11.77 + 0.018 * sin(x * 23), ST); }
     obBox('table', -1.22, -12.62, 1.22, -11.78);
     // each child's rolled dough patch, a flour dusting and a rolling pin
-    for (const [x, ry] of [[-0.7, 0.2], [0.05, -0.3], [0.85, 0.1]]) { const d = cyl(0.13, 0.135, 0.016, M('#f6dfae'), x, 0.466, -12.4, ST, 24); d.scale.z = 0.8; d.rotation.y = ry; for (let i = 0; i < 14; i++) ball(0.008 + R() * 0.008, white, x + (R() - 0.5) * 0.36, 0.46, -12.4 + (R() - 0.5) * 0.24, ST, [1.4, 0.3, 1.4], 6, 4); }
-    const pin = group(ST, -0.42, 0.485, -12.54, 0.05); const roll = cyl(0.028, 0.028, 0.22, M('#e9c9a0'), 0, 0, 0, pin); roll.rotation.z = PI / 2; for (const s of [-1, 1]) { const h = cyl(0.012, 0.012, 0.07, red, s * 0.14, 0, 0, pin); h.rotation.z = PI / 2; ball(0.017, red, s * 0.175, 0, 0, pin); }
+    // v4: each patch lies under its child's cut (v3 cut beside the patches, so the cookies sat half in the dough edge); the patches
+    // are gathered with the cutters at 34.0, so the tray later rests on the bare cloth (v3 put it on Teo's patch)
+    S.dough = group(G); for (const [x, ry] of DOUGH) { const d = cyl(0.13, 0.135, 0.016, M('#f6dfae'), x, 0.466, CUT_Z, S.dough, 24); d.scale.z = 0.8; d.rotation.y = ry; for (let i = 0; i < 14; i++) ball(0.008 + R() * 0.008, white, x + (R() - 0.5) * 0.36, 0.46, CUT_Z + (R() - 0.5) * 0.24, S.dough, [1.4, 0.3, 1.4], 6, 4); }
+    const pin = group(ST, 0.95, 0.485, -12.3, 0.05); const roll = cyl(0.028, 0.028, 0.22, M('#e9c9a0'), 0, 0, 0, pin); roll.rotation.z = PI / 2; for (const s of [-1, 1]) { const h = cyl(0.012, 0.012, 0.07, red, s * 0.14, 0, 0, pin); h.rotation.z = PI / 2; ball(0.017, red, s * 0.175, 0, 0, pin); }
     // sprinkle pots and a milk jug at the ends
-    [['#ff6fae', -1.1, -12.45], ['#5fc4ff', 1.12, -11.95]].forEach(([c, x, z]) => { cyl(0.035, 0.03, 0.06, white, x, 0.49, z, ST); for (let i = 0; i < 14; i++) ball(0.009, M(i % 3 ? c : '#ffe45a'), x + (R() - 0.5) * 0.045, 0.523, z + (R() - 0.5) * 0.045, ST, null, 6, 4); });
-    cyl(0.045, 0.06, 0.13, M('#8fc6ff', { roughness: 0.3 }), -1.08, 0.525, -11.93, ST); torus(0.032, 0.009, M('#8fc6ff'), -1.14, 0.53, -11.93, ST);
+    // v5: the pink pot stands at the east end (at -1.1, -12.45 it was under the dough bowl's rim: 2.4 cm, 10-185 s)
+    [['#ff6fae', 1.0, -11.87], ['#5fc4ff', 1.12, -11.95]].forEach(([c, x, z]) => { cyl(0.035, 0.03, 0.06, white, x, 0.49, z, ST); for (let i = 0; i < 14; i++) ball(0.009, M(i % 3 ? c : '#ffe45a'), x + (R() - 0.5) * 0.045, 0.523, z + (R() - 0.5) * 0.045, ST, null, 6, 4); });
+    // v4d: the milk jug stands at the east end (at the west end it stood where Granny picks up the tray)
+    cyl(0.045, 0.06, 0.13, M('#8fc6ff', { roughness: 0.3 }), 1.1, 0.525, -12.08, ST); torus(0.032, 0.009, M('#8fc6ff'), 1.04, 0.53, -12.08, ST);
     // two painted stools beside the table
     for (const [x, c] of [[-2.55, '#f7b733'], [2.55, '#a878e0']]) { cyl(0.17, 0.17, 0.05, M(c), x, 0.3, -12.7, ST, 20); for (let i = 0; i < 3; i++) { const a = i / 3 * PI * 2; rod([x + cos(a) * 0.09, 0.29, -12.7 + sin(a) * 0.09], [x + cos(a) * 0.15, 0, -12.7 + sin(a) * 0.15], 0.022, white, ST); } ob(`stool${x < 0 ? 'W' : 'E'}`, x, -12.7, 0.18); }
   }
@@ -362,9 +450,14 @@ export function buildXmas57() {
     // the same detail on the east face, seen from the table
     for (const z of [-0.13, 0.13]) { box(0.02, 0.4, 0.22, M('#a8e0d6'), 0.385, 0.33, z, g); ball(0.018, gold, 0.4, 0.36, z, g); }
     const bowl = (x, z, c, r) => { const pts = [[0, 0], [r * 0.5, 0], [r * 0.9, r * 0.35], [r, r * 0.7], [r * 0.9, r * 0.72]].map(([a, b]) => new THREE.Vector2(a, b)); mesh(new THREE.LatheGeometry(pts, 20), M(c, { side: THREE.DoubleSide, roughness: 0.35 }), x, 0.85, z, g); };
-    bowl(-0.27, -0.14, '#ffd23f', 0.1); bowl(0.28, -0.16, '#ff8ad0', 0.085);
-    for (let i = 0; i < 3; i++) ball(0.035, M('#fbf0e2', { roughness: 0.5 }), -0.31 + i * 0.045, 0.885, 0.18 - (i % 2) * 0.05, g, [0.85, 1.15, 0.85]);
-    for (const [x, c] of [[-0.3, '#4a8cff'], [-0.15, '#e8434f']]) { cyl(0.05, 0.055, 0.14, M(c), x, 0.92, -0.25, g); cyl(0.056, 0.056, 0.025, white, x, 1.0, -0.25, g); }
+    // v4d: Granny works the dough bowl from the east end, so that end stays clear of decor (v4c had the pink bowl in her right
+    // forearm's path); the yellow bowl and the two canisters stood inside the basket's footprint (clipping gate: basket 3.8 cm in
+    // them), so the canisters move to the front-west corner and the eggs sit in the pink bowl at the west end
+    // v5: Granny's lantern waits at the counter's front-west (-2.55, -11.25), away from the dough-bowl pick-up (v4 stood it at the
+    // east end, in her forearm's path: 7.3 cm at 6.7-8.7 s and 7.5 cm at 64.5 s); the egg bowl moves over for it
+    bowl(-0.36, 0.02, '#ff8ad0', 0.085);
+    for (let i = 0; i < 3; i++) { const a = i / 3 * PI * 2 + 0.4; ball(0.03, M('#fbf0e2', { roughness: 0.5 }), -0.36 + cos(a) * 0.026, 0.885, 0.02 + sin(a) * 0.026, g, [0.85, 1.15, 0.85]); }
+    // (the two canisters are gone: one stood in her forearm's path taking the lantern, 6.7 cm at 66 s)
     obBox('counter', -2.73, -11.72, -1.87, -11.08); }
 
   // ---------------------------------------------------------------- brick oven, mouth facing +x at x -1.75
@@ -372,10 +465,14 @@ export function buildXmas57() {
   const brickM = tex(brick);
   { const g = group(ST, -2.3, 0, -13.2);
     box(1.1, 0.6, 1.0, brickM, 0, 0.3, 0, g); box(1.18, 0.07, 1.06, M('#e8e2ee'), 0, 0.6, 0, g);
-    const dome = mesh(new THREE.SphereGeometry(0.55, 32, 16, 0, PI * 2, 0, PI / 2), brickM, -0.02, 0.62, 0, g); dome.scale.set(0.98, 1.42, 0.9);
-    // front arch face and mouth
-    box(0.1, 0.55, 0.62, brickM, 0.5, 0.85, 0, g);
-    box(0.02, 0.19, 0.4, M('#5a3046'), 0.556, 0.7, 0, g);
+    // v4: the dome's lower band leaves a slot over the mouth (hidden by the arch face) so the chamber is open to the front
+    const th = 0.87; const dome = mesh(new THREE.SphereGeometry(0.55, 32, 16, 0, PI * 2, 0, th), brickM, -0.02, 0.62, 0, g); dome.scale.set(0.98, 1.42, 0.9);
+    const band = mesh(new THREE.SphereGeometry(0.55, 32, 6, PI + 0.5, PI * 2 - 1.0, th, PI / 2 - th), brickM, -0.02, 0.62, 0, g); band.scale.set(0.98, 1.42, 0.9);
+    // front arch face with a real opening (z +-0.205, y 0.635-0.87) and a dark chamber behind it, deep enough for the whole tray
+    box(0.1, 0.255, 0.62, brickM, 0.5, 0.9975, 0, g); box(0.1, 0.06, 0.62, brickM, 0.5, 0.605, 0, g);
+    for (const s of [-1, 1]) box(0.1, 0.235, 0.105, brickM, 0.5, 0.7525, s * 0.2575, g);
+    const dark = M('#5a3046'); box(0.02, 0.235, 0.41, dark, 0.0, 0.7525, 0, g); box(0.46, 0.02, 0.41, dark, 0.23, 0.88, 0, g); box(0.46, 0.004, 0.41, dark, 0.23, 0.637, 0, g);
+    for (const s of [-1, 1]) box(0.46, 0.235, 0.02, dark, 0.23, 0.7525, s * 0.215, g);
     const hole = mesh(new THREE.CircleGeometry(0.2, 24, 0, PI), M('#5a3046'), 0.567, 0.79, 0, g); hole.rotation.y = PI / 2; hole.scale.y = 0.55;
     for (let i = 0; i <= 10; i++) { const a = i / 10 * PI; const s = box(0.08, 0.075, 0.075, M(i % 2 ? '#f2ecf4' : '#ddd6e6'), 0.57, 0.79 + sin(a) * 0.15, cos(a) * 0.245, g); s.rotation.x = a - PI / 2; }
     for (const s of [-1, 1]) box(0.08, 0.2, 0.07, M('#f2ecf4'), 0.57, 0.69, s * 0.245, g);
@@ -454,6 +551,8 @@ export function buildXmas57() {
     for (const z of [-0.3, 0.7]) { box(0.11, z < 0 ? 1.2 : 0.86, 0.11, white, -4.9, z < 0 ? 0.6 : 0.43, z, ST); ball(0.07, snow, -4.9, z < 0 ? 1.22 : 0.9, z, ST, [1, 0.6, 1]); }
     ob('gatePost', -4.9, -0.3, 0.09); ob('gatePostS', -4.9, 0.7, 0.09); }
   const L2 = lampUnit(-4.9, 1.35, -0.35);
+  // v5: Bea's lamp switch on the gate post's south face, toward her gate opening (SWITCH2; v4 put her palm on the lamp housing)
+  box(0.06, 0.09, 0.016, white, SWITCH2.p[0], SWITCH2.p[1], -0.3 + 0.055 + 0.008, ST); box(0.018, 0.036, 0.012, red, SWITCH2.p[0], SWITCH2.p[1], -0.3 + 0.055 + 0.019, ST);
   const L2light = new THREE.PointLight('#fff0d4', 0, 3.2, 1.6); L2light.position.set(-4.5, 1.45, -0.2); G.add(L2light);
 
   // ---------------------------------------------------------------- hedge (the reveal occluder), 0.6 x 2.6, 1.2 high
@@ -472,7 +571,15 @@ export function buildXmas57() {
       rod([s * 0.62, 0.35, 0.16], [s * 0.62, 0.52, 0.14], 0.02, iron, g); rod([s * 0.62, 0.53, 0.19], [s * 0.62, 0.53, -0.22], 0.03, wood, g); torus(0.05, 0.016, iron, s * 0.62, 0.47, 0.19, g, PI * 1.5).rotation.y = PI / 2; ball(0.033, gold, s * 0.6, 0.79, -0.285, g); }
     wreathParts(group(g, 0, 0.6, -0.215), 0.085);
     for (let i = 0; i < 7; i++) ball(0.05, snow, -0.55 + i * 0.18, 0.775, -0.27, g, [1.5, 0.45, 0.8]);
-    for (const s of [-0.45, 0, 0.45]) ob(`bench${s}`, -1.1 + cos(ry) * s, 3.4 - sin(ry) * s, 0.22); }
+    for (const s of [-0.45, 0, 0.45]) ob(`bench${s}`, -1.1 + cos(ry) * s, 3.4 - sin(ry) * s, 0.22);
+    // v5: a low footstool in front of the seat, in the bench's colours (two teal slats on wooden ends with a red heart), so seated
+    // Santa's boots rest on something: his hip joint is 0.38 m high and the seat 0.36 m, his boots cannot reach the snow
+    { const F = FOOTSTOOL; const zc = (F.z0 + F.z1) / 2, d = F.z1 - F.z0;
+      for (let i = 0; i < 2; i++) box(F.w, 0.03, d / 2 - 0.008, i ? slat : slat2, 0, F.top - 0.015, F.z0 + d / 4 + i * d / 2, g);
+      for (const s of [-1, 1]) { box(0.035, F.top - 0.03, d - 0.03, wood, s * (F.w / 2 - 0.05), (F.top - 0.03) / 2, zc, g); const h = new THREE.Shape(); h.moveTo(0, -0.025); h.bezierCurveTo(-0.045, 0.005, -0.02, 0.04, 0, 0.018); h.bezierCurveTo(0.02, 0.04, 0.045, 0.005, 0, -0.025);
+        const hm = mesh(new THREE.ExtrudeGeometry(h, { depth: 0.006, bevelEnabled: false }), red, s * (F.w / 2 - 0.05) + s * 0.0185, (F.top - 0.03) * 0.55, zc, g); hm.rotation.y = s * PI / 2; }
+      box(F.w - 0.12, 0.025, 0.02, wood, 0, 0.07, zc, g); // stretcher between the ends
+      for (const s of [-1, 1]) { const lx = s * F.w / 4; ob(`benchStool${s < 0 ? 'A' : 'B'}`, -1.1 + cos(ry) * lx + sin(ry) * zc, 3.4 - sin(ry) * lx + cos(ry) * zc, 0.16); } } }
   ob('sack', -0.5, 3.0, 0.24);
 
   // ---------------------------------------------------------------- frozen pond, snowmen
@@ -558,7 +665,7 @@ export function buildXmas57() {
   const bushSpots = [[3.6, -13.6], [-3.6, -14.3], [3.5, -9.7], [-4.4, -9.2], [-8.8, -4.6], [-5.6, -8.9], [3.0, -3.8], [5.6, -6.4], [8.2, -1.4], [7.4, 2.4], [2.6, -1.4], [-9.0, 2.6], [-6.6, 3.2], [1.9, 7.4], [-6.8, 7.0], [8.8, -8.2], [9.4, 6.6], [-9.8, -10.4], [5.8, -12.6], [-6.4, -12.4]];
   bushSpots.forEach(([x, z], i) => { if (routeDist(x, z) < 1.2) return; const leaf = M(['#1f8a5a', '#2f9e6a', '#177a70'][i % 3]); for (let k = 0; k < 9; k++) { const a = k * 2.4 + i; const rr = k ? 0.24 : 0; ball(0.2 + (k % 3) * 0.04, leaf, x + cos(a) * rr, 0.16 + (k % 2) * 0.09, z + sin(a) * rr, ST, null, 9, 6); } for (let k = 0; k < 5; k++) ball(0.12, snow, x + (R() - 0.5) * 0.42, 0.42 + R() * 0.05, z + (R() - 0.5) * 0.42, ST, [1.3, 0.45, 1.3]); for (let k = 0; k < 16; k++) { const a = k * 2.4; ball(0.028, M(['#ff4a5a', '#ffd23f', '#ff8ad0', '#5fb4ff'][i % 4]), x + cos(a) * (0.36 + (k % 3) * 0.06), 0.14 + (k % 5) * 0.065, z + sin(a) * (0.36 + (k % 3) * 0.06), ST, null, 7, 5); } ob(`bush${i}`, x, z, 0.4); });
   { const drift = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 7), snow, 420); drift.receiveShadow = true; const q = new THREE.Object3D(); let n = 0;
-    for (let i = 0; i < 3000 && n < 420; i++) { const x = -20 + R() * 40, z = -24 + R() * 40; if (routeDist(x, z) < 1.3 || onBox(x, z, -3.4, -14.6, 3.4, -9.4) || onBox(x, z, -8.4, -8.4, -4.4, -4.4) || onBox(x, z, 2.4, -1, 7.2, 2.2) || hypot(x + 7.2, z - 0.2) < 2) continue; q.position.set(x, terrain(x, z) - 0.015, z); const s = 0.1 + R() * R() * 0.5; q.scale.set(s, s * 0.16, s * (0.7 + R() * 0.6)); q.rotation.y = R() * PI; q.updateMatrix(); drift.setMatrixAt(n++, q.matrix); }
+    for (let i = 0; i < 3000 && n < 420; i++) { const x = -20 + R() * 40, z = -24 + R() * 40; if (routeDist(x, z) < 1.3 || onBox(x, z, -3.4, -14.6, 3.4, -9.4) || onBox(x, z, -8.4, -8.4, -4.4, -4.4) || onBox(x, z, 2.4, -1, 7.2, 2.2) || hypot(x + 7.2, z - 0.2) < 2) continue; q.position.set(x, terrain(x, z) - 0.015, z); const s = 0.1 + R() * R() * 0.5; q.scale.set(s, s * 0.16, s * (0.7 + R() * 0.6)); q.rotation.y = R() * PI; q.updateMatrix(); drift.setMatrixAt(n++, q.matrix); addBump(x, q.position.y, z, s, s * 0.16, q.scale.z, q.rotation.y); }
     drift.count = n; G.add(drift); }
   // sparkles in the snow
   const glintM = new THREE.MeshBasicMaterial({ color: '#ffffff', toneMapped: false });
@@ -631,14 +738,14 @@ export function buildXmas57() {
   chimneys.forEach(([x, y, z], c) => { for (let i = 0; i < 6; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: smokeTex, color: '#eef0ff', transparent: true, depthWrite: false, opacity: 0 })); G.add(s); smoke.push({ s, x, y, z, ph: i / 6 + c * 0.13, big: c > 2 ? 1.6 : 1 }); } });
 
   // ---------------------------------------------------------------- footprints: boots and hooves, round the hedge to the bench
-  const printTex = (hoof) => canvasTex(64, 64, (c) => { c.fillStyle = '#6c74b8'; if (hoof) { for (const s of [-1, 1]) { c.beginPath(); c.ellipse(32 + s * 10, 30, 8, 18, s * 0.22, 0, PI * 2); c.fill(); } } else { c.beginPath(); c.ellipse(32, 22, 15, 19, 0, 0, PI * 2); c.fill(); c.beginPath(); c.ellipse(32, 51, 11, 10, 0, 0, PI * 2); c.fill(); } });
+  const printTex = (hoof) => canvasTex(64, 64, (c) => { c.fillStyle = '#3d4598'; if (hoof) { for (const s of [-1, 1]) { c.beginPath(); c.ellipse(32 + s * 10, 30, 8, 18, s * 0.22, 0, PI * 2); c.fill(); } } else { c.beginPath(); c.ellipse(32, 22, 15, 19, 0, 0, PI * 2); c.fill(); c.beginPath(); c.ellipse(32, 51, 11, 10, 0, 0, PI * 2); c.fill(); } });
   const printM = [false, true].map((h) => new THREE.MeshBasicMaterial({ map: printTex(h), transparent: true, depthWrite: false, opacity: 0, polygonOffset: true, polygonOffsetFactor: -2 }));
   const prints = [[], []];
   { const path = [[-6.0, -2.6], [-4.9, -2.15], [-3.9, -1.6], [-3.75, 0], [-3.72, 2.5], [-3.5, 3.45], [-2.9, 3.72], [-2.2, 3.82], [-1.55, 3.95]];
     let side = 1, hoofD = 0.12;
     for (let i = 1; i < path.length; i++) { const [ax, az] = path[i - 1], [bx, bz] = path[i]; const L = hypot(bx - ax, bz - az), ux = (bx - ax) / L, uz = (bz - az) / L, a = atan2(ux, uz);
-      for (let d = 0.05; d < L; d += 0.3) { side = -side; prints[0].push([ax + ux * d - uz * side * 0.09, az + uz * d + ux * side * 0.09, a, 0.13, 0.22]); }
-      for (; hoofD < L; hoofD += 0.25) { side = -side; prints[1].push([ax + ux * hoofD + uz * (0.33 + side * 0.05), az + uz * hoofD - ux * (0.33 + side * 0.05), a, 0.12, 0.13]); } hoofD -= L; } }
+      for (let d = 0.05; d < L; d += 0.3) { side = -side; prints[0].push([ax + ux * d - uz * side * 0.09, az + uz * d + ux * side * 0.09, a, 0.17, 0.29]); }
+      for (; hoofD < L; hoofD += 0.25) { side = -side; prints[1].push([ax + ux * hoofD + uz * (0.33 + side * 0.05), az + uz * hoofD - ux * (0.33 + side * 0.05), a, 0.16, 0.17]); } hoofD -= L; } }
   const printMeshes = prints.map((list, k) => { const geo = new THREE.PlaneGeometry(1, 1); geo.rotateX(-PI / 2); geo.rotateY(PI); const im = new THREE.InstancedMesh(geo, printM[k], list.length); const q = new THREE.Object3D(); list.forEach(([x, z, a, w, l], i) => { q.position.set(x, 0.022, z); q.rotation.y = a; q.scale.set(w, 1, l); q.updateMatrix(); im.setMatrixAt(i, q.matrix); }); im.renderOrder = 1; G.add(im); return im; });
   S.prints = prints;
 
@@ -654,44 +761,121 @@ export function buildXmas57() {
   const doughRaw = col('#f8e4b4'), doughBaked = col('#e8ac5c');
   const doughM = new THREE.MeshStandardMaterial({ color: doughRaw.clone(), roughness: 0.75, emissive: '#5a3410', emissiveIntensity: 0.12 });
   const COOKIE = { Star: { pts: (r) => starPts(r, 0.52), icing: '#ffd21f' }, Heart: { pts: heartPts, icing: '#ff5fa8' }, Tree: { pts: treePts, icing: '#35c46a' } };
-  const cookieBody = (parent, kind) => {
+  /** a cookie lying flat, origin at the centre of its underside. cut(pts, inset) reshapes an outline (bites, a break); icing dots
+   *  that fall outside the reshaped icing are left off */
+  const icingM = {}; const dotM = ['#ffffff', '#ff4a5a', '#4a8cff', '#ffe45a'].map((c) => M(c, { roughness: 0.3 }));
+  const inside = (pts, x, y) => { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [xi, yi] = pts[i], [xj, yj] = pts[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+  const cookieBody = (parent, kind, cut = null, bevel = 0.004) => {
     const def = COOKIE[kind]; const flat = (geo, mat, y, par) => { geo.rotateX(-PI / 2); return mesh(geo, mat, 0, y, 0, par); };
     const body = group(parent);
-    flat(extrude(def.pts(0.056), 0.012, 0.004), doughM, 0.004, body);
+    const outer = cut ? cut(def.pts(0.056), 0) : def.pts(0.056); const inner = cut ? cut(def.pts(0.044), 0.006) : def.pts(0.044);
+    flat(extrude(outer, 0.012, bevel), doughM, 0.004, body);
     const ice = group(body);
-    flat(extrude(def.pts(0.044), 0.004, 0.001), M(def.icing, { roughness: 0.3, emissive: def.icing, emissiveIntensity: 0.18 }), 0.0195, ice);
+    icingM[kind] ||= M(def.icing, { roughness: 0.3, emissive: def.icing, emissiveIntensity: 0.18 });
+    flat(extrude(inner, 0.004, 0.001), icingM[kind], 0.0195, ice);
     const dots = kind === 'Heart' ? [[0, 0.004], [-0.022, -0.012], [0.022, -0.012], [-0.012, 0.018], [0.012, 0.018]] : kind === 'Star' ? [[0, 0], [0, -0.028], [-0.027, -0.009], [0.027, -0.009], [-0.017, 0.023], [0.017, 0.023]] : [[0, -0.032], [-0.01, -0.012], [0.012, -0.004], [-0.014, 0.016], [0.016, 0.024], [0, 0.032]];
-    dots.forEach(([x, z], i) => ball(0.0055, M(['#ffffff', '#ff4a5a', '#4a8cff', '#ffe45a'][kind === 'Star' ? i % 3 : (i + 1) % 4], { roughness: 0.3 }), x, 0.026, z, ice, null, 8, 6));
+    // a dot at (x, z) sits over the shape point (x, -z) (the outline is turned flat with +y to -z)
+    dots.forEach(([x, z], i) => { if (cut && !inside(inner, x, -z)) return; ball(0.0055, dotM[kind === 'Star' ? i % 3 : (i + 1) % 4], x, 0.026, z, ice, null, 8, 6); });
     const iced = (k) => { const v = clamp(k); ice.visible = v > 0.01; ice.scale.set(0.25 + 0.75 * v, 1, 0.25 + 0.75 * v); };
-    iced(0); return { body, iced };
+    iced(0); return { body, iced, outer };
+  };
+  /** crumbs: 12 little spheres at a bite's edge that fall and fade (k 1 -> 0); they fall along the world's down in the cookie's frame */
+  const crumbM = new THREE.MeshStandardMaterial({ color: '#e3a45a', roughness: 0.8 });
+  const crumbsOn = (p, edge) => {
+    const im = new THREE.InstancedMesh(new THREE.SphereGeometry(0.0022, 6, 4), crumbM, 12); im.frustumCulled = false; im.visible = false; p.group.add(im);
+    const seed = Array.from({ length: 12 }, (_, i) => ({ a: i * 2.4, r: 0.004 + (i % 4) * 0.004, v: 0.7 + (i % 5) * 0.12, s: 0.8 + (i % 3) * 0.25 }));
+    const q = new THREE.Quaternion(), m = new THREE.Matrix4(), down = V(), pos = V(), sc = V();
+    return (k) => {
+      im.visible = k > 0.02; if (!im.visible) return;
+      p.group.getWorldQuaternion(q); down.set(0, -1, 0).applyQuaternion(q.invert()); const ws = p.group.getWorldScale(sc).x || 1;
+      const f = 1 - k; const [ex, ez] = edge();
+      seed.forEach((c, i) => { pos.set(ex + cos(c.a) * c.r, 0.012, ez + sin(c.a) * c.r).addScaledVector(down, (0.02 + 0.16 * f * f * c.v) / ws); const s = c.s * min(1, k * 3); m.makeScale(s, s, s).setPosition(pos); im.setMatrixAt(i, m); });
+      im.instanceMatrix.needsUpdate = true;
+    };
   };
   const TRAY = [-0.05, 0.46, -12.02];
-  const cookieNodes = [['cookieStar', 'Star', 0.13, -0.02, 31.4], ['cookieHeart', 'Heart', -0.13, -0.02, 27.1], ['cookieTree', 'Tree', 0, -0.02, 29.2]].map(([name, kind, dx, dz, at]) => { const p = prop(name, TRAY[0] + dx, TRAY[1] + 0.014, TRAY[2] + dz); const c = cookieBody(p.group, kind); p.iced = c.iced; return { body: c.body, at }; });
+  // v5: Teo cuts the tree first (27.1), Ama the heart (29.2), Pip the star (31.4), west to east
+  const cookieNodes = [['cookieStar', 'Star', 0.12, 0, 31.4], ['cookieHeart', 'Heart', -0.12, 0, 29.2], ['cookieTree', 'Tree', 0, 0, 27.1]].map(([name, kind, dx, dz, at]) => { const p = prop(name, TRAY[0] + dx, TRAY[1] + 0.014, TRAY[2] + dz); const c = cookieBody(p.group, kind); p.iced = c.iced; return { body: c.body, at, p }; });
+  // v5 (register 9): Teo's tree cookie, which Santa eats: bite 1 (the tip), bite 2 (the upper right tier), then broken in two halves.
+  // Each stage is its own outline (bitten edge, crumbs), never a scale; bite(stage, crumbs) shows one and hides the rest
+  { const p = S.props.cookieTree; const whole = cookieNodes.find((c) => c.p === p).body;
+    const b1 = cookieBody(p.group, 'Tree', (pts) => biteOutline(pts, BITE1), 0.003), b2 = cookieBody(p.group, 'Tree', (pts) => biteOutline(pts, [...BITE1, ...BITE2]), 0.003);
+    const stages = [whole, b1.body, b2.body]; const icers = [p.iced, b1.iced, b2.iced]; p.iced = (k) => icers.forEach((f) => f(k));
+    const crumbs = crumbsOn(p, () => (p.stage === 2 ? [0.045, -0.006] : [0, -0.05]));
+    p.stage = 0; p.bite = (stage, c = 0) => { p.stage = stage; stages.forEach((b, i) => { b.visible = i === min(2, stage) && stage < 3; }); crumbs(stage < 3 ? c : 0); };
+    p.crumbs = (c) => crumbs(c); p.bite(0); }
+  // the two bitten halves (Santa breaks the rest at 122.6): same frame as the whole cookie, so at the break they lie exactly where it
+  // was; each then shrinks in three steps (1, 0.6, 0.25, gone) with its own bites, round its own middle, as Clover or Biscuit eat it
+  // (kept here as well: the stage may swap S.props entries for its own objects until it switches to these)
+  const HALVES = {};
+  for (const [name, side] of [['halfA', 'A'], ['halfB', 'B']]) {
+    const p = prop(name, 0, 0, 0); p.group.visible = false; HALVES[name] = p; const sgn = side === 'A' ? 1 : -1;
+    const half = (pts, inset) => { const bitten = biteOutline(pts, [...BITE1, ...BITE2]); return breakOutline(bitten, sgn * BREAK[0], sgn * BREAK[1], sgn * BREAK[2] + inset, inset ? 0 : 0.0035); };
+    const c0 = centroid(half(COOKIE.Tree.pts(0.056), 0));
+    const stage = (k, bites) => cookieBody(p.group, 'Tree', (pts, inset) => { let o = half(pts, inset); if (bites) o = biteOutline(o, bites); return shrinkAbout(o, c0, k); }, 0.002);
+    const st = [stage(1, null), stage(0.82, HALF_BITES[side][0]), stage(0.62, HALF_BITES[side][1])];
+    st.forEach((s) => s.iced(1));
+    const crumbs = crumbsOn(p, () => [c0[0], -c0[1]]);
+    p.bite = (stage, c = 0) => { st.forEach((s, i) => { s.body.visible = i === stage; }); crumbs(stage < 3 ? c : 0); };
+    p.crumbs = (c) => crumbs(c); p.bite(0);
+  }
   { const p = prop('tray', ...TRAY); const m = M('#8fb8f0', { roughness: 0.35, metalness: 0.4 }); box(0.45, 0.012, 0.32, m, 0, 0.006, 0, p.group); for (const s of [-1, 1]) { box(0.47, 0.022, 0.014, m, 0, 0.012, s * 0.16, p.group); box(0.014, 0.022, 0.32, m, s * 0.228, 0.012, 0, p.group); torus(0.035, 0.008, red, s * 0.245, 0.016, 0, p.group, PI).rotation.set(-PI / 2, 0, -s * PI / 2); }
     // the other six cookies ride with the tray
     p.more = group(p.group, 0, 0.014, 0);
-    [['Star', -0.13, -0.11], ['Heart', 0, -0.11], ['Tree', 0.13, -0.11], ['Tree', -0.13, 0.09], ['Star', 0, 0.09], ['Heart', 0.13, 0.09]].forEach(([k, x, z]) => { const c = cookieBody(p.group, k); c.body.position.set(x, 0.014, z); p.more.add(c.body); c.body.position.y = 0; (p.icers ||= []).push(c.iced); });
+    // v4: rows at z -0.1 / +0.1, staggered against the middle row, 0.8 size: no cookie touches another or the rails (v3 overlapped)
+    [['Star', -0.06, -0.1], ['Heart', 0.06, -0.1], ['Tree', 0.17, -0.1], ['Tree', -0.17, 0.1], ['Star', -0.06, 0.1], ['Heart', 0.06, 0.1]].forEach(([k, x, z]) => { const c = cookieBody(p.group, k); c.body.position.set(x, 0, z); c.body.scale.setScalar(0.8); p.more.add(c.body); (p.icers ||= []).push(c.iced); });
     p.iced = (k) => p.icers.forEach((f) => f(k)); }
   // cutters: open metal outlines with a coloured rim
   [['cutterStar', 'Star', 0.81, '#ffc21f'], ['cutterHeart', 'Heart', -1.05, '#ff4f8a'], ['cutterTree', 'Tree', -0.3, '#2fb36a']].forEach(([name, kind, x, c]) => {
-    const p = prop(name, x + 0.17, 0.46, name === 'cutterStar' ? -12.53 : -12.42); const outer = COOKIE[kind].pts(0.062), inner = COOKIE[kind].pts(0.05);
+    // v4d: the hole is wider than the cookie it cuts (cookie outline 0.056 + 0.004 bevel; v4c's 0.05 hole cut into the cookie's rim)
+    const p = prop(name, x + 0.17, 0.46, name === 'cutterStar' ? -12.53 : -12.42); const outer = COOKIE[kind].pts(0.074), inner = COOKIE[kind].pts(0.063);
     const s = shapeOf(outer); s.holes.push(new THREE.Path(inner.map(([a, b]) => new THREE.Vector2(a, b)).reverse()));
     const geo = new THREE.ExtrudeGeometry(s, { depth: 0.04, bevelEnabled: false }); geo.rotateX(-PI / 2); mesh(geo, M(c, { roughness: 0.3, metalness: 0.45 }), 0, 0, 0, p.group);
   });
   // icing bags with a twisted top and nozzle
-  [['bagPink', -0.46, -12.3, '#ff6fb4'], ['bagGreen', 0.36, -12.5, '#3fcf72'], ['bagYellow', 1.1, -12.22, '#ffd93a']].forEach(([name, x, z, c]) => {
+  // v5: where they stand until the 42.4 cut (Xmas57Props places them after it); off the three dough patches (v4 stood green on Pip's)
+  [['bagPink', -0.4, -12.28, '#ff6fb4'], ['bagGreen', 0.25, -12.33, '#3fcf72'], ['bagYellow', 1.1, -12.22, '#ffd93a']].forEach(([name, x, z, c]) => {
     const p = prop(name, x, 0.46, z); const g = p.group; const cm = M(c, { roughness: 0.4 });
     const nozzle = mesh(new THREE.ConeGeometry(0.014, 0.035, 10), M('#c8d0e0', { metalness: 0.6, roughness: 0.3 }), 0, 0.0175, 0, g); nozzle.rotation.x = PI;
     cyl(0.038, 0.012, 0.09, cm, 0, 0.078, 0, g); ball(0.038, cm, 0, 0.123, 0, g, [1, 0.6, 1]); torus(0.014, 0.005, white, 0, 0.146, 0, g).rotation.x = PI / 2; cyl(0.022, 0.008, 0.03, cm, 0, 0.158, 0, g);
   });
-  // ribbon bundles: three cookies in white paper, tied
-  const bundles = [['bundleRed', -0.9, -11.96, '#e8303f'], ['bundleYellow', 1.0, -11.95, '#ffd21f'], ['bundleGreen', -0.52, -11.93, '#1fae58']].map(([name, x, z, c]) => {
-    const p = prop(name, x, 0.46, z); const body = group(p.group); const rib = M(c, { roughness: 0.35, emissive: c, emissiveIntensity: 0.2 });
-    box(0.15, 0.06, 0.092, M('#f4f7ff', { roughness: 0.5 }), 0, 0.031, 0, body);
-    ['Star', 'Heart', 'Tree'].forEach((k, i) => { const ck = cookieBody(body, k); ck.body.scale.setScalar(0.7); ck.body.position.set(-0.042 + i * 0.042, 0.06 + i * 0.004, 0); ck.body.rotation.z = 0.12; ck.iced(1); });
-    box(0.026, 0.066, 0.097, rib, 0, 0.033, 0, body); box(0.156, 0.066, 0.02, rib, 0, 0.033, 0, body);
-    for (const s of [-1, 1]) { const l = torus(0.022, 0.008, rib, s * 0.022, 0.094, 0, body); l.rotation.y = s * 0.35; }
-    ball(0.012, rib, 0, 0.09, 0, body); return body;
+  // v5 cookie boxes (register 5, 16): an open white paper box (0.15 x 0.06 x 0.136; deeper than v4's 0.092 so the owner's full-size
+  // iced cookie lies flat inside), two little plain cookies on the bottom, a hero slot on top of them for the owner's iced cookie,
+  // two flaps that fold over it, and a ribbon in the owner's colour whose top bands and bow grow under the hands as it is tied.
+  // State: open(k), tie(k), hero(on) (and v4's cookie(on), the stage's gate on the hero); update() applies boxAt() each frame and a
+  // stage call after it in the same frame wins (open: the larger of the two)
+  // open flaps hang down outside the side walls (v4's 2.2 rad stood the near one up toward the child: forearms 3.4 cm in it, 59-63 s)
+  const BOXW = 0.15, BOXH = 0.06, BOXD = 0.136, PAPER = 0.003, FLAP_OPEN = 4.0;
+  const bundles = [['bundleRed', '#e8303f'], ['bundleYellow', '#ffd21f'], ['bundleGreen', '#1fae58']].map(([name, c]) => {
+    const B = PACK[name]; const p = prop(name, B.x, 0.46, BOX_Z); const body = group(p.group); const rib = M(c, { roughness: 0.35, emissive: c, emissiveIntensity: 0.2 });
+    const paper = M('#f4f7ff', { roughness: 0.5 }); const paperD = M('#f4f7ff', { roughness: 0.5, side: THREE.DoubleSide });
+    box(BOXW, PAPER, BOXD, paper, 0, PAPER / 2, 0, body);
+    for (const s of [-1, 1]) { box(BOXW, BOXH, PAPER, paperD, 0, BOXH / 2, s * (BOXD / 2 - PAPER / 2), body); box(PAPER, BOXH, BOXD - 2 * PAPER, paperD, s * (BOXW / 2 - PAPER / 2), BOXH / 2, 0, body); }
+    // the ribbon up the four walls (always there), the bands over the lid and the bow (tied)
+    for (const s of [-1, 1]) { box(0.024, BOXH, 0.002, rib, 0, BOXH / 2, s * (BOXD / 2 + 0.001), body); box(0.002, BOXH, 0.022, rib, s * (BOXW / 2 + 0.001), BOXH / 2, 0, body); }
+    const plain = [['Star', -0.034, 0.012, 0.3], ['Heart', 0.036, -0.01, -0.4]].map(([k, x, z, ry]) => { const ck = cookieBody(body, k); ck.body.scale.setScalar(0.6); ck.body.position.set(x, PAPER, z); ck.body.rotation.y = ry; return ck.body; });
+    const hero = cookieBody(body, B.kind); hero.body.position.set(0, PAPER + 0.012, 0); hero.iced(1); hero.body.visible = false;
+    // v5: the flaps hinge on the left and right walls (the child folds them in from the sides): front/back flaps swung the near one up
+    // through the child's forearms as it closed (4.3 cm, 59.9 s)
+    const flaps = [-1, 1].map((s) => { const hinge = group(body, s * (BOXW / 2 - PAPER / 2), BOXH, 0); box(BOXW / 2 - 0.003, PAPER, BOXD - 0.006, paperD, -s * (BOXW / 4 - 0.0015), PAPER / 2, 0, hinge); return { hinge, s }; });
+    const lidBands = group(body, 0, BOXH + PAPER, 0); const bandZ = box(0.024, 0.003, BOXD + 0.006, rib, 0, 0.0015, 0, lidBands); const bandX = box(BOXW + 0.006, 0.003, 0.022, rib, 0, 0.0015, 0, lidBands);
+    const bow = group(body, 0, BOXH + PAPER + 0.002, 0);
+    for (const s of [-1, 1]) { const l = torus(0.02, 0.007, rib, s * 0.02, 0.026, 0, bow); l.rotation.y = s * 0.35; }
+    ball(0.011, rib, 0, 0.012, 0, bow); for (const s of [-1, 1]) { const tl = box(0.012, 0.003, 0.04, rib, s * 0.012, 0.002, 0.02, bow); tl.rotation.y = s * 0.4; }
+    const st = { open: 1, tie: 0, hero: false, stageOpen: 0, stageHero: true };
+    const apply = () => {
+      const k = max(st.open, st.stageOpen); flaps.forEach(({ hinge, s }) => { hinge.rotation.z = -s * FLAP_OPEN * k; });
+      const tie = k > 0.05 ? 0 : st.tie; lidBands.visible = tie > 0.02; bandZ.scale.set(1, 1, max(0.02, tie)); bandX.scale.set(max(0.02, tie), 1, 1);
+      bow.visible = tie > 0.02; bow.scale.setScalar(0.15 + 0.85 * tie);
+      hero.body.visible = st.hero && st.stageHero;
+    };
+    p.open = (k) => { st.stageOpen = clamp(k); apply(); };
+    p.tie = (k) => { st.tie = clamp(k); apply(); };
+    p.hero = (on) => { st.hero = !!on; apply(); };
+    p.cookie = (on) => { st.stageHero = !!on; apply(); };
+    p.state = (b) => { st.open = b.open; st.tie = b.tie; st.hero = b.hero; st.stageOpen = 0; st.stageHero = true; apply(); };
+    p.plain = plain; p.heroBody = hero.body; p.size = [BOXW, BOXH, BOXD];
+    return { name, body, p };
   });
   // basket with one handle and a gingham lining
   { const p = prop('basket', 0.5, 0.46, -12.12); const g = group(p.group); g.scale.set(1, 1, 0.72);
@@ -709,7 +893,7 @@ export function buildXmas57() {
     ball(0.12, M('#f8e4b4'), 0, 0.085, 0, p.group, [1, 0.6, 1], 20, 14); ball(0.06, M('#f8e4b4'), 0.035, 0.14, 0.02, p.group, [1, 0.7, 1]);
     rod([-0.05, 0.1, -0.02], [-0.2, 0.27, -0.06], 0.012, wood, p.group); }
   // Granny's lantern, 0.14 x 0.26, waiting on the counter
-  { const p = prop('lantern', -2.02, 0.85, -11.2); const g = p.group; const frame = M('#3a5a9a', { roughness: 0.4, metalness: 0.45 });
+  { const p = prop('lantern', -2.55, 0.85, -11.25); const g = p.group; const frame = M('#3a5a9a', { roughness: 0.4, metalness: 0.45 });
     cyl(0.07, 0.075, 0.03, frame, 0, 0.015, 0, g, 16); for (let i = 0; i < 4; i++) { const a = i / 4 * PI * 2 + PI / 4; rod([cos(a) * 0.058, 0.03, sin(a) * 0.058], [cos(a) * 0.058, 0.17, sin(a) * 0.058], 0.006, frame, g, 6); }
     const gm = new THREE.MeshStandardMaterial({ color: '#f0f4ff', roughness: 0.15, emissive: '#ffe6a8', emissiveIntensity: 0.15, transparent: true, opacity: 0.88 });
     cyl(0.048, 0.048, 0.135, gm, 0, 0.1, 0, g, 16).castShadow = false;
@@ -727,9 +911,16 @@ export function buildXmas57() {
   [['bell1', '#e8434f'], ['bell2', '#3f8fe0'], ['bell3', '#2fb36a'], ['bell4', '#a35bd0']].forEach(([name, c], i) => {
     const p = prop(name, -1.3 + i * 0.13, 0.36, 3.42); const g = p.group; const brass = M('#ffd04a', { roughness: 0.25, metalness: 0.55, emissive: '#6a4600', emissiveIntensity: 0.35 });
     mesh(new THREE.LatheGeometry([[0, 0.056], [0.014, 0.054], [0.022, 0.04], [0.025, 0.02], [0.036, 0.002], [0.032, 0]].map(([a, b]) => new THREE.Vector2(a, b)), 18), brass, 0, 0, 0, g).material.side = THREE.DoubleSide;
-    ball(0.009, iron, 0, 0.004, 0, g); torus(0.027, 0.0035, brass, 0, 0.018, 0, g).rotation.x = PI / 2; cyl(0.009, 0.011, 0.06, M(c, { roughness: 0.4 }), 0, 0.086, 0, g); ball(0.013, M(c), 0, 0.12, 0, g);
+    ball(0.009, iron, 0, 0.004, 0, g); torus(0.027, 0.0035, brass, 0, 0.018, 0, g).rotation.x = PI / 2;
+    // v5: the handle 2 cm longer, so a child's fist sits 2 cm higher, clear of the brass (v4: hands 1.5-2.2 cm in the bell, 156-182 s)
+    cyl(0.009, 0.011, 0.08, M(c, { roughness: 0.4 }), 0, 0.096, 0, g); ball(0.013, M(c), 0, 0.14, 0, g);
     g.visible = false;
+    // a ribbon wrist loop, shown while the bell hangs from a wrist
+    const loop = torus(0.028, 0.004, M(c, { roughness: 0.4 }), 0, 0.172, 0, g); loop.visible = false;
+    p.loop = (k) => { loop.visible = k > 0.5; };
   });
+  // the porch-lamp switch Mr Ono reaches, on the wall beside him
+  box(0.07, 0.1, 0.03, white, -5.62, 1.12, -5.1, ST); box(0.02, 0.04, 0.02, red, -5.62, 1.12, -5.078, ST);
   // Mr Ono's broom, standing
   { const p = prop('broom', -5.62, 0, -4.12); const g = p.group; rod([0, 0.24, 0], [0, 1.18, 0], 0.016, M('#d99a5c'), g); ball(0.022, red, 0, 1.19, 0, g);
     cyl(0.035, 0.035, 0.07, red, 0, 0.245, 0, g); for (let i = 0; i < 46; i++) { const u = (i / 45 - 0.5), s = (i % 3 - 1); rod([u * 0.05, 0.22, s * 0.012], [u * 0.24, 0.005, s * 0.045], 0.006, M(i % 2 ? '#e8c25a' : '#c99a3a'), g, 4); } box(0.11, 0.022, 0.07, teal, 0, 0.17, 0, g); }
@@ -760,7 +951,7 @@ export function buildXmas57() {
     starM.opacity = sk.stars * (0.85 + 0.15 * up(t, 134.3, 2)); stars.visible = sk.stars > 0.01;
     if (stars.visible) { const shine = t >= LIGHTS.shine; for (let i = 0; i < 620; i += 1) { const b = 0.75 + 0.25 * sin(t * (1.3 + (i % 5) * 0.4) + i) + (shine && i % 3 === 0 ? 0.5 * max(0, sin(t * 8 + i)) : 0); tmpC.setRGB(b, b, min(1.4, b * 1.08)); stars.setColorAt(i, tmpC); } stars.instanceColor.needsUpdate = true; }
     first.visible = sk.firstStar > 0.01; firstM.opacity = sk.firstStar; const tw = 1 + 0.16 * sin(t * 4.2);
-    firstCore.scale.setScalar(1.5 * tw * (1 + 0.8 * sin(PI * clamp((t - 53.5) / 0.9)))); firstCore.lookAt(0, 1, -8); firstGlow.material.opacity = 0.75 * sk.firstStar;
+    firstCore.scale.setScalar(3.8 * tw * (1 + 0.55 * sin(PI * clamp((t - 53.6) / 0.8)))); firstCore.lookAt(0, 1, -8); firstGlow.material.opacity = 0.75 * sk.firstStar;
     moon.visible = sk.moon > 0.01; moonM.opacity = sk.moon; craterM.opacity = sk.moon; moonGlow.material.opacity = 0.5 * sk.moon;
 
     // windows: one by one
@@ -796,10 +987,14 @@ export function buildXmas57() {
     ovenM.opacity = 0.35 + 0.65 * max(bake1, shine); ovenGlow.material.opacity = (0.1 + 0.22 * bake1 + 0.3 * shine) * fl; ovenGlow.scale.setScalar(0.55 + 0.35 * shine); ovenLight.intensity = (0.2 + 0.55 * bake1 + 0.45 * shine) * fl;
 
     // cookies appear as they are cut, turn golden in the oven; bundles are wrapped before packing; the sack arrives with Santa
+    // v5: the six extra cookies ride on the tray from the start (v4 popped them in at 33.0); the dough patches stay until the 42.4 cut
+    // (v4 hid them at 34.0, mid-shot); each eating stage is its own bitten outline (eatAt), never a scale
     for (const c of cookieNodes) c.body.visible = t >= c.at;
-    for (const c of trayExtras) c.visible = t >= 33.0;
+    { const e = eatAt('cookieTree', t); cookieNodes[2].p.bite(e.stage, e.crumbs); if (t < 27.1) cookieNodes[2].body.visible = false; }
+    for (const n of ['halfA', 'halfB']) { const e = eatAt(n, t); HALVES[n].bite(e.stage, e.crumbs); }
+    S.dough.visible = t < 42.4;
     doughM.color.copy(doughRaw).lerp(doughBaked, up(t, 38.0, 2.5));
-    for (const b of bundles) b.visible = t >= 57.5;
+    for (const b of bundles) { b.body.visible = t >= 59.2; b.p.state(boxAt(b.name, t)); }
     sackBody.visible = t >= 67.8;
     S.props.lantern.lit(up(t, 64.0, 0.6));
 
@@ -809,7 +1004,7 @@ export function buildXmas57() {
     bell.rotation.z = swing; clapper.rotation.z = -swing * 0.8;
     sally.position.y = -0.14 * pull; ropeLine.position.y = -0.14 * pull;
 
-    const pm = up(t, 67.8, 0.4); for (const m of printM) m.opacity = 0.78 * pm; for (const m of printMeshes) m.visible = pm > 0.01;
+    const pm = up(t, 67.8, 0.4); for (const m of printM) m.opacity = 0.92 * pm; for (const m of printMeshes) m.visible = pm > 0.01;
 
     // life
     mill.rotation.z = t * 0.45;
@@ -833,7 +1028,6 @@ export function buildXmas57() {
       flakes.instanceMatrix.needsUpdate = true;
     }
   };
-  const trayExtras = S.props.tray.more.children;
   const routeFree = glintSeed.map((g) => !onBox(g.x, g.z, -3.2, -14.4, 3.2, -9.6) && segDist(g.x, g.z, LANE) > 0.8 && hypot(g.x - TX, g.z - TZ) > 1.5);
   S.update(0);
   return S;

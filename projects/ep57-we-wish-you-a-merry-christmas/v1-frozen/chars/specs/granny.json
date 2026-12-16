@@ -1,0 +1,52 @@
+{
+ "name": "granny",
+ "label": "granny",
+ "height": 1.45,
+ "headRatio": 0.27,
+ "build": 1.1,
+ "hair": "none",
+ "sleeves": "long",
+ "headWide": 1.1,
+ "headDeep": 1.0,
+ "eyeLow": 0.12,
+ "eyeGap": 0.39,
+ "irisK": 1.08,
+ "glintK": 1.45,
+ "lashK": 0.9,
+ "cheekK": 1.1,
+ "cheekY": -0.46,
+ "cheekX": 0.6,
+ "blush": 1.1,
+ "noseY": -0.4,
+ "noseK": 0.8,
+ "mouthY": -0.62,
+ "mouthK": 0.95,
+ "restSmile": 0.12,
+ "limbK": 1.08,
+ "earK": 1.12,
+ "colors": {
+  "skin": "#f0c4a2",
+  "noseSkin": "#e8b694",
+  "hair": "#cfd2da",
+  "brow": "#9a96a0",
+  "eyes": "#4a5a78",
+  "top": "#b9a0e0",
+  "bottom": "#7d4f78",
+  "shoes": "#7d4f78",
+  "accent": "#ffd23f",
+  "lips": "#c46a68",
+  "cheek": "#ee8a84",
+  "lash": "#2b1a10"
+ },
+ "v2": {
+  "kind": "granny",
+  "freckles": [],
+  "handChub": 1.2
+ },
+ "eyeSize": 1.0,
+ "belly": [
+  1.1,
+  1.05
+ ],
+ "hipRatio": 0.31
+}

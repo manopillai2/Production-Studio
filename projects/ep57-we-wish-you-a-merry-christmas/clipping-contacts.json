@@ -1,0 +1,716 @@
+{
+ "episode": 57,
+ "note": "Manifest for the v4 build (server :5197). Only contact the ep 57 plan intends (Xmas57Props.js poses); none of the reviewed problems is declared. Hand holds come from the stage's own grab records automatically. v4: green bundle rests on the bench beside Santa (117.2-125.55) then hangs on his belt; lantern moved to the bench slats at (-1.556, 0.362, 3.242); tray rests on the oven floor 37.0-40.6.",
+ "contacts": [
+  {
+   "a": "pip",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleRed",
+   "from": 59.8,
+   "to": 86.5,
+   "maxDepthCm": 3,
+   "reason": "Pip hugs the red bundle to her chest (hug pose)"
+  },
+  {
+   "a": "teo",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleGreen",
+   "from": 61.9,
+   "to": 117,
+   "maxDepthCm": 3,
+   "reason": "Teo hugs / carries the green bundle against his chest"
+  },
+  {
+   "a": "ama",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleYellow",
+   "from": 64,
+   "to": 98.1,
+   "maxDepthCm": 3,
+   "reason": "Ama hugs / carries the yellow bundle"
+  },
+  {
+   "a": "nico",
+   "aPart": "torso|forearm|upperarm|hand",
+   "b": "bundleYellow",
+   "from": 98,
+   "to": 102.4,
+   "maxDepthCm": 3,
+   "reason": "Nico hugs the yellow bundle before passing it to Bea"
+  },
+  {
+   "a": "ono",
+   "aPart": "torso|thigh|forearm|hand",
+   "b": "bundleRed",
+   "from": 88.3,
+   "to": 185,
+   "maxDepthCm": 6,
+   "reason": "the red bundle is tucked into Mr Ono's coat pocket"
+  },
+  {
+   "a": "bea",
+   "aPart": "torso|thigh|forearm|hand",
+   "b": "bundleYellow",
+   "from": 102,
+   "to": 185,
+   "maxDepthCm": 6,
+   "reason": "the yellow bundle is tucked into Auntie Bea's pocket"
+  },
+  {
+   "a": "santa",
+   "aPart": "thigh|torso|forearm|hand",
+   "b": "bundleGreen",
+   "from": 125,
+   "to": 185,
+   "maxDepthCm": 4,
+   "reason": "the green bundle hangs on Santa's belt (v4: before that it rests on the bench beside him, not on his knee)"
+  },
+  {
+   "a": "santa",
+   "aPart": "torso",
+   "b": "bell1|bell2|bell3|bell4",
+   "from": 0,
+   "to": 134,
+   "maxDepthCm": 3,
+   "reason": "the hand bells hang on Santa's belt until he unhooks them"
+  },
+  {
+   "a": "santa",
+   "aPart": "thigh|torso|shin",
+   "b": "set",
+   "near": [
+    -1.1,
+    0.4,
+    3.4
+   ],
+   "radius": 1,
+   "from": 109,
+   "to": 140,
+   "maxDepthCm": 3,
+   "reason": "Santa sits on the bench"
+  },
+  {
+   "a": "broom",
+   "b": "ground",
+   "from": 0,
+   "to": 82,
+   "maxDepthCm": 3,
+   "reason": "Mr Ono's broom bristles press on the snow while he sweeps"
+  },
+  {
+   "a": "wreath",
+   "b": "set",
+   "near": [
+    -4.9,
+    0.9,
+    -0.3
+   ],
+   "radius": 0.6,
+   "from": 8.6,
+   "to": 185,
+   "maxDepthCm": 2.5,
+   "reason": "Bea's wreath hangs on her gate post (its hook sits on the post)"
+  },
+  {
+   "a": "deer",
+   "aPart": "head|other",
+   "b": "halfA",
+   "from": 122.7,
+   "to": 123.95,
+   "maxDepthCm": 3,
+   "reason": "Clover takes the cookie half in his mouth"
+  },
+  {
+   "a": "pup",
+   "aPart": "head|other",
+   "b": "halfB",
+   "from": 122.9,
+   "to": 123.95,
+   "maxDepthCm": 3,
+   "reason": "Biscuit takes the cookie half in his mouth"
+  },
+  {
+   "a": "lantern",
+   "b": "set",
+   "near": [
+    -1.556,
+    0.36,
+    3.242
+   ],
+   "radius": 0.4,
+   "from": 117.3,
+   "to": 185,
+   "maxDepthCm": 2,
+   "reason": "Granny's lantern stands on the bench seat"
+  },
+  {
+   "a": "bundleGreen",
+   "b": "set",
+   "near": [
+    -1.1,
+    0.36,
+    3.4
+   ],
+   "radius": 0.9,
+   "from": 117.2,
+   "to": 125.6,
+   "maxDepthCm": 2,
+   "reason": "v4: the green bundle rests on the bench slats beside Santa's left hip"
+  },
+  {
+   "a": "tray",
+   "b": "set",
+   "near": [
+    -2,
+    0.64,
+    -13.2
+   ],
+   "radius": 0.5,
+   "from": 36.9,
+   "to": 40.7,
+   "maxDepthCm": 2,
+   "reason": "v4: the tray rests on the oven floor inside the new oven chamber"
+  },
+  {
+   "a": "rope",
+   "b": "ground|set",
+   "near": [
+    2,
+    3,
+    -13.3
+   ],
+   "radius": 0.5,
+   "from": 0,
+   "to": 185,
+   "maxDepthCm": 40,
+   "reason": "the bell rope runs up through the pavilion canopy to the bell-cote above it (built that way; the gate files the canopy as ground)"
+  }
+ ],
+ "waivers": [
+  {
+   "finding": "F:s2:cs:granny~set:xmas57@8.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s2:hold:granny~doughBowl@10.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s3:self:teo~teo@13.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s5:self:pip~pip@18.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:hold:teo~cutterTree@26.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:self:teo~teo@27.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:hold:ama~cutterHeart@28.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:cs:pip~set:xmas57@29.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:cs:pip~set:xmas57@32.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:hold:ama~cookieHeart@32.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s7:cs:ama~set:xmas57@33.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s8:hold:granny~doughBowl@34.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s8:self:granny~granny@36.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s8:hold:granny~tray@35.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s8:hold:ama~cutterHeart@37.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s9:hold:teo~cutterTree@39.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s9:self:granny~granny@41.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s10:self:teo~teo@44.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s11:cs:pip~set:xmas57@47.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s14:cs:pip~set:xmas57@55.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s16:hold:granny~lantern@66.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s17:cs:pip~set:xmas57@70.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s18:self:ono~ono@80.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s19:self:granny~granny@82.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s18:cs:ono~set:xmas57@81.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s18:hold:ono~broom@82.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s20:self:ono~ono@89.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s20:pp:bundleRed~set:xmas57@89.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s20:cp:ono~broom@89.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s21:animal:pup~set:xmas57@96.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s22:self:bea~bea@97.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s22:cs:bea~set:xmas57@99.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s22:hold:bea~wreath@100.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s22:self:nico~nico@101.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s22:hold:teo~bundleGreen@101.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:cc:bea~nico@102.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:self:ama~ama@105.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:self:bea~bea@105.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:animal:pup~set:xmas57@106.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s24:hold:bea~bundleYellow@112.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s24:self:bea~bea@113.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:self:granny~granny@122.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:hold:santa~halfA@123.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:animal:deer~santa@123.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:animal:deer~halfA@123.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s28:self:santa~santa@130.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s28:self:nico~nico@132.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s28:hold:nico~bell2@133.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s38:self:santa~santa@170.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s1:self:pip~pip@0.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s1:cs:teo~set:xmas57@3.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s1:cs:pip~set:xmas57@3.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s2:pp:basket~doughBowl@7.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s2:cs:ama~set:xmas57@10.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s2:hold:ama~cutterHeart@10.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s3:hold:pip~cutterStar@12.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s3:cs:pip~set:xmas57@12.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s3:hold:ama~cutterHeart@15.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s5:cs:pip~set:xmas57@19.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s5:hold:pip~rope@19.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s5:hold:ama~cutterHeart@21.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s6:hold:ono~broom@23.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s6:cs:bea~set:xmas57@23.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s8:cs:ama~set:xmas57@35.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s9:cs:granny~set:xmas57@41.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s9:cs:teo~set:xmas57@42.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s10:cs:pip~set:xmas57@42.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s11:cs:teo~set:xmas57@49.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s15:cs:pip~set:xmas57@59.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s15:self:teo~teo@61.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s15:cs:teo~set:xmas57@63.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s16:cs:teo~set:xmas57@66.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s16:cs:granny~set:xmas57@67.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s17:acc:granny~granny@68.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s18:hold:ono~broom@80.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s20:cs:ono~set:xmas57@89.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s20:cs:granny~set:xmas57@92.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s21:animal:pup~set:xmas57@92.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s21:self:ono~ono@93.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s21:cs:pip~set:xmas57@94.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s21:acc:granny~granny@95.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:cs:ama~set:xmas57@104.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:cp:nico~wreath@104.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:cs:nico~set:xmas57@104.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s23:self:nico~nico@105.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s24:cs:teo~set:xmas57@109.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s24:self:santa~santa@111.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s25:cs:ono~set:xmas57@114.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s25:self:santa~santa@117.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:cs:nico~set:xmas57@123.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:hold:santa~halfB@123.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s27:cs:ono~set:xmas57@126.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s29:acc:bea~bea@135.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s31:self:ama~ama@140.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s31:acc:santa~santa:m_Rightbootfur@141.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s31:self:ono~ono@141.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s34:self:ama~ama@151.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s34:self:bea~bea@152.00",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s35:hold:teo~bell3@157.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s35:hold:pip~bell1@157.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s35:hold:ama~bell4@157.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s36:cc:granny~ono@163.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s37:self:granny~granny@163.50",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s40:self:ama~ama@178.75",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  },
+  {
+   "finding": "F:s40:self:teo~teo@184.25",
+   "reason": "Medium or Low fault of the draft-14 build, accepted for this version and its 4K.",
+   "approvedBy": "the user, 14 Dec 2026 (\"proceed with 4k\")"
+  }
+ ]
+}

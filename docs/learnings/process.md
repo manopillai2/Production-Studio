@@ -31,3 +31,14 @@
 - The shared check-all reports 0 on a one-stage film because shots carry no actors: count it "not applied" and run a stage gate (`projects/ep55-we-three-kings/checks/stage-check.mjs`: frame, solve, motion, hands; node only, no GPU).
 - A node-only projection gate plus a camera search fixes most framing faults before any render. Shots where the gate relaxes back-of-head still need a frame check, and thin posts slip between occlusion rays (check "post across mid-frame" separately).
 - Blending stance to footfall without lifting the foot skates at every walk start and stop.
+
+## Thumbnail click rates, first baseline (13 Dec 2026)
+- Measured in YouTube Studio: one big face 4.3-5.6% (Where Is Santa, Housetop, Jolly); small figures, tile grid or muted frame 1.7-2.3% (Deck, Ring Bells, Little Bunny, Beneath the Tree, collection). Small samples under 1,000 impressions.
+- Rule: one large subject and face, readable at 170 px wide; no two videos with the same headline. Full list: `review/thumbnail-report.html`.
+- The Analytics API refused impressions/click-rate queries; read them in Studio (video > Insights > Reach). A/B testing is not available for made-for-kids videos.
+
+## Thumbnail drafts from finished 4K films (14 Dec 2026, 21 drafts, 7 videos)
+- Crop frames from the 4K film (crop width 2400-3300 px keeps faces large and sharp); no engine render needed. Captions and the corner mark stay outside the crop.
+- The faint middle-left mark is often inside the crop, sometimes over a face. Subtract it exactly, do not blur: `wordmark-candy.png` 520 px wide at x 60, vertically centred, alpha 0.2 (`captions.js` drawWatermark): `bg = (frame - a*logo) / (1 - a)`.
+- With title + subtitle, pick frames where faces start below about 30% of the crop height; a shorter headline clears faces at the sides.
+- White light: the ep 56 lift with `--soft 0`, plus a small blue gain for warm rooms and less blue for lavender snow.

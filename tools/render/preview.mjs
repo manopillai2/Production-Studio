@@ -14,6 +14,7 @@ import path from 'node:path';
 import { MEDIA_DIR } from '../../server/src/paths.js';
 import { fingerprint, isPreviewSize } from '../../server/src/render-gate.js';
 import { gate as learningsGate, previews as deliveredPreviews } from '../learnings/lib.mjs';
+import { clippingGate } from '../checks/clipping/gate.mjs';
 
 const args = process.argv.slice(2); const ep = args[0];
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
@@ -41,6 +42,12 @@ const indexFile = path.join(cache, 'index.json');
   if (!process.argv.includes('--draft')) {
     const g = learningsGate({ ep, round: `v${prior + 1}`, rework: prior > 0, since: deliveredPreviews(dir).last });
     if (!g.ok) { console.error(`REFUSED: the learnings gate did not pass for episode ${ep} (nothing was rendered).\n${g.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(5); }
+    // CLIPPING GATE (user, 14 Dec 2026; docs/standards/CLIPPING-GATE.md): a delivered preview needs a PASSING clipping report for this
+    // exact build, direction, contact manifest and scanner (node tools/checks/check-clipping.mjs <ep>). No skip; waivers are printed.
+    const c = await clippingGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+    if (!c.ok) { console.error(`REFUSED: the clipping gate did not pass for episode ${ep} (nothing was rendered).\n${c.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(6); }
+    console.log(`clipping gate: PASS (${c.report.counts.confirmed} confirmed findings, ${c.report.counts.hidden} hidden, ${c.report.counts.declaredContacts} declared contacts)`);
+    for (const w of c.waivers) console.log(`  WAIVED clipping ${w.id}: shot ${w.shot}, ${w.when}, ${w.what}. Reason: ${w.reason}${w.approvedBy ? ` (approved by ${w.approvedBy})` : ''}`);
   }
   if (!process.argv.includes('--draft') && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
 }

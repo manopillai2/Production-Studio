@@ -45,7 +45,7 @@
    0.12,
    0.24,
    2.0,
-   0.36
+   0.52
   ],
   "18": [
    0.47,
@@ -53,9 +53,9 @@
    0.95
   ],
   "19": [
-   0.14,
-   0.56,
-   0.85
+   0.34,
+   0.37,
+   0.54
   ],
   "20": [
    0.34,
@@ -225,8 +225,8 @@
   },
   {
    "id": 5,
-   "slug": "happy-meadow",
-   "title": "Happy Dance and a Little Robin",
+   "slug": "happy-dance",
+   "title": "Happy Dance Around the Cradle",
    "segments": [
     [
      228.36,
@@ -245,12 +245,12 @@
      "film_to": 241.3
     },
     {
-     "text": "Shh... a robin says hello! \ud83d\udc26",
+     "text": "Shh... the baby is sleeping \u2728",
      "film_from": 241.6,
      "film_to": 248.6
     },
     {
-     "text": "Look, the puppy is back! \ud83d\udc36",
+     "text": "We love you, little one! \u2b50",
      "film_from": 248.9,
      "film_to": 253.4
     }
@@ -258,5 +258,6 @@
    "film_start": 233.36,
    "film_end": 253.56
   }
- ]
+ ],
+ "approved_words": "Yes (user, 13 Dec 2026, replying to: \"Do you want me to render the final 1080x1920 versions of all 10 Shorts for We Three Kings and Joy to the World?\")"
 }

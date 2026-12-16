@@ -9,6 +9,7 @@ import tkinter.font as tkfont
 
 import core
 import titles
+import web
 
 BG, CARD, EDGE, TEXT, DIM = "#15171c", "#20232b", "#2f3440", "#e8eaf0", "#9aa1b1"
 GREEN, AMBER, RED, BLUE, GREY = "#4cc38a", "#e5a54b", "#ef6461", "#6ea8fe", "#6b7280"
@@ -39,13 +40,18 @@ class App:
         bar.pack(fill="x", padx=px(8))
         self.auto = tk.BooleanVar(value=monitor.state["auto"])
         self.top = tk.BooleanVar(value=monitor.state["topmost"])
-        for text, var, cmd in (("Auto hold when memory is tight", self.auto, self.set_auto),
+        for text, var, cmd in (("Auto hold / resume", self.auto, self.set_auto),
                                ("On top", self.top, self.set_top)):
             tk.Checkbutton(bar, text=text, variable=var, command=cmd, bg=BG, fg=DIM, selectcolor=CARD,
                            activebackground=BG, activeforeground=TEXT, font=self.f_small, bd=0,
                            highlightthickness=0).pack(side="left")
         self.smart = tk.BooleanVar(value=monitor.state["smart"])
         tk.Checkbutton(bar, text="Smart titles", variable=self.smart, command=self.set_smart, bg=BG, fg=DIM,
+                       selectcolor=CARD, activebackground=BG, activeforeground=TEXT, font=self.f_small, bd=0,
+                       highlightthickness=0).pack(side="left")
+        self.phone, self.phone_error = None, ""
+        self.phone_on = tk.BooleanVar(value=monitor.state["phone"])
+        tk.Checkbutton(bar, text="Phone page", variable=self.phone_on, command=self.set_phone, bg=BG, fg=DIM,
                        selectcolor=CARD, activebackground=BG, activeforeground=TEXT, font=self.f_small, bd=0,
                        highlightthickness=0).pack(side="left")
         self.mini = tk.Button(bar, text="Small", command=self.toggle_compact, bg=CARD, fg=TEXT, bd=0,
@@ -67,6 +73,8 @@ class App:
         root.protocol("WM_DELETE_WINDOW", self.close)
         self.refresh_gpu()
         self.refresh()
+        self.start_phone()
+        self.phone_moves()
 
     # ----- data -----
     def refresh_gpu(self):
@@ -80,9 +88,75 @@ class App:
             if not self.drag:
                 self.data = self.mon.tick()
                 self.draw()
+                self.publish()
         except Exception as e:  # a bad record must never stop the monitor
             self.foot.config(text=f"Read problem: {e}")
         self.root.after(3000, self.refresh)
+
+    # ----- phone page -----
+    def start_phone(self):
+        if not self.mon.state["phone"] or self.phone:
+            return
+        if not self.mon.state["phone_token"]:
+            self.mon.state["phone_token"] = web.new_token()
+            core.save_state(self.mon.state)
+        try:
+            self.phone, self.phone_error = web.Phone(self.mon.state["phone_token"]), ""
+            self.publish()
+        except OSError as e:  # no network, or the port is taken
+            self.phone_error = f"Phone page could not start: {e}"
+
+    def set_phone(self):
+        self.mon.state["phone"] = self.phone_on.get()
+        core.save_state(self.mon.state)
+        if self.phone_on.get():
+            self.start_phone()
+            if self.phone:
+                self.root.clipboard_clear()
+                self.root.clipboard_append(self.phone.url)
+                self.mon.note("Phone link copied to the clipboard")
+        elif self.phone:
+            self.phone.stop()
+            self.phone = None
+        self.draw()
+
+    def publish(self):
+        if not self.phone or not self.data:
+            return
+        d = self.data
+        rows = [{"id": r["id"], "title": r["title"], "label": core.LABELS[r["category"]], "detail": r["detail"],
+                 "colour": COLOURS[r["category"]], "jobs": r["jobs"], "sub": r["name"],
+                 "section": SECTIONS[core.GROUP[r["category"]]], "movable": core.GROUP[r["category"]] == 0}
+                for r in d["rows"]]
+        top = f"Memory {d['mem']['ram']:.0f}% ({d['mem']['free_gb']:.1f} GB free) · CPU {d['cpu']:.0f}%"
+        if d["gpu"]:
+            top += f" · GPU {d['gpu']['util']:.0f}%"
+        self.phone.data = {"top": top, "rows": rows}
+
+    def phone_moves(self):
+        while self.phone and not self.phone.moves.empty():
+            sid, step = self.phone.moves.get()
+            rows = {r["id"]: r for r in (self.data or {}).get("rows", [])}
+            if sid not in rows:
+                continue
+            group = core.GROUP[rows[sid]["category"]]
+            ids = [i for i, r in rows.items() if core.GROUP[r["category"]] == group]
+            self.apply_order(sid, ids, ids.index(sid) + step, "from the phone")
+        self.root.after(500, self.phone_moves)
+
+    def apply_order(self, sid, group_ids, to, source=""):
+        order = self.mon.state["order"]
+        new = core.reorder(order, group_ids, sid, to)
+        if new == order:
+            return
+        self.mon.state["order"] = new
+        core.save_state(self.mon.state)
+        self.data["rows"].sort(key=lambda r: (core.GROUP[r["category"]], new.index(r["id"])))
+        self.mon.last_step = 0  # apply the new priority on the next reading
+        title = next(r["title"] for r in self.data["rows"] if r["id"] == sid)
+        self.mon.note(f"Priority changed {source}: {title}".replace("  ", " ").replace(" :", ":"))
+        self.draw()
+        self.publish()
 
     # ----- drawing -----
     def draw_head(self):
@@ -181,6 +255,8 @@ class App:
         tail = self.mon.log[-1] if self.mon.log else "Drag an active card to change priority · click for detail · right-click for actions"
         if self.mon.titler and self.mon.titler.error:
             tail = self.mon.titler.error
+        if self.phone_error:
+            tail = self.phone_error
         self.foot.config(text=f"{count('progress')} in progress · {count('paused')} paused · "
                               f"{count('command')} need your command · {count('review')} your turn · "
                               f"{count('completed')} completed\n{tail}")
@@ -227,14 +303,7 @@ class App:
             row = self.cards[d["i"]][2]
             group = core.GROUP[row["category"]]
             ids = [card[2]["id"] for card in self.cards if core.GROUP[card[2]["category"]] == group]
-            order = self.mon.state["order"]
-            new = core.reorder(order, ids, sid, d["to"])
-            if new != order:
-                self.mon.state["order"] = new
-                core.save_state(self.mon.state)
-                self.data["rows"].sort(key=lambda r: (core.GROUP[r["category"]], new.index(r["id"])))
-                self.mon.last_step = 0  # apply the new priority on the next reading
-                self.mon.note(f"Priority changed: {row['title']}")
+            self.apply_order(sid, ids, d["to"])
         else:
             self.expanded ^= {sid}
         self.draw()
@@ -254,6 +323,7 @@ class App:
             m.add_command(label="Never hold this one", command=lambda: self.set_mode(sid, "run"))
             m.add_command(label="Automatic (default)", command=lambda: self.set_mode(sid, "auto"))
             if row["stalled"]:
+                m.add_command(label="Resume now (types 'carry on' into it)", command=lambda: self.resume_now(row))
                 m.add_command(label="Open a new window to continue it", command=lambda: self.mon.reopen(sid))
         m.tk_popup(e.x_root, e.y_root)
 
@@ -266,6 +336,10 @@ class App:
             self.mon.state["modes"][sid] = mode
         core.save_state(self.mon.state)
         self.data = self.mon.tick()
+        self.draw()
+
+    def resume_now(self, row):
+        self.mon.resume(row["id"], row)
         self.draw()
 
     def forget(self, sid):
@@ -319,6 +393,7 @@ def main():
         pass
     root = tk.Tk()
     mon = core.Monitor(titler=titles.Titler())
+    mon.start_sampler()  # reads memory twice a second, so a short spike still reaches the governor
     try:
         App(root, mon)
         root.mainloop()

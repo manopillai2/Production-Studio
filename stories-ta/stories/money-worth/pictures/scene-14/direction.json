@@ -7,83 +7,99 @@
   },
   {
    "file": "r2/retired.png",
-   "at": "உனக்கு இப்ப",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "v1/beat-01.png",
-   "at": "ஒரு நாள் சாயங்காலம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "v1/beat-02.png",
-   "at": "அதுக்குள்ள ஒரு பழைய",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "v1/beat-03.png",
-   "at": "நீ அதைப் பார்த்து",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "அவளும் அதைப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "../scene-02/r2/joy.png",
-   "at": "உனக்கு அந்த முதல்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "../scene-03/r2/why-me.png",
-   "at": "தீபாவளியன்னைக்கு",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 12,
+   "word": 6
   },
   {
    "file": "../scene-05/r2/call-ends.png",
-   "at": "அப்பாகிட்ட ஐந்தாயிரம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 13
   },
   {
    "file": "../scene-06/r2/dinner.png",
-   "at": "நந்தினியோட அந்தச்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 12,
+   "word": 17
   },
   {
    "file": "../scene-08/r2/hospital.png",
-   "at": "அப்பாவுக்கு உடம்பு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 22
   },
   {
    "file": "../scene-10/r2/nurse-future.png",
-   "at": "முருகனோட பொண்ணு",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 12,
+   "word": 25
   },
   {
-   "file": "../scene-11/r2/hand-shoulder.png",
-   "at": "பிரகாஷ்",
-   "camera": "push-in"
+   "file": "../scene-11/r3/hand-shoulder.png",
+   "camera": "push-in",
+   "line": 12,
+   "word": 27
   },
   {
    "file": "r2/turns.png",
-   "at": "நீ நந்தினியைப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 13,
+   "word": 0
   },
   {
    "file": "r2/humble.png",
-   "at": "நான் பெரிய ஆளா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 16,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "நந்தினி எதுவும்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 19,
+   "word": 0
   },
   {
    "file": "r2/hand-in-hand.png",
-   "at": "நீயும் அவ கையைப்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 19,
+   "word": 8
   }
  ]
 }

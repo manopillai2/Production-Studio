@@ -1,0 +1,14 @@
+{
+ "name": "family-a",
+ "seed": 1201,
+ "width": 1280,
+ "height": 1280,
+ "prompt": "Square Christmas poster scene. A cute cartoon bunny family sitting close together in the lower half of the picture: a small baby blue bunny in the middle with one pink inner ear and one golden yellow inner ear wearing a red Santa hat, a cream mother bunny and a soft grey-blue father bunny hugging it, all smiling warmly. A snowy green meadow with tiny flowers, a decorated Christmas tree on one side, a cosy little cottage on the other side, a few wrapped gift boxes and candy canes. The whole upper third is calm plain pale blue sky with a few soft snowflakes. The bunnies sit in the middle of the frame, and the bottom fifth of the picture is smooth open snow with nothing on it, premium 3D animated movie still for a toddler TV show, soft rounded shapes, smooth clay-soft surfaces with gentle fur, simple round glossy eyes, rosy cheeks, bright neutral white daylight, no orange cast, clean uncluttered composition, no text, no letters, no logo, no watermark, no humans",
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-14T03:44:43.023Z",
+ "seconds": 36.9,
+ "sha256": "833d474acc0a67087efa9af751e624439b5b435ed7cb9d19cd45600f32453d6f",
+ "approval": "not approved"
+}

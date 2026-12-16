@@ -8,3 +8,7 @@
 **10 Dec 2026 (Deck the Halls)** ep 50 final -> 5 Shorts previews (540x960) built with `build-ep50.mjs` + `shorts-ep50.json`; output `storage/media/shorts/deck-the-halls/ep50-preview/`; QA/METADATA/PUBLISHING-PLAN in `projects/shorts-bunny-meadow/deck-the-halls/`. Known gaps: S3 empty-bench frame 0, S5 opens on backs of heads. Final 1080x1920 and publishing wait for approval. Not committed, not published.
 
 **10 Dec 2026 (Deck the Halls, upload set)** User approved upload quality (words in approvals.jsonl). Re-cut Shorts 1, 3, 5; rendered 5 Shorts at 1080x1920 (`FINAL=1 build-ep50.mjs`, output `storage/media/shorts/deck-the-halls/ep50-final/`); thumbnails `.../covers/`; upload folders `storage/media/shorts/Deck the Halls/` (video + thumbnail + upload details, tags 491-499/500). QA `projects/shorts-bunny-meadow/deck-the-halls/QA-final-1080.md`. Not published, not committed.
+
+**12 Dec 2026 (Where Is Santa)** ep 42: 5 Shorts previews (540x960) in `storage/media/shorts/where-is-santa/ep42-preview/`. 4K approved by the user, not rendered yet (stopped for low memory). Not published. Register row 2 set to "5 created, not published yet" on the user's request.
+
+**12 Dec 2026 (Where Is Santa 4K)** 5 Shorts rendered 2160x3840, upload folders built, register S43-S47 updated. Not published, not committed.

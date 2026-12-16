@@ -1,6 +1,6 @@
 [
  {
-  "title": "01 crane down over the village in the snow",
+  "title": "01 HOOK: the three wave at the lens, the camera pulls back over the snowy village",
   "line_from": 0,
   "line_to": 0,
   "start_override": 0,
@@ -12,23 +12,29 @@
   "camera": {
    "toy": {
     "from": [
-     7,
-     10,
-     9
+     0.1,
+     1.05,
+     -9.9
     ],
     "look": [
-     -3,
-     0.6,
-     -6
+     0,
+     0.8,
+     -12.7
     ],
-    "fov": 44,
+    "fov": 38,
     "to": [
-     5.6,
-     7.4,
-     5.4
-    ]
+     1.6,
+     3.2,
+     -6.2
+    ],
+    "look2": [
+     -0.6,
+     0.9,
+     -11.5
+    ],
+    "fov2": 44
    },
-   "dof": "off",
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {
@@ -69,25 +75,16 @@
    "hq": {
     "ao": 0.45,
     "aoR": 0.5,
-    "env": false,
-    "shaft": {
-     "pos": [
-      6,
-      9,
-      -20
-     ],
-     "k": 0.3,
-     "color": "#fff8ec"
-    }
+    "env": false
    }
   }
  },
  {
-  "title": "02 Granny brings the dough bowl to the table",
+  "title": "02 Granny brings the dough; Biscuit trots in from the east",
   "line_from": 0,
   "line_to": 0,
   "start_override": 6,
-  "end_override": 9.4,
+  "end_override": 12,
   "setting": {
    "xmas57": true
   },
@@ -104,11 +101,11 @@
      0.75,
      -12.3
     ],
-    "fov": 36,
-    "to": [
-     -0.35,
-     1.4,
-     -8.8
+    "fov": 38,
+    "look2": [
+     0.8,
+     0.6,
+     -11.6
     ]
    },
    "dof": 0.4,
@@ -157,80 +154,11 @@
   }
  },
  {
-  "title": "03 the puppy trots in from the east",
-  "line_from": 0,
-  "line_to": 0,
-  "start_override": 9.4,
-  "end_override": 12,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.9,
-     1.3,
-     -8.2
-    ],
-    "look": [
-     1.9,
-     0.55,
-     -11.3
-    ],
-    "fov": 40
-   },
-   "dof": "off",
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.45,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "04 Teo pinches the dough and Granny sees",
+  "title": "03 Teo pinches the dough from his own place; Pip goes to the rope",
   "line_from": 0,
   "line_to": 0,
   "start_override": 12,
-  "end_override": 14.4,
+  "end_override": 16.22,
   "setting": {
    "xmas57": true
   },
@@ -238,20 +166,25 @@
   "camera": {
    "toy": {
     "from": [
-     -0.2,
+     -0.3,
      1.15,
      -9.9
     ],
     "look": [
-     -0.75,
+     -0.7,
      0.82,
      -12.5
     ],
-    "fov": 33,
+    "fov": 40,
     "to": [
-     -0.22,
-     1.13,
-     -10.15
+     -0.1,
+     1.15,
+     -10.05
+    ],
+    "look2": [
+     0.2,
+     0.82,
+     -12.7
     ]
    },
    "dof": 0.7,
@@ -300,76 +233,7 @@
   }
  },
  {
-  "title": "05 Pip steps to the bell rope",
-  "line_from": 0,
-  "line_to": 0,
-  "start_override": 14.4,
-  "end_override": 16.22,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     2.55,
-     1.15,
-     -10.4
-    ],
-    "look": [
-     1.25,
-     0.75,
-     -13.1
-    ],
-    "fov": 36
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "06 Granny starts the wish",
+  "title": "04 Granny starts the wish, singing to the children",
   "line_from": 0,
   "line_to": 0,
   "start_override": 16.22,
@@ -443,11 +307,11 @@
   }
  },
  {
-  "title": "07 Pip pulls and the roof bell rings",
+  "title": "05 rings one and two; Teo and Ama wish to each other",
   "line_from": 0,
   "line_to": 0,
   "start_override": 18.4,
-  "end_override": 20.68,
+  "end_override": 23.3,
   "setting": {
    "xmas57": true
   },
@@ -455,16 +319,16 @@
   "camera": {
    "toy": {
     "from": [
-     2.3,
-     1,
-     -7.8
+     2.4,
+     1.5,
+     -8.4
     ],
     "look": [
-     1,
-     2,
-     -12.7
+     0.4,
+     1.6,
+     -12.6
     ],
-    "fov": 44
+    "fov": 46
    },
    "dof": "off",
    "transition": "cut"
@@ -512,84 +376,10 @@
   }
  },
  {
-  "title": "08 Teo and Ama wish, the bell again",
-  "line_from": 1,
-  "line_to": 1,
-  "start_override": 20.68,
-  "end_override": 23.72,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.15,
-     1.05,
-     -10.3
-    ],
-    "look": [
-     -0.33,
-     0.83,
-     -13
-    ],
-    "fov": 32,
-    "to": [
-     -0.17,
-     1.04,
-     -10.6
-    ]
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "09 the neighbours look up and wave",
+  "title": "06 ring three; the neighbours look up and wave",
   "line_from": 3,
   "line_to": 3,
-  "start_override": 23.72,
+  "start_override": 23.3,
   "end_override": 25.5,
   "setting": {
    "xmas57": true
@@ -655,217 +445,10 @@
   }
  },
  {
-  "title": "10 Ama cuts the heart",
+  "title": "07 cutting west to east: Teo, Ama, Pip, then the shapes to the lens",
   "line_from": 4,
   "line_to": 4,
   "start_override": 25.5,
-  "end_override": 28.45,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.6,
-     1.15,
-     -11
-    ],
-    "look": [
-     -0.69,
-     0.86,
-     -12.9
-    ],
-    "fov": 31
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "11 Teo cuts the tree",
-  "line_from": 5,
-  "line_to": 5,
-  "start_override": 28.45,
-  "end_override": 30.3,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     0.2,
-     1.05,
-     -11.1
-    ],
-    "look": [
-     0.05,
-     0.72,
-     -12.9
-    ],
-    "fov": 31
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "12 Pip cuts the star",
-  "line_from": 6,
-  "line_to": 6,
-  "start_override": 30.3,
-  "end_override": 31.96,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     1.05,
-     1.1,
-     -11.05
-    ],
-    "look": [
-     0.84,
-     0.79,
-     -12.9
-    ],
-    "fov": 31
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#f0f4ff",
-     "ground": "#e4e9f2",
-     "i": 0.85
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 2,
-     "pos": [
-      0.6,
-      0.55,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#eaf0ff",
-     "i": 1
-    },
-    "env": 0.55,
-    "bg": "#eaf2ff"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.12,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.18,
-    "bloom": 0.25,
-    "threshold": 0.9
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   }
-  }
- },
- {
-  "title": "13 three shapes lifted to the lens",
-  "line_from": 7,
-  "line_to": 7,
-  "start_override": 31.96,
   "end_override": 34,
   "setting": {
    "xmas57": true
@@ -874,23 +457,30 @@
   "camera": {
    "toy": {
     "from": [
-     0.05,
-     1.2,
-     -9.3
+     -0.6,
+     1.1,
+     -10.8
     ],
     "look": [
-     0.03,
-     0.78,
-     -12.9
+     -0.6,
+     0.75,
+     -12.64
     ],
-    "fov": 34,
+    "fov": 30,
     "to": [
-     0.05,
-     1.19,
-     -9.55
-    ]
+     0.6,
+     1.1,
+     -10.8
+    ],
+    "look2": [
+     0.6,
+     0.75,
+     -12.64
+    ],
+    "fov2": 34,
+    "linear": true
    },
-   "dof": 0.4,
+   "dof": 1.3,
    "transition": "cut"
   },
   "lighting": {
@@ -929,18 +519,18 @@
     "threshold": 0.9
    },
    "hq": {
-    "ao": 0.45,
+    "ao": 0.6,
     "aoR": 0.5,
     "env": false
    }
   }
  },
  {
-  "title": "14 Granny takes the tray to the oven",
+  "title": "08 Granny takes the tray and slides it in on cheer",
   "line_from": 8,
   "line_to": 8,
   "start_override": 34,
-  "end_override": 36.5,
+  "end_override": 38.5,
   "setting": {
    "xmas57": true
   },
@@ -948,16 +538,16 @@
   "camera": {
    "toy": {
     "from": [
-     0.1,
-     1.55,
-     -8.9
+     -0.4,
+     1.6,
+     -10.6
     ],
     "look": [
-     -0.7,
+     -1,
      0.8,
-     -12.8
+     -13
     ],
-    "fov": 36
+    "fov": 40
    },
    "dof": 0.4,
    "transition": "cut"
@@ -966,36 +556,36 @@
    "preset": "day",
    "cine": {
     "hemi": {
-     "sky": "#eff3ff",
-     "ground": "#e3e8f2",
-     "i": 0.831
+     "sky": "#edf2ff",
+     "ground": "#e3e8f1",
+     "i": 0.815
     },
     "sun": {
      "color": "#fffaf5",
-     "i": 1.896,
+     "i": 1.813,
      "pos": [
-      0.593,
-      0.513,
+      0.587,
+      0.483,
       0.6
      ]
     },
     "rim": {
-     "color": "#e9efff",
-     "i": 1.015
+     "color": "#e8eeff",
+     "i": 1.027
     },
-    "env": 0.54,
-    "bg": "#ebeffc"
+    "env": 0.531,
+    "bg": "#ececfa"
    },
    "grade": {
-    "exposure": 0.999,
-    "sat": 1.119,
+    "exposure": 0.997,
+    "sat": 1.117,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.183,
-    "bloom": 0.26,
-    "threshold": 0.893
+    "vignette": 0.185,
+    "bloom": 0.269,
+    "threshold": 0.887
    },
    "hq": {
     "ao": 0.45,
@@ -1045,165 +635,7 @@
      }
     },
     {
-     "t": 2.5,
-     "cine": {
-      "hemi": {
-       "sky": "#edf1ff",
-       "ground": "#e3e8f1",
-       "i": 0.811
-      },
-      "sun": {
-       "color": "#fffaf5",
-       "i": 1.792,
-       "pos": [
-        0.585,
-        0.476,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e8eeff",
-       "i": 1.03
-      },
-      "env": 0.529,
-      "bg": "#ecebf9"
-     },
-     "grade": {
-      "exposure": 0.997,
-      "sat": 1.117,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.186,
-      "bloom": 0.271,
-      "threshold": 0.885
-     },
-     "hq": {
-      "ao": 0.45,
-      "aoR": 0.5,
-      "env": false
-     }
-    }
-   ]
-  }
- },
- {
-  "title": "15 the tray slides in on cheer",
-  "line_from": 8,
-  "line_to": 8,
-  "start_override": 36.5,
-  "end_override": 38.5,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -1.05,
-     1.15,
-     -10.75
-    ],
-    "look": [
-     -1.6,
-     0.82,
-     -13.2
-    ],
-    "fov": 36,
-    "to": [
-     -1.07,
-     1.13,
-     -10.95
-    ]
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#ecf0ff",
-     "ground": "#e2e7f1",
-     "i": 0.796
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 1.708,
-     "pos": [
-      0.579,
-      0.446,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e8eeff",
-     "i": 1.042
-    },
-    "env": 0.521,
-    "bg": "#ede9f7"
-   },
-   "grade": {
-    "exposure": 0.996,
-    "sat": 1.116,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.188,
-    "bloom": 0.279,
-    "threshold": 0.879
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.5,
-    "env": false
-   },
-   "keys": [
-    {
-     "t": 0,
-     "cine": {
-      "hemi": {
-       "sky": "#edf1ff",
-       "ground": "#e3e8f1",
-       "i": 0.811
-      },
-      "sun": {
-       "color": "#fffaf5",
-       "i": 1.792,
-       "pos": [
-        0.585,
-        0.476,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e8eeff",
-       "i": 1.03
-      },
-      "env": 0.529,
-      "bg": "#ecebf9"
-     },
-     "grade": {
-      "exposure": 0.997,
-      "sat": 1.117,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.186,
-      "bloom": 0.271,
-      "threshold": 0.885
-     },
-     "hq": {
-      "ao": 0.6,
-      "aoR": 0.5,
-      "env": false
-     }
-    },
-    {
-     "t": 2,
+     "t": 4.5,
      "cine": {
       "hemi": {
        "sky": "#ebefff",
@@ -1238,7 +670,7 @@
       "threshold": 0.873
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.45,
       "aoR": 0.5,
       "env": false
      }
@@ -1247,163 +679,10 @@
   }
  },
  {
-  "title": "16 the children count one two three",
+  "title": "09 the children count toward the oven; shine bright",
   "line_from": 9,
   "line_to": 9,
   "start_override": 38.5,
-  "end_override": 40.6,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     0.25,
-     1.15,
-     -9.75
-    ],
-    "look": [
-     0.05,
-     0.8,
-     -13
-    ],
-    "fov": 34
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#e9eeff",
-     "ground": "#e1e6f1",
-     "i": 0.764
-    },
-    "sun": {
-     "color": "#fffaf5",
-     "i": 1.538,
-     "pos": [
-      0.567,
-      0.385,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e6ecff",
-     "i": 1.066
-    },
-    "env": 0.504,
-    "bg": "#efe3f2"
-   },
-   "grade": {
-    "exposure": 0.993,
-    "sat": 1.113,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.193,
-    "bloom": 0.296,
-    "threshold": 0.867
-   },
-   "hq": {
-    "ao": 0.45,
-    "aoR": 0.5,
-    "env": false
-   },
-   "keys": [
-    {
-     "t": 0,
-     "cine": {
-      "hemi": {
-       "sky": "#ebefff",
-       "ground": "#e1e6f1",
-       "i": 0.78
-      },
-      "sun": {
-       "color": "#fffaf5",
-       "i": 1.625,
-       "pos": [
-        0.573,
-        0.416,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e7edff",
-       "i": 1.054
-      },
-      "env": 0.513,
-      "bg": "#eee6f4"
-     },
-     "grade": {
-      "exposure": 0.995,
-      "sat": 1.115,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.191,
-      "bloom": 0.288,
-      "threshold": 0.873
-     },
-     "hq": {
-      "ao": 0.45,
-      "aoR": 0.5,
-      "env": false
-     }
-    },
-    {
-     "t": 2.1,
-     "cine": {
-      "hemi": {
-       "sky": "#e8edff",
-       "ground": "#e0e5f0",
-       "i": 0.748
-      },
-      "sun": {
-       "color": "#fffaf5",
-       "i": 1.45,
-       "pos": [
-        0.561,
-        0.354,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e5ebff",
-       "i": 1.079
-      },
-      "env": 0.495,
-      "bg": "#f0e1ef"
-     },
-     "grade": {
-      "exposure": 0.992,
-      "sat": 1.112,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.196,
-      "bloom": 0.305,
-      "threshold": 0.861
-     },
-     "hq": {
-      "ao": 0.45,
-      "aoR": 0.5,
-      "env": false
-     }
-    }
-   ]
-  }
- },
- {
-  "title": "17 shine bright, the golden cookies",
-  "line_from": 10,
-  "line_to": 10,
-  "start_override": 40.6,
   "end_override": 42.4,
   "setting": {
    "xmas57": true
@@ -1412,62 +691,57 @@
   "camera": {
    "toy": {
     "from": [
-     -0.55,
-     1.15,
-     -12.2
+     0.9,
+     1.2,
+     -10.2
     ],
     "look": [
-     -1.75,
-     0.75,
-     -13.2
+     -0.6,
+     0.85,
+     -12.9
     ],
-    "fov": 34,
-    "to": [
-     -0.72,
-     1.1,
-     -12.34
-    ]
+    "fov": 40
    },
-   "dof": 1.2,
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {
    "preset": "day",
    "cine": {
     "hemi": {
-     "sky": "#e7ecff",
+     "sky": "#e8edff",
      "ground": "#e0e5f0",
-     "i": 0.734
+     "i": 0.75
     },
     "sun": {
      "color": "#fffaf5",
-     "i": 1.375,
+     "i": 1.462,
      "pos": [
-      0.555,
-      0.327,
+      0.562,
+      0.358,
       0.6
      ]
     },
     "rim": {
      "color": "#e5ebff",
-     "i": 1.089
+     "i": 1.077
     },
-    "env": 0.488,
-    "bg": "#f1deed"
+    "env": 0.496,
+    "bg": "#f0e1f0"
    },
    "grade": {
-    "exposure": 0.991,
-    "sat": 1.111,
+    "exposure": 0.992,
+    "sat": 1.112,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.198,
-    "bloom": 0.313,
-    "threshold": 0.855
+    "vignette": 0.195,
+    "bloom": 0.304,
+    "threshold": 0.862
    },
    "hq": {
-    "ao": 0.6,
+    "ao": 0.45,
     "aoR": 0.5,
     "env": true,
     "envAt": [
@@ -1482,39 +756,39 @@
      "t": 0,
      "cine": {
       "hemi": {
-       "sky": "#e8edff",
-       "ground": "#e0e5f0",
-       "i": 0.748
+       "sky": "#ebefff",
+       "ground": "#e1e6f1",
+       "i": 0.78
       },
       "sun": {
        "color": "#fffaf5",
-       "i": 1.45,
+       "i": 1.625,
        "pos": [
-        0.561,
-        0.354,
+        0.573,
+        0.416,
         0.6
        ]
       },
       "rim": {
-       "color": "#e5ebff",
-       "i": 1.079
+       "color": "#e7edff",
+       "i": 1.054
       },
-      "env": 0.495,
-      "bg": "#f0e1ef"
+      "env": 0.513,
+      "bg": "#eee6f4"
      },
      "grade": {
-      "exposure": 0.992,
-      "sat": 1.112,
+      "exposure": 0.995,
+      "sat": 1.115,
       "contrast": 1.04,
       "temp": 0,
       "shadows": "#000000",
       "highlights": "#ffffff",
-      "vignette": 0.196,
-      "bloom": 0.305,
-      "threshold": 0.861
+      "vignette": 0.191,
+      "bloom": 0.288,
+      "threshold": 0.873
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.45,
       "aoR": 0.5,
       "env": true,
       "envAt": [
@@ -1526,7 +800,7 @@
      }
     },
     {
-     "t": 1.8,
+     "t": 3.9,
      "cine": {
       "hemi": {
        "sky": "#e6ebff",
@@ -1561,7 +835,7 @@
       "threshold": 0.85
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.45,
       "aoR": 0.5,
       "env": true,
       "envAt": [
@@ -1576,163 +850,10 @@
   }
  },
  {
-  "title": "18 Ama dots the heart pink",
+  "title": "10 Teo squeezes green and licks his finger; Ama starts the pink dots",
   "line_from": 11,
   "line_to": 11,
   "start_override": 42.4,
-  "end_override": 44.66,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -1.15,
-     1.2,
-     -10.55
-    ],
-    "look": [
-     -0.66,
-     0.73,
-     -12.65
-    ],
-    "fov": 33
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#e6ebff",
-     "ground": "#dde2ef",
-     "i": 0.704
-    },
-    "sun": {
-     "color": "#fefaf6",
-     "i": 1.247,
-     "pos": [
-      0.55,
-      0.281,
-      0.613
-     ]
-    },
-    "rim": {
-     "color": "#e4eaff",
-     "i": 1.1
-    },
-    "env": 0.472,
-    "bg": "#edd8ea"
-   },
-   "grade": {
-    "exposure": 0.989,
-    "sat": 1.109,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.201,
-    "bloom": 0.328,
-    "threshold": 0.843
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   },
-   "keys": [
-    {
-     "t": 0,
-     "cine": {
-      "hemi": {
-       "sky": "#e6ebff",
-       "ground": "#dfe4f0",
-       "i": 0.72
-      },
-      "sun": {
-       "color": "#fffaf5",
-       "i": 1.3,
-       "pos": [
-        0.55,
-        0.3,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e4eaff",
-       "i": 1.1
-      },
-      "env": 0.48,
-      "bg": "#f2dceb"
-     },
-     "grade": {
-      "exposure": 0.99,
-      "sat": 1.11,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.2,
-      "bloom": 0.32,
-      "threshold": 0.85
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    },
-    {
-     "t": 2.26,
-     "cine": {
-      "hemi": {
-       "sky": "#e6ebff",
-       "ground": "#dce1ee",
-       "i": 0.688
-      },
-      "sun": {
-       "color": "#fdf9f8",
-       "i": 1.194,
-       "pos": [
-        0.55,
-        0.263,
-        0.627
-       ]
-      },
-      "rim": {
-       "color": "#e4eaff",
-       "i": 1.1
-      },
-      "env": 0.464,
-      "bg": "#e7d4ea"
-     },
-     "grade": {
-      "exposure": 0.987,
-      "sat": 1.107,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.203,
-      "bloom": 0.336,
-      "threshold": 0.837
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    }
-   ]
-  }
- },
- {
-  "title": "19 Teo squeezes green and licks his finger",
-  "line_from": 12,
-  "line_to": 12,
-  "start_override": 44.66,
   "end_override": 46.82,
   "setting": {
    "xmas57": true
@@ -1741,18 +862,29 @@
   "camera": {
    "toy": {
     "from": [
-     0.3,
-     1,
-     -11.15
+     -0.9,
+     1.15,
+     -10.3
     ],
     "look": [
-     0.05,
-     0.72,
-     -12.85
+     -0.65,
+     0.8,
+     -12.65
     ],
-    "fov": 32
+    "fov": 42,
+    "to": [
+     -0.35,
+     1.15,
+     -10.5
+    ],
+    "look2": [
+     -0.2,
+     0.8,
+     -12.65
+    ],
+    "fov2": 36
    },
-   "dof": 1.3,
+   "dof": 0.7,
    "transition": "cut"
   },
   "lighting": {
@@ -1760,38 +892,38 @@
    "cine": {
     "hemi": {
      "sky": "#e6ebff",
-     "ground": "#dadfee",
-     "i": 0.673
+     "ground": "#dce1ee",
+     "i": 0.689
     },
     "sun": {
-     "color": "#fbf9f9",
-     "i": 1.143,
+     "color": "#fdf9f8",
+     "i": 1.196,
      "pos": [
       0.55,
-      0.245,
-      0.639
+      0.264,
+      0.626
      ]
     },
     "rim": {
      "color": "#e4eaff",
      "i": 1.1
     },
-    "env": 0.456,
-    "bg": "#e2d1e9"
+    "env": 0.464,
+    "bg": "#e7d4ea"
    },
    "grade": {
-    "exposure": 0.986,
-    "sat": 1.106,
+    "exposure": 0.987,
+    "sat": 1.107,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.204,
-    "bloom": 0.344,
-    "threshold": 0.83
+    "vignette": 0.203,
+    "bloom": 0.336,
+    "threshold": 0.837
    },
    "hq": {
-    "ao": 0.6,
+    "ao": 0.5,
     "aoR": 0.35,
     "env": false
    },
@@ -1801,44 +933,44 @@
      "cine": {
       "hemi": {
        "sky": "#e6ebff",
-       "ground": "#dce1ee",
-       "i": 0.688
+       "ground": "#dfe4f0",
+       "i": 0.72
       },
       "sun": {
-       "color": "#fdf9f8",
-       "i": 1.194,
+       "color": "#fffaf5",
+       "i": 1.3,
        "pos": [
         0.55,
-        0.263,
-        0.627
+        0.3,
+        0.6
        ]
       },
       "rim": {
        "color": "#e4eaff",
        "i": 1.1
       },
-      "env": 0.464,
-      "bg": "#e7d4ea"
+      "env": 0.48,
+      "bg": "#f2dceb"
      },
      "grade": {
-      "exposure": 0.987,
-      "sat": 1.107,
+      "exposure": 0.99,
+      "sat": 1.11,
       "contrast": 1.04,
       "temp": 0,
       "shadows": "#000000",
       "highlights": "#ffffff",
-      "vignette": 0.203,
-      "bloom": 0.336,
-      "threshold": 0.837
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.5,
       "aoR": 0.35,
       "env": false
      }
     },
     {
-     "t": 2.16,
+     "t": 4.42,
      "cine": {
       "hemi": {
        "sky": "#e6ebff",
@@ -1873,7 +1005,7 @@
       "threshold": 0.824
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.5,
       "aoR": 0.35,
       "env": false
      }
@@ -1882,11 +1014,11 @@
   }
  },
  {
-  "title": "20 Pip drizzles the star yellow",
+  "title": "11 Pip drizzles yellow, the crane up to three iced cookies and three faces",
   "line_from": 13,
   "line_to": 13,
   "start_override": 46.82,
-  "end_override": 48.86,
+  "end_override": 50.88,
   "setting": {
    "xmas57": true
   },
@@ -1894,16 +1026,27 @@
   "camera": {
    "toy": {
     "from": [
-     1.35,
-     1.2,
-     -10.6
+     0.95,
+     1.15,
+     -10.7
     ],
     "look": [
-     0.8,
-     0.73,
+     0.7,
+     0.75,
      -12.65
     ],
-    "fov": 33
+    "fov": 28,
+    "to": [
+     0.1,
+     2,
+     -10.6
+    ],
+    "look2": [
+     0,
+     0.62,
+     -12.4
+    ],
+    "fov2": 44
    },
    "dof": 0.7,
    "transition": "cut"
@@ -1913,35 +1056,35 @@
    "cine": {
     "hemi": {
      "sky": "#e6ebff",
-     "ground": "#d7dcec",
-     "i": 0.643
+     "ground": "#d5dbeb",
+     "i": 0.629
     },
     "sun": {
-     "color": "#f9f9fb",
-     "i": 1.044,
+     "color": "#f8f8fd",
+     "i": 0.996,
      "pos": [
       0.55,
-      0.21,
-      0.664
+      0.194,
+      0.676
      ]
     },
     "rim": {
      "color": "#e4eaff",
      "i": 1.1
     },
-    "env": 0.442,
-    "bg": "#d8c9e8"
+    "env": 0.434,
+    "bg": "#d3c6e7"
    },
    "grade": {
-    "exposure": 0.984,
-    "sat": 1.104,
+    "exposure": 0.982,
+    "sat": 1.102,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.206,
-    "bloom": 0.358,
-    "threshold": 0.818
+    "vignette": 0.208,
+    "bloom": 0.366,
+    "threshold": 0.812
    },
    "hq": {
     "ao": 0.5,
@@ -1991,165 +1134,7 @@
      }
     },
     {
-     "t": 2.04,
-     "cine": {
-      "hemi": {
-       "sky": "#e6ebff",
-       "ground": "#d5dbeb",
-       "i": 0.629
-      },
-      "sun": {
-       "color": "#f8f8fd",
-       "i": 0.996,
-       "pos": [
-        0.55,
-        0.194,
-        0.676
-       ]
-      },
-      "rim": {
-       "color": "#e4eaff",
-       "i": 1.1
-      },
-      "env": 0.434,
-      "bg": "#d3c6e7"
-     },
-     "grade": {
-      "exposure": 0.982,
-      "sat": 1.102,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.208,
-      "bloom": 0.366,
-      "threshold": 0.812
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    }
-   ]
-  }
- },
- {
-  "title": "21 three iced cookies side by side",
-  "line_from": 14,
-  "line_to": 14,
-  "start_override": 48.86,
-  "end_override": 50.88,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     0,
-     1.55,
-     -11.75
-    ],
-    "look": [
-     0,
-     0.48,
-     -12.3
-    ],
-    "fov": 36,
-    "to": [
-     0,
-     1.48,
-     -11.78
-    ]
-   },
-   "dof": 1.2,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#e6ebff",
-     "ground": "#d4d9eb",
-     "i": 0.615
-    },
-    "sun": {
-     "color": "#f7f8fe",
-     "i": 0.948,
-     "pos": [
-      0.55,
-      0.177,
-      0.688
-     ]
-    },
-    "rim": {
-     "color": "#e4eaff",
-     "i": 1.1
-    },
-    "env": 0.427,
-    "bg": "#cec3e7"
-   },
-   "grade": {
-    "exposure": 0.981,
-    "sat": 1.101,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.209,
-    "bloom": 0.373,
-    "threshold": 0.806
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.35,
-    "env": false
-   },
-   "keys": [
-    {
-     "t": 0,
-     "cine": {
-      "hemi": {
-       "sky": "#e6ebff",
-       "ground": "#d5dbeb",
-       "i": 0.629
-      },
-      "sun": {
-       "color": "#f8f8fd",
-       "i": 0.996,
-       "pos": [
-        0.55,
-        0.194,
-        0.676
-       ]
-      },
-      "rim": {
-       "color": "#e4eaff",
-       "i": 1.1
-      },
-      "env": 0.434,
-      "bg": "#d3c6e7"
-     },
-     "grade": {
-      "exposure": 0.982,
-      "sat": 1.102,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.208,
-      "bloom": 0.366,
-      "threshold": 0.812
-     },
-     "hq": {
-      "ao": 0.6,
-      "aoR": 0.35,
-      "env": false
-     }
-    },
-    {
-     "t": 2.02,
+     "t": 4.06,
      "cine": {
       "hemi": {
        "sky": "#e6ebff",
@@ -2184,7 +1169,7 @@
       "threshold": 0.8
      },
      "hq": {
-      "ao": 0.6,
+      "ao": 0.5,
       "aoR": 0.35,
       "env": false
      }
@@ -2193,7 +1178,7 @@
   }
  },
  {
-  "title": "22 icing on Teo’s nose, they laugh",
+  "title": "12 icing on Teo’s nose, they laugh",
   "line_from": 15,
   "line_to": 15,
   "start_override": 50.88,
@@ -2205,18 +1190,18 @@
   "camera": {
    "toy": {
     "from": [
-     0.25,
+     -0.45,
      0.98,
      -10.75
     ],
     "look": [
-     -0.1,
+     -0.55,
      0.77,
      -13
     ],
-    "fov": 31,
+    "fov": 27,
     "to": [
-     0.22,
+     -0.47,
      0.97,
      -11
     ]
@@ -2392,7 +1377,7 @@
   }
  },
  {
-  "title": "23 Pip lifts the star to the first star",
+  "title": "13 the first star",
   "line_from": 16,
   "line_to": 16,
   "start_override": 53.08,
@@ -2404,26 +1389,22 @@
   "camera": {
    "toy": {
     "from": [
-     0.6,
-     0.6,
-     -10.4
+     -2,
+     6.2,
+     -5
     ],
     "look": [
-     0.83,
-     1.05,
-     -13
+     36.9,
+     2.5,
+     -97.1
     ],
-    "fov": 40,
-    "to": [
-     0.6,
-     0.6,
-     -10.5
-    ],
+    "fov": 34,
     "look2": [
-     0.55,
-     2,
-     -15.5
-    ]
+     36.9,
+     20.5,
+     -97.1
+    ],
+    "fov2": 27
    },
    "dof": "off",
    "transition": "cut"
@@ -2473,7 +1454,7 @@
       3.6,
       -20
      ],
-     "k": 0.3,
+     "k": 0.2,
      "color": "#fff8ec"
     }
    },
@@ -2523,7 +1504,7 @@
         3.6,
         -20
        ],
-       "k": 0.3,
+       "k": 0.2,
        "color": "#fff8ec"
       }
      }
@@ -2573,7 +1554,7 @@
         3.6,
         -20
        ],
-       "k": 0.3,
+       "k": 0.2,
        "color": "#fff8ec"
       }
      }
@@ -2623,7 +1604,7 @@
         3.6,
         -20
        ],
-       "k": 0.3,
+       "k": 0.2,
        "color": "#fff8ec"
       }
      }
@@ -2632,11 +1613,11 @@
   }
  },
  {
-  "title": "24 Granny wishes everyone",
+  "title": "14 Granny wishes everyone; Ama holds the heart to her chest",
   "line_from": 17,
   "line_to": 17,
   "start_override": 55.02,
-  "end_override": 57.5,
+  "end_override": 59.26,
   "setting": {
    "xmas57": true
   },
@@ -2706,148 +1687,10 @@
   }
  },
  {
-  "title": "25 Ama holds the heart to her chest",
-  "line_from": 18,
-  "line_to": 18,
-  "start_override": 57.5,
-  "end_override": 59.26,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.55,
-     1.05,
-     -11.1
-    ],
-    "look": [
-     -0.7,
-     0.9,
-     -13
-    ],
-    "fov": 30
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.4,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "26 Ama puts in the red bundle",
+  "title": "15 Pip, then Teo, pack their own cookie, fold, tie and hug",
   "line_from": 19,
   "line_to": 19,
   "start_override": 59.26,
-  "end_override": 62,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.35,
-     1.3,
-     -9.9
-    ],
-    "look": [
-     0.05,
-     0.7,
-     -12.5
-    ],
-    "fov": 34
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.4,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "27 Teo puts in the green bundle",
-  "line_from": 20,
-  "line_to": 20,
-  "start_override": 62,
   "end_override": 64,
   "setting": {
    "xmas57": true
@@ -2856,89 +1699,25 @@
   "camera": {
    "toy": {
     "from": [
-     -0.38,
-     1.05,
-     -9.93
+     0.6,
+     1.2,
+     -10
     ],
     "look": [
-     0.44,
-     0.73,
-     -12.18
-    ],
-    "fov": 33
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.4,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "28 Pip lifts the basket, Granny lights her lantern",
-  "line_from": 21,
-  "line_to": 21,
-  "start_override": 64,
-  "end_override": 66.3,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -1.28,
-     1.3,
-     -6.8
-    ],
-    "look": [
-     0.07,
-     0.95,
-     -9.7
+     0.1,
+     0.75,
+     -12.7
     ],
     "fov": 40,
     "to": [
-     -1.2,
-     1.3,
-     -6.95
+     0.1,
+     1.2,
+     -10.1
+    ],
+    "look2": [
+     -0.4,
+     0.75,
+     -12.7
     ]
    },
    "dof": 0.7,
@@ -2987,11 +1766,11 @@
   }
  },
  {
-  "title": "29 walking the lane to the arch",
-  "line_from": 22,
-  "line_to": 22,
-  "start_override": 66.3,
-  "end_override": 70.3,
+  "title": "16 Ama packs her heart; Granny lights the lantern; they set off",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 64,
+  "end_override": 67.98,
   "setting": {
    "xmas57": true
   },
@@ -2999,29 +1778,23 @@
   "camera": {
    "toy": {
     "from": [
-     0.83,
-     1.4,
-     -3.75
+     0.7,
+     1.2,
+     -8.6
     ],
     "look": [
-     -0.3,
+     -0.8,
      0.9,
-     -9
+     -12
     ],
-    "fov": 40,
+    "fov": 46,
     "to": [
-     0.4,
-     1.4,
-     -3
-    ],
-    "look2": [
-     -1,
-     0.9,
-     -8
-    ],
-    "linear": true
+     0.65,
+     1.2,
+     -8.85
+    ]
    },
-   "dof": 0.4,
+   "dof": 0.7,
    "transition": "cut"
   },
   "lighting": {
@@ -3049,14 +1822,14 @@
     "bg": "#8c86d8"
    },
    "grade": {
-    "exposure": 1.003,
+    "exposure": 1,
     "sat": 1.1,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
     "vignette": 0.22,
-    "bloom": 0.41,
+    "bloom": 0.4,
     "threshold": 0.8
    },
    "hq": {
@@ -3107,7 +1880,7 @@
      }
     },
     {
-     "t": 1.5,
+     "t": 3.8,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -3148,7 +1921,7 @@
      }
     },
     {
-     "t": 4,
+     "t": 3.98,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -3172,14 +1945,14 @@
       "bg": "#8c86d8"
      },
      "grade": {
-      "exposure": 1.017,
+      "exposure": 1.001,
       "sat": 1.1,
       "contrast": 1.04,
       "temp": 0,
       "shadows": "#000000",
       "highlights": "#ffffff",
       "vignette": 0.22,
-      "bloom": 0.45,
+      "bloom": 0.404,
       "threshold": 0.8
      },
      "hq": {
@@ -3192,11 +1965,11 @@
   }
  },
  {
-  "title": "30 the arch bulbs wake as the lantern passes",
+  "title": "17 down the lane, the arch wakes",
   "line_from": 22,
   "line_to": 22,
-  "start_override": 70.3,
-  "end_override": 73.1,
+  "start_override": 67.98,
+  "end_override": 75.94,
   "setting": {
    "xmas57": true
   },
@@ -3204,18 +1977,29 @@
   "camera": {
    "toy": {
     "from": [
-     1.14,
-     1.4,
-     -1.29
+     -1.4,
+     1.25,
+     -5.3
     ],
     "look": [
-     -1.18,
-     1.2,
-     -7.68
+     -0.6,
+     0.8,
+     -9.5
     ],
-    "fov": 42
+    "fov": 44,
+    "to": [
+     -3,
+     2.3,
+     -0.9
+    ],
+    "look2": [
+     -3.3,
+     0.8,
+     -5.2
+    ],
+    "linear": true
    },
-   "dof": "off",
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {
@@ -3290,14 +2074,14 @@
       "bg": "#8c86d8"
      },
      "grade": {
-      "exposure": 1.017,
+      "exposure": 1.001,
       "sat": 1.1,
       "contrast": 1.04,
       "temp": 0,
       "shadows": "#000000",
       "highlights": "#ffffff",
       "vignette": 0.22,
-      "bloom": 0.45,
+      "bloom": 0.404,
       "threshold": 0.8
      },
      "hq": {
@@ -3313,7 +2097,7 @@
      }
     },
     {
-     "t": 0.5,
+     "t": 2.82,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -3360,7 +2144,7 @@
      }
     },
     {
-     "t": 2.8,
+     "t": 7.96,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -3410,87 +2194,7 @@
   }
  },
  {
-  "title": "31 carrying the basket toward the lens",
-  "line_from": 22,
-  "line_to": 22,
-  "start_override": 73.1,
-  "end_override": 75.94,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -2.47,
-     1.1,
-     -2.09
-    ],
-    "look": [
-     -2.09,
-     0.9,
-     -6.47
-    ],
-    "fov": 40,
-    "to": [
-     -2.8,
-     1.1,
-     -1.2
-    ],
-    "look2": [
-     -2.8,
-     0.85,
-     -5.6
-    ],
-    "linear": true
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "32 Mr Ono sweeping as they arrive",
+  "title": "18 Mr Ono sweeping as they arrive",
   "line_from": 23,
   "line_to": 23,
   "start_override": 75.94,
@@ -3502,20 +2206,25 @@
   "camera": {
    "toy": {
     "from": [
-     -0.39,
-     1.5,
-     -1.5
+     -5.4,
+     1.3,
+     -1.05
     ],
     "look": [
-     -3.9,
+     -3.8,
      0.9,
-     -4.9
+     -5.2
     ],
-    "fov": 40,
+    "fov": 44,
     "to": [
-     -1.1,
-     1.4,
-     -2.1
+     -5.35,
+     1.3,
+     -1.3
+    ],
+    "look2": [
+     -4.7,
+     0.9,
+     -4.3
     ]
    },
    "dof": 0.4,
@@ -3564,11 +2273,11 @@
   }
  },
  {
-  "title": "33 Mr Ono turns and smiles on friends",
+  "title": "19 Mr Ono turns; Pip offers; the hand-over, thanks and the sniff",
   "line_from": 26,
   "line_to": 26,
   "start_override": 82.46,
-  "end_override": 84.34,
+  "end_override": 88.9,
   "setting": {
    "xmas57": true
   },
@@ -3576,89 +2285,20 @@
   "camera": {
    "toy": {
     "from": [
-     -4.25,
-     1.3,
-     -2.5
+     -6.3,
+     1.2,
+     -1.9
     ],
     "look": [
-     -5.6,
-     1.3,
-     -3.9
-    ],
-    "fov": 31
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "34 Pip holds out the red bundle",
-  "line_from": 27,
-  "line_to": 27,
-  "start_override": 84.34,
-  "end_override": 86.76,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -3.9,
-     1.15,
-     -1.45
-    ],
-    "look": [
-     -5,
+     -5.25,
      0.95,
-     -3.83
+     -4.2
     ],
-    "fov": 34,
+    "fov": 32,
     "to": [
-     -4,
-     1.13,
-     -1.7
+     -6.1,
+     1.18,
+     -2.4
     ]
    },
    "dof": 0.7,
@@ -3707,79 +2347,10 @@
   }
  },
  {
-  "title": "35 Mr Ono sniffs the cookies and beams",
-  "line_from": 28,
-  "line_to": 28,
-  "start_override": 86.76,
-  "end_override": 89,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -4.4,
-     1.3,
-     -2.35
-    ],
-    "look": [
-     -5.55,
-     1.27,
-     -3.9
-    ],
-    "fov": 30
-   },
-   "dof": 1.3,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.6,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "36 porch lamp one comes on",
+  "title": "20 porch lamp one; the goodbye wave",
   "line_from": 29,
   "line_to": 29,
-  "start_override": 89,
+  "start_override": 88.9,
   "end_override": 92.7,
   "setting": {
    "xmas57": true
@@ -3840,16 +2411,22 @@
    "hq": {
     "ao": 0.5,
     "aoR": 0.35,
-    "env": false
+    "env": true,
+    "envAt": [
+     -5.75,
+     1.55,
+     -5.05
+    ],
+    "envRate": 3
    }
   }
  },
  {
-  "title": "37 on down the lane to the yellow house",
+  "title": "21 to the yellow house; Nico comes out of the gate",
   "line_from": 31,
   "line_to": 31,
   "start_override": 92.7,
-  "end_override": 95.1,
+  "end_override": 97.2,
   "setting": {
    "xmas57": true
   },
@@ -3857,25 +2434,25 @@
   "camera": {
    "toy": {
     "from": [
-     -3.86,
-     1.3,
-     0.5
+     -3.65,
+     2.6,
+     1.45
     ],
     "look": [
-     -3.56,
-     0.9,
-     -2.9
+     -3.45,
+     0.7,
+     -2.7
     ],
-    "fov": 40,
+    "fov": 39,
     "to": [
-     -3.86,
-     1.3,
-     0.85
+     -4.4,
+     2.6,
+     2.4
     ],
     "look2": [
-     -3.56,
-     0.9,
-     -2.3
+     -3.9,
+     0.7,
+     -0.7
     ]
    },
    "dof": 0.4,
@@ -3924,80 +2501,11 @@
   }
  },
  {
-  "title": "38 Nico comes out of the gate",
-  "line_from": 32,
-  "line_to": 32,
-  "start_override": 95.1,
-  "end_override": 97.2,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -3.63,
-     2,
-     3.75
-    ],
-    "look": [
-     -3.63,
-     0.9,
-     -1.05
-    ],
-    "fov": 36
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "39 Ama gives Nico the yellow bundle",
+  "title": "22 Ama gives Nico; Bea lights her lamp; Nico gives Bea",
   "line_from": 33,
   "line_to": 33,
   "start_override": 97.2,
-  "end_override": 99.2,
+  "end_override": 102.04,
   "setting": {
    "xmas57": true
   },
@@ -4005,87 +2513,23 @@
   "camera": {
    "toy": {
     "from": [
-     -2.93,
-     1.55,
-     1.61
+     -3.95,
+     1.35,
+     1.9
     ],
     "look": [
-     -3.6,
-     0.9,
-     -0.9
+     -4.05,
+     0.85,
+     -0.45
     ],
-    "fov": 34
+    "fov": 39,
+    "to": [
+     -3.95,
+     1.35,
+     1.6
+    ]
    },
    "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "40 Auntie Bea lights the gate lantern",
-  "line_from": 34,
-  "line_to": 34,
-  "start_override": 99.2,
-  "end_override": 101.16,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -4.3,
-     2.35,
-     3.04
-    ],
-    "look": [
-     -3.8,
-     1,
-     -0.7
-    ],
-    "fov": 40
-   },
-   "dof": "off",
    "transition": "cut"
   },
   "lighting": {
@@ -4146,11 +2590,11 @@
   }
  },
  {
-  "title": "41 Biscuit and Teo find the prints",
+  "title": "23 Biscuit and Teo find the prints, everyone follows along the hedge",
   "line_from": 35,
   "line_to": 35,
-  "start_override": 101.16,
-  "end_override": 103.34,
+  "start_override": 102.04,
+  "end_override": 109.4,
   "setting": {
    "xmas57": true
   },
@@ -4158,21 +2602,27 @@
   "camera": {
    "toy": {
     "from": [
-     -4.1,
-     1.35,
-     -3.4
+     -4.3,
+     1.25,
+     2.2
     ],
     "look": [
-     -3.45,
-     0.45,
+     -3.7,
+     0.4,
      -0.9
     ],
-    "fov": 40,
+    "fov": 39,
     "to": [
-     -4.05,
-     1.33,
-     -3.2
-    ]
+     -5,
+     1.25,
+     6.4
+    ],
+    "look2": [
+     -3.8,
+     0.8,
+     2.4
+    ],
+    "fov2": 36
    },
    "dof": 1.2,
    "transition": "cut"
@@ -4220,158 +2670,10 @@
   }
  },
  {
-  "title": "42 following the prints along the hedge",
-  "line_from": 36,
-  "line_to": 36,
-  "start_override": 103.34,
-  "end_override": 109.4,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -6.69,
-     1.1,
-     2.99
-    ],
-    "look": [
-     -3.78,
-     0.85,
-     0.4
-    ],
-    "fov": 40,
-    "to": [
-     -6.6,
-     1.1,
-     3.35
-    ],
-    "look2": [
-     -3.8,
-     0.85,
-     1.2
-    ]
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "43 round the hedge, they gasp",
+  "title": "24 round the hedge: the gasp, sleepy Santa",
   "line_from": 39,
   "line_to": 39,
   "start_override": 109.4,
-  "end_override": 111,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.1,
-     1.9,
-     6.2
-    ],
-    "look": [
-     -2.7,
-     0.85,
-     3.9
-    ],
-    "fov": 36
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "44 Santa sleepy on the bench, the empty sack",
-  "line_from": 39,
-  "line_to": 39,
-  "start_override": 111,
   "end_override": 114,
   "setting": {
    "xmas57": true
@@ -4380,23 +2682,23 @@
   "camera": {
    "toy": {
     "from": [
-     -0.75,
-     1.1,
-     5.7
+     -2.3,
+     2.15,
+     7.1
     ],
     "look": [
-     -1.15,
-     0.85,
+     -2,
+     0.9,
      3.4
     ],
-    "fov": 32,
+    "fov": 44,
     "to": [
-     -0.78,
-     1.08,
-     5.5
+     -2.05,
+     2,
+     6.7
     ]
    },
-   "dof": 1.3,
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {
@@ -4435,14 +2737,14 @@
     "threshold": 0.8
    },
    "hq": {
-    "ao": 0.6,
+    "ao": 0.5,
     "aoR": 0.35,
     "env": false
    }
   }
  },
  {
-  "title": "45 Teo gives it to Santa",
+  "title": "25 Teo gives his bundle",
   "line_from": 41,
   "line_to": 41,
   "start_override": 114,
@@ -4454,21 +2756,16 @@
   "camera": {
    "toy": {
     "from": [
-     -0.83,
-     1.1,
-     6.16
+     0.45,
+     1.55,
+     5.3
     ],
     "look": [
-     -1.48,
+     -1.6,
      0.85,
-     3.75
+     3.85
     ],
-    "fov": 32,
-    "to": [
-     -0.87,
-     1.09,
-     5.9
-    ]
+    "fov": 40
    },
    "dof": 0.7,
    "transition": "cut"
@@ -4516,11 +2813,11 @@
   }
  },
  {
-  "title": "46 Santa tastes and laughs",
+  "title": "26 Santa opens it, bites, chews, laughs, breaks the rest in two",
   "line_from": 43,
   "line_to": 43,
   "start_override": 118.2,
-  "end_override": 122.2,
+  "end_override": 122.6,
   "setting": {
    "xmas57": true
   },
@@ -4528,16 +2825,16 @@
   "camera": {
    "toy": {
     "from": [
-     -0.65,
-     1.1,
-     5.7
+     -0.61,
+     1.6,
+     4.92
     ],
     "look": [
-     -1.1,
-     0.98,
+     -1,
+     1.06,
      3.4
     ],
-    "fov": 31
+    "fov": 25
    },
    "dof": 1.3,
    "transition": "cut"
@@ -4585,11 +2882,11 @@
   }
  },
  {
-  "title": "47 the star cookie shared with Clover and Biscuit",
+  "title": "27 one half to Clover, one to Biscuit; the friends arrive",
   "line_from": 45,
   "line_to": 45,
-  "start_override": 122.2,
-  "end_override": 124.2,
+  "start_override": 122.6,
+  "end_override": 126.34,
   "setting": {
    "xmas57": true
   },
@@ -4597,16 +2894,16 @@
   "camera": {
    "toy": {
     "from": [
-     1.6,
-     1.9,
-     6.8
+     0.9,
+     2,
+     6.7
     ],
     "look": [
      -1.45,
-     0.75,
+     0.8,
      3.9
     ],
-    "fov": 38
+    "fov": 44
    },
    "dof": "off",
    "transition": "cut"
@@ -4654,286 +2951,10 @@
   }
  },
  {
-  "title": "48 Mr Ono, Bea and Nico arrive",
-  "line_from": 46,
-  "line_to": 46,
-  "start_override": 124.2,
-  "end_override": 126.34,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.77,
-     2.15,
-     8.77
-    ],
-    "look": [
-     -2.34,
-     0.95,
-     4.45
-    ],
-    "fov": 40
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "49 Santa unhooks a bell for Teo",
+  "title": "28 four bells, one turn each, held",
   "line_from": 47,
   "line_to": 47,
   "start_override": 126.34,
-  "end_override": 128.56,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -1.04,
-     1.1,
-     6.21
-    ],
-    "look": [
-     -1.48,
-     0.85,
-     3.75
-    ],
-    "fov": 32
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "50 a bell for Pip",
-  "line_from": 48,
-  "line_to": 48,
-  "start_override": 128.56,
-  "end_override": 130.58,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -1.3,
-     1.1,
-     6.01
-    ],
-    "look": [
-     -1.75,
-     0.85,
-     3.45
-    ],
-    "fov": 32
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "51 bells for Ama and Nico",
-  "line_from": 49,
-  "line_to": 49,
-  "start_override": 130.58,
-  "end_override": 132.5,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.85,
-     2.2,
-     8.7
-    ],
-    "look": [
-     -2.15,
-     0.9,
-     4.5
-    ],
-    "fov": 33
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.58
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.35,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.46,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "52 every bell up, Santa stands",
-  "line_from": 50,
-  "line_to": 50,
-  "start_override": 132.5,
   "end_override": 134.26,
   "setting": {
    "xmas57": true
@@ -4942,25 +2963,20 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2.2,
-     9
+     0.75,
+     2,
+     6.45
     ],
     "look": [
-     -2.15,
-     0.95,
-     4.5
+     -1.3,
+     0.8,
+     3.85
     ],
-    "fov": 36,
+    "fov": 40,
     "to": [
-     -0.85,
-     2.2,
-     8.8
-    ],
-    "look2": [
-     -2.1,
-     1.05,
-     4.4
+     0.6,
+     1.95,
+     6.2
     ]
    },
    "dof": 0.4,
@@ -5009,7 +3025,7 @@
   }
  },
  {
-  "title": "53 the first ring wakes the tree",
+  "title": "29 Santa rises; the first ring wakes the tree",
   "line_from": 51,
   "line_to": 51,
   "start_override": 134.26,
@@ -5021,20 +3037,20 @@
   "camera": {
    "toy": {
     "from": [
-     -6.07,
-     1.5,
-     11.2
+     -1.2,
+     1.9,
+     12.4
     ],
     "look": [
-     -1,
-     2,
-     3.4
+     -0.5,
+     1.95,
+     3.6
     ],
     "fov": 42,
     "to": [
-     -6.2,
-     1.55,
-     11.45
+     -1.2,
+     1.95,
+     12.7
     ]
    },
    "dof": "off",
@@ -5268,7 +3284,7 @@
   }
  },
  {
-  "title": "54 Mr Ono leads the wish",
+  "title": "30 Mr Ono leads the wish",
   "line_from": 52,
   "line_to": 52,
   "start_override": 136.54,
@@ -5280,20 +3296,20 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2.2,
-     8.8
+     -1.6,
+     2.15,
+     10.4
     ],
     "look": [
-     -2.15,
+     -1.4,
      0.95,
-     4.5
+     4.4
     ],
-    "fov": 34,
+    "fov": 33,
     "to": [
-     -0.9,
-     2.18,
-     8.55
+     -1.55,
+     2.1,
+     10.15
     ]
    },
    "dof": 0.4,
@@ -5342,11 +3358,11 @@
   }
  },
  {
-  "title": "55 the star on top blazes",
+  "title": "31 the star blazes; Santa beckons; everyone walks into the dance lines",
   "line_from": 54,
   "line_to": 54,
   "start_override": 140.6,
-  "end_override": 142.58,
+  "end_override": 142.575,
   "setting": {
    "xmas57": true
   },
@@ -5354,16 +3370,16 @@
   "camera": {
    "toy": {
     "from": [
-     -6.3,
-     1.4,
-     11.6
+     -0.9,
+     1.6,
+     12.9
     ],
     "look": [
-     -0.8,
-     2.4,
-     3.2
+     -0.9,
+     1.6,
+     4.4
     ],
-    "fov": 44
+    "fov": 45
    },
    "dof": "off",
    "transition": "cut"
@@ -5426,11 +3442,11 @@
   }
  },
  {
-  "title": "56 bells ring on wish",
+  "title": "32 dance bars one and two",
   "line_from": 55,
   "line_to": 55,
-  "start_override": 142.58,
-  "end_override": 144.74,
+  "start_override": 142.575,
+  "end_override": 146.7,
   "setting": {
    "xmas57": true
   },
@@ -5438,16 +3454,21 @@
   "camera": {
    "toy": {
     "from": [
-     -2.77,
-     1.05,
-     6.64
+     -2.6,
+     2.1,
+     11
     ],
     "look": [
-     -2.15,
+     -1.55,
      0.85,
-     4.32
+     5.1
     ],
-    "fov": 30
+    "fov": 34,
+    "to": [
+     -1.1,
+     1.9,
+     10.4
+    ]
    },
    "dof": 1.2,
    "transition": "cut"
@@ -5490,96 +3511,16 @@
    "hq": {
     "ao": 0.6,
     "aoR": 0.35,
-    "env": true,
-    "envAt": [
-     -1.9,
-     0.8,
-     4.3
-    ],
-    "envRate": 2
-   }
-  }
- },
- {
-  "title": "57 everyone dances under the lights",
-  "line_from": 56,
-  "line_to": 56,
-  "start_override": 144.74,
-  "end_override": 146.8,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.7,
-     2.3,
-     9
-    ],
-    "look": [
-     -2.15,
-     0.9,
-     4.5
-    ],
-    "fov": 38,
-    "to": [
-     -0.95,
-     2.3,
-     9
-    ]
-   },
-   "dof": 0.4,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.62
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.45,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.45,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
     "env": false
    }
   }
  },
  {
-  "title": "58 Santa’s belly bounce",
+  "title": "33 bars three and four",
   "line_from": 57,
   "line_to": 57,
-  "start_override": 146.8,
-  "end_override": 150.9,
+  "start_override": 146.7,
+  "end_override": 150.88,
   "setting": {
    "xmas57": true
   },
@@ -5587,18 +3528,23 @@
   "camera": {
    "toy": {
     "from": [
-     -1.1,
-     1.1,
-     6.1
+     -3.3,
+     1.6,
+     10.1
     ],
     "look": [
-     -1.1,
-     1,
-     3.8
+     -1.65,
+     0.8,
+     5.2
     ],
-    "fov": 30
+    "fov": 35,
+    "to": [
+     0,
+     1.6,
+     10.1
+    ]
    },
-   "dof": 0.7,
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {
@@ -5644,11 +3590,11 @@
   }
  },
  {
-  "title": "59 snow begins, they look up",
+  "title": "34 snow: everyone looks up; spins staggered",
   "line_from": 58,
   "line_to": 58,
-  "start_override": 150.9,
-  "end_override": 153.5,
+  "start_override": 150.88,
+  "end_override": 155.06,
   "setting": {
    "xmas57": true
   },
@@ -5656,20 +3602,20 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2,
-     8.8
+     -1.7,
+     3.2,
+     10.9
     ],
     "look": [
-     -2.15,
-     1.05,
-     4.5
+     -1.7,
+     0.85,
+     5
     ],
-    "fov": 36,
+    "fov": 34,
     "to": [
-     -0.87,
-     2,
-     8.65
+     -1.7,
+     2.2,
+     10.1
     ]
    },
    "dof": 0.4,
@@ -5681,11 +3627,11 @@
     "hemi": {
      "sky": "#dce4ff",
      "ground": "#c9cfe2",
-     "i": 0.558
+     "i": 0.521
     },
     "sun": {
      "color": "#f2f5ff",
-     "i": 1.157,
+     "i": 1.102,
      "pos": [
       0.3,
       0.8,
@@ -5696,217 +3642,18 @@
      "color": "#e2e9ff",
      "i": 0.9
     },
-    "env": 0.419,
+    "env": 0.401,
     "bg": "#8c86d8"
    },
    "grade": {
-    "exposure": 0.983,
+    "exposure": 0.961,
     "sat": 1.1,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.257,
-    "bloom": 0.388,
-    "threshold": 0.812
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   },
-   "keys": [
-    {
-     "t": 0,
-     "cine": {
-      "hemi": {
-       "sky": "#dce4ff",
-       "ground": "#c9cfe2",
-       "i": 0.62
-      },
-      "sun": {
-       "color": "#f2f5ff",
-       "i": 1.25,
-       "pos": [
-        0.3,
-        0.8,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e2e9ff",
-       "i": 0.9
-      },
-      "env": 0.45,
-      "bg": "#8c86d8"
-     },
-     "grade": {
-      "exposure": 1.02,
-      "sat": 1.1,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.22,
-      "bloom": 0.45,
-      "threshold": 0.8
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    },
-    {
-     "t": 2.1,
-     "cine": {
-      "hemi": {
-       "sky": "#dce4ff",
-       "ground": "#c9cfe2",
-       "i": 0.52
-      },
-      "sun": {
-       "color": "#f2f5ff",
-       "i": 1.1,
-       "pos": [
-        0.3,
-        0.8,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e2e9ff",
-       "i": 0.9
-      },
-      "env": 0.4,
-      "bg": "#8c86d8"
-     },
-     "grade": {
-      "exposure": 0.96,
-      "sat": 1.1,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.28,
-      "bloom": 0.35,
-      "threshold": 0.82
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    },
-    {
-     "t": 2.6,
-     "cine": {
-      "hemi": {
-       "sky": "#dce4ff",
-       "ground": "#c9cfe2",
-       "i": 0.52
-      },
-      "sun": {
-       "color": "#f2f5ff",
-       "i": 1.1,
-       "pos": [
-        0.3,
-        0.8,
-        0.6
-       ]
-      },
-      "rim": {
-       "color": "#e2e9ff",
-       "i": 0.9
-      },
-      "env": 0.4,
-      "bg": "#8c86d8"
-     },
-     "grade": {
-      "exposure": 0.96,
-      "sat": 1.1,
-      "contrast": 1.04,
-      "temp": 0,
-      "shadows": "#000000",
-      "highlights": "#ffffff",
-      "vignette": 0.28,
-      "bloom": 0.35,
-      "threshold": 0.82
-     },
-     "hq": {
-      "ao": 0.5,
-      "aoR": 0.35,
-      "env": false
-     }
-    }
-   ]
-  }
- },
- {
-  "title": "60 up to the snow and the tree",
-  "line_from": 58,
-  "line_to": 58,
-  "start_override": 153.5,
-  "end_override": 156.12,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -0.85,
-     2,
-     8.65
-    ],
-    "look": [
-     -2.1,
-     1.1,
-     4.4
-    ],
-    "fov": 46,
-    "look2": [
-     -1.3,
-     2.4,
-     3.4
-    ]
-   },
-   "dof": "off",
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.52
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.1,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.4,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 0.96,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.28,
-    "bloom": 0.35,
+    "vignette": 0.279,
+    "bloom": 0.351,
     "threshold": 0.82
    },
    "hq": {
@@ -5921,11 +3668,11 @@
       "hemi": {
        "sky": "#dce4ff",
        "ground": "#c9cfe2",
-       "i": 0.52
+       "i": 0.62
       },
       "sun": {
        "color": "#f2f5ff",
-       "i": 1.1,
+       "i": 1.25,
        "pos": [
         0.3,
         0.8,
@@ -5936,19 +3683,19 @@
        "color": "#e2e9ff",
        "i": 0.9
       },
-      "env": 0.4,
+      "env": 0.45,
       "bg": "#8c86d8"
      },
      "grade": {
-      "exposure": 0.96,
+      "exposure": 1.02,
       "sat": 1.1,
       "contrast": 1.04,
       "temp": 0,
       "shadows": "#000000",
       "highlights": "#ffffff",
-      "vignette": 0.28,
-      "bloom": 0.35,
-      "threshold": 0.82
+      "vignette": 0.22,
+      "bloom": 0.45,
+      "threshold": 0.8
      },
      "hq": {
       "ao": 0.5,
@@ -5957,7 +3704,48 @@
      }
     },
     {
-     "t": 2.6,
+     "t": 0.02,
+     "cine": {
+      "hemi": {
+       "sky": "#dce4ff",
+       "ground": "#c9cfe2",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.3,
+        0.8,
+        0.6
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.9
+      },
+      "env": 0.45,
+      "bg": "#8c86d8"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.45,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 2.12,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -5998,16 +3786,16 @@
      }
     },
     {
-     "t": 2.62,
+     "t": 4.18,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
        "ground": "#c9cfe2",
-       "i": 0.521
+       "i": 0.52
       },
       "sun": {
        "color": "#f2f5ff",
-       "i": 1.101,
+       "i": 1.1,
        "pos": [
         0.3,
         0.8,
@@ -6029,7 +3817,7 @@
       "shadows": "#000000",
       "highlights": "#ffffff",
       "vignette": 0.28,
-      "bloom": 0.351,
+      "bloom": 0.35,
       "threshold": 0.82
      },
      "hq": {
@@ -6042,11 +3830,11 @@
   }
  },
  {
-  "title": "61 everyone turns to the lens",
-  "line_from": 59,
-  "line_to": 59,
-  "start_override": 156.12,
-  "end_override": 159.08,
+  "title": "35 bells; Teo and Santa step together",
+  "line_from": 58,
+  "line_to": 58,
+  "start_override": 155.06,
+  "end_override": 159.24,
   "setting": {
    "xmas57": true
   },
@@ -6054,23 +3842,29 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2.2,
-     8.8
+     -2.9,
+     1.25,
+     9.5
     ],
     "look": [
-     -2.15,
-     0.95,
-     4.5
+     -2.55,
+     0.8,
+     5.9
     ],
-    "fov": 36,
+    "fov": 32,
     "to": [
-     -0.93,
-     2.18,
-     8.55
-    ]
+     -0.9,
+     1.6,
+     9.9
+    ],
+    "look2": [
+     -1.4,
+     0.85,
+     5.1
+    ],
+    "fov2": 34
    },
-   "dof": 0.4,
+   "dof": 0.7,
    "transition": "cut"
   },
   "lighting": {
@@ -6079,11 +3873,11 @@
     "hemi": {
      "sky": "#dce4ff",
      "ground": "#c9cfe2",
-     "i": 0.582
+     "i": 0.563
     },
     "sun": {
      "color": "#f2f5ff",
-     "i": 1.193,
+     "i": 1.165,
      "pos": [
       0.3,
       0.8,
@@ -6094,19 +3888,19 @@
      "color": "#e2e9ff",
      "i": 0.9
     },
-    "env": 0.431,
+    "env": 0.422,
     "bg": "#8c86d8"
    },
    "grade": {
-    "exposure": 0.997,
+    "exposure": 0.986,
     "sat": 1.1,
     "contrast": 1.04,
     "temp": 0,
     "shadows": "#000000",
     "highlights": "#ffffff",
-    "vignette": 0.243,
-    "bloom": 0.412,
-    "threshold": 0.808
+    "vignette": 0.254,
+    "bloom": 0.393,
+    "threshold": 0.811
    },
    "hq": {
     "ao": 0.5,
@@ -6120,11 +3914,11 @@
       "hemi": {
        "sky": "#dce4ff",
        "ground": "#c9cfe2",
-       "i": 0.521
+       "i": 0.52
       },
       "sun": {
        "color": "#f2f5ff",
-       "i": 1.101,
+       "i": 1.1,
        "pos": [
         0.3,
         0.8,
@@ -6146,7 +3940,7 @@
       "shadows": "#000000",
       "highlights": "#ffffff",
       "vignette": 0.28,
-      "bloom": 0.351,
+      "bloom": 0.35,
       "threshold": 0.82
      },
      "hq": {
@@ -6156,7 +3950,48 @@
      }
     },
     {
-     "t": 2.4,
+     "t": 1.04,
+     "cine": {
+      "hemi": {
+       "sky": "#dce4ff",
+       "ground": "#c9cfe2",
+       "i": 0.52
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.1,
+       "pos": [
+        0.3,
+        0.8,
+        0.6
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.9
+      },
+      "env": 0.4,
+      "bg": "#8c86d8"
+     },
+     "grade": {
+      "exposure": 0.96,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.28,
+      "bloom": 0.35,
+      "threshold": 0.82
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 3.46,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -6197,7 +4032,7 @@
      }
     },
     {
-     "t": 2.96,
+     "t": 4.18,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -6241,11 +4076,11 @@
   }
  },
  {
-  "title": "62 Teo hugs Santa",
+  "title": "36 the high five, then across to Mr Ono and Granny joining hands",
   "line_from": 60,
   "line_to": 60,
-  "start_override": 159.08,
-  "end_override": 161.22,
+  "start_override": 159.24,
+  "end_override": 163.42,
   "setting": {
    "xmas57": true
   },
@@ -6253,85 +4088,27 @@
   "camera": {
    "toy": {
     "from": [
-     -0.6,
-     1.1,
-     6.1
+     0.65,
+     0.98,
+     8.05
     ],
     "look": [
-     -1.35,
-     0.9,
-     3.85
+     -0.05,
+     0.86,
+     5.3
     ],
-    "fov": 32
-   },
-   "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.62
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.45,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.45,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "63 Mr Ono and Granny share a smile",
-  "line_from": 61,
-  "line_to": 61,
-  "start_override": 161.22,
-  "end_override": 163.34,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -2.96,
-     1.3,
-     7.39
+    "fov": 33,
+    "to": [
+     -2.4,
+     1.5,
+     8
     ],
-    "look": [
+    "look2": [
      -3.2,
-     1.15,
+     1.1,
      4.6
     ],
-    "fov": 32
+    "fov2": 34
    },
    "dof": 0.7,
    "transition": "cut"
@@ -6379,11 +4156,11 @@
   }
  },
  {
-  "title": "64 the children ring their bells to the lens",
+  "title": "37 bells to the lens; shine bright, the star twinkles",
   "line_from": 62,
   "line_to": 62,
-  "start_override": 163.34,
-  "end_override": 165.08,
+  "start_override": 163.42,
+  "end_override": 167.6,
   "setting": {
    "xmas57": true
   },
@@ -6391,16 +4168,27 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2.2,
-     8.8
+     -2.3,
+     1.1,
+     9.8
     ],
     "look": [
-     -2.15,
-     0.9,
+     -1.5,
+     0.75,
+     5.7
+    ],
+    "fov": 36,
+    "to": [
+     -1.6,
+     1.3,
+     11.2
+    ],
+    "look2": [
+     -0.9,
+     1.6,
      4.5
     ],
-    "fov": 34
+    "fov2": 44
    },
    "dof": 0.4,
    "transition": "cut"
@@ -6439,85 +4227,6 @@
     "vignette": 0.22,
     "bloom": 0.45,
     "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "65 shine bright, the tree star twinkles",
-  "line_from": 63,
-  "line_to": 63,
-  "start_override": 165.08,
-  "end_override": 167.4,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     -6,
-     1.6,
-     11
-    ],
-    "look": [
-     -1,
-     1.9,
-     3.4
-    ],
-    "fov": 42,
-    "to": [
-     -6.18,
-     1.65,
-     11.25
-    ],
-    "look2": [
-     -0.8,
-     2.3,
-     3
-    ]
-   },
-   "dof": "off",
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dee6ff",
-     "ground": "#c9cfe2",
-     "i": 0.65
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.295,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.915
-    },
-    "env": 0.45,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.029,
-    "sat": 1.106,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.214,
-    "bloom": 0.465,
-    "threshold": 0.794
    },
    "hq": {
     "ao": 0.5,
@@ -6597,7 +4306,7 @@
      }
     },
     {
-     "t": 0.92,
+     "t": 2.58,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -6653,7 +4362,7 @@
      }
     },
     {
-     "t": 1.72,
+     "t": 3.38,
      "cine": {
       "hemi": {
        "sky": "#e2e9ff",
@@ -6709,7 +4418,63 @@
      }
     },
     {
-     "t": 2.32,
+     "t": 3.98,
+     "cine": {
+      "hemi": {
+       "sky": "#dce4ff",
+       "ground": "#c9cfe2",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.3,
+        0.8,
+        0.6
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.9
+      },
+      "env": 0.45,
+      "bg": "#8c86d8"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.45,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.35,
+      "env": true,
+      "envAt": [
+       0.8,
+       4.75,
+       1.6
+      ],
+      "envRate": 4,
+      "shaft": {
+       "pos": [
+        0.8,
+        4.75,
+        1.6
+       ],
+       "k": 0.5,
+       "color": "#fff8ec"
+      }
+     }
+    },
+    {
+     "t": 4.18,
      "cine": {
       "hemi": {
        "sky": "#dce4ff",
@@ -6768,11 +4533,11 @@
   }
  },
  {
-  "title": "66 Merry Christmas everyone, all wave",
+  "title": "38 Merry Christmas everyone; Santa waves and leaves, everyone waves him off",
   "line_from": 64,
   "line_to": 64,
-  "start_override": 167.4,
-  "end_override": 169.44,
+  "start_override": 167.6,
+  "end_override": 173.87,
   "setting": {
    "xmas57": true
   },
@@ -6780,16 +4545,27 @@
   "camera": {
    "toy": {
     "from": [
-     -0.85,
-     2.2,
-     8.9
+     -3.9,
+     1.85,
+     10.4
     ],
     "look": [
-     -2.15,
-     0.95,
-     4.5
+     -1.75,
+     0.85,
+     5.1
     ],
-    "fov": 36
+    "fov": 34,
+    "to": [
+     0.8,
+     1.7,
+     10
+    ],
+    "look2": [
+     0.3,
+     0.85,
+     5.1
+    ],
+    "fov2": 42
    },
    "dof": 0.4,
    "transition": "cut"
@@ -6837,11 +4613,11 @@
   }
  },
  {
-  "title": "67 Santa waves and turns to go",
+  "title": "39 cheer jumps, then bunny hops",
   "line_from": 65,
   "line_to": 65,
-  "start_override": 169.44,
-  "end_override": 173.34,
+  "start_override": 173.87,
+  "end_override": 178.05,
   "setting": {
    "xmas57": true
   },
@@ -6849,97 +4625,28 @@
   "camera": {
    "toy": {
     "from": [
-     1.48,
-     1.45,
-     5.6
+     -1.7,
+     0.85,
+     10.4
     ],
     "look": [
-     -1.64,
-     0.93,
-     3.8
+     -1.75,
+     0.9,
+     5.3
     ],
-    "fov": 36,
+    "fov": 37,
+    "to": [
+     -0.7,
+     1.3,
+     9.3
+    ],
     "look2": [
-     -0.9,
-     0.95,
-     3.8
+     -1.15,
+     0.78,
+     5.5
     ]
    },
    "dof": 0.7,
-   "transition": "cut"
-  },
-  "lighting": {
-   "preset": "day",
-   "cine": {
-    "hemi": {
-     "sky": "#dce4ff",
-     "ground": "#c9cfe2",
-     "i": 0.62
-    },
-    "sun": {
-     "color": "#f2f5ff",
-     "i": 1.25,
-     "pos": [
-      0.3,
-      0.8,
-      0.6
-     ]
-    },
-    "rim": {
-     "color": "#e2e9ff",
-     "i": 0.9
-    },
-    "env": 0.45,
-    "bg": "#8c86d8"
-   },
-   "grade": {
-    "exposure": 1.02,
-    "sat": 1.1,
-    "contrast": 1.04,
-    "temp": 0,
-    "shadows": "#000000",
-    "highlights": "#ffffff",
-    "vignette": 0.22,
-    "bloom": 0.45,
-    "threshold": 0.8
-   },
-   "hq": {
-    "ao": 0.5,
-    "aoR": 0.35,
-    "env": false
-   }
-  }
- },
- {
-  "title": "68 they wave him off past the pond",
-  "line_from": 65,
-  "line_to": 65,
-  "start_override": 173.34,
-  "end_override": 177.4,
-  "setting": {
-   "xmas57": true
-  },
-  "actors": [],
-  "camera": {
-   "toy": {
-    "from": [
-     1.4,
-     3.6,
-     14
-    ],
-    "look": [
-     0.6,
-     0.8,
-     3.8
-    ],
-    "fov": 42,
-    "to": [
-     1.4,
-     3.9,
-     14.55
-    ]
-   },
-   "dof": "off",
    "transition": "cut"
   },
   "lighting": {
@@ -6991,10 +4698,10 @@
   }
  },
  {
-  "title": "69 the lit village under the stars",
+  "title": "40 the sway, the last spin and jump, rising over the lit village",
   "line_from": 65,
   "line_to": 65,
-  "start_override": 177.4,
+  "start_override": 178.05,
   "end_override": 184.8,
   "setting": {
    "xmas57": true
@@ -7003,28 +4710,29 @@
   "camera": {
    "toy": {
     "from": [
-     1.5,
-     3.2,
-     14.8
+     -4,
+     1.7,
+     9.9
     ],
     "look": [
-     0,
-     1.2,
-     2
+     -2.1,
+     0.9,
+     5
     ],
-    "fov": 44,
+    "fov": 34,
     "to": [
      0.6,
-     11.2,
-     18.8
+     7.6,
+     17.2
     ],
     "look2": [
-     -1.6,
-     2.6,
-     -5
-    ]
+     -1.2,
+     2,
+     -3
+    ],
+    "fov2": 44
    },
-   "dof": "off",
+   "dof": 0.4,
    "transition": "cut"
   },
   "lighting": {

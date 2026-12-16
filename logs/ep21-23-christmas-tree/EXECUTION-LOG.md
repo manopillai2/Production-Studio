@@ -58,3 +58,9 @@ version4.mjs; segmented render 7,293 s (low memory); delivered. See projects/ep2
 
 ## 8 Dec 2026: ep 39 4K final
 User asked for 4K with updated intro and outro cards. Approval 26796f21c7d8852e357b; 2 browsers, 320 s; release gate 9/9. Report: projects/ep21-23-christmas-tree/v7/FINAL-REPORT.md. Not published, not committed.
+
+## 11 Dec 2026: Stage 6, five Shorts previews (episode 39)
+11 Dec 2026: ep 39 What's Beneath the Christmas Tree: 5 YouTube Shorts PREVIEWS (540x960) built and checked: `storage/media/shorts/whats-beneath-the-christmas-tree/ep39-preview/`; METADATA, PUBLISHING-PLAN, QA-v1 in `projects/shorts-bunny-meadow/whats-beneath-the-christmas-tree/`. Builder `build-ep39.mjs` + `director-ep39.page.js`, private storage copy `storage-ep39` (:5199). Waiting for the user's approval; 1080x1920 / 4K not started. Not published, not committed.
+The project moved to the OneDrive Desktop folder during the build (OneDrive backup). Model: Sonnet 5.5 (main session), no helpers.
+
+11 Dec 2026: ep 39 What's Beneath the Christmas Tree: 5 Shorts FINAL vertical 4K 2160x3840 (user: "proceed with 4k"), upload folders in `storage/media/shorts/Whats Beneath the Christmas Tree/`. Not published, not committed. `shorts-vertical.mjs` gained an opt-in `--approved-4k`.

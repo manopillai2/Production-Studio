@@ -13,6 +13,7 @@
 | `tools/checks/` | Quality, overlap and motion checks (`check-all.mjs` runs three) |
 | `tools/preview/` | Frame sheets, close-ups and page screenshots |
 | `tools/render/` | Video export |
+| `tools/monitor/` | Session monitor window and phone page (see its README) |
 | `tools/assets/` | Model clean-up, episode index |
 | `tools/local-ai/` | Optional local 3D server |
 | `docs/` | `WORK-IN-PROGRESS.md`, `EPISODES.md`, `learnings/`, `standards/`, `guides/`, `app/` (app development notes), `world-style/`, `history/` |

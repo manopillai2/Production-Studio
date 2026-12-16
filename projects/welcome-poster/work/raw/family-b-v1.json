@@ -1,0 +1,14 @@
+{
+ "name": "family-b",
+ "seed": 3407,
+ "width": 1280,
+ "height": 1280,
+ "prompt": "Square Christmas poster scene. Three adorable cartoon bunnies standing in the centre foreground waving hello, the little one in front is sky blue with one golden yellow inner ear and a red Santa hat, two parent bunnies in cream and white with red and green scarves behind it. Snowy meadow, a Christmas tree with round ornaments and a gold star, three gift boxes, warm string lights, rolling snowy hills. Large empty pastel blue sky across the top forty percent of the image. The bunnies sit in the middle of the frame, and the bottom fifth of the picture is smooth open snow with nothing on it, premium 3D animated movie still for a toddler TV show, soft rounded shapes, smooth clay-soft surfaces with gentle fur, simple round glossy eyes, rosy cheeks, bright neutral white daylight, no orange cast, clean uncluttered composition, no text, no letters, no logo, no watermark, no humans",
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-14T03:45:00.233Z",
+ "seconds": 17.2,
+ "sha256": "f98170d3450f53c3e1787954b5a88741ca7cfb7cc7fc3c41fe8151de7f3d7ac7",
+ "approval": "not approved"
+}

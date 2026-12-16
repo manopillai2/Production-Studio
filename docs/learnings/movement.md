@@ -367,3 +367,9 @@ v2 swapped short-legged cartoon people (leg 0.17-0.30 m) for natural ones (0.36-
 - Fix (`client/src/engine/Joy4.js`): changing resting habits (clasp, behind, wrist, skirt, pockets), weight on one leg then the other, chest takes 45% of the look yaw, damped-spring gesture ramps with 17% elbow bend mid-way, second hand 0.09 s late with small offsets and drift, shoulder rises with the arm, five dance styles.
 - Forearm twist over 1.9 rad pinches the wrist to a spike: clamp it and give the forearm 72%.
 - Raised hands still read claw-like: changing the open-curl from -0.55 to -0.2 made little visible difference, so the cause is elsewhere (likely the mesh rest curl; not yet measured). Checks on the v4 build: peak hand speed 1.63-1.96 m/s (guide 1.6).
+
+## Ep 57 v2: hands, props and the dance (user feedback on v1, 14 Dec 2026)
+- Broom floated: the prop was aimed at the palms and nothing drove the hands. Fix: grip points on the prop, hands placed on them (grip 0.4 cm).
+- Hand-overs failed because contact points were further than the arm (up to 2.26 arm lengths). Set distances from arm length; still 1.16 worst in v2 draft (limit 0.98).
+- "Very joyful dance": the first v2 pass (41 distinct moves) still read as standing still at 640x360. What worked: wide staggered group, hands overhead, jumps, spins, side slides, closer moving camera. Cost: hand speed to 3.9 m/s and turns to 280 deg/s, above the 1.6 m/s and 95 deg/s guides for walking and gestures.
+- Faces: preset expressions on a per-line timeline plus per-character strength read far better than one constant smile; lip correlation rose from 0.47-0.54 to 0.52-0.57.

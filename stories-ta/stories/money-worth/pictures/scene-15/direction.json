@@ -7,88 +7,105 @@
   },
   {
    "file": "r2/many-lives.png",
-   "at": "இன்னைக்கு நீ பதினைந்தாயிரம்",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "v1/beat-02.png",
-   "at": "விதி நம்பர் ஒன்று",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "../scene-01/r2/young-alone.png",
-   "at": "மத்தவங்க உன்னை",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
    "file": "v1/beat-03.png",
-   "at": "விதி நம்பர் இரண்டு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "../scene-05/r2/tired.png",
-   "at": "தொடர்ந்து புதுசா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "விதி நம்பர் மூன்று",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 9,
+   "word": 0
   },
   {
    "file": "../scene-07/r2/accounts.png",
-   "at": "தேவையில்லாத கடனைக்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 11,
+   "word": 0
   },
   {
    "file": "v1/beat-05.png",
-   "at": "விதி நம்பர் நான்கு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "../scene-09/r2/play.png",
-   "at": "ஆனா மத்தவங்க",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 14,
+   "word": 5
   },
   {
    "file": "v1/beat-06.png",
-   "at": "விதி நம்பர் ஐந்து",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 15,
+   "word": 0
   },
   {
    "file": "../scene-10/r2/overwhelmed.png",
-   "at": "ஆனா அவரோட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 17,
+   "word": 0
   },
   {
    "file": "../scene-11/r2/encourages.png",
-   "at": "சில நேரம் ஒரு",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 18,
+   "word": 16
   },
   {
    "file": "r2/dreams.png",
-   "at": "ஒரு நாள் நீயும்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 19,
+   "word": 0
   },
   {
    "file": "v1/beat-07.png",
-   "at": "ஆனா அப்படி ஒரு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 20,
+   "word": 0
   },
   {
    "file": "r2/helps.png",
-   "at": "உன்னால முடிஞ்சா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 21,
+   "word": 6
   },
   {
    "file": "v1/beat-08.png",
-   "at": "நீ எவ்வளவு சம்பாதிச்சேங்கிறது",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 22,
+   "word": 0
   },
   {
    "file": "../scene-14/r2/hand-in-hand.png",
-   "at": "நீ சம்பாதிச்ச பிறகும்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 23,
+   "word": 0
   }
  ]
 }

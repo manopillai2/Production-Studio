@@ -7,11 +7,15 @@ import json
 import os
 import re
 import subprocess
+import threading
 import time
+from datetime import datetime
 
 HOME = os.path.expanduser("~/.claude")
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(HERE, "state.json")
+LOG_FILE = os.path.join(HERE, "monitor.log")  # what the monitor did and why (holds, releases, kills it saw, resumes)
+MEM_LOG = os.path.join(HERE, "memory.csv")  # one row every ~5 s: the worst memory reading of that stretch
 NO_WINDOW = 0x08000000
 
 k32 = C.WinDLL("kernel32", use_last_error=True)
@@ -136,6 +140,63 @@ def set_suspended(pid, created, suspend):
     return status == 0
 
 
+class KEY_EVENT(C.Structure):
+    _fields_ = [("bKeyDown", W.BOOL), ("wRepeatCount", W.WORD), ("wVirtualKeyCode", W.WORD),
+                ("wVirtualScanCode", W.WORD), ("uChar", W.WCHAR), ("dwControlKeyState", W.DWORD)]
+
+
+class INPUT_RECORD(C.Structure):
+    class _U(C.Union):
+        _fields_ = [("KeyEvent", KEY_EVENT)]
+    _anonymous_ = ("U",)
+    _fields_ = [("EventType", W.WORD), ("U", _U)]
+
+
+k32.CreateFileW.restype = W.HANDLE
+k32.CreateFileW.argtypes = [W.LPCWSTR, W.DWORD, W.DWORD, C.c_void_p, W.DWORD, W.DWORD, W.HANDLE]
+k32.WriteConsoleInputW.argtypes = [W.HANDLE, C.c_void_p, W.DWORD, C.POINTER(W.DWORD)]
+k32.AttachConsole.argtypes = [W.DWORD]
+_console_lock = threading.Lock()
+
+
+def _keys(text):
+    out = []
+    for ch in text:
+        for down in (1, 0):
+            r = INPUT_RECORD()
+            r.EventType = 1  # KEY_EVENT
+            r.KeyEvent.bKeyDown, r.KeyEvent.wRepeatCount, r.KeyEvent.uChar = down, 1, ch
+            out.append(r)
+    return out
+
+
+def type_into(pid, text, submit=True):
+    """Type text into the console of process pid, as if the owner typed it, then press Enter (a moment later, so a
+    terminal UI does not take the Enter as part of a paste). Returns True when the keys were handed to the console."""
+    with _console_lock:
+        k32.FreeConsole()
+        if not k32.AttachConsole(pid):
+            return False
+        try:
+            h = k32.CreateFileW("CONIN$", 0xC0000000, 3, None, 3, 0, None)  # read+write, share read+write, open existing
+            if not h or h == W.HANDLE(-1).value:
+                return False
+            try:
+                def send(records):
+                    arr = (INPUT_RECORD * len(records))(*records)
+                    n = W.DWORD(0)
+                    return bool(k32.WriteConsoleInputW(h, arr, len(records), C.byref(n))) and n.value == len(records)
+                ok = send(_keys(text))
+                if ok and submit:
+                    time.sleep(0.4)
+                    ok = send(_keys("\r"))
+                return ok
+            finally:
+                k32.CloseHandle(h)
+        finally:
+            k32.FreeConsole()
+
+
 # ---------- resources ----------
 class MEMSTAT(C.Structure):
     _fields_ = [("dwLength", W.DWORD), ("dwMemoryLoad", W.DWORD), ("ullTotalPhys", C.c_ulonglong),
@@ -151,6 +212,20 @@ def memory():
     ram = 100 * (1 - m.ullAvailPhys / m.ullTotalPhys)
     commit = 100 * (1 - m.ullAvailPageFile / m.ullTotalPageFile)
     return {"ram": ram, "commit": commit, "free_gb": m.ullAvailPhys / 2**30}
+
+
+def effective_level(mem, st):
+    """One number the governor acts on. Percentages alone missed real shortages (Claude Code killed jobs while the
+    reading was 63%), so the free gigabytes count too: below the limits the level is lifted to the matching threshold."""
+    level = max(mem["ram"], mem["commit"])
+    free = mem["free_gb"]
+    if free <= st["critical_free_gb"]:
+        return max(level, st["critical"])
+    if free <= st["high_free_gb"]:
+        return max(level, st["high"])
+    if free < st["resume_free_gb"]:
+        return max(level, st["resume"] + 1)  # not enough room to let anything go yet
+    return level
 
 
 _cpu_last = None
@@ -182,6 +257,9 @@ def gpu():
 # ---------- sessions ----------
 MEMORY_ERROR = re.compile(r"heap out of memory|CUDA out of memory|std::bad_alloc|\bMemoryError\b|Cannot allocate memory|"
                           r"\bENOMEM\b|not enough memory resources|paging file is too small", re.I)
+# Claude Code's own protection kills a session's background jobs when the machine is critically short of memory and tells
+# the session not to restart them. That notice is the only trace, so it is read here.
+REAPED = re.compile(r"<task-id>(\w+)</task-id>.*?<summary>(.*?)</summary>", re.S)
 STATUS_TEXT = {"busy": "Working", "idle": "Idle", "shell": "Background task running", "waiting": "NEEDS YOU"}
 
 
@@ -229,8 +307,9 @@ def owner_prompt(entry):
 
 def parse_transcript(lines):
     info = {"title": "", "asked": "", "doing": "", "said": "", "summary": "", "memory_error": False,
-            "prompts": [], "reply": ""}
+            "prompts": [], "reply": "", "reaped": []}
     error_age = 99
+    reaped = {}  # task id -> {"id", "summary", "ts"}: jobs Claude Code stopped for low memory since the owner last wrote
     for line in lines:
         try:
             d = json.loads(line)
@@ -238,6 +317,16 @@ def parse_transcript(lines):
             continue
         kind = d.get("type")
         if d.get("isSidechain"):
+            continue
+        if "running low on memory" in line and "task-notification" in line:
+            text = d.get("content") if isinstance(d.get("content"), str) else json.dumps((d.get("message") or {}).get("content"))
+            m = REAPED.search(text.replace("\\n", "\n"))
+            if m and m.group(1) not in reaped:
+                try:
+                    ts = datetime.fromisoformat(str(d.get("timestamp", "")).replace("Z", "+00:00")).timestamp()
+                except ValueError:
+                    ts = 0
+                reaped[m.group(1)] = {"id": m.group(1), "summary": clean(m.group(2), 160), "ts": ts}
             continue
         if kind == "ai-title":
             info["title"] = d.get("aiTitle", "")
@@ -253,6 +342,8 @@ def parse_transcript(lines):
                 if typed and typed not in info["prompts"][-1:]:
                     info["prompts"].append(typed)
                     info["asked"] = clean(typed)
+                if typed:
+                    reaped.clear()  # the owner wrote after the kill: they know, and may have restarted it
             content = (d.get("message") or {}).get("content")
             if not isinstance(content, list):
                 continue
@@ -271,6 +362,7 @@ def parse_transcript(lines):
                 elif b.get("type") == "tool_result" and b.get("is_error") and MEMORY_ERROR.search(json.dumps(b.get("content"))):
                     error_age = 0
     info["memory_error"] = error_age < 4
+    info["reaped"] = list(reaped.values())
     return info
 
 
@@ -302,6 +394,7 @@ def transcript_info(session_id):
     if not info["prompts"] and info["asked"]:
         info["prompts"] = [info["asked"]]
     info["prompts"] = info["prompts"][-5:]
+    info["mtime"] = st.st_mtime  # when the transcript last changed: a session quiet for a while is really idle
     _cache[path] = (key, info)
     return info
 
@@ -525,7 +618,11 @@ def reorder(order, group_ids, dragged, to):
 
 
 DEFAULTS = {"order": [], "modes": {}, "held": {}, "known": {}, "auto": True, "topmost": True, "smart": True,
-            "high": 85, "critical": 90, "resume": 78}
+            "phone": False, "phone_token": "",
+            "high": 85, "critical": 90, "resume": 78,
+            # free-gigabyte limits (the percentages above missed real shortages), and resuming stopped sessions
+            "high_free_gb": 9, "critical_free_gb": 6, "resume_free_gb": 12,
+            "auto_resume": True, "resume_window_h": 6, "resume_cooldown": 600, "resume_tries": 2, "resumed": {}}
 
 
 def load_state():
@@ -544,9 +641,48 @@ def save_state(state):
     os.replace(tmp, STATE_FILE)
 
 
+def carry_over(state, sessions):
+    """A window that starts a new conversation gets a new session id. It keeps its place, choice and holds."""
+    for s in sessions:
+        new = s["sessionId"]
+        old_ids = {f.get("sessionId") for f in s.get("formerNames", [])}
+        old_ids |= {sid for sid, k in state["known"].items() if k.get("pid") == s["pid"]}
+        for old in old_ids - {new, None}:
+            if old in state["order"]:
+                if new in state["order"]:
+                    state["order"].remove(new)
+                state["order"][state["order"].index(old)] = new
+            for key in ("modes", "held"):
+                if old in state[key]:
+                    state[key][new] = state[key].pop(old)
+            state["known"].pop(old, None)
+
+
 def core_title(prompts, name):
     """Title when no model label exists: the newest request, shortened."""
     return clean(prompts[-1], 70) if prompts else name
+
+
+def worst(a, b):
+    """The more worrying of two memory readings (None = no reading yet)."""
+    if not a:
+        return b
+    return {"ram": max(a["ram"], b["ram"]), "commit": max(a["commit"], b["commit"]),
+            "free_gb": min(a["free_gb"], b["free_gb"])}
+
+
+def append_log(path, line, header=None, limit=2_000_000):
+    """Append one line to a log file; past `limit` bytes the old file becomes .1 (one generation kept). Never raises."""
+    try:
+        if os.path.exists(path) and os.path.getsize(path) > limit:
+            os.replace(path, path + ".1")
+        new = not os.path.exists(path)
+        with open(path, "a", encoding="utf-8") as f:
+            if new and header:
+                f.write(header + "\n")
+            f.write(line + "\n")
+    except Exception:
+        pass
 
 
 class Monitor:
@@ -562,9 +698,35 @@ class Monitor:
         self.last_step = 0
         self.cpu_seen = {}  # sessionId -> (cpu_seconds, time it last advanced)
         self.log = []
+        self.window = None  # worst memory reading since the last tick, kept by the sampler
+        self.sampler = None
+        self.last_resume = 0
+        self.last_row = 0
 
     def note(self, text):
         self.log = (self.log + [time.strftime("%H:%M ") + text])[-30:]
+        append_log(LOG_FILE, f"{time.strftime('%Y-%m-%d %H:%M:%S')} {text}")
+
+    # ----- memory sampling: a spike between two 3 s ticks must not go unseen -----
+    def start_sampler(self, every=0.5):
+        if self.sampler:
+            return
+
+        def run():
+            while True:
+                try:
+                    self.window = worst(self.window, memory())
+                except Exception:
+                    pass
+                time.sleep(every)
+        self.sampler = threading.Thread(target=run, daemon=True)
+        self.sampler.start()
+
+    def take_memory(self):
+        """The worst reading since the last call (or one fresh reading when no sampler runs)."""
+        now = memory()
+        w, self.window = worst(self.window, now), None
+        return w
 
     def hold(self, sid, jobs, name):
         held = self.state["held"].get(sid, [])
@@ -595,11 +757,12 @@ class Monitor:
         procs = list_processes()
         sessions = read_sessions(procs)
         jobs = find_jobs(procs, sessions, os.getpid())
-        mem = memory()
-        level = max(mem["ram"], mem["commit"])
+        mem = self.take_memory()
+        level = effective_level(mem, st)
         now = time.time()
 
         live = {s["sessionId"]: s for s in sessions}
+        carry_over(st, sessions)
         for sid in live:
             if sid not in st["order"]:
                 st["order"].append(sid)
@@ -610,12 +773,20 @@ class Monitor:
             info = transcript_info(sid)
             name = s.get("name") or info.get("title") or sid[:8]
             status = s.get("status", "?")
-            stalled = info.get("memory_error") and status == "idle"
-            rows[sid] = {"id": sid, "name": name, "status": status, "cwd": s.get("cwd", ""),
-                         "status_text": "Stopped: memory error" if stalled else STATUS_TEXT.get(status, status),
+            reaped = [r for r in info.get("reaped", []) if now - r["ts"] < st["resume_window_h"] * 3600] if not jobs[sid] else []
+            stalled = (info.get("memory_error") or reaped) and status == "idle"
+            text = "Stopped: job killed for low memory" if reaped else "Stopped: memory error"
+            rows[sid] = {"id": sid, "name": name, "status": status, "cwd": s.get("cwd", ""), "pid": s.get("pid"),
+                         "status_text": text if stalled else STATUS_TEXT.get(status, status),
                          "waiting_for": s.get("waitingFor", ""), "info": info, "jobs": job_labels(jobs[sid], titles) + helpers(sid),
-                         "stalled": bool(stalled), "closed": False}
-            st["known"][sid] = {"name": name, "cwd": s.get("cwd", ""), "status": status, "seen": now,
+                         "stalled": bool(stalled), "closed": False, "reaped": reaped}
+            for r in reaped:  # leave a trace of every kill, with the readings around it
+                if f"seen:{r['id']}" not in st["resumed"]:
+                    st["resumed"][f"seen:{r['id']}"] = 1
+                    self.note(f"Claude Code stopped a job of '{name}' for low memory: {r['summary']} "
+                              f"(now ram {mem['ram']:.0f}%, commit {mem['commit']:.0f}%, free {mem['free_gb']:.1f} GB)")
+                    save_state(st)
+            st["known"][sid] = {"pid": s.get("pid"), "name": name, "cwd": s.get("cwd", ""), "status": status, "seen": now,
                                 "level": round(level), "asked": info.get("asked", "")}
 
         # sessions that disappeared while they were working can be reopened
@@ -643,6 +814,8 @@ class Monitor:
 
         if self.act:
             self.govern(jobs, rows, level, now)
+            self.resume_stalled(rows, jobs, level, now, mem)
+        self.log_row(mem, level, rows, jobs, now)
 
         for sid, row in rows.items():
             row["held"] = sid in st["held"]
@@ -693,8 +866,8 @@ class Monitor:
                 self.cpu_seen[sid] = (total, now)
             advanced |= now - self.cpu_seen[sid][1] < 90
 
-        if now - self.last_step < self.STEP_SECONDS:
-            return
+        if now - self.last_step < self.STEP_SECONDS and level < st["critical"]:
+            return  # one step per interval, except in a real shortage, which is answered at once
         running = {s for s, j in jobs.items() if j and st["modes"].get(s) not in ("hold", "run")}
         held = {s for s in st["held"] if st["modes"].get(s) != "hold"}
         order = [s for s in st["order"] if s in running or s in held]
@@ -707,6 +880,63 @@ class Monitor:
             self.release(to_release, name(to_release))
         if to_hold or to_release:
             self.last_step = now
+
+    # ----- resume -----
+    RESUME_QUIET = 20  # seconds a session must have written nothing before the monitor types into it
+    RESUME_GAP = 45  # seconds between two resumes, so the first one's memory use shows before the next starts
+
+    def resume_stalled(self, rows, jobs, level, now, mem):
+        """Type a 'carry on' message into the highest-priority session whose job was stopped for low memory, once
+        memory is free again. One at a time; each stop is tried at most `resume_tries` times."""
+        st = self.state
+        if not (st["auto"] and st["auto_resume"]) or level > st["resume"] or now - self.last_resume < self.RESUME_GAP:
+            return
+        for sid in st["order"]:
+            row = rows.get(sid)
+            if not row or not row["stalled"] or row["closed"] or row["status"] != "idle" or jobs.get(sid) or sid in st["held"]:
+                continue
+            if st["modes"].get(sid) == "hold" or now - row["info"].get("mtime", 0) < self.RESUME_QUIET:
+                continue
+            key = "reap:" + row["reaped"][0]["id"] if row["reaped"] else "err:" + row["info"].get("doing", "")
+            key = f"{sid}:{key}"
+            tries = st["resumed"].get(key, 0)
+            if tries >= st["resume_tries"] or now - st["resumed"].get(f"at:{sid}", 0) < st["resume_cooldown"]:
+                continue
+            if self.resume(sid, row, key, mem, now):
+                return
+
+    def resume(self, sid, row, key=None, mem=None, now=None):
+        st, now = self.state, now or time.time()
+        what = "; ".join(r["summary"] for r in row.get("reaped", [])) or "the work that stopped on a memory error"
+        text = (f"Memory is free again. Claude Code had stopped this earlier because the system was low on memory: {what}. "
+                "Restart only that work and carry on with what you were already asked to do. "
+                "This message is not approval for any 4K render, publishing or new version.")
+        ok = bool(row.get("pid")) and type_into(row["pid"], text)
+        if mem:
+            self.note(f"{'Resumed' if ok else 'Could not type into'}: {row['name']} (free {mem['free_gb']:.1f} GB)")
+        else:
+            self.note(f"{'Resumed' if ok else 'Could not type into'}: {row['name']}")
+        if ok:
+            key = key or f"{sid}:manual"
+            st["resumed"][key] = st["resumed"].get(key, 0) + 1
+            st["resumed"][f"at:{sid}"] = now
+            self.last_resume = now
+            if len(st["resumed"]) > 200:  # keep the file small: drop the oldest half
+                for k in list(st["resumed"])[:100]:
+                    del st["resumed"][k]
+            save_state(st)
+        return ok
+
+    # ----- memory log -----
+    def log_row(self, mem, level, rows, jobs, now):
+        if now - self.last_row < 5:
+            return
+        self.last_row = now
+        g = self.gpu or {}
+        n_jobs = sum(len(j) for j in jobs.values())
+        append_log(MEM_LOG, f"{time.strftime('%Y-%m-%d %H:%M:%S')},{mem['ram']:.1f},{mem['commit']:.1f},{mem['free_gb']:.2f},"
+                            f"{g.get('vram', 0):.0f},{level:.0f},{len(self.state['held'])},{n_jobs}",
+                   header="time,ram_pct,commit_pct,free_gb,gpu_mem_pct,level,held_sessions,jobs")
 
     def reopen(self, sid):
         """Open a closed or stalled session again in its own terminal window."""

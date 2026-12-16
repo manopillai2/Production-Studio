@@ -1,5 +1,7 @@
 # Bunny Meadow Stories (Tamil)
 
+> **Starting a new story? Follow `NEW-STORY-PLAYBOOK.md` (14 Dec 2026). It replaces the older pipeline described below.**
+
 A separate workspace for narrated Tamil stories told with still cartoon pictures. It does **not** use the rhyme engine, the 3D characters or the rhyme rules in `CLAUDE.md`.
 
 You give it a story (your recorded voice, or typed Tamil text). It understands the story and its feeling, draws one cartoon picture per beat, times every picture to the narration, adds slow camera moves, Tamil + Tanglish captions with highlighted key words, and writes the video.

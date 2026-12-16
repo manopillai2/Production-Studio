@@ -7,78 +7,93 @@
   },
   {
    "file": "r2/raise.png",
-   "at": "ஒரு கட்டத்துல",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 7
   },
   {
    "file": "r2/new-sofa.png",
-   "at": "முதல் முறையா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "r2/new-things.png",
-   "at": "புதுசா ஒரு போன்",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 2,
+   "word": 6
   },
   {
    "file": "r2/good-days.png",
-   "at": "ஆரம்பத்துல",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "v1/beat-02.png",
-   "at": "ஆனா சில மாசங்கள்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/worry-phone.png",
-   "at": "ஒரு நாள் பேங்க்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
-   "file": "r2/tells-her.png",
-   "at": "என்ன நந்து",
-   "camera": "push-in"
+   "file": "r3/tells-her.png",
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "r2/she-answers.png",
-   "at": "நம்ம சம்பளம் மட்டும்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "r2/accounts.png",
-   "at": "அன்னைக்கு ராத்திரி",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "r2/understands.png",
-   "at": "அப்பதான் உனக்குப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 9,
+   "word": 0
   },
   {
    "file": "r2/she-worries.png",
-   "at": "நாளைக்கு திடீர்னு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/saving.png",
-   "at": "அந்த நாள்ல இருந்து",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "தேவையில்லாத கடனைக்",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 12,
+   "word": 9
   },
   {
    "file": "r2/rule-three.png",
-   "at": "நீ உன்னோட நோட்டுப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 14,
+   "word": 0
   },
   {
    "file": "r2/secure.png",
-   "at": "சம்பளம் அதிகமா",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 17,
+   "word": 0
   }
  ]
 }

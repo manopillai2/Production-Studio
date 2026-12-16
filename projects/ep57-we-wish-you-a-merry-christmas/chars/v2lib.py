@@ -16,6 +16,31 @@ def mixc(a, b, t): return np.array(a) * (1 - t) + np.array(b) * t
 def lighten(c, t): return mixc(c, np.ones(3), t)
 def sm01(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
 
+# ---------------------------------------------------------------- ep 57 v2: every person has their own head shape
+HEAD = SPEC.get('head') or {}
+_HW, _HD = HEAD.get('W', [1.0] * 5), HEAD.get('D', [1.0] * 5)
+_ht, _hb = HEAD.get('top', 1.0), HEAD.get('bot', 1.0)
+HTOP, HBOT = 2 * _ht / (_ht + _hb), 2 * _hb / (_ht + _hb)       # chin-to-crown height stays exactly headRatio * H
+
+def _catmull(v, u):
+    """width / depth multiplier at unit head height u, knots at -0.8, -0.4, 0, 0.4, 0.8 (flat beyond the ends)"""
+    x = (max(-0.8, min(0.8, u)) + 0.8) / 0.4
+    i = min(3, int(x)); t = x - i
+    p0, p1, p2, p3 = v[max(0, i - 1)], v[i], v[i + 1], v[min(4, i + 2)]
+    return 0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t ** 3)
+
+head_c = (head_c[0], H - hy * HTOP, head_c[2])       # crown stays at H and chin where it was (chin-to-crown = headRatio * H)
+
+def HW(u): return _catmull(_HW, u)
+def HD(u): return _catmull(_HD, u)
+def _vk(u): return HBOT + (HTOP - HBOT) * sm01((u + 0.35) / 0.7)
+def fy(u): return head_c[1] + u * hy * _vk(u)                 # height of unit head height u
+def uy_of(y):
+    d = (y - head_c[1]) / hy; u = d
+    for _ in range(6): u = d / _vk(u)
+    return u
+def hxw(y): return hx * HW(uy_of(y))                          # half width of the head at height y
+
 # ---------------------------------------------------------------- materials
 def vc_mat(name, rough=0.62):
     """Material whose base colour is the vertex colour layer 'Col' (skin, soft tints, matte)."""
@@ -364,7 +389,7 @@ P2 = SPEC.get('v2') if isinstance(SPEC.get('v2'), dict) else {}
 SKINDEEP = float(sum(SKIN)) < 0.55          # deep skin tone: palms/nails/lips are lighter than the back of the hand
 
 def head_tint(p):
-    nx, ny, nz = p.x / hx, (p.y - head_c[1]) / hy, (p.z - head_c[2]) / hz
+    ny = uy_of(p.y); nx, nz = p.x / (hx * HW(ny)), (p.z - head_c[2]) / (hz * HD(ny))
     c = SKIN.copy()
     front = sm01((nz - 0.05) / 0.4)
     c = mixc(c, lighten(SKIN, 0.10 if not SKINDEEP else 0.07), 0.5 * sm01((ny + 0.1) / 0.8) * front)       # forehead / cheekbone light
@@ -372,12 +397,16 @@ def head_tint(p):
         w = math.exp(-(((nx - m * SPEC.get('cheekX', 0.60)) / (0.26 * SPEC.get('cheekK', 1.0))) ** 2 + ((ny - SPEC.get('cheekY', -0.38) + 0.02 * 0) / (0.17 * SPEC.get('cheekK', 1.0))) ** 2)) * front
         c = mixc(c, CHEEK, min(1.0, w * (0.50 if not SKINDEEP else 0.42) * SPEC.get('blush', 1.0)))                                  # blush halo round the cheek decal
         w = math.exp(-(((nx - m * SPEC.get('eyeGap', 0.36)) / 0.20) ** 2 + ((ny + SPEC.get('eyeLow', 0.04)) / 0.10) ** 2)) * front
-        c = mixc(c, mixc(SKIN, CHEEK, 0.5) * 0.93, w * 0.35)                                                # warm round the eyes
+        c = mixc(c, mixc(SKIN, CHEEK, 0.3), w * 0.22)     # warm round the eyes (v3: no darkening, it showed as a shadow round smiling and closed eyes)
         if abs(nx) > 0.80: c = mixc(c, mixc(SKIN, CHEEK, 0.6), 0.28 * sm01((abs(nx) - 0.8) / 0.15))      # ear side
     w = math.exp(-((nx / 0.14) ** 2 + ((ny - SPEC.get('noseY', -0.30)) / 0.13) ** 2)) * front
     c = mixc(c, NOSE, w * 0.55)                                                                             # nose tip
     w = math.exp(-((nx / 0.30) ** 2 + ((ny - SPEC.get('mouthY', -0.53) + 0.07) / 0.18) ** 2)) * front
     c = mixc(c, LIPS, w * 0.10)                                                                             # a little warmth round the mouth
+    if P2.get('cheekbone'):
+        for m in (-1, 1):
+            w = math.exp(-(((nx - m * 0.55) / 0.16) ** 2 + ((ny + 0.25) / 0.07) ** 2)) * front
+            c = mixc(c, lighten(c, 0.16), min(1.0, w))
     c = c * (1 - 0.10 * sm01((-ny - 0.55) / 0.45))                                                          # under the chin goes a touch darker
     for fx, fy, fr in P2.get('freckles', []):                                                               # freckles (list of x, y, radius)
         w = math.exp(-(((nx - fx) ** 2 + (ny - fy) ** 2) / (fr * fr))) * front
@@ -452,14 +481,15 @@ def v2_hand(side, m, glove=None):
 def v2_ears():
     if ANIMAL: return
     for side, m in SIDES.items():
-        rx, ry, rz = hx * 0.050 * SPEC.get('earK', 1.0), hy * 0.20 * SPEC.get('earK', 1.0), hz * 0.115 * SPEC.get('earK', 1.0)
-        c = (m * hx * 0.985, head_c[1] - hy * 0.08, head_c[2] - hz * 0.03)
-        bm = bmesh.new(); add_ellipsoid(bm, c, (rx, ry, rz), seg=18, rings=12, tilt=-m * 10)
+        ek, el, eo = SPEC.get('earK', 1.0), SPEC.get('earLong', 1.0), SPEC.get('earOut', 0.0)
+        rx, ry, rz = hy * 0.055 * ek, hy * 0.20 * ek * el, hz * 0.115 * ek
+        c = (m * (hx * HW(-0.08) * 0.985 + hy * 0.0016 * eo), fy(-0.08 - 0.05 * (el - 1) * 4), head_c[2] - hz * 0.03)
+        bm = bmesh.new(); add_ellipsoid(bm, c, (rx, ry, rz), seg=18, rings=12, tilt=-m * (8 + eo * 0.3))
         o = new_object(side + 'ear', bm, vc_mat('skinV'))
         set_vcol(o, lambda p, c=c, m=m: mixc(SKIN, mixc(SKIN, CHEEK, 0.7) * 0.95, 0.55 * sm01(1 - abs(p.y - c[1]) / (ry * 1.1)) * sm01(((p.x - c[0]) * m) / (rx * 0.8) + 0.4)))
         rigid(o, 'Head')
-        ci = (m * (hx * 0.985 + rx * 0.62), c[1] - ry * 0.02, c[2] + rz * 0.12)
-        ball(side + 'earin', mat('earIn', '#%02x%02x%02x' % tuple(int(255 * x) for x in (mixc(hexs(COL['skin']), hexs(COL.get('cheek', '#ff9d9d')), 0.55) * 0.93))), ci, (rx * 0.45, ry * 0.60, rz * 0.58), 'Head', tilt=-m * 10)
+        ci = (c[0] + m * rx * 0.62, c[1] - ry * 0.02, c[2] + rz * 0.12)
+        ball(side + 'earin', mat('earIn', '#%02x%02x%02x' % tuple(int(255 * x) for x in (mixc(hexs(COL['skin']), hexs(COL.get('cheek', '#ff9d9d')), 0.55) * 0.93))), ci, (rx * 0.45, ry * 0.60, rz * 0.58), 'Head', tilt=-m * (8 + eo * 0.3))
 
 def v2_head_skin():
     head.data.materials[0] = vc_mat('skinV')
@@ -470,11 +500,11 @@ def v2_head_skin():
 # ---------------------------------------------------------------- hair
 def hair_point(a, q, P):
     r = math.sqrt(max(0.0, 1 - q * q))
-    return Vector((hx * P * r * math.sin(a), head_c[1] + hy * P * q, head_c[2] + hz * P * r * math.cos(a)))
+    return Vector((hx * P * HW(q) * r * math.sin(a), head_c[1] + hy * P * q * _vk(q), head_c[2] + hz * P * HD(q) * r * math.cos(a)))
 
 def hair_normal(a, q):
     r = math.sqrt(max(0.0, 1 - q * q))
-    return Vector((r * math.sin(a) / hx, q / hy, r * math.cos(a) / hz)).normalized()
+    return Vector((r * math.sin(a) / (hx * HW(q)), q / (hy * _vk(q)), r * math.cos(a) / (hz * HD(q)))).normalized()
 
 def interp_line(table, a):
     """smooth periodic hairline height q(a), a in -pi..pi, table = [(|a|, q), ...] from the front to the back"""
@@ -492,7 +522,8 @@ def hair_cap2(name, material, table, P=1.05, thick=0.011, N=48, R=10, wave=0.0):
             q = 0.995 + (qe - 0.995) * r_ / R
             verts.append(hair_point(a, q, P))
     faces = [[j * (R + 1) + r_, ((j + 1) % N) * (R + 1) + r_, ((j + 1) % N) * (R + 1) + r_ + 1, j * (R + 1) + r_ + 1] for j in range(N) for r_ in range(R)]
-    o = mesh_obj(name, verts, faces, material)
+    uvs = [[(j / N, r_ / R), ((j + 1) / N, r_ / R), ((j + 1) / N, (r_ + 1) / R), (j / N, (r_ + 1) / R)] for j in range(N) for r_ in range(R)]
+    o = mesh_obj(name, verts, faces, material, uvs)
     bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(o.data); bm.free()
     sol = o.modifiers.new('thick', 'SOLIDIFY'); sol.thickness = thick * H; sol.offset = 0
     bpy.context.view_layer.objects.active = o; bpy.ops.object.modifier_apply(modifier=sol.name)
@@ -560,15 +591,18 @@ def make_bow(name, material, cx, cy, cz, scale, tails=True, spread=24, bone='Hea
 def v2_glasses(material):
     for side, m in SIDES.items():
         cx, cy, rx_, ry_ = m * eye_dx, eye_y, eye_rx * 1.30, eye_ry * 1.22
+        if SPEC.get('rimR'): rx_ = ry_ = SPEC['rimR'] * hy
         pts = [(cx + rx_ * math.cos(math.tau * i / 40), cy + ry_ * math.sin(math.tau * i / 40)) for i in range(41)]
         tube(side + 'rim', material, [(x, y, surface_z(x, y, 0.017 * H)) for x, y in pts], 0.0042 * H, seg=8, bones=('Head',), cap=False)
-        ny = (cy - head_c[1]) / hy; k = math.sqrt(max(0.05, 1 - ny * ny)) * 1.012
-        ph0 = math.asin(min(0.95, (cx + m * rx_) / (hx * k)) * m) if False else math.asin(min(0.97, abs(cx + m * rx_) / (hx * k)))
+        ny = uy_of(cy); k = math.sqrt(max(0.05, 1 - ny * ny)) * 1.012
+        hxk, hzk = hx * HW(ny) * k, hz * HD(ny) * k
+        ph0 = math.asin(min(0.97, abs(cx + m * rx_) / hxk))
         tp = []
         for i in range(7):
             ph = ph0 + (math.radians(86) - ph0) * i / 6
-            tp.append((m * hx * k * math.sin(ph), cy + 0.004 * H * i / 6, head_c[2] + hz * k * math.cos(ph) + 0.002 * H))
+            tp.append((m * hxk * math.sin(ph), cy + 0.004 * H * i / 6, head_c[2] + hzk * math.cos(ph) + 0.002 * H))
         tube(side + 'temple', material, tp, 0.0036 * H, seg=6, bones=('Head',))
-    x0, x1 = -eye_dx + eye_rx * 1.30, eye_dx - eye_rx * 1.30
+    xr = SPEC['rimR'] * hy if SPEC.get('rimR') else eye_rx * 1.30
+    x0, x1 = -eye_dx + xr, eye_dx - xr
     bp = [(x0 + (x1 - x0) * i / 6, eye_y + eye_ry * 0.20 * math.sin(math.pi * i / 6), surface_z(x0 + (x1 - x0) * i / 6, eye_y, 0.017 * H) + 0.003 * H) for i in range(7)]
     tube('bridge', material, bp, 0.0040 * H, seg=6, bones=('Head',))

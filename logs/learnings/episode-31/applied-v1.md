@@ -3,21 +3,22 @@ One line per rule: what was measured or looked at and the result, or "n/a: <why 
 NEW = each new lesson of this round and where it was written (topic file, and INDEX.md if permanent), or "none".
 After user feedback: every feedback item becomes a lesson, or write "none: <the rule id that already covers it>".
 
-PROC-10 ("Fixed" needs a measurement against a real rule): 
-CAM-01 (Cameras face the faces): 
-CAM-02 (Camera obstruction is measured): 
-CAM-03 (Every shot shows every character in the scene, f): 
-SCENE-02 (White light, not orange): 
-SCENE-03 (Look at close stills of every object class the u): 
-SCENE-04 (Hiding is measured): 
-SCENE-06 (A character emerging from an opening (chimney, h): 
-MOVE-01 (Collisions are measured): 
-MOVE-02 (Walks are measured): 
-MOVE-04 (Hands): 
-MOVE-05 (Adults are not machines): 
-FACE-01 (Zoom on every singer's face while singing (a bro): 
-FACE-02 (Lip-sync uses the voice, not only word times): 
-GATE-01 (All gates run on the draft before the delivered): 
-GATE-02 (Re-run the hiding, foreground and anatomy measur): 
+PROC-10 ("Fixed" needs a measurement against a real rule): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+CAM-01 (Cameras face the faces): Same cameras as the delivered film. Contact sheet: faces to the lens in the room shots; open item from the old review: kitchen shots 18-19 show the boy from behind while he looks at the fridge. Not re-measured.
+CAM-02 (Camera obstruction is measured): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+CAM-03 (Every shot shows every character in the scene, f): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+SCENE-02 (White light, not orange): Night film with a pink/lilac light and warm lamps, as delivered. Red/blue not measured in this round.
+SCENE-03 (Look at close stills of every object class the u): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+SCENE-04 (Hiding is measured): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+SCENE-06 (A character emerging from an opening (chimney, h): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+MOVE-01 (Collisions are measured): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+MOVE-02 (Walks are measured): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+MOVE-04 (Hands): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+MOVE-05 (Adults are not machines): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+FACE-01 (Zoom on every singer's face while singing (a bro): Close faces of Mommy and Leo visible in shots 3, 7, 24, 32 of the contact sheet; no per-singer zoom check this round.
+FACE-02 (Lip-sync uses the voice, not only word times): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
+GATE-01 (All gates run on the draft before the delivered): check-all.mjs not run: nothing was changed. The old review noted its motion check had failed to run.
+GATE-02 (Re-run the hiding, foreground and anatomy measur): Not measured: this is a recreation of the delivered My Little Home Starlight v2 (ep 31) from its old database, with no scene, camera or performance change, so the film is the same as the one reviewed on 30 Nov 2026. I looked at a 24-frame contact sheet of draft-1 only; its own review (projects/ep18-20-my-little-home/REWORK-REVIEW.md) listed the open items.
 
-NEW: 
+NEW: none: no new work, only a recreation of the delivered film for the user to review before a 4K render. Setup lesson: after the OneDrive move the old database lives in studio.branch-full.sqlite; a private server (STORAGE_DIR=storage-ep31, PORT=5191) renders it with STUDIO_URL, without touching the live 5175 server.
+MOVE-09 (Repeated complaints measured every film): Not measured: recreation of the delivered film, unchanged. Open items from its own review: boy seen from behind at the fridge (shots 18-19), a 5 cm seated contact on the sofa. No new hand, collision or walk measurement this round.

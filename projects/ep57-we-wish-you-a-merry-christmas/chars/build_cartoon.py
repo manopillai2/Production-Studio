@@ -89,7 +89,7 @@ neck_y = chin_y - 0.005 * H
 hip_y = H * SPEC.get('hipRatio', 0.235)
 chest_y = hip_y + (neck_y - hip_y) * 0.68
 torso_rx = 0.100 * H * BUILD
-shoulder_x = torso_rx * 0.92
+shoulder_x = torso_rx * 0.92 * SPEC.get('shoulderK', 1.0)
 shoulder_y = neck_y - 0.045 * H
 arm_len = (shoulder_y - hip_y) * 0.98
 ang = math.radians(38)  # A-pose: arms down and out
@@ -272,11 +272,11 @@ if not QUAD:
         for v_ in t_obj.data.vertices:
             if v_.co.z < hip_y + 0.035 * H: v_.co.z = hip_y + 0.035 * H + (v_.co.z - hip_y - 0.035 * H) * 0.08
     skin(t_obj, ['Hips', 'Spine', 'Spine1', 'Spine2'] + ([] if not dress else ['LeftUpLeg', 'RightUpLeg']), power=4)
-    hips_obj = blob('hips', bottom_m, [('e', (0, hip_y + 0.025 * H, 0), (torso_rx * 0.97, 0.062 * H, torso_rx * 0.80))] +
+    hips_obj = blob('hips', bottom_m, [('e', (0, hip_y + 0.025 * H, 0), (torso_rx * 0.97 * SPEC.get('hipK', 1.0), 0.062 * H, torso_rx * 0.80))] +
                     [('c', J[s + 'UpLeg'], along(J[s + 'UpLeg'], (0, -1, 0), (hip_y - knee_y) * 0.4), limb * 1.30, limb * 1.18) for s in SIDES], V)
     skin(hips_obj, ['Hips', 'LeftUpLeg', 'RightUpLeg'], power=4)
     # neck
-    n_obj = blob('neck', skin_m, [('c', (0, neck_y - 0.03 * H, 0), (0, chin_y + 0.06 * H, 0), limb * 1.05, limb * 1.0)], V)
+    n_obj = blob('neck', skin_m, [('c', (0, neck_y - 0.03 * H, 0), (0, chin_y + 0.06 * H * SPEC.get('neckK', 1.0), 0), limb * 1.05, limb * 1.0)], V)
     skin(n_obj, ['Spine2', 'Neck', 'Head'])
 
     for side, m in SIDES.items():
@@ -330,163 +330,8 @@ else:
     belly = blob('belly', mat('belly', COL.get('muzzle', '#ffffff')), [('e', (0, body_y - body_ry * 0.48, 0.02 * H), (body_rx * 0.70, body_ry * 0.58, body_rz * 0.72))], V)
     skin(belly, ['Hips', 'Spine', 'Chest'], power=4)
 
-# ---------------------------------------------------------------- head
-head_shapes = [(head_c, head_r)]
-bm = bmesh.new(); add_ellipsoid(bm, head_c, head_r, seg=64, rings=48)
-head = new_object('head', bm, skin_m); rigid(head, 'Head')
-muzzle = None
-if ANIMAL:
-    mz = {'bunny': ((0, head_c[1] - hy * 0.38, head_c[2] + hz * 0.78), (hx * 0.44, hy * 0.28, hz * 0.30)),
-          'puppy': ((0, head_c[1] - hy * 0.38, head_c[2] + hz * 0.82), (hx * 0.46, hy * 0.33, hz * 0.40)),
-          'kitten': ((0, head_c[1] - hy * 0.40, head_c[2] + hz * 0.76), (hx * 0.40, hy * 0.25, hz * 0.30)),
-          'dragon': ((0, head_c[1] - hy * 0.38, head_c[2] + hz * 0.80), (hx * 0.50, hy * 0.30, hz * 0.42)),
-          'pony': ((0, head_c[1] - hy * 0.42, head_c[2] + hz * 0.80), (hx * 0.46, hy * 0.31, hz * 0.46)),
-          'unicorn': ((0, head_c[1] - hy * 0.42, head_c[2] + hz * 0.80), (hx * 0.46, hy * 0.31, hz * 0.46))}[ANIMAL]
-    muzzle = mz
-    head_shapes.append(mz)
-    bm = bmesh.new(); add_ellipsoid(bm, mz[0], mz[1], seg=48, rings=32)
-    rigid(new_object('muzzle', bm, mat('muzzle', COL.get('muzzle', COL['skin']))), 'Head')
-
-def surface_z(x, y, lift=0.0):
-    """Front surface of the head (and muzzle) at (x, y), pushed out by `lift`."""
-    best = None
-    for c, r in head_shapes:
-        q = 1 - ((x - c[0]) / r[0]) ** 2 - ((y - c[1]) / r[1]) ** 2
-        if q > 0:
-            z = c[2] + r[2] * math.sqrt(q)
-            best = z if best is None else max(best, z)
-    return (best if best is not None else head_c[2]) + lift
-
-def decal(name, material, cx, cy, rx, ry, lift, dome=0.0, rings=4, seg=40, shape=None):
-    """A smooth oval lying on the face. `shape(u, v)` may remap unit-disc points (used for the mouth and brows)."""
-    shape = shape or (lambda u, v: (cx + u * rx, cy + v * ry))
-    pts = [(0.0, 0.0)] + [(k / rings * math.cos(2 * math.pi * i / seg), k / rings * math.sin(2 * math.pi * i / seg))
-                          for k in range(1, rings + 1) for i in range(seg)]
-    def place(f):
-        out = []
-        for u, v in pts:
-            x, y = f(u, v)
-            out.append(B((x, y, surface_z(x, y, lift + dome * max(0.0, 1 - u * u - v * v)))))
-        return out
-    faces = [(0, 1 + i, 1 + (i + 1) % seg) for i in range(seg)]
-    for k in range(1, rings):
-        a, b = 1 + (k - 1) * seg, 1 + k * seg
-        faces += [(a + i, b + i, b + (i + 1) % seg, a + (i + 1) % seg) for i in range(seg)]
-    me = bpy.data.meshes.new(name); me.from_pydata(place(shape), [], faces); me.update()
-    for p in me.polygons: p.use_smooth = True
-    me.materials.append(material)
-    o = bpy.data.objects.new('m_' + name, me); bpy.context.collection.objects.link(o)
-    o['_place'] = 1
-    return o, place
-
-def shape_keys(obj, place, variants):
-    obj.shape_key_add(name='Basis', from_mix=False)
-    for name, f in variants.items():
-        k = obj.shape_key_add(name=name, from_mix=False)
-        for i, co in enumerate(place(f)): k.data[i].co = co
-        k.value = 0.0   # Blender 5 creates keys switched on; exported weights must start at rest
-
-# eyes: white, iris, pupil, two highlights, each flattening to a closed line on blink
-eye_dx = hx * SPEC.get('eyeGap', 0.36)
-eye_y = head_c[1] - hy * SPEC.get('eyeLow', 0.04)   # v6 cute: eyes set lower on the face
-eye_rx, eye_ry = hx * 0.185 * SPEC.get('eyeSize', 1.0), hy * 0.235 * SPEC.get('eyeSize', 1.0)
-lid_y = -0.35
-for side, m in SIDES.items():
-    ex = m * eye_dx
-    layers = [('white', mat('eyeWhite', '#ffffff', 0.25), 0, 0, 1.0, 1.0, 0.0022),
-              ('iris', mat('iris', COL.get('eyes', '#4a2c17'), 0.2), -m * 0.08, -0.06, 0.76 * SPEC.get('irisK', 1.0), 0.80 * SPEC.get('irisK', 1.0), 0.0042),
-              ('pupil', mat('pupil', '#120a06', 0.15), -m * 0.08, -0.06, 0.46 * SPEC.get('irisK', 1.0), 0.50 * SPEC.get('irisK', 1.0), 0.0056),
-              ('glint', mat('glint', '#ffffff', 0.1), 0.22, 0.30, 0.22 * SPEC.get('glintK', 1.0), 0.20 * SPEC.get('glintK', 1.0), 0.0072),
-              ('glint2', mat('glint', '#ffffff', 0.1), -0.24, -0.34, 0.10 * SPEC.get('glintK', 1.0), 0.09 * SPEC.get('glintK', 1.0), 0.0072)]
-    for part, material, ox, oy, sx, sy, lift in layers:
-        cx, cy, rx, ry = ex + ox * eye_rx, eye_y + oy * eye_ry, eye_rx * sx, eye_ry * sy
-        o, place = decal(f'{side}Eye_{part}', material, cx, cy, rx, ry, lift * H, dome=0.004 * H if part == 'white' else 0.003 * H)
-        def squash(k, oy=oy, sy=sy, cx=cx, rx=rx):
-            # every layer collapses onto the same closed-lid curve (a happy arc)
-            def f(u, v):
-                y_open = eye_y + (oy + v * sy) * eye_ry
-                x = cx + u * rx
-                lid = eye_y + eye_ry * (lid_y + 0.28 * (1 - ((x - ex) / eye_rx) ** 2)) + v * sy * eye_ry * 0.07
-                return (x, y_open * (1 - k) + lid * k)
-            return f
-        wide = lambda u, v, ex=ex, ox=ox, oy=oy, sx=sx, sy=sy: (ex + (ox + u * sx) * eye_rx * 1.10, eye_y + (oy + v * sy) * eye_ry * 1.14)
-        shape_keys(o, place, {f'eyeBlink{side}': squash(1.0), f'eyeSquint{side}': squash(0.4), f'eyeWide{side}': wide})
-        rigid(o, 'Head')
-    # upper lash line, so a closed eye reads clearly
-    def lash(u, v, ex=ex, m=m):
-        x = ex + u * eye_rx * 1.06
-        return (x, eye_y + eye_ry * (1.02 * math.sqrt(max(0.0, 1 - (u * 0.94) ** 2))) + v * hy * 0.018 * SPEC.get('lashK', 1.0))
-    o, place = decal(f'{side}Lash', mat('lash', COL.get('lash', '#2b1a10'), 0.6), ex, eye_y, 0, 0, 0.0085 * H, rings=3, shape=lash)
-    def closed_lash(u, v, ex=ex):
-        x = ex + u * eye_rx * 1.06
-        return (x, eye_y + eye_ry * (lid_y + 0.28 * (1 - (u * 1.06) ** 2)) + v * hy * 0.022)
-    shape_keys(o, place, {f'eyeBlink{side}': closed_lash,
-                          f'eyeWide{side}': lambda u, v, f=lash: (f(u, v)[0], f(u, v)[1] + eye_ry * 0.14)})
-    rigid(o, 'Head')
-    # brows
-    def brow(u, v, inner=0.0, outer=0.0, lift_all=0.0, ex=ex, m=m):
-        x = ex + u * eye_rx * 0.88
-        toward_in = max(0.0, -u * m); toward_out = max(0.0, u * m)
-        thick = 0.062 if SPEC.get('santa') else 0.024
-        arch = 0.09 if SPEC.get('santa') else 0.05
-        y = eye_y + eye_ry * (1.62 if SPEC.get('santa') else 1.36) + hy * arch * (1 - u * u) + v * hy * thick * (1 - 0.4 * u * u) * (1 + 0.16 * math.sin(u * 14) if SPEC.get('santa') else 1)
-        if SPEC.get('santa'): x = ex + u * eye_rx * 1.2
-        return (x, y + hy * (inner * toward_in + outer * toward_out + lift_all))
-    o, place = decal(f'{side}Brow', mat('brow', COL.get('brow', COL.get('hair', '#5a3b25')), 0.7), ex, eye_y, 0, 0, 0.006 * H, rings=3, shape=brow)
-    shape_keys(o, place, {'browInnerUp': lambda u, v, f=brow: f(u, v, inner=0.16, lift_all=0.03),
-                          f'browDown{side}': lambda u, v, f=brow: f(u, v, inner=-0.11, lift_all=-0.04),
-                          f'browOuterUp{side}': lambda u, v, f=brow: f(u, v, outer=0.13)})
-    rigid(o, 'Head')
-    # cheeks
-    cheek_y = head_c[1] + hy * SPEC.get('cheekY', -0.38); CKX = SPEC.get('cheekX', 0.60); CKK = SPEC.get('cheekK', 1.0)
-    o, place = decal(f'{side}Cheek', mat('cheek', COL.get('cheek', '#ff9d9d'), 0.9), m * hx * CKX, cheek_y, hx * 0.13 * CKK, hy * 0.085 * CKK, 0.0012 * H)
-    shape_keys(o, place, {f'cheekSquint{side}': lambda u, v, m=m: (m * hx * CKX + u * hx * 0.14 * CKK, cheek_y + hy * 0.05 + v * hy * 0.10 * CKK)})
-    rigid(o, 'Head')
-
-# nose
-if ANIMAL:
-    ny = muzzle[0][1] + muzzle[1][1] * 0.46
-    o, _ = decal('nose', mat('nose', COL.get('nose', '#4b2a2a'), 0.3), 0, ny, hx * (0.15 if ANIMAL == 'puppy' else 0.10), hy * (0.085 if ANIMAL == 'puppy' else 0.06), 0.004 * H, dome=0.016 * H)
-    rigid(o, 'Head')
-    mouth_y = muzzle[0][1] - muzzle[1][1] * 0.22
-else:
-    bm = bmesh.new()
-    ny = head_c[1] + hy * SPEC.get('noseY', -0.30)
-    add_ellipsoid(bm, (0, ny, surface_z(0, ny, -0.002 * H if SPEC.get('santa') else -0.006 * H)), (hx * 0.145, hy * 0.112, 0.034 * H) if SPEC.get('santa') else (hx * 0.065 * SPEC.get('noseK', 1.0), hy * 0.058 * SPEC.get('noseK', 1.0), 0.016 * H * SPEC.get('noseK', 1.0)), seg=24, rings=14)
-    rigid(new_object('nose', bm, mat('noseSkin', SPEC['colors'].get('noseSkin', COL['skin']))), 'Head')
-    mouth_y = head_c[1] + hy * SPEC.get('mouthY', -0.53)
-
-# mouth: one oval whose width, top and bottom edges and corners are set per shape
-mw = hx * (0.20 if ANIMAL else 0.23) * SPEC.get('mouthK', 1.0)
-thin = hy * 0.016
-def mouth(width=1.0, top=0.0, bottom=0.0, corner_l=SPEC.get('restSmile', 0.05), corner_r=SPEC.get('restSmile', 0.05), inner=1.0):
-    def f(u, v):
-        x = u * mw * width * inner
-        corner = corner_l if u > 0 else corner_r     # +x is the character's left
-        base = mouth_y + hy * corner * (u * u)
-        edge = max(0.0, 1 - u * u * 0.85)
-        half = (thin + hy * (top if v >= 0 else bottom) * edge) * inner
-        return (x, base + v * half)
-    return f
-# name: (width, top, bottom, left corner, right corner)
-MOUTH = {'jawOpen': (0.86, 0.01, 0.17, 0.04, 0.04), 'viseme_aa': (0.92, 0.04, 0.14, 0.04, 0.04), 'viseme_E': (1.14, 0.03, 0.07, 0.07, 0.07),
-         'viseme_I': (1.20, 0.015, 0.045, 0.08, 0.08), 'viseme_O': (0.55, 0.075, 0.12, 0.0, 0.0), 'viseme_U': (0.40, 0.045, 0.07, 0.0, 0.0),
-         'viseme_PP': (0.82, 0.0, 0.0, 0.01, 0.01), 'viseme_FF': (0.90, 0.015, 0.025, 0.03, 0.03), 'viseme_TH': (0.90, 0.02, 0.055, 0.03, 0.03),
-         'viseme_kk': (0.90, 0.025, 0.065, 0.04, 0.04), 'viseme_nn': (0.85, 0.01, 0.04, 0.04, 0.04),
-         'mouthSmileLeft': (1.18, 0.0, 0.035, 0.17, 0.05), 'mouthSmileRight': (1.18, 0.0, 0.035, 0.05, 0.17),
-         'mouthFrownLeft': (0.92, 0.0, 0.0, -0.11, 0.05), 'mouthFrownRight': (0.92, 0.0, 0.0, 0.05, -0.11)}
-for part, material, inner, lift in [('lips', mat('lips', COL.get('lips', '#b4534f'), 0.45), 1.0, 0.0050),
-                                    ('inside', mat('mouthInside', '#5c1f24', 0.9), 0.80, 0.0064)]:
-    o, place = decal('mouth_' + part, material, 0, mouth_y, 0, 0, lift * H, rings=6, shape=mouth(inner=inner))
-    shape_keys(o, place, {n: mouth(*p, inner=inner) for n, p in MOUTH.items()})
-    rigid(o, 'Head')
-def tongue(open_):
-    def f(u, v):
-        return (u * mw * 0.45 * min(1.0, open_ * 8 + 0.02), mouth_y - hy * open_ * 0.45 + v * hy * max(0.001, open_ * 0.32))
-    return f
-o, place = decal('mouth_tongue', mat('tongue', '#e8747c', 0.6), 0, mouth_y, 0, 0, 0.0070 * H, rings=4, shape=tongue(0.0))
-shape_keys(o, place, {n: tongue(MOUTH[n][2]) for n in ('jawOpen', 'viseme_aa', 'viseme_O', 'viseme_E')})
-rigid(o, 'Head')
+# ---------------------------------------------------------------- head and face (face57.py)
+exec(open(os.path.join(HERE, 'face57.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- hair, ears, tail, markings
 def hair_cap(name, material, front, side_drop, back_drop, puff=1.055, wave=0.0):
@@ -864,14 +709,16 @@ if X and not QUAD and not V2:
         rigid(p, 'Head')
 
 # ---------------------------------------------------------------- v2 outfits
-if V2: exec(open(os.path.join(HERE, 'outfit57.py'), encoding='utf-8').read())   # ep 57 outfits
+if V2:   # ep 57 v2 outfits: one continuous cloth surface per garment (cloth57.py)
+    exec(open(os.path.join(HERE, 'cloth57.py'), encoding='utf-8').read())
+    exec(open(os.path.join(HERE, 'outfit57.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- save and export
 for o in bpy.data.objects:
     if '_place' in o: del o['_place']
 # face outward everywhere, so single-sided materials never show holes
 for o in bpy.data.objects:
-    if o.type == 'MESH' and not o.data.shape_keys:
+    if o.type == 'MESH' and not o.data.shape_keys and not o.name.startswith('m_g_'):
         bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(o.data); bm.free()
 tris = 0; morphs = set()
 for o in bpy.data.objects:
@@ -888,7 +735,8 @@ name = SPEC['name']
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, name + '.blend'))
 glb = os.path.join(OUT, name + '.glb')
 bpy.ops.export_scene.gltf(filepath=glb, export_format='GLB', export_morph=True, export_morph_normal=False,
-                          export_skins=True, export_animations=False, export_yup=True)
+                          export_skins=True, export_animations=False, export_yup=True,
+                          export_image_format='JPEG', export_image_quality=88)
 info = {'name': name, 'label': SPEC.get('label', name), 'kind': 'animal' if ANIMAL else 'human', 'animal': ANIMAL,
         'legs': 4 if QUAD else 2, 'wings': bool(WINGS),
         'height': H, 'triangles': tris, 'bones': len(BONES), 'morphs': sorted(morphs), 'bytes': os.path.getsize(glb),

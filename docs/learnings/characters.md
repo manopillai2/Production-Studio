@@ -53,3 +53,24 @@ User on the new children: "New faces looks great, also do the similar changes fo
 - Ep 55's drawn cast uses the same hand builder ep 56 started from (`projects/ep55-we-three-kings/chars/v2lib.py`: long thin fingers, pale nails). Its delivered 4K shows it (king with the jar, 2:30). The film is approved and stays unchanged.
 - For any new ep 55 version, or a new film copied from ep 55: take the hands from `ep56 v6/chars/v2lib.py` and `Joy6Hands.js` (soft short fingers, one skin tone, clear of clothes), then check the hands holding the gifts.
 - What ep 55 v8 gave ep 56 and the user accepted: the drawn face on every character, colour from the surfaces under white light. Start a new nativity film from the ep 56 v6 cast and set, not from ep 55's.
+
+## Ep 57 v1: coats (13 Dec 2026)
+- A short coat on a seated character needs its own lap weights (front skirt about 0.5 on the thighs).
+- The sleeve's rounded end can show as a knob past the cuff (ep 56 builder has the same geometry): trim_sleeves() in ep57 chars.
+- Coats make kneeling knees push through: plan crouches (<= 0.2), not kneels.
+
+## Ep 57 v2: costumes as real cloth, eight different faces (14 Dec 2026)
+User on v1: Granny's costume "is not kind of a cloth", it has step-by-step ledges; wants very detailed, cherishable costumes and people who each look unique.
+- What made the ledges: garments ray-cast onto a stack of other garments (`panel57`), a `Robe` radius with a kink, level trim bands, one-sine pleats and a level hem. Never project a garment onto a stack of garments: one loft per garment (clearance to the under-body only, PCHIP profile, smoothed, never-level hem), envelope for aprons and pockets. Ep 56 v6's builder has the same `Robe`.
+- Cloth reads from painted colour and normal atlases at metre coordinates (knit, cord, felt, herringbone, seams, stitches, embroidery) plus sewn-on pockets and buttons. Recipe: `projects/ep57-we-wish-you-a-merry-christmas/chars/cloth57.py`, `outfit57.py`.
+- A face layer that is flat (zero area) in its basis shape (closed-mouth teeth and tongue) shades as speckle when a morph opens it: give the basis a tiny height.
+- Smile corners above about 0.15 head half-heights turn a narrow mouth into a tall U with strands to the nose.
+- (Superseded by Ep 57 v3: differing lids, teeth and marks made the faces scary.) Faces differ only if head shape, eye lids, brows, nose, mouth, teeth and marks differ; check a grey bald sheet (`stills.py ... bald`) and `checks.py`.
+
+## Ep 57 v3: unique faces must stay friendly (14 Dec 2026)
+User on v2: "Perfect, but the faces looks scary. Change it". v1 faces were friendly (round open eyes, big iris, small closed smile).
+- What made v2 scary: uniqueness through eye shape. Almond, tilted, flat-topped or lowered lids (`eyeTop/eyeBot/eyeTilt/eyeH` < 1) read as half-shut, sly or glaring; a smaller iris left white that flashed on side glances; a squint that lowered the upper lid; laughs drawn as closed lids with a squint added on top (two lid morphs add up to a thin black slit); a gap tooth read as a fang, a mole as a blemish; dimple crescents, laugh lines and teeth in open mouths.
+- Fix (`chars/make.py` V3 block, `face57.py`, cast `episode-57-cast-v3`): every eye round and open (lid values 1, tilt 0), iris 1.08-1.12 of the white, no teeth, closed rest mouth, no mole, dimples or crinkles, freckles light and warm, head shapes 65% of v2's difference from round, no darkening round the eyes. Uniqueness kept by eye size, iris colour, brows, head and cheek shape, hair.
+- A happy eye is the round top with the LOWER edge rising into an upward arc (`eyeSquint` in v3); never a lowered upper lid. A closed eye is one soft upward arc, and a blink scales the squint down instead of adding to it.
+- Engine (`Xmas57Face.js` v3): no brow-down, eyeWide <= 0.45, gaze keys <= 0.6, no eyeDroop, laughs with open crescent eyes, singers' happy eyes never part-closed, smaller grin, laugh and "oh" mouths.
+- Check: a sheet of every face in neutral, smile, laugh, wonder, blink and side glance beside the liked version (`chars/facesheet.py`, `v3/face-sheet.png`).

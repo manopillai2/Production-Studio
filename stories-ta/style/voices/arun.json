@@ -7,7 +7,7 @@
     "temperature": 0.45,
     "top_p": 0.9,
     "top_k": 50,
-    "feeling_tags": "light: SAD on painful memories, humiliation, disappointment; HAPPY on happy moments and a warm greeting; nothing on ordinary narration",
+    "feeling_tags": "none (author, 14 Dec 2026, RULES 21): tags and time-stretching made sad lines slow, dull and unlike the rest",
     "quality_gate": "on, 2 retries"
   },
   "approved_take": "style/voices/arun-v5-approved.mp3 (Scene 1, seven passages; the take the author approved by ear)",

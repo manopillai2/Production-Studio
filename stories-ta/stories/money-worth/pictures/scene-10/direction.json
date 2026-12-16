@@ -7,98 +7,117 @@
   },
   {
    "file": "r2/salute.png",
-   "at": "அவரும் உன்னைப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 0,
+   "word": 13
   },
   {
    "file": "r2/worried.png",
-   "at": "ஒரு நாள் அவர்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "r2/asks-murugan.png",
-   "at": "என்னண்ணே",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "r2/murugan-tells.png",
-   "at": "அதெல்லாம் நல்லாத்தான்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "r2/daughter.png",
-   "at": "பொண்ணு நர்சிங்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 4
   },
   {
    "file": "r2/talking.png",
-   "at": "நீ அவர்கிட்ட",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/memory.png",
-   "at": "உனக்கு உடனே பழைய",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
    "file": "../scene-05/r2/call-ends.png",
-   "at": "ஒரு காலத்துல நீயும்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 5,
+   "word": 5
   },
   {
    "file": "r2/calls-aside.png",
-   "at": "அடுத்த நாள்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "r2/gives.png",
-   "at": "அண்ணே பொண்ணோட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "r2/refuses.png",
-   "at": "ஐயோ சார்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "r2/insists.png",
-   "at": "அண்ணே உங்க",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 9,
+   "word": 0
   },
   {
    "file": "r2/overwhelmed.png",
-   "at": "அவர் கொஞ்ச நேரம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/small-smile.png",
-   "at": "நீ லேசா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "r2/back-to-work.png",
-   "at": "அதுக்கப்புறம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 13,
+   "word": 0
   },
   {
    "file": "r2/nurse-future.png",
-   "at": "ஏன்னா ஒருத்தருக்கு",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 14,
+   "word": 0
   },
   {
    "file": "r2/rule-five.png",
-   "at": "அன்னைக்கு உன்னோட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 15,
+   "word": 0
   },
   {
    "file": "v1/beat-06.png",
-   "at": "விதி நம்பர் ஐந்து",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 16,
+   "word": 0
   },
   {
    "file": "../scene-10/r2/small-smile.png",
-   "at": "ஆனா அவரோட சுயமரியாதையை",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 18,
+   "word": 0
   }
  ]
 }

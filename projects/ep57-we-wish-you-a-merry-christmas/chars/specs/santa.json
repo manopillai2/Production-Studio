@@ -6,12 +6,11 @@
  "build": 1.5,
  "hair": "none",
  "sleeves": "long",
- "headWide": 1.1,
  "headDeep": 1.0,
  "eyeLow": 0.06,
  "eyeGap": 0.34,
  "irisK": 1.08,
- "glintK": 1.45,
+ "glintK": 1.7,
  "lashK": 0.6,
  "cheekK": 1.1,
  "cheekY": -0.46,
@@ -20,10 +19,28 @@
  "noseY": -0.3,
  "noseK": 0.8,
  "mouthY": -0.55,
- "mouthK": 0.95,
- "restSmile": 0.12,
+ "mouthK": 0.85,
  "limbK": 0.84,
- "earK": 1.12,
+ "earK": 1.0,
+ "head": {
+  "W": [
+   1.091,
+   1.078,
+   1.0,
+   0.935,
+   0.883
+  ],
+  "D": [
+   1.0,
+   1.013,
+   1.0,
+   0.987,
+   0.974
+  ],
+  "top": 0.96,
+  "bot": 1.02
+ },
+ "headWide": 0.8891,
  "colors": {
   "skin": "#f9d2ba",
   "noseSkin": "#f29a8c",
@@ -41,13 +58,37 @@
  "v2": {
   "kind": "santa",
   "freckles": [],
-  "handChub": 1.15
+  "handChub": 1.15,
+  "freckleK": 0.45
  },
- "eyeSize": 0.9,
+ "eyeSize": 0.96,
  "belly": [
   1.1,
   1.12
  ],
  "hipRatio": 0.27,
- "santa": true
+ "eyeW": 1.0,
+ "eyeH": 1.0,
+ "eyeBot": 1.0,
+ "eyeTilt": 0.0,
+ "restSmileL": 0.14,
+ "restSmileR": 0.14,
+ "teeth": "none",
+ "smileK": 1.1,
+ "smileOpen": 0.06,
+ "appleCheeks": 1.0,
+ "appleY": -0.31,
+ "squintK": 1.0,
+ "wideK": 1.0,
+ "browK": 1.0,
+ "santa": true,
+ "eyeTop": 1.0,
+ "lashWing": 0.0,
+ "restOpen": [
+  0.0,
+  0.0
+ ],
+ "mole": null,
+ "dimples": [],
+ "crinkle": 0
 }

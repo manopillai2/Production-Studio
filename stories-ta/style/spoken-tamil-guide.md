@@ -22,3 +22,36 @@ DELIVERY
 - Stronger feeling only for meaningful moments: humiliation, disappointment, family conflict, unexpected happiness, painful memory, affection, an important realisation, a life lesson. A 20-minute story is not dramatic for 20 minutes; the contrast is the power.
 - Connected thoughts are spoken together; punctuation and line breaks are not stopping points; but natural conversation is not unbroken speech either: breaths, turns and a few meaningful silences stay. Author-fixed pauses are kept exactly. No pause counts, silence percentages or word-retention thresholds.
 - The author never has to specify emotion, pause length, pitch, speed or emphasis per sentence.
+
+## Added 14 Dec 2026 (author, after hearing money-worth Scene 1; permanent, every existing and future scene)
+The listener should feel that a real person is sitting next to them, telling their own life experience. Speed alone does not give this.
+
+WORDS
+- Check every sentence: would a Tamil speaker actually say it like this? If not, rewrite it in everyday spoken Tamil, keeping story, meaning and intended feeling.
+- No bookish, philosophical or quotable lines. "அன்னைக்கு இருந்ததும் நீதான், இன்னைக்கு இருக்குறதும் நீதான்" sounds scripted; say it the way it would come out ("ஆனா யோசிச்சுப் பாரு... ஆளு அதே ஆளுதான்.").
+- Second person stays, but do not repeat "நீ" and "நீதான்"; drop the pronoun where the verb already carries it.
+- A realisation should sound as if it has just occurred to the speaker.
+
+DELIVERY
+- Natural variation in speed, pitch, emphasis and intensity from sentence to sentence, inside the same voice.
+- Pauses follow meaning, not punctuation.
+- No heavy drama, no artificial breathing, no robotic sentence endings.
+- This sits together with RULES 21: variation must come from the words and the voice's own delivery, never from stretching audio, emotion tags or another voice, and sad moments are never slowed or dull.
+
+HOW IT IS PRODUCED
+- Speak a whole thought in one generation (voice-cast.json "groups"), take several, keep the clean one with the most natural pitch movement.
+- The author's chosen pace for money-worth is +10% with pitch kept ("tempo": 1.10).
+- Changed wording is shown to the author with the audio.
+
+## Script and narration standard (author, 14 Dec 2026; permanent, every current and future story)
+The whole narration is one continuous, emotionally connected conversation with the listener, never a set of separately generated sentences.
+
+Before any audio, read the complete script from start to end and ask of every sentence:
+1. Would a native Tamil speaker say this in a real conversation?
+2. Does it flow when spoken aloud?
+3. Is its emotion right for this moment?
+4. Does it follow from the sentence before and lead into the one after? (link with "அப்பதான்", "அதுக்குள்ள", "இன்னொரு பக்கம்", "அதைக் கேட்டு" only where a speaker would)
+5. Is each pause emotionally needed, or does it break the flow?
+
+Not enough on its own: shortening sentences, swapping formal words for colloquial ones, or adding ellipses. Do not use ellipses to fake natural speech.
+Avoid: fragments, forced pauses, the same sentence shape repeated, artificial philosophical statements, excessive drama.

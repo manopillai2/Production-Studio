@@ -106,7 +106,9 @@ def f0_median(x, sr):
     f = librosa.yin(y, fmin=60, fmax=420, sr=16000, frame_length=1024, hop_length=160)
     e = librosa.feature.rms(y=y, frame_length=1024, hop_length=160)[0][: len(f)]
     v = f[: len(e)][e > max(e.max() * 0.08, 1e-4)]
-    return float(np.median(v)) if len(v) else 0.0
+    if not len(v): return 0.0, 0.0
+    m = float(np.median(v)); st = 12 * np.log2(v / m); st = st[np.abs(st) < 9]
+    return m, float(np.std(st))
 
 results = []
 for b in spec["blocks"]:
@@ -174,8 +176,8 @@ for b in spec["blocks"]:
     clip = float((np.abs(x) > 0.985).mean())
     if clip > 0.003: add("review", "clipping", f"{clip * 100:.2f} % of samples at full scale")
     if logp < -1.0 or comp > 3.4: add("review", "recogniser_unsure", f"whisper confidence {logp:.2f}, compression {comp:.1f}: possible babble or noise")
-    f0 = f0_median(x16, 16000)
-    results.append({"id": b["id"], "wav": b["wav"], "duration_s": round(len(x) / sr, 2), "speech_s": round(span, 2), "letters_per_s": round(cps, 1), "f0_median_hz": round(f0), "sentence_coverage": sent_cov,
+    f0, f0_range = f0_median(x16, 16000)
+    results.append({"id": b["id"], "wav": b["wav"], "duration_s": round(len(x) / sr, 2), "speech_s": round(span, 2), "letters_per_s": round(cps, 1), "f0_median_hz": round(f0), "f0_range_st": round(f0_range, 2), "sentence_coverage": sent_cov,
                     "word_coverage_mean": round(float(np.mean(cov)), 3), "numbers_expected": exp_nums, "numbers_heard": sorted(set(got_nums)), "transcript": full, "issues": issues})
 ref = spec.get("ref_f0") or float(np.median([r["f0_median_hz"] for r in results if r["f0_median_hz"]] or [0]))
 for r in results:

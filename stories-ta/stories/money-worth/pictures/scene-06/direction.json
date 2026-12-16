@@ -7,73 +7,87 @@
   },
   {
    "file": "r2/they-leave.png",
-   "at": "அப்புறம் அவங்களுக்குச்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 0,
+   "word": 15
   },
   {
    "file": "r2/hurt-but-ok.png",
-   "at": "அதுக்குக் காரணம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "r2/school.png",
-   "at": "சில நாள் கழிச்சு",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "r2/bench.png",
-   "at": "ரெண்டு பேருக்கும்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 3,
+   "word": 17
   },
   {
    "file": "r2/she-asks.png",
-   "at": "உங்களுக்கு இந்த",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/surprised.png",
-   "at": "நீ அந்தக் கேள்வியை",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
    "file": "r2/he-answers.png",
-   "at": "பிடிச்சிருக்குங்க",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "r2/she-content.png",
-   "at": "அது நல்ல விஷயம்தானே",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "r2/both-smile.png",
-   "at": "நீ லேசா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "r2/wedding.png",
-   "at": "கொஞ்ச மாசத்துல",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/new-house.png",
-   "at": "ஒரு சின்ன வாடகை",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 10,
+   "word": 6
   },
   {
    "file": "r2/cooking.png",
-   "at": "வேலை முடிச்சுட்டு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "r2/dinner.png",
-   "at": "சாப்பிட்டுட்டு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 12,
+   "word": 7
   },
   {
    "file": "v1/beat-06.png",
-   "at": "அந்தச் சின்ன வீட்டுல",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 13,
+   "word": 0
   }
  ]
 }

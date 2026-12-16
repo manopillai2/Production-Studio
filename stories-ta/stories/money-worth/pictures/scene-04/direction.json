@@ -7,48 +7,57 @@
   },
   {
    "file": "v1/beat-02.png",
-   "at": "சதீஷ் கொஞ்ச",
-   "camera": "hold"
+   "camera": "hold",
+   "line": 0,
+   "word": 9
   },
   {
    "file": "v1/beat-02.png",
-   "at": "டேய் அருண்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "r2/listening.png",
-   "at": "நீ அவனைப் பார்க்கிற",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "v1/beat-01.png",
-   "at": "ஆனா சம்பளம் ஏறுறப்பதான்",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 3,
+   "word": 10
   },
   {
    "file": "r2/thinking.png",
-   "at": "அவன் சொன்னது",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "v1/beat-03.png",
-   "at": "அன்னைக்கு ராத்திரி",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "விதி நம்பர் ஒன்று",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "v1/beat-05.png",
-   "at": "காசு சம்பாதிக்கணும்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "r2/self-respect.png",
-   "at": "ஆனா காசு இல்லாத",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 9,
+   "word": 0
   }
  ]
 }

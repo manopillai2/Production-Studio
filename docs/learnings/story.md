@@ -177,3 +177,27 @@ Model use: creative direction by the Opus `bunny-meadow-creative-director` agent
 ## Christmas Tree, Version 5 "The Lantern Tree" (2 Dec 2026): when the user says "new work"
 - A new room is not enough. Change place, palette, wardrobe and act structure so the first frame cannot be mistaken for the old film (here: glasshouse and a giant-fir den instead of a living room; emerald/honey/lilac instead of red/cream; no hats; out-in-out-in structure). The earlier polish plan was archived as superseded.
 - Build order that worked: measure the dome first, then cameras inside it. A bough dome has far less usable room than its drawing: the measured underside was 1.48 m at r 2.0 but 0 m at r 2.5; children and cameras had to stay at r <= 2.3, so every shot is intimate. Scale the tree (R 3.4) before staging, not after.
+
+## Ep 57 v4 review: staging, pacing, acting (user, 14 Dec 2026; all films)
+Review of a 185 s film with 70 shots. Apply at plan stage, before any animation.
+
+Staging and story
+1. Opening: the main characters appear within 2-3 s; a toddler hook, not a long aerial (0:00-0:05).
+2. No activity section over about 40 s without a clearly new action or composition (kitchen ran 0:06-1:08).
+3. People look at what they do and at whom they talk to (children looked down or away 0:12-0:34).
+4. In a group activity each child has their own readable action (0:43-1:04).
+5. Show the link between activities: collect the finished cookies before leaving to give them (1:08-1:15).
+6. A handover has eye contact, acknowledgment and thanks (1:18-1:30).
+7. A giving scene is staged clear of foreground objects, with givers and receivers both readable (1:33-1:44).
+8. Around a central figure each child gets a staged turn and space; no crowding (1:49-2:14).
+9. Eating progresses on screen: bite, smaller piece, chew; food never just vanishes (1:59-2:02).
+10. Transitions into a celebration are motivated on screen (2:14-2:23); a departure gets a farewell the others take part in (2:50-2:54).
+Movement, faces, camera
+11. Dance varies between people and over time; adults differ from children; gentle toddler-friendly moves, not repeated arm raises (2:24-3:01).
+12. Group turns are staggered, with real steps (2:31-2:34).
+13. No foot sliding, robot walk, stiff elbows, snap turns; gestures move the whole body.
+14. Expressions follow the activity: curious baking, excited meeting Santa, happy sharing, grateful receiving.
+15. Let important interactions hold; do not cut every 2.6 s (70 shots in 185 s).
+16. Cookies, gifts, bells, lanterns and baking things keep look, place and owner across cuts.
+17. Lip-sync, blinks and eye direction are validated on the final build.
+18. Framing never cuts people or hides an interaction.

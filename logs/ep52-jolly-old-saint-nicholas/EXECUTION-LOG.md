@@ -25,3 +25,6 @@ Stage Nick12 (copy of Nick11). 3 Sonnet helpers (walking, lights-out dark house,
 
 ## Final 4K (10 Dec 2026)
 User approved v7 + corrections. 4 Sonnet helpers (kids body motion, Santa gift scenes, frame audit with 22 camera fixes, occlusion/facing/dark-shot fixes), lead integration; check-all: 0 clearance/motion findings, 2 same-framing notes (one fixed). 4K render job 194, 5388 frames, 571 s; add-intro (intro+end card); release gate all PASS after SELF-REVIEW-final.md; 3 thumbnails. Learnings in movement.md.
+
+## Shorts final 4K (12 Dec 2026)
+User: "complete it.. and update the trcker". Five vertical 2160x3840 Shorts rendered and packaged in storage/media/shorts/Jolly Old Saint Nicholas/. QA: projects/shorts-bunny-meadow/jolly-old-saint-nicholas/QA-final-4k.md. Not published.

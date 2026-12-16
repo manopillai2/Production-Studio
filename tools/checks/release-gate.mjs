@@ -1,12 +1,14 @@
 // Release gate: a finished video may only be called complete when every item here passes (user rule, 1 Dec 2026).
 // usage: node tools/checks/release-gate.mjs <episodeId> <final.mp4> <projectDir>
 // Checks: 4K/30 fps; the approved intro and end card are really in the file (picture match); channel look; a singer map,
-// a direction plan and a creative self-review exist for the project; the channel name is written correctly.
+// a direction plan and a creative self-review exist for the project; the channel name is written correctly; the clipping gate
+// passes for the current build and direction (docs/standards/CLIPPING-GATE.md).
 import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gate as learningsGate } from '../learnings/lib.mjs';
+import { clippingGate } from './clipping/gate.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const [ep, final, dir] = process.argv.slice(2);
@@ -35,5 +37,9 @@ ok('direction plan with story progression', docs.some(([f]) => /DIRECTION-PLAN|P
 ok('creative self-review incl. muted viewing', has(/creative self-review/i) && has(/muted/i));
 const bad = docs.filter(([, t]) => /Bunny Meadow Rhymes/i.test(t)).map(([f]) => f); ok('channel name is exactly "Bunny Meadow"', !bad.length, bad.join(', '));
 { const g = learningsGate({ ep, round: 'final' }); ok('learnings applied to the final (node tools/learnings/brief.mjs final --ep <ep>)', g.ok, g.ok ? `${g.need} rules` : g.problems.join('; ')); }
+{ // CLIPPING GATE (user, 14 Dec 2026): no final while confirmed clipping remains; the report must match this build and direction
+  const c = await clippingGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+  ok('clipping gate: zero confirmed clipping, report current (node tools/checks/check-clipping.mjs <ep>)', c.ok, c.ok ? `${c.waivers.length} waiver(s)${c.waivers.length ? ': ' + c.waivers.map((w) => `${w.id} (${w.reason})`).join('; ') : ''}` : c.problems.join('; '));
+}
 for (const [s, n, note] of res) console.log(`${s}  ${n}${note ? `  (${note})` : ''}`);
 process.exitCode = res.some(([s]) => s === 'FAIL') ? 1 : 0;

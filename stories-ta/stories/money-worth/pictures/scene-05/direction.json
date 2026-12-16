@@ -7,98 +7,117 @@
   },
   {
    "file": "r2/friend-course.png",
-   "at": "ஒரு கம்ப்யூட்டர்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 0,
+   "word": 14
   },
   {
    "file": "v1/beat-01.png",
-   "at": "சரி அப்பாகிட்ட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 9
   },
   {
    "file": "v1/beat-04.png",
-   "at": "அப்பா ஒரு கோர்ஸ்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "r2/father-phone.png",
-   "at": "இப்ப எதுக்குப்பா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "r2/asks-again.png",
-   "at": "இல்லப்பா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/father-no.png",
-   "at": "இப்ப என்கிட்ட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 0
   },
   {
    "file": "r2/call-ends.png",
-   "at": "நீ சரின்னு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 6,
+   "word": 0
   },
   {
    "file": "r2/karthik-phone.png",
-   "at": "அடுத்த வாரம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "v1/beat-04.png",
-   "at": "உனக்குக் கோவம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
    "file": "v1/beat-01.png",
-   "at": "ஆனா நீ போன்",
-   "camera": "pan-left"
+   "camera": "pan-left",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/resolve.png",
-   "at": "என்னோட வாழ்க்கை மாறணும்னா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 11,
+   "word": 0
   },
   {
    "file": "v1/beat-05.png",
-   "at": "அடுத்த வாரத்திலிருந்து",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 12,
+   "word": 0
   },
   {
    "file": "v1/beat-06.png",
-   "at": "தினமும் ஆபீஸ்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 13,
+   "word": 0
   },
   {
    "file": "r2/tired.png",
-   "at": "சில நாள் ரொம்ப",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 13,
+   "word": 7
   },
   {
    "file": "r2/new-job.png",
-   "at": "ஒரு சில மாசங்களுக்கு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 15,
+   "word": 0
   },
   {
    "file": "v1/beat-07.png",
-   "at": "இருபத்திரெண்டாயிரம் ரூபாய்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 15,
+   "word": 7
   },
   {
    "file": "r2/believe.png",
-   "at": "உன்னாலயும் முடியும்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 17,
+   "word": 8
   },
   {
    "file": "v1/beat-08.png",
-   "at": "அன்னைக்கு உன்னோட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 18,
+   "word": 0
   },
   {
    "file": "v1/beat-08.png",
-   "at": "விதி நம்பர் இரண்டு",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 19,
+   "word": 0
   }
  ]
 }

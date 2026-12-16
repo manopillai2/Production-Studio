@@ -821,3 +821,14 @@ User on v6: "Perfect.. can you now make the world more colourful". The ivory san
 
 ## Ep 55 carried back from ep 56 (13 Dec 2026)
 - Ep 55 v7 "more colourful" held up as the base for ep 56, but ep 56 still needed two more rounds: repeated cone trees read as plain, and a baby in the open read as unprotected. Plan both from the start: varied coloured trees, and shelter, bedding and lamps around a nativity baby.
+
+## Ep 57 v1: group scenes and Christmas set (13 Dec 2026)
+- The plan's marks for 8 people in a glade read as a clump from the camera (adults hid the children). Mark a group as an open arc to the lens, children in front, adults behind, and check it from the shot camera before keying the acting.
+- A large animal standing near the hero fills the foreground: keep it back and walk it in only for its action.
+- In this three.js version ConeGeometry with more than one height segment and zero top radius leaves holes: use CylinderGeometry with a tiny top radius.
+
+## Ep 57 v2: the named star, walking, hand-over framing (user feedback on v1, 14 Dec 2026)
+- "Stars shining above" was framed under the canopy. A low angle past the raised cookie still showed no star against houses. Fix: a sky shot from outside the pavilion with a large star over the rooftops.
+- Single-file walks hide the second and third faces: walk in pairs side by side, camera in front.
+- A cut made while the walkers jump to a new place reads as a bad transition: cut where the new formation starts, on the bar.
+- An unused prop left on the table (the basket) blocked faces in seven shots: remove or park props the action no longer uses.

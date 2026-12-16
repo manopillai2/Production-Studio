@@ -1,0 +1,14 @@
+{
+ "name": "family-c",
+ "seed": 5820,
+ "width": 1280,
+ "height": 1280,
+ "prompt": "Square Christmas welcome scene. A happy cartoon bunny family on a soft snowy meadow in the lower half: a baby sky-blue bunny with a yellow-lined ear in front, mother and father bunny in cream fur beside it, knitted scarves, gentle happy faces. Christmas trees with warm little lights at both edges framing the picture, small presents and candy canes in the snow, a distant cosy cottage. Wide clean open pale sky in the upper half. The bunnies sit in the middle of the frame, and the bottom fifth of the picture is smooth open snow with nothing on it, premium 3D animated movie still for a toddler TV show, soft rounded shapes, smooth clay-soft surfaces with gentle fur, simple round glossy eyes, rosy cheeks, bright neutral white daylight, no orange cast, clean uncluttered composition, no text, no letters, no logo, no watermark, no humans",
+ "steps": 4,
+ "model": "flux1-schnell-fp8.safetensors",
+ "licence": "FLUX.1 schnell, Apache-2.0",
+ "made": "2026-12-14T03:45:16.391Z",
+ "seconds": 16.2,
+ "sha256": "c98f1671b389fafc32e5e51a5a4aeaf0860a0bce3e962d10d684b4b4e73e962f",
+ "approval": "not approved"
+}

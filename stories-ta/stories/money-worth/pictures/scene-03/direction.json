@@ -7,68 +7,81 @@
   },
   {
    "file": "r2/shopping.png",
-   "at": "உன்கிட்ட பெரிய",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "r2/karthik-comes.png",
-   "at": "உன் அண்ணன்",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "r2/karthik-saree.png",
-   "at": "அடடா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
    "file": "r2/karthik-proud.png",
-   "at": "எட்டாயிரம்மா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/your-saree.png",
-   "at": "நீ வாங்கிட்டு வந்த",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 5,
+   "word": 7
   },
   {
    "file": "r2/put-aside.png",
-   "at": "சரிப்பா அங்க",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "r2/feast.png",
-   "at": "கொஞ்ச நேரத்துல",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 9,
+   "word": 0
   },
   {
-   "file": "r2/uncle-asks.png",
-   "at": "என்னப்பா அருண்",
-   "camera": "push-in"
+   "file": "r3/uncle-asks.png",
+   "camera": "push-in",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/laughing.png",
-   "at": "பக்கத்துல இருந்த",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 11,
+   "word": 0
   },
   {
    "file": "r2/eats-quietly.png",
-   "at": "நீ எதுவுமே பேசல",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 13,
+   "word": 0
   },
   {
    "file": "../scene-01/r2/chair.png",
-   "at": "சாப்பிட்டு முடிச்சதும்",
-   "camera": "pan-right"
+   "camera": "pan-right",
+   "line": 15,
+   "word": 0
   },
   {
    "file": "r2/why-me.png",
-   "at": "நான் என்ன தப்பு",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 16,
+   "word": 0
   },
   {
    "file": "r2/far-corner.png",
-   "at": "அன்னைக்கு உன்னை விட",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 17,
+   "word": 0
   }
  ]
 }

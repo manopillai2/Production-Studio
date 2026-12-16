@@ -7,68 +7,81 @@
   },
   {
    "file": "r2/cupboard.png",
-   "at": "அவங்க ரூமுக்குள்ள",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 0,
+   "word": 7
   },
   {
    "file": "r2/saree.png",
-   "at": "அது நீ உன்னோட",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 0,
+   "word": 14
   },
   {
    "file": "r2/shows.png",
-   "at": "இது ஞாபகம்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 1,
+   "word": 0
   },
   {
    "file": "r2/he-sees.png",
-   "at": "நீ அந்தப் புடவையைப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 2,
+   "word": 0
   },
   {
    "file": "r2/remembers.png",
-   "at": "இருக்கும்மா",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 3,
+   "word": 0
   },
   {
-   "file": "r2/confesses.png",
-   "at": "ஆமாப்பா",
-   "camera": "push-in"
+   "file": "r3/confesses.png",
+   "camera": "push-in",
+   "line": 4,
+   "word": 0
   },
   {
    "file": "r2/pause.png",
-   "at": "அம்மா கொஞ்ச நேரம்",
-   "camera": "pull-out"
+   "camera": "pull-out",
+   "line": 5,
+   "word": 0
   },
   {
-   "file": "r2/asks-forgiveness.png",
-   "at": "நான் உன்னை நிறைய",
-   "camera": "push-in"
+   "file": "r3/asks-forgiveness.png",
+   "camera": "push-in",
+   "line": 7,
+   "word": 0
   },
   {
    "file": "r2/looks-at-her.png",
-   "at": "நீ அம்மாவைப்",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 8,
+   "word": 0
   },
   {
-   "file": "r2/eases.png",
-   "at": "அம்மா அதெல்லாம்",
-   "camera": "push-in"
+   "file": "r3/eases.png",
+   "camera": "push-in",
+   "line": 9,
+   "word": 0
   },
   {
-   "file": "r2/blessing.png",
-   "at": "அம்மா உன்னோட தலையைத்",
-   "camera": "push-in"
+   "file": "r3/blessing.png",
+   "camera": "push-in",
+   "line": 10,
+   "word": 0
   },
   {
    "file": "r2/old-pain.png",
-   "at": "உனக்குள்ள இருந்த",
-   "camera": "push-in"
+   "camera": "push-in",
+   "line": 11,
+   "word": 0
   },
   {
-   "file": "r2/forgives.png",
-   "at": "ஆனா அவங்களை",
-   "camera": "pull-out"
+   "file": "r3/forgives.png",
+   "camera": "pull-out",
+   "line": 12,
+   "word": 4
   }
  ]
 }

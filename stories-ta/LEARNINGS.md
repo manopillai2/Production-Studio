@@ -267,3 +267,43 @@ What the reference does that we should match in FEEL: (1) expressions are small 
 
 ## 13 Dec 2026: one voice for the whole story (author's review 2)
 - A separate voice per character (12 Dec) broke the flow of the audio in the author's ears. One narrator voice for every line; another speaker is marked by silence (900 ms before, 700 ms after), with no style tag on the quoted line.
+- The gate fails number-heavy lines because the recogniser writes digits (68,000). Read the transcript in work/voice2/sNN/gate-*.json before treating it as missing words. review/audio and the full-story file are not built by scene-voice.mjs: refresh them by hand (full story = scene wavs joined with no gap, 192k mp3).
+
+## 14 Dec 2026: one voice also means one pace and one pitch (author's review 3, scenes 1-4)
+- Liked: the narrator speaking other people's words; scene 2 overall; the way Arun tells his mother the salary has come.
+- Disliked: every low moment (the chair memory, the saree being refused, his replies after bad news): slowed down, dull, odd accent, out of step with the other lines. Some statements ("you were the same then and today") sounded like a robot. Scene 3's opening did not sound like scenes 1-2.
+- Causes found: 109 of 257 takes were marked `pace: slow` and stretched with `atempo=0.93` afterwards; narrator lines also carried SAD/HAPPY tags, and the model card says its style control is not consistent and its default delivery is already unhurried. That these also caused the robot sound is an inference from the data, not something measured.
+- Fix: no stretching, no tags, takes chosen against a reference pitch and pace taken from scenes 1-2 (122 Hz, 12.8 letters/s); up to 4 more seeds for a take that drifts.
+- Do not "act" emotion through speed or pitch in this voice. Casual and even beats expressive.
+- A key emotional line (14 Dec): record the whole ending as one breath, several seeds, pick the take with clean words, reference pitch, natural pitch movement and a falling end; lengthen only the pause before the key sentence ("நீ மாறல"), never the words. A very short sentence on its own mispronounces. Wired as voice-cast.json "passage". Research: pause before the key line, contrast as two beats, falling end (no Tamil-specific study of -தான் was found).
+- 14 Dec, review 4: +10% speed alone did not make it human. Scripted wording is the bigger cause the author named; fix the text first (rule 22), then voice whole thoughts together.
+- 14 Dec: a grouped passage must stay short. About 340 characters (three long sentences) hit the engine's token cap (56 s), lost the script and ended in an invented word, on every seed. Keep a passage under about 280 characters.
+
+## 14 Dec 2026: Scene 1 approved and recipe locked (RULES 24)
+- What worked: conversational rewrite of every line as one connected telling; whole passages in one take; no stretch-to-slow, no tags; +10% pace; delivering one checked best version rather than drafts.
+- Salary: the author found 3 lakh exaggerated, chose 80,000. Keep money figures realistic for a middle-class family.
+
+## 14 Dec 2026 (evening): full-story run and clean-up after delivery
+The first delivery of all 15 scenes went out with faults the author should not have had to ask about ("fix everything you needed to fix"). Do the checks below BEFORE delivering (RULES 25).
+
+**Audio**
+- A passage flagged only for pace or pitch is fixed by new seeds: `voice-cast.json` `retake: {"scene": [first line]}`. It worked for 5 of 6 flagged passages (scenes 5, 6, 10, 15).
+- A two-word line ("ஆமா நந்து") has no stable pitch measure and a new take came out worse. Removing its `retake` entry brings the earlier take back with no new recording. Better: join very short lines to a neighbour.
+- "possibly_missing_words: ஒன்று" was the recogniser writing "1". Read the transcript before re-recording.
+
+**Video**
+- Rewritten narration runs quicker in places; a picture could fall under 1 s and stop the build. `engine/scene-preview.mjs` now gives it 1 s, taken from the picture before.
+- A changed money figure also changes pictures (number cards, phone screens) and other figures in the story (raises, car price). Search both and list every changed figure for the author.
+
+**Pictures**
+- Numbered contact sheets of every picture used (all direction.json files, about 240) found faults that spot checks missed: black bar, junk along an edge, stray dark object, hands belonging to no one, an unreadably small number.
+- Edge faults: crop and scale with ffmpeg, no redraw. Number cards: paint over with the sampled card colour and draw the text at the partner card's size (`delogo` leaves a smudge).
+- Local editing (`tools/local-ai/refedit.mjs`, Qwen-Image-Edit) is good at removing an object, fixing hands, changing an expression or background on ONE picture. It was poor at moving people into another picture's room or swapping in a whole group (wallpaper noise, lost props): keep the original and say so. A face reference with a wide crop also copied the reference's doorway and bowl.
+- Put fixed pictures in a new `pictures/scene-NN/r3/` and repoint direction.json, including `../scene-NN/` reuses in other scenes.
+
+**Running long jobs on this PC**
+- Keep batches resumable with done-markers. A shell helper must use `local` variables (a name clash stopped the first run).
+- Claude Code stops background jobs when memory is critically low; do not restart without the author's word.
+- refedit can finish a picture and never save it (stuck once with low free memory): the result is in ComfyUI's `output/` folder. Stop only our own editor process.
+- Chat file upload limit is 30 MB: send the full-story audio as a 96k copy.
+- The author found two faults the contact-sheet check missed (scene 9: Mama in a turban and teal shirt; Nandhini in jeans under her saree). Looking for broken drawing is not enough: compare every person's clothes, head and accessories with `characters/cast.json`, one character at a time, with their pictures side by side and large.
