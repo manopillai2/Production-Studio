@@ -330,7 +330,9 @@ def veil58(name, material, parts, P=1.14, open_half=1.02, y_open=0.60, y_hem_fro
     for j in range(nf + 1):
         f = (j / nf) ** 0.9
         for i in range(nu + 1):
-            p, a = at(f, i / nu); verts.append(p)
+            p, a = at(f, i / nu)
+            if j == 0: p = Vector((0.0, ytop + 0.004 * H, czf(ytop)))      # cap the loft: the crown ring collapses to one pole point (was an open hole)
+            verts.append(p)
     n = nu + 1
     faces = [[j * n + i, (j + 1) * n + i, (j + 1) * n + i + 1, j * n + i + 1] for j in range(nf) for i in range(nu)]
     uvs = [[(i / nu, 1 - j / nf), (i / nu, 1 - (j + 1) / nf), ((i + 1) / nu, 1 - (j + 1) / nf), ((i + 1) / nu, 1 - j / nf)] for j in range(nf) for i in range(nu)]
@@ -377,6 +379,8 @@ def outfit_mary():
     P.seam(np.abs(P.S - math.pi * R), P.T, thread_b, stitch=False)
     hem_stitch(P, thread_b, at=0.034)
     robe.fold_shade(P)
+    Rr_ = robe.ref_r; Yn = np.clip((P.T - P.T.min()) / max(1e-6, P.T.max() - P.T.min()), 0, 1)   # soft painted drape: long vertical folds widening toward the hem, a lighter chest, darker hem
+    P.shade(1.0 - (0.025 + 0.07 * (1 - Yn)) * (0.5 + 0.5 * np.sin(P.S / Rr_ * 7.0 + 2.5 * Yn + 0.6)) + 0.02 * np.exp(-((Yn - 0.72) / 0.18) ** 2) - 0.05 * np.exp(-(Yn / 0.06) ** 2))
     robe.mesh(P.save(NAME + 'robe', 0.95), neck=NECK_R, facing=0.02, thick=0.006)
     # ---- sleeves: robe cloth; the cream tunic cuff shows at the wrist (painted)
     for side in SIDES:
@@ -401,9 +405,9 @@ def outfit_mary():
     Q = tile_paint(1.0, 0.6, 1024, 640, ivory); Q.cotton(0.0042, 0.0003)
     U, V = Q.S / 1.0, 1 - Q.T / 0.6                      # V: 0 crown .. 1 hem
     ph = 0.9 * np.sin(2 * math.pi * 2.0 * U + 1.3) + 0.6 * np.sin(2 * math.pi * 5.0 * U + 0.4 + 2 * V) + 0.4 * np.sin(2 * math.pi * 9.0 * U + 3 * V)
-    fold = 0.5 + 0.5 * np.tanh(ph) ; amp = 0.04 + 0.16 * V ** 1.3  # folds deepen toward the hem
-    Q.shade(1.0 - amp * (1 - fold) + 0.02)
-    Q.shade(1.0 - 0.10 * np.clip((V - 0.55) / 0.45, 0, 1) * (0.5 + 0.5 * np.sin(2 * math.pi * 14.0 * U + 5 * V)))   # fine soft pleats low down
+    fold = 0.5 + 0.5 * np.tanh(ph) ; amp = 0.03 + 0.09 * V ** 1.3  # folds deepen toward the hem
+    Q.shade(1.0 - amp * (1 - fold) + 0.015)
+    Q.shade(1.0 - 0.05 * np.clip((V - 0.55) / 0.45, 0, 1) * (0.5 + 0.5 * np.sin(2 * math.pi * 14.0 * U + 5 * V)))   # fine soft pleats low down
     Q.shade(1.0 - 0.07 * np.exp(-((V - 0.0) / 0.12) ** 2))                    # crown a touch deeper
     hemd = (1 - V) * 0.6                                                       # metres up from the hem
     Q.put(Q.cov(hemd - 0.016), '#d3c4a3'); Q.cotton(0.0042, 0.0003) if False else None
@@ -459,7 +463,7 @@ def outfit_joseph():
         return float(np.interp(y, [k[0] for k in keys], [k[1] for k in keys]))
     keys_c = [(NT, NECK_R * 1.10, NECK_R * 1.06), (shoulder_y - 0.020 * H, TRX * 1.04, TRX * 0.84), (chest_y, TRX * 1.20, TRX * 1.02), (WAIST, TRX * 1.24, TRX * 1.10),
               (hip_y - 0.004 * H, TRX * 1.36, TRX * 1.22), (knee_y, TRX * 1.50, TRX * 1.36), (hem_c, TRX * 1.60, TRX * 1.46)]
-    cloak = COAT = Loft('cloak', NT + 0.004 * H, hem_c, keys_c, bvh=bv, over=[tun, sash], lift=0.012, na=90, folds=0.052, waves=(5, 8, 12), back_drop=0.030 * H,
+    cloak = COAT = Loft('cloak', NT + 0.004 * H, hem_c, keys_c, bvh=bv, over=[tun, sash], lift=0.034, na=90, folds=0.052, waves=(5, 8, 12), back_drop=0.030 * H,
                         top_fn=neck_fn(NT + 0.004 * H, 0.006), arange=lambda y: (gap(y), TAU - gap(y)), weights=robe_w, hang=chest_y, dila=2)
     P = cloak.paint(1024, 1024, cloakc); P.twill(0.0085, 0.0007); P.felt(0.04)
     Rr = cloak.ref_r; A, Y = P.g['A'], P.T

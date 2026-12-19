@@ -4,6 +4,9 @@
 // cores allow it (tools/resources.mjs), one after the other otherwise. CHECK_WORKERS=1 forces one at a time.
 // Then the CLIPPING GATE (check-clipping.mjs, mandatory, user 14 Dec 2026) runs alone, because it uses every free core: its report
 // goes to logs/clipping/episode-<ep>/ where preview.mjs and release-gate.mjs read it. STUDIO_URL is passed through.
+// Then HUMAN MOTION QA (motion-qa.mjs, node only, alone: one heavy process at a time; docs/animation/QA.md): report in
+// logs/motion-qa/episode-<ep>/. It is BLOCKING for films that declare humanMotion (projects/<ep>/motion-qa.json "humanMotion": true, or a
+// shot with setting.humanMotion / manger58Move: 'natural') and an always-on, non-blocking report for every other film (no adapter: SKIPPED).
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -23,22 +26,30 @@ console.log(`running ${NAMES.length} checks, ${width} at a time (${p.why})`);
 
 const runOne = (name) => new Promise((resolve) => {
   const dir = path.join(out, name); fs.mkdirSync(dir, { recursive: true });
-  const c = spawn(process.execPath, name === 'clipping' ? [path.join(here, 'check-clipping.mjs'), ep] : [path.join(here, `${name}.mjs`), ep, dir], { env });
+  const c = spawn(process.execPath, name === 'clipping' ? [path.join(here, 'check-clipping.mjs'), ep] : name === 'motion-qa' ? [path.join(here, 'motion-qa.mjs'), ep] : name === 'v1-validation' ? [path.join(here, 'v1-validation.mjs'), ep] /* v2-validation */ : [path.join(here, `${name}.mjs`), ep, dir], { env });
   let text = ''; c.stdout.on('data', (d) => { text += d; }); c.stderr.on('data', (d) => { text += d; });
   c.on('close', (status) => { fs.writeFileSync(path.join(dir, 'log.txt'), text); resolve({ name, dir, text, status }); });
 });
 const results = {}; const queue = [...NAMES];
 await Promise.all(Array.from({ length: width }, async () => { while (queue.length) { const n = queue.shift(); results[n] = await runOne(n); } }));
 console.log('running the clipping gate (alone)'); results.clipping = await runOne('clipping'); NAMES.push('clipping');
+console.log('running the human motion QA (alone)'); results['motion-qa'] = await runOne('motion-qa'); NAMES.push('motion-qa');
+// blocking only for films that declare humanMotion (the report says so); otherwise an advisory report
+let motionBlocking = false; try { motionBlocking = JSON.parse(fs.readFileSync(path.join(here, '..', '..', 'logs', 'motion-qa', `episode-${ep}`, 'report.json'), 'utf8')).humanMotion === true; } catch {}
+// v2-validation (ep 61 v2, 17 Dec 2026): V1 validation (tools/checks/v1-validation/README.md), alone after motion QA. Blocking only for
+// mandatory films (episode >= 62 or v1Validation: true); others get an advisory report; legacy stages print SKIPPED.
+console.log('running the V1 validation (alone)'); results['v1-validation'] = await runOne('v1-validation'); NAMES.push('v1-validation');
+let v1Blocking = false; try { v1Blocking = JSON.parse(fs.readFileSync(path.join(here, '..', '..', 'logs', 'v1-validation', `episode-${ep}`, 'report.json'), 'utf8')).required === true; } catch {}
 
 let failed = false;
 for (const name of NAMES) { // always printed in the same order
   const { dir, text, status } = results[name];
   const lines = text.split('\n').filter((l) => l.trim() && !(name === 'clearance' && /: clear\s*$/.test(l)));
-  console.log(`\n== ${name}${status ? ' (FAILED TO RUN)' : ''}: ${lines.length ? '' : 'nothing to report'}`);
+  const advisory = (name === 'motion-qa' && !motionBlocking) || (name === 'v1-validation' && !v1Blocking); // v2-validation
+  console.log(`\n== ${name}${advisory ? (name === 'v1-validation' ? ' (advisory: not mandatory for this film)' : ' (advisory: this film does not declare humanMotion)') : status ? ` (${name === 'motion-qa' || name === 'v1-validation' ? 'FAIL' : 'FAILED TO RUN'})` : ''}: ${lines.length ? '' : 'nothing to report'}`);
   for (const l of lines.slice(0, 40)) console.log(l.slice(0, 240));
   if (lines.length > 40) console.log(`... ${lines.length - 40} more lines in ${path.join(dir, 'log.txt')}`);
-  failed ||= status !== 0;
+  if (!advisory) failed ||= status !== 0;
 }
 console.log(`\nFull logs: ${out}`);
 process.exitCode = failed ? 1 : 0;

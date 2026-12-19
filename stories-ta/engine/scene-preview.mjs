@@ -136,7 +136,7 @@ fs.writeFileSync(path.join(work, 'final.filter'), lines.join(';'));
 const total = (audioLen + tail).toFixed(2);
 const built = path.join(work, 'preview.mp4'); // built out of sight, so the review folder never holds a half-made video
 await run(FFMPEG, ['-y', '-loglevel', 'error', ...clips.flatMap((c) => ['-threads', '2', '-i', c]), '-i', audioFile, '-/filter_complex', 'final.filter', '-map', '[vout]', '-map', '[aout]', '-t', total,
-  '-c:v', 'libx264', '-preset', UHD ? 'medium' : 'veryfast', '-crf', UHD ? '19' : '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', UHD ? '192k' : '160k', '-ar', '48000', '-movflags', '+faststart', built], { cwd: work });
+  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', UHD ? '19' : '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', UHD ? '192k' : '160k', '-ar', '48000', '-movflags', '+faststart', built], { cwd: work });
 fs.writeFileSync(path.join(outDir, `scene-${nn}-preview-v${ver}.direction.json`), JSON.stringify({ ...dir, built: new Date().toISOString(), seconds: Number(total), timing: items.map((i) => ({ file: i.file, from: +i.start.toFixed(2), to: +i.end.toFixed(2), camera: i.camera || 'push-in' })) }, null, 1));
 if (UHD) {
   const d = path.join(S, 'final', '4k'); fs.mkdirSync(d, { recursive: true });

@@ -42,3 +42,15 @@
 - The faint middle-left mark is often inside the crop, sometimes over a face. Subtract it exactly, do not blur: `wordmark-candy.png` 520 px wide at x 60, vertically centred, alpha 0.2 (`captions.js` drawWatermark): `bg = (frame - a*logo) / (1 - a)`.
 - With title + subtitle, pick frames where faces start below about 30% of the crop height; a shorter headline clears faces at the sides.
 - White light: the ep 56 lift with `--soft 0`, plus a small blue gain for warm rooms and less blue for lavender snow.
+
+## Ep 60 rework rounds, 17 Dec 2026
+- **Honour the time the user asks for (1 to 1h15 minutes).** On the last round I stopped at about 25 minutes; report the real duration and do not stop early to save tokens unless the user said so.
+- **The user wants self-review:** run the draft, look at 30-40 stills, run the gate, fix, rerun; and report honestly what was not watched at speed.
+- **Peers:** message the other session before and after every build, render or gate on :5198; when asked, finish the current step, release, and wait for its message.
+- **The 4K package** (intro, end card, PUBLISHING.txt, B5c thumbnails) is part of the 4K job.
+
+## Ep 61 hero-prop verdict and test shots (17 Dec 2026)
+- The user froze the film at 2:48 (hero close shot of the manger): the baby read as a head plus a flat white strip and the crib as a wooden box full of spiky straw. Cow, lamb, children and environment were fine. Hero props (the baby and the crib in a nativity) need a close-up check at their own hero shot BEFORE a wide review; "the model has a body" (stills in Blender) did not mean the stage showed one.
+- A 7-minute time-boxed model attempt delivered a partial fix (hay only, box unchanged) and the user rejected it. When the user says quality first, give the stream 45-50 minutes and require stills viewed and iterated; do not trade quality for a deadline.
+- Test shot loop (about 5 min once the models are built): `node tools/render/preview.mjs <ep> --draft --shots <N>` re-renders one shot (the other shots come from the cache unchecked), then `ffmpeg -ss <t> -t 5` cuts the clip. Shot number: read the burned-in "shot N" label at that time in the previous draft.
+- A second session's long job (4K) blocks the shared server and `dist-manger`: model work can continue, renders wait. A private test server is possible (`CLIENT_DIST=<dir> PORT=<port> node server/src/index.js`, `STUDIO_URL` for the tools) but stays one heavy process at a time on this GPU.

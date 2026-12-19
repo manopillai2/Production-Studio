@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module'; // v2-validation: loads the V1 validation evidence check only when a preview gate runs
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const DIR = path.join(ROOT, 'docs/learnings');
@@ -91,6 +92,12 @@ export function gate({ ep, round, rework = false, since = 0 }) {
     const from = Math.max(since, stamp ? Date.parse(stamp.at) - 6 * 3600e3 : 0);
     const touched = fs.readdirSync(DIR).some((f) => f.endsWith('.md') && fs.statSync(path.join(DIR, f)).mtimeMs > from);
     if (!touched) problems.push('NEW names a lesson, but no file in docs/learnings/ was changed in this round: write it there first');
+  }
+  // v2-validation (ep 61 v2, 17 Dec 2026): a delivered preview needs a current V1 validation report (tools/checks/v1-validation/README.md).
+  // Only films a validation adapter can pose, or that are mandatory (episode >= 62 / v1Validation: true); legacy films are untouched.
+  if (round !== 'final') {
+    let v = null; try { v = createRequire(import.meta.url)('../checks/v1-validation/gate.mjs').v1ValidationEvidence(ep); } catch (e) { v = { ok: true, error: e.message }; }
+    if (v && !v.ok) problems.push(...v.problems.map((x) => `V1 validation: ${x}`));
   }
   return { ok: !problems.length, problems, file, need: need.length };
 }

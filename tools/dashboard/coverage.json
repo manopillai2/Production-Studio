@@ -21,18 +21,22 @@
     "ep50-jolly-old-saint-nicholas": 11,
     "ep50-deck-the-halls": 12,
     "ep51-twelve-days": 13,
-    "ep52-jolly-old-saint-nicholas": 11
+    "ep52-jolly-old-saint-nicholas": 11,
+    "ep54-my-little-home-new": 6,
+    "ep58-away-in-a-manger": 17,
+    "ep61-away-in-a-manger-v2": 17,
+    "ep59-human-motion-test": 19,
+    "ep60-ringa-ringa-little-roses": 18,
+    "human-motion-lab": 19
   },
   "episodes": {
-    "55": 14,
-    "56": 15,
-    "57": 16,
-    "31": 6,
     "1": 4,
     "2": 4,
     "3": 3,
     "4": 2,
     "5": 1,
+    "31": 6,
+    "33": 2,
     "39": 5,
     "41": 3,
     "42": 2,
@@ -45,11 +49,21 @@
     "49": 9,
     "50": 12,
     "51": 13,
-    "52": 11
+    "52": 11,
+    "54": 6,
+    "55": 14,
+    "56": 15,
+    "57": 16,
+    "58": 17,
+    "59": 19,
+    "60": 18,
+    "61": 17
   },
   "ignore": [
     "brand-logo",
     "brand-endcard-test",
-    "shorts-bunny-meadow"
+    "shorts-bunny-meadow",
+    "welcome-poster",
+    "brand-christmas-banner"
   ]
 }

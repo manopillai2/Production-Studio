@@ -832,3 +832,39 @@ User on v6: "Perfect.. can you now make the world more colourful". The ivory san
 - Single-file walks hide the second and third faces: walk in pairs side by side, camera in front.
 - A cut made while the walkers jump to a new place reads as a bad transition: cut where the new formation starts, on the bar.
 - An unused prop left on the table (the basket) blocked faces in seven shots: remove or park props the action no longer uses.
+
+## Ep 58 v1: a night stable (Away in a Manger, 16 Dec 2026)
+- **Straw is orange in white light.** Straw `#DCD3B8` already has red/blue 1.67, so a stable interior filled with straw, thatch and sandstone gave frame red/blue 1.38 median and 15 of 48 frames at 1.5+ (worst 2.12) although every light was near white. Fix: pure white key, lantern reach cut from 3.8 to 2.4 m, straw `#C8B688`-ish, greyer thatch, paler stone, interior saturation 1.10 to 1.02: median 1.23, 1 frame at 1.5. A first pass to `#D9D6C4` went grey and cold; stop partway. Future: choose pale, low-saturation straw and thatch when building the set, and measure red/blue on interior frames before the first draft.
+- **Over-the-shoulder cameras show the back of a head.** When two adults face different ways (here Joseph south, Mary north-east) no lens sees both faces. Choose the lens for the singer's face and frame the other out or let him walk away from it. Future: put the non-singer's facing into the plan before the camera plan.
+- **The Star of Bethlehem is the one big star** on the star words, with the beam over the stable: lens low, open sky, nothing over it (shots 8, 15, 18, 22, 31, 38, 51, 59, 63).
+
+## Ep 60 v1: a spring rose garden (Ringa Ringa Little Roses, 17 Dec 2026)
+- **A lens placed from marks can land in a bush or behind a person.** First draft: Bea's yellow jumpsuit filled the lens in 4 shots; shot 11 sat behind the pair (backs, no faces); the repaired shot 11 then had the lens inside a rose bush (white blooms across the frame). Future: after placing a lens, render 3 stills of every shot from the draft and look before the second draft; put the lens on the side of the pair opposite the third person.
+- **A 130 s ring film needs a readable beat shot.** The jump, spins, squat and sit were small at 4-5 m: place beat lenses 2.6-3.3 m out at fov 34 so the children are 45-50 % of the frame height and feet and raised arms are in frame.
+- **A top shot of a ring is tiny.** At 3.6 m and fov 36 the ring was 3.5 % of the frame. Rise from y 3.6 to 5.2 with fov 36 to 34 for a 20-35 % ring, and watch a butterfly passing near the lens at the start.
+- **The shot label line.** The studio draws a "shot N: ..." line at the top of every preview frame (checked on ep 58's delivered preview-v1 too, so it is the preview's review overlay, same for every film); lyric captions are at the bottom.
+
+## Ep 61 v2 pass (17 Dec 2026)
+Validation stream: what to declare in the film data so the new V1 validation (`tools/checks/v1-validation/README.md`) can check a scene.
+- **Declare intent, or it cannot be checked.** Look targets (who looks at what, when), touches (rim, baby, stroke, tuck), held objects and singers are what gaze, contact, attachment and lip-sync are measured against. -> Fix: every new stage exposes them per frame (as Manger61 does: lookOf, used[side], giftT.state, the singer map) and gets a V1 validation adapter.
+- **New films (episode >= 62) must pass the V1 validation**, declared like humanMotion (`"v1Validation": true` in v1-validation.json / motion-qa.json / a shot setting; opt-out only with a reason). Older films are advisory; a film a validation adapter can pose needs a current report before a delivered preview.
+- **Animals need a breath channel, per-paw ground contact and occasional reactions in the stage data** so they can be measured (user item 6: "realistic ground contact, breathing, head movement and occasional subtle reactions"). v1: no measurable dog breathing, the kitten's head turned 135 deg from its body for most of the film. A check reads only the channels the adapter samples: the first sampler read only chest pitch and swaddle scale, so it missed the pets' ribcage widening and the v2 baby's vertex breathing and reported them as absent, so a new breathing method needs a sampler line too.
+- **Validate the "before" too.** `v1-validation.mjs <ep> --stage-root <tree> --shots <shots.json> --out <dir>` poses a backup of the stage code (junction node_modules, storage/media, the motion library) so a correction pass has measured before and after numbers.
+
+## Ep 61 draft-11 (17 Dec 2026)
+Flora stream (user: "the trees and the bushes ... should be detailed ... maybe a different set of trees").
+- **Lumpy balls on one cylinder read as toy trees.** A tree reads as real from three things: a branched, tapering bark skeleton (trunk -> limbs -> branches -> twigs, root flares into the ground), a crown of many small alpha-cut leaf cards (thousands, instanced, one draw call per species) with the species' leaf shape drawn on canvas, and value variation (lighter sunlit top, darker underside/inside). -> Fix: `Manger61Flora.js` buildTrees (v2b-flora): grow() skeleton + clumpGeo() cards + leafCardTex()/barkTex() in Manger61Tex.js; bend card normals outward from the clump centre and do not flip them on back faces, or half the cards go dark.
+- **A new crown must be fitted to the old silhouette before it ships.** The first grown crowns were up to 1.6 m taller and 0.6 m wider than draft-10, and leaves hung to 0.8 m in the yard (walkers' heads), which would have moved the doves' roof, the Star sky and framed shots. -> Fix: measure draft-10 reach/top/lowest-crown per tree in node (flora-measure.mjs) and fit each new tree inside them (scale + crown floor), keep the obstacle table byte-identical, give new random placements their own seed so grass/flowers/reeds keep their places.
+- **Leaf motion must run on song time**, never wall-clock: a shared uTime uniform set from S.update(t) (frame-exact renders, repeatable strips).
+
+## Ep 64 v1 (Twinkle Twinkle, 18 Dec 2026)
+- **Read the singer from words.json, not the pitch tracker.** A toddler's first word in each line has low whisper confidence; pitch at the tracker ceiling in no-word sections is the instrument, not the child. Pass A/B/C conclusions must cite word-aligned times.
+- **Weeping willow / drooping crowns: keep them 3+ m from every lens line.** Their hanging strands sit at lens height and wiped out six Act-3 shots until the trees were moved east. A still per shot on the FIRST build catches this (CAM-01).
+- **Face + sky in one frame for a child singer:** put the star/moon behind the singer, use look-backs; a toddler must not walk alone to water or an open gate at night.
+- **Flush beds:** a toddler's 0.21 m leg makes even a 0.12 m bed a climb; build beds and nests flush.
+- **Do not fix clipping by lifting a seated character** (ep 64 Granny's pelvis +0.19 m made her read standing for 150 s); move bench/seat geometry or marks, then look at a still of the sitter.
+
+## Ep 64 v2 (Twinkle Twinkle night town, 18 Dec 2026)
+- A night film needs a dark navy dome, screen-space star Points scaled by render height, and practical lamp/lantern lights; a "day" preset with a blue sky reads as day. Colour comes from house and lantern surfaces, never from coloured key lights.
+- Gate dark connected masses (luma < 28 over more than 3% of a still) on every shot; a dark willow mass was v1's "black shatter".
+- When copying a stage for a rework, delete the old contact/touch rows: v1 lap-rest rows averaged with the new pole job and pulled Granny's arm into a T-pose.

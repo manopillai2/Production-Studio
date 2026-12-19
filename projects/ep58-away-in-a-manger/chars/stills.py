@@ -76,6 +76,8 @@ for name in names:
     if 'body' in views: shoot('body', (0, 0, H * 0.52), (0, -1, 0.10), H * 1.22, 500, 700)
     if 'side' in views: shoot('side', (0, 0, H * 0.52), (1, -0.25, 0.08), H * 1.22, 500, 700)
     if 'back' in views: shoot('back', (0, 0, H * 0.52), (0.45, 1, 0.12), H * 1.22, 500, 700)
+    if 'top' in views: shoot('top', (0, 0, H * 0.93), (0, -0.25, 1), H * 0.40, 600, 600)
+    if 'top2' in views: shoot('top2', (0, 0, H * 0.93), (0.6, -0.6, 0.75), H * 0.40, 600, 600)
     if 'chest' in views: shoot('chest', (0, 0, head0.z - 0.20 * H), (0.12, -1, 0.10), H * 0.44, 600, 600)
     if 'hand' in views:
         w = rig.matrix_world @ rig.data.bones['LeftHand'].head_local

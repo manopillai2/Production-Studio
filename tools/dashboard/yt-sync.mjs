@@ -33,7 +33,8 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
     if (m) shorts.push({ i, rhyme: m[1], n: +m[2], name: m[3], key: norm(m[1]) + '|' + +m[2], from: parseInt(c[3], 10), status: c[6] || '' });
   });
   const rhymeDir = new Map();
-  try { for (const e of fs.readdirSync(SHM, { withFileTypes: true })) if (e.isDirectory() && /[ A-Z]/.test(e.name)) rhymeDir.set(norm(e.name), e.name); } catch {}
+  // upload packages: shorts/final/<Rhyme>, shorts/preview/<Rhyme> (16 Dec 2026), old flat place last; a final wins over a preview
+  for (const st of ['', 'preview', 'final']) { try { for (const e of fs.readdirSync(path.join(SHM, st), { withFileTypes: true })) if ((e.isDirectory() || e.isSymbolicLink()) && /[ A-Z]/.test(e.name)) rhymeDir.set(norm(e.name), st ? st + '/' + e.name : e.name); } catch {} }
   for (const s of shorts) {
     const dir = rhymeDir.get(s.key.split('|')[0]);
     if (!dir) continue;

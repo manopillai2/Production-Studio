@@ -121,7 +121,7 @@ const moved = (g, x, y, z, ry = 0) => { if (ry) g.rotateY(ry); g.translate(x, y,
 function strands(n, seed, place, r = 0.0045) {
   const R = rnd(seed); const list = []; const base = new THREE.CylinderGeometry(r, r * 0.6, 1, 3, 1); const q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), e = new THREE.Euler(); const m = new THREE.Matrix4();
   for (let i = 0; i < n; i++) {
-    const [x, y, z, len, rx, ry, rz] = place(R); const g = base.clone(); const t = R(); const c = col('#c8a65a').lerp(col('#e8cf86'), t).lerp(col('#9a7a3c'), R() * 0.35);
+    const [x, y, z, len, rx, ry, rz] = place(R); const g = base.clone(); const t = R(); const c = col('#cab68a').lerp(col('#e8dab2'), t).lerp(col('#9a8660'), R() * 0.35);
     e.set(rx, ry, rz); q.setFromEuler(e); s.set(1, len * (0.7 + R() * 0.6), 1); p.set(x, y, z); m.compose(p, q, s); g.applyMatrix4(m);
     const cnt = g.attributes.position.count; const a = new Float32Array(cnt * 3); for (let k = 0; k < cnt; k++) a.set([c.r, c.g, c.b], k * 3); g.setAttribute('color', new THREE.BufferAttribute(a, 3)); list.push(g.toNonIndexed());
   }
@@ -283,13 +283,13 @@ export function buildManger58() {
   obBox('stallRail', 1.88, -8.45, 2.02, -7.55, 0.7);
   { bx(0.5, 0.06, 1.0, oakD, 3.74, 1.0, -6.4, ST); bx(0.04, 0.5, 1.0, oakD, 3.5, 1.25, -6.4, ST); for (let i = 0; i < 6; i++) bx(0.04, 0.46, 0.04, oak, 3.5, 1.23, -6.85 + i * 0.19, ST, { vertical: true });
     bx(0.5, 0.05, 0.05, oakD, 3.74, 1.0, -5.9, ST); bx(0.5, 0.05, 0.05, oakD, 3.74, 1.0, -6.9, ST);
-    for (const z of [-6.85, -5.95]) bx(0.5, 0.4, 0.04, oakD, 3.74, 1.2, z, ST); bx(0.5, 0.3, 0.9, M('#d4b868'), 3.74, 1.12, -6.4, ST, { texel: 0.5 });
+    for (const z of [-6.85, -5.95]) bx(0.5, 0.4, 0.04, oakD, 3.74, 1.2, z, ST); bx(0.5, 0.3, 0.9, M('#d8c79c'), 3.74, 1.12, -6.4, ST, { texel: 0.5 });
     S.obRack = obBox('hayRack', 3.45, -6.95, 4.0, -5.85, 0.5, 0.95); }
 
   // floor: straw bed (2 cm), loose straw, the hay stack, the lamb's nest
   bx(8.0, 0.02, 5.0, mat.straw, 0, 0.01, -6.0, ST, { texel: 1.0 });
   { const g = strands(900, 7, (r) => { let x, z; do { x = -3.9 + r() * 7.8; z = -8.4 + r() * 4.8; } while (hypot(x + 2.6, z + 4.6) < 0.5); return [x, 0.026, z, 0.25 + r() * 0.2, PI / 2 + (r() - 0.5) * 0.12, r() * 6.28, (r() - 0.5) * 0.12]; }); mesh(g, STRAW_M, 0, 0, 0, ST).castShadow = false; }
-  { const st = group(ST, -3.25, 0, -7.95, 0.12); bx(0.82, 0.36, 0.42, mat.straw, 0, 0.18, 0, st, { texel: 0.6 }); bx(0.8, 0.34, 0.4, mat.straw, 0.05, 0.53, 0.01, st, { texel: 0.6 }).rotation.y = 0.08; for (const y of [0.19, 0.54]) for (const z of [-0.211, 0.211]) { bx(0.84, 0.012, 0.012, M('#6f5a30'), 0, y, z, st); }
+  { const st = group(ST, -3.25, 0, -7.95, 0.12); bx(0.82, 0.36, 0.42, mat.straw, 0, 0.18, 0, st, { texel: 0.6 }); bx(0.8, 0.34, 0.4, mat.straw, 0.05, 0.53, 0.01, st, { texel: 0.6 }).rotation.y = 0.08; for (const y of [0.19, 0.54]) for (const z of [-0.211, 0.211]) { bx(0.84, 0.012, 0.012, M('#6a5f48'), 0, y, z, st); }
     obBox('hayStack', -3.7, -8.2, -2.8, -7.7, 0.7); }
   { // lamb's nest at LB (-2.6,-4.6), moved by the amendments: a rim of straw (r 0.45, rim 0.12) and a soft bed
     const nest = group(ST, -2.6, 0, -4.6); const rim = mesh(new THREE.TorusGeometry(0.42, 0.065, 8, 24), mat.straw, 0, 0.06, 0, nest); rim.rotation.x = PI / 2; rim.scale.set(1, 1, 1.4);
@@ -319,7 +319,7 @@ export function buildManger58() {
 
   // ---------------------------------------------------------------- the yard: scattered hay, two small piles, fence and gate, apron stones
   { const g = strands(700, 29, (r) => { let x, z; do { x = -5 + r() * 10; z = -3.6 + r() * 5.4; } while (abs(x - 0.9) < 1.3 && z > -3.0); return [x, 0.008 + r() * 0.01, z, 0.2 + r() * 0.2, PI / 2 + (r() - 0.5) * 0.15, r() * 6.28, (r() - 0.5) * 0.15]; }); mesh(g, STRAW_M, 0, 0, 0, ST).castShadow = false; }
-  for (const [x, z, s, nm] of [[3.55, -2.7, 1, 'hayPileE'], [-5.0, -5.4, 0.9, 'hayPileW']]) { const hp = group(ST, x, 0, z, R() * 6); mesh(lump(0.5, 2, [1.1 * s, 0.5 * s, 0.9 * s], 700 + x, (c, nx, ny) => c.set('#c9a85b').lerp(col('#e6cc84'), 0.5 + 0.5 * ny + (R() - 0.5) * 0.2), 0.14), vcMat({ roughness: 1 }), 0, 0.08, 0, hp);
+  for (const [x, z, s, nm] of [[3.55, -2.7, 1, 'hayPileE'], [-5.0, -5.4, 0.9, 'hayPileW']]) { const hp = group(ST, x, 0, z, R() * 6); mesh(lump(0.5, 2, [1.1 * s, 0.5 * s, 0.9 * s], 700 + x, (c, nx, ny) => c.set('#c8b688').lerp(col('#e6d9b0'), 0.5 + 0.5 * ny + (R() - 0.5) * 0.2), 0.14), vcMat({ roughness: 1 }), 0, 0.08, 0, hp);
     hp.add(mesh(strands(280, 800 + x, (r) => { const a = r() * 6.28, d = r() * 0.5 * s; return [cos(a) * d, 0.12 + r() * 0.12 - d * 0.1, sin(a) * d, 0.28, (r() - 0.5) * 1.5, r() * 6.28, (r() - 0.5) * 1.5]; }), STRAW_M, 0, 0, 0)); ob(nm, x, z, 0.55, 0.3); }
   { const Z = 2.0; const post = (x, h = 0.98) => { bx(0.11, h, 0.11, oak, x, h / 2, Z, ST, { vertical: true, ry: R() * 0.4 }).rotation.z = (R() - 0.5) * 0.04; };
     for (const [a, b] of [[-5, -1.2], [1.2, 5]]) { const n = Math.round(abs(b - a) / 1.27); for (let i = 0; i <= n; i++) post(a + (b - a) * i / n); for (const y of [0.46, 0.84]) { const r = bx(b - a, 0.075, 0.05, oakD, (a + b) / 2, y, Z + 0.07, ST, { texel: 1.0, off: [R(), R()] }); r.rotation.z = (R() - 0.5) * 0.015; } obBox(`fence${a}`, a - 0.06, Z - 0.07, b + 0.06, Z + 0.1, 0.98); }
@@ -328,27 +328,31 @@ export function buildManger58() {
     S.gatePostLantern = lw; }
 
   // ---------------------------------------------------------------- lanterns: two fixed on the back posts, the hook on the lintel
-  const LW = [-2.1, 2.1].map((x) => { const l = lanternMesh(G, x, 1.5, -7.45, { s: 1 }); rod([x, 1.72, -7.5], [x, 1.72, -7.45], 0.01, iron, G); const pl = new THREE.PointLight('#ffe3b8', 0.75, 3.8, 1.7); pl.position.set(x, 1.62, -7.3); G.add(pl); return { ...l, pl }; });
+  const LW = [-2.1, 2.1].map((x) => { const l = lanternMesh(G, x, 1.5, -7.45, { s: 1 }); rod([x, 1.72, -7.5], [x, 1.72, -7.45], 0.01, iron, G); const pl = new THREE.PointLight('#ffe8c8', 0.75, 2.4, 2.0); pl.position.set(x, 1.62, -7.3); G.add(pl); return { ...l, pl }; });
   { // lantern hook on the lintel: a short chain from the beam and an iron hook
     const hk = group(ST, 1.6, 0, -3.5); for (let i = 0; i < 6; i++) { const lk = torus(0.014, 0.0045, iron, 0, 2.26 - i * 0.085, 0, hk, PI * 2, 8); lk.rotation.y = i % 2 ? PI / 2 : 0; lk.scale.set(1, 1.5, 1); }
     torus(0.04, 0.007, iron, 0, 1.76, 0, hk, PI * 1.35, 12).rotation.z = PI * 0.15; rod([1.6, 1.8, -3.5], [1.6, 1.74, -3.5], 0.007, iron, ST); }
 
   // ---------------------------------------------------------------- light props and glows
-  const fill = new THREE.PointLight('#fff6e6', 0.55, 9, 1.4); fill.position.set(0, 2.0, -5.6); G.add(fill); // soft near-white fill so the interior reads at night
-  const hayGlow = glow(G, 0, 0.84, -6.3, 2.2, '#ffe9bd', 0); hayGlow.scale.set(2.4, 1.1, 1);
-  const mangerLight = new THREE.PointLight('#fff0d2', 0, 4.2, 1.6); mangerLight.position.set(0, 1.1, -6.0); G.add(mangerLight);
+  const fill = new THREE.PointLight('#ffffff', 0.55, 9, 1.4); fill.position.set(0, 2.0, -5.6); G.add(fill); // soft near-white fill so the interior reads at night
+  const hayGlow = glow(G, 0, 0.84, -6.3, 2.2, '#fff4e0', 0); hayGlow.scale.set(2.4, 1.1, 1);
+  const mangerLight = new THREE.PointLight('#fffaf0', 0, 3.2, 1.8); mangerLight.position.set(0, 1.1, -6.0); G.add(mangerLight);
   const halo = glow(G, -0.3, 0.9, -6.52, 1.1, '#fff6dc', 0); halo.name = 'manger58_halo'; S.halo = halo; // soft halo behind the baby's head (west end)
 
   // props the stage places and the set drives: Joseph's hand lantern, the manger hay, the linen cloth, the gate leaf
   const prop = (name, x, y, z, ry = 0) => { const g = group(G, x, y, z, ry); g.name = `manger58_${name}`; S.props[name] = { group: g }; return S.props[name]; };
-  { const p = prop('lanternJoseph', 1.6, 1.70, -3.5); const l = lanternMesh(p.group, 0, -0.35, 0, { s: 1, handle: true, lit: 1 }); p.light = new THREE.PointLight('#ffe6bd', 0.7, 3.2, 1.6); p.light.position.set(0, -0.2, 0); p.group.add(p.light); p.group.light = p.light; p.lit = l.set; p.glass = l.glass; p.handleTop = 0; }
+  { const p = prop('lanternJoseph', 1.6, 1.70, -3.5); const l = lanternMesh(p.group, 0, -0.35, 0, { s: 1, handle: true, lit: 1 }); p.light = new THREE.PointLight('#ffe8c8', 0.7, 2.4, 2.0); p.light.position.set(0, -0.2, 0); p.group.add(p.light); p.group.light = p.light; p.lit = l.set; p.glass = l.glass; p.handleTop = 0; }
   { const p = prop('hayManger', 0, 0.5, -6.3); const g = p.group;
-    mesh(lump(0.5, 3, [1.0, 0.42, 0.42], 91, (c, nx, ny, nz) => c.set('#c4a458').lerp(col('#e9d58e'), clamp(0.35 + 0.4 * ny + (R() - 0.5) * 0.3)), 0.12), vcMat({ roughness: 1 }), 0, 0.03, 0, g);
+    mesh(lump(0.5, 3, [1.0, 0.42, 0.42], 91, (c, nx, ny, nz) => c.set('#cdb986').lerp(col('#ecdfb4'), clamp(0.35 + 0.4 * ny + (R() - 0.5) * 0.3)), 0.12), vcMat({ roughness: 1 }), 0, 0.03, 0, g);
     g.add(mesh(strands(650, 93, (r) => { const u = r() * 6.28, d = sqrt(r()); const x = cos(u) * d * 0.5, z = sin(u) * d * 0.2; const y = 0.2 * (1 - d * d * 0.7); return [x, y - 0.03 + r() * 0.05, z, 0.22, (r() - 0.5) * 1.4 + (z > 0.1 ? 0.4 : 0), r() * 6.28, (r() - 0.5) * 1.4]; }), STRAW_M, 0, 0, 0)).castShadow = false;
     p.level = (k) => { g.scale.y = 0.55 + 0.45 * clamp(k); }; p.level(1); }
-  { const p = prop('linenCloth', 0, 0, -6.3); const g = p.group; // woven cloth laid over the south rim: it hangs outside and folds a little inside
-    const cl = bx(0.8, 0.012, 0.16, mat.weave, 0.05, 0.652, 0.24, g, { texel: 0.3 }); cl.rotation.x = -0.05; const hang = bx(0.8, 0.28, 0.012, mat.weave, 0.05, 0.50, 0.345, g, { texel: 0.3 }); hang.rotation.x = 0.1;
-    bx(0.8, 0.02, 0.012, M('#d9caa6'), 0.05, 0.36, 0.352, g); for (let i = 0; i < 9; i++) bx(0.012, 0.03, 0.012, M('#d9caa6'), -0.31 + i * 0.09, 0.345, 0.355, g); }
+  { const p = prop('linenCloth', 0, 0, -6.3); const g = p.group; // a small folded woven cloth over the south rim only: 8 mm thick, a few cm hang each side, rim top 0.625, hay top 0.70 stays clear (inner flap ends z 0.232, hay reaches z 0.2)
+    const X = 0.30, W = 0.40; // clear of the baby's west end
+    bx(W, 0.008, 0.108, mat.weave, X, 0.634, 0.275, g, { texel: 0.3 });                                   // over the rim top (rim top 0.625)
+    const out = bx(W, 0.075, 0.008, mat.weave, X, 0.594, 0.3245, g, { texel: 0.3 }); out.rotation.x = 0.05; // outer hang, 7 cm
+    const inn = bx(W, 0.04, 0.008, mat.weave, X, 0.616, 0.2325, g, { texel: 0.3 }); inn.rotation.x = -0.05;   // inner fold, 4 cm
+    bx(W, 0.007, 0.009, M('#b49c70'), X, 0.620, 0.3255, g); bx(W, 0.007, 0.009, M('#b49c70'), X, 0.585, 0.3255, g);   // two woven stripes on the hang
+    for (let i = 0; i < 6; i++) bx(0.006, 0.014, 0.004, M('#e4d6b4'), X - W / 2 + 0.012 + i * 0.015, 0.557, 0.3285, g); }  // fringe tassels
   const gate = prop('gateLeaf', 1.2, 0, 2.0); gate.closed = 0; gate.openAngle = -rad(105);
   { const g = gate.group; // local -x is the leaf: hinge at the origin, 2.3 m, 0.9 high, opening inward (north) to heading 165 (a leaf at 30 deg would block the path)
     for (const y of [0.18, 0.5, 0.82]) bx(2.3, 0.075, 0.05, oakD, -1.2, y, 0.07, g, { texel: 1.0, off: [y, 0] }); for (const x of [-0.1, -2.3]) bx(0.09, 0.95, 0.07, oak, x, 0.47, 0.07, g, { vertical: true });

@@ -352,9 +352,9 @@ function shortsRegister() {
 // upload package folder: storage/media/shorts/<Rhyme name>/Short N - <name>/ (video + thumbnail + upload details notepad)
 function uploadPack(film, id) {
   const pretty = film.replace(/-/g, ' ').toLowerCase();
-  const rd = dirs(SHM).find((e) => e.isDirectory() && e.name !== film && e.name.toLowerCase() === pretty); if (!rd) return null;
-  const sd = dirs(path.join(SHM, rd.name)).find((e) => e.isDirectory() && new RegExp('^Short ' + id + ' - ').test(e.name)); if (!sd) return null;
-  const dir = path.join(SHM, rd.name, sd.name), fl = dirs(dir).filter((e) => e.isFile());
+  let base = null, rd = null; for (const st of ['final', 'preview', '']) { rd = dirs(path.join(SHM, st)).find((e) => (e.isDirectory() || e.isSymbolicLink()) && e.name !== film && e.name.toLowerCase() === pretty); if (rd) { base = path.join(SHM, st); break; } } if (!rd) return null;
+  const sd = dirs(path.join(base, rd.name)).find((e) => (e.isDirectory() || e.isSymbolicLink()) && new RegExp('^Short ' + id + ' - ').test(e.name)); if (!sd) return null;
+  const dir = path.join(base, rd.name, sd.name), fl = dirs(dir).filter((e) => e.isFile());
   const pick = (re) => fl.find((e) => re.test(e.name)); const vid = pick(/\.mp4$/i), th = pick(/thumbnail\.jpe?g$/i), tx = pick(/upload details\.txt$/i);
   const txt = tx ? rt(path.join(dir, tx.name)).replace(/\r/g, '') : '';
   const blk = (h) => (txt.match(new RegExp('^' + h + '[^\\n]*\\n-+\\n([\\s\\S]*?)\\n-{10,}', 'm')) || [])[1]?.trim() || '';

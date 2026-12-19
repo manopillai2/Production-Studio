@@ -1,0 +1,14 @@
+// v2-story: the posed surfaces of the lamb (lying) and the cow's head, from the skinned vertices (read-only)
+import { load61 } from '../../check.mjs';
+const { S, THREE } = await load61(); const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z); const cam = { position: V(0, 1.4, 2) };
+function verts(root) { const out = []; root.updateMatrixWorld(true); root.traverse((m) => { if (!m.isMesh || !m.geometry?.attributes?.position) return; const n = m.geometry.attributes.position.count; const v = V(); if (m.isSkinnedMesh) m.skeleton.update(); for (let i = 0; i < n; i++) { if (m.isSkinnedMesh) m.getVertexPosition(i, v); else v.fromBufferAttribute(m.geometry.attributes.position, i); v.applyMatrix4(m.matrixWorld); out.push(v.x, v.y, v.z); } }); return out; }
+for (const t of [212, 215, 217, 219]) { S.pose(t, cam); const P = verts(S.lamb.group); let lo = [9, 9, 9], hi = [-9, -9, -9]; for (let i = 0; i < P.length; i += 3) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], P[i + k]); hi[k] = Math.max(hi[k], P[i + k]); }
+  console.log('lamb', t, 'box', lo.map((x) => +x.toFixed(3)), hi.map((x) => +x.toFixed(3)), 'head', S.lamb.headPoint.toArray().map((x) => +x.toFixed(3)));
+  // top surface along x at z -6.15 +- 0.03
+  const row = []; for (let x = -2.35; x <= -1.65; x += 0.05) { let top = -1; for (let i = 0; i < P.length; i += 3) if (Math.abs(P[i] - x) < 0.02 && Math.abs(P[i + 2] - (-6.15)) < 0.04) top = Math.max(top, P[i + 1]); row.push(`${x.toFixed(2)}:${top.toFixed(3)}`); } console.log('  top y along x (z -6.15):', row.join(' '));
+  const colz = []; for (let z = -6.35; z <= -5.95; z += 0.05) { let top = -1; for (let i = 0; i < P.length; i += 3) if (Math.abs(P[i] - (-2.0)) < 0.03 && Math.abs(P[i + 2] - z) < 0.02) top = Math.max(top, P[i + 1]); colz.push(`${z.toFixed(2)}:${top.toFixed(3)}`); } console.log('  top y along z (x -2.0):', colz.join(' ')); }
+for (const t of [250, 251, 252, 253, 254, 255]) { S.pose(t, cam); const P = verts(S.cow.group); let best = []; for (let i = 0; i < P.length; i += 3) { if (P[i] < 2.4 && P[i + 1] > 0.6) best.push([P[i], P[i + 1], P[i + 2]]); } best.sort((a, b) => a[0] - b[0]);
+  const near = (x0, z0) => { let top = -1, bot = 9; for (const p of best) if (Math.abs(p[0] - x0) < 0.025 && Math.abs(p[2] - z0) < 0.025) { top = Math.max(top, p[1]); bot = Math.min(bot, p[1]); } return `${top.toFixed(2)}/${bot.toFixed(2)}`; };
+  console.log('cow', t, 'head', S.cow.headPoint.toArray().map((x) => +x.toFixed(3)), 'nose', S.cow.nosePoint.toArray().map((x) => +x.toFixed(3)), 'westmost', best.slice(0, 3).map((p) => p.map((x) => +x.toFixed(2)).join(',')).join(' | '));
+  const g = []; for (let x = 1.65; x <= 2.3; x += 0.1) for (let z = -6.95; z <= -6.55; z += 0.1) g.push(`(${x.toFixed(2)},${z.toFixed(2)})${near(x, z)}`); console.log('  top/bottom y grid:', g.join(' ')); }
+process.exit(0);

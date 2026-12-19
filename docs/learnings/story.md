@@ -201,3 +201,28 @@ Movement, faces, camera
 16. Cookies, gifts, bells, lanterns and baking things keep look, place and owner across cuts.
 17. Lip-sync, blinks and eye direction are validated on the final build.
 18. Framing never cuts people or hides an interaction.
+
+## Ep 58 v1: a lullaby with two identical verses (16 Dec 2026)
+- A lullaby sung four times needs the action to grow each pass, not repeat: the baby is laid down (pass 1), lifted and rocked (2), waves a tiny hand to his parents (3), and the star's light reaches the hay (4). Singer: Mary only, Joseph hums, so no lip-sync for him.
+- The cradle sits between the singer and the lens at the lay-down: the lens is on the north side so her face shows.
+
+## Ep 61 v2 (17 Dec 2026)
+
+User (item 5): "Reduce repetitive staging after 1:30. Introduce meaningful, gentle interactions using existing assets, such as presenting gifts, watching the baby, petting animals, praying and sitting quietly." Workstream log: projects/ep61-away-in-a-manger-v2/v2/LOG-story.md.
+
+- **Count body actions per 20 s, not shots.** The second half had 75 shots and plenty of camera variety, but from 3:19 to 4:49 nobody started a new action except one point, one tuck, one yawn and a wave. Before calling a half "staged", list every person's new body action per 20 s stretch. Each stretch needs at least one new action, and no gesture may repeat in two consecutive stretches.
+- **A shot title is not a performance.** Two shot titles ("Teo steps to the shelf", "hugs the toy and steps back") described actions that were never added to the timelines. Check every shot title against the timeline events before review.
+- **Gentle beats that read in a lullaby**, built from existing assets only: palms together with head bowed and eyes closed (hand IK + neck/head turn + blink weights); a child squatting and stroking a lying animal (captured squat held as a settle, then a stroke path on the animal's posed head); sitting down on the rug for the rest of the song (a captured floor sit played as one long act). Give each animal a reaction: it lifts its head to the child, flicks an ear and half-closes its eyes.
+- **Toddler scale changes contact.** A 0.75 m child's hanging hand is at a lying lamb's head height, so a half turn on the spot 20 cm from the lamb swings the hand into it. Make a quarter turn first, or stand further away. If an animal's face is at a child's face height, a reach to it crosses the child's own face. Have the animal lower its head to the child's chest instead.
+- **Looks at animals must aim at the posed head.** The cow and lamb groups stay at the world origin and the beasts move inside them, so a look at the group aimed 6.6 m away for the whole film. Pose the animals before the people's looks and hands, and look at their headPoint.
+- **Stateful aim, far target.** Manger58Beast aims its look from the previous frame's head, so a target 40 cm away fed back into a 2 Hz nod. Aim 3 m out along the same line instead.
+- **Gate the in-between frame.** The window tool (v2/story/win.mjs) scans 24 fps plus the halfway moment of each frame pair. The first pass of the new beats found 18 pairs that a 4 fps whole-film gate would mostly have missed.
+
+## Ep 61 draft-11 (17 Dec 2026)
+
+- **"Repetitive, same place" is fixed by a second place, not more gestures.** Draft-10 added a new gesture every 20 s and the user still called the second half repetitive: every shot was at the manger. Send the cast somewhere (the yard under the sky) and back, and give each 20 s stretch its own place, lens side and action (walk out, look up and point, walk back).
+- **Build an outing from walks the cast already made, reversed.** The arrival lanes (gate to front to marks) were already gate-clean; walking them backwards needs no new paths and keeps the people apart. Keep the singer and the baby at home so the lyric close-ups ("baby", "manger") still have their subject.
+- **People who stand side by side across the lens line hide each other.** Two children 0.8 m apart east-west read as one from the east or west; frame them from the north or south (here a low lens just inside the open front looking up at their faces against the sky).
+
+## Ep 64 v2 (18 Dec 2026)
+- The adult's purpose must be one visible job with a goal and an end action (Granny Rose = lamplighter: three lamps, walks Teo home, tucks him in, turns her lantern down). "Who is she and what is she doing" must be answerable from the stills alone.

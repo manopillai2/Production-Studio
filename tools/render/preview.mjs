@@ -15,6 +15,7 @@ import { MEDIA_DIR } from '../../server/src/paths.js';
 import { fingerprint, isPreviewSize } from '../../server/src/render-gate.js';
 import { gate as learningsGate, previews as deliveredPreviews } from '../learnings/lib.mjs';
 import { clippingGate } from '../checks/clipping/gate.mjs';
+import { motionQaGate } from '../checks/motion-qa/gate.mjs';
 
 const args = process.argv.slice(2); const ep = args[0];
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
@@ -48,6 +49,12 @@ const indexFile = path.join(cache, 'index.json');
     if (!c.ok) { console.error(`REFUSED: the clipping gate did not pass for episode ${ep} (nothing was rendered).\n${c.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(6); }
     console.log(`clipping gate: PASS (${c.report.counts.confirmed} confirmed findings, ${c.report.counts.hidden} hidden, ${c.report.counts.declaredContacts} declared contacts)`);
     for (const w of c.waivers) console.log(`  WAIVED clipping ${w.id}: shot ${w.shot}, ${w.when}, ${w.what}. Reason: ${w.reason}${w.approvedBy ? ` (approved by ${w.approvedBy})` : ''}`);
+    // HUMAN MOTION QA GATE (16 Dec 2026; docs/animation/QA.md): a film that declares humanMotion (projects/<ep>/motion-qa.json or a shot with
+    // setting.humanMotion / manger58Move: 'natural') needs a PASSING, complete, up-to-date motion-qa report (node tools/checks/motion-qa.mjs <ep>).
+    // Legacy films are not gated. A PASS is not an approval: the visual review checklist in the report still applies.
+    const mq = await motionQaGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+    if (!mq.ok) { console.error(`REFUSED: the motion QA gate did not pass for episode ${ep} (nothing was rendered).\n${mq.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(7); }
+    if (mq.required) console.log(`motion QA gate: PASS (${mq.report.counts.medium} medium, ${mq.report.counts.low} low findings; visual review still required: logs/motion-qa/episode-${ep}/report.md)`);
   }
   if (!process.argv.includes('--draft') && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
 }

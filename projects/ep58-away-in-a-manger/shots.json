@@ -6,7 +6,8 @@
   "start_override": 0,
   "end_override": 4.34,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -80,26 +81,27 @@
   "start_override": 4.34,
   "end_override": 10.19,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     1.8,
-     1.35,
-     4.6
+     1,
+     1.3,
+     0
     ],
     "look": [
-     -3.2,
-     1.2,
-     4.2
+     -1.4,
+     1.3,
+     4.1
     ],
-    "fov": 42,
+    "fov": 46,
     "look2": [
-     -2,
-     1.2,
-     3.7
+     0.2,
+     1.3,
+     2.7
     ]
    },
    "dof": "off",
@@ -154,7 +156,8 @@
   "start_override": 10.19,
   "end_override": 16.04,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -223,22 +226,23 @@
   "start_override": 16.04,
   "end_override": 18.43,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -3.4,
-     1.25,
-     -5.6
+     0.75,
+     1.2,
+     -4.7
     ],
     "look": [
-     0.1,
-     1.1,
-     -3.7
+     -0.33,
+     1.33,
+     0.18
     ],
-    "fov": 44
+    "fov": 30
    },
    "dof": 0.4,
    "transition": "cut"
@@ -252,7 +256,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -269,7 +273,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -292,22 +296,23 @@
   "start_override": 18.43,
   "end_override": 20.98,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.1,
-     1,
-     -4.3
+     -0.6,
+     0.9,
+     -7.4
     ],
     "look": [
-     0,
-     0.62,
-     -6.3
+     -0.47,
+     0.94,
+     -3.63
     ],
-    "fov": 38
+    "fov": 40
    },
    "dof": 0.4,
    "transition": "cut"
@@ -321,7 +326,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -338,7 +343,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -361,7 +366,8 @@
   "start_override": 20.98,
   "end_override": 26.12,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -369,7 +375,7 @@
     "from": [
      0.3,
      1.55,
-     -7.9
+     -7.85
     ],
     "look": [
      0.1,
@@ -390,7 +396,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -407,7 +413,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -436,22 +442,23 @@
   "start_override": 26.12,
   "end_override": 32.85,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.2,
-     1.05,
-     -4.2
+     -0.5,
+     1.35,
+     -7.85
     ],
     "look": [
-     -0.2,
-     0.8,
-     -6.2
+     -0.1,
+     1,
+     -5.9
     ],
-    "fov": 36
+    "fov": 46
    },
    "dof": 0.4,
    "transition": "cut"
@@ -465,7 +472,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -482,7 +489,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -505,7 +512,8 @@
   "start_override": 32.85,
   "end_override": 36.38,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -583,22 +591,23 @@
   "start_override": 36.38,
   "end_override": 41.28,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.9,
-     1.05,
-     -4.3
+     -0.6,
+     1.3,
+     -7.85
     ],
     "look": [
-     -0.3,
-     0.8,
-     -6.2
+     -0.1,
+     0.95,
+     -6
     ],
-    "fov": 34
+    "fov": 42
    },
    "dof": 0.4,
    "transition": "cut"
@@ -612,7 +621,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -629,7 +638,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -652,27 +661,23 @@
   "start_override": 41.28,
   "end_override": 47.19,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.2,
-     1.05,
-     -5.1
+     -0.1,
+     1.35,
+     -7.7
     ],
     "look": [
-     -0.3,
-     0.76,
-     -6.3
-    ],
-    "fov": 29,
-    "to": [
      -0.25,
-     1.03,
-     -5.4
-    ]
+     0.95,
+     -6.1
+    ],
+    "fov": 36
    },
    "dof": 1.2,
    "transition": "cut"
@@ -686,7 +691,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -703,7 +708,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -726,22 +731,23 @@
   "start_override": 47.19,
   "end_override": 54.54,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.6,
+     -0.55,
      1.2,
-     -2.3
+     -7.4
     ],
     "look": [
-     -0.4,
-     1.05,
-     -6.3
+     3.01,
+     1.38,
+     -3.9
     ],
-    "fov": 40
+    "fov": 56
    },
    "dof": 0.4,
    "transition": "cut"
@@ -755,7 +761,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -772,7 +778,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -795,22 +801,23 @@
   "start_override": 54.54,
   "end_override": 60.3,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
      -0.5,
-     1.05,
-     -5.1
+     1.4,
+     -7.7
     ],
     "look": [
-     -0.3,
-     0.76,
-     -6.3
+     -0.25,
+     0.95,
+     -6.1
     ],
-    "fov": 29
+    "fov": 36
    },
    "dof": 1.2,
    "transition": "cut"
@@ -824,7 +831,7 @@
      "i": 0.72
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -841,7 +848,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -865,7 +872,7 @@
        "i": 0.72
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -882,7 +889,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -906,7 +913,7 @@
        "i": 0.72
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -923,7 +930,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -947,7 +954,7 @@
        "i": 0.689
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -964,7 +971,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -989,22 +996,23 @@
   "start_override": 60.3,
   "end_override": 65,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.8,
-     1.1,
-     -4.3
+     -0.6,
+     1.25,
+     -7.85
     ],
     "look": [
-     -0.4,
-     0.95,
-     -6.2
+     -0.3,
+     1,
+     -6.1
     ],
-    "fov": 32
+    "fov": 40
    },
    "dof": 0.7,
    "transition": "cut"
@@ -1018,7 +1026,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -1035,7 +1043,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -1059,7 +1067,7 @@
        "i": 0.689
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -1076,7 +1084,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -1100,7 +1108,7 @@
        "i": 0.68
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -1117,7 +1125,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -1141,7 +1149,7 @@
        "i": 0.68
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.6,
        "pos": [
         0.7,
@@ -1158,7 +1166,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -1183,22 +1191,23 @@
   "start_override": 65,
   "end_override": 68.51,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.5,
-     1.3,
-     -4
+     0,
+     1.25,
+     -7.6
     ],
     "look": [
-     0,
-     0.95,
-     -6.1
+     0.2,
+     1,
+     -5.9
     ],
-    "fov": 34
+    "fov": 46
    },
    "dof": 0.7,
    "transition": "cut"
@@ -1212,7 +1221,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -1229,7 +1238,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -1252,7 +1261,8 @@
   "start_override": 68.51,
   "end_override": 72.44,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -1324,28 +1334,29 @@
   }
  },
  {
-  "title": "16 G Mary and Joseph sit in one frame",
+  "title": "16 G Mary and Joseph stand face to face by the manger, one frame",
   "line_from": 7,
   "line_to": 7,
   "start_override": 72.44,
   "end_override": 77.55,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.3,
-     1.3,
-     -2
+     1,
+     1.5,
+     -7.9
     ],
     "look": [
-     0,
-     0.9,
-     -6.3
+     0.1,
+     1.25,
+     -5.34
     ],
-    "fov": 39
+    "fov": 40
    },
    "dof": 0.4,
    "transition": "cut"
@@ -1359,7 +1370,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -1376,7 +1387,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -1399,22 +1410,23 @@
   "start_override": 77.55,
   "end_override": 80.74,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.1,
-     1.1,
-     -5
+     0,
+     1.25,
+     -3.6
     ],
     "look": [
      -0.3,
-     0.76,
+     0.8,
      -6.3
     ],
-    "fov": 29
+    "fov": 18
    },
    "dof": 1.2,
    "transition": "cut"
@@ -1428,7 +1440,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -1445,7 +1457,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -1468,7 +1480,8 @@
   "start_override": 80.74,
   "end_override": 83.5,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -1546,7 +1559,8 @@
   "start_override": 83.5,
   "end_override": 85.83,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -1615,22 +1629,23 @@
   "start_override": 85.83,
   "end_override": 94.44,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.8,
-     1.35,
-     1.2
+     -1.6,
+     0.9,
+     -7.4
     ],
     "look": [
-     0,
-     1,
-     -4.6
+     0.14,
+     1.3,
+     -5.05
     ],
-    "fov": 40
+    "fov": 50
    },
    "dof": 0.4,
    "transition": "cut"
@@ -1684,7 +1699,8 @@
   "start_override": 94.44,
   "end_override": 101.95,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -1753,7 +1769,8 @@
   "start_override": 101.95,
   "end_override": 104.3,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -1831,22 +1848,23 @@
   "start_override": 104.3,
   "end_override": 107.57,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     3.3,
-     1,
-     -5.6
+     -1,
+     1.1,
+     -7.8
     ],
     "look": [
-     -2,
-     0.75,
-     -5.2
+     -0.87,
+     0.89,
+     -4.59
     ],
-    "fov": 42
+    "fov": 44
    },
    "dof": 0.4,
    "transition": "cut"
@@ -1860,7 +1878,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -1877,7 +1895,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -1900,22 +1918,23 @@
   "start_override": 107.57,
   "end_override": 110.5,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -1.5,
+     -0.2,
      0.9,
-     -1
+     -7.4
     ],
     "look": [
-     -0.5,
-     0.8,
-     -4
+     -0.46,
+     1.09,
+     -4.48
     ],
-    "fov": 40
+    "fov": 50
    },
    "dof": 0.7,
    "transition": "cut"
@@ -1969,20 +1988,21 @@
   "start_override": 110.5,
   "end_override": 113.14,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.9,
-     1.3,
-     -2.3
+     0.2,
+     1.7,
+     -7.8
     ],
     "look": [
-     -2,
-     0.7,
-     -5
+     -0.83,
+     0.93,
+     -4.85
     ],
     "fov": 40
    },
@@ -1998,7 +2018,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2015,7 +2035,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2038,22 +2058,23 @@
   "start_override": 113.14,
   "end_override": 118.4,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.3,
-     1,
-     -3.9
+     0.95,
+     1.25,
+     -8.1
     ],
     "look": [
-     -1.3,
-     0.75,
-     -5.5
+     -1.05,
+     0.9,
+     -4.64
     ],
-    "fov": 40
+    "fov": 30
    },
    "dof": 0.7,
    "transition": "cut"
@@ -2067,7 +2088,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2084,7 +2105,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2107,22 +2128,23 @@
   "start_override": 118.4,
   "end_override": 123.44,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
-     1.2,
-     -2.3
+     0.2,
+     1.1,
+     -8.2
     ],
     "look": [
-     -0.4,
-     1.05,
-     -6.3
+     0.85,
+     1.1,
+     -5.92
     ],
-    "fov": 40
+    "fov": 56
    },
    "dof": 0.4,
    "transition": "cut"
@@ -2136,7 +2158,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2153,7 +2175,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2176,22 +2198,23 @@
   "start_override": 123.44,
   "end_override": 130.19,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.4,
-     1.05,
-     -5
+     -0.55,
+     1.35,
+     -7.75
     ],
     "look": [
      -0.3,
-     0.76,
+     0.8,
      -6.3
     ],
-    "fov": 30
+    "fov": 24
    },
    "dof": 1.2,
    "transition": "cut"
@@ -2205,7 +2228,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2222,7 +2245,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2245,22 +2268,23 @@
   "start_override": 130.19,
   "end_override": 134.08,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.2,
-     1.3,
-     -0.6
+     -1.6,
+     0.9,
+     -8
     ],
     "look": [
-     -0.3,
-     0.9,
-     -6
+     -0.58,
+     0.89,
+     -5.77
     ],
-    "fov": 38
+    "fov": 65.5
    },
    "dof": 0.4,
    "transition": "cut"
@@ -2274,7 +2298,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2291,7 +2315,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2314,20 +2338,21 @@
   "start_override": 134.08,
   "end_override": 138.39,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -1.2,
-     1.3,
-     -1.8
+     0,
+     0.9,
+     -8
     ],
     "look": [
-     0.2,
-     0.95,
-     -5.6
+     -0.48,
+     1.29,
+     -4.98
     ],
     "fov": 40
    },
@@ -2343,7 +2368,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2360,7 +2385,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2383,7 +2408,8 @@
   "start_override": 138.39,
   "end_override": 142,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -2455,28 +2481,29 @@
   }
  },
  {
-  "title": "32 M Mary rocks the manger edge; Joseph sits",
+  "title": "32 M Mary rocks the manger edge; Joseph stands by her",
   "line_from": 15,
   "line_to": 15,
   "start_override": 142,
   "end_override": 146.81,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.1,
-     1,
-     -4.3
+     -0.3,
+     1.2,
+     -7.7
     ],
     "look": [
-     -0.5,
-     0.8,
-     -6.1
+     0.1,
+     1,
+     -5.6
     ],
-    "fov": 34
+    "fov": 44
    },
    "dof": 0.4,
    "transition": "cut"
@@ -2490,7 +2517,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2507,7 +2534,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2530,22 +2557,23 @@
   "start_override": 146.81,
   "end_override": 150.7,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
-     1.05,
-     -5
+     0.6,
+     1.7,
+     -8
     ],
     "look": [
-     -0.3,
-     0.76,
-     -6.3
+     -0.8,
+     0.84,
+     -5.58
     ],
-    "fov": 29
+    "fov": 36
    },
    "dof": 1.2,
    "transition": "cut"
@@ -2559,7 +2587,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2576,7 +2604,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2599,22 +2627,23 @@
   "start_override": 150.7,
   "end_override": 155.85,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.1,
-     1.05,
-     -4.2
+     -2.6,
+     0.9,
+     -7.4
     ],
     "look": [
-     -0.5,
-     0.85,
-     -6.2
+     -0.28,
+     0.97,
+     -5.92
     ],
-    "fov": 34
+    "fov": 36
    },
    "dof": 0.4,
    "transition": "cut"
@@ -2628,7 +2657,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2645,7 +2674,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2662,28 +2691,29 @@
   }
  },
  {
-  "title": "35 G Mary turns and sits with him, his face rolled to the lens",
+  "title": "35 G Mary turns with him in her arms, his face rolled to the lens",
   "line_from": 16,
   "line_to": 16,
   "start_override": 155.85,
   "end_override": 159.8,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.5,
-     1.25,
-     -2.6
+     -0.4,
+     0.9,
+     -3.2
     ],
     "look": [
-     -0.8,
-     0.95,
-     -5.8
+     -1.17,
+     1.05,
+     -5.15
     ],
-    "fov": 38
+    "fov": 48
    },
    "dof": 0.4,
    "transition": "cut"
@@ -2697,7 +2727,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2714,7 +2744,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2737,22 +2767,23 @@
   "start_override": 159.8,
   "end_override": 163.12,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
-     1.05,
-     -4.1
+     0.45,
+     1.2,
+     -7.85
     ],
     "look": [
-     -1.55,
-     0.98,
-     -5.55
+     -0.8,
+     1,
+     -5.5
     ],
-    "fov": 29
+    "fov": 36
    },
    "dof": 1.3,
    "transition": "cut"
@@ -2766,7 +2797,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2783,7 +2814,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2806,22 +2837,23 @@
   "start_override": 163.12,
   "end_override": 166.86,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.5,
-     1.15,
-     -4.6
+     1.4,
+     0.9,
+     -8
     ],
     "look": [
-     -1.45,
-     0.9,
-     -5.4
+     -0.78,
+     1.06,
+     -5.56
     ],
-    "fov": 30
+    "fov": 32
    },
    "dof": 1.2,
    "transition": "cut"
@@ -2835,7 +2867,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -2852,7 +2884,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -2875,7 +2907,8 @@
   "start_override": 166.86,
   "end_override": 171.68,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -2953,20 +2986,21 @@
   "start_override": 171.68,
   "end_override": 174.54,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0,
+     -0.3,
      1.3,
-     -3.1
+     -3.6
     ],
     "look": [
      1,
      1.55,
-     -1.6
+     -1.7
     ],
     "fov": 29
    },
@@ -3022,7 +3056,8 @@
   "start_override": 174.54,
   "end_override": 177,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -3094,28 +3129,29 @@
   }
  },
  {
-  "title": "41 M Joseph enters from frame right and sits; the baby watches his mother",
+  "title": "41 M Joseph walks in from the yard and stands by her; the baby watches his mother",
   "line_from": 19,
   "line_to": 19,
   "start_override": 177,
   "end_override": 183.54,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.2,
-     1.15,
-     -2.2
+     -0.55,
+     1.2,
+     -7.55
     ],
     "look": [
-     0,
+     0.2,
      0.95,
-     -5.7
+     -4.6
     ],
-    "fov": 42
+    "fov": 50
    },
    "dof": 0.4,
    "transition": "cut"
@@ -3129,7 +3165,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3146,7 +3182,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3169,22 +3205,23 @@
   "start_override": 183.54,
   "end_override": 189.25,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.9,
+     0,
      1.2,
-     -2.3
+     -7.85
     ],
     "look": [
-     -0.4,
-     1.05,
-     -6.3
+     1.59,
+     0.88,
+     -3.12
     ],
-    "fov": 40
+    "fov": 56
    },
    "dof": 0.4,
    "transition": "cut"
@@ -3198,7 +3235,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3215,7 +3252,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3238,22 +3275,23 @@
   "start_override": 189.25,
   "end_override": 192.44,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
-     1.1,
-     -4.5
+     0.2,
+     1.25,
+     -7.4
     ],
     "look": [
-     -1.45,
+     -0.7,
      0.85,
-     -5.35
+     -5.6
     ],
-    "fov": 29
+    "fov": 32
    },
    "dof": 1.2,
    "transition": "cut"
@@ -3267,7 +3305,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3284,7 +3322,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3307,22 +3345,23 @@
   "start_override": 192.44,
   "end_override": 199.62,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.5,
-     1.3,
-     -3.6
+     -0.6,
+     1.2,
+     -7.55
     ],
     "look": [
-     -1,
-     1.1,
-     -5.6
+     -0.45,
+     0.95,
+     -5.5
     ],
-    "fov": 32
+    "fov": 38
    },
    "dof": 0.7,
    "transition": "cut"
@@ -3336,7 +3375,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3353,7 +3392,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3376,22 +3415,23 @@
   "start_override": 199.62,
   "end_override": 203.56,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.6,
-     1.1,
-     -3.9
+     -0.45,
+     1.2,
+     -7.4
     ],
     "look": [
-     -1.5,
-     0.95,
-     -5.4
+     -1.2,
+     1,
+     -5.5
     ],
-    "fov": 28
+    "fov": 30
    },
    "dof": 1.3,
    "transition": "cut"
@@ -3405,7 +3445,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3422,7 +3462,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3445,20 +3485,21 @@
   "start_override": 203.56,
   "end_override": 207.52,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.3,
-     0.8,
-     -2
+     3,
+     1.3,
+     -6.3
     ],
     "look": [
-     0,
-     1,
-     -5.5
+     0.2,
+     1.3,
+     -5
     ],
     "fov": 40
    },
@@ -3474,7 +3515,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3491,7 +3532,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3514,22 +3555,23 @@
   "start_override": 207.52,
   "end_override": 213.93,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.2,
-     1.05,
-     -4.2
+     0,
+     1.2,
+     -7.85
     ],
     "look": [
-     -0.4,
-     0.85,
-     -6.1
+     -0.1,
+     0.95,
+     -5.9
     ],
-    "fov": 34
+    "fov": 44
    },
    "dof": 0.4,
    "transition": "cut"
@@ -3543,7 +3585,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3560,7 +3602,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3583,22 +3625,23 @@
   "start_override": 213.93,
   "end_override": 216.69,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.7,
-     1.1,
-     -1.4
+     -2.6,
+     1.3,
+     -7.4
     ],
     "look": [
-     -0.3,
-     0.8,
-     -5.8
+     -0.76,
+     0.81,
+     -5.46
     ],
-    "fov": 42
+    "fov": 56
    },
    "dof": 0.4,
    "transition": "cut"
@@ -3612,7 +3655,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3629,7 +3672,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3652,7 +3695,8 @@
   "start_override": 216.69,
   "end_override": 224.72,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -3686,7 +3730,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3703,7 +3747,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3726,27 +3770,23 @@
   "start_override": 224.72,
   "end_override": 233.01,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.5,
-     1.05,
-     -5
+     -0.1,
+     1.35,
+     -7.7
     ],
     "look": [
-     -0.3,
-     0.76,
-     -6.3
+     -0.25,
+     0.95,
+     -6.1
     ],
-    "fov": 30,
-    "to": [
-     -0.45,
-     1.05,
-     -5.1
-    ]
+    "fov": 36
    },
    "dof": 1.2,
    "transition": "cut"
@@ -3760,7 +3800,7 @@
      "i": 0.68
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.6,
      "pos": [
       0.7,
@@ -3777,7 +3817,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -3800,7 +3840,8 @@
   "start_override": 233.01,
   "end_override": 236.9,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -4080,22 +4121,23 @@
   "start_override": 236.9,
   "end_override": 240.72,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     0.5,
-     1.25,
-     -2.2
+     -3,
+     1.35,
+     -4.85
     ],
     "look": [
-     0,
-     0.85,
-     -5.8
+     1.68,
+     0.92,
+     -6.54
     ],
-    "fov": 40
+    "fov": 39
    },
    "dof": 0.4,
    "transition": "cut"
@@ -4109,7 +4151,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4126,7 +4168,7 @@
    },
    "grade": {
     "exposure": 1.02,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4155,22 +4197,23 @@
   "start_override": 240.72,
   "end_override": 244.38,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.1,
-     1.05,
-     -4.3
+     -0.15,
+     1.2,
+     -7.85
     ],
     "look": [
-     -0.45,
+     -0.4,
      0.9,
-     -6
+     -5.6
     ],
-    "fov": 36
+    "fov": 46
    },
    "dof": 0.4,
    "transition": "cut"
@@ -4184,7 +4227,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4201,7 +4244,7 @@
    },
    "grade": {
     "exposure": 1.059,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4225,7 +4268,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4242,7 +4285,7 @@
      },
      "grade": {
       "exposure": 1.02,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4266,7 +4309,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4283,7 +4326,7 @@
      },
      "grade": {
       "exposure": 1.06,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4307,7 +4350,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4324,7 +4367,7 @@
      },
      "grade": {
       "exposure": 1.054,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4349,7 +4392,8 @@
   "start_override": 244.38,
   "end_override": 248.16,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -4378,7 +4422,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4395,7 +4439,7 @@
    },
    "grade": {
     "exposure": 1.049,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4419,7 +4463,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4436,7 +4480,7 @@
      },
      "grade": {
       "exposure": 1.054,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4460,7 +4504,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4477,7 +4521,7 @@
      },
      "grade": {
       "exposure": 1.044,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4502,22 +4546,23 @@
   "start_override": 248.16,
   "end_override": 254.41,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
+     -0.6,
      1.2,
-     -2.3
+     -7.55
     ],
     "look": [
-     -0.4,
-     1.05,
-     -6.3
+     2.06,
+     1.33,
+     -3.32
     ],
-    "fov": 40
+    "fov": 56
    },
    "dof": 0.4,
    "transition": "cut"
@@ -4531,7 +4576,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4548,7 +4593,7 @@
    },
    "grade": {
     "exposure": 1.036,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4572,7 +4617,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4589,7 +4634,7 @@
      },
      "grade": {
       "exposure": 1.044,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4613,7 +4658,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4630,7 +4675,7 @@
      },
      "grade": {
       "exposure": 1.028,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4655,22 +4700,23 @@
   "start_override": 254.41,
   "end_override": 259.1,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.4,
-     1.05,
-     -5
+     0.1,
+     1.25,
+     -3.6
     ],
     "look": [
      -0.3,
-     0.76,
+     0.8,
      -6.3
     ],
-    "fov": 29
+    "fov": 18
    },
    "dof": 1.2,
    "transition": "cut"
@@ -4684,7 +4730,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4701,7 +4747,7 @@
    },
    "grade": {
     "exposure": 1.022,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4725,7 +4771,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4742,7 +4788,7 @@
      },
      "grade": {
       "exposure": 1.028,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4766,7 +4812,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4783,7 +4829,7 @@
      },
      "grade": {
       "exposure": 1.015,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4808,22 +4854,23 @@
   "start_override": 259.1,
   "end_override": 265.13,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.4,
-     1.15,
-     -4.3
+     -0.55,
+     1.25,
+     -7.8
     ],
     "look": [
-     -1,
-     0.95,
-     -5.95
+     -0.3,
+     1.05,
+     -5.7
     ],
-    "fov": 36
+    "fov": 44
    },
    "dof": 0.7,
    "transition": "cut"
@@ -4837,7 +4884,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#fffbf6",
+     "color": "#ffffff",
      "i": 1.72,
      "pos": [
       0.7,
@@ -4854,7 +4901,7 @@
    },
    "grade": {
     "exposure": 1.008,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -4878,7 +4925,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#fffbf6",
+       "color": "#ffffff",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4895,7 +4942,7 @@
      },
      "grade": {
       "exposure": 1.015,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4919,7 +4966,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#FFFBF6",
+       "color": "#FFFFFF",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4936,7 +4983,7 @@
      },
      "grade": {
       "exposure": 1,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -4960,7 +5007,7 @@
        "i": 0.8
       },
       "sun": {
-       "color": "#FFFBF6",
+       "color": "#FFFFFF",
        "i": 1.72,
        "pos": [
         0.7,
@@ -4977,7 +5024,7 @@
      },
      "grade": {
       "exposure": 1,
-      "sat": 1.1,
+      "sat": 1.02,
       "contrast": 1.05,
       "temp": 0,
       "shadows": "#000000",
@@ -5002,22 +5049,23 @@
   "start_override": 265.13,
   "end_override": 270.22,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.9,
-     1.3,
-     -3.4
+     0,
+     1.5,
+     -7.7
     ],
     "look": [
-     -1,
-     1.1,
-     -5.6
+     -0.5,
+     1,
+     -5.8
     ],
-    "fov": 32
+    "fov": 36
    },
    "dof": 0.7,
    "transition": "cut"
@@ -5031,7 +5079,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#FFFBF6",
+     "color": "#FFFFFF",
      "i": 1.72,
      "pos": [
       0.7,
@@ -5048,7 +5096,7 @@
    },
    "grade": {
     "exposure": 1,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -5071,7 +5119,8 @@
   "start_override": 270.22,
   "end_override": 273.74,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
@@ -5301,22 +5350,23 @@
   "start_override": 273.74,
   "end_override": 278.15,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -2.5,
-     1.5,
-     -2.8
+     -8.5,
+     2,
+     6
     ],
     "look": [
-     -10.5,
-     2,
-     11.5
+     -11.8,
+     1.8,
+     10
     ],
-    "fov": 40
+    "fov": 44
    },
    "dof": "off",
    "transition": "cut"
@@ -5495,19 +5545,20 @@
   "start_override": 278.15,
   "end_override": 283.54,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -1,
-     2.4,
-     -2.2
+     -6,
+     2,
+     12.5
     ],
     "look": [
      -40,
-     4,
+     4.5,
      45
     ],
     "fov": 42
@@ -5689,22 +5740,23 @@
   "start_override": 283.54,
   "end_override": 285.54,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
-     -0.3,
-     1.1,
-     -3.3
+     -0.45,
+     1.2,
+     -7.85
     ],
     "look": [
-     -1.4,
-     1,
-     -5.5
+     -0.04,
+     0.49,
+     -2.47
     ],
-    "fov": 34
+    "fov": 55
    },
    "dof": 0.4,
    "transition": "cut"
@@ -5718,7 +5770,7 @@
      "i": 0.8
     },
     "sun": {
-     "color": "#FFFBF6",
+     "color": "#FFFFFF",
      "i": 1.72,
      "pos": [
       0.7,
@@ -5735,7 +5787,7 @@
    },
    "grade": {
     "exposure": 1,
-    "sat": 1.1,
+    "sat": 1.02,
     "contrast": 1.05,
     "temp": 0,
     "shadows": "#000000",
@@ -5758,32 +5810,34 @@
   "start_override": 285.54,
   "end_override": 288.92,
   "setting": {
-   "manger58": true
+   "manger58": true,
+   "manger58Move": "natural"
   },
   "actors": [],
   "camera": {
    "toy": {
     "from": [
      0.3,
-     1.5,
-     1.2
+     1.3,
+     7.5
     ],
     "look": [
      0,
-     1.5,
+     2,
      -6
     ],
-    "fov": 40,
+    "fov": 50,
     "to": [
      0.3,
-     4.5,
-     3.2
+     2.5,
+     4.5
     ],
     "look2": [
      0,
-     6,
-     -7
-    ]
+     7.6,
+     -5.5
+    ],
+    "fov2": 48
    },
    "dof": "off",
    "transition": "cut"

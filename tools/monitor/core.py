@@ -246,11 +246,13 @@ def cpu_percent():
 def gpu():
     try:
         out = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used,memory.total",
-                              "--format=csv,noheader,nounits"], capture_output=True, text=True,
-                             timeout=5, creationflags=NO_WINDOW).stdout.splitlines()[0]
+                              "--format=csv,noheader,nounits"], capture_output=True, text=True, stdin=subprocess.DEVNULL,
+                             timeout=20, creationflags=NO_WINDOW).stdout.splitlines()[0]
         util, used, total = (float(x) for x in out.split(","))
         return {"util": util, "vram": 100 * used / total}
-    except Exception:
+    except Exception as e:
+        append_log(os.path.join(os.path.dirname(os.path.abspath(__file__)), "monitor.log"),
+                   f"{time.strftime('%Y-%m-%d %H:%M:%S')} GPU read failed: {type(e).__name__}: {e}")
         return None
 
 

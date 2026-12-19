@@ -1,0 +1,15 @@
+# Ep 61 v2 correction pass: shared context for every workstream (17 Dec 2026)
+
+Project root: C:\Users\manop\OneDrive\Desktop\Projects\Bunny Meadow (work only there). Read CLAUDE.md first, then projects/ep61-away-in-a-manger-v2/BUILD-CONTRACT.md, HUMAN-MOTION-RULES.md, v2/USER-FEEDBACK-v1.md (the user's words, the brief for everything), docs/learnings/INDEX.md.
+
+State: preview-v1 delivered (v2/BEFORE-preview-v1.mp4 is the "before"; 640x360, 24 fps, 288.96 s, 75 shots). Real clipping gate PASS (0 visible) at 1.5 cm thresholds. The user now wants a comprehensive correction pass and ONE next low-resolution working preview. Keep characters, environments, music, lyrics, storyline. No new Meshy calls, no new assets unless unavoidable, no 4K, no publishing.
+
+Rules that bind every workstream:
+- Never damp mocap / never just reduce speed or amplitude (HUMAN-MOTION rule 2). Fix biomechanics (foot planting, weight transfer, knee/hip/shoulder/elbow articulation, anticipation, follow-through), report played-vs-raw amplitude ratios.
+- Verification before "fixed": measure before and after with real tools (check.mjs --gate, amplitude.mjs, check-clipping results in logs/clipping/episode-61/report.md, your own measurement scripts) and 12 fps strips you can see only after a render, which YOU CANNOT DO: do not run vite, preview.mjs, check-clipping.mjs or start servers (the lead builds/renders and shares one server with another session). Use the replica tools (check.mjs --gate) and write your own geometric measurement scripts; say clearly what is only predicted.
+- Dated backups before every edit (suffix .bak-2026-12-17-v2-<stream>). Backups of the v1 state exist in projects/ep61-away-in-a-manger-v2/backups/v2-start/.
+- Several streams work at once. Manger61.js is shared: prefer NEW files for new systems (Manger61Gait.js, Manger61Baby.js, Manger61Gaze.js ...), and in shared files use small exact-match edits, re-reading the region right before each edit, touching only your own tables/functions, marking your code with a comment "v2-<stream>". Never rewrite a whole shared file. Do not edit another stream's files.
+- Do NOT edit clipping-contacts.json (blocked by auto mode); list contacts you believe are genuine for the lead to put to the user.
+- Record every confirmed issue with: id, time range (m:ss, shot), what was wrong, the cause, the fix, the before and after measurement, and anything still unresolved, in v2/LOG-<stream>.md (timestamped, machine-readable-ish markdown table). Also list NEW issues you discover that the user did not name. The lead assembles the before/after report from these logs.
+- Learnings: write the lessons for your stream as short entries into docs/learnings/<topic>.md appended under a "## Ep 61 v2 (17 Dec 2026)" heading in the matching topic file (movement.md, faces.md or similar, existing names only; check ls docs/learnings). Do NOT edit INDEX.md (60-rule limit, the lead does).
+- Final report to the lead: honest, before/after numbers, what you could not verify, files changed, backups, what the lead must watch in the strips.

@@ -41,5 +41,10 @@ const bad = docs.filter(([, t]) => /Bunny Meadow Rhymes/i.test(t)).map(([f]) => 
   const c = await clippingGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
   ok('clipping gate: zero confirmed clipping, report current (node tools/checks/check-clipping.mjs <ep>)', c.ok, c.ok ? `${c.waivers.length} waiver(s)${c.waivers.length ? ': ' + c.waivers.map((w) => `${w.id} (${w.reason})`).join('; ') : ''}` : c.problems.join('; '));
 }
+{ // v2-validation (ep 61 v2, 17 Dec 2026): V1 validation (movement, feet, clipping, attachment, gaze, animals, faces, contact). Mandatory
+  // films must PASS/WARN with a current report; advisory films with an adapter need a current report; legacy films: n/a.
+  const { v1ValidationGate } = await import('./v1-validation/gate.mjs'); const g = await v1ValidationGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+  ok(`V1 validation${g.required ? ' (mandatory)' : g.applies ? ' (advisory, current report)' : ' (n/a: no adapter)'} (node tools/checks/v1-validation.mjs <ep>)`, g.ok, g.ok ? (g.advisory || g.note || `${g.report?.status ?? ''}`) : g.problems.join('; '));
+}
 for (const [s, n, note] of res) console.log(`${s}  ${n}${note ? `  (${note})` : ''}`);
 process.exitCode = res.some(([s]) => s === 'FAIL') ? 1 : 0;

@@ -109,3 +109,21 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **A film shot title is not proof of what is visible:** ep 56 shot "a robin lands on the hood" shows no robin; captions and titles were rewritten after looking at the frames.
 - **Vertical thumbnails can be cropped from the approved 4K film** (captions sit below a 1900 px crop), so no extra high-resolution engine render is needed.
 - Clamp each caption line to the next line's start, or two lines draw over each other.
+
+## Ep 57 We Wish You a Merry Christmas and ep 1 Little by Little: 10 Shorts previews (16 Dec 2026)
+- **Vite dev server (5173) reloads the page whenever another session edits `client/src`**, which kills the engine mid-render (`Cannot read properties of undefined (reading 'setSize')`, 5 min wait per attempt). For ep 1 use the built client through the API (`STUDIO_URL=http://localhost:5175`); ep 57 worked on the dev server.
+- **The SRT line END decides the range end, not its start:** the first ep 57 chorus was cut 1 s early (line 8 dropped). Print the lyric-line count and compare with the lines you expect.
+- **Verify the vertical framing with a probe sheet per Short** (`build-ep57-1.mjs <ep> <id> --probe`: 3 frames per shot, 270x480 tiles) before rendering: the aim point `cy` moves the VIEW (larger = subjects move up); wide shots with subjects in the top third need a smaller cy.
+- Skip scenic shots (ep 57 shot 12 "the first star") when choosing ranges: end the Short on the phrase before.
+- Film audio = the approved master mp3 (ep 1: `episode/1/...Twinkle_1_.mp3`, 147.6 s; ep 57 mp3, 184.8 s); film time = scene + 5 s for both.
+- Web search (16 Dec) found no kids' Shorts titles for these songs; competing kids' versions use "Sing and Dance / Christmas Carols".
+
+- **Ep 57 / ep 1 4K (16 Dec 2026, user: "proceed with 4k")**: `FOURK=1 build-ep57-1.mjs <ep> <id>` (approved words in `shorts-ep57.json` / `shorts-ep1.json`), 80-150 s of engine frames + ~3 min encode per Short, 62-146 MB; ten Shorts in about 70 min run one at a time. Frames stay in `%LOCALAPPDATA%\Temp\bm-shorts-ep*-4k`. Ep 1 still needs the retry (first page load fails once). Share copy: 7.5 Mbps 1080x1920 via ffmpeg.
+
+## Ep 61 Away in a Manger (The Garden Children): 5 Shorts previews (18 Dec 2026)
+- **Ranges for a film that sings the same 8 lines four times:** choose by what is ON SCREEN per repeat (gifts, lamb, kitten, prayer, dawn), not by the lyric; lyrics repeat across Shorts but each Short shows a different beat. Skip repeats whose shots are scenic (star over stable, lanterns, village waking).
+- **Per-shot framing needs an empirical round on a probe sheet:** the aim formula from the 16:9 grid put subjects too high (cy), and wide shots at zoom 0.55 gave a huge empty floor. First pass of 25 shots: ~10 needed a change; second pass fixed the rest. Rule of thumb that held: subjects must sit above y ~60 % of the portrait frame (the caption band is 61-76 %); lower cy to move content DOWN, raise to move it up.
+- **A lyric line can start inside a no-character "break" shot** (Short 3: 0.9 s of fence before the gift). Cutting later drops the first words, so it was kept and flagged.
+- **Tooling:** `build-ep61.mjs` = `build-ep57-1.mjs` with 61 allowed; times.json for `--probe` comes straight from the episode's `shots.json` (start_override/end_override, scene seconds; film = scene + 5); the private studio on :5198 with `client/dist-manger` served the render (74 shots, 540x960); one Short renders in about 60-90 s. A background loop prints output only when each Short ends.
+- **ffmpeg here has no `-vsync`; drawtext fontfile path needs `C\\\\:` through bash** (skipped labels instead).
+- **Ep 61 4K (18 Dec 2026, user: "proceed with 4k")**: `FOURK=1 STUDIO_URL=http://localhost:5198 node projects/shorts-bunny-meadow/build-ep61.mjs 61 <id>` (approved words in `shorts-ep61.json`), about 3.5 min per Short, 43-53 MB, bright on the first try (`_applyHq` already in the builder). Packaging: `make-package-ep61.py` (4K + 7.5 Mbps share copy + thumbnail cropped from the 4K film + upload details, CRLF). When the user sends the film's YouTube link, check it with the oembed title and put it in every description.

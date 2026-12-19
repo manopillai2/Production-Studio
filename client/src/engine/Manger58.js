@@ -10,7 +10,7 @@ import { loadGLTF } from './three-common.js';
 import { mouthTrackVoice } from './Nick12Mouth.js';
 import { environmentWhite } from './Bells6White.js';
 import { palmLevel } from './Nick12Hands.js';
-import { measureBody, clearTarget, rigHands, reachPalm, palmAt, grip as curl, measureMore } from './Manger58Hands.js';
+import { measureBody, clearTarget, depthIn, rigHands, reachPalm, palmAt, grip as curl, measureMore, forearmClear } from './Manger58Hands.js';
 import { buildManger58 } from './Manger58Set.js';
 import { Manger58Baby } from './Manger58Baby.js';
 import { Manger58Beast } from './Manger58Beast.js';
@@ -39,17 +39,19 @@ export const MARKS = {
 };
 // Mary lays and lifts the baby from the south side of the manger (her arm is 0.50 m: the plan's MM is 0.95 m from the far grip), facing north-ish
 export const ML = [-0.20, -5.70, 175];
-export const JBESIDE = [-0.80, -5.38]; const JCLIMAX = [-0.38, -5.52]; // amendment 4: Joseph beside Mary (>= 0.6 m from MM); he faces the baby (-75) or the manger (147)
-const GATE_STAND = [0.65, 2.55];
+export const JBESIDE = [0.15, -5.34]; const JCLIMAX = [-0.05, -5.38]; // amendment 4: Joseph beside Mary (>= 0.6 m from MM); he faces the baby (-75) or the manger (147)
+const GATE_STAND = [0.15, 4.1]; const JHOOK = [1.05, -3.3];
 const STAR = [0, 12.5, -7];
 const MANGER_BABY = { x: -0.045, y: 0.70, z: -6.3 }; // origin of the swaddle when laid (creatures-NOTES)
-const SWADDLE_TOP = 0.18; const RIM_Y = 0.655; const HOOK = [1.6, 1.70, -3.5];
+const SWADDLE_TOP = 0.215; const RIM_Y = 0.705; const HOOK = [1.6, 1.70, -3.5];
 const SEATS = { // sit [a, b], stand [c, d]; walks end at the FRONT point of the seat (a thigh ahead): the pelvis slides back onto the seat while the feet stay planted
   mary: [{ a: 72.6, b: 74.6, c: 134.4, d: 136.2 }, { a: 159.0, b: 161.0, c: 205.6, d: 207.2 }, { a: 219.1, b: 221.1, c: 224.6, d: 226.4 }, { a: 241.2, b: 243.2, c: 259.0, d: 260.8 }, { a: 277.3, b: 279.3, c: 9999, d: 10000 }],
   joseph: [{ a: 74.8, b: 76.8, c: 86.0, d: 88.0 }, { a: 141.0, b: 143.0, c: 157.2, d: 158.9 }, { a: 182.2, b: 184.2, c: 189.0, d: 190.8 }, { a: 208.9, b: 210.9, c: 257.2, d: 259.0 }, { a: 280.3, b: 282.3, c: 9999, d: 10000 }],
 };
 const SEAT_AT = { mary: 'MB', joseph: 'JS' }; const SEAT_TOP = { mary: 0.415, joseph: 0.45 };
-const seatK = (n, t) => SEATS[n].reduce((m, s) => max(m, ramp(t, s.a, s.b) * (1 - ramp(t, s.c, s.d))), 0);
+const SIT = false; // a robe is a rigid hull in this rig: a seated figure cannot clear a solid bale/stool without cloth clipping, so the pair STAND at the seats' side (see report)
+const STAND = { mary: [-0.87, -5.37, 120], joseph: [1.05, -5.31, -100] };
+const seatK = (n, t) => !SIT ? 0 : SEATS[n].reduce((m, s) => max(m, ramp(t, s.a, s.b) * (1 - ramp(t, s.c, s.d))), 0);
 
 // ------------------------------------------------------------------ journeys
 /** start [x,z], walks [a, b, [x,z]...] (a may be before 0: a walk already under way), faces [[t, deg, dur]]; ground(x,z) -> y */
@@ -73,7 +75,7 @@ function preTurn(list, start, faces) {
     if (len < 0.45 || joined) continue;
     const deg = atan2(ahead[0] - pts[0][0], ahead[2] - pts[0][2]) / D2R;
     const before = keys.filter((k) => k[0] < w.a).at(-1)?.[1] ?? deg;
-    const turn = abs(((deg - before + 540) % 360) - 180); const dur = max(0.3, turn / 80); const at = w.a - dur - 0.05;
+    const turn = abs(((deg - before + 540) % 360) - 180); const dur = max(0.3, turn / (w.a < 30 ? 50 : 80)); const at = w.a - dur - 0.05;
     const own = keys.some((k) => k[0] >= w.a && k[0] <= w.b + 0.6);
     keys = keys.filter((k) => k[0] < at || k[0] > w.a);
     keys.push([at, deg, dur]); if (!own) keys.push([w.b + 0.05, before, 1.0]);
@@ -124,30 +126,30 @@ function stepFeet(walk, step, lateral, duty) {
 }
 
 /** the front point of a seat: where the walker stands before the pelvis slides back onto it (`d` = thigh length ahead of the seat centre) */
-export function seatFront(M, key, d) { const [x, z, h] = M[key]; return [x + sin(h * D2R) * d, z + cos(h * D2R) * d]; }
+export function seatFront(M, key, d) { if (!SIT) return STAND[key === 'MB' ? 'mary' : 'joseph'].slice(0, 2); const [x, z, h] = M[key]; return [x + sin(h * D2R) * d, z + cos(h * D2R) * d]; }
 
 /** the routes of both people (PLAN.md 2.5/2.6 + amendments 2-4). Average speed of every walk <= 0.55 m/s (the checks measure the peak). */
 export function routes(ground, M, front) {
-  const MBf = front.mary, JSf = front.joseph; const MM = [M.MM[0], M.MM[1]]; const JH = [M.JH[0], M.JH[1]]; const JM = [M.JM[0], M.JM[1]]; const JF = [M.JF[0], M.JF[1]];
+  const MBf = front.mary, JSf = front.joseph; const MM = [M.MM[0], M.MM[1]]; const JH = JHOOK; const JM = [M.JM[0], M.JM[1]]; const JF = [M.JF[0], M.JF[1]];
   const mary = journey(ground, [-3.30, 6.05], [
-    [-2.5, 10.3, [-0.25, 2.9]],
-    [10.6, 26.8, [-0.2, 0.9], [-0.1, -3.0], [ML[0], ML[1]]],
-    [67.9, 70.5, MBf],
+    [-2.5, 9.6, [-0.6, 3.85]],
+    [10.8, 27.5, [-0.75, 2.0], [-0.9, 0.9], [-0.9, -1.0], [-0.4, -3.0], [ML[0], ML[1]]],
+    [69.3, 71.9, MBf],
     [136.2, 138.0, MM],
-    [147.5, 150.7, [-0.88, -5.62], [ML[0], ML[1]]],
+    [148.2, 150.8, [-0.88, -5.62], [ML[0], ML[1]]],
     [154.4, 156.9, MBf],
     [207.2, 209.8, [ML[0], ML[1]]],
-    [214.4, 217.0, MBf],
+    [215.8, 218.4, MBf],
     [226.4, 229.1, [ML[0], ML[1]]],
     [236.4, 239.1, MBf],
     [260.8, 262.6, MM],
     [273.4, 275.2, MBf],
-  ], [[0, 136], [10.4, 178, 0.6], [26.9, ML[2], 1.0], [70.6, M.MB[2], 1.9], [138.1, M.MB[2], 0.8], [150.3, ML[2], 1.3], [157.0, M.MB[2], 1.9], [209.9, ML[2], 1.0], [217.1, M.MB[2], 1.9],
-    [229.2, ML[2], 1.0], [239.2, M.MB[2], 1.9], [262.7, M.MB[2], 0.8], [275.3, M.MB[2], 1.9]]);
+  ], [[0, 136], [9.7, 178, 0.6], [27.5, ML[2], 0.6], [72.0, STAND.mary[2], 1.2], [138.1, STAND.mary[2], 0.8], [150.2, ML[2], 0.6], [157.0, STAND.mary[2], 1.9], [209.9, ML[2], 1.0], [218.5, STAND.mary[2], 1.2],
+    [229.2, ML[2], 1.0], [239.2, STAND.mary[2], 1.9], [262.7, STAND.mary[2], 0.8], [275.3, STAND.mary[2], 1.9]]);
   const joseph = journey(ground, [-2.82, 5.25], [
     [-2.5, 9.8, GATE_STAND],
-    [11.3, 23.0, [0.7, 1.2], [0.95, -0.5], [1.45, -2.5], JH],
-    [25.2, 31.0, [1.05, -4.3], JM],
+    [11.0, 24.4, [-0.12, 2.2], [-0.05, 0.5], [0.45, -1.0], [1.0, -2.6], JH],
+    [27.0, 36.0, [1.1, -4.5], JM],
     [71.4, 73.2, JSf],
     [88.6, 92.6, JF],
     [135.4, 139.4, JSf],
@@ -157,14 +159,14 @@ export function routes(ground, M, front) {
     [202.2, 206.8, [0.4, -5.2], JSf],
     [259.0, 264.8, [0.4, -5.2], JCLIMAX],
     [273.6, 278.6, [0.4, -5.2], JSf],
-  ], [[0, 128], [9.9, 180, 0.8], [23.1, M.JH[2], 0.5], [31.1, M.JM[2], 1.0], [73.3, M.JS[2], 1.45], [92.7, M.JF[2], 0.8], [139.5, M.JS[2], 1.4], [166.8, 180, 2.0], [180.7, M.JS[2], 1.4], [195.7, -75, 0.8],
-    [206.9, M.JS[2], 1.9], [264.9, 147, 1.4], [278.1, M.JS[2], 1.4]]);
+  ], [[0, 128], [9.9, 174, 0.6], [24.5, 150, 0.5], [36.1, M.JM[2], 1.0], [73.3, STAND.joseph[2], 1.45], [92.7, M.JF[2], 0.8], [139.5, STAND.joseph[2], 1.4], [166.8, 180, 2.0], [180.7, STAND.joseph[2], 1.4], [195.7, -112, 0.8],
+    [206.9, STAND.joseph[2], 1.9], [264.9, 147, 1.4], [278.1, STAND.joseph[2], 1.4]]);
   return { mary, joseph };
 }
 /** the lamb's walk (knoll -> LB) with a stop at 101.2-105.0 to look up at the star, and the cow's three steps C1 -> C2 */
 export function beastRoutes(ground, M) {
   const lamb = journey(ground, [M.LAMB0[0], M.LAMB0[1]], [[84.0, 101.2, [-5.0, -2.6], [-3.0, -3.0]], [105.0, 112.5, [-2.6, -3.9], [M.LB[0], M.LB[1]]]], [[0, 90], [112.6, M.LB[2], 1.0]]);
-  const cow = journey(ground, [M.C1[0], M.C1[1]], [[119.5, 122.0, [M.C2[0], M.C2[1]]]], [[0, M.C1[2]], [122.1, M.C2[2], 0.8]]);
+  const cow = journey(ground, [M.C1[0], M.C1[1]], [[119.5, 122.0, [M.C2[0], M.C2[1] - 0.1]]], [[0, M.C1[2]], [122.1, M.C2[2], 0.8]]);
   return { lamb, cow };
 }
 
@@ -186,20 +188,29 @@ const L = (a, b, g) => [a, b, g, 'L'];
 const R = (a, b, g) => [a, b, g, 'R'];
 const HANDS = {
   mary: [R(33.5, 36.2, G.stars), R(233.5, 236.0, G.stars), L(69.2, 71.7, G.heart), R(69.2, 71.7, G.stars), R(139.0, 141.0, G.stars)],
-  joseph: [R(33.5, 36.2, G.stars), R(102.5, 105.2, G.stars), R(107.6, 111.0, G.welcome), R(139.0, 141.0, G.stars), R(167.9, 171.2, G.stars), R(233.5, 236.0, G.stars), R(270.2, 272.8, G.stars), L(69.2, 71.7, G.heart)],
+  joseph: [R(33.5, 36.2, G.stars), R(102.5, 105.2, G.stars), R(107.6, 111.0, G.welcome), R(139.0, 141.0, G.stars), R(167.9, 171.2, G.stars), R(233.5, 236.0, G.stars), L(69.2, 71.7, G.heart)],
 };
 const LAG = { mary: 0.25, joseph: 0.3 };
 const STYLE = { mary: { swing: 0.2, late: 0.05 }, joseph: { swing: 0.24, late: 0.12 } };
 // resting hands change every few seconds (clasp, loose, on the clothes), never the same twice in a row
 const HABITS = { mary: ['clasp', 'loose', 'clasp'], joseph: ['loose', 'belt', 'loose'] };
-function habit(A, name, side, m) {
+function habit(A, name, side, m, extra) {
   const hips = A.pos('Hips'); const at = (x, y, z) => hips.clone().add(A.dir(m, 0, 0).multiplyScalar(x)).add(V(0, y * A.arm, 0)).add(A.dir(0, 0, 1).multiplyScalar(z));
-  const sh = A.pos(`${side}Arm`); const loose = sh.clone().add(A.dir(m, 0, 0).multiplyScalar(A.belly * 0.28 + 0.026 * A.height)).add(V(0, -A.arm * 0.925, 0)).add(A.dir(0, 0, 1).multiplyScalar(A.arm * 0.17));
-  if (name === 'clasp') return at(0.04, 0.08, A.belly + 0.05);
+  const sh = A.pos(`${side}Arm`); const loose = sh.clone().add(A.dir(m, 0, 0).multiplyScalar(A.belly * 0.28 + 0.026 * A.height + 0.07 + (extra || 0))).add(V(0, -A.arm * 0.925, 0)).add(A.dir(0, 0, 1).multiplyScalar(A.arm * 0.17));
+  if (name === 'clasp') return at(0.085, 0.08, A.belly + 0.05);
   if (name === 'belt') return at(A.belly * 0.55, 0.06, A.belly + 0.04);
   return loose;
 }
 function idlePose(A, n, side, m, t, seed) {
+  const base = idleBase(A, n, side, m, t, seed); const k = win(t, [[264.0, 273.4]], 0.6, 0.6);
+  if (k < 0.001 || !((n === 'joseph' && side === 'Left') || (n === 'mary' && side === 'Right'))) return base;
+  const sp = habit(A, 'loose', side, m); if (n === 'joseph') sp.addScaledVector(A.dir(0, 0, 1), -0.28).addScaledVector(A.dir(m, 0, 0), -0.12); else sp.addScaledVector(A.dir(m, 0, 0), -0.17); // the hands nearest each other hang behind the hip / close to the side, well apart
+  return base.lerp(sp, k);
+}
+function idleBase(A, n, side, m, t, seed) {
+  const extra = 0.05 * win(t, [[256, 276]], 1, 1) + (n === 'joseph' ? 0.15 * win(t, [[198, 204]], 0.8, 0.8) + 0.21 * win(t, [[34, 38]], 0.8, 0.8) + 0.14 * win(t, [[264.5, 268.0]], 0.4, 0.8) - 0.12 * win(t, [[70.8, 73.2]], 0.5, 0.5) : 0);
+  if (n === 'mary' && ((t > 29 && t < 36) || (t > 212.5 && t < 219) || (t > 258 && t < 276) || (t > 64 && t < 74) || (t > 142 && t < 148))) return habit(A, 'loose', side, m, extra); // after the baby is laid: hands come down to her sides, never crossed
+  if (n === 'joseph' && ((t > 34.0 && t < 38.0) || (t > 258.0 && t < 276.0) || (t > 190.0 && t < 206.0) || (t > 62.0 && t < 74.0))) return habit(A, 'loose', side, m, extra); // his free hand hangs while the other rests on the rim: never crossed
   const list = HABITS[n]; const every = 6.8 + (seed % 5) * 0.7; const x = (t + seed * 1.9) / every; const i = floor(x);
   const pick = (k) => list[(((k + seed) % list.length) + list.length) % list.length];
   const a = habit(A, pick(i - 1), side, m), b = habit(A, pick(i), side, m); const w = ease(clamp((x - i) * every / 1.0 - (m < 0 ? 0.12 : 0)));
@@ -222,23 +233,23 @@ function sideBySide(A, side, m) {
 export function laidK(t) { return t < 100 ? ramp(t, 28.2, 29.7) : t < 200 ? 1 - ramp(t, 152.0, 153.6) : ramp(t, 211.4, 213.0); }
 /** Mary's hands on the baby: weight (1 = both under him) and slide (0 under, 1 slid out toward her over the hay) */
 export function carryOf(t) {
-  if (t < 100) return { w: 1 - ramp(t, 30.9, 31.7), slide: ramp(t, 29.7, 31.2) };
-  if (t < 200) return { w: ramp(t, 150.9, 151.7), slide: 1 - ramp(t, 150.9, 152.0) };
-  return { w: 1 - ramp(t, 213.6, 214.4), slide: ramp(t, 213.0, 214.0) };
+  if (t < 100) return { w: 1 - ramp(t, 30.8, 31.4), slide: ramp(t, 29.8, 31.0) };
+  if (t < 200) return { w: ramp(t, 150.95, 151.6), slide: 1 - ramp(t, 150.95, 152.0) };
+  return { w: 1 - ramp(t, 214.0, 214.6), slide: ramp(t, 213.0, 214.2) };
 }
 const BABY_OPEN = [[56.3, 78.2], [125.4, 147.5], [152.0, 214.0], [256.9, 265.0]]; // eyes open (a wake, a smile, a settle)
 const BABY_SMILE = [[61.7, 64.0], [130.8, 132.9], [152.0, 156.0], [196.6, 201.0], [262.7, 264.5]];
 const BABY_HAND = [[56.3, 66.0], [125.4, 135.0], [150.7, 205.0], [256.9, 265.5]]; // the tiny hand out of the swaddle
 const BABY_YAWN = [[132.2, 133.4], [262.9, 264.0]];
-const FINGER = [196.0, 200.8]; // Joseph's hand at the tiny hand; the baby's fingers close on it 196.6-199.8
+const FINGER = [196.8, 200.8]; // Joseph's hand at the tiny hand; the baby's fingers close on it 196.6-199.8
 
 // ------------------------------------------------------------------ gaze: [from t, target]; a name = that character's head, an array = a point
 const GAZE = {
   mary: [[0, 'baby'], [19.6, 'manger'], [22.6, 'joseph'], [24.6, 'baby'], [33.3, 'star'], [36.2, 'baby'], [59.0, 'baby'], [69.0, 'star'], [71.7, 'baby'], [83.0, 'star'], [85.5, 'baby'], [102.3, 'star'], [105.2, 'baby'], [107.8, 'lamb'], [110.5, 'baby'],
-    [121.0, 'cow'], [123.5, 'baby'], [139.0, 'star'], [141.2, 'baby'], [168.3, 'star'], [170.0, 'baby'], [199.6, 'joseph'], [200.8, 'baby'], [203.6, 'star'], [206.2, 'baby'], [233.4, 'star'], [236.2, 'baby'], [266.3, 'joseph'], [267.1, 'baby'], [270.2, 'star'], [273.0, 'baby']],
-  joseph: [[0, 'ahead'], [6.0, 'mary'], [8.8, 'gate'], [11.4, 'ahead'], [21.0, 'hook'], [24.9, 'mary'], [26.2, 'ahead'], [31.0, 'baby'], [33.3, 'star'], [36.4, 'baby'], [55.5, 'cow'], [57.0, 'baby'], [69.0, 'star'], [71.7, 'baby'], [86.2, 'ahead'], [93.0, 'lamb'], [102.4, 'star'], [105.4, 'lamb'],
-    [111.0, 'baby'], [121.0, 'cow'], [123.5, 'baby'], [134.0, 'ahead'], [139.0, 'star'], [141.2, 'baby'], [158.0, 'ahead'], [167.6, 'star'], [172.6, 'ahead'], [181.0, 'baby'], [190.0, 'baby'], [199.6, 'mary'], [200.8, 'baby'], [203.0, 'ahead'], [209.0, 'baby'], [233.4, 'star'], [236.2, 'baby'],
-    [266.0, 'mary'], [267.1, 'baby'], [270.2, 'star'], [273.2, 'baby']],
+    [121.0, 'cow'], [123.5, 'baby'], [139.0, 'star'], [141.2, 'baby'], [168.3, 'star'], [170.0, 'baby'], [203.6, 'star'], [206.2, 'baby'], [233.4, 'star'], [236.2, 'baby'], [270.2, 'star'], [273.0, 'baby']],
+  joseph: [[0, 'ahead'], [6.0, 'mary'], [8.8, 'gate'], [11.4, 'ahead'], [22.5, 'hook'], [27.0, 'ahead'], [36.0, 'baby'], [33.3, 'star'], [36.4, 'baby'], [55.5, 'cow'], [57.0, 'baby'], [69.0, 'star'], [71.7, 'baby'], [86.2, 'ahead'], [93.0, 'lamb'], [102.4, 'star'], [105.4, 'lamb'],
+    [111.0, 'baby'], [121.0, 'cow'], [123.5, 'baby'], [134.0, 'ahead'], [139.0, 'star'], [141.2, 'baby'], [158.0, 'ahead'], [167.6, 'star'], [172.6, 'ahead'], [181.0, 'baby'], [190.0, 'baby'], [203.0, 'ahead'], [209.0, 'baby'], [233.4, 'star'], [236.2, 'baby'],
+    [270.2, 'star'], [273.2, 'baby']],
 };
 
 // ------------------------------------------------------------------ faces (drawn face, CAST-08: the mood is in the eyes, brows and cheeks; the voice owns the mouth)
@@ -288,7 +299,9 @@ export class Manger58Stage {
     const s = new Manger58Stage();
     s.set = opts.set || buildManger58(); s.group = s.set.group;
     s.marks = {}; for (const [k, v] of Object.entries(MARKS)) { const m = s.set.marks?.[k]; s.marks[k] = m ? [m.x, m.z, m.h] : v; }
-    const ground = (x, z) => (s.set.ground ? s.set.ground(x, z) || 0 : 0);
+    const base = (x, z) => (s.set.ground ? s.set.ground(x, z) || 0 : 0);
+    const patch = (x, z, x0, x1, z0, z1, e = 0.3) => clamp((x - x0) / e + 1) * clamp((x1 - x) / e + 1) * clamp((z - z0) / e + 1) * clamp((z1 - z) / e + 1);
+    const ground = (x, z) => base(x, z) + max(0.03 * patch(x, z, 0.7, 1.6, -6.0, -3.2), 0.02 * patch(x, z, -1.0, 0.25, -6.0, -5.1)); // set straw patches stand 2-3 cm proud of the floor: the feet stand on them
     s.ground = ground;
     s.actors = Object.fromEntries(people.map((p) => [p.name, p]));
     const A = s.actors;
@@ -306,6 +319,14 @@ export class Manger58Stage {
     return s;
   }
 
+  /** declared contacts for the clipping gate: the hands that hold or lay the baby, rest on the manger rim, take the lantern or give a finger (a hand may enter hay, linen and the baby's wrap by up to 4 cm in those windows only) */
+  collision() {
+    const contacts = []; const arm = (who, side) => (side ? `${side} hand|${side} forearm` : 'hand|forearm');
+    const add = (who, side, from, to, b, reason) => contacts.push({ a: who, aPart: arm(who, side), b, from, to, maxDepthCm: 4, reason });
+    for (const [from, to] of [[27.2, 32.4], [44.2, 47.8], [142.8, 147.6], [150.0, 154.4], [210.4, 215.2], [229.8, 233.0]]) for (const b of ['set:manger58Baby', 'set:hayManger', 'set:linenCloth', 'set:manger58']) add('mary', '', from, to, b, 'Mary lays, lifts, strokes or steadies the baby over the hay');
+    add('joseph', 'right', 0, 29, 'set:lanternJoseph', 'Joseph carries and hangs his lantern');
+    return { contacts };
+  }
   environment(pmrem) { this.envMap = environmentWhite(pmrem); }
 
   camera(cam, shot, u, D) {
@@ -321,7 +342,7 @@ export class Manger58Stage {
   light(shot, t) { return shot?.lighting || null; }
 
   heading(n, t) { return sample(this.turns[n], t); }
-  seatWindow(n, t) { return SEATS[n].find((s) => t >= s.a - 0.01 && t <= s.d + 0.01) || null; }
+  seatWindow(n, t) { if (!SIT) return null; return SEATS[n].find((s) => t >= s.a - 0.01 && t <= s.d + 0.01) || null; }
   /** where a person's pelvis is: the journey point, slid back onto the seat while sitting */
   rootOf(n, t) {
     const p = this.J[n].at(t).p.clone(); const k = seatK(n, t);
@@ -367,8 +388,8 @@ export class Manger58Stage {
     const h = A.height; const seed = 3 + NAMES.indexOf(n) * 7; const seat = seatK(n, t);
     A.place(root, heading, 0, 1);
     const crouch = min(max(win(t, CROUCH[n] || [], 0.7, 0.7) * (CROUCH_M[n] || 0.15), 0), max(0.02, A.hem - 0.03));
-    const bow = win(t, BOW[n] || [], 0.7, 0.7) * (BOW_M[n] || 0.3);
-    const gaitOf = (w) => { const sp = w.len / max(0.4, w.b - w.a); return { step: clamp(sp / 2.3, 0.07, 0.6 * A.leg), duty: 0.6 }; };
+    const bow = win(t, BOW[n] || [], 0.7, 0.7) * (BOW_M[n] || 0.3) * (n === 'joseph' && ((t > 194 && t < 202) || (t > 65 && t < 69.5)) ? 0.45 : 1);
+    const gaitOf = (w) => { const sp = w.len / max(0.4, w.b - w.a); return { step: clamp(sp / 2.3, 0.07, 0.6 * A.leg) * (n === 'mary' ? 0.8 : 1), duty: 0.6 }; };
     const gait = walk ? gaitOf(walk.w) : null;
     const feet = walk ? stepFeet({ w: walk.w, s: min(walk.s, walk.w.len - 1e-3) }, gait.step, A.hipX + 0.012, gait.duty) : null;
     let blend = null;
@@ -425,7 +446,7 @@ export class Manger58Stage {
     }
     return { feet, moving, seat, free, sings, easy, beatP, weight, lead, leadH, seed, phase, bow, crouch, rock, up };
   }
-  seatHeading(n, t, fallback) { const s = this.seatWindow(n, t); if (!s) return fallback; const m = this.marks[SEAT_AT[n]]; return m[2] * D2R; }
+  seatHeading(n, t, fallback) { const s = this.seatWindow(n, t); if (!s) return fallback; return STAND[n][2] * D2R; }
   /** head back and eyes up while looking at the star (head pitch >= 20 deg, chest follows a little) */
   lookUp(n, t) { return (GAZE[n].reduce((v, [at, g], i) => (g === 'star' ? max(v, ramp(t, at, at + 0.8) * (1 - ramp(t, (GAZE[n][i + 1]?.[0] ?? 1e9) - 0.3, (GAZE[n][i + 1]?.[0] ?? 1e9) + 0.5))) : v), 0)) * (n === 'mary' && this.holding(t) ? 0.4 : 1); }
   holding(t) { return t < 29.7 || (t > 152 && t < 213.6) ? 1 : 0; }
@@ -434,12 +455,13 @@ export class Manger58Stage {
   babyPose(t) {
     const M = this.actors.mary; const k = laidK(t);
     const laid = { pos: V(MANGER_BABY.x, MANGER_BABY.y, MANGER_BABY.z), quat: new THREE.Quaternion() };
+    const bump = t < 100 ? 0.055 * (1 - ramp(t, 31.8, 32.5)) : t < 200 ? 0.055 * ramp(t, 151.6, 152.1) : 0.055 * (1 - ramp(t, 214.4, 215.1)); laid.pos.y += bump; // the hands are under him over the hay: he is carried 5.5 cm above it until they slide out
     if (k >= 0.9999) return laid;
     // held: across her body below her chin; head toward her left, face rolled toward her (his frame is hers turned 180 deg about the vertical)
     const sp = M.pos('Spine2'); const q = M.b.Spine2.getWorldQuaternion(new THREE.Quaternion()).multiply(M.restQ.Spine2.clone().invert());
     const fw = V(0, 0, 1).applyQuaternion(q); const yaw = atan2(fw.x, fw.z);
     const fwd = V(sin(yaw), 0, cos(yaw));
-    const hold = { pos: sp.clone().addScaledVector(fwd, M.belly + HOLD.fwd + win(t, [[190.8, 203.0]], 1.2, 1.2) * 0.13).add(V(0, HOLD.dy, 0)), quat: new THREE.Quaternion().setFromAxisAngle(V(0, 1, 0), yaw + PI) };
+    const hold = { pos: sp.clone().addScaledVector(fwd, M.belly + HOLD.fwd + (win(t, [[190.8, 203.0]], 1.2, 1.2) * 0.19 + win(t, [[152.6, 157.0]], 0.6, 0.8) * 0.05)).add(V(0, HOLD.dy, 0)), quat: new THREE.Quaternion().setFromAxisAngle(V(0, 1, 0), yaw + PI) };
     if (k <= 0) return hold;
     const kk = this.babyEase ? this.babyEase(k) : k; // along the path: first across (while still high), then down onto the hay
     const pH = ease(clamp(kk / 0.55)); const pV = ease(clamp((kk - 0.3) / 0.7));
@@ -449,7 +471,7 @@ export class Manger58Stage {
   /** the baby's expression and the tiny hand, from the song time */
   babyState(t, finger) {
     const open = win(t, BABY_OPEN, 0.5, 0.7); const smile = max(0.3 * (1 - open), win(t, BABY_SMILE, 0.7, 0.7)); const yawn = win(t, BABY_YAWN, 0.4, 0.4) * 0.9;
-    const hand = win(t, BABY_HAND, 0.8, 0.8); const g = ramp(t, 196.6, 197.4) * (1 - ramp(t, 199.8, 200.8));
+    const hand = win(t, BABY_HAND, 0.8, 0.8); const g = 0; // the finger offer is cut: the tiny hand only waves toward the parents
     const turn = (t > 125.4 && t < 131) ? ramp(t, 125.4, 126.6) * 0.9 : t > 183.5 && t < 190 ? ramp(t, 187.3, 188.6) * 0.8 : 0; // toward the animals, toward the cow's low
     return { eyes: open * (1 - yawn * 0.7), smile, yawn, handOut: hand, grip: g, headTurn: turn, breathe: t };
   }
@@ -464,41 +486,47 @@ export class Manger58Stage {
       if (c.w > 0.001) {
         const q = baby.quat; const zb = V(0, 0, 1).applyQuaternion(q); const grip = side === 'Left' ? this.baby.gripBack : this.baby.gripBottom;
         const g = grip.getWorldPosition(V()); const xb = V(1, 0, 0).applyQuaternion(q);
-        const p = g.clone().addScaledVector(zb, 0.05 + 0.26 * c.slide).add(V(0, -0.006, 0));
+        const sh = min(1, 2 * c.slide), su = max(0, 2 * c.slide - 1); const p = g.clone().addScaledVector(zb, 0.05 + 0.20 * sh).add(V(0, -0.006 - 0.03 * win(t, [[190.8, 203.0]], 1.2, 1.2) - (t > 150 && t < 153 ? 0.05 * (1 - ramp(t, 152.0, 152.8)) : 0) + 0.22 * su, 0)); // the hands slide out sideways over the hay first (past the swaddle), then rise; the lift is the same path reversed
+        if (!(t > 150 && t < 153)) p.addScaledVector(A.dir(m, 0, 0), 0.21 * (1 - c.w)).addScaledVector(A.dir(0, 0, 1), 0.08 * (1 - c.w)); // (the lift comes in from the side of the swaddle, no sideways pull toward it) // on the way off the baby the hand goes outward, not across her body
         add(p, V(0, 1, 0), zb.clone().negate().setY(0).normalize(), 0.12 + 0.2 * c.slide, c.w, 'baby');
         void xb;
       }
       const rim = (x, z = -6.03) => ({ p: V(x, RIM_Y, z), n: V(0, -1, 0), f: V(0, 0, -1), curl: 0.1 });
       for (const [sd, a, b, fn] of MARY_TOUCH) {
         if (sd !== side || t < a - 0.3 || t > b + 1.0) continue;
-        const u = clamp((t - a) / (b - a)); const w = ramp(t, a - 0.3, a + 0.3) * (1 - ramp(t, b - 0.2, b + 0.9)); const r = fn(u, t, O, rim);
+        const u = clamp((t - a) / (b - a)); const w = ramp(t, a - 0.3, a + 0.3) * (1 - ramp(t, b - 0.2, b + 0.9)); const r = fn(u, t, O, rim); { const rl = ramp(t, b, b + 0.9); r.p.z += 0.12 * rl; r.p.y += 0.1 * rl; } // letting go: the hand backs away and up, never down through the hay
         add(r.p, r.n, r.f, r.curl, w, r.name || 'touch');
       }
     }
     if (n === 'joseph') {
-      if (side === 'Left') { // the hand lantern: carried to the hook (hang 23.0-25.0), then left there
-        const w = (1 - ramp(t, 25.0, 26.8));
-        if (t < 27.0) {
-          const hang = ramp(t, 22.6, 23.6); const carry = V(0, 0, 0);
-          const p0 = A.pos('Hips').add(A.dir(1, 0, 0).multiplyScalar(0.2)).add(V(0, A.arm * 0.05, 0)).add(A.dir(0, 0, 1).multiplyScalar(0.12));
-          const p = p0.lerp(V(HOOK[0], HOOK[1] - 0.045, HOOK[2]), hang); void carry;
+      if (side === 'Right') { // the hand lantern, carried out to the side in his right hand, hung on the hook with the hand that is away from his head (24.6-26.6), then left there
+        const w = (1 - ramp(t, 27.2, 28.6));
+        if (t < 28.6) {
+          const hang = ramp(t, 24.6, 25.8) * (1 - ramp(t, 26.65, 27.75)); // the hand leaves by the way it came
+          const p0 = A.pos('Hips').add(A.dir(-1, 0, 0).multiplyScalar(0.43 + 0.05 * win(t, [[23.8, 25.2]], 0.5, 0.5))).add(V(0, A.arm * 0.26, 0)).add(A.dir(0, 0, 1).multiplyScalar(0.08));
+          const p = p0.lerp(V(HOOK[0], HOOK[1] - 0.05, HOOK[2]), hang); p.y += (0.06 * ramp(t, 25.2, 25.8) + 0.18 * ramp(t, 26.3, 26.65)) * (1 - ramp(t, 27.2, 27.9)); // the grip is the handle ring 6 cm above the body; the hand lets go straight upward first  // lets go and the hand leaves to the side, away from the lantern
           add(p, V(0, 1, 0).lerp(V(0, 0, -1), 0.1).normalize(), A.dir(0, 0, 1), 0.85, w, 'lantern');
         }
-        const fw = win(t, [[FINGER[0] - 0.6, FINGER[1] + 0.6]], 0.8, 0.8);
-        if (fw > 0.001) { const fp = this.baby.fingerPoint.getWorldPosition(V()); add(fp.clone().add(V(0, 0.05, 0)), V(0, -1, 0), V(-1, 0, 0), 0.55 + 0.15 * ramp(t, 196.6, 197.4), fw, 'finger'); }
-      }
-      if (side === 'Right') {
-        const th = this.set.props?.gateLeaf?.group?.rotation.y ?? 0; const s = 0.55; // the leaf: hinge (1.2, 2.0); hand follows its top rail while it first swings away
-        const hold = ramp(t, 9.6, 10.3) * (1 - ramp(t, 10.4, 10.8)); const ang = min(0, th); const p = V(1.2 - s * cos(-ang), 0.86, 2.0 + s * sin(ang));
-        add(p, V(0, 0, -1), V(0, 1, 0), 0.05, hold, 'gate');
       }
       for (const [sd, a, b, fn] of JOSEPH_TOUCH) {
         if (sd !== side || t < a - 0.3 || t > b + 1.0) continue;
-        const u = clamp((t - a) / (b - a)); const w = ramp(t, a - 0.3, a + 0.3) * (1 - ramp(t, b - 0.2, b + 0.9)); const r = fn(u, t);
+        const u = clamp((t - a) / (b - a)); const w = ramp(t, a - 0.3, a + 0.3) * (1 - ramp(t, b - 0.2, b + 0.9)); const r = fn(u, t); { const rl = ramp(t, b, b + 0.9); r.p.z += 0.12 * rl; r.p.y += 0.1 * rl; if (sd === 'Right') r.p.addScaledVector(A.dir(m, 0, 0), 0.12 * rl); }
         add(r.p, r.n, r.f, r.curl, w, r.name || 'touch');
       }
     }
     return out;
+  }
+
+  /** a free wrist target stays out of the manger (box, 4 cm margin plus the hand's length) and out of the other person's body */
+  avoid(A, p, n) {
+    const lifting = this.t > 149.8 && this.t < 151.6 && p.x > -0.45 && p.x < 0.3; const top = lifting ? 1.0 : 0.86; // the laid baby's wrap tops out near 0.92: the hand waits above it until the reach-in
+    if (p.x > -0.7 && p.x < 0.7 && p.z < -5.62 && p.y < top) { const dz = -5.62 - p.z, dy = top - p.y, dw = p.x < -0.5 ? p.x + 0.7 : 9, de = p.x > 0.5 ? 0.7 - p.x : 9; const m = min(dz, dy, dw, de); const k = A.pos('Hips').x > 0.8 && p.y > 0.3 ? win(this.t, [[71.3, 73.0]], 0.5, 0.5) : 0; const z0 = p.z; if (m === dw) p.x -= dw; else if (m === de) p.x += de; else if (m === dz) p.z += dz; else p.y += dy; if (k > 0) p.z = lerp(p.z, -5.62, k) + (m === dz ? 0 : 0) * z0; } // Joseph beside the manger's end at 71-73: the hand leaves by the front face, blended in and out (no flipping between faces)
+    return this.avoidPerson(A, p, n);
+  }
+  avoidPerson(A, p, n) {
+    const o = this.actors[n === 'mary' ? 'joseph' : 'mary']; const hp = o.pos('Hips'); const d = depthIn(o, p, 0.07 + 0.2 * win(this.t, [[9.7, 10.7]], 0.3, 0.5));
+    if (d > 0) { const dir = V(p.x - hp.x, 0, p.z - hp.z); if (dir.lengthSq() < 1e-6) dir.set(0, 0, 1); dir.normalize(); p.addScaledVector(dir, d + 0.03 * clamp(d / 0.02)); }
+    return p;
   }
 
   gesture(A, n, side, m, t, relaxed) {
@@ -520,18 +548,19 @@ export class Manger58Stage {
 
   arms(n, t, cam, B, baby) {
     const A = this.actors[n]; const h = A.height; const { feet, moving, seat, free, phase, seed } = B;
+    A.padExtra = ((t > 62 && t < 76) || (t > 140 && t < 157) || (t > 190 && t < 206) || (t > 228 && t < 233.5) || (t > 256 && t < 276) || (t > 22 && t < 38) || (n === 'joseph' && (t < 29.5 || (t > 70.5 && t < 73.5)))) ? 0.035 : 0; // leaning in over the rim: the sleeves stay further off the torso
     this.used[n] = {};
     for (const [side, m] of [['Left', 1], ['Right', -1]]) {
       const swing = feet ? -cos(phase + (m > 0 ? 0 : PI) - 0.3) * STYLE[n].swing * moving : 0;
       const sh = A.pos(`${side}Arm`);
-      const relaxed = sh.clone().add(A.dir(m, 0, 0).multiplyScalar(A.belly * 0.24 + 0.022 * h)).add(V(0, -A.arm * (0.935 - abs(swing) * 0.1 - max(0, swing) * 0.2), 0))
+      const relaxed = sh.clone().add(A.dir(m, 0, 0).multiplyScalar(A.belly * 0.24 + 0.022 * h + (n === 'joseph' ? 0.25 * win(t, [[33.5, 38.5]], 0.5, 0.5) - 0.12 * win(t, [[70.8, 73.2]], 0.5, 0.5) : 0))).add(V(0, -A.arm * (0.935 - abs(swing) * 0.1 - max(0, swing) * 0.2), 0))
         .add(A.dir(0, 0, 1).multiplyScalar(A.arm * (0.13 + swing + seat * 0.4) + sin(t * 2 * PI / (BEAT * 4) + seed + m) * 0.008));
       const still2 = free * (1 - 0.3 * seat); if (still2 > 0.01) relaxed.lerp(idlePose(A, n, side, m, t, seed), still2);
       if (seat > 0.01) relaxed.lerp(A.pos('Hips').add(A.dir(m, 0, 0).multiplyScalar(0.07 + A.belly * 0.5)).add(V(0, A.arm * 0.2, 0)).add(A.dir(0, 0, 1).multiplyScalar(A.belly + 0.08)), seat * 0.8); // seated: hands rest in the lap
       const target = V();
       for (const [d, k] of [[-0.1, 1], [-0.05, 2], [0, 3], [0.05, 2], [0.1, 1]]) {
         const h1 = this.gesture(A, n, side, m, t + d, relaxed);
-        clearTarget(A, side, m, h1);
+        clearTarget(A, side, m, h1); this.avoid(A, h1, n);
         target.addScaledVector(h1, k / 9);
       }
       const reachTo = target.clone().sub(sh); if (reachTo.length() > A.arm * 0.985) target.copy(sh).addScaledVector(reachTo.normalize(), A.arm * 0.985);
@@ -540,6 +569,7 @@ export class Manger58Stage {
       const pole = A.dir(m * 0.2, -0.15, -1).lerp(A.dir(m, -0.55, -0.25), high).lerp(A.dir(m * 0.75, -0.85, -0.3), front);
       A.turn(`${side}Shoulder`, 0, 0, m * (high * 0.16 + sin(t * 2.2 + seed) * 0.014));
       A.ik(`${side}Arm`, `${side}ForeArm`, `${side}Hand`, target, pole);
+      for (let it = 0; it < 3; it++) { const fc = forearmClear(A, side, m); const kk = min(1, fc.pen / 0.012); kk * kk; target.add(fc.move.multiplyScalar(1.1 * kk * kk * (3 - 2 * kk))); this.avoid(A, target, n); pole.addScaledVector(A.dir(m, 0, 0), 0.2 * kk); A.ik(`${side}Arm`, `${side}ForeArm`, `${side}Hand`, target, pole); }
       sideBySide(A, side, m); palmLevel(A, side, m, high > 0.6 ? V(-m * 0.15, 0, 1) : null);
       let gripV = 0.22;
       const list = this.contacts(n, side, m, t, A, baby);
@@ -547,8 +577,9 @@ export class Manger58Stage {
         let sum = 0; let top = 0; const p = V(), nv = V(), f = V(); let c = 0;
         for (const x of list) { const k = x.w * x.w; sum += k; top = max(top, x.w); p.addScaledVector(x.p, k); nv.addScaledVector(x.n, k); f.addScaledVector(x.f, k); c += x.curl * k; }
         p.multiplyScalar(1 / sum); nv.normalize(); f.normalize(); c /= sum;
-        const pole2 = list.some((x) => x.name === 'baby') ? A.dir(m * 0.5, -1, -0.45) : pole;
+        const pole2 = list.some((x) => x.name === 'baby') ? A.dir(m * 1.0, -1, -0.45) : pole;
         reachPalm(A, side, m, p, nv, f, top, pole2);
+        for (let it = 0; it < 4 && top > 0.2; it++) { const fc = forearmClear(A, side, m); pole2.addScaledVector(A.dir(m, 0, 0), 2.0 * min(1, fc.pen / 0.012)); reachPalm(A, side, m, p, nv, f, top, pole2); }
         gripV = lerp(gripV, c, top);
         const main = list.reduce((a, b) => (b.w > a.w ? b : a));
         this.used[n][side] = { name: main.name, p, n: nv, w: top, reach: p.distanceTo(A.pos(`${side}Arm`)) / A.arm, miss: palmAt(A, side).distanceTo(p) };
@@ -588,9 +619,9 @@ export class Manger58Stage {
     else if (t < 86.4 || (t > 101.4 && t < 104.6)) look = star;
     else if (walk) look = null;
     else look = this.babyHead();
-    const rest = ramp(t, 143.0, 145.5) * 1.0;
+    const rest = ramp(t, 143.0, 145.5); const dn = hypot(state.p.x - this.marks.LB[0], state.p.z - this.marks.LB[1]); const over = 0.02 * win(t, [[109.7, 110.3]], 0.2, 0.2) + 0.11 * clamp((0.56 - dn) / 0.12) + 0.10 * clamp((0.9 - dn) / 0.2) * clamp((dn - 0.3) / 0.12); // the nest's straw stands 7.5 cm proud of the floor, its rim another 6 cm: the lamb stands on the straw and steps over the rim
     const sleepy = t > 262.0 ? ramp(t, 262.0, 264.0) : 0;
-    L.setState({ x: state.p.x, z: state.p.z, heading, speed: walk ? speed : 0, walk: done, ground: this.ground, look, lookWeight: weight, headDip: t < 83.0 ? 0.55 : (t > 214.6 && t < 217 ? 0.5 : null), rest, eyes: 1 - sleepy, flickAt: bumpsAt(t, [48.2, 66.4, 92.5, 111, 131.8, 143.1, 160.4, 210, 244]) });
+    L.setState({ x: state.p.x, z: state.p.z, heading, speed: walk ? speed : 0, walk: done, ground: over > 0.001 ? (x, z) => this.ground(x, z) + over : this.ground, look, lookWeight: weight, headDip: t < 83.0 ? 0.55 : (t > 214.6 && t < 217 ? 0.5 : null), rest, eyes: 1 - sleepy, flickAt: bumpsAt(t, [48.2, 66.4, 92.5, 111, 131.8, 143.1, 160.4, 210, 244]) });
     L.pose(t);
   }
   poseCow(t) {
@@ -633,7 +664,7 @@ export class Manger58Stage {
   /** Joseph's lantern: in his left hand until it hangs on the hook (24.8), then on the hook */
   placeLantern(t) {
     const J = this.actors.joseph;
-    if (t < 24.8) { const p = palmAt(J, 'Left'); this.lantern.position.copy(p).add(V(0, 0.012, 0)); this.lantern.rotation.set(0, 0, 0.04 * sin(t * 2.2)); }
+    if (t < 26.8) { const p = palmAt(J, 'Right'); this.lantern.position.copy(p).add(V(0, 0.012, 0)).lerp(V(...HOOK), ramp(t, 25.6, 26.6)); this.lantern.rotation.set(0, 0, 0.04 * sin(t * 2.2) * (1 - ramp(t, 25.6, 26.6))); }
     else { this.lantern.position.set(...HOOK); this.lantern.rotation.set(0, 0, 0); }
   }
 }
@@ -641,20 +672,17 @@ const easeBeat = (t, beatP, sings) => (sings ? sin(beatP) : 0);
 const bumpsAt = (t, list) => { let best = -99; for (const a of list) if (t >= a && a > best) best = a; return best; };
 
 // crouch (metres) and bow (radians) windows: [from, to] each eased over 0.7 s; amounts per person below
-const CROUCH_M = { mary: 0.15, joseph: 0.12 }; const BOW_M = { mary: 0.75, joseph: 0.45 };
-const CROUCH = { mary: [[27.6, 31.8], [150.9, 153.9], [210.9, 214.3]], joseph: [[65.6, 68.4]] };
-const BOW = { mary: [[27.6, 31.8], [44.4, 46.9], [65.8, 68.3], [142.8, 147.3], [150.9, 153.9], [210.9, 214.3], [229.9, 232.2]], joseph: [[65.8, 68.3], [194.6, 201.4], [266.0, 272.0]] };
+const CROUCH_M = { mary: 0.15, joseph: 0.12 }; const BOW_M = { mary: 0.3, joseph: 0.3 };
+const CROUCH = { mary: [[27.6, 32.6], [150.3, 153.9], [210.9, 215.6]], joseph: [] };
+const BOW = { mary: [[27.6, 32.6], [44.4, 46.9], [142.8, 146.6], [150.3, 153.9], [210.9, 215.6], [229.9, 232.2]], joseph: [] };
 const ROCK = { mary: [[78.2, 80.7], [147.5, 149.8], [162.0, 207.0], [213.0, 215.0], [273.7, 283.5]], joseph: [[78.7, 80.7], [147.9, 149.8], [274.0, 283.5]] };
 // Mary's touches: [side, from, to, fn(u, t, O, rim) -> {p, n, f, curl}]  O = the laid baby's origin
 const MARY_TOUCH = [
   ['Right', 44.6, 46.9, (u, t, O) => ({ p: V(O.x + lerp(-0.02, 0.10, u), O.y + SWADDLE_TOP, O.z + 0.02), n: V(0, -1, 0), f: V(0, 0, -1), curl: 0.08, name: 'hush' })],
-  ['Left', 65.8, 68.3, (u, t, O, rim) => ({ ...rim(-0.30), name: 'rim' })], ['Right', 65.8, 68.3, (u, t, O, rim) => ({ ...rim(-0.05), name: 'rim' })],
-  ['Right', 143.0, 147.3, (u, t, O) => ({ p: V(-0.57, RIM_Y, -6.2 + 0.012 * sin(t * 2 * PI / 1.95)), n: V(0, -1, 0), f: V(1, 0, 0), curl: 0.1, name: 'rock' })],
+  ['Right', 143.0, 146.6, (u, t, O) => ({ p: V(-0.57, RIM_Y, -6.2 + 0.012 * sin(t * 2 * PI / 1.95)), n: V(0, -1, 0), f: V(1, 0, 0), curl: 0.1, name: 'rock' })],
   ['Left', 230.2, 232.0, (u, t, O) => ({ p: V(O.x + lerp(-0.1, 0.12, u), O.y + 0.145, O.z + 0.075), n: V(0, -0.6, -0.8).normalize(), f: V(1, 0, 0), curl: 0.1, name: 'tuck' })],
 ];
 const JOSEPH_TOUCH = [
-  ['Right', 65.8, 68.3, (u, t) => ({ p: V(0.50, RIM_Y, -6.0), n: V(0, -1, 0), f: V(0, 0, -1), curl: 0.1, name: 'rim' })],
-  ['Right', 266.4, 271.6, (u, t) => ({ p: V(-0.30, RIM_Y, -6.03), n: V(0, -1, 0), f: V(0, 0, -1), curl: 0.1, name: 'rim' })],
 ];
 const HOLD = { fwd: 0.2, dy: -0.2 };
 export const HOLD_FWD_FINGER = [[189.0, 205.0, 0.12]];

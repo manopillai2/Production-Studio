@@ -79,7 +79,7 @@ class App:
     # ----- data -----
     def refresh_gpu(self):
         def work():
-            self.mon.gpu = core.gpu()
+            self.mon.gpu = core.gpu() or self.mon.gpu
         threading.Thread(target=work, daemon=True).start()
         self.root.after(6000, self.refresh_gpu)
 

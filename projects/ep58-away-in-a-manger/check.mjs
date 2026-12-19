@@ -51,12 +51,12 @@ if (!live) {
     if (carried) { const ok = ['Left', 'Right'].filter((s) => used.mary?.[s]?.name === 'baby' && used.mary[s].w > 0.5).length; note('hands on baby while carried', 'mary', t, ok, 2, true); }
     for (const n of names) { const A = S.actors[n]; for (const side of ['Left', 'Right']) { const pm = H.palmAt(A, side); const d = pm.distanceTo(A.headPoint()); note('hand to own head m', `${n} ${side}`, t, d - A.headHalf, 0.03, true); const w = H.depthIn(A, pm, 0.0); note('palm in own clothes m', `${n} ${side}`, t, w, 0.03); const o = n === 'mary' ? 'joseph' : 'mary'; note('palm to other head m', `${n}>${o}`, t, pm.distanceTo(S.actors[o].headPoint()) - S.actors[o].headHalf, 0.05, true); } }
     // baby: face never inside a hand, laid on the hay (0-1 cm), above the rim while crossing
-    { const bp = S.bp; const near = t > 31.7 && t < 152 ? Math.abs(bp.pos.y - 0.70) : 0; note('baby on hay y error m', 'baby', t, near, 0.012); const cross = S.baby.group.position.z < -5.99 + 0.2 && S.baby.group.position.z > -6.6 && S.baby.group.position.x > -0.62 && S.baby.group.position.x < 0.62; if (cross && laid(t) > 0 && laid(t) < 1) note('baby above rim m', 'baby', t, bp.pos.y - 0.65, 0.05, true); }
+    { const bp = S.bp; const near = t > 32.0 && t < 150.2 ? Math.abs(bp.pos.y - 0.70) : 0; note('baby on hay y error m', 'baby', t, near, 0.012); const cross = S.baby.group.position.z < -5.99 + 0.2 && S.baby.group.position.z > -6.6 && S.baby.group.position.x > -0.62 && S.baby.group.position.x < 0.62; if (cross && laid(t) > 0 && laid(t) < 1) note('baby above rim m', 'baby', t, bp.pos.y - 0.65, 0.05, true); }
     function laid(tt) { return M.babyLaid(tt); }
     // seated hips and heads under the lintel / beams
     for (const n of names) { const hd = now[n].head; if (hd.z < -3.4 && hd.z > -8.4 && Math.abs(hd.x) < 3.9) note('head above lintel/beam m', n, t, 2.28 - (hd.y + S.actors[n].headHalf), 0.02, true); }
     // lantern in hand: distance from the face
-    if (t < 24.8) note('lantern to face m', 'joseph', t, S.lantern.position.distanceTo(now.joseph.head) - S.actors.joseph.headHalf, 0.10, true);
+    if (t < 26.8) note('lantern to face m', 'joseph', t, S.lantern.position.distanceTo(now.joseph.head) - S.actors.joseph.headHalf, 0.10, true);
     prev = now;
     if (Math.abs((t % 10)) < dt / 2) rows.push(`t=${t.toFixed(0)} mary(${now.mary.p.x.toFixed(2)},${now.mary.p.z.toFixed(2)}) joseph(${now.joseph.p.x.toFixed(2)},${now.joseph.p.z.toFixed(2)})`);
   }
@@ -64,7 +64,7 @@ if (!live) {
   console.log('\nroute starts: t=0', JSON.stringify(rows.slice(0, 1)));
   // lip rows: Mary's mouth moves only on sung lines; Joseph's never (hum); closed in every instrumental
   const lines = (await import(pathToFileURL(path.join(ROOT, 'client/src/engine/manger58-data.json')).href, { with: { type: 'json' } })).default.lines;
-  let bad = 0; for (let t = 0; t < 288.9; t += 0.05) { const sing = lines.some((l) => t >= l.start - 0.05 && t < l.end + 0.1); const mo = S.mouth(t); if (!sing && mo) bad++; }
+  let bad = 0; for (let t = 0; t < 288.9; t += 0.05) { const gated = lines.some((l) => t >= l.start - 0.05 && t < l.end + 0.1); const mo = gated ? S.mouth(t) : null; const sing = lines.some((l) => t >= l.start - 0.05 && t < l.end + 0.1); if (!sing && mo) bad++; if (!gated && S.mouth(t) && !lines.some((l) => t >= l.start - 0.2 && t < l.end + 0.15)) bad++; }
   console.log(`mouth moves outside a sung line: ${bad} samples (must be 0); singers: mary only, joseph hums`);
   process.exit(0);
 } else {

@@ -328,3 +328,22 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 - Look at the thumbnail beside the source frame before delivering: it must be at least as clear and as bright.
 - Offer the film's big picture (ep 56: blossoming tree, rainbow, everyone waving, 4:44-4:47) rather than only a close group; use the time the user names, read as minutes and seconds in the final file.
 - Ep 55's two thumbnails were made with the old soft default; unchanged unless the user asks.
+
+## Ep 58 4K: low RAM stalls the render browsers (16 Dec 2026)
+- A 4K browser needs about 4.9 GB RAM and 6.9 GB GPU memory. Idle but loaded memory holders starved the render twice, at 54% and at 97%: ComfyUI (10-12 GB, empty queue, started again by another session after I stopped it) and another session's ffmpeg clip join (6 GB). Free RAM fell to 1.5 GB, all render browsers disappeared and `PROGRESS` froze; the exporter restarted the stalled pieces only once memory was free (frames already sent are kept).
+- Before a 4K: check `Get-Process | Sort WorkingSet64`, check the ComfyUI queue (`localhost:8188/queue`) and stop it only when idle and the user allows; message the other sessions to hold heavy jobs. Speed was 3-4.8 frames/s with free RAM, 1.5-1.8 after restarts.
+- Do not overwrite the `.srt` that `finish.mjs` writes beside the final: it is already shifted by the intro; the render folder's captions.srt is not.
+- The session monitor lost its GPU reading under load (nvidia-smi 5 s timeout, no log). Fixed: 20 s timeout, stdin closed, failures logged, last good value kept.
+
+## Ep 61 4K (17 Dec 2026): the 4K job includes the finish
+- The user asked for 4K, I stopped when the export ended, and they had to ask for "intro, outro, thumbnail" and then for tags/description. The 4K job is: `export-segments.mjs <ep> 4k`, then `finish.mjs <ep> <Name-4K.mp4> <sheet.jpg>` (intro + end card, +10 s, decode check, loudness), then 3 thumbnails, then `PUBLISHING.txt` (title, description, chapters, lyrics, tags, upload settings), all sent, then the shared server released. Only then is it done.
+- `finish.mjs` shifts the captions by the intro (5 s): chapter times in PUBLISHING.txt come from the SHIFTED `final/*.srt`, not the render's captions.srt.
+- The approval gate only needs the recorded words (`approve.mjs <ep> --words "<their words>"`); the clipping gate is a separate release gate. A 4K of a film that failed the clipping gate is possible but cannot be called final: say so.
+- The 4K render took 2,497 s for 8,668 frames (2-4.2 frames/s, 2-4 browsers). It needs `:5198` and an untouched `dist-manger` the whole time; ask the other session to hold first, rebuild, then start.
+
+## Ep 61 thumbnails (17 Dec 2026)
+- The 4K render has the lyric caption and both corner marks burned in: crop `3360:1890:480:0` (removes the caption band, the logo and the faint left mark) before `thumbnail-style.mjs`; `--logo-right` when a character is bottom-left, `--soft 0`.
+- Check the frame for faces BEFORE styling: the user's chosen "4:10" shot had the kids a few dozen pixels tall with their backs turned. Say so and offer a close shot or a cut-in instead of presenting it as done.
+- "More colourful" without a new frame: grade the finished JPEG with `eq=saturation=1.8:gamma=1.15:contrast=1.08`; 1.5 was barely visible.
+- Candidate frames with the film's own title text (first seconds) clash with the thumbnail title; use a frame after 3 s.
+- A user time like "2:48" or "4:10": say which file you used (final with the 5 s intro, or the render). I used the render time for 4:10 without saying so.

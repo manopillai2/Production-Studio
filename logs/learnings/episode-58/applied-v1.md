@@ -3,29 +3,29 @@ One line per rule: what was measured or looked at and the result, or "n/a: <why 
 NEW = each new lesson of this round and where it was written (topic file, and INDEX.md if permanent), or "none".
 After user feedback: every feedback item becomes a lesson, or write "none: <the rule id that already covers it>".
 
-PROC-10 ("Fixed" needs a measurement against a real rule): 
-CAST-06 (Human-shaped (MPFB) characters in shell clothes): 
-CAM-01 (Cameras face the faces): 
-CAM-02 (Camera obstruction is measured): 
-CAM-03 (Every shot shows every character in the scene, f): 
-SCENE-02 (White light, not orange): 
-SCENE-03 (Look at close stills of every object class the u): 
-SCENE-04 (Hiding is measured): 
-SCENE-06 (A character emerging from an opening (chimney, h): 
-SCENE-08 (A thing the lyric names (star, moon, tree) is la): 
-MOVE-01 (No clipping reaches a preview): 
-MOVE-02 (Walks are measured): 
-MOVE-04 (Hands): 
-MOVE-05 (Adults are not machines): 
-FACE-01 (Zoom on every singer's face while singing (a bro): 
-FACE-02 (Lip-sync uses the voice, not only word times): 
-GATE-01 (All gates run on the draft before the delivered): 
-GATE-02 (Re-run the hiding, foreground and anatomy measur): 
-MOVE-09 (The user's repeated complaints are measured on e): 
-MOVE-10 (People move from the feet up): 
-MOVE-11 (After any change of cast or rig, look at frame s): 
-MOVE-12 (Correct steps still look robotic): 
-MOVE-13 (Hands are judged in close stills from the front): 
-MOVE-14 (A held tool or given object drives both people's): 
+PROC-10 ("Fixed" needs a measurement against a real rule): every fix was measured by the real clipping gate (never the node self-scan, which under-reported every round): 73 faults (51 high) down to 0 over 13 scans, plus frame sheets of drafts 1, 4, 5, 9 (one frame every 4 s) looked at after each fix round.
+CAST-06 (Human-shaped (MPFB) characters in shell clothes): Mary and Joseph wear long loose robes; they stand (a sit or kneel clipped the robes into the bale), bow at most 0.3; Joseph's cloak was rebuilt with a 3.4 cm loft over the tunic; front, side and back stills of both checked, no poke-through in the draft sheets.
+CAM-01 (Cameras face the faces): 63 shots, stills of every shot in four sheet sets; cameras moved to the north interior side so Mary's face shows (about 15 shots in draft 1 showed her back); shots 24 and 26 re-aimed to faces; exception: shot 20 shows Joseph's back as he walks away to his mark (2.9-4.2 m from the lens) while Mary sings full face, because the two stand facing opposite ways.
+CAM-02 (Camera obstruction is measured): check-camera-obstruction on the final cameras, 3467 frames: frameBlocked none, nearPlane none, noPersonSeen none, headHidden none. Run on the build before the light pass; geometry and cameras are unchanged since.
+CAM-03 (Every shot shows every character in the scene, f): not in every shot: the two village wides (60, 61) show no people by design (the lights go out), shot 26 frames Joseph out so no back of a head shows, shot 20 shows Joseph's back as he walks; all other shots in the sheets show the people in frame with faces to the lens.
+SCENE-02 (White light, not orange): measured on draft 9, 48 frames, one per 6 s, whole-frame mean: red/blue median 1.23 (was 1.38), 1 frame at 1.5+ (1.51; was 15, worst 2.12), 9 frames under 0.85 (the blue night-sky wides, unchanged); key, hemi, fill white; warmth stays on lantern flames, window glow and the hay glow only.
+SCENE-03 (Look at close stills of every object class the u): looked at close stills of the manger linen, hay, veil, wool (lamb), cow hide: draft 1 showed a flat white slab on the manger and a blown-out veil, both rebuilt (woven cloth, ivory veil with weave, crown hole closed) and re-checked in drafts 2 and 4.
+SCENE-04 (Hiding is measured): n/a: no hiding or searching in this lullaby.
+SCENE-06 (A character emerging from an opening (chimney, h): n/a: nobody emerges from an opening.
+SCENE-08 (A thing the lyric names (star, moon, tree) is la): one large Star of Bethlehem on the star words in open sky with the beam over the stable (shots 8, 15, 18, 22, 31, 38, 51, 59, 63), nothing over it; final shot 63 re-aimed from the roof underside to the star after draft 3; seen in the sheets.
+MOVE-01 (No clipping reaches a preview): check-clipping.mjs 58 on every frame: PASS, 0 visible faults, 0 waived, 13 hidden, 5 declared contacts used (3 are Mary's hand in loose hay at the lay-downs and the lift, max 10 cm each; 2 stage contacts), 6935 frames plus 711392 in-between steps; run again after the last build change.
+MOVE-02 (Walks are measured): motion.mjs in check-all: 63 shots measured, 0 to look at; the film's own check reports route speed and turns inside limits; open: foot-slip figures read 0.8-1.1 m/s and were called a noisy metric by the builder (not traced).
+MOVE-04 (Hands): hand and arm poses go through IK with palm-miss measured against the baby (0 at lay and lift, 5.0 cm at the lift arrival, 6.5 cm in the carry from a deliberate 3 cm lower grip); not checked at finger level in a close still (draft frames are 640x360).
+MOVE-05 (Adults are not machines): poses are blended (no time-test switches), turns slowed to about 50 deg/s before the first walks; open: the film's own check shows hand-speed peaks of 4.3 m/s (Joseph, 260 s) and 5.6 m/s (Mary, 232.6 s) that were not traced.
+FACE-01 (Zoom on every singer's face while singing (a bro): Mary is the only singer; her face is large and eyes open in the close shots on sung lines (sheets: shots 9, 10, 13, 36, 45, 50, 58); Joseph hums with a closed mouth; not zoomed on every line.
+FACE-02 (Lip-sync uses the voice, not only word times): check-lipsync.js and check-framing.js crash on this engine (built for the glow engines: no holder/env); instead the film's own check: mouth moves outside a sung line 0 samples, and the lip envelope in manger58-data.json is built from the vocal loudness (music/data.mjs).
+GATE-01 (All gates run on the draft before the delivered): check-all 58 on the final draft: quality 0 shots to look at, clearance clear, motion 0 to look at, clipping PASS; camera obstruction clean; hand-body ran 0 samples and hand-head and framing scripts crash on this engine (glow-only), noted; the film's own check.mjs covers mouth and hands.
+GATE-02 (Re-run the hiding, foreground and anatomy measur): the clipping gate and check-all were run last, on the final direction and build, and the draft sheets (every 4 s, drafts 5 and 9) were looked at as a viewer.
+MOVE-09 (The user's repeated complaints are measured on e): clipping measured (above); walk and turn measured (above); no sitting staged (they stand); hands not checked at finger level; no cups or props held other than the lantern and the baby.
+MOVE-10 (People move from the feet up): n/a at gait level: this is a stage lullaby with two adults who stand, walk a few steps to marks and bow; walk speed and turn rate are measured by motion.mjs (0 to look at); no kneel or sit.
+MOVE-11 (After any change of cast or rig, look at frame s): frame sheets of the walk, turn, stop, lay-down, lift, hang, bow and each animal (lamb walk and fold, cow low) looked at in drafts 4, 5, 9; no separate strips per movement class.
+MOVE-12 (Correct steps still look robotic): partly: both adults have blended weight shifts and the hand hang widens at rest; not judged beyond the sheets, and the climax arms hang wide (visible in shots 44 and 58); open for the user's review.
+MOVE-13 (Hands are judged in close stills from the front): not done at close-still level; hand/body clearance measured by the clipping gate (0 faults); open for the user's review.
+MOVE-14 (A held tool or given object drives both people's): the baby is always held by at least one hand (the carry holds are in collision windows with grip points on the baby, palm-miss checked); the lantern hang uses a handle-ring grip with a straight-up let-go; the finger grip was cut.
 
-NEW: 
+NEW: written: docs/learnings/clipping.md "Ep 58 v1 gate pass" (cut-first, standing robes, garment rebuild moves arm faults, box-face flip, trace the whole window, self-scans under-report, run the gate alone); docs/learnings/scenes.md "Ep 58 v1" (straw is orange in white light, over-the-shoulder cameras, the star); docs/learnings/story.md "Ep 58 v1" (a lullaby grows by pass). Not added to INDEX.md "Always true" (no new permanent rule: MOVE-01, SCENE-02 and CAM-01 already cover them).

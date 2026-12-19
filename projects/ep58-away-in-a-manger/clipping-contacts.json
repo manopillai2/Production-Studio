@@ -1,1 +1,33 @@
-{"episode":58,"note":"initial empty manifest; hand holds come from the stage grab records","contacts":[]}
+{
+ "episode": 58,
+ "note": "Intended contact only: loose straw under the baby gives way when a hand slides under or out (hand part only, hay only, three windows, 10 cm). Hand holds on the baby, the rim and the lantern come from the stage collision() windows. Nothing else is declared.",
+ "contacts": [
+  {
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "from": 29.4,
+   "to": 31.6,
+   "maxDepthCm": 10,
+   "reason": "soft straw gives way: first lay-down: Mary slides her hands out from under the baby through the loose straw"
+  },
+  {
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "from": 150.2,
+   "to": 152.2,
+   "maxDepthCm": 10,
+   "reason": "soft straw gives way: the lift: Mary slides her hands under the baby through the loose straw"
+  },
+  {
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "from": 212.8,
+   "to": 214.4,
+   "maxDepthCm": 10,
+   "reason": "soft straw gives way: second lay-down: Mary slides her hands out from under the baby through the loose straw"
+  }
+ ]
+}

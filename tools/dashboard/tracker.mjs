@@ -6,6 +6,7 @@ import path from 'node:path';
 
 const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, '');
 const dirs = (p) => { try { return fs.readdirSync(p, { withFileTypes: true }); } catch { return []; } };
+const isDirAt = (base, e) => e.isDirectory() || (e.isSymbolicLink() && !!fs.statSync(path.join(base, e.name), { throwIfNoEntry: false })?.isDirectory()); // OneDrive shows moved folders as reparse points
 const read = (p) => { try { return fs.readFileSync(p, 'utf8'); } catch { return ''; } };
 
 export function makeTracker(ROOT) {
@@ -44,13 +45,15 @@ export function makeTracker(ROOT) {
       for (const x of j.shorts || []) { const s = short(f, x.id); s.name ||= x.title; }
     }
     // 3. files on disk: upload folders first, then final / preview renders
-    for (const d of dirs(SHM).filter((e) => e.isDirectory() && /[ A-Z]/.test(e.name))) {
+    // upload packages live in storage/media/shorts/final/<Rhyme>/ and storage/media/shorts/preview/<Rhyme>/ (split 16 Dec 2026); the old flat place is still read
+    const PACKS = ['final', 'preview', ''].flatMap((stage) => dirs(path.join(SHM, stage)).filter((e) => isDirAt(path.join(SHM, stage), e) && /[ A-Z]/.test(e.name)).map((e) => ({ d: e, base: path.join(SHM, stage), stage })));
+    for (const { d, base, stage } of PACKS) {
       const f = film(norm(d.name), d.name);
-      for (const sd of dirs(path.join(SHM, d.name))) {
-        const m = sd.name.match(/^Short (\d+) - (.+)$/); if (!m || !sd.isDirectory()) continue;
-        const s = short(f, +m[1]), dir = path.join(SHM, d.name, sd.name), fl = dirs(dir).map((e) => e.name);
+      for (const sd of dirs(path.join(base, d.name))) {
+        const m = sd.name.match(/^Short (\d+) - (.+)$/); if (!m || !isDirAt(path.join(base, d.name), sd)) continue;
+        const s = short(f, +m[1]), dir = path.join(base, d.name, sd.name), fl = dirs(dir).map((e) => e.name);
         s.name ||= m[2]; s.folder = rel(dir);
-        const vid = fl.find((n) => /\.mp4$/i.test(n) && !/share copy/i.test(n)); if (vid) { s.video = rel(path.join(dir, vid)); s.file = 'READY TO UPLOAD'; }
+        const vid = fl.find((n) => /\.mp4$/i.test(n) && !/share copy/i.test(n)); if (vid) { s.video = rel(path.join(dir, vid)); s.file = stage === 'preview' ? 'PREVIEW ONLY' : 'READY TO UPLOAD'; }
         const th = fl.find((n) => /thumbnail\.jpe?g$/i.test(n)); if (th) s.thumb = rel(path.join(dir, th));
         const tx = fl.find((n) => /upload details\.txt$/i.test(n));
         if (tx) {

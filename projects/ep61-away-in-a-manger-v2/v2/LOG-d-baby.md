@@ -1,0 +1,5 @@
+# LOG-d-baby: ep 61, stream BABY-V3 (17 Dec 2026, 21:27-21:4x; deadline cut to 7 min)
+- chars/baby61b.py (copy of baby61.py, marked v2d-baby): body bulge under the swaddle (shoulders, chest, belly, hips, knees, feet + leg groove), upper side only so the underside / Mary's grip points are unchanged; Mouth keys yawn, coo, pout added. -> storage/media/episode-61-cast/baby61b.glb (2.18 MB) + baby61b.blend. baby61.glb kept.
+- client/src/engine/Manger61Baby.js (backup .bak-2026-12-17-v2d-baby): BABY_GLB -> baby61b unless M61_BABY_V2=0 (env / window / URL); EXPR beat table drives yawn 150 s, smile 158 s, coo 164 s, pout 170 s, smile 230.6 s. node --check OK.
+- Still viewed: v2/baby61b/baby61b_full_open.png (body bulge reads only mildly; HemWaist band now partly hidden under the bulge = torn look). Face still not viewed.
+- NOT done: no stage view, no baby-measure run, beat times are guesses (not matched to lyrics), the root cause of the "head + flat strip" in the 163 s frame was not found (the glb already had a full lathe body: likely hay covering him or the camera / scale on the stage).

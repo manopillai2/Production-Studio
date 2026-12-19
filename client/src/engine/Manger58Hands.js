@@ -17,9 +17,16 @@ function outline(body, y) {
   return { x: mix('x'), f: mix('f'), b: mix('b') };
 }
 
+/** how far the chest has swung away from the pelvis (bow, lean, turn) at body height y: the outline is measured upright, so a point is tested against the outline moved with the torso */
+function torsoShift(a, hips, X, Z, y) {
+  const s2 = a.pos('Spine2'); const d = s2.sub(hips); const rest = a.restPos; const dz0 = rest.Spine2.z - rest.Hips.z, dx0 = rest.Spine2.x - rest.Hips.x;
+  const top = d.y + a.body.hipY; const k = clamp((y - a.body.hipY) / max(0.2, top - a.body.hipY), 0, 1.2);
+  return { x: (d.dot(X) - dx0) * k, z: (d.dot(Z) - dz0) * k };
+}
+
 /** the move that takes point p out of the body outline (zero outside it) */
 function push(a, p, pad, hips, X, Z, m) {
-  const d = p.clone().sub(hips); const lx = d.dot(X), lz = d.dot(Z); const y = d.y + a.body.hipY; const out = V();
+  const d = p.clone().sub(hips); const y = d.y + a.body.hipY; const out = V(); const ts = torsoShift(a, hips, X, Z, y); const lx = d.dot(X) - ts.x, lz = d.dot(Z) - ts.z;
   if (y < 0 || y > a.body.top) return out;
   const q = outline(a.body, y);
   if (!q.x) return out;
@@ -51,7 +58,7 @@ export function clearTarget(a, side, m, target) {
 /** how deep (m) a world point is inside the owner's body outline (0 outside); used by the checks */
 export function depthIn(a, p, pad = 0) {
   const hips = a.pos('Hips'); const d = p.clone().sub(hips); const X = a.dir(1, 0, 0), Z = a.dir(0, 0, 1);
-  const lx = d.dot(X), lz = d.dot(Z); const y = d.y + a.body.hipY;
+  const y = d.y + a.body.hipY; const ts = torsoShift(a, hips, X, Z, y); const lx = d.dot(X) - ts.x, lz = d.dot(Z) - ts.z;
   if (y < 0 || y > a.body.top) return 0;
   const q = outline(a.body, y); if (!q.x) return 0;
   const rx = q.x + pad, rz = (lz >= 0 ? q.f : q.b) + pad; const r = Math.hypot(lx / rx, lz / rz);
@@ -131,4 +138,18 @@ export function measureMore(a) {
     }
   });
   a.thighR = clamp(thighR, a.hipX, a.hipX * 2.2); a.sleeveR = clamp(sleeveR, 0.02, 0.09); a.handR = clamp(handR, 0.015, 0.05); a.hem = hem < 9 ? hem : 0;
+}
+
+/** the forearm (elbow to wrist, sampled) against the body outline: the move (for the wrist) that lifts the worst sample out of the clothes, and how deep it was.
+ * Run after an IK; the caller shifts its target (or its pole) by `move` and solves again. `pad` is the sleeve radius plus a margin. */
+export function forearmClear(a, side, m, pad = 0.105 * a.height / 1.5 + (a.padExtra || 0)) {
+  const hips = a.pos('Hips'); const X = a.dir(1, 0, 0), Z = a.dir(0, 0, 1);
+  const sh = a.pos(`${side}Arm`), el = a.pos(`${side}ForeArm`), wr = a.pos(`${side}Hand`);
+  const whole = max(0.1, wr.distanceTo(sh)); const move = V(); let pen = 0;
+  for (const f of [0, 0.3, 0.6, 1]) {
+    const p = el.clone().lerp(wr, f); const mv = push(a, p, pad, hips, X, Z, m); const l = mv.length();
+    if (l <= pen) continue;
+    pen = l; move.copy(mv).multiplyScalar(1 / max(0.45, p.distanceTo(sh) / whole));
+  }
+  return { move, pen, elbow: el };
 }

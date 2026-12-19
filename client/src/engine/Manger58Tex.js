@@ -23,22 +23,22 @@ function speckle(c, w, h, R, n, dark = 'rgba(60,40,20,0.10)', light = 'rgba(255,
 /** coursed sandstone blocks, tone-varied, soft mortar (house walls and the stable front) */
 export function sandstoneTex(seed = 11) {
   return make(512, 512, (c, w, h) => {
-    const R = rnd(seed); c.fillStyle = '#8f7b5c'; c.fillRect(0, 0, w, h);
+    const R = rnd(seed); c.fillStyle = '#8e8068'; c.fillRect(0, 0, w, h);
     const rows = 6, rh = h / rows;
     for (let r = 0; r < rows; r++) {
       let x = -R() * 80;
       while (x < w) {
         const bw = 70 + R() * 90, y = r * rh, tone = R();
-        const base = [206 + tone * 22, 178 + tone * 22, 134 + tone * 20];
+        const base = [208 + tone * 22, 190 + tone * 22, 156 + tone * 22];
         wrap(c, w, h, () => {
           c.fillStyle = hex(...base); c.beginPath(); c.roundRect(x + 3, y + 3, bw - 6, rh - 6, 8); c.fill();
-          const g = c.createLinearGradient(0, y, 0, y + rh); g.addColorStop(0, 'rgba(255,245,215,0.22)'); g.addColorStop(0.6, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(70,45,20,0.20)');
+          const g = c.createLinearGradient(0, y, 0, y + rh); g.addColorStop(0, 'rgba(255,250,238,0.22)'); g.addColorStop(0.6, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(62,52,40,0.20)');
           c.fillStyle = g; c.beginPath(); c.roundRect(x + 3, y + 3, bw - 6, rh - 6, 8); c.fill();
         });
         x += bw;
       }
     }
-    for (let i = 0; i < 90; i++) { const x = R() * w, y = R() * h, l = 20 + R() * 70; c.strokeStyle = `rgba(110,80,45,${0.05 + R() * 0.07})`; c.lineWidth = 1 + R() * 2; wrap(c, w, h, () => { c.beginPath(); c.moveTo(x, y); c.lineTo(x + l, y + (R() - 0.5) * 6); c.stroke(); }); }
+    for (let i = 0; i < 90; i++) { const x = R() * w, y = R() * h, l = 20 + R() * 70; c.strokeStyle = `rgba(100,88,70,${0.05 + R() * 0.07})`; c.lineWidth = 1 + R() * 2; wrap(c, w, h, () => { c.beginPath(); c.moveTo(x, y); c.lineTo(x + l, y + (R() - 0.5) * 6); c.stroke(); }); }
     speckle(c, w, h, R, 2600); 
   });
 }
@@ -46,18 +46,18 @@ export function sandstoneTex(seed = 11) {
 /** rough coursed sandstone: uneven rectangular blocks in 4 rows, chipped corners, grey-tan tones, a little moss (the stable walls) */
 export function roughStoneTex(seed = 23) {
   return make(512, 512, (c, w, h) => {
-    const R = rnd(seed); c.fillStyle = '#5f5546'; c.fillRect(0, 0, w, h);
+    const R = rnd(seed); c.fillStyle = '#5f574a'; c.fillRect(0, 0, w, h);
     const rows = 4; let y = 0;
     for (let r = 0; r < rows; r++) {
       const rh = h / rows * (0.9 + R() * 0.2) * (r === rows - 1 ? 0 : 1) || h - y; let x = -R() * 120; const yy = y;
       while (x < w) {
         const bw = 110 + R() * 150, tone = R(), top = 3 + R() * 4, bot = 3 + R() * 4;
-        const base = [178 + tone * 36, 154 + tone * 34, 116 + tone * 28];
+        const base = [188 + tone * 36, 175 + tone * 34, 145 + tone * 30];
         wrap(c, w, h, () => {
           c.fillStyle = hex(...base); c.beginPath(); c.roundRect(x + 5, yy + top, bw - 10, rh - top - bot, [14 + R() * 8, 9, 14, 8]); c.fill();
-          const g = c.createLinearGradient(0, yy, 0, yy + rh); g.addColorStop(0, 'rgba(255,245,215,0.28)'); g.addColorStop(0.55, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(60,40,20,0.30)');
+          const g = c.createLinearGradient(0, yy, 0, yy + rh); g.addColorStop(0, 'rgba(255,251,240,0.28)'); g.addColorStop(0.55, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(56,48,40,0.30)');
           c.fillStyle = g; c.beginPath(); c.roundRect(x + 5, yy + top, bw - 10, rh - top - bot, 12); c.fill();
-          for (let k = 0; k < 14; k++) { c.fillStyle = R() < 0.5 ? 'rgba(80,60,35,0.16)' : 'rgba(255,240,205,0.12)'; c.beginPath(); c.ellipse(x + R() * bw, yy + R() * rh, 3 + R() * 9, 2 + R() * 5, R() * 3, 0, PI * 2); c.fill(); }
+          for (let k = 0; k < 14; k++) { c.fillStyle = R() < 0.5 ? 'rgba(78,68,55,0.16)' : 'rgba(255,248,232,0.12)'; c.beginPath(); c.ellipse(x + R() * bw, yy + R() * rh, 3 + R() * 9, 2 + R() * 5, R() * 3, 0, PI * 2); c.fill(); }
           if (R() < 0.12) { c.fillStyle = 'rgba(95,120,70,0.20)'; c.beginPath(); c.ellipse(x + bw * 0.5, yy + rh * 0.85, bw * 0.3, rh * 0.12, 0, 0, PI * 2); c.fill(); }
         });
         x += bw;
@@ -112,22 +112,22 @@ export function plankTex(seed = 53) {
 /** thatch: shaggy straw strokes running along v (down the slope), tone-varied, no regular bands */
 export function thatchTex(seed = 61) {
   return make(512, 512, (c, w, h) => {
-    const R = rnd(seed); c.fillStyle = '#7e6638'; c.fillRect(0, 0, w, h);
+    const R = rnd(seed); c.fillStyle = '#716650'; c.fillRect(0, 0, w, h);
     for (let i = 0; i < 4200; i++) {
-      const x = R() * w, y = R() * h, l = 40 + R() * 170, t = R() ** 1.4; c.strokeStyle = hex(120 + t * 110, 96 + t * 92, 48 + t * 60); c.globalAlpha = 0.4 + R() * 0.55; c.lineWidth = 0.8 + R() * 2.2;
+      const x = R() * w, y = R() * h, l = 40 + R() * 170, t = R() ** 1.4; c.strokeStyle = hex(116 + t * 102, 102 + t * 92, 74 + t * 80); c.globalAlpha = 0.4 + R() * 0.55; c.lineWidth = 0.8 + R() * 2.2;
       const dx = (R() - 0.5) * 36; wrap(c, w, h, () => { c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x + dx * 0.3, y + l * 0.3, x + dx * 0.8, y + l * 0.7, x + dx, y + l); c.stroke(); });
     }
     c.globalAlpha = 1;
-    for (let i = 0; i < 60; i++) { const x = R() * w, y = R() * h, r = 20 + R() * 60; const g = c.createRadialGradient(x, y, 2, x, y, r); g.addColorStop(0, R() < 0.5 ? 'rgba(50,36,16,0.22)' : 'rgba(235,210,140,0.14)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; wrap(c, w, h, () => c.fillRect(x - r, y - r, r * 2, r * 2)); }
+    for (let i = 0; i < 60; i++) { const x = R() * w, y = R() * h, r = 20 + R() * 60; const g = c.createRadialGradient(x, y, 2, x, y, r); g.addColorStop(0, R() < 0.5 ? 'rgba(48,40,30,0.22)' : 'rgba(232,222,196,0.14)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; wrap(c, w, h, () => c.fillRect(x - r, y - r, r * 2, r * 2)); }
   });
 }
 
 /** loose straw/hay, strokes in every direction on a dark gap colour */
 export function strawTex(seed = 71) {
   return make(512, 512, (c, w, h) => {
-    const R = rnd(seed); c.fillStyle = '#7d6633'; c.fillRect(0, 0, w, h);
+    const R = rnd(seed); c.fillStyle = '#7a6a48'; c.fillRect(0, 0, w, h);
     for (let i = 0; i < 3800; i++) {
-      const x = R() * w, y = R() * h, l = 24 + R() * 70, a = R() * PI * 2, t = R(); c.strokeStyle = hex(196 + t * 46, 164 + t * 44, 86 + t * 44); c.globalAlpha = 0.5 + R() * 0.5; c.lineWidth = 1.2 + R() * 1.8;
+      const x = R() * w, y = R() * h, l = 24 + R() * 70, a = R() * PI * 2, t = R(); c.strokeStyle = hex(204 + t * 40, 190 + t * 40, 140 + t * 44); c.globalAlpha = 0.5 + R() * 0.5; c.lineWidth = 1.2 + R() * 1.8;
       wrap(c, w, h, () => { c.beginPath(); c.moveTo(x, y); c.lineTo(x + cos(a) * l, y + sin(a) * l); c.stroke(); });
     }
     c.globalAlpha = 1;
