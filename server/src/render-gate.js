@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { changedSinceApproval } from '../../tools/motion/lock.mjs';
 
 export const PREVIEW_MAX = [960, 540];
 export const APPROVALS = process.env.RENDER_APPROVALS || path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../config/render-approvals.json');
@@ -28,5 +29,7 @@ export function refusal(episodeId, scene) {
   const how = `Make a low-quality preview instead (node tools/render/preview.mjs ${episodeId}). Only after the user explicitly approves the video and asks for 4K: node tools/render/approve.mjs ${episodeId} --words "<the user's own words>".`;
   if (!a) return `Preview-first rule: episode ${episodeId} has no approval for a final render. ${how}`;
   if (a.fingerprint !== fingerprint(scene)) return `Preview-first rule: episode ${episodeId} changed after it was approved on ${a.approved_at}. It needs a new preview and a new approval. ${how}`;
+  const moved = changedSinceApproval(scene);
+  if (moved.length) return `Motion lock: the motion files of ${moved.map((m) => m.key).join(', ')} changed after approval (${moved[0].changed[0]}). Restore them, or make a new preview and approval.`;
   return null;
 }

@@ -14,7 +14,7 @@ Rule order of the studio still holds: low-quality PREVIEW first (the v-numbered 
 - Native 9:16, minimum 1080x1920 for final. Previews are 540x960 (preview size cap in `shorts-vertical.mjs`).
 - **Re-render the scene with a vertical camera** (`tools/render/shorts-vertical.mjs`: same engine, scene and audio, portrait canvas) instead of cropping the 16:9 film. Crop-and-blur is the fallback only for material the engine cannot re-render.
 - Never: blurred backgrounds, black bars, dead space, stretched characters.
-- Every important character and action is fully visible (check every opening frame and every cut on a contact sheet; a face or body cut by the screen edge is a defect).
+- Every important character and action is fully visible (set by the vertical framing probe; a face or body cut by the screen edge is a defect).
 - Same colourful 3D standard as the films (white light, unique cast, no interpenetration).
 - YouTube UI safe zones on a 1080x1920 canvas: keep text and logo out of the top ~180 px and the bottom ~390 px, and out of the right-hand button column (x > ~940) between y 900 and 1500.
 
@@ -53,8 +53,8 @@ Rule order of the studio still holds: low-quality PREVIEW first (the v-numbered 
 - Choose the cover frame: a character face or action with the lyric caption, readable at small size.
 - Copyright check before publishing: the composition (public domain or not), the recording/arrangement (our own?), any third-party sound, fonts and images. Set the video as Made for Kids.
 
-## 8. Quality assurance (independent check before the user sees a Short)
-Check and record in `QA-vN.md`: opening hook (frame 0 and 0-2 s); vertical framing and resolution; character movement and expressions; no clipping, interpenetration or artefacts; lip-sync and lyric sync; audio level and tail; loop (last frame to first frame, audio on the beat); logo and branding consistent; no intro, no promotional outro. Use contact sheets (frames every 2-3 s plus frame 0 and the last frame) and `ffprobe`/`ebur128` numbers. State honestly what was not checked.
+## 8. Quality assurance (local technical checks before the user sees a Short)
+Check and record in `QA-vN.md`: opening hook (frame 0 and 0-2 s); vertical framing and resolution; character movement and expressions; no clipping, interpenetration or artefacts; lip-sync and lyric sync; audio level and tail; loop (last frame to first frame, audio on the beat); logo and branding consistent; no intro, no promotional outro. Use local numbers only (`ffprobe`, `ebur128`, frame difference); items that need eyes are left to the user unless they ask for a review (CLAUDE.md rule 0c). State honestly what was not checked.
 
 ## 9. Publishing and continuous improvement
 - Rank the Shorts by expected appeal and recommend the order (`PUBLISHING-PLAN.md`). Seasonal Shorts are scheduled to their date.
@@ -73,7 +73,7 @@ Check and record in `QA-vN.md`: opening hook (frame 0 and 0-2 s); vertical frami
 ## 10. Camera motion and framing rules (user, 10 Dec 2026; permanent for every Short)
 1. **Per-shot focus:** each shot features one character or a small group, all fully visible; hide characters that would be half cut (a slight cut at the extreme left/right edge is fine). Do not pin characters to the centre: the camera FOLLOWS them as they move, with a gentle lag, so movement stays natural.
 2. **Smooth camera, no judder:** any sampled camera plan (centre, distance, direction, fov) must be interpolated between samples every rendered frame. Never apply the nearest sample.
-3. **Mandatory motion QA before showing a Short:** run a frame-difference check on the finished MP4 (consecutive gray frames at 135x240; compare the mean of every third frame against the others; the phases must be balanced and the median change low, about 6 for the Jingle Bells Shorts) and view a time strip (a frame every 0.33 s). Stills alone are not a review.
+3. **Mandatory motion QA before showing a Short:** run a frame-difference check on the finished MP4 (consecutive gray frames at 135x240; compare the mean of every third frame against the others; the phases must be balanced and the median change low, about 6 for the Jingle Bells Shorts). A time strip is viewed only when the user asks (CLAUDE.md rule 0c).
 4. **Foreground props** (garlands, lamp posts, candy canes) that cover a face are fixed with a per-shot camera angle override; no empty shots (a seat or snow only); a moon/silhouette ending is allowed.
 5. **Process:** finalize ONE Short with the user first, then apply the same method to the others (the user's way of working for Shorts).
 6. **Files:** upload-quality 1080x1920 in `v3-final` style folders; make a smaller share copy (about 7.5 Mbps) when a file is over 30 MB; keep superseded versions.

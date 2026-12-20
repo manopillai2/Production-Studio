@@ -1,0 +1,1029 @@
+{
+ "tag": "after",
+ "fps": 24,
+ "from": 0,
+ "to": 288.9,
+ "eyeDegPerW": [
+  13.5,
+  10
+ ],
+ "people": {
+  "mary": {
+   "targetedS": 240.5,
+   "untargetedS": 0,
+   "glanceS": 48.4,
+   "gazeHit10": 55.5,
+   "gazeHit20": 78.6,
+   "gazeErrMed": 9.57,
+   "gazeErrP90": 34.8,
+   "headErrMed": 25.58,
+   "headHit20": 4.7,
+   "v1TargetHit10": 47.4,
+   "v1TargetErrMed": 10.19,
+   "headSpeedP95": 49.14,
+   "headSpeedMax": 265.45,
+   "headSpeedTop": "265@136.00 146@24.67 113@137.92 104@163.92 102@165.71",
+   "fastTurnsOver200": 1,
+   "shakesPerMin": 23.47,
+   "oscPerMin": 0.62,
+   "oscAt": [
+    10.33,
+    17.92,
+    29.83
+   ],
+   "jitterRmsDeg": 1.19,
+   "neckYawMax": 47.35,
+   "neckYawP99": 34.26,
+   "neckPitchMin": -31.94,
+   "neckPitchMax": 36.26,
+   "eyeYawAbsP95": 16.56,
+   "eyePitchP95": 15.99,
+   "blinks": 70,
+   "blinksPerMin": 14.5,
+   "blinkGapMin": 2.21,
+   "blinkGapMed": 4.04,
+   "blinkGapMax": 6.33,
+   "blinkDurMed": 0.17,
+   "blinkDurMax": 0.21,
+   "exprChanges": 32,
+   "frozenFaceS": 0,
+   "smileRange": [
+    0.46,
+    0.83
+   ],
+   "maxJawNonSinger": null
+  },
+  "joseph": {
+   "targetedS": 223.7,
+   "untargetedS": 24,
+   "glanceS": 41.2,
+   "gazeHit10": 90.2,
+   "gazeHit20": 95.5,
+   "gazeErrMed": 2.06,
+   "gazeErrP90": 9.82,
+   "headErrMed": 19.3,
+   "headHit20": 67,
+   "v1TargetHit10": 82.3,
+   "v1TargetErrMed": 2.43,
+   "headSpeedP95": 46.12,
+   "headSpeedMax": 206.62,
+   "headSpeedTop": "207@97.08 181@78.83 158@94.79 158@92.29 156@76.33",
+   "fastTurnsOver200": 1,
+   "shakesPerMin": 13.5,
+   "oscPerMin": 0.83,
+   "oscAt": [
+    76.21,
+    78.67,
+    88.5,
+    92.13
+   ],
+   "jitterRmsDeg": 1.34,
+   "neckYawMax": 32.71,
+   "neckYawP99": 27.66,
+   "neckPitchMin": -37,
+   "neckPitchMax": 27.41,
+   "eyeYawAbsP95": 19.57,
+   "eyePitchP95": 15.92,
+   "blinks": 73,
+   "blinksPerMin": 15.2,
+   "blinkGapMin": 2.04,
+   "blinkGapMed": 3.96,
+   "blinkGapMax": 6.04,
+   "blinkDurMed": 0.17,
+   "blinkDurMax": 0.21,
+   "exprChanges": 11,
+   "frozenFaceS": 0,
+   "smileRange": [
+    0.36,
+    0.84
+   ],
+   "maxJawNonSinger": 0
+  },
+  "ama": {
+   "targetedS": 225.7,
+   "untargetedS": 38.7,
+   "glanceS": 24.6,
+   "gazeHit10": 74.7,
+   "gazeHit20": 79.5,
+   "gazeErrMed": 1,
+   "gazeErrP90": 77.19,
+   "headErrMed": 13.5,
+   "headHit20": 70.5,
+   "v1TargetHit10": 68.3,
+   "v1TargetErrMed": 1.08,
+   "headSpeedP95": 64.58,
+   "headSpeedMax": 2117.84,
+   "headSpeedTop": "2118@109.83 267@29.79 220@99.96 215@161.25 211@87.38",
+   "fastTurnsOver200": 9,
+   "shakesPerMin": 35.1,
+   "oscPerMin": 5.61,
+   "oscAt": [
+    29.79,
+    31.33,
+    55.42,
+    55.67,
+    61.13,
+    62.88,
+    64.58,
+    73.13,
+    73.29,
+    73.58,
+    75.54,
+    77.29,
+    79.04,
+    80.75,
+    89.42,
+    89.63,
+    89.92,
+    91.88,
+    93.63,
+    95.33,
+    97.08,
+    98.25,
+    160.75,
+    161,
+    161.17,
+    161.21,
+    161.25
+   ],
+   "jitterRmsDeg": 2.54,
+   "neckYawMax": 81.24,
+   "neckYawP99": 38.74,
+   "neckPitchMin": -83.07,
+   "neckPitchMax": 29.61,
+   "eyeYawAbsP95": 21.39,
+   "eyePitchP95": 14.89,
+   "blinks": 69,
+   "blinksPerMin": 14.3,
+   "blinkGapMin": 2.17,
+   "blinkGapMed": 4.04,
+   "blinkGapMax": 6.67,
+   "blinkDurMed": 0.13,
+   "blinkDurMax": 0.21,
+   "exprChanges": 35,
+   "frozenFaceS": 0,
+   "smileRange": [
+    0.38,
+    0.85
+   ],
+   "maxJawNonSinger": 0
+  },
+  "pip": {
+   "targetedS": 222.2,
+   "untargetedS": 39.7,
+   "glanceS": 27,
+   "gazeHit10": 76.8,
+   "gazeHit20": 83.6,
+   "gazeErrMed": 1.03,
+   "gazeErrP90": 36.5,
+   "headErrMed": 18.79,
+   "headHit20": 55,
+   "v1TargetHit10": 74.2,
+   "v1TargetErrMed": 1.14,
+   "headSpeedP95": 66.25,
+   "headSpeedMax": 294.01,
+   "headSpeedTop": "294@87.67 198@158.42 161@265.04 160@151.21 150@162.75",
+   "fastTurnsOver200": 3,
+   "shakesPerMin": 38.42,
+   "oscPerMin": 6.85,
+   "oscAt": [
+    54.38,
+    54.58,
+    54.71,
+    54.88,
+    55.13,
+    55.33,
+    55.58,
+    57.33,
+    60.46,
+    62.04,
+    65.17,
+    66.75,
+    67.79,
+    68.33,
+    68.58,
+    72.46,
+    73.04,
+    73.25,
+    73.5,
+    75.29,
+    76.83,
+    80,
+    81.54,
+    82.58,
+    87.75,
+    89.67,
+    89.83,
+    90.08,
+    93.46,
+    95,
+    98.13,
+    99.13,
+    152.71
+   ],
+   "jitterRmsDeg": 1.84,
+   "neckYawMax": 47.21,
+   "neckYawP99": 43.27,
+   "neckPitchMin": -43.67,
+   "neckPitchMax": 28.28,
+   "eyeYawAbsP95": 21.59,
+   "eyePitchP95": 14.58,
+   "blinks": 67,
+   "blinksPerMin": 13.9,
+   "blinkGapMin": 2.17,
+   "blinkGapMed": 4.46,
+   "blinkGapMax": 6.79,
+   "blinkDurMed": 0.13,
+   "blinkDurMax": 0.17,
+   "exprChanges": 35,
+   "frozenFaceS": 0,
+   "smileRange": [
+    0.38,
+    0.86
+   ],
+   "maxJawNonSinger": 0
+  },
+  "teo": {
+   "targetedS": 218.2,
+   "untargetedS": 43.5,
+   "glanceS": 27.2,
+   "gazeHit10": 58.2,
+   "gazeHit20": 71.3,
+   "gazeErrMed": 2.4,
+   "gazeErrP90": 70.87,
+   "headErrMed": 20.22,
+   "headHit20": 49.8,
+   "v1TargetHit10": 54.8,
+   "v1TargetErrMed": 4.09,
+   "headSpeedP95": 79.56,
+   "headSpeedMax": 321.59,
+   "headSpeedTop": "322@110.38 266@193.63 266@35.58 238@37.29 212@81.71",
+   "fastTurnsOver200": 10,
+   "shakesPerMin": 49.43,
+   "oscPerMin": 12.46,
+   "oscAt": [
+    33.67,
+    52.75,
+    53,
+    53.13,
+    55.29,
+    56.75,
+    58.17,
+    59.63,
+    60.38,
+    60.83,
+    62.54,
+    63.25,
+    63.75,
+    64,
+    64.71,
+    65.21,
+    65.46,
+    66.17,
+    66.67,
+    67.63,
+    68.38,
+    69.08,
+    70.63,
+    70.83,
+    71.08,
+    71.29,
+    72.42,
+    73.38,
+    74.08,
+    74.58,
+    74.83,
+    76.29,
+    77.75,
+    78.46,
+    78.96,
+    79.21,
+    90.88,
+    91.08,
+    91.25,
+    91.5,
+    92.63,
+    93.13,
+    93.38,
+    94.08,
+    94.58,
+    94.83,
+    95.54,
+    96.04,
+    96.29,
+    97,
+    97.5,
+    97.75,
+    98.46,
+    98.96,
+    191.17,
+    192.79,
+    193.04,
+    194.04,
+    196.79,
+    232.58
+   ],
+   "jitterRmsDeg": 2.38,
+   "neckYawMax": 68.93,
+   "neckYawP99": 42.49,
+   "neckPitchMin": -74.81,
+   "neckPitchMax": 23.88,
+   "eyeYawAbsP95": 21.55,
+   "eyePitchP95": 15.5,
+   "blinks": 65,
+   "blinksPerMin": 13.5,
+   "blinkGapMin": 2.21,
+   "blinkGapMed": 4.58,
+   "blinkGapMax": 6.62,
+   "blinkDurMed": 0.13,
+   "blinkDurMax": 0.17,
+   "exprChanges": 33,
+   "frozenFaceS": 0,
+   "smileRange": [
+    0.37,
+    0.84
+   ],
+   "maxJawNonSinger": 0.22
+  }
+ },
+ "shots": {
+  "1": {
+   "hit10": 24,
+   "hit20": 31,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "2": {
+   "hit10": 28,
+   "hit20": 43,
+   "who": "ama,pip,teo"
+  },
+  "3": {
+   "hit10": 97,
+   "hit20": 98,
+   "who": "pip"
+  },
+  "4": {
+   "hit10": 0,
+   "hit20": 6,
+   "who": "ama,pip,teo"
+  },
+  "5": {
+   "hit10": 44,
+   "hit20": 52,
+   "who": "mary,joseph"
+  },
+  "6": {
+   "hit10": 39,
+   "hit20": 47,
+   "who": "mary,joseph"
+  },
+  "7": {
+   "hit10": 48,
+   "hit20": 55,
+   "who": "mary,joseph"
+  },
+  "8": {
+   "hit10": 63,
+   "hit20": 69,
+   "who": "mary,joseph"
+  },
+  "9": {
+   "hit10": 34,
+   "hit20": 97,
+   "who": "mary,joseph"
+  },
+  "10": {
+   "hit10": 51,
+   "hit20": 55,
+   "who": "ama,pip,teo"
+  },
+  "11": {
+   "hit10": 95,
+   "hit20": 100,
+   "who": "mary,joseph"
+  },
+  "12": {
+   "hit10": 28,
+   "hit20": 44,
+   "who": "mary"
+  },
+  "13": {
+   "hit10": 34,
+   "hit20": 56,
+   "who": "ama,pip,teo"
+  },
+  "14": {
+   "hit10": 53,
+   "hit20": 98,
+   "who": "mary,joseph"
+  },
+  "15": {
+   "hit10": 95,
+   "hit20": 100,
+   "who": "mary"
+  },
+  "17": {
+   "hit10": 91,
+   "hit20": 100,
+   "who": "mary,joseph"
+  },
+  "18": {
+   "hit10": 66,
+   "hit20": 97,
+   "who": "mary,joseph"
+  },
+  "19": {
+   "hit10": 21,
+   "hit20": 60,
+   "who": "ama,pip,teo"
+  },
+  "21": {
+   "hit10": 46,
+   "hit20": 95,
+   "who": "mary"
+  },
+  "23": {
+   "hit10": 77,
+   "hit20": 86,
+   "who": "joseph,ama,pip,teo"
+  },
+  "24": {
+   "hit10": 83,
+   "hit20": 87,
+   "who": "mary"
+  },
+  "26": {
+   "hit10": 77,
+   "hit20": 88,
+   "who": "mary,joseph"
+  },
+  "27": {
+   "hit10": 79,
+   "hit20": 83,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "28": {
+   "hit10": 58,
+   "hit20": 67,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "29": {
+   "hit10": 73,
+   "hit20": 83,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "30": {
+   "hit10": 83,
+   "hit20": 89,
+   "who": "mary,joseph"
+  },
+  "31": {
+   "hit10": 80,
+   "hit20": 88,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "33": {
+   "hit10": 60,
+   "hit20": 70,
+   "who": "mary,joseph,ama,pip"
+  },
+  "34": {
+   "hit10": 88,
+   "hit20": 97,
+   "who": "mary,joseph"
+  },
+  "35": {
+   "hit10": 85,
+   "hit20": 94,
+   "who": "mary,joseph,pip,ama"
+  },
+  "36": {
+   "hit10": 86,
+   "hit20": 90,
+   "who": "mary,joseph,pip,ama,teo"
+  },
+  "38": {
+   "hit10": 89,
+   "hit20": 100,
+   "who": "mary,joseph,ama,teo,pip"
+  },
+  "39": {
+   "hit10": 15,
+   "hit20": 86,
+   "who": "mary"
+  },
+  "41": {
+   "hit10": 62,
+   "hit20": 71,
+   "who": "mary,ama,pip"
+  },
+  "42": {
+   "hit10": 60,
+   "hit20": 65,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "43": {
+   "hit10": 49,
+   "hit20": 66,
+   "who": "mary,joseph,ama,pip"
+  },
+  "44": {
+   "hit10": 77,
+   "hit20": 81,
+   "who": "mary,joseph,ama,teo,pip"
+  },
+  "45": {
+   "hit10": 94,
+   "hit20": 99,
+   "who": "joseph,ama,pip,teo,mary"
+  },
+  "46": {
+   "hit10": 84,
+   "hit20": 88,
+   "who": "mary,teo"
+  },
+  "47": {
+   "hit10": 99,
+   "hit20": 100,
+   "who": "teo"
+  },
+  "48": {
+   "hit10": 84,
+   "hit20": 90,
+   "who": "mary,joseph,teo"
+  },
+  "49": {
+   "hit10": 89,
+   "hit20": 95,
+   "who": "mary"
+  },
+  "50": {
+   "hit10": 67,
+   "hit20": 76,
+   "who": "joseph,ama,pip,teo,mary"
+  },
+  "51": {
+   "hit10": 0,
+   "hit20": 0,
+   "who": "teo"
+  },
+  "52": {
+   "hit10": 80,
+   "hit20": 84,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "53": {
+   "hit10": 73,
+   "hit20": 77,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "54": {
+   "hit10": 70,
+   "hit20": 77,
+   "who": "mary,joseph,teo"
+  },
+  "55": {
+   "hit10": 49,
+   "hit20": 98,
+   "who": "joseph,mary"
+  },
+  "56": {
+   "hit10": 100,
+   "hit20": 100,
+   "who": "pip"
+  },
+  "57": {
+   "hit10": 82,
+   "hit20": 91,
+   "who": "mary,pip,teo,ama,joseph"
+  },
+  "58": {
+   "hit10": 92,
+   "hit20": 100,
+   "who": "mary,joseph"
+  },
+  "59": {
+   "hit10": 63,
+   "hit20": 70,
+   "who": "mary,joseph,teo"
+  },
+  "60": {
+   "hit10": 75,
+   "hit20": 79,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "61": {
+   "hit10": 69,
+   "hit20": 81,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "62": {
+   "hit10": 78,
+   "hit20": 99,
+   "who": "mary,joseph,pip,teo,ama"
+  },
+  "64": {
+   "hit10": 63,
+   "hit20": 96,
+   "who": "mary,pip,teo,joseph,ama"
+  },
+  "65": {
+   "hit10": 80,
+   "hit20": 97,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "66": {
+   "hit10": 68,
+   "hit20": 81,
+   "who": "mary,joseph,ama,pip,teo"
+  },
+  "67": {
+   "hit10": 100,
+   "hit20": 100,
+   "who": "joseph"
+  },
+  "69": {
+   "hit10": 80,
+   "hit20": 98,
+   "who": "joseph,ama,pip,teo"
+  },
+  "70": {
+   "hit10": 82,
+   "hit20": 89,
+   "who": "ama,pip,teo,joseph,mary"
+  },
+  "74": {
+   "hit10": 64,
+   "hit20": 92,
+   "who": "mary,joseph"
+  },
+  "75": {
+   "hit10": 87,
+   "hit20": 92,
+   "who": "mary,joseph,ama,pip,teo"
+  }
+ },
+ "lips": {
+  "lines": [
+   {
+    "i": 0,
+    "start": 16.7,
+    "corr0": 0.798,
+    "best": 0.86,
+    "lagMs": 33,
+    "openFrac": 0.9,
+    "onsetMedMs": 60,
+    "onsets": 6,
+    "closedBefore": 0
+   },
+   {
+    "i": 1,
+    "start": 24.9,
+    "corr0": 0.753,
+    "best": 0.876,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": 123,
+    "onsets": 5,
+    "closedBefore": 0.08
+   },
+   {
+    "i": 2,
+    "start": 32.46,
+    "corr0": 0.758,
+    "best": 0.853,
+    "lagMs": 50,
+    "openFrac": 0.92,
+    "onsetMedMs": 283,
+    "onsets": 5,
+    "closedBefore": 0.13
+   },
+   {
+    "i": 3,
+    "start": 40,
+    "corr0": 0.854,
+    "best": 0.919,
+    "lagMs": 50,
+    "openFrac": 0.82,
+    "onsetMedMs": 150,
+    "onsets": 2,
+    "closedBefore": 0.14
+   },
+   {
+    "i": 4,
+    "start": 49.28,
+    "corr0": 0.798,
+    "best": 0.869,
+    "lagMs": 33,
+    "openFrac": 0.89,
+    "onsetMedMs": -43,
+    "onsets": 5,
+    "closedBefore": 0
+   },
+   {
+    "i": 5,
+    "start": 57.24,
+    "corr0": 0.795,
+    "best": 0.883,
+    "lagMs": 50,
+    "openFrac": 0.94,
+    "onsetMedMs": 50,
+    "onsets": 5,
+    "closedBefore": 0.07
+   },
+   {
+    "i": 6,
+    "start": 65,
+    "corr0": 0.78,
+    "best": 0.881,
+    "lagMs": 50,
+    "openFrac": 1,
+    "onsetMedMs": 70,
+    "onsets": 7,
+    "closedBefore": 0.12
+   },
+   {
+    "i": 7,
+    "start": 72.44,
+    "corr0": 0.763,
+    "best": 0.834,
+    "lagMs": 50,
+    "openFrac": 0.81,
+    "onsetMedMs": 90,
+    "onsets": 7,
+    "closedBefore": 0.18
+   },
+   {
+    "i": 8,
+    "start": 86.38,
+    "corr0": 0.765,
+    "best": 0.842,
+    "lagMs": 33,
+    "openFrac": 0.94,
+    "onsetMedMs": 223,
+    "onsets": 6,
+    "closedBefore": 0
+   },
+   {
+    "i": 9,
+    "start": 94.44,
+    "corr0": 0.767,
+    "best": 0.9,
+    "lagMs": 50,
+    "openFrac": 1,
+    "onsetMedMs": 17,
+    "onsets": 5,
+    "closedBefore": 0
+   },
+   {
+    "i": 10,
+    "start": 101.4,
+    "corr0": 0.735,
+    "best": 0.846,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": 17,
+    "onsets": 5,
+    "closedBefore": 0.18
+   },
+   {
+    "i": 11,
+    "start": 108.96,
+    "corr0": 0.851,
+    "best": 0.91,
+    "lagMs": 50,
+    "openFrac": 1,
+    "onsetMedMs": 97,
+    "onsets": 3,
+    "closedBefore": 0.24
+   },
+   {
+    "i": 12,
+    "start": 118.4,
+    "corr0": 0.766,
+    "best": 0.842,
+    "lagMs": 50,
+    "openFrac": 0.93,
+    "onsetMedMs": 147,
+    "onsets": 4,
+    "closedBefore": 0
+   },
+   {
+    "i": 13,
+    "start": 126.12,
+    "corr0": 0.784,
+    "best": 0.862,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": -7,
+    "onsets": 4,
+    "closedBefore": 0.14
+   },
+   {
+    "i": 14,
+    "start": 134.08,
+    "corr0": 0.769,
+    "best": 0.881,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": 10,
+    "onsets": 7,
+    "closedBefore": 0.14
+   },
+   {
+    "i": 15,
+    "start": 142,
+    "corr0": 0.715,
+    "best": 0.827,
+    "lagMs": 50,
+    "openFrac": 0.81,
+    "onsetMedMs": 313,
+    "onsets": 8,
+    "closedBefore": 0
+   },
+   {
+    "i": 16,
+    "start": 151.48,
+    "corr0": 0.788,
+    "best": 0.86,
+    "lagMs": 33,
+    "openFrac": 0.92,
+    "onsetMedMs": 30,
+    "onsets": 6,
+    "closedBefore": 0
+   },
+   {
+    "i": 17,
+    "start": 159.8,
+    "corr0": 0.734,
+    "best": 0.844,
+    "lagMs": 50,
+    "openFrac": 1,
+    "onsetMedMs": 297,
+    "onsets": 1,
+    "closedBefore": 0
+   },
+   {
+    "i": 18,
+    "start": 166.86,
+    "corr0": 0.748,
+    "best": 0.853,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": 17,
+    "onsets": 4,
+    "closedBefore": 0.22
+   },
+   {
+    "i": 19,
+    "start": 174.54,
+    "corr0": 0.819,
+    "best": 0.902,
+    "lagMs": 50,
+    "openFrac": 0.98,
+    "onsetMedMs": 110,
+    "onsets": 2,
+    "closedBefore": 0.25
+   },
+   {
+    "i": 20,
+    "start": 183.54,
+    "corr0": 0.771,
+    "best": 0.85,
+    "lagMs": 33,
+    "openFrac": 0.77,
+    "onsetMedMs": 173,
+    "onsets": 6,
+    "closedBefore": 0
+   },
+   {
+    "i": 21,
+    "start": 192.44,
+    "corr0": 0.753,
+    "best": 0.858,
+    "lagMs": 50,
+    "openFrac": 0.77,
+    "onsetMedMs": 37,
+    "onsets": 7,
+    "closedBefore": 0
+   },
+   {
+    "i": 22,
+    "start": 199.62,
+    "corr0": 0.73,
+    "best": 0.843,
+    "lagMs": 50,
+    "openFrac": 0.91,
+    "onsetMedMs": 17,
+    "onsets": 5,
+    "closedBefore": 0.07
+   },
+   {
+    "i": 23,
+    "start": 207.52,
+    "corr0": 0.669,
+    "best": 0.785,
+    "lagMs": 50,
+    "openFrac": 0.79,
+    "onsetMedMs": 67,
+    "onsets": 7,
+    "closedBefore": 0
+   },
+   {
+    "i": 24,
+    "start": 217.34,
+    "corr0": 0.787,
+    "best": 0.853,
+    "lagMs": 50,
+    "openFrac": 0.96,
+    "onsetMedMs": 30,
+    "onsets": 7,
+    "closedBefore": 0
+   },
+   {
+    "i": 25,
+    "start": 224.72,
+    "corr0": 0.815,
+    "best": 0.897,
+    "lagMs": 50,
+    "openFrac": 1,
+    "onsetMedMs": 177,
+    "onsets": 1,
+    "closedBefore": 0.13
+   },
+   {
+    "i": 26,
+    "start": 232.4,
+    "corr0": 0.751,
+    "best": 0.856,
+    "lagMs": 50,
+    "openFrac": 0.99,
+    "onsetMedMs": 27,
+    "onsets": 3,
+    "closedBefore": 0.12
+   },
+   {
+    "i": 27,
+    "start": 240.72,
+    "corr0": 0.764,
+    "best": 0.884,
+    "lagMs": 50,
+    "openFrac": 0.79,
+    "onsetMedMs": 210,
+    "onsets": 4,
+    "closedBefore": 0
+   },
+   {
+    "i": 28,
+    "start": 249.64,
+    "corr0": 0.866,
+    "best": 0.921,
+    "lagMs": 50,
+    "openFrac": 0.63,
+    "onsetMedMs": 213,
+    "onsets": 3,
+    "closedBefore": 0
+   },
+   {
+    "i": 29,
+    "start": 257.78,
+    "corr0": 0.791,
+    "best": 0.877,
+    "lagMs": 50,
+    "openFrac": 0.76,
+    "onsetMedMs": 13,
+    "onsets": 5,
+    "closedBefore": 0.07
+   },
+   {
+    "i": 30,
+    "start": 265.78,
+    "corr0": 0.794,
+    "best": 0.901,
+    "lagMs": 50,
+    "openFrac": 0.77,
+    "onsetMedMs": 90,
+    "onsets": 7,
+    "closedBefore": 0.08
+   },
+   {
+    "i": 31,
+    "start": 273.74,
+    "corr0": 0.744,
+    "best": 0.842,
+    "lagMs": 50,
+    "openFrac": 0.76,
+    "onsetMedMs": 27,
+    "onsets": 5,
+    "closedBefore": 0.26
+   }
+  ],
+  "corr0Med": 0.769,
+  "bestMed": 0.86,
+  "lagMsMed": 50,
+  "onsetMsMed": 70,
+  "linesCorrUnder05": 0,
+  "ppFrames": 136,
+  "ppJawOpenFrames": 6
+ }
+}

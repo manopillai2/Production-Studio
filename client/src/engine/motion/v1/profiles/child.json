@@ -1,0 +1,16 @@
+{
+  "profile": "child",
+  "status": "walking values are between the two ep 64 v2 children; Lab review pending",
+  "kid": true,
+  "clipAges": ["adult", "toddler-styled"],
+  "holdIdle": true,
+  "blendK": 1.0,
+  "breath": [2.9, 1.0, 0.9],
+  "gait": { "walkClip": "walk_happy", "cadence": 2.45, "strideL": 1.55, "swayHip": 0.26, "counter": 1.1, "idleRate": 1.0, "turnLead": [0.2, 0.1], "turnK": 1.3 },
+  "mechanics": {
+    "status": "planned, not applied yet (roadmap phase 1, task AM1)",
+    "balance": "slightly wide base, quick corrections, more bounce than an adult",
+    "posture": "upright, little adult forward lean or hip shift in standing",
+    "timing": "quicker cadence, shorter pauses, faster turns, more variation between repeats"
+  }
+}

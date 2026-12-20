@@ -1,0 +1,16 @@
+{
+  "profile": "adult",
+  "status": "walking values are the ep 61 calm adult (Joseph); Lab review pending",
+  "kid": false,
+  "clipAges": ["adult"],
+  "holdIdle": true,
+  "blendK": 1.0,
+  "breath": [4.7, 1.0, 0.8],
+  "gait": { "walkClip": "walk_happy", "cadence": 1.7, "strideL": 1.45, "swayHip": 0.22, "counter": 1.5, "idleRate": 0.9, "turnLead": [0.24, 0.12] },
+  "mechanics": {
+    "status": "capture played as it is",
+    "balance": "as captured",
+    "posture": "as captured",
+    "timing": "calm: walk, stop, look, sit, nod"
+  }
+}

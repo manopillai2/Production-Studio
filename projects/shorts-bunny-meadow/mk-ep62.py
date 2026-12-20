@@ -2,7 +2,7 @@
 import json,shutil
 F={3:[.45,.42,.65,.62],4:[.40,.46,.55,.55],5:[.40,.47,.55,.64],8:[.60,.60,.7,.58],9:[.48,.72,.6,.6],10:[.50,.50,.58,.6],11:[.36,.36,.62,.6],
 14:[.75,.75,.6,.62],15:[.50,.55,.55,.62],16:[.42,.48,.65,.62],17:[.45,.70,.6,.62],18:[.45,.55,.45,.62],35:[.54,.57,.6,.6],36:[.43,.50,.62,.62],37:[.45,.45,.6,.62],38:[.45,.60,.55,.6],
-40:[.50,.50,.36,.58],41:[.52,.52,.37,.58],42:[.50,.50,.36,.58],43:[.40,.52,.5,.6],44:[.38,.38,.6,.6]}
+40:[.50,.50,.36,.58],41:[.52,.52,.37,.58],42:[.42,.42,.42,.58],43:[.40,.52,.5,.6],44:[.38,.38,.6,.6]}
 def S(i,slug,title,a,b,badge=None):
     d={"id":i,"slug":slug,"title":title,"badge":"","segments":[[a,b]],"film_start":round(a+5,2),"film_end":round(b+5,2)}
     if badge: d["badgeCue"]={"name":badge[0],"from":badge[1],"to":badge[2]}
@@ -11,9 +11,9 @@ cfg={"film":"old-macdonald-had-a-farm","episode":62,"introOffset":0,
 "source_srt":"storage/media/exports/episode-62/final/Old-MacDonald-Had-a-Farm-4K.srt",
 "audio":"storage/media/exports/episode-62/final/Old-MacDonald-Had-a-Farm-4K.mp4",
 "note":"segments are SCENE seconds (film = scene + 5). The engine's E-I-E-I-O letters and animal badges are placed for 16:9, so they are hidden (hud=null) and redrawn by ffmpeg in the portrait safe area.",
-"framing":{str(k):v for k,v in F.items()},"approved_words":"","approved_4k_words":"",
+"framing":{str(k):v for k,v in F.items()},"approved_words":"Proceed with 4K of those shorts. (user, 19 Dec 2026)","approved_4k_words":"Proceed with 4K of those shorts. (user, 19 Dec 2026)",
 "shorts":[
- S(1,"feed-the-cow","Feed the Cow, Moo Moo!",12.2,32.1,("cow",24.04,42.34)),
+ S(1,"feed-the-cow","Feed the Cow, Moo Moo!",12.26,32.1,("cow",24.04,42.34)),
  S(2,"ducklings-quack-quack","Ducklings Say Quack Quack",41.6,57.74,("duck",49.7,67.96)),
  S(3,"muddy-little-piggies","Muddy Little Piggies",67.36,83.1,("pig",75.32,93.58)),
  S(4,"puppies-play-together","Puppies Play Together",152.75,166.5,("puppy",157.7,176.96)),

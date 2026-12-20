@@ -1,7 +1,7 @@
 // Release gate: a finished video may only be called complete when every item here passes (user rule, 1 Dec 2026).
 // usage: node tools/checks/release-gate.mjs <episodeId> <final.mp4> <projectDir>
-// Checks: 4K/30 fps; the approved intro and end card are really in the file (picture match); channel look; a singer map,
-// a direction plan and a creative self-review exist for the project; the channel name is written correctly; the clipping gate
+// Checks: 4K/30 fps; the approved intro and end card are really in the file (picture match); channel look; a singer map
+// and a direction plan exist for the project; the channel name is written correctly; the clipping gate
 // passes for the current build and direction (docs/standards/CLIPPING-GATE.md).
 import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -34,7 +34,7 @@ const docs = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => [f,
 const has = (re) => docs.some(([, t]) => re.test(t));
 ok('singer map (who sings each line, who listens)', has(/singer map|vocal responsibility/i));
 ok('direction plan with story progression', docs.some(([f]) => /DIRECTION-PLAN|PLAN\.md/i.test(f)));
-ok('creative self-review incl. muted viewing', has(/creative self-review/i) && has(/muted/i));
+// creative self-review requirement removed (user, 19 Dec 2026: no AI review unless asked; CLAUDE.md rule 0c)
 const bad = docs.filter(([, t]) => /Bunny Meadow Rhymes/i.test(t)).map(([f]) => f); ok('channel name is exactly "Bunny Meadow"', !bad.length, bad.join(', '));
 { const g = learningsGate({ ep, round: 'final' }); ok('learnings applied to the final (node tools/learnings/brief.mjs final --ep <ep>)', g.ok, g.ok ? `${g.need} rules` : g.problems.join('; ')); }
 ok('clipping gate: removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)', true);

@@ -1,6 +1,6 @@
 ---
 name: qa-runner
-description: Runs the video quality, overlap and motion checks for an episode and reports only failures.
+description: OFF. Routine checks run as local scripts in the main session (node tools/checks/check-all.mjs). Use only when the user explicitly asks for this helper.
 tools: Bash, Read, Grep
 model: haiku
 ---

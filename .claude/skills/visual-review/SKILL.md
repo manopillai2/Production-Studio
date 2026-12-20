@@ -1,10 +1,13 @@
 ---
 name: visual-review
-description: OFF by default (user rule 2 Dec 2026): do not use to drive fixes or new versions. Use only when the user asks for a review.
+description: OFF (user rules 2 and 19 Dec 2026). Frame-by-frame AI review, only when the user explicitly asks for a review.
+disable-model-invocation: true
 ---
+Run only when the user asked for a review in their own message: one pass, for that delivery (CLAUDE.md rule 0c).
+
 Tools (`<episodeId> <outDir>`): `tools/preview/shots.mjs` (frame per shot), `peek.mjs` (close-ups, `{face: 0}`), `evalpreview.mjs` (measurement scripts). Write outputs to the scratchpad.
 
-Tile frames into one sheet at the smallest size that shows the problem. Check changed shots first, then one full pass before delivery.
+Tile frames into one sheet at the smallest size that shows the problem. Check changed shots first, then one full pass.
 
 Checklist:
 - Nothing goes through anything, floats or slides.

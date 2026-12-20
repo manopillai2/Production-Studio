@@ -1,0 +1,16 @@
+{
+  "profile": "elderly",
+  "status": "PROVISIONAL: the library's elderly walk as captured; never approved, Lab review needed",
+  "kid": false,
+  "clipAges": ["adult"],
+  "holdIdle": true,
+  "blendK": 1.0,
+  "breath": [5.0, 1.0, 0.7],
+  "gait": { "walkClip": "walk_elderly", "cadence": null, "strideL": null, "swayHip": 0.22, "counter": 0.5, "idleRate": 0.85, "turnLead": [0.28, 0.14], "turnK": 0.85 },
+  "mechanics": {
+    "status": "planned, not applied yet (roadmap phase 1, task AM1)",
+    "balance": "wider base, longer double support",
+    "posture": "slight forward lean, softer knees",
+    "timing": "slower cadence and turns, settles before moving"
+  }
+}

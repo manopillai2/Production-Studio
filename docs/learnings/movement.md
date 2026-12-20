@@ -549,3 +549,7 @@ Sheep looked like they moved without moving their legs and the puppy legs ran fa
 
 ## Ep 62 v6 (user, 19 Dec 2026)
 Cattle, sheep, pigs and dogs walk in the lateral sequence: left hind, left fore, right hind, right fore. The shared Jingle offsets stepped them in the diagonal (primate) order; only the foals keep those (the user likes them). Older Beast62-rig models walk on the Quad cycle after chars/to_quad.py renames the bones. Compare existing studio models before building new ones.
+
+## Shared motion package (19 Dec 2026)
+- Extracting code: prove it with numbers, not renders. `tools/motion/parity.mjs` bakes and poses both versions in node in about 10 s; it caught a lost variable and one wrong breathing period that looked identical in the baked foot tables. Compare posed bones, not only baked tables.
+- Ankle twist: measure foot heading against shin heading. A quaternion twist about the shin axis overstated it (93 deg where geometry showed 13 deg).

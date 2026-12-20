@@ -1,0 +1,99 @@
+{
+ "v": "v1",
+ "fps": 6,
+ "frames": 1734,
+ "pairs": {
+  "mary under: m_hair+m_part-1+m_head+m_Leftear+m_Rightear+m_neck vs m_veil": {
+   "maxMm": 6,
+   "at": 13.67,
+   "frames3mm": 16,
+   "frames10mm": 0,
+   "pts": 7,
+   "where": "m_hair#119"
+  },
+  "mary outside: m_LeftBrow+m_RightBrow vs m_hair+m_veil": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "ama under: m_hair+m_head+m_Leftear+m_Rightear vs m_scarf": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "ama outside: m_braid-1_0+m_braid-1_1+m_braid-1_11 vs m_head+m_neck+m_scarf+m_scarfknot-1": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "ama outside: m_LeftBrow+m_RightBrow vs m_scarf+m_hair": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "joseph outside: m_beard vs m_neck": {
+   "maxMm": 14.9,
+   "at": 109.17,
+   "frames3mm": 1612,
+   "frames10mm": 1438,
+   "pts": 16,
+   "where": "m_beard#551"
+  },
+  "joseph outside: m_LeftBrow+m_RightBrow vs m_hair+m_lock0+m_lock1+m_lock11": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "pip outside: m_LeftBrow+m_RightBrow vs m_hair": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  },
+  "teo outside: m_LeftBrow+m_RightBrow vs m_hair+m_curl0+m_curl1+m_curl101": {
+   "maxMm": 0,
+   "at": null,
+   "frames3mm": 0,
+   "frames10mm": 0,
+   "pts": 0
+  }
+ },
+ "iris": {
+  "mary": {
+   "maxMm": 0,
+   "at": null,
+   "framesOver1mm": 0
+  },
+  "joseph": {
+   "maxMm": 0,
+   "at": null,
+   "framesOver1mm": 0
+  },
+  "ama": {
+   "maxMm": 0,
+   "at": 135.67,
+   "framesOver1mm": 0
+  },
+  "pip": {
+   "maxMm": 0.1,
+   "at": 35,
+   "framesOver1mm": 0
+  },
+  "teo": {
+   "maxMm": 0.1,
+   "at": 72.67,
+   "framesOver1mm": 0
+  }
+ }
+}

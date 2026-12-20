@@ -14,6 +14,11 @@ import path from 'node:path';
 const args = process.argv.slice(2); const ep = args[0];
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: shorts-vertical.mjs <episodeId> --probe t1,t2 | --plan plan.json');
+// Same learnings gate as shorts-vertical.mjs (user, 19 Dec 2026).
+if (args.includes('--plan')) {
+  const g = (await import('../learnings/lib.mjs')).gate({ ep, round: 'shorts' });
+  if (!g.ok) { console.error('REFUSED: learnings gate, Shorts of episode ' + ep + ': ' + g.problems.join('; ')); process.exit(5); }
+}
 const [W, H] = opt('--size', '540x960').split('x').map(Number);
 const approved = opt('--approved', null); const approved4k = opt('--approved-4k', null); const Q = Number(opt('--q', 0.92));
 if (W > 540 || H > 960) {

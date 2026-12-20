@@ -1,0 +1,35 @@
+{
+ "episode": 61,
+ "status": "FAIL",
+ "required": false,
+ "partial": "only gaze,faces",
+ "at": "2026-12-17T21:39:17.276Z",
+ "counts": {
+  "critical": 1,
+  "high": 40,
+  "medium": 132,
+  "low": 0
+ },
+ "areas": {
+  "gaze": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 1,
+    "high": 40,
+    "medium": 132,
+    "low": 0
+   },
+   "line": "gaze: FAIL (1 critical, 40 high, 132 medium, 0 low); worst teo head-snap 3:13.5-3:13.6: head turns at 775 deg/s"
+  },
+  "faces": {
+   "status": "PASS",
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "line": "faces: PASS (0 critical, 0 high, 0 medium, 0 low)"
+  }
+ }
+}

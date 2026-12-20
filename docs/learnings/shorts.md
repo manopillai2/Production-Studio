@@ -143,3 +143,10 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **A row of objects to count** (hat stand) needs zoom about 0.4 to keep all of them in portrait.
 - **Parallel builds:** give each Edge run its own `--user-data-dir`, otherwise all but one fail; make the mascot/logo PNGs once.
 - **A range ending just after a cut** shows a ghost dissolve: clamp the picture to 0.5 s before that shot's end.
+
+## Ep 64 Shorts (19 Dec 2026)
+- Pick Shorts by the sweetest moment (user: 'find the very best sweet portion'), not only the catchiest line: couple smiling, child with the bunny, goodnight.
+- Frame vertical crops from projected face positions, then check a probe sheet; sky POV shots with a foreground head need a manual zoom; do not open a Short on backs.
+- **A film's 16:9 screen overlays (ep 62 letters and animal badges) must be hidden and redrawn for Shorts** (`window.__E.glow.hud=null`, then ffmpeg overlays). Check the shot title against the actual frames before picking a moment: two 'sweet' shots did not show the action.
+- **Start a segment a few frames inside its first shot**, or one frame of the previous shot opens the Short and the loop.
+- **Ep 63 4K (19 Dec 2026, user: "Proceed with 4K of those shorts")**: `FOURK=1 ... build-ep63.mjs 63 <id>` one at a time, about 3.5 min each, 35-99 MB, no failures. Words recorded in `shorts-ep63.json`.

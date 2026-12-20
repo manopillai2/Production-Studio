@@ -1,3 +1,5 @@
+> **19 Dec 2026:** AI visual and artistic reviews are off unless the user asks (CLAUDE.md rule 0c). This wins over any review step below.
+
 # Rework queue (user instruction, 29 November 2026, late evening). Resume from here.
 
 ## The instruction

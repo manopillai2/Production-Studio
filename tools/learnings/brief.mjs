@@ -5,7 +5,7 @@
 //         (tools/render/preview.mjs refuses a delivered preview without it; release-gate.mjs the same for a final).
 import fs from 'node:fs';
 import path from 'node:path';
-import { load, pick, fmt, STAGES, BRIEFS, append, previews, appliedFile, required, template, rel, ROOT } from './lib.mjs';
+import { load, pick, fmt, STAGES, BRIEFS, append, previews, appliedFile, required, scope, template, rel, ROOT } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(n); return i < 0 ? null : args[i + 1]; };
@@ -26,9 +26,13 @@ if (ep) {
   append(BRIEFS, { at: new Date().toISOString(), ep: Number(ep), stages, rules: list.length });
   let previewsDir = path.join(ROOT, 'storage/media/previews', `episode-${ep}`);
   try { const { MEDIA_DIR } = await import('../../server/src/paths.js'); previewsDir = path.join(MEDIA_DIR, 'previews', `episode-${ep}`); } catch {}
-  const final = stages.includes('final'); const prior = previews(previewsDir).n;
-  const round = final ? 'final' : `v${prior + 1}`;
-  const file = appliedFile(ep, round); const need = required(rules, round, prior > 0);
+  const final = stages.includes('final'); const prior = previews(previewsDir);
+  const round = final ? 'final' : stages.includes('shorts') ? 'shorts' : `v${prior.n + 1}`;
+  const file = appliedFile(ep, round); const need = required(rules, scope(ep, round, prior.n > 0, round.startsWith('v') ? prior.last : 0).stages);
   if (!fs.existsSync(file)) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, template(ep, round, need)); }
-  console.log(`\nENFORCED: before the ${final ? 'release gate' : `delivered preview ${round}`}, fill ${rel(file)} (${need.length} rules: evidence or "n/a: why", and the NEW line). Check it: node tools/learnings/gate.mjs ${ep}${final ? ' --final' : ''}`);
+  else { // a later stage load adds the rules the file does not list yet
+    const text = fs.readFileSync(file, 'utf8'); const add = need.filter((r) => !new RegExp(`\\b${r.id}\\b`).test(text)).map((r) => `${r.id} (${r.title}): `);
+    if (add.length) fs.writeFileSync(file, /^NEW:/m.test(text) ? text.replace(/^NEW:/m, () => `${add.join('\n')}\n\nNEW:`) : `${text}\n${add.join('\n')}\n`);
+  }
+  console.log(`\nENFORCED: before the ${final ? 'release gate' : round === 'shorts' ? 'Shorts render' : `delivered preview ${round}`}, fill ${rel(file)} (${need.length} rules: evidence or "n/a: why", and the NEW line). Check it: node tools/learnings/gate.mjs ${ep}${final ? ' --final' : round === 'shorts' ? ' --shorts' : ''}`);
 }

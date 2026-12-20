@@ -1,0 +1,16 @@
+{
+  "profile": "toddler",
+  "status": "walking values are the ep 64 v2 toddler's; Lab review pending",
+  "kid": true,
+  "clipAges": ["toddler-styled", "adult"],
+  "holdIdle": true,
+  "blendK": 2.2,
+  "breath": [2.3, 1.3, 1.0],
+  "gait": { "walkClip": "walk_childish", "startStop": false, "cadence": null, "strideL": 1.0, "swayHip": 0.34, "counter": 0.35, "baseWiden": 0.022, "pelvisTurn": 0.35, "idleRate": 1.0, "idleAlt": "idle_stand_b", "turnLead": [0.18, 0.08], "turnK": 1.5 },
+  "mechanics": {
+    "status": "planned, not applied yet (roadmap phase 1, task AM1)",
+    "balance": "wide base, pelvis well over the stance foot, arms held out as a guard, small recovery steps",
+    "posture": "upright trunk over a forward belly, soft knees, head large relative to the body",
+    "timing": "short quick steps with irregular step time, abrupt stops, no adult start and stop steps"
+  }
+}

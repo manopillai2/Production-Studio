@@ -18,6 +18,7 @@ import { clippingGate } from '../checks/clipping/gate.mjs';
 import { motionQaGate } from '../checks/motion-qa/gate.mjs';
 
 const args = process.argv.slice(2); const ep = args[0];
+try { (await import('../motion/guard.mjs')).report(); } catch (e) { console.warn(`motion guard skipped: ${e.message}`); } // warning only, never blocks
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]');
 const [W, H] = opt('--size', '640x360').split('x').map(Number); const fps = Number(opt('--fps', 24));
@@ -41,6 +42,8 @@ const indexFile = path.join(cache, 'index.json');
   // LEARNINGS ARE ENFORCED (user, 10 Dec 2026): a delivered preview needs the stage rules loaded in this round and evidence for each
   // (node tools/learnings/brief.mjs check --ep <ep> writes the file to fill). Working previews (--draft) are not gated.
   if (!process.argv.includes('--draft')) {
+    // a delivered preview pins the motion version, so the 4K moves exactly as what the user approved
+    try { (await import('../motion/lock.mjs')).lockFromScene(await (await fetch(`${B}/api/episodes/${ep}/scene`)).json()); } catch (e) { console.warn(`motion lock skipped: ${e.message}`); }
     const g = learningsGate({ ep, round: `v${prior + 1}`, rework: prior > 0, since: deliveredPreviews(dir).last });
     if (!g.ok) { console.error(`REFUSED: the learnings gate did not pass for episode ${ep} (nothing was rendered).\n${g.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(5); }
     // CLIPPING GATE (user, 14 Dec 2026; docs/standards/CLIPPING-GATE.md): a delivered preview needs a PASSING clipping report for this

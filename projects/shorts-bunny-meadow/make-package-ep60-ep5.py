@@ -23,6 +23,15 @@ FILMS = {
     3:('Bunny Brings a Ribbon','Bunny Brings a Red Ribbon 🎀 Christmas Song for Kids','A Red|Ribbon!',55.0,'Bunny brings a red ribbon and they tie a lovely bow on the Christmas tree.','#ChristmasTree #KidsSongs #BunnyMeadow',['red ribbon bow','decorating the tree song']),
     4:('Little Robin at the Window',"Who's at the Window? 🐦 Little Robin Christmas Song",'Who Is|Peeking?',74.2,'A tiny robin peeks in at the window, and there is room beside the tree for one more friend.','#RobinSong #ChristmasSongsForKids #BunnyMeadow',['robin christmas song','bird song for toddlers']),
     5:('Join Our Christmas Song','Robin Sings, Bunny Sways 🎶 Join Our Christmas Song','Sway With|Us!',99.0,'Robin sings a little tune and everyone hums and sways along.','#ChristmasCarolsForKids #SingAlong #BunnyMeadow',['sway along song','humming song for kids'])}),
+ 62: dict(name='Old MacDonald Had a Farm', slug='old-macdonald-had-a-farm', sub='Old MacDonald Had a Farm', order=[2,1,3,4,5], days=['31 Dec','1 Jan','2 Jan','3 Jan','4 Jan'],
+   note='Not seasonal, so it follows the Christmas set and Ringa Ringa.',
+   common=['old macdonald had a farm','old mcdonald had a farm','farm animals for kids','animal sounds for kids','nursery rhymes for kids','kids songs','songs for toddlers','e i e i o','learn animals','toddler learning songs','preschool songs','farm song for kids','kids shorts','bunny meadow'],
+   shorts={
+    1:('Feed the Cow Moo Moo','Feed the Cow! 🐮 Moo Moo | Old MacDonald for Kids','Moo Moo!',31.5,'Ama holds out a bunch of grass, Daisy the cow takes it and says moo. Can your little one moo too?','#OldMacDonald #AnimalSounds #BunnyMeadow',['cow sound moo','feeding animals']),
+    2:('Ducklings Say Quack Quack','Ducklings Say Quack Quack 🦆 Old MacDonald for Kids','Quack|Quack!',51.5,'Mama duck and her ducklings waddle into the pond. Flap your wings and quack along!','#Ducklings #AnimalSounds #BunnyMeadow',['duck song for kids','quack quack song']),
+    3:('Muddy Little Piggies','Muddy Little Piggies 🐷 Oink Oink | Old MacDonald','Muddy|Piggies!',80.0,'The piggies plop into the mud, Teo stomps in a puddle and everyone wiggles. Oink oink!','#Piggies #AnimalSounds #BunnyMeadow',['pig song for toddlers','oink oink song']),
+    4:('Puppies Play Together','Puppies Play Ball 🐶 Woof Woof | A Friendship Song','Woof|Woof!',165.8,'Say woof woof at the garden gate, roll the ball and play together with new friends.','#Puppies #KidsSongs #BunnyMeadow',['puppy song for kids','friendship song']),
+    5:('Clap and Sing Along','Clap Your Hands and Sing E-I-E-I-O 👏 Kids Action Song','Clap|Along!',179.5,'Clap your hands and sing along with the happy animals: E-I-E-I-O!','#ClapAlong #ActionSongs #BunnyMeadow',['clapping song','action song for toddlers'])}),
 }
 F = FILMS[EP]
 cfg = json.load(open(f'projects/shorts-bunny-meadow/shorts-ep{EP}.json', encoding='utf-8'))

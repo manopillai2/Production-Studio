@@ -56,6 +56,8 @@
 - A second session's long job (4K) blocks the shared server and `dist-manger`: model work can continue, renders wait. A private test server is possible (`CLIENT_DIST=<dir> PORT=<port> node server/src/index.js`, `STUDIO_URL` for the tools) but stays one heavy process at a time on this GPU.
 
 ## Review once (user, 18 Dec 2026, ep 64 draft-3 feedback)
+
+> **Replaced 19 Dec 2026:** no AI review unless the user asks; local technical checks only (CLAUDE.md rule 0c, PROC-14). The text below is history.
 - Applies to every delivery: draft, preview, review copy, final. Review the rendered result ONE time (stills/12 fps strips of changed shots, gate and validation numbers), fix what that pass found, and hand it over. Do not loop review -> fix -> review; do not start a second reviewer or visual-review pass. The user reviews the rest.
 - Why: loops made earlier films worse (CLAUDE.md 0a) and delayed delivery. Gates that must pass (clipping, learnings) still run; they are checks, not review rounds, but are not repeated just to polish.
 - In reports state: what the single pass found, what was fixed, what remains (honestly).

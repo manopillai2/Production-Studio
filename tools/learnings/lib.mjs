@@ -58,12 +58,23 @@ export function previews(previewsDir) {
   return { n, last };
 }
 export const appliedFile = (ep, round) => path.join(LOG, `episode-${ep}`, `applied-${round}.md`);
-/** Rule ids a round must answer for. A preview round: every "check" rule, plus the "rework" rules after the first preview. */
-export function required(rules, round, rework) { return pick(rules, round === 'final' ? ['final'] : rework ? ['check', 'rework'] : ['check']); }
+/** Which round this is and the stages it must answer for. A rework is one with an earlier preview OR with the rework rules loaded
+ *  (a rework made as a new duplicated episode has no preview of its own). Plan and asset rules join a rework when it loaded them. */
+export function scope(ep, round, rework = false, since = 0) {
+  const stamps = rows(BRIEFS).filter((b) => String(b.ep) === String(ep) && Date.parse(b.at) > since);
+  const loaded = new Set(stamps.flatMap((b) => b.stages));
+  const isRework = rework || loaded.has('rework');
+  const stages = round === 'final' || round === 'shorts' ? [round]
+    : isRework ? ['rework', 'build', 'check', ...['plan', 'assets'].filter((s) => loaded.has(s))]
+      : ['plan', 'assets', 'build', 'check'];
+  return { stages, loaded, stamps, isRework };
+}
+export const required = (rules, stages) => pick(rules, stages);
 
 export function template(ep, round, need) {
-  return [`# Learnings applied: episode ${ep}, ${round === 'final' ? 'final (4K)' : `preview ${round}`}`,
-    'One line per rule: what was measured or looked at and the result, or "n/a: <why it cannot apply to this film>".',
+  return [`# Learnings applied: episode ${ep}, ${round === 'final' ? 'final (4K)' : round === 'shorts' ? 'Shorts' : `preview ${round}`}`,
+    'One line per rule, in your own words for THAT rule: what was done or measured, or "n/a: <why>". The same text on 3+ rules is refused.',
+    'Plan, asset and build rules that cannot apply may share one line: "SKIP ID, ID, ID: <reason>".',
     'NEW = each new lesson of this round and where it was written (topic file, and INDEX.md if permanent), or "none".',
     'After user feedback: every feedback item becomes a lesson, or write "none: <the rule id that already covers it>".',
     '', ...need.map((r) => `${r.id} (${r.title}): `), '', 'NEW: ', ''].join('\n');
@@ -72,21 +83,37 @@ export function template(ep, round, need) {
 /** The gate. Passes only when the rules were loaded this round and every required rule has evidence. */
 export function gate({ ep, round, rework = false, since = 0 }) {
   const { rules, problems: format } = load(); const problems = format.map((p) => `INDEX.md: ${p}`);
-  const need = required(rules, round, rework); const file = appliedFile(ep, round);
-  const stamp = rows(BRIEFS).filter((b) => String(b.ep) === String(ep) && Date.parse(b.at) > since).at(-1);
-  const stage = round === 'final' ? 'final' : rework ? 'rework,check' : 'check';
-  if (!stamp) problems.push(`the rules were not loaded in this round: run  node tools/learnings/brief.mjs ${stage} --ep ${ep}`);
+  const { stages, loaded, stamps, isRework } = scope(ep, round, rework, since);
+  const need = required(rules, stages); const file = appliedFile(ep, round);
+  const stamp = stamps.at(-1);
+  const unloaded = stages.filter((s) => !loaded.has(s));
+  if (unloaded.length) problems.push(`rules not loaded in this round: run  node tools/learnings/brief.mjs ${unloaded.join(',')} --ep ${ep}`);
   if (!fs.existsSync(file)) { problems.push(`no applied file: ${rel(file)} (the brief command writes its template)`); return { ok: false, problems, file }; }
   const text = fs.readFileSync(file, 'utf8'); const got = {};
   for (const l of text.split('\n')) { const m = /^([A-Z]+-\d{2})\b[^:]*:\s*(.*)$/.exec(l.trim()); if (m) got[m[1]] = m[2].trim(); }
   const weak = (v) => !v || v.length < 12 || /^(ok|done|yes|pass(ed)?|checked|applied|todo|tbd|fine)\.?$/i.test(v) || (/^n\/?a\b/i.test(v) && v.replace(/^n\/?a\W*/i, '').length < 8);
+  // one shared reason may cover plan/asset/build rules that cannot apply; check and rework rules always need their own line
+  for (const m of text.matchAll(/^SKIP\s+((?:[A-Z]+-\d{2}[,\s]*)+):\s*(.*)$/gm)) {
+    for (const id of m[1].match(/[A-Z]+-\d{2}/g)) {
+      const r = need.find((x) => x.id === id);
+      if (r && !r.stages.some((s) => ['check', 'rework', 'final', 'shorts'].includes(s)) && m[2].trim().length >= 20) got[id] = `skip: ${m[2].trim()}`;
+    }
+  }
   const missing = need.filter((r) => weak(got[r.id])).map((r) => r.id);
+  // pasted evidence: the same opening text on three or more rules means the rules were not answered one by one
+  const same = new Map();
+  for (const r of need) {
+    const v = (got[r.id] || '').toLowerCase().replace(/\s+/g, ' ');
+    if (!v || v.startsWith('skip:') || (/^n\/a: visual review off\.?$/.test(v) && /still|look|sheet|strip|watch|zoom|judg/i.test(r.text))) continue;
+    const k = v.slice(0, 60); same.set(k, [...(same.get(k) || []), r.id]);
+  }
+  for (const [k, ids] of same) if (ids.length > 2) problems.push(`same text pasted on ${ids.length} rules (${ids.join(', ')}): "${k.slice(0, 50)}...". Answer each rule for itself`);
   if (missing.length) problems.push(`no evidence (what was measured or seen, or "n/a: why") for: ${missing.join(', ')}`);
   const fresh = (text.match(/^NEW:\s*(.*)$/m) || [])[1]?.trim();
   if (!fresh) problems.push('the NEW line is empty: write each new lesson and where it was recorded, or "none"');
   else if (/^(none|no new learnings)\b/i.test(fresh)) {
     // A feedback round almost always teaches something: "none" must say why the user's feedback is already covered (name the rule id).
-    if (rework && fresh.replace(/^(none|no new learnings)\W*/i, '').length < 12) problems.push('this is a feedback round: turn the user\'s feedback into a lesson (topic file, and a rule line in INDEX.md if it must always hold), or write "none: <which existing rule already covers it>"');
+    if (isRework && fresh.replace(/^(none|no new learnings)\W*/i, '').length < 12) problems.push('this is a feedback round: turn the user\'s feedback into a lesson (topic file, and a rule line in INDEX.md if it must always hold), or write "none: <which existing rule already covers it>"');
   } else {
     if (fresh.length < 12) problems.push('the NEW line is too short to be a lesson');
     const from = Math.max(since, stamp ? Date.parse(stamp.at) - 6 * 3600e3 : 0);

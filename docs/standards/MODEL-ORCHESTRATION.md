@@ -13,10 +13,11 @@ All settings live in one file, `config/model-routing.json`, edited in the studio
 |---|---|---|
 | Orchestration, classification, implementation (code, assets, Meshy integration, rigging, animation, lip-sync, Blender, routine debugging and QA, coordination, delivery) | Sonnet (main session) | Default model of this project (`.claude/settings.json` `model`) |
 | Creative development, story, lyric-to-visual, cinematic direction, shot planning, performance, environment concepts | Opus | Agent `bunny-meadow-creative-director`, once per new production or major creative rework |
-| Independent artistic review | Opus, selectively | Agent `bunny-meadow-artistic-reviewer`, on the low-quality preview, before the user is asked to approve it of a major production, or when quality is in doubt |
+| Independent artistic review | Off; Opus only when the user asks | Agent `bunny-meadow-artistic-reviewer` (switched on for that one request, then off again) |
 | Complex root cause, architecture, recurring defects, feasibility of ambitious plans | Opus, as an escalation | Agent `production-technical-architect`, after a normal attempt failed or the problem is architectural; Sonnet implements |
 | Classification, tagging, inventory, summaries, checklists | Haiku, or a script first | Agent `production-assistant`; its output is checked by the main session |
-| Running checks, finding past solutions | Haiku runners of deterministic tools | Agents `qa-runner`, `log-searcher` |
+| Running checks | Local scripts, no model | `node tools/checks/check-all.mjs <ep>` (`qa-runner` is off) |
+| Finding past solutions | Haiku | Agent `log-searcher` |
 | Collision, geometry, joints, foot slide, media specs, black frames, loudness, intro and end card, render output | Local tools, no model | `tools/checks/*`, `tools/render/finish.mjs`, `tools/checks/release-gate.mjs`, ffprobe |
 | Rendering, encoding, versioning, locking | Existing studio mechanisms | `tools/render/*`, Release & Archive |
 | Claude calls made by the studio app itself (lyrics, cast, design, shot director, music, look check, world) | Per-task model in `app_tasks` | `server/src/providers.js` reads the setting on every call |
@@ -27,7 +28,7 @@ The four engineering roles from the brief are skills, not extra agents: they run
 | Animation engineer | `engine-change`, `direct-shots` |
 | Facial animation and lip-sync engineer | `engine-change` (faces) + the singer map in `direct-shots` |
 | Environment and asset engineer | `engine-change` (sets) + the Meshy rules below |
-| Technical QA engineer | `qa-runner`, `visual-review`, `release-gate` |
+| Technical QA engineer | `check-all.mjs`, `release-gate` (local) |
 
 ## Automatic routing
 1. Every prompt runs `tools/orchestration/route.mjs` (UserPromptSubmit hook). It adds a one-line routing note: the category, who should do it and why. It is advice; the main session judges the real complexity.
@@ -37,7 +38,7 @@ The four engineering roles from the brief are skills, not extra agents: they run
    | New production or major creative rework | One Creative Director call, then Sonnet builds |
    | Repeated technical failure | Sonnet first, then Technical Architect |
    | Metadata | Script or Haiku |
-   | Final artistic judgement | Checks first, then the Artistic Reviewer |
+   | Final artistic judgement | The user (local checks only; reviewer on request) |
 2. Before any helper starts, `tools/orchestration/agent-guard.mjs` (PreToolUse hook on the Agent tool):
    - refuses roles that are switched off and identical repeats within 30 minutes;
    - asks the user once Opus helper calls exceed the daily limit.

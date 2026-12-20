@@ -1,3 +1,5 @@
+> **19 Dec 2026:** AI visual and artistic reviews are off unless the user asks (CLAUDE.md rule 0c). This wins over any review step below.
+
 # Unattended production queue (user's instruction, 1 Dec 2026)
 
 ## CHANGED 1 Dec, later (user's permanent preview-first instruction; overrides everything below)

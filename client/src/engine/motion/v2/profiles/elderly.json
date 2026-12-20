@@ -1,0 +1,57 @@
+{
+ "profile": "elderly",
+ "status": "v2 candidate: not visually approved",
+ "kid": false,
+ "clipAges": [
+  "adult"
+ ],
+ "holdIdle": true,
+ "blendK": 1,
+ "breath": [
+  5,
+  1,
+  0.7
+ ],
+ "gait": {
+  "walkClip": "walk_normal",
+  "cadence": 1.6,
+  "strideL": 1.28,
+  "swayHip": 0.22,
+  "counter": 0.6,
+  "idleRate": 0.85,
+  "turnLead": [
+   0.28,
+   0.14
+  ],
+  "turnK": 0.85,
+  "baseWiden": 0.012,
+  "startStop": false
+ },
+ "mechanics": {
+  "status": "applied from legs/elbow/body; awaiting visual approval",
+  "balance": "wider base, longer double support",
+  "posture": "slight forward lean, softer knees",
+  "timing": "slower cadence and turns, settles before moving"
+ },
+ "legs": {
+  "minClear": 0.022,
+  "yawLimit": 25
+ },
+ "elbow": {
+  "base": 34,
+  "k": 1,
+  "min": 14,
+  "max": 66,
+  "w": 0.8
+ },
+ "body": {
+  "trunkPitch": 7,
+  "roll": 0,
+  "softKnee": 0.018,
+  "guard": 3,
+  "bounce": 0,
+  "flatFoot": 0.25,
+  "irregular": 0.02,
+  "ramp": 0.65
+ }
+}

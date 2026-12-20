@@ -115,9 +115,9 @@
    0.58
   ],
   "42": [
-   0.5,
-   0.5,
-   0.36,
+   0.42,
+   0.42,
+   0.42,
    0.58
   ],
   "43": [
@@ -133,8 +133,8 @@
    0.6
   ]
  },
- "approved_words": "",
- "approved_4k_words": "",
+ "approved_words": "Proceed with 4K of those shorts. (user, 19 Dec 2026)",
+ "approved_4k_words": "Proceed with 4K of those shorts. (user, 19 Dec 2026)",
  "shorts": [
   {
    "id": 1,
@@ -143,11 +143,11 @@
    "badge": "",
    "segments": [
     [
-     12.2,
+     12.26,
      32.1
     ]
    ],
-   "film_start": 17.2,
+   "film_start": 17.26,
    "film_end": 37.1,
    "badgeCue": {
     "name": "cow",

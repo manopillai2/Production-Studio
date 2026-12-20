@@ -14,7 +14,8 @@ else {
   if (words.length < 8) throw new Error('--words must quote the user\'s approval.');
   const res = await fetch(`${process.env.STUDIO_URL || 'http://localhost:5175'}/api/episodes/${ep}/scene`);
   if (!res.ok) throw new Error(`Could not read episode ${ep} from the studio (${res.status}).`);
-  all[ep] = { fingerprint: fingerprint(await res.json()), approved_at: new Date().toISOString(), words, preview: opt('--preview') };
+  const scene = await res.json(); (await import('../motion/lock.mjs')).lockFromScene(scene, 'approved'); // freeze the motion version for the 4K
+  all[ep] = { fingerprint: fingerprint(scene), approved_at: new Date().toISOString(), words, preview: opt('--preview') };
 }
 fs.writeFileSync(APPROVALS, JSON.stringify(all, null, 1) + '\n');
 if (!args.includes('--revoke')) console.log(`Learnings (enforced by the release gate): run  node tools/learnings/brief.mjs final --ep ${ep}  now and fill the applied file it names.`);

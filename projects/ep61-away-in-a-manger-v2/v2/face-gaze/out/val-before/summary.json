@@ -1,0 +1,35 @@
+{
+ "episode": 61,
+ "status": "FAIL",
+ "required": false,
+ "partial": "only gaze,faces",
+ "at": "2026-12-17T21:18:23.537Z",
+ "counts": {
+  "critical": 11,
+  "high": 93,
+  "medium": 180,
+  "low": 0
+ },
+ "areas": {
+  "gaze": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 11,
+    "high": 88,
+    "medium": 173,
+    "low": 0
+   },
+   "line": "gaze: FAIL (11 critical, 88 high, 173 medium, 0 low); worst mary head-snap 0:23.2-0:23.3: head turns at 751 deg/s"
+  },
+  "faces": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 5,
+    "medium": 7,
+    "low": 0
+   },
+   "line": "faces: FAIL (0 critical, 5 high, 7 medium, 0 low); worst joseph frozen-face 0:00.0-1:23.3: no expression change for 83.3 s (smile, brows, eyes, mouth)"
+  }
+ }
+}
