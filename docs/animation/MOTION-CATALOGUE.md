@@ -40,6 +40,60 @@ Stable version: **v1**. Every action below except walking timing lives in **v2 (
 | Toy and pet | toy-toddler | Playing with a toy: toddler | mixed | emotions.js |
 | Toy and pet | pet-child | Petting an animal: child | mixed | emotions.js |
 | Toy and pet | pet-adult | Petting an animal: adult | mixed | emotions.js |
+| Ep 65 gestures | h65-point-mama | Mama points at the star | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-point-kai | Toddler points east | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-raise-two-mira | Child holds something up with both hands | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-raise-one-kai | Toddler raises a flower high | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-cup-mira | Child cups a hand to the ear | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-cup-kai | Toddler cups a hand to the ear | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-heart-mama | Mama: hand on heart | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-heart-mira | Child: hand on heart | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-pray-mira | Child: palms together | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-openpalm-mama | Mama: open palm toward | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-carry-small-melchior | King holds a gift at the chest (hands only) | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-cheeks-mira | Child: both hands to the cheeks | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-nod-bow-kai | Toddler palms together and head bow (kneel fallback) | hand-built | holy65-gesture.js |
+| Ep 65 gestures | h65-wave-mira | Child looks back and waves | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-bow-mama | Adult bow | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-bow-mira | Child bow | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-bow-kai | Toddler bow | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-stretch-tobi | Child stretches | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-yawn-kai | Toddler yawns | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-cheer-mira | Child cheers, arms up | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-cheer-kai | Toddler cheers, arms up | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-open-arms-mama | Mama opens her arms | captured | holy65-gesture.js |
+| Ep 65 gestures | h65-belly-melchior | Old king chuckles | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-mama | Walking on the ep 65 body: mama | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-mira | Walking on the ep 65 body: mira | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-kai | Walking on the ep 65 body: kai | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-tobi | Walking on the ep 65 body: tobi | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-melchior | Walking on the ep 65 body: melchior | captured | holy65-gesture.js |
+| Ep 65 walks | h65-walk-caspar | Walking on the ep 65 body: caspar | captured | holy65-gesture.js |
+| Ep 65 kneel and sit | h65-kneel2-mira | Kneel on both knees, rise: child (mira) | mixed | holy65-posture.js |
+| Ep 65 kneel and sit | h65-kneel2-kai | Kneel on both knees, rise: toddler (kai) | mixed | holy65-posture.js |
+| Ep 65 kneel and sit | h65-sit-floor-kai | Floor sit (plop) and up: kai | mixed | holy65-posture.js |
+| Ep 65 kneel and sit | h65-sit-to-kneel-kai | Toddler: from the floor sit up onto both knees | hand-built | holy65-posture.js |
+| Ep 65 kneel and sit | h65-squat-pick-kai | Toddler squats, pinches a flower stem and stands with it | mixed | holy65-posture.js |
+| Ep 65 kneel and sit | h65-crouch-mama | Mama crouches to child height and puts a palm on a shoulder | mixed | holy65-posture.js |
+| Ep 65 steps | h65-step-up-mira-5 | Up onto a 5 cm step: mira | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-step-down-mira-5 | Down from a 5 cm step: mira | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-step-up-kai-5 | Up onto a 5 cm step: kai | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-step-down-kai-5 | Down from a 5 cm step: kai | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-step-up-tobi-5 | Up onto a 5 cm step: tobi | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-step-up-mira-14 | Up onto a 14 cm step: mira | hand-built | holy65-posture.js |
+| Ep 65 steps | h65-tiptoe-kai | Toddler rises on tiptoe to peek | hand-built | holy65-posture.js |
+| Ep 65 place | h65-place-from-kneel | King kneels with a gift, lays it on the bench, lets go | mixed | holy65-posture.js |
+| Ep 65 place | h65-place-high-mama | Mama lifts the bundle from the ground onto the saddle | mixed | holy65-posture.js |
+| Ep 65 place | h65-place-low-mira | Child on the step lays the straw star on the hay (0.70) | hand-built | holy65-posture.js |
+| Ep 65 place | h65-place-reach-kai | Toddler on the step lays a flower at hay height (0.69), one hand | hand-built | holy65-posture.js |
+| Ep 65 together | h65-hold-children | Two children stand hand in hand | mixed | holy65-together.js |
+| Ep 65 together | h65-hold-walk-mira-tobi | Two children walk hand in hand | mixed | holy65-together.js |
+| Ep 65 together | h65-hold-walk-mama-kai | Mama and toddler walk hand in hand | mixed | holy65-together.js |
+| Ep 65 together | h65-hug-children | Side hug: two children, a palm on each other's arm | hand-built | holy65-together.js |
+| Ep 65 together | h65-embrace-kneel | Mama kneels and holds both children from behind (palms on backs) | mixed | holy65-together.js |
+| Ep 65 together | h65-embrace-shoulders | Fallback: palms on the children's shoulders | mixed | holy65-together.js |
+| Ep 65 together | h65-lean-contact | Toddler leans against a seated parent's knee side | hand-built | holy65-together.js |
+| Ep 65 together | h65-high-five | High five: toddler and child (hug fallback) | hand-built | holy65-together.js |
 | Objects | drink-elderly | Drinking from a cup: elderly | mixed | objects.js |
 | Objects | eat-child | Eating a biscuit: child | mixed | objects.js |
 | Objects | box-adult | Lift a box, carry it, put it down: adult | mixed | objects.js |
@@ -70,6 +124,11 @@ Stable version: **v1**. Every action below except walking timing lives in **v2 (
 | Rides | swing-child | Swing: child pumping | hand-built | rides.js |
 | Rides | slide-child | Slide: sit, slide down, stop | hand-built | rides.js |
 | Rides | seesaw-children | Seesaw: two children | hand-built | rides.js |
+| Ep 66 | wings-open-fold-66 | Little wings: open, breathe, flutter, fold | hand-built | silent66.js |
+| Ep 66 | seated-peek-toddler-66 | Seated toddler peeks from behind a grown-up’s arm | mixed | silent66.js |
+| Ep 66 | tie-loop-hold-adult-66 | Adult lifts a cloth tie-loop and holds it | hand-built | silent66.js |
+| Ep 66 | fleece-two-palms-child-66 | Child lays a folded fleece with two palms | hand-built | silent66.js |
+| Ep 66 | smoothing-stroke-seated-adult-66 | Seated adult smooths a cloth once | hand-built | silent66.js |
 | Walking | walk-toddler | Walking: toddler | captured | walk.js |
 | Walking | walk-child | Walking: child | captured | walk.js |
 | Walking | walk-adult | Walking: adult | captured | walk.js |

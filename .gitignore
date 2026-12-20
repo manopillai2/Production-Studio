@@ -79,3 +79,7 @@ tools/local-ai/toon/
 tools/local-ai/comfy/
 tools/local-ai/bin/
 tools/dashboard/claude-limits.json
+
+# Provider handoff records (local coordination state)
+HANDOFF.md
+handoff/

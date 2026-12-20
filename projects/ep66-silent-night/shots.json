@@ -1,0 +1,2879 @@
+[
+ {
+  "title": "1 Glory on the Star Stone",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 2.9,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.75,
+     0.62,
+     0.16
+    ],
+    "look": [
+     3.2,
+     1.3,
+     1.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "2 Doves; Joseph lifts the lantern",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 2.9,
+  "end_override": 8.2,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.6,
+     1.25,
+     -0.6
+    ],
+    "look": [
+     -2,
+     1.45,
+     -0.9
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "3 Lantern on the hook",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 8.2,
+  "end_override": 12.32,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.8,
+     1.45,
+     -4.6
+    ],
+    "look": [
+     1,
+     1.3,
+     -1.8
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "4 Silent night: Glory sings",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 12.32,
+  "end_override": 18.02,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.08,
+     1.02,
+     -0.52
+    ],
+    "look": [
+     3.2,
+     1.02,
+     1.6
+    ],
+    "fov": 44,
+    "to": [
+     1.165,
+     1.02,
+     -0.435
+    ],
+    "look2": [
+     3.2,
+     1.02,
+     1.6
+    ],
+    "fov2": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "5 Glory walks into the light",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 18.02,
+  "end_override": 24.02,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.02,
+     0.95,
+     1.93
+    ],
+    "look": [
+     1.54,
+     1.05,
+     0.11
+    ],
+    "fov": 48
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "6 Glory sees them",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 24.02,
+  "end_override": 27.2,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     1.05,
+     -1.6
+    ],
+    "look": [
+     0.8,
+     1.04,
+     0.9
+    ],
+    "fov": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "7 Mary welcomes",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 27.2,
+  "end_override": 29.94,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.1,
+     2.2
+    ],
+    "look": [
+     -3.04,
+     1.02,
+     0.29
+    ],
+    "fov": 40
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "8 Baby eyes flutter",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 29.94,
+  "end_override": 32.62,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.13,
+     0.95,
+     1.23
+    ],
+    "look": [
+     -2.56,
+     0.93,
+     0.14
+    ],
+    "fov": 20
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "9 Glory leans in, coo and smile",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 32.62,
+  "end_override": 36.08,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.26,
+     1,
+     2.37
+    ],
+    "look": [
+     -2.05,
+     0.98,
+     -0.4
+    ],
+    "fov": 44
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 Yawn and sleep",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 36.08,
+  "end_override": 42.2,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.7,
+     0.75,
+     2.4
+    ],
+    "look": [
+     -1.9,
+     0.95,
+     -0.57
+    ],
+    "fov": 46,
+    "to": [
+     -0.732,
+     0.754,
+     2.322
+    ],
+    "look2": [
+     -1.9,
+     0.95,
+     -0.57
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 Sleep smile",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 42.2,
+  "end_override": 44.12,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.33,
+     0.8,
+     1.83
+    ],
+    "look": [
+     -2.65,
+     0.95,
+     0.08
+    ],
+    "fov": 20
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 All settle, Glory rises",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 44.12,
+  "end_override": 48.44,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.2,
+     1.85,
+     2.4
+    ],
+    "look": [
+     -2.05,
+     0.9,
+     -0.55
+    ],
+    "fov": 44
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "13 Tiptoe out, look back",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 48.44,
+  "end_override": 51.54,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.2,
+     1.1,
+     0.4
+    ],
+    "look": [
+     -1.5,
+     1,
+     -0.9
+    ],
+    "fov": 46
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 Glory comes to the camp",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 51.54,
+  "end_override": 57.58,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     18,
+     4.2,
+     -17.6
+    ],
+    "look": [
+     14.27,
+     3.7,
+     -22.3
+    ],
+    "fov": 50
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 Shepherds wake",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 57.58,
+  "end_override": 59.3,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     12.2,
+     3.8,
+     -19.3
+    ],
+    "look": [
+     13.6,
+     3.75,
+     -22.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 Wings open: the sight",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 59.3,
+  "end_override": 63.3,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     14.2,
+     5,
+     -25.4
+    ],
+    "look": [
+     13.9,
+     4.4,
+     -19.7
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 Glories stream",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 63.3,
+  "end_override": 66.82,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     16.6,
+     4.9,
+     -25.6
+    ],
+    "look": [
+     14.6,
+     4.56,
+     -19.43
+    ],
+    "fov": 30
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 All look to heaven",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 66.82,
+  "end_override": 69.18,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     11.75,
+     3.3,
+     -18.75
+    ],
+    "look": [
+     12.99,
+     4.3,
+     -22.55
+    ],
+    "fov": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "19 The host on the ridge",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 69.18,
+  "end_override": 75.18,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.4,
+     4.8,
+     -20.8
+    ],
+    "look": [
+     22.3,
+     5.78,
+     -22.51
+    ],
+    "fov": 40
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 Christ the Saviour: she points",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 75.18,
+  "end_override": 77.58,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.75,
+     3.6,
+     -19.14
+    ],
+    "look": [
+     14.8,
+     4.04,
+     -22.08
+    ],
+    "fov": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 The star over the shelter",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 77.58,
+  "end_override": 80.1,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     12,
+     3.9,
+     -18.6
+    ],
+    "look": [
+     4.69,
+     4.6,
+     -11.78
+    ],
+    "fov": 50
+   },
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 Born: they make ready",
+  "line_from": 10,
+  "line_to": 11,
+  "start_override": 80.1,
+  "end_override": 86.04,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     11.13,
+     4.1,
+     -18.1
+    ],
+    "look": [
+     13.85,
+     4.19,
+     -22.29
+    ],
+    "fov": 44
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "101 They set off",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 86.04,
+  "end_override": 91,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.9,
+     3.55,
+     -17
+    ],
+    "look": [
+     14,
+     4,
+     -21
+    ],
+    "fov": 40,
+    "to": [
+     8.4,
+     3.35,
+     -16.1
+    ],
+    "look2": [
+     14,
+     4,
+     -21
+    ],
+    "fov2": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "102 Walking down",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 91,
+  "end_override": 94.1,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.85,
+     2.3,
+     -10.8
+    ],
+    "look": [
+     7.3,
+     2.6,
+     -13
+    ],
+    "fov": 30,
+    "to": [
+     3.95,
+     2.3,
+     -11.1
+    ],
+    "look2": [
+     6.9,
+     2.5,
+     -12.3
+    ],
+    "fov2": 30
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "103 Teo yawns on the path",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 94.1,
+  "end_override": 99,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.2,
+     1.15,
+     -3.6
+    ],
+    "look": [
+     5,
+     1.6,
+     -7.8
+    ],
+    "fov": 30,
+    "to": [
+     4.1,
+     1.65,
+     -3.5
+    ],
+    "look2": [
+     5,
+     1.6,
+     -7.8
+    ],
+    "fov2": 30
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "104 Joseph sees them coming",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 99,
+  "end_override": 103,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     1.4,
+     -1.1
+    ],
+    "look": [
+     -0.6,
+     1.85,
+     0.5
+    ],
+    "fov": 46
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "105 Come in",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 103,
+  "end_override": 106.74,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.4,
+     1.05,
+     2.3
+    ],
+    "look": [
+     1.2,
+     1.15,
+     0.2
+    ],
+    "fov": 38
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.45,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "106 Teo tiptoes in",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 106.74,
+  "end_override": 112.42,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.5,
+     1.75,
+     0.7
+    ],
+    "look": [
+     -2.7,
+     0.8,
+     0.35
+    ],
+    "fov": 34,
+    "to": [
+     1.3,
+     1.73,
+     0.68
+    ],
+    "look2": [
+     -2.7,
+     0.8,
+     0.35
+    ],
+    "fov2": 34
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "107 Baby opens his eyes",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 112.42,
+  "end_override": 118.28,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.75,
+     1.7,
+     0.6
+    ],
+    "look": [
+     -2.3,
+     0.75,
+     0.2
+    ],
+    "fov": 28,
+    "to": [
+     0.6,
+     1.66,
+     0.58
+    ],
+    "look2": [
+     -2.3,
+     0.75,
+     0.2
+    ],
+    "fov2": 28
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "108 Shepherds see him",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 118.28,
+  "end_override": 120.78,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.6,
+     1.35,
+     1.4
+    ],
+    "look": [
+     -2.7,
+     0.95,
+     0.9
+    ],
+    "fov": 26
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "109 First smile",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 120.78,
+  "end_override": 124.18,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.75,
+     1.65,
+     0.75
+    ],
+    "look": [
+     -2.05,
+     0.52,
+     0.45
+    ],
+    "fov": 17,
+    "to": [
+     0.63,
+     1.6,
+     0.73
+    ],
+    "look2": [
+     -2.05,
+     0.52,
+     0.45
+    ],
+    "fov2": 17
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#4252B4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.18,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "110 Teo points to the sky",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 124.18,
+  "end_override": 126.18,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.4,
+     1.1,
+     1.1
+    ],
+    "look": [
+     -2.7,
+     0.95,
+     0.6
+    ],
+    "fov": 34
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "111 The dawn",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 126.18,
+  "end_override": 129.18,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.2,
+     1,
+     1.9
+    ],
+    "look": [
+     3,
+     1.5,
+     1.6
+    ],
+    "fov": 34
+   },
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "112 Ama gives the fleece",
+  "line_from": 15,
+  "line_to": 16,
+  "start_override": 129.18,
+  "end_override": 133.14,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.85,
+     1.7,
+     1
+    ],
+    "look": [
+     -2.5,
+     0.7,
+     0.65
+    ],
+    "fov": 28
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "113 Mary thanks her",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 133.14,
+  "end_override": 135.44,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.9,
+     1.6,
+     0.1
+    ],
+    "look": [
+     -2.6,
+     0.85,
+     0.25
+    ],
+    "fov": 28
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "114 Glory opens her wings",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 135.44,
+  "end_override": 137.14,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.55,
+     1.55,
+     0.6
+    ],
+    "look": [
+     -2.75,
+     0.95,
+     0.5
+    ],
+    "fov": 36
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "115 All together",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 137.14,
+  "end_override": 142.5,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     1.7,
+     0.6
+    ],
+    "look": [
+     -2.7,
+     0.85,
+     0.45
+    ],
+    "fov": 36,
+    "to": [
+     1.55,
+     1.82,
+     0.7
+    ],
+    "look2": [
+     -2.7,
+     0.85,
+     0.45
+    ],
+    "fov2": 36
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "116 Teo leans on Grandpa",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 142.5,
+  "end_override": 145.5,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.7,
+     1.35,
+     1.7
+    ],
+    "look": [
+     -2.8,
+     0.75,
+     1.4
+    ],
+    "fov": 28
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "117 Sleep",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 145.5,
+  "end_override": 149.92,
+  "setting": {
+   "silent66": true,
+   "motionVersion": "v2",
+   "motionKey": "ep66-silent-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.75,
+     1.65,
+     0.75
+    ],
+    "look": [
+     -2.05,
+     0.52,
+     0.45
+    ],
+    "fov": 18,
+    "to": [
+     1.5,
+     2,
+     1
+    ],
+    "look2": [
+     -2.4,
+     0.8,
+     0.5
+    ],
+    "fov2": 30
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E6EBFF",
+     "ground": "#D2CEE0",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#F4F6FF",
+     "i": 1.35,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#6A7AD4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.14,
+    "threshold": 0.92
+   },
+   "hq": {
+    "ao": 0.35,
+    "aoR": 0.2,
+    "env": false
+   }
+  }
+ }
+]

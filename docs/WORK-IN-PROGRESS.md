@@ -271,6 +271,13 @@
 
 **Standing rule (1 Dec): preview first. No 4K without the user's explicit approval and request (`docs/standards/STUDIO-STANDARDS.md` "Preview first"). Queued and ongoing work ends at a low-quality preview.**
 
+## 20 Dec 2026: Ep 65 O Holy Night handed to Codex
+- Done: plans, cast, set, movement (32/54 Lab scenes pass). To do: animals, performance stage, shots, preview v1. See projects/ep65-o-holy-night/HANDOVER.md. Register rows 23 (ep65) and 24 (ep66) added.
+
+## 19 Dec 2026: Ep 65 O Holy Night (new production, Claude)
+- Opus plans done (projects/ep65-o-holy-night/PLAN.md "Star Hill", PLAN-B, PLAN-C); BUILD-CONTRACT.md merges them.
+- Building: characters, set, motion (parallel). Next: animals, performance, shots, draft, preview v1. Shares the machine with ep 66 (Blender lock client/.blender-lock).
+
 ## 2026-12-19 ep62 Old MacDonald: 4K delivered
 - storage/media/exports/episode-62/final/: Old-MacDonald-Had-a-Farm-4K.mp4 (218.33 s), .srt, PUBLISHING.txt, thumbnail-1..3.jpg, SELF-REVIEW.md. Not uploaded. Register row still to be agreed with the user.
 

@@ -1,0 +1,113 @@
+{
+  "note": "Rig rows for assets (CAST-05). Paths relative to storage/media. Added through the server by the lead.",
+  "rows": [
+    {
+      "id": "glory66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/glory.glb",
+      "bones": 79,
+      "morphs": 43,
+      "height_m": 1.25,
+      "rig": "v3 + wings (Wing{L,R}1..3, morph wingOpen)"
+    },
+    {
+      "id": "hostA66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/hostA.glb",
+      "bones": 79,
+      "morphs": 43,
+      "height_m": 1.18,
+      "rig": "v3 + wings (Wing{L,R}1..3, morph wingOpen)"
+    },
+    {
+      "id": "hostB66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/hostB.glb",
+      "bones": 79,
+      "morphs": 43,
+      "height_m": 1.1,
+      "rig": "v3 + wings (Wing{L,R}1..3, morph wingOpen)"
+    },
+    {
+      "id": "hostC66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/hostC.glb",
+      "bones": 79,
+      "morphs": 43,
+      "height_m": 1.14,
+      "rig": "v3 + wings (Wing{L,R}1..3, morph wingOpen)"
+    },
+    {
+      "id": "hostD66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/hostD.glb",
+      "bones": 79,
+      "morphs": 43,
+      "height_m": 1.05,
+      "rig": "v3 + wings (Wing{L,R}1..3, morph wingOpen)"
+    },
+    {
+      "id": "mary66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/mary.glb",
+      "bones": 77,
+      "morphs": 42,
+      "height_m": 1.5,
+      "rig": "v3"
+    },
+    {
+      "id": "joseph66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/joseph.glb",
+      "bones": 73,
+      "morphs": 42,
+      "height_m": 1.66,
+      "rig": "v3"
+    },
+    {
+      "id": "ama66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/ama.glb",
+      "bones": 71,
+      "morphs": 42,
+      "height_m": 1.15,
+      "rig": "v3"
+    },
+    {
+      "id": "teo66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/teo.glb",
+      "bones": 71,
+      "morphs": 42,
+      "height_m": 0.9,
+      "rig": "v3"
+    },
+    {
+      "id": "grandpa66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/grandpa.glb",
+      "bones": 71,
+      "morphs": 42,
+      "height_m": 1.55,
+      "rig": "v3"
+    },
+    {
+      "id": "baby66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/baby.glb",
+      "bones": 0,
+      "morphs": 7,
+      "height_m": 0.19,
+      "rig": "node-driven baby (no skin), length 0.55"
+    },
+    {
+      "id": "hazel66",
+      "kind": "rig",
+      "path": "episode-66-cast/j/hazel.glb",
+      "bones": 33,
+      "morphs": 3,
+      "height_m": 1.45,
+      "rig": "quadruped (foal bone names)"
+    }
+  ]
+}
