@@ -1,0 +1,10 @@
+{
+ "episode": 61,
+ "status": "CANNOT-RUN",
+ "failures": [
+  "posing failed: TypeError: X.pos is not a function\n    at sampleLabStage (file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation/adapters/lab-sampler.mjs:118:149)\n    at Object.sample (file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation/adapters/manger61.mjs:64:17)\n    at file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation.mjs:52:63"
+ ],
+ "partial": "only animals, 12 fps",
+ "required": false,
+ "at": "2026-12-18T00:21:17.618Z"
+}

@@ -1,0 +1,4692 @@
+[
+ {
+  "title": "01 WI arrival: the minibus settles, Granny waves, the children at the windows (Pip waves, Teo hops, Ama points, Nico peeks); MacDonald walks to the sliding door and slides it open (2.7-3.5); lane west of the bus",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 5.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.9,
+     1.3,
+     4.2
+    ],
+    "look": [
+     0.95,
+     1.1,
+     7.3
+    ],
+    "fov": 40
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.97
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.8,
+     "pos": [
+      0.875,
+      0.317,
+      0.367
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.08,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "02 RX Pip jumps off the side of the ramp (5.9), Teo toddles down it (6.4), the stepped turn; from the east of the ramp",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 5.78,
+  "end_override": 8.98,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.4,
+     1.3,
+     3.2
+    ],
+    "look": [
+     0.7,
+     0.8,
+     6.8
+    ],
+    "fov": 44
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.8,
+     "pos": [
+      0.863,
+      0.329,
+      0.383
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.08,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "03 TR the children walk through the gate toward a lens inside the yard looking south: Ama and Nico hand in hand, Teo picks the maple leaf, MacDonald walks ahead",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 8.98,
+  "end_override": 12.22,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1,
+     1,
+     2.2
+    ],
+    "look": [
+     0.5,
+     0.9,
+     6.2
+    ],
+    "fov": 42
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.8,
+     "pos": [
+      0.855,
+      0.338,
+      0.394
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.08,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "04 WI \"Old MacDonald had a farm\": the hat lift on \"Old\" (12.22), the arm sweep, the E-I-E-I-O letters pop over the group (16.14-17.72)",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 12.22,
+  "end_override": 19.04,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9.25,
+     2,
+     0.4
+    ],
+    "look": [
+     -0.2,
+     1.5,
+     5.63
+    ],
+    "fov": 42
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2,
+     "pos": [
+      0.84,
+      0.355,
+      0.411
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "05 RV \"cows\" (19.58) rise in a locked frame, the calf crops \"grass\" (21.48); the children walk in; Ama crouch-picks the tuft and holds it out flat (22.6-25.4)",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 19.04,
+  "end_override": 25.5,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.99,
+     1.1,
+     0.07
+    ],
+    "look": [
+     -2.39,
+     0.63,
+     4.57
+    ],
+    "fov": 33
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2,
+     "pos": [
+      0.818,
+      0.381,
+      0.431
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "06 CL Daisy moos (25.50) and takes the tuft, the second moo (27.34), \"sun\" (28.46): the white sun disc in the top corner, the cows walk round (28.9), Teo copies with a tiny circle",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 25.5,
+  "end_override": 32.2,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.1,
+     1.6,
+     1.5
+    ],
+    "look": [
+     -2.45,
+     1.05,
+     4.25
+    ],
+    "fov": 36
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2,
+     "pos": [
+      0.795,
+      0.406,
+      0.45
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.3,
+    "aoR": 0.15,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "07 TR walk to the pond: follow-the-leader, Ama pats Biscuit (32.2-33.4), hat tips",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 32.2,
+  "end_override": 37.96,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.84,
+     1.9,
+     -1.91
+    ],
+    "look": [
+     -1.84,
+     0.53,
+     3.29
+    ],
+    "fov": 36,
+    "to": [
+     -3.46,
+     1.9,
+     -2.96
+    ],
+    "look2": [
+     -1.91,
+     0.52,
+     2.83
+    ],
+    "linear": true
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2,
+     "pos": [
+      0.773,
+      0.43,
+      0.467
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "08 RX across the pond to the east bank: the children settle into an arc",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 37.96,
+  "end_override": 41.68,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -7.2,
+     1.6,
+     0.6
+    ],
+    "look": [
+     -1.72,
+     0.59,
+     2.52
+    ],
+    "fov": 34
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.75,
+      0.46,
+      0.475
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": true,
+    "envAt": [
+     -4.6,
+     0.05,
+     1.3
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "09 RV the duck-house door slides up (41.2), the family waddles down the ramp, one per syllable, and plops into the water on \"O\" (43.28)",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 41.68,
+  "end_override": 44.7,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.5,
+     0.95,
+     0.3
+    ],
+    "look": [
+     -5.15,
+     0.32,
+     0.2
+    ],
+    "fov": 38
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.738,
+      0.47,
+      0.484
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": true,
+    "envAt": [
+     -4.6,
+     0.05,
+     1.3
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "10 AE \"ducks\" (45.36) \"pond\" (47.10): water-level lens, the ducklings swim toward the lens behind Mama, the pond whole",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 44.7,
+  "end_override": 48.12,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.9,
+     0.5,
+     2.25
+    ],
+    "look": [
+     -5.1,
+     0.2,
+     0.3
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.727,
+      0.48,
+      0.491
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": true,
+    "envAt": [
+     -4.6,
+     0.05,
+     1.3
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "11 RX across the pond: Pip flaps her elbows on each syllable of the E-I-E-I-O and the others copy; Mama quacks (50.48) and again (52.92)",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 48.12,
+  "end_override": 53.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -8.6,
+     1.3,
+     1.6
+    ],
+    "look": [
+     -2.6,
+     0.5,
+     1.9
+    ],
+    "fov": 24
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.71,
+      0.494,
+      0.502
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": true,
+    "envAt": [
+     -4.6,
+     0.05,
+     1.3
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "12 RX flapping wings and splashing round (54.30): the splash spatters Biscuit (54.7-56.1), he shakes, everybody laughs; the ducks and children sway together",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 53.78,
+  "end_override": 57.82,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -7.62,
+     1.4,
+     1.83
+    ],
+    "look": [
+     -1.71,
+     0.55,
+     2.88
+    ],
+    "fov": 36
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.692,
+      0.509,
+      0.512
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": true,
+    "envAt": [
+     -4.6,
+     0.05,
+     1.3
+    ],
+    "envRate": 4
+   }
+  }
+ },
+ {
+  "title": "13 TR the duck-waddle walk to the sty, Pip waddling at the front",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 57.82,
+  "end_override": 63.54,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.1,
+     0.8,
+     -1.13
+    ],
+    "look": [
+     -1.49,
+     0.52,
+     1.17
+    ],
+    "fov": 36,
+    "to": [
+     -1.73,
+     0.8,
+     -1.7
+    ],
+    "look2": [
+     -1.12,
+     0.53,
+     0.6
+    ],
+    "linear": true
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.674,
+      0.523,
+      0.522
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.28,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 RX inside the pen looking south at the opening: the snouts peek out of the hut",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 63.54,
+  "end_override": 67.36,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.75,
+     1,
+     -1.25
+    ],
+    "look": [
+     -2,
+     0.3,
+     -2.9
+    ],
+    "fov": 40
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.82
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.649,
+      0.55,
+      0.526
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 RV the piglets trot out on E-I-E-I and plop into the mud on \"O\" (68.92)",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 67.36,
+  "end_override": 70.32,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.9,
+     1.6,
+     -0.6
+    ],
+    "look": [
+     -1.6,
+     0.35,
+     -0.9
+    ],
+    "fov": 40
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.82
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.636,
+      0.56,
+      0.531
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 AE \"mud\" (72.70): the piglets roll, legs up, mud-level lens; Teo behind at the opening",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 70.32,
+  "end_override": 73.72,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.15,
+     1.4,
+     -3.3
+    ],
+    "look": [
+     -0.75,
+     0.3,
+     -1.35
+    ],
+    "fov": 36
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.82
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.623,
+      0.569,
+      0.536
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 CP Teo spots his puddle; his stomps on \"oink\" (75.92, 78.10) in the yellow boots; \"puddles\" (77.64)",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 73.72,
+  "end_override": 78.1,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.6,
+     0.9,
+     3
+    ],
+    "look": [
+     0.42,
+     0.45,
+     0
+    ],
+    "fov": 30
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.82
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.608,
+      0.58,
+      0.542
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 RV \"hay\" (79.3): the piglets flop into the hay, then wiggle their curly tails (79.88-81.58); Teo and the children wiggle too",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 78.1,
+  "end_override": 81.68,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.02,
+     1.5,
+     -1.29
+    ],
+    "look": [
+     -0.3,
+     0.34,
+     -0.29
+    ],
+    "fov": 30
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.94
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.592,
+      0.592,
+      0.548
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "19 CP comic full body: MacDonald belly-laughs (83.4), points up the hill (84.6), the muddy boots in frame",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 81.68,
+  "end_override": 85.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.03,
+     1.1,
+     -2.54
+    ],
+    "look": [
+     -0.83,
+     0.6,
+     0.67
+    ],
+    "fov": 38
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.94
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.576,
+      0.602,
+      0.552
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 TR they set off up the hill path (85.6)",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 85.78,
+  "end_override": 88.98,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.66,
+     2,
+     0.4
+    ],
+    "look": [
+     -0.28,
+     0.53,
+     0.4
+    ],
+    "fov": 36
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.82
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.3,
+     "pos": [
+      0.562,
+      0.612,
+      0.556
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.14,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 TR break: one held climbing shot: the children climb toward the lens and the farm opens behind them",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 88.98,
+  "end_override": 95.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.38,
+     1.5,
+     -0.5
+    ],
+    "look": [
+     0.76,
+     0.53,
+     0.47
+    ],
+    "fov": 38,
+    "to": [
+     4.31,
+     1.5,
+     -0.37
+    ],
+    "look2": [
+     1.03,
+     0.53,
+     0.51
+    ],
+    "linear": true
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.5,
+     "pos": [
+      0.539,
+      0.63,
+      0.559
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.08,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.295,
+       "pos": [
+        0.555,
+        0.617,
+        0.558
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.08,
+      "contrast": 1.03,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 1.62,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.5,
+       "pos": [
+        0.548,
+        0.623,
+        0.558
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.08,
+      "contrast": 1.03,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 3.82,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.5,
+       "pos": [
+        0.537,
+        0.632,
+        0.559
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.08,
+      "contrast": 1.03,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 5.52,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.3,
+       "pos": [
+        0.529,
+        0.638,
+        0.559
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.08,
+      "contrast": 1.03,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 6.8,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.1,
+       "pos": [
+        0.523,
+        0.643,
+        0.559
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.15
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.025,
+      "sat": 1.08,
+      "contrast": 1.025,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.13,
+      "bloom": 0.27,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "22 WI the hilltop: quiet looking round, Nico sits on the rock; the sheep stand up on the E-I-E-I-O (99.4-100.88)",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 95.78,
+  "end_override": 101.56,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     1.9,
+     -3.3
+    ],
+    "look": [
+     1.55,
+     0.75,
+     0
+    ],
+    "fov": 42
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.12
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.513,
+      0.647,
+      0.563
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.3
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.08,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 RV \"Fluffy\" (101.56-102.94) rises over the crest: the ewe whole, lambs on \"sheep\" (102.94), the small jump (103.46), \"hill\" (104.74)",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 101.56,
+  "end_override": 106.58,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.2,
+     2,
+     -2.9
+    ],
+    "look": [
+     1.75,
+     0.95,
+     -0.6
+    ],
+    "fov": 44
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.12
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.495,
+      0.656,
+      0.57
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.3
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.08,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 AE Puff hops to Nico; she baas (108.34), Snowy baas (110.20); the whole tree on \"tree\" (111.22)",
+  "line_from": 33,
+  "line_to": 33,
+  "start_override": 106.58,
+  "end_override": 111.74,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     0.8,
+     -1
+    ],
+    "look": [
+     1.75,
+     0.5,
+     0.3
+    ],
+    "fov": 42
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.12
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.477,
+      0.664,
+      0.576
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.3
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.08,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 TY the tender touch: Nico strokes Puff (112.0-115.0), \"happy as can be\"",
+  "line_from": 36,
+  "line_to": 36,
+  "start_override": 111.74,
+  "end_override": 116.18,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.66,
+     1.5,
+     -4.08
+    ],
+    "look": [
+     2.26,
+     0.7,
+     -0.67
+    ],
+    "fov": 31
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.46,
+      0.672,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.3
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.034,
+    "sat": 1.08,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.3,
+    "aoR": 0.15,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 1
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.468,
+        0.668,
+        0.579
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.3
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.08,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 2.04,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 1
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.461,
+        0.671,
+        0.581
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.3
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.08,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 3.76,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 1
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.454,
+        0.674,
+        0.582
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.3
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.05,
+      "sat": 1.08,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 4.44,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 1
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.452,
+        0.675,
+        0.583
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.3
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.05,
+      "sat": 1.08,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "26 GW the breeze rises (MacDonald points east); they start down the east side",
+  "line_from": 38,
+  "line_to": 38,
+  "start_override": 116.18,
+  "end_override": 121.12,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.1,
+     1.4,
+     2.3
+    ],
+    "look": [
+     1.6,
+     0.8,
+     2.21
+    ],
+    "fov": 36
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.443,
+      0.679,
+      0.585
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.3
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.08,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 TR down the slope to the paddock fence",
+  "line_from": 40,
+  "line_to": 40,
+  "start_override": 121.12,
+  "end_override": 124.18,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.74,
+     1.5,
+     -2.11
+    ],
+    "look": [
+     2.33,
+     0.51,
+     2.3
+    ],
+    "fov": 36
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.422,
+      0.698,
+      0.579
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 RV the foals burst out from behind the big oak (124.92)",
+  "line_from": 41,
+  "line_to": 41,
+  "start_override": 124.18,
+  "end_override": 127.26,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.5,
+     1.2,
+     -1.4
+    ],
+    "look": [
+     5,
+     0.9,
+     2
+    ],
+    "fov": 46
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.411,
+      0.704,
+      0.58
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "29 CP \"horses\" (128.54) canter along the fence; Biscuit runs alongside; the camera tracks at foal height",
+  "line_from": 42,
+  "line_to": 42,
+  "start_override": 127.26,
+  "end_override": 130.58,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.2,
+     1,
+     -0.9
+    ],
+    "look": [
+     9.8,
+     0.85,
+     2.2
+    ],
+    "fov": 38,
+    "to": [
+     5.8,
+     1,
+     -0.9
+    ],
+    "look2": [
+     5,
+     0.85,
+     2.2
+    ],
+    "linear": true
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.399,
+      0.71,
+      0.58
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 CP the children at the fence, arms up on \"O\" (132.92)",
+  "line_from": 43,
+  "line_to": 43,
+  "start_override": 130.58,
+  "end_override": 133.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.94,
+     1.1,
+     3.22
+    ],
+    "look": [
+     2.32,
+     0.52,
+     2.28
+    ],
+    "fov": 36
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.386,
+      0.716,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 AE \"neigh\" (133.92, 135.74): the foal tosses its head, Ama beside; the gust (136.86)",
+  "line_from": 44,
+  "line_to": 44,
+  "start_override": 133.78,
+  "end_override": 137.48,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.1,
+     1.1,
+     0.9
+    ],
+    "look": [
+     9.6,
+     0.95,
+     1.5
+    ],
+    "fov": 38,
+    "to": [
+     4.1,
+     1.1,
+     0.9
+    ],
+    "look2": [
+     5.6,
+     0.95,
+     2.2
+    ],
+    "linear": true
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.374,
+      0.723,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "32 CR the one crane: \"Running through the fields of green\" (138.84), \"shady trees\" (139.94)",
+  "line_from": 46,
+  "line_to": 46,
+  "start_override": 137.48,
+  "end_override": 141,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.95,
+     2.2,
+     -3.79
+    ],
+    "look": [
+     4.5,
+     0.9,
+     1.9
+    ],
+    "fov": 38,
+    "to": [
+     9.15,
+     3.6,
+     -4.19
+    ],
+    "look2": [
+     4,
+     1,
+     1.9
+    ],
+    "fov2": 44,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.36,
+      0.73,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.2,
+       "pos": [
+        0.367,
+        0.727,
+        0.581
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.1,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 1.68,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.2,
+       "pos": [
+        0.36,
+        0.73,
+        0.581
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.1,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 3.52,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.2,
+       "pos": [
+        0.354,
+        0.733,
+        0.581
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.1,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "33 TY Ginger lowers her head over the rail; Teo and Pip pat her nose (141.0-144.0)",
+  "line_from": 48,
+  "line_to": 48,
+  "start_override": 141,
+  "end_override": 146.56,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.9,
+     1.6,
+     6.37
+    ],
+    "look": [
+     1.75,
+     0.7,
+     3.6
+    ],
+    "fov": 34
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.2,
+     "pos": [
+      0.343,
+      0.739,
+      0.58
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.3,
+    "aoR": 0.15,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 TR home to the garden: Patch asleep in the kennel doorway far behind",
+  "line_from": 50,
+  "line_to": 50,
+  "start_override": 146.56,
+  "end_override": 149.78,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.2,
+     1.4,
+     6.3
+    ],
+    "look": [
+     2.47,
+     0.6,
+     3.6
+    ],
+    "fov": 42
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.328,
+      0.745,
+      0.58
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 RV Patch wakes (150.56), steps out of the kennel with his legs visible and trots to the garden gate",
+  "line_from": 50,
+  "line_to": 50,
+  "start_override": 149.78,
+  "end_override": 152.7,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.6,
+     1.35,
+     6.37
+    ],
+    "look": [
+     2.95,
+     0.35,
+     4.85
+    ],
+    "fov": 36
+   },
+   "dof": 0.9,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.318,
+      0.75,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "36 AE \"puppies\" (154.16): the nose touch across the gate; tails wag on \"wag\" (154.82)",
+  "line_from": 52,
+  "line_to": 52,
+  "start_override": 152.7,
+  "end_override": 156.18,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     1.2,
+     6.2
+    ],
+    "look": [
+     1.9,
+     0.5,
+     4
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.307,
+      0.754,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "37 CP play-bows; the children crouch to dog level; Pip picks up the red ball (158.6)",
+  "line_from": 53,
+  "line_to": 53,
+  "start_override": 156.18,
+  "end_override": 159.52,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.1,
+     1.3,
+     6.35
+    ],
+    "look": [
+     1.6,
+     0.5,
+     4.2
+    ],
+    "fov": 38
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.295,
+      0.759,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "38 CP \"garden\" (160.82) \"gate\" (162.44): Patch barks (159.5), Biscuit barks (161.3)",
+  "line_from": 54,
+  "line_to": 54,
+  "start_override": 159.52,
+  "end_override": 163.02,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3,
+     1,
+     6.32
+    ],
+    "look": [
+     1.6,
+     0.55,
+     4.2
+    ],
+    "fov": 40
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.284,
+      0.763,
+      0.581
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "39 TR Pip rolls the ball; the dogs chase it and the children follow at a walk",
+  "line_from": 56,
+  "line_to": 56,
+  "start_override": 163.02,
+  "end_override": 166.56,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     1.1,
+     3.7
+    ],
+    "look": [
+     1.2,
+     0.55,
+     4
+    ],
+    "fov": 38
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.17
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.272,
+      0.768,
+      0.58
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#F0F4FF",
+       "ground": "#DCE6D4",
+       "i": 1.17
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.278,
+        0.765,
+        0.58
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.16,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 1.78,
+     "cine": {
+      "hemi": {
+       "sky": "#F0F4FF",
+       "ground": "#DCE6D4",
+       "i": 1.17
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.272,
+        0.768,
+        0.58
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.16,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 3.12,
+     "cine": {
+      "hemi": {
+       "sky": "#F0F4FF",
+       "ground": "#DCE6D4",
+       "i": 1.17
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.268,
+        0.77,
+        0.58
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.16,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 3.54,
+     "cine": {
+      "hemi": {
+       "sky": "#F0F4FF",
+       "ground": "#DCE6D4",
+       "i": 1.17
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.9,
+       "pos": [
+        0.267,
+        0.77,
+        0.58
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.16,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "40 GW E-I-E-I-O line one: everyone gathers into one arc facing the lens; Patch lies on the ball, Biscuit sits",
+  "line_from": 58,
+  "line_to": 58,
+  "start_override": 166.56,
+  "end_override": 169.8,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.2,
+     6.37
+    ],
+    "look": [
+     0,
+     0.9,
+     4.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.261,
+      0.772,
+      0.579
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "41 CP E-I-E-I-O (169.8): the whole arc bounces toward the clap, MacDonald in the middle",
+  "line_from": 59,
+  "line_to": 59,
+  "start_override": 169.8,
+  "end_override": 172.56,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     0.85,
+     6.37
+    ],
+    "look": [
+     0,
+     0.85,
+     4.6
+    ],
+    "fov": 44
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#F0F4FF",
+     "ground": "#DCE6D4",
+     "i": 1.05
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.9,
+     "pos": [
+      0.251,
+      0.776,
+      0.578
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 DA \"Clap your hands and sing along\": dead-on, the children clap to the lens",
+  "line_from": 60,
+  "line_to": 60,
+  "start_override": 172.56,
+  "end_override": 176.04,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.35,
+     1.05,
+     6.7
+    ],
+    "look": [
+     0.1,
+     0.95,
+     4.6
+    ],
+    "fov": 32
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.14,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.3,
+    "aoR": 0.15,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 CP E-I-E-I-O: the arc bounces and claps, full figures",
+  "line_from": 61,
+  "line_to": 61,
+  "start_override": 176.04,
+  "end_override": 179.28,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     0.85,
+     6.37
+    ],
+    "look": [
+     0,
+     0.8,
+     4.7
+    ],
+    "fov": 48
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.14,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "44 GW \"animals everywhere\": the whole farm opens behind the group (rise)",
+  "line_from": 62,
+  "line_to": 62,
+  "start_override": 179.28,
+  "end_override": 183.38,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.2,
+     1.2,
+     6.3
+    ],
+    "look": [
+     0.2,
+     0.85,
+     5.9
+    ],
+    "fov": 46,
+    "to": [
+     3.2,
+     2.3,
+     6.3
+    ],
+    "look2": [
+     -0.8,
+     1.3,
+     2
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 2.1,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.14,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 GW out through the gate to the ice-cream stall queue; the children turn and wave goodbye to all our friends (185.4-188.2), MacDonald beside them; lens in the yard looking south through the gate",
+  "line_from": 63,
+  "line_to": 63,
+  "start_override": 183.38,
+  "end_override": 188.52,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     2.1,
+     6.6
+    ],
+    "look": [
+     -0.5,
+     0.8,
+     5.9
+    ],
+    "fov": 32
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.924,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.28,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.1,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.06,
+      "sat": 1.14,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.1,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 1.58,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 2.05,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1.05
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.05,
+      "sat": 1.12,
+      "contrast": 1.035,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.27,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 4.62,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 5.14,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.4,
+      "aoR": 0.6,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "46 DA THE PROMISE: MacDonald crouches at (-1.0,6.0), Nico hugs him (188.8-190.9); the first cone (Teo, 191.4)",
+  "line_from": 65,
+  "line_to": 65,
+  "start_override": 188.52,
+  "end_override": 192.98,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.3,
+     1.35,
+     6.3
+    ],
+    "look": [
+     -0.3,
+     0.85,
+     6.1
+    ],
+    "fov": 34
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.7,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.046,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.28,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.3,
+    "aoR": 0.15,
+    "aniso": 16,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 0.3,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 2.44,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    },
+    {
+     "t": 4.46,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#D8E3CF",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFDF8",
+       "i": 1.7,
+       "pos": [
+        0.243,
+        0.788,
+        0.566
+       ]
+      },
+      "rim": {
+       "color": "#EAF0FF",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.1,
+      "contrast": 1.02,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.28,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.3,
+      "aoR": 0.15,
+      "aniso": 16,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "47 CP cones to Pip (192.9), Nico (194.4), Ama (195.9) at the handover point (-0.75,6.25); the E-I-E-I-O letters glow behind (195.36-198.16)",
+  "line_from": 66,
+  "line_to": 66,
+  "start_override": 192.98,
+  "end_override": 198.88,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.4,
+     1.15,
+     6.5
+    ],
+    "look": [
+     -0.1,
+     1,
+     6
+    ],
+    "fov": 32
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.7,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.1,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.28,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "48 GW outro: the children board the ramp with their cones (196-204), Biscuit last, the ramp folds, MacDonald slides the door shut (205.3), the bus rolls away (206.6), MacDonald and Patch wave, fade",
+  "line_from": 67,
+  "line_to": 67,
+  "start_override": 198.88,
+  "end_override": 208.32,
+  "setting": {
+   "farm62": true,
+   "farm62Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     1.25,
+     3.4
+    ],
+    "look": [
+     0.9,
+     1.1,
+     7
+    ],
+    "fov": 38,
+    "to": [
+     2.6,
+     1.4,
+     3
+    ],
+    "look2": [
+     1.2,
+     1.1,
+     7
+    ]
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#D8E3CF",
+     "i": 1.12
+    },
+    "sun": {
+     "color": "#FFFDF8",
+     "i": 1.5,
+     "pos": [
+      0.243,
+      0.788,
+      0.566
+     ]
+    },
+    "rim": {
+     "color": "#EAF0FF",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.006,
+    "sat": 1.06,
+    "contrast": 1.01,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.28,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false
+   }
+  }
+ }
+]

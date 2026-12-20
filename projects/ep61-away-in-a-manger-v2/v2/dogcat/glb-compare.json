@@ -1,0 +1,294 @@
+{
+ "dog": {
+  "size": [
+   1913292,
+   2819768
+  ],
+  "bones": [
+   21,
+   24
+  ],
+  "boneNameDiff": [
+   "EarL2",
+   "EarR2",
+   "Tail3"
+  ],
+  "restMaxDpos_m": 0,
+  "restMaxDrot_deg": 0.4927,
+  "morphsMissing": [],
+  "meshes": [
+   38,
+   47
+  ],
+  "verts": [
+   29917,
+   41748
+  ],
+  "meshesWithCOLOR_0": [
+   0,
+   7
+  ],
+  "restBounds": [
+   {
+    "min": [
+     -0.1357,
+     0.0001,
+     -0.2154
+    ],
+    "max": [
+     0.1357,
+     0.46,
+     0.2519
+    ]
+   },
+   {
+    "min": [
+     -0.1369,
+     0.0001,
+     -0.2202
+    ],
+    "max": [
+     0.1392,
+     0.4626,
+     0.2519
+    ]
+   }
+  ],
+  "poses": [
+   {
+    "pose": "stand",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "walk@1.5",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "walk@1.8",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightfrontpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightfrontpaw"
+   },
+   {
+    "pose": "walk@2.1",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "walk@2.4",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "walk@2.7",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "walk@3",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": 0.04,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": 0.04,
+    "newAll_cm": 0.04,
+    "newLowest": "m_Rightrearpaw"
+   },
+   {
+    "pose": "sit",
+    "oldPaw_cm": 0.04,
+    "oldAll_cm": -0.4,
+    "oldLowest": "m_Leftrearleg",
+    "newPaw_cm": 0.04,
+    "newAll_cm": -0.44,
+    "newLowest": "m_fur"
+   },
+   {
+    "pose": "lie",
+    "oldPaw_cm": -0.61,
+    "oldAll_cm": -0.61,
+    "oldLowest": "m_Leftfrontpaw",
+    "newPaw_cm": -0.67,
+    "newAll_cm": -0.71,
+    "newLowest": "m_fur"
+   },
+   {
+    "pose": "curl",
+    "oldPaw_cm": -4.39,
+    "oldAll_cm": -4.39,
+    "oldLowest": "m_Rightrearpaw",
+    "newPaw_cm": -4.63,
+    "newAll_cm": -4.63,
+    "newLowest": "m_Rightrearpad"
+   }
+  ]
+ },
+ "cat": {
+  "size": [
+   3260712,
+   4087176
+  ],
+  "bones": [
+   22,
+   22
+  ],
+  "boneNameDiff": [],
+  "restMaxDpos_m": 0,
+  "restMaxDrot_deg": 0.4927,
+  "morphsMissing": [],
+  "meshes": [
+   123,
+   124
+  ],
+  "verts": [
+   53602,
+   63831
+  ],
+  "meshesWithCOLOR_0": [
+   0,
+   1
+  ],
+  "restBounds": [
+   {
+    "min": [
+     -0.1327,
+     -0.004,
+     -0.2453
+    ],
+    "max": [
+     0.1327,
+     0.5157,
+     0.2498
+    ]
+   },
+   {
+    "min": [
+     -0.1336,
+     -0.004,
+     -0.2463
+    ],
+    "max": [
+     0.1344,
+     0.5157,
+     0.2498
+    ]
+   }
+  ],
+  "poses": [
+   {
+    "pose": "stand",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.05,
+    "oldLowest": "m_Rightrearsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.05,
+    "newLowest": "m_Rightrearsock"
+   },
+   {
+    "pose": "walk@1.5",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.06,
+    "oldLowest": "m_Rightrearsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.06,
+    "newLowest": "m_Rightrearsock"
+   },
+   {
+    "pose": "walk@1.8",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.05,
+    "oldLowest": "m_Leftrearsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.05,
+    "newLowest": "m_Leftrearsock"
+   },
+   {
+    "pose": "walk@2.1",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.06,
+    "oldLowest": "m_Rightrearsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.06,
+    "newLowest": "m_Rightrearsock"
+   },
+   {
+    "pose": "walk@2.4",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.06,
+    "oldLowest": "m_Leftfrontsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.06,
+    "newLowest": "m_Leftfrontsock"
+   },
+   {
+    "pose": "walk@2.7",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.06,
+    "oldLowest": "m_Leftfrontsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.06,
+    "newLowest": "m_Leftfrontsock"
+   },
+   {
+    "pose": "walk@3",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": 0.05,
+    "oldLowest": "m_Rightrearsock",
+    "newPaw_cm": 0.34,
+    "newAll_cm": 0.05,
+    "newLowest": "m_Rightrearsock"
+   },
+   {
+    "pose": "sit",
+    "oldPaw_cm": 0.34,
+    "oldAll_cm": -0.49,
+    "oldLowest": "m_Rightrearleg",
+    "newPaw_cm": 0.34,
+    "newAll_cm": -0.49,
+    "newLowest": "m_Rightrearleg"
+   },
+   {
+    "pose": "lie",
+    "oldPaw_cm": -0.52,
+    "oldAll_cm": -3.29,
+    "oldLowest": "m_Rightfrontleg",
+    "newPaw_cm": -0.52,
+    "newAll_cm": -3.37,
+    "newLowest": "m_fur"
+   },
+   {
+    "pose": "curl",
+    "oldPaw_cm": -6.87,
+    "oldAll_cm": -6.87,
+    "oldLowest": "m_Leftfronttoe1",
+    "newPaw_cm": -6.87,
+    "newAll_cm": -6.87,
+    "newLowest": "m_Rightfronttoe1"
+   }
+  ]
+ }
+}

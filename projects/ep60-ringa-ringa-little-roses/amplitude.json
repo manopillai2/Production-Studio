@@ -1,0 +1,629 @@
+[
+ {
+  "clip": "walk_shy",
+  "torso": {
+   "raw": 12.29,
+   "played": 12.29,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.12,
+   "played": 0.12,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 16.93,
+   "played": 28.64,
+   "ratio": 1.69
+  },
+  "head": {
+   "raw": 1.38,
+   "played": 1.4,
+   "ratio": 1.01
+  },
+  "pelvis": {
+   "raw": 15.8,
+   "played": 15.8,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 1.66,
+   "played": 1.66,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "idle_stand_a",
+  "torso": {
+   "raw": 7.58,
+   "played": 7.67,
+   "ratio": 1.01
+  },
+  "shoulders": {
+   "raw": 3.32,
+   "played": 3.32,
+   "ratio": 1
+  },
+  "arms": {
+   "raw": 40.98,
+   "played": 77.59,
+   "ratio": 1.89
+  },
+  "head": {
+   "raw": 1.91,
+   "played": 2.45,
+   "ratio": 1.28
+  },
+  "pelvis": {
+   "raw": 84.32,
+   "played": 84.64,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.95,
+   "played": 1.57,
+   "ratio": 1.67
+  }
+ },
+ {
+  "clip": "r60_squat_rise",
+  "torso": {
+   "raw": 6.94,
+   "played": 6.25,
+   "ratio": 0.9
+  },
+  "shoulders": {
+   "raw": 3.27,
+   "played": 2.67,
+   "ratio": 0.82
+  },
+  "arms": {
+   "raw": 25.55,
+   "played": 26.96,
+   "ratio": 1.05
+  },
+  "head": {
+   "raw": 21.36,
+   "played": 20.49,
+   "ratio": 0.96
+  },
+  "pelvis": {
+   "raw": 2.59,
+   "played": 2.59,
+   "ratio": null
+  },
+  "pelvisY": {
+   "raw": 15.59,
+   "played": 15.59,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "kneel_inspect_ground",
+  "torso": {
+   "raw": 64.31,
+   "played": 63.83,
+   "ratio": 0.99
+  },
+  "shoulders": {
+   "raw": 21.03,
+   "played": 21.08,
+   "ratio": 1
+  },
+  "arms": {
+   "raw": 76.17,
+   "played": 20.01,
+   "ratio": 0.26
+  },
+  "head": {
+   "raw": 19.08,
+   "played": 20.37,
+   "ratio": 1.07
+  },
+  "pelvis": {
+   "raw": 58.11,
+   "played": 58.11,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 10.6,
+   "played": 10.98,
+   "ratio": 1.04
+  }
+ },
+ {
+  "clip": "happy_bounce",
+  "torso": {
+   "raw": 23.6,
+   "played": 23.6,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 4.32,
+   "played": 4.32,
+   "ratio": 1
+  },
+  "arms": {
+   "raw": 101.98,
+   "played": 93.8,
+   "ratio": 0.92
+  },
+  "head": {
+   "raw": 7.04,
+   "played": 7.05,
+   "ratio": 1
+  },
+  "pelvis": {
+   "raw": 35.05,
+   "played": 35.06,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 2.12,
+   "played": 2.12,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "r60_jump_land",
+  "torso": {
+   "raw": 2.89,
+   "played": 2.89,
+   "ratio": null
+  },
+  "shoulders": {
+   "raw": 1.63,
+   "played": 1.63,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 9.14,
+   "played": 9.22,
+   "ratio": 1.01
+  },
+  "head": {
+   "raw": 19.24,
+   "played": 19.25,
+   "ratio": 1
+  },
+  "pelvis": {
+   "raw": 3.18,
+   "played": 3.18,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 16.13,
+   "played": 16.13,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "r60_sit_ground_down",
+  "torso": {
+   "raw": 9.79,
+   "played": 9.79,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 1.08,
+   "played": 1.08,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 38.16,
+   "played": 63.32,
+   "ratio": 1.66
+  },
+  "head": {
+   "raw": 10.22,
+   "played": 10,
+   "ratio": 0.98
+  },
+  "pelvis": {
+   "raw": 40.31,
+   "played": 40.31,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 6.38,
+   "played": 6.38,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "sit_floor_idle",
+  "torso": {
+   "raw": 20.03,
+   "played": 20.03,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 1.67,
+   "played": 1.67,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 30.07,
+   "played": 71.43,
+   "ratio": 2.38
+  },
+  "head": {
+   "raw": 3.48,
+   "played": 3.51,
+   "ratio": 1.01
+  },
+  "pelvis": {
+   "raw": 40.79,
+   "played": 40.79,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.55,
+   "played": 0.55,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "r60_get_up_floor_full",
+  "torso": {
+   "raw": 23.54,
+   "played": 22.64,
+   "ratio": 0.96
+  },
+  "shoulders": {
+   "raw": 10.62,
+   "played": 8.88,
+   "ratio": 0.84
+  },
+  "arms": {
+   "raw": 33.98,
+   "played": 41.25,
+   "ratio": 1.21
+  },
+  "head": {
+   "raw": 34.96,
+   "played": 34.56,
+   "ratio": 0.99
+  },
+  "pelvis": {
+   "raw": 9.5,
+   "played": 9.74,
+   "ratio": 1.02
+  },
+  "pelvisY": {
+   "raw": 16.21,
+   "played": 16.32,
+   "ratio": 1.01
+  }
+ },
+ {
+  "clip": "idle_hands_on_hips",
+  "torso": {
+   "raw": 5,
+   "played": 5.03,
+   "ratio": 1.01
+  },
+  "shoulders": {
+   "raw": 2.26,
+   "played": 2.26,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 54.67,
+   "played": 78.55,
+   "ratio": 1.44
+  },
+  "head": {
+   "raw": 1.44,
+   "played": 2.58,
+   "ratio": 1.8
+  },
+  "pelvis": {
+   "raw": 97.02,
+   "played": 97.27,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.83,
+   "played": 1.97,
+   "ratio": 2.36
+  }
+ },
+ {
+  "clip": "walk_childish",
+  "torso": {
+   "raw": 10.21,
+   "played": 10.21,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.16,
+   "played": 0.16,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 14.76,
+   "played": 26.88,
+   "ratio": 1.82
+  },
+  "head": {
+   "raw": 1.2,
+   "played": 1.85,
+   "ratio": 1.54
+  },
+  "pelvis": {
+   "raw": 18.6,
+   "played": 18.6,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 1.05,
+   "played": 1.69,
+   "ratio": 1.61
+  }
+ },
+ {
+  "clip": "idle_stand_b",
+  "torso": {
+   "raw": 5.01,
+   "played": 5.01,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 1.79,
+   "played": 1.79,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 21.93,
+   "played": 41.79,
+   "ratio": 1.91
+  },
+  "head": {
+   "raw": 0.66,
+   "played": 1.07,
+   "ratio": 1.62
+  },
+  "pelvis": {
+   "raw": 14.49,
+   "played": 14.49,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.41,
+   "played": 0.85,
+   "ratio": 2.08
+  }
+ },
+ {
+  "clip": "idle_stand_a:m",
+  "torso": {
+   "raw": 6.56,
+   "played": 6.56,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 1.99,
+   "played": 1.99,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 34.49,
+   "played": 67.44,
+   "ratio": 1.96
+  },
+  "head": {
+   "raw": 1.66,
+   "played": 2.09,
+   "ratio": 1.26
+  },
+  "pelvis": {
+   "raw": 72.78,
+   "played": 73.19,
+   "ratio": 1.01
+  },
+  "pelvisY": {
+   "raw": 0.97,
+   "played": 1.42,
+   "ratio": 1.47
+  }
+ },
+ {
+  "clip": "walk_happy",
+  "torso": {
+   "raw": 13.2,
+   "played": 13.14,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.12,
+   "played": 0.12,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 9.93,
+   "played": 24.28,
+   "ratio": 2.45
+  },
+  "head": {
+   "raw": 2.81,
+   "played": 3.17,
+   "ratio": 1.13
+  },
+  "pelvis": {
+   "raw": 10.55,
+   "played": 10.55,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 2.56,
+   "played": 2.85,
+   "ratio": 1.11
+  }
+ },
+ {
+  "clip": "sit_chair_idle_b",
+  "torso": {
+   "raw": 12.38,
+   "played": 12.38,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.44,
+   "played": 0.44,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 70.6,
+   "played": 73.84,
+   "ratio": 1.05
+  },
+  "head": {
+   "raw": 3.17,
+   "played": 3.23,
+   "ratio": 1.02
+  },
+  "pelvis": {
+   "raw": 8.86,
+   "played": 8.86,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 2.14,
+   "played": 2.14,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "walk_relaxed",
+  "torso": {
+   "raw": 8.83,
+   "played": 8.83,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.06,
+   "played": 0.06,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 7.6,
+   "played": 10.18,
+   "ratio": 1.34
+  },
+  "head": {
+   "raw": 2.86,
+   "played": 2.89,
+   "ratio": 1.01
+  },
+  "pelvis": {
+   "raw": 12.04,
+   "played": 12.04,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 2.66,
+   "played": 2.66,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "shelter_child",
+  "torso": {
+   "raw": 24.74,
+   "played": 24.74,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 1.21,
+   "played": 1.21,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 58.4,
+   "played": 70.59,
+   "ratio": 1.21
+  },
+  "head": {
+   "raw": 6.12,
+   "played": 6.05,
+   "ratio": 0.99
+  },
+  "pelvis": {
+   "raw": 108.96,
+   "played": 108.96,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 3.75,
+   "played": 3.75,
+   "ratio": 1
+  }
+ },
+ {
+  "clip": "talk_listen_idle",
+  "torso": {
+   "raw": 6.18,
+   "played": 6.18,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 0.09,
+   "played": 0.09,
+   "ratio": null
+  },
+  "arms": {
+   "raw": 3.4,
+   "played": 3.45,
+   "ratio": 1.02
+  },
+  "head": {
+   "raw": 0.5,
+   "played": 0.52,
+   "ratio": 1.03
+  },
+  "pelvis": {
+   "raw": 3.96,
+   "played": 3.96,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.16,
+   "played": 0.16,
+   "ratio": null
+  }
+ },
+ {
+  "clip": "sit_chair_idle",
+  "torso": {
+   "raw": 5.36,
+   "played": 5.36,
+   "ratio": 1
+  },
+  "shoulders": {
+   "raw": 7.93,
+   "played": 7.93,
+   "ratio": 1
+  },
+  "arms": {
+   "raw": 15.51,
+   "played": 15.86,
+   "ratio": 1.02
+  },
+  "head": {
+   "raw": 13.51,
+   "played": 13.51,
+   "ratio": 1
+  },
+  "pelvis": {
+   "raw": 6,
+   "played": 6,
+   "ratio": 1
+  },
+  "pelvisY": {
+   "raw": 0.52,
+   "played": 0.52,
+   "ratio": 1
+  }
+ }
+]

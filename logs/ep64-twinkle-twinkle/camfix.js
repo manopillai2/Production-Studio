@@ -1,0 +1,13 @@
+const fs=require("fs");const p="projects/ep64-twinkle-twinkle/shots.json";const sh=JSON.parse(fs.readFileSync(p,"utf8"));
+const set=(n,f,l,fov,f2,l2)=>{const t=sh[n-1].camera.toy;t.from=f;t.look=l;t.fov=fov;t.to=f2||f;t.look2=l2||l;t.fov2=fov;delete t.linear};
+set(2,[-3.7,0.8,0.7],[-7.4,1.3,-0.3],50,[-3.85,0.8,0.65],[-7.0,1.25,-0.6]);
+set(22,[-3.1,0.9,0.6],[-0.6,1.35,1.0],56,[-3.0,0.9,0.6],[-0.5,1.4,1.0]);
+set(27,[5.0,1.15,0.55],[2.8,0.95,-0.8],56,[4.95,1.15,0.55],[2.8,0.95,-0.8]);
+set(31,[4.4,1.15,-1.3],[7.2,0.85,0.2],46,[4.5,1.15,-1.3],[7.2,0.85,0.2]);
+set(38,[7.4,2.8,-3.2],[7.8,0.7,0.0],44,[7.45,2.8,-3.2],[7.85,0.75,0.0]);
+set(45,[7.4,2.8,-3.2],[7.3,0.8,0.2],48,[7.45,2.8,-3.2],[7.3,0.85,0.2]);
+set(52,[7.4,2.8,-3.2],[7.4,0.8,0.2],50,[7.35,2.75,-3.2],[7.4,0.75,0.2]);
+set(39,[9.2,1.3,0.9],[7.6,2.4,-3.0],54,[9.15,1.4,0.85],[7.8,2.7,-3.2]);
+set(49,[9.4,1.6,0.9],[5.0,1.5,-1.3],56,[9.3,2.4,0.8],[5.0,2.3,-1.5]);
+fs.writeFileSync(p,JSON.stringify(sh,null,2));
+const j=[2,22,27,31,38,39,45,49,52].map(i=>{const x=sh[i-1];return{name:"g"+String(i).padStart(2,"0"),t:+((x.start_override+x.end_override)/2).toFixed(2)}});fs.writeFileSync("logs/ep64-twinkle-twinkle/v17.json",JSON.stringify(j));

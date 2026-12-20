@@ -32,29 +32,28 @@ export function buildTwinkle64V2() {
     vtorus(RUG.r - 0.02, 0.006, '#C98FA0', 0, 0.006, 0, ST, PI * 2, 48).rotation.x = PI / 2; // the rug's rose binding, inside the 0.01 line
     const nest = mesh(new THREE.CylinderGeometry(NEST.r, NEST.r, NEST.top, 48), mat.quilt, 0, NEST.top / 2, 0, ST); nest.castShadow = false; // flush mattress (top 0.03: 0.12 would be 57 % of Teo's 0.21 m leg)
     vtorus(NEST.r - 0.004, 0.012, '#FFF6E8', 0, 0.016, 0, ST, PI * 2, 48).rotation.x = PI / 2; // white piping round the rim, below the 0.03 top
-    const A0 = atan2(-0.52, -0.50), /* r5: west end shortened 0.2 m (Granny's left foot sank into the pink end ball) */ A1 = atan2(-0.68, 0.25); const pts = []; for (let k = 0; k <= 22; k++) { const a = A0 + (A1 - A0) * k / 22; pts.push(V(cos(a) * 0.72, 0.18, sin(a) * 0.72)); } // BO: the arc from (-0.62,-0.36) via (0,-0.72) to (0.25,-0.68)
-    const bcol = ['#F4B6C6', '#FBF3E4', '#BFE6D2', '#FBF3E4']; const bg = tubeGeo(pts, (u, a) => 0.15 * (u < 0.03 ? 0.7 + 10 * u : u > 0.97 ? 0.7 + 10 * (1 - u) : 1), (c, u, a) => c.set(bcol[floor(u * 22) % 4]).multiplyScalar(0.9 + 0.1 * sin(a * 2)), 12);
-    ST.add(mesh(bg, VCM, 0, 0, 0)); for (const k of [0, 1]) { const p = pts[k ? pts.length - 1 : 0]; vball(0.105, k ? '#BFE6D2' : '#F4B6C6', p.x, p.y, p.z, ST, [1, 1, 1], 10, 7); } // rounded bolster ends
-    for (let k = 0; k <= 22; k += 4) { const p = pts[k]; ob(`bolster${k}`, p.x, p.z, 0.17, 0.33, { y0: NEST.top }); }
     const pil = (name, x, y, z, c1, c2, ry, tilt) => { const p = mesh(lump(0.17, 2, [1.0, 0.45, 0.76], 640 + floor(x * 10), (c, nx, ny) => c.set(c1).lerp(col(c2), clamp(0.5 + 0.5 * ny)), 0.06), VCM, x, y, z, ST); p.rotation.y = ry; p.rotation.x = tilt; vbx(0.012, 0.012, 0.012, '#FFF6E8', x, y + 0.075, z, ST); S.props[name] = { group: group(G, x, y, z, ry) }; };
-    pil('P1', -0.20, 0.40, -0.72, '#C9B6E8', '#E4D8F6', -0.35, -0.12); pil('P2', 0.02, 0.40, -0.64, '#BFE6D2', '#DDF3E8', 0.1, -0.1); // P1 lilac, P2 mint (resting on the bolster, bottoms at 0.33)
+    /* v6: the pastel bolster pile and its two pillows are removed (shot 52 unclear floor object) */
     S.props.nest = { group: group(G, 0, 0, 0) }; }
 
   // ---------------------------------------------------------------- GB: Granny's sky-blue bench (seat x -1.32..-0.92, z -0.65..0.35), crescent-moon back; seat height = ep 60 Granny's measured seat
-  { const sb = '#8EC5E8', sd = '#7DB6DC', cm = '#F6E9B8'; const sy = GRANNY_SEAT;
-    vbx(0.73, 0.03, 1.0, sb, -1.285, sy - 0.125, -0.15, ST); // clip fix: board and back moved 0.20 m west so her back clears the backrest // seat board, full depth (r6: she sits on its front half, flush)
-    for (const [x, z] of [[-1.61, -0.60], [-0.96, -0.60], [-1.61, 0.30], [-0.96, 0.30]]) vbx(0.05, sy - 0.11, 0.05, sd, x, (sy - 0.11) / 2, z, ST); vbx(0.03, 0.04, 0.9, sd, -1.61, 0.16, -0.15, ST); // clip fix r2: cross stretchers removed (her seated feet cleared them by less than 3 cm) // legs and stretchers
+  { const __n0 = ST.children.length; // v4: this whole bench is re-placed below at Granny's nest mark (7.12, 0.43, heading -135 world)
+    const sb = '#8EC5E8', sd = '#7DB6DC', cm = '#F6E9B8'; const sy = GRANNY_SEAT;
+    vbx(0.73, 0.03, 1.8, sb, -1.285, sy - 0.125, -0.15, ST); // v5: the bench seats two (1.35 m) // clip fix: board and back moved 0.20 m west so her back clears the backrest // seat board, full depth (r6: she sits on its front half, flush)
+    for (const [x, z] of [[-1.61, -0.97], [-0.96, -0.97], [-1.61, 0.67], [-0.96, 0.67]]) vbx(0.05, sy - 0.11, 0.05, sd, x, (sy - 0.11) / 2, z, ST); vbx(0.03, 0.04, 1.7, sd, -1.61, 0.16, -0.15, ST); // clip fix r2: cross stretchers removed (her seated feet cleared them by less than 3 cm) // legs and stretchers
     const sh = new THREE.Shape(); sh.moveTo(-0.5, 0); sh.lineTo(0.5, 0); sh.lineTo(0.5, 0.42); sh.quadraticCurveTo(0.5, 0.60, 0.0, 0.62); sh.quadraticCurveTo(-0.5, 0.60, -0.5, 0.42); sh.closePath(); // back profile (z, height above the seat)
-    const bg = new THREE.ExtrudeGeometry(sh, { depth: 0.04, bevelEnabled: false }); bg.rotateY(-PI / 2); bg.translate(-1.61, sy, -0.15); ST.add(mesh(paint(bg, sb), VCM, 0, 0, 0));
+    const bg = new THREE.ExtrudeGeometry(sh, { depth: 0.04, bevelEnabled: false }); bg.rotateY(-PI / 2); bg.translate(-1.61, sy, -0.15); /* v4: backrest removed (it blocked the nest cameras) */
     const cs = new THREE.Shape(); { const Ro = 0.14, ri = 0.115, cy = 0.05; const yI = (Ro * Ro - ri * ri + cy * cy) / (2 * cy); const xI = sqrt(Ro * Ro - yI * yI); const a0 = atan2(yI, xI); const p = [];
       for (let k = 0; k <= 30; k++) { const a = (PI - a0) + (k / 30) * (PI + 2 * a0); p.push([cos(a) * Ro, sin(a) * Ro]); } const b0 = atan2(yI - cy, xI), b1 = atan2(yI - cy, -xI); for (let k = 0; k <= 30; k++) { const a = b0 - (k / 30) * ((b0 - b1 + 2 * PI) % (2 * PI)); p.push([cos(a) * ri, cy + sin(a) * ri]); }
       p.forEach(([x, y], i) => (i ? cs.lineTo(x, y) : cs.moveTo(x, y))); cs.closePath(); }
-    const cg = new THREE.ExtrudeGeometry(cs, { depth: 0.012, bevelEnabled: false }); cg.rotateZ(PI); cg.rotateY(-PI / 2); cg.translate(-1.578, sy + 0.38, -0.15); ST.add(mesh(paint(cg, cm), VCM, 0, 0, 0)); // the crescent, horns up, on the east face of the back
-    obBox('bench', -1.69, -0.66, -0.98, 0.36, sy); obBox('benchBack', -1.67, -0.66, -1.59, 0.36, sy + 0.62, sy);
-    S.props.GB = { group: group(G, -1.04, 0, -0.15, rad(75)), seat: sy }; }
+    const cg = new THREE.ExtrudeGeometry(cs, { depth: 0.012, bevelEnabled: false }); cg.rotateZ(PI); cg.rotateY(-PI / 2); cg.translate(-1.578, sy + 0.38, -0.15); /* v4: crescent removed with the backrest */ // the crescent, horns up, on the east face of the back
+    obBox('bench', -1.69, -1.05, -0.98, 0.75, sy); obBox('benchBack', -1.67, -1.05, -1.59, 0.75, sy + 0.62, sy);
+    { const [nx, nz] = worldToKit(6.95, 0.615); const dH = rad(-135 + 30) - rad(75); const B = new THREE.Group(); B.name = 'twinkle64v4_bench'; const mv = ST.children.slice(__n0); for (const c of mv) B.add(c);
+      const old = new THREE.Vector3(-1.04, 0, -0.15), rot = old.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), dH); B.rotation.y = dH; B.position.set(nx - rot.x, 0, nz - rot.z); ST.add(B);
+      S.props.GB = { group: group(G, nx, 0, nz, rad(-135 + 30)), seat: sy }; } }
 
   // ---------------------------------------------------------------- TC: tin cup with five dandelion clocks in Granny's lap (-0.98, seat+0.15, -0.15); the fifth is handed over (props.clock)
-  { const lapY = GRANNY_SEAT + 0.02; const tc = group(G, -0.95, GRANNY_SEAT + 0.02, 0.36); /* on the seat beside her hip (0.37 m from her pelvis, at her right knee, in front of the lantern; was in her lap, inside her body) */ tc.name = 'twinkle64_tinCup';
+  { const lapY = GRANNY_SEAT + 0.02; const tc = group(G, -0.95, -5, 0.36); tc.visible = false; /* v4: the tin cup with dandelion clocks is removed (it stood in front of Teo's face in the nest close-ups); was on the seat beside her hip (0.37 m from her pelvis, at her right knee, in front of the lantern; was in her lap, inside her body) */ tc.name = 'twinkle64_tinCup';
     const tin = new THREE.MeshStandardMaterial({ color: '#C9D3DE', roughness: 0.4, metalness: 0.5 });
     mesh(new THREE.CylinderGeometry(0.052, 0.042, 0.1, 18, 1, true), tin, 0, 0.05, 0, tc).material.side = THREE.DoubleSide; mesh(new THREE.CylinderGeometry(0.042, 0.042, 0.006, 18), tin, 0, 0.003, 0, tc); mesh(new THREE.TorusGeometry(0.052, 0.005, 6, 18), tin, 0, 0.1, 0, tc).rotation.x = PI / 2;
     // dandelion clock: a fine stem and a ball of pappus spikes (one merged head), pale cream
@@ -68,7 +67,7 @@ export function buildTwinkle64V2() {
 
   // ---------------------------------------------------------------- LP-W (-1.55, 0, -0.95), LP-E (1.05, 0, 0.75): shepherd-crook posts 1.55 m with lilac voile drapes and hanging wooden stars
   const voiles = []; const woodStars = [];
-  for (const [nm, px, pz] of [['LP_W', -1.55, -0.95], ['LP_E', 1.05, 0.75]]) { const pg = group(G, px, 0, pz); pg.name = `twinkle64_${nm}`; const pc = '#7A8CA4';
+  for (const [nm, px, pz] of [] /* v4: the lilac-voile crook posts are removed (they read as a glass pane in front of the nest cameras) */) { const pg = group(G, px, 0, pz); pg.name = `twinkle64_${nm}`; const pc = '#7A8CA4';
     vcyl(0.075, 0.09, 0.03, '#6A7A90', 0, 0.015, 0, ST).position.set(px, 0.015, pz); vrod([px, 0.03, pz], [px, 1.45, pz], 0.011, pc, ST, 6); // base and post
     { const g = new THREE.TorusGeometry(0.1, 0.009, 6, 16, PI * 1.1); g.rotateZ(PI * 0.1); const m = vmesh(g, pc, px + 0.1, 1.45, pz, ST); void m; } vball(0.016, '#B8C4D4', px + 0.1 + 0.1 * cos(PI * 0.1), 1.45 + 0.1 * sin(PI * 0.1), pz, ST); // the crook
     // lilac voile: a segmented plane hanging from the crook (swayed in update), translucent

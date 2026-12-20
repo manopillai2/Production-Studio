@@ -14,11 +14,11 @@ const mj = (u) => { const c = clamp(u); return c * c * c * (c * (c * 6 - 15) + 1
 const win = (t, a, b, ei = 0.5, eo = 0.5) => mj((t - a) / ei) * (1 - mj((t - b) / eo));
 
 /** the windows in which Granny's hands do something else (blanket 24.6-28.2, the red hat 28-31.2, the dance claps 44.6-47.3, the cheek 149.5-152, the blanket 153.8-156, the tuck 170.8-174.2) */
-export const KNIT_BUSY = [[24.2, 31.8], [44.2, 47.7], [149.0, 152.6], [153.2, 156.6], [170.4, 174.6]];
+export const KNIT_BUSY = [[24.2, 31.8], [149.0, 152.6], [153.2, 156.6], [170.4, 174.6]];
 /** the stages of the piece: [from, to, wool colour, final length (m)]; a new piece starts after each hand-over */
 const STAGES = [[0, 28.2, '#4F78C4', 0.13], [31.2, 149.0, '#F0C030', 0.17], [156.6, 200, '#D8463C', 0.13]];
 
-export function knitW(t) { let b = 0; for (const [a, c] of KNIT_BUSY) b = max(b, win(t, a, c, 0.5, 0.6)); return 1 - b; }
+export function knitW(t) { let b = 0; for (const [a, c] of KNIT_BUSY) b = max(b, win(t, a, c, 0.7, 0.8)); return 1 - b; }
 
 function woolTex(base, dark) {
   try {
@@ -49,60 +49,64 @@ export class Knit63 {
     this.strandMat = std('#4F78C4', { roughness: 1.0 }); this.strand = new THREE.Mesh(new THREE.BufferGeometry(), this.strandMat); this.strand.castShadow = true; this.strand.frustumCulled = false; this.group.add(this.strand);
   }
 
-  /** the colour and progress (0..1) of the piece at t */
-  stageAt(t) { for (let i = 0; i < STAGES.length; i++) { const [a, b, col, len] = STAGES[i]; if (t >= a - 0.01 && t <= b) return { i, col, len, p: clamp((t - a) / (b - a)) }; }
-    return null; }
+  /** the colour and the growth of the ONE piece at t (v3, user 19 Dec: "the blanket she is creating suddenly appears and disappears"): the piece never resets and is never hidden; the wool changes
+   *  colour only while it lies on her lap in a hand-over window (a slow cross-fade there), the strip grows slowly over the whole film */
+  stageAt(t) {
+    const sm = (a, b) => mj((t - a) / (b - a)); const c0 = new THREE.Color(STAGES[0][2]), c1 = new THREE.Color(STAGES[1][2]), c2 = new THREE.Color(STAGES[2][2]);
+    const col = c0.clone().lerp(c1, sm(24.8, 31.0)).lerp(c2, sm(150.2, 156.2));
+    return { col: '#' + col.getHexString(), len: 0.26, p: clamp(t / 180) };
+  }
 
   /** the body frame of a person: forward (horizontal), left, up */
   static frame(A) {
     const q = A.b.Spine2.getWorldQuaternion(new THREE.Quaternion()).multiply(A.restQ.Spine2.clone().invert()); const cf = V(0, 0, 1).applyQuaternion(q); cf.y = 0; if (cf.lengthSq() < 1e-6) cf.set(0, 0, 1); cf.normalize();
     const cl = V(cf.z, 0, -cf.x); return { cf, cl, up: V(0, 1, 0) };
   }
-  /** the hand targets of the knitting hold (call before solveHands): [{ side, p, n, f, w, curl, kind }] */
+  /** where the needles lie when her hands are busy: crossed in an X on her lap, tips forward (side: 'Left' | 'Right'); returns { mid, d } */
+  lapNeedle(F, hips, side) {
+    const m = side === 'Left' ? 1 : -1; const lap = hips.clone().addScaledVector(F.cf, 0.22).addScaledVector(F.up, 0.205);
+    const d = F.cf.clone().multiplyScalar(0.55).addScaledVector(F.cl, -m * 0.8).normalize(); return { mid: lap.addScaledVector(F.cl, m * 0.05), d };
+  }
+  /** the hand targets of the knitting hold (call before solveHands): [{ side, p, n, f, w, curl, kind }]; with the weight down the hands hover at the needles on the lap */
   jobs(A, t) {
-    this.kw = knitW(t); const F = Knit63.frame(A); this.frame = F; const H = A.height || 1.45; const hips = A.pos('Hips');
-    const O = hips.clone().addScaledVector(F.cf, 0.2 * H + (A.belly || 0.08)).addScaledVector(F.up, 0.15 * H); this.O = O;
-    const click = 2 * PI / 1.7; const amp = 0.012; const ph = t * click; const slow = 1;
-    this.dir = {}; const jobs = [];
+    this.kw = knitW(t); const F = Knit63.frame(A); this.frame = F; const H = A.height || 1.45; const hips = A.pos('Hips'); this.hips = hips.clone();
+    const O = hips.clone().addScaledVector(F.cf, 0.15 * H + (A.belly || 0.08)).addScaledVector(F.up, 0.25 * H) /* LEAD d5 feedback: hands close in at the lower chest, elbows tucked: no reaching forward/down, no bowed head */; this.O = O;
+    this.dir = {}; const jobs = []; const kk = mj(this.kw);
     for (const [side, m] of [['Left', 1], ['Right', -1]]) {
       const d = F.cl.clone().multiplyScalar(-m).addScaledVector(F.cf, 0.45).addScaledVector(F.up, 0.1).normalize(); this.dir[side] = d; // the needle points to the other hand, forward, a little up
-      const s = side === 'Left' ? 1 : -1; const mv = amp * slow * sin(ph + (side === 'Left' ? 0 : PI)); // the two hands alternate
-      const p = O.clone().addScaledVector(F.cl, m * 0.15 * H).addScaledVector(d, mv).addScaledVector(F.up, 0.006 * cos(ph + (side === 'Left' ? 0 : PI)) * s);
-      jobs.push({ side, p, n: F.up.clone().multiplyScalar(-1).addScaledVector(F.cl, -m * 0.3).normalize(), f: d.clone(), w: this.kw, curl: 0.55, kind: 'knit', elbowOut: 0.3 });
+      const s = side === 'Left' ? 1 : -1; const pHold = O.clone().addScaledVector(F.cl, m * 0.1 * H);
+      const ln = this.lapNeedle(F, hips, side); const pLap = ln.mid.clone().addScaledVector(ln.d, -0.04).addScaledVector(F.up, 0.03);
+      const p = pLap.lerp(pHold, kk); void s;
+      jobs.push({ side, p, n: F.up.clone().multiplyScalar(-1).addScaledVector(F.cl, -m * 0.3).normalize(), f: d.clone(), w: this.kw, curl: 0.55, kind: 'knit', elbowOut: 0.1 });
     }
     return jobs;
   }
   setStrand(pts) { const tube = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 30, 0.0042, 5, false); this.strand.geometry.dispose(); this.strand.geometry = tube; this.strand.visible = true; }
-  /** after the hands are solved: the needles through the palms, the piece, the strand, the ball (world) */
+  /** after the hands are solved: the needles (in the palms while she knits, lying crossed on her lap otherwise: one continuous blend), the piece (hanging from the needles, then lying on the lap), the strand, the ball (world) */
   place(A, t) {
-    const kw = this.kw; const vis = kw > 0.02; this.group.visible = true; for (const n of this.needles) n.visible = vis; this.piece.visible = this.rib.visible = vis; this.bob.visible = false;
-    for (const o of [this.piece, this.rib, this.bob]) o.position.y = vis ? 0 : -60; // hidden parts also leave the scene's clipping tests (the gate tests every mesh)
-    if (!vis) for (const n of this.needles) { n.position.set(0, -60, 0); n.quaternion.identity(); }
-    const st = this.stageAt(t); const H = A.height || 1.45; const lapScale = mj(kw / 0.5);
-    // the ball: rolls a little as the wool is drawn, colour of the current piece
-    const col = st ? new THREE.Color(st.col) : new THREE.Color('#4F78C4'); this.ballMat.color.copy(col.clone().lerp(new THREE.Color('#ffffff'), 0.1)); this.strandMat.color.copy(col); this.pieceMat.color.copy(col.clone().lerp(new THREE.Color('#ffffff'), 0.0));
+    const kw = this.kw; this.group.visible = true; for (const n of this.needles) n.visible = true; this.piece.visible = this.rib.visible = true; this.bob.visible = false; this.strand.visible = true;
+    const kk = mj(kw); const st = this.stageAt(t); const H = A.height || 1.45;
+    const col = new THREE.Color(st.col); this.ballMat.color.copy(col.clone().lerp(new THREE.Color('#ffffff'), 0.1)); this.strandMat.color.copy(col); this.pieceMat.color.copy(col);
     this.ball.rotation.set(0.4 + 0.05 * t, 0.9, 0.2 + 0.03 * t); this.ball.visible = true;
-    if (!this.frame) { this.strand.visible = false; return; }
-    this.parkedPts ??= (() => { const g0 = this.ballPos.y - this.ballR + 0.006; const P = []; for (let i = 0; i <= 13; i++) { const u = i / 13; P.push(V(this.ballPos.x + 0.03 + 0.28 * u, g0 + 0.0, this.ballPos.z + 0.07 - 0.1 * sin(u * PI * 1.5) + 0.12 * u)); } P[0].set(this.ballPos.x + 0.05, this.ballPos.y + 0.03, this.ballPos.z + 0.05); return P; })(); // parked: the wool lies in a loose line on the patio (nothing for the arms to hit)
-    if (!vis) { this.setStrand(this.parkedPts); return; }
-    const F = this.frame; const tips = {}, butts = {}, hands = {};
-    this.needles.forEach((g, i) => { const side = i === 0 ? 'Left' : 'Right'; const h = palmAt(A, side); const d = this.dir[side]; hands[side] = h;
-      const tip = h.clone().addScaledVector(d, 0.12 * lapScale), butt = h.clone().addScaledVector(d, -0.19 * lapScale); tips[side] = tip; butts[side] = butt;
-      const len = tip.distanceTo(butt); const mid = tip.clone().add(butt).multiplyScalar(0.5); g.position.copy(mid); g.quaternion.setFromUnitVectors(V(0, 1, 0), d); g.userData.shaft.scale.set(1, len, 1); g.userData.tip.position.set(0, len / 2, 0); g.userData.cap.position.set(0, -len / 2, 0); });
+    if (!this.frame) { this.group.visible = false; return; }
+    const F = this.frame; const tips = {}, butts = {}, ds = {};
+    this.needles.forEach((g, i) => { const side = i === 0 ? 'Left' : 'Right'; const h = palmAt(A, side); const dh = this.dir[side]; const ln = this.lapNeedle(F, this.hips, side);
+      const tipH = h.clone().addScaledVector(dh, 0.12), buttH = h.clone().addScaledVector(dh, -0.19); const tipL = ln.mid.clone().addScaledVector(ln.d, 0.12), buttL = ln.mid.clone().addScaledVector(ln.d, -0.19);
+      const tip = tipL.lerp(tipH, kk), butt = buttL.lerp(buttH, kk); const d = tip.clone().sub(butt); const len = d.length(); d.multiplyScalar(1 / len); ds[side] = d; tips[side] = tip; butts[side] = butt;
+      const mid = tip.clone().add(butt).multiplyScalar(0.5); g.position.copy(mid); g.quaternion.setFromUnitVectors(V(0, 1, 0), d); g.userData.shaft.scale.set(1, len, 1); g.userData.tip.position.set(0, len / 2, 0); g.userData.cap.position.set(0, -len / 2, 0); });
     this.focus.copy(tips.Left).add(tips.Right).multiplyScalar(0.5).addScaledVector(F.up, -0.1);
-    // the piece hangs from the two needles (stitches on the shafts 4-12 cm behind the tips)
-    const aL = tips.Left.clone().addScaledVector(this.dir.Left, -0.05), aR = tips.Right.clone().addScaledVector(this.dir.Right, -0.05);
-    const prog = st ? st.p : 0.3; const len = (0.03 + (st ? st.len - 0.03 : 0.08) * prog) * lapScale; const pos = this.piece.geometry.attributes.position; const gw = 12, gh = 8; const fwd = F.cf;
+    // the piece: stitches on the shafts 5 cm behind the tips; it hangs from the needles while she knits and drapes forward over her lap when the needles rest (same grid, same length: no pop)
+    const aL = tips.Left.clone().addScaledVector(ds.Left, -0.05), aR = tips.Right.clone().addScaledVector(ds.Right, -0.05);
+    const len = 0.04 + (st.len - 0.04) * mj(st.p); const pos = this.piece.geometry.attributes.position; const gw = 12, gh = 8; const fwd = F.cf;
+    const hang = F.up.clone().multiplyScalar(-1).multiplyScalar(kk).addScaledVector(fwd, 0.95 * (1 - kk)).addScaledVector(F.up, -0.1 * (1 - kk)).normalize(); // down in the hands; forward along the lap at rest
     const mid = aL.clone().add(aR).multiplyScalar(0.5); const wid = aL.distanceTo(aR);
-    for (let j = 0; j <= gh; j++) for (let i = 0; i <= gw; i++) { const u = i / gw, v = j / gh; const top = aL.clone().lerp(aR, u); const narrow = 1 - 0.18 * v; /* the strip narrows a little: a hat taking shape */ top.lerp(mid, 1 - narrow);
-      const hang = v * len; const bulge = fwd.clone().multiplyScalar(0.018 * sin(PI * v) * sin(PI * u) + 0.006 * sin(t * 1.3 + u * 3) * v); const q = top.addScaledVector(F.up, -hang).add(bulge); q.y += 0.0; pos.setXYZ(j * (gw + 1) + i, q.x, q.y, q.z); }
+    for (let j = 0; j <= gh; j++) for (let i = 0; i <= gw; i++) { const u = i / gw, v = j / gh; const top = aL.clone().lerp(aR, u); const narrow = 1 - 0.18 * v; top.lerp(mid, 1 - narrow);
+      const bulge = F.up.clone().multiplyScalar((0.014 * sin(PI * v) * (1 - kk) + 0.008 * v * (1 - kk)) * sin(PI * u)).addScaledVector(fwd, 0.018 * kk * sin(PI * v) * sin(PI * u)); const q = top.addScaledVector(hang, v * len).add(bulge); pos.setXYZ(j * (gw + 1) + i, q.x, q.y, q.z); }
     pos.needsUpdate = true; this.piece.geometry.computeVertexNormals(); this.piece.geometry.computeBoundingSphere();
     this.pieceMat.map && (this.pieceMat.map.repeat.set(Math.max(2, wid * 40), Math.max(1, len * 40)));
-    // the ribbed lower edge and the bobble of a nearly finished hat
-    const bot = mid.clone().addScaledVector(F.up, -len).addScaledVector(fwd, 0.0); this.rib.position.copy(bot); this.rib.scale.set(1, wid * 0.88, 1); this.rib.quaternion.setFromUnitVectors(V(0, 1, 0), aR.clone().sub(aL).normalize()); this.rib.material.color.copy(col); this.rib.visible = true;
-    if (st && st.p > 0.85) { this.bob.visible = true; this.bob.position.copy(bot).addScaledVector(F.up, -0.02).addScaledVector(fwd, 0.012); this.bob.scale.setScalar(clamp((st.p - 0.85) / 0.1) * 0.9); this.bob.material.color.copy(col.clone().lerp(new THREE.Color('#ffffff'), 0.6)); }
-    // the strand: from the top of the ball over the chair arm to the right needle's stitches (a shallow sag, never below the chair arm)
-    const bp = this.ballPos.clone().add(V(0, this.ballR * 0.9, 0)); const ap = aR.clone().addScaledVector(F.up, 0.012); const m1 = bp.clone().lerp(ap, 0.35); m1.y = max(m1.y, 0.69); const m2 = bp.clone().lerp(ap, 0.72); m2.y = max(m2.y, 0.74 + 0.02 * sin(t * 1.1));
-    const curve = new THREE.CatmullRomCurve3([bp, bp.clone().add(V(0, 0.07, 0)), m1, m2, ap]); const held = curve.getPoints(13); const kk = mj(kw); this.setStrand(held.map((p, i) => this.parkedPts[i].clone().lerp(p, kk)));
+    const bot = mid.clone().addScaledVector(hang, len); this.rib.position.copy(bot); this.rib.scale.set(1, wid * 0.88, 1); this.rib.quaternion.setFromUnitVectors(V(0, 1, 0), aR.clone().sub(aL).normalize()); this.rib.material.color.copy(col); this.rib.visible = true;
+    // the strand: from the top of the ball over the chair arm to the right needle's stitches (always connected)
+    const bp = this.ballPos.clone().add(V(0, this.ballR * 0.9, 0)); const ap = aR.clone().addScaledVector(F.up, 0.012); const m1 = bp.clone().lerp(ap, 0.35); m1.y = max(m1.y, 0.69); const m2 = bp.clone().lerp(ap, 0.72); m2.y = max(m2.y, 0.74 + 0.02 * sin(t * 1.1) * kk);
+    this.setStrand(new THREE.CatmullRomCurve3([bp, bp.clone().add(V(0, 0.07, 0)), m1, m2, ap]).getPoints(13));
   }
 }

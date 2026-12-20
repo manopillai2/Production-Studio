@@ -1,0 +1,5896 @@
+[
+ {
+  "title": "01 W the pair walk up the path, faces 3/4 to the lens; star faint over the lit stable; the lamb a white shape on the knoll",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 4.34,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.8,
+     2.6,
+     8.1
+    ],
+    "look": [
+     -2,
+     1,
+     0.5
+    ],
+    "fov": 46,
+    "look2": [
+     -2.4,
+     1,
+     0
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.3,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.3,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "02 W they walk toward the lens, village, palms and Bethlehem behind",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 4.34,
+  "end_override": 10.19,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1,
+     1.3,
+     0
+    ],
+    "look": [
+     -1.4,
+     1.3,
+     4.1
+    ],
+    "fov": 46,
+    "look2": [
+     0.2,
+     1.3,
+     2.7
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.3,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.3,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "03 G Joseph opens the gate leaf; the pair walk into the yard",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 10.19,
+  "end_override": 16.04,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.4,
+     1.3,
+     -2
+    ],
+    "look": [
+     0.5,
+     1,
+     1.5
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.3,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.3,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "04 G they step under the front; Mary sings the first word facing the lens",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 16.04,
+  "end_override": 18.43,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.75,
+     1.2,
+     -4.7
+    ],
+    "look": [
+     -0.33,
+     1.33,
+     0.18
+    ],
+    "fov": 30
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "05 M the empty hay-filled manger in frame on \"manger\"; Mary enters",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 18.43,
+  "end_override": 20.98,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.9,
+     -7.4
+    ],
+    "look": [
+     -0.47,
+     0.94,
+     -3.63
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "06 P Joseph hangs the lantern; Mary looks at the manger, then at him; he nods",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 20.98,
+  "end_override": 26.12,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.3,
+     1.55,
+     -7.85
+    ],
+    "look": [
+     0.1,
+     1.5,
+     -3.5
+    ],
+    "fov": 38
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": true,
+    "envAt": [
+     1.6,
+     1.7,
+     -3.5
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "07 M THE LAY DOWN, held: both hands under the baby; Joseph steps in",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 26.12,
+  "end_override": 32.85,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.5,
+     1.35,
+     -7.85
+    ],
+    "look": [
+     -0.1,
+     1,
+     -5.9
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "08 Y R2: the star blazes on \"stars\"; open sky above the ridge",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 32.85,
+  "end_override": 36.38,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.5,
+     1.3,
+     7.5
+    ],
+    "look": [
+     0.5,
+     4.74,
+     -2.5
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.3,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.3,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "09 M the hay glow rises; they look down on \"down\"",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 36.38,
+  "end_override": 41.28,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.3,
+     -7.85
+    ],
+    "look": [
+     -0.1,
+     0.95,
+     -6
+    ],
+    "fov": 42
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 B asleep: halo, hay and linen; Mary strokes the swaddle",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 41.28,
+  "end_override": 47.19,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.1,
+     1.35,
+     -7.7
+    ],
+    "look": [
+     -0.25,
+     0.95,
+     -6.1
+    ],
+    "fov": 36
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 A Mary and the cow, both faces to the lens; the cow turns, lows on \"lowing\"",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 47.19,
+  "end_override": 54.54,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.55,
+     1.2,
+     -7.4
+    ],
+    "look": [
+     3.01,
+     1.38,
+     -3.9
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 B R3: his eyes open on \"wakes\"; the tiny hand comes out",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 54.54,
+  "end_override": 60.3,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.5,
+     1.4,
+     -7.7
+    ],
+    "look": [
+     -0.25,
+     0.95,
+     -6.1
+    ],
+    "fov": 36
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#3a4aa8"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#3a4aa8"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 3.46,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#3a4aa8"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 5.76,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.689
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#2b3889"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "13 P \"no crying\": the baby smiles up, Mary smiles back",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 60.3,
+  "end_override": 65,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.25,
+     -7.85
+    ],
+    "look": [
+     -0.3,
+     1,
+     -6.1
+    ],
+    "fov": 40
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.689
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#2b3889"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 0.7,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.68
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 4.7,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.68
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.6,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "14 P \"I love Thee\": both parents lean in over the manger",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 65,
+  "end_override": 68.51,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.25,
+     -7.6
+    ],
+    "look": [
+     0.2,
+     1,
+     -5.9
+    ],
+    "fov": 46
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 Y \"look down from the sky\": the star, the stable, two small figures",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 68.51,
+  "end_override": 72.44,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.3,
+     7.6
+    ],
+    "look": [
+     -0.2,
+     4.7,
+     -2.4
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "16 G Mary and Joseph stand face to face by the manger, one frame",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 72.44,
+  "end_override": 77.55,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1,
+     1.5,
+     -7.9
+    ],
+    "look": [
+     0.1,
+     1.25,
+     -5.34
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 B his eyes close on \"lullaby\"",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 77.55,
+  "end_override": 80.74,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.25,
+     -3.6
+    ],
+    "look": [
+     -0.3,
+     0.8,
+     -6.3
+    ],
+    "fov": 18
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 Y break: the stable from the yard, lanterns glowing, the star above",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 80.74,
+  "end_override": 83.5,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.6,
+     1.5,
+     7
+    ],
+    "look": [
+     0.3,
+     4,
+     -3
+    ],
+    "fov": 48
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "19 A the lamb on the knoll looks up and starts walking; the lit front behind",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 83.5,
+  "end_override": 85.83,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9,
+     1.1,
+     -0.5
+    ],
+    "look": [
+     -5.1,
+     0.9,
+     -5.1
+    ],
+    "fov": 48
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 G Joseph stands and walks out to JF facing the lens; Mary sings inside",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 85.83,
+  "end_override": 94.44,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     0.9,
+     -7.4
+    ],
+    "look": [
+     0.14,
+     1.3,
+     -5.05
+    ],
+    "fov": 50
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 A the lamb walks east down the path in profile, the lit front and Mary behind",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 94.44,
+  "end_override": 101.95,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -8.5,
+     0.7,
+     0.2
+    ],
+    "look": [
+     -4,
+     0.75,
+     -3.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 Y the lamb stops and looks up on \"stars\": the star in open sky, Mary inside",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 101.95,
+  "end_override": 104.3,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3,
+     1,
+     7.5
+    ],
+    "look": [
+     -3,
+     4.25,
+     -2.5
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "23 A east-side low lens: the lamb walks toward the front face-on, Mary face-on in the same frame",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 104.3,
+  "end_override": 107.57,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     1.1,
+     -7.8
+    ],
+    "look": [
+     -0.87,
+     0.89,
+     -4.59
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 P R5: Joseph opens one palm; the lamb's face; Mary behind",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 107.57,
+  "end_override": 110.5,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.2,
+     0.9,
+     -7.4
+    ],
+    "look": [
+     -0.46,
+     1.09,
+     -4.48
+    ],
+    "fov": 50
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 G the lamb walks to its nest (arrives 112.5); Mary turns and smiles",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 110.5,
+  "end_override": 113.14,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.2,
+     1.7,
+     -7.8
+    ],
+    "look": [
+     -0.83,
+     0.93,
+     -4.85
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 P the lamb looks across at the sleeping baby on \"asleep\"",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 113.14,
+  "end_override": 118.4,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.95,
+     1.25,
+     -8.1
+    ],
+    "look": [
+     -1.05,
+     0.9,
+     -4.64
+    ],
+    "fov": 30
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 A R6: the cow's three steps and the soft low; Mary in frame",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 118.4,
+  "end_override": 123.44,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.2,
+     1.1,
+     -8.2
+    ],
+    "look": [
+     0.85,
+     1.1,
+     -5.92
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 B he wakes; his head turns toward the animals",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 123.44,
+  "end_override": 130.19,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.55,
+     1.35,
+     -7.75
+    ],
+    "look": [
+     -0.3,
+     0.8,
+     -6.3
+    ],
+    "fov": 24
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "29 G tight tableau: the baby smiles at the lamb and the cow; the yawn on \"makes\"",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 130.19,
+  "end_override": 134.08,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     0.9,
+     -8
+    ],
+    "look": [
+     -0.58,
+     0.89,
+     -5.77
+    ],
+    "fov": 65.5
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 G Joseph walks back to his stool; Mary stands to MM",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 134.08,
+  "end_override": 138.39,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     0.9,
+     -8
+    ],
+    "look": [
+     -0.48,
+     1.29,
+     -4.98
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 Y \"look down from the sky\": the star over the stable, heads inside",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 138.39,
+  "end_override": 142,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.5,
+     1.3,
+     7.4
+    ],
+    "look": [
+     0.2,
+     4.7,
+     -2.6
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "32 M Mary rocks the manger edge; Joseph stands by her",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 142,
+  "end_override": 146.81,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.3,
+     1.2,
+     -7.7
+    ],
+    "look": [
+     0.1,
+     1,
+     -5.6
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "33 B his eyes close on \"lullaby\"; the lamb folds down",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 146.81,
+  "end_override": 150.7,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.6,
+     1.7,
+     -8
+    ],
+    "look": [
+     -0.8,
+     0.84,
+     -5.58
+    ],
+    "fov": 36
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 M the stir, then R7: the lift, both hands on the baby in every frame",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 150.7,
+  "end_override": 155.85,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.6,
+     0.9,
+     -7.4
+    ],
+    "look": [
+     -0.28,
+     0.97,
+     -5.92
+    ],
+    "fov": 36
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 G Mary turns with him in her arms, his face rolled to the lens",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 155.85,
+  "end_override": 159.8,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.4,
+     0.9,
+     -3.2
+    ],
+    "look": [
+     -1.17,
+     1.05,
+     -5.15
+    ],
+    "fov": 48
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "36 C Mary and the baby, two faces: the most intimate frame",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 159.8,
+  "end_override": 163.12,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     1.2,
+     -7.85
+    ],
+    "look": [
+     -0.8,
+     1,
+     -5.5
+    ],
+    "fov": 36
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "37 B held: \"laid down His sweet head\", his head in the crook of her arm",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 163.12,
+  "end_override": 166.86,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.4,
+     0.9,
+     -8
+    ],
+    "look": [
+     -0.78,
+     1.06,
+     -5.56
+    ],
+    "fov": 32
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "38 Y on \"stars\": the star in open sky; Joseph walks out under the front toward the lens",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 166.86,
+  "end_override": 171.68,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.1,
+     1.3,
+     7.6
+    ],
+    "look": [
+     0.6,
+     4.8,
+     -2.4
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "39 C Joseph at (1.0,-1.6) turns north and looks up at the star, his face lit",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 171.68,
+  "end_override": 174.54,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.3,
+     1.3,
+     -3.6
+    ],
+    "look": [
+     1,
+     1.55,
+     -1.7
+    ],
+    "fov": 29
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "40 Y Joseph walks back, small and far; Mary inside",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 174.54,
+  "end_override": 177,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.5,
+     1.1,
+     7.3
+    ],
+    "look": [
+     0.8,
+     4.2,
+     -2.8
+    ],
+    "fov": 48
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "41 M Joseph walks in from the yard and stands by her; the baby watches his mother",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 177,
+  "end_override": 183.54,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.55,
+     1.2,
+     -7.55
+    ],
+    "look": [
+     0.2,
+     0.95,
+     -4.6
+    ],
+    "fov": 50
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 A the cow's longest low; the baby turns to the sound",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 183.54,
+  "end_override": 189.25,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.2,
+     -7.85
+    ],
+    "look": [
+     1.59,
+     0.88,
+     -3.12
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 B held: the tiny hand comes out on \"wakes\"",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 189.25,
+  "end_override": 192.44,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.2,
+     1.25,
+     -7.4
+    ],
+    "look": [
+     -0.7,
+     0.85,
+     -5.6
+    ],
+    "fov": 32
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "44 P R8: the finger grip, both parents' faces, held 7 s",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 192.44,
+  "end_override": 199.62,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.2,
+     -7.55
+    ],
+    "look": [
+     -0.45,
+     0.95,
+     -5.5
+    ],
+    "fov": 38
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 C Mary lowers her cheek near his head; two faces, no animals",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 199.62,
+  "end_override": 203.56,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.45,
+     1.2,
+     -7.4
+    ],
+    "look": [
+     -1.2,
+     1,
+     -5.5
+    ],
+    "fov": 30
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "46 G low tableau: all three look up toward the open front; starlight brightens the hay",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 203.56,
+  "end_override": 207.52,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3,
+     1.3,
+     -6.3
+    ],
+    "look": [
+     0.2,
+     1.3,
+     -5
+    ],
+    "fov": 40
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "47 M Mary stands and lays him back, landing on \"lullaby\"",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 207.52,
+  "end_override": 213.93,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.2,
+     -7.85
+    ],
+    "look": [
+     -0.1,
+     0.95,
+     -5.9
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "48 G his eyes close; the lamb and the cow lower their heads",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 213.93,
+  "end_override": 216.69,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.6,
+     1.3,
+     -7.4
+    ],
+    "look": [
+     -0.76,
+     0.81,
+     -5.46
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "49 W interior tableau from the yard, the lintel framing it; push toward the manger on \"manger\"",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 216.69,
+  "end_override": 224.72,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.3,
+     1.5,
+     0.5
+    ],
+    "look": [
+     0,
+     1,
+     -6
+    ],
+    "fov": 40,
+    "to": [
+     0.3,
+     1.45,
+     0.15
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "50 B asleep; Mary tucks the swaddle edge, held 8 s",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 224.72,
+  "end_override": 233.01,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.1,
+     1.35,
+     -7.7
+    ],
+    "look": [
+     -0.25,
+     0.95,
+     -6.1
+    ],
+    "fov": 36
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.6,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "51 Y R9: the beam on \"stars\" onto the roof and yard; sparkles outside the front",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 233.01,
+  "end_override": 236.9,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.5,
+     1.3,
+     7.5
+    ],
+    "look": [
+     0.4,
+     4.9,
+     -2.4
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.61
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.026,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.409,
+    "threshold": 0.807
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.425,
+     "color": "#FFF8EC"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.55
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.34,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.35,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 0.65,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.55
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.34,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.375,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 2.15,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.433,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 3.89,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.5,
+       "color": "#FFF8EC"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "52 G inside: the hay glow and the light on the manger (live probe)",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 236.9,
+  "end_override": 240.72,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3,
+     1.35,
+     -4.85
+    ],
+    "look": [
+     1.68,
+     0.92,
+     -6.54
+    ],
+    "fov": 39
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.32,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": true,
+    "envAt": [
+     0,
+     0.75,
+     -6.3
+    ],
+    "envRate": 4
+   }
+  }
+ },
+ {
+  "title": "53 M everyone looks at the sleeping baby; the halo peaks near 242.0",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 240.72,
+  "end_override": 244.38,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.15,
+     1.2,
+     -7.85
+    ],
+    "look": [
+     -0.4,
+     0.9,
+     -5.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.059,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.399,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.32,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 1.28,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.06,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.4,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 3.66,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.054,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.394,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "54 A the lamb in its nest, low lens; its head lowers",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 244.38,
+  "end_override": 248.16,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.8,
+     0.5,
+     -2.6
+    ],
+    "look": [
+     -2.3,
+     0.4,
+     -4.7
+    ],
+    "fov": 38
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.049,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.389,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.054,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.394,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 3.78,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.044,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.384,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "55 A the cow's very soft low, then her eyes close",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 248.16,
+  "end_override": 254.41,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1.2,
+     -7.55
+    ],
+    "look": [
+     2.06,
+     1.33,
+     -3.32
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.036,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.376,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.044,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.384,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    },
+    {
+     "t": 6.25,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.028,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.368,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.6,
+      "aoR": 0.35,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "56 B he opens his eyes one last time",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 254.41,
+  "end_override": 259.1,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.1,
+     1.25,
+     -3.6
+    ],
+    "look": [
+     -0.3,
+     0.8,
+     -6.3
+    ],
+    "fov": 18
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.022,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.362,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.028,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.368,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 4.69,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.015,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.355,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "57 P the yawn and the smile, then eyes closed",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 259.1,
+  "end_override": 265.13,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.55,
+     1.25,
+     -7.8
+    ],
+    "look": [
+     -0.3,
+     1.05,
+     -5.7
+    ],
+    "fov": 44
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dad6dc",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#e2e9ff",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.008,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.348,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef2ff",
+       "ground": "#dad6dc",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#e2e9ff",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.015,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.355,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 5.9,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF2FF",
+       "ground": "#DAD6DC",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#FFFFFF",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#E2E9FF",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.34,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    },
+    {
+     "t": 6.03,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF2FF",
+       "ground": "#DAD6DC",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#FFFFFF",
+       "i": 1.72,
+       "pos": [
+        0.7,
+        0.58,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#E2E9FF",
+       "i": 0.85
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.02,
+      "contrast": 1.05,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.2,
+      "bloom": 0.34,
+      "threshold": 0.85
+     },
+     "hq": {
+      "ao": 0.55,
+      "aoR": 0.3,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "58 P THE CLIMAX: Mary and Joseph side by side at the manger, both faces lit; no animals",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 265.13,
+  "end_override": 270.22,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.5,
+     -7.7
+    ],
+    "look": [
+     -0.5,
+     1,
+     -5.8
+    ],
+    "fov": 36
+   },
+   "dof": 0.7,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#E2E9FF",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.55,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "59 Y the long yard shot: the star and the stable",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 270.22,
+  "end_override": 273.74,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     1.3,
+     7.6
+    ],
+    "look": [
+     -0.5,
+     4.7,
+     -2.4
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.62
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1.03,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.42,
+    "threshold": 0.8
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 2.28,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.62
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 3.52,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.661
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.005,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false,
+      "shaft": {
+       "pos": [
+        0,
+        12.5,
+        -7
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "60 W R10 part 1: the near houses; W1 W2 W3 go dark at 274.0 / 275.6 / 277.2",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 273.74,
+  "end_override": 278.15,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -8.5,
+     2,
+     6
+    ],
+    "look": [
+     -11.8,
+     1.8,
+     10
+    ],
+    "fov": 44
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.67
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.42,
+    "threshold": 0.8
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.661
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1.005,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    },
+    {
+     "t": 0.26,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.67
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    },
+    {
+     "t": 4.41,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.67
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "61 W R10 part 2: far Bethlehem; W4 W5 W6 go dark at 278.8 / 280.4 / 282.0",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 278.15,
+  "end_override": 283.54,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6,
+     2,
+     12.5
+    ],
+    "look": [
+     -40,
+     4.5,
+     45
+    ],
+    "fov": 42
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e2e8ff",
+     "ground": "#cfcbd8",
+     "i": 0.67
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.42,
+    "threshold": 0.8
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.67
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    },
+    {
+     "t": 4.85,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.67
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    },
+    {
+     "t": 5.39,
+     "cine": {
+      "hemi": {
+       "sky": "#e2e8ff",
+       "ground": "#cfcbd8",
+       "i": 0.652
+      },
+      "sun": {
+       "color": "#f2f5ff",
+       "i": 1.25,
+       "pos": [
+        0.65,
+        0.42,
+        0.65
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 0.95
+      },
+      "env": 0.45,
+      "bg": "#263280"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.22,
+      "bloom": 0.42,
+      "threshold": 0.8
+     },
+     "hq": {
+      "ao": 0.45,
+      "aoR": 0.5,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "62 G goodnight: Mary's eyes soften",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 283.54,
+  "end_override": 285.54,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.45,
+     1.2,
+     -7.85
+    ],
+    "look": [
+     -0.04,
+     0.49,
+     -2.47
+    ],
+    "fov": 55
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.8
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.72,
+     "pos": [
+      0.7,
+      0.58,
+      0.7
+     ]
+    },
+    "rim": {
+     "color": "#E2E9FF",
+     "i": 0.85
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.02,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.34,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.35,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "63 H the rise from the yard toward the star; fade to black 287.0-288.92",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 285.54,
+  "end_override": 288.92,
+  "setting": {
+   "manger58": true,
+   "manger58Move": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.3,
+     1.3,
+     7.5
+    ],
+    "look": [
+     0,
+     2,
+     -6
+    ],
+    "fov": 50,
+    "to": [
+     0.3,
+     2.5,
+     4.5
+    ],
+    "look2": [
+     0,
+     7.6,
+     -5.5
+    ],
+    "fov2": 48
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#E2E8FF",
+     "ground": "#CFCBD8",
+     "i": 0.62
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.25,
+     "pos": [
+      0.65,
+      0.42,
+      0.65
+     ]
+    },
+    "rim": {
+     "color": "#E4EAFF",
+     "i": 0.95
+    },
+    "env": 0.45,
+    "bg": "#263280"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.22,
+    "bloom": 0.42,
+    "threshold": 0.8
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.5,
+    "env": false,
+    "shaft": {
+     "pos": [
+      0,
+      12.5,
+      -7
+     ],
+     "k": 0.35,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ }
+]

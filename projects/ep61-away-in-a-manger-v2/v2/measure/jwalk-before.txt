@@ -1,0 +1,12 @@
+﻿node : (node:20212) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` 
+instead.
+At line:1 char:694
++ ... t=Get-Date; node v2/measure/jwalk.mjs --sheet v2/measure/jwalk-before ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:20212) [D...oks()` instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-deprecation ...` to show where the warning was created)
+gaitInfo {"clip":"walk_brisk","clipCadence":1.6,"clipStrideL":1.428,"rate":1,"strideK":1,"cadence":1.6,"strideL":1.43}
+WIN 72.1-81.5 {"Left":{"splayMean":3.4,"splayMax":8.9,"abdMean":35.8,"swingPP":67,"swingMean":5,"corrOppLeg":0.83,"corrSameLeg":-0.75,"penMax_cm":0.2},"Right":{"splayMean":4.2,"splayMax":10.3,"abdMean":37.6,"swingPP":38.6,"swingMean":9.1,"corrOppLeg":0.84,"corrSameLeg":-0.6,"penMax_cm":0.2},"counterCorr":0.47,"headYawPP":352.7,"headPitchPP":9.2,"headBob_cm":6.3}
+WIN 88-96.9 {"Left":{"splayMean":3.3,"splayMax":8.9,"abdMean":35.6,"swingPP":67.2,"swingMean":3.4,"corrOppLeg":0.86,"corrSameLeg":-0.74,"penMax_cm":0.2},"Right":{"splayMean":4.1,"splayMax":10.3,"abdMean":37.9,"swingPP":38.6,"swingMean":10,"corrOppLeg":0.8,"corrSameLeg":-0.58,"penMax_cm":0.2},"counterCorr":0.38,"headYawPP":32.2,"headPitchPP":9,"headBob_cm":6.3}

@@ -1,0 +1,40 @@
+(node:25608) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+01 crop 1.00 obs 1.00 fg 0.00 {} | mary c1.00 o0.00{"baby":7,"manger":3} f82/74/12; joseph c1.00 o0.00{"manger":2} f49/47/37; ama c1.00 o0.00 f19/22/21; pip c1.00 o0.20{"manger61":3} f131/122/145; teo c1.00 o1.00{"ama":15} f44/63/43
+03 crop 0.53 obs 0.00 fg 0.12 {"manger61":71} | pip c1.00 o0.00 f61/43/59; teo c0.53 o0.00 f155/180/163
+11 crop 0.20 obs 0.00 fg 0.00 {} | mary c0.53 o0.00 f2/2/9; joseph c0.20 o0.00 f15/16/10
+12 crop 0.67 obs 0.00 fg 0.00 {} | mary c0.67 o0.00{"manger":1} f43/35/45
+15 crop 0.73 obs 0.00 fg 0.00 {"hayManger":1} | mary c0.73 o0.00{"manger":2,"baby":1} f34/39/33
+16 crop 1.00 obs 0.93 fg 0.00 {} | ama c1.00 o0.07{"manger61":1} f79/54/67; pip c1.00 o0.93{"ama":14} f39/43/47; teo c1.00 o0.00 f76/82/83
+17 crop 0.73 obs 0.00 fg 0.00 {} | mary c0.73 o0.00{"manger":1,"baby":1} f11/17/19; joseph c0.73 o0.00{"manger":2} f11/8/15
+19 crop 1.00 obs 0.87 fg 0.00 {} | ama c1.00 o0.27{"pip":4} f16/15/10; pip c1.00 o0.20{"teo":3} f41/14/7; teo c1.00 o0.87{"manger61":13} f42/17/18
+21 crop 1.00 obs 0.00 fg 0.00 {"hayManger":2} | 
+22 crop 1.00 obs 0.00 fg 0.00 {} | 
+27 crop 1.00 obs 0.07 fg 0.00 {} | mary c1.00 o0.00{"manger":5} f0/7/63; joseph c1.00 o0.07{"manger":5,"baby":1} f24/24/24; ama c1.00 o0.07{"pip":1} f147/46/40; pip c1.00 o0.00 f96/71/58; teo c1.00 o0.00 f128/73/62
+30 crop 0.33 obs 0.00 fg 0.00 {} | mary c0.47 o0.00 f20/15/13; joseph c0.33 o0.00 f3/1/0
+34 crop 0.53 obs 0.09 fg 0.00 {"hayManger":2} | mary c0.73 o0.09{"manger":2,"hayManger":1,"baby":1} f22/30/22; teo c0.53 o0.00{"manger":1} f20/24/17
+37 crop 1.00 obs 0.00 fg 0.00 {} | 
+38 crop 1.00 obs 0.60 fg 0.00 {} | mary c1.00 o0.00{"manger":3,"baby":1} f5/9/5; joseph c1.00 o0.00{"manger":3} f31/30/30; ama c1.00 o0.60{"pip":9} f51/50/55; pip c1.00 o0.00 f104/72/65; teo c1.00 o0.00 f78/71/78
+39 crop 1.00 obs 0.00 fg 0.00 {"hayManger":1} | teo c1.00 o0.00 f20/22/25
+40 crop 1.00 obs 1.00 fg 0.00 {} | mary c1.00 o1.00{"manger61":15} f73/64/63; joseph c1.00 o1.00{"manger61":15} f24/24/25; ama c1.00 o1.00{"manger61":15} f13/4/4; pip c1.00 o1.00{"manger61":15} f21/39/32; teo c1.00 o1.00{"manger61":15} f155/150/155
+42 crop 1.00 obs 0.80 fg 0.00 {} | mary c1.00 o0.00{"manger":5} f63/13/21; joseph c1.00 o0.07{"manger":4,"baby":1} f17/15/10; ama c1.00 o0.80{"pip":12} f36/32/40; pip c1.00 o0.00 f18/121/110; teo c1.00 o0.00 f87/105/91
+45 crop 1.00 obs 0.33 fg 0.00 {} | mary c1.00 o0.00{"manger":4} f39/15/19; joseph c1.00 o0.00{"manger":4} f22/22/21; ama c1.00 o0.33{"pip":5} f48/47/48; pip c1.00 o0.00 f79/100/65; teo c1.00 o0.00 f94/93/94
+48 crop 0.93 obs 0.07 fg 0.00 {} | mary c1.00 o0.00{"manger":3,"baby":1} f26/24/2; joseph c0.93 o0.07{"manger":3,"baby":1} f6/6/4; teo c1.00 o0.00 f99/101/5
+49 crop 0.13 obs 0.00 fg 0.01 {"hayManger":4} | teo c0.13 o0.00 f135/95/63
+52 crop 0.73 obs 0.27 fg 0.00 {} | mary c1.00 o0.07{"hayManger":1,"baby":1,"manger":4} f37/34/34; joseph c1.00 o0.07{"manger61":1} f59/61/60; ama c1.00 o0.27{"pip":4} f78/74/79; pip c0.73 o0.00 f121/124/101; teo c1.00 o0.00{"manger":1} f126/88/39
+54 crop 1.00 obs 0.07 fg 0.00 {} | mary c1.00 o0.00{"manger":3,"baby":1} f25/21/24; joseph c1.00 o0.07{"manger":3,"baby":1} f8/9/11; ama c1.00 o0.07{"pip":1} f21/26/31; pip c1.00 o0.00 f38/47/68; teo c1.00 o0.00 f45/69/100
+55 crop 1.00 obs 0.00 fg 0.00 {"hayManger":2} | 
+57 crop 1.00 obs 0.20 fg 0.00 {} | mary c1.00 o0.00{"manger":5} f9/11/11; joseph c1.00 o0.00{"manger":3} f27/20/19; ama c1.00 o0.20{"pip":3} f34/37/42; pip c1.00 o0.00 f63/70/48; teo c1.00 o0.00 f90/71/37
+58 crop 0.53 obs 0.00 fg 0.00 {} | mary c0.53 o0.00 f22/19/12
+59 crop 0.87 obs 0.08 fg 0.00 {} | mary c0.87 o0.08{"baby":4,"hayManger":1} f6/12/3; teo c1.00 o0.00{"manger":1} f56/54/2
+61 crop 1.00 obs 0.13 fg 0.00 {} | mary c1.00 o0.00{"manger":4,"baby":1} f13/10/19; joseph c1.00 o0.00{"manger":3} f5/18/21; ama c1.00 o0.13{"pip":2} f10/40/42; pip c1.00 o0.00 f17/77/70; teo c1.00 o0.00 f11/70/69
+62 crop 1.00 obs 0.07 fg 0.00 {} | mary c1.00 o0.00{"manger":5} f18/18/26; joseph c1.00 o0.00{"manger":4} f14/19/19; ama c1.00 o0.07{"pip":1} f31/39/36; pip c1.00 o0.00 f47/47/47; teo c1.00 o0.00 f89/81/74
+63 crop 1.00 obs 0.00 fg 0.15 {"terrain":88} | 
+64 crop 1.00 obs 0.80 fg 0.00 {} | mary c1.00 o0.00{"manger":3} f9/1/2; joseph c1.00 o0.00 f49/46/45; ama c1.00 o0.80{"pip":12} f77/69/64; pip c1.00 o0.00 f100/114/112; teo c1.00 o0.00 f65/60/60
+67 crop 1.00 obs 0.00 fg 0.00 {} | 
+69 crop 1.00 obs 0.27 fg 0.00 {} | mary c1.00 o0.00{"manger":5} f15/10/18; joseph c1.00 o0.07{"manger":3,"baby":1} f23/21/16; ama c1.00 o0.27{"pip":4} f38/35/37; pip c1.00 o0.00 f58/63/64; teo c1.00 o0.00 f74/77/66
+70 crop 0.27 obs 0.07 fg 0.00 {} | mary c1.00 o0.00{"manger":6} f6/5/7; joseph c1.00 o0.00{"manger":5} f19/20/19; ama c1.00 o0.07{"pip":1} f30/34/33; pip c0.27 o0.00 f71/44/40; teo c0.67 o0.00 f55/74/101
+71 crop 1.00 obs 0.00 fg 0.00 {} | 
+72 crop 1.00 obs 0.00 fg 0.00 {} | 
+74 crop 0.60 obs 0.00 fg 0.01 {"hayManger":4} | teo c0.60 o0.00{"manger":1} f35/34/35
+camera audit: 37 shots in 182 s -> v2/measure/camera-audit-before.json

@@ -1,0 +1,562 @@
+{
+ "from": 0,
+ "to": 288.9,
+ "fps": 24,
+ "frames": 6934,
+ "ms": 63768,
+ "heightField": {
+  "basket": {
+   "meshes": 13,
+   "min": 0.8,
+   "max": 22.6
+  },
+  "nest": {
+   "meshes": 15,
+   "min": 0.8,
+   "max": 15.5
+  },
+  "stall": {
+   "meshes": 14,
+   "min": 0.8,
+   "max": 37.5
+  }
+ },
+ "animals": {
+  "dog": {
+   "onScreenFrames": 1167,
+   "sole": {
+    "n": 14040,
+    "p01": -0.5,
+    "median": 1.1,
+    "p99": 3.5,
+    "min": -5.1,
+    "max": 3.5,
+    "within1cm": 11.6,
+    "bad": [
+     {
+      "from": 0,
+      "to": 13,
+      "worstCm": 3.5,
+      "onScreen": true
+     },
+     {
+      "from": 16.3,
+      "to": 69.7,
+      "worstCm": 3.5,
+      "onScreen": true
+     },
+     {
+      "from": 71,
+      "to": 71.3,
+      "worstCm": 1.5,
+      "onScreen": true
+     },
+     {
+      "from": 73,
+      "to": 78.9,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 80.3,
+      "to": 150.4,
+      "worstCm": 3.5,
+      "onScreen": true
+     },
+     {
+      "from": 233.7,
+      "to": 238,
+      "worstCm": -5.1,
+      "onScreen": true
+     }
+    ]
+   },
+   "belly": {
+    "n": 3220,
+    "min": -5.1,
+    "median": -5.1,
+    "max": 1,
+    "bad": [
+     {
+      "from": 150.4,
+      "to": 233.6,
+      "worstCm": -5.1,
+      "onScreen": true
+     },
+     {
+      "from": 238,
+      "to": 288.9,
+      "worstCm": -5.1,
+      "onScreen": true
+     }
+    ]
+   },
+   "slide": {
+    "stances": 120,
+    "maxCm": 15.9,
+    "over1cm": 76,
+    "worst": [
+     {
+      "k": "FL",
+      "t0": 233.7,
+      "t1": 238,
+      "cm": 15.9,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 233.7,
+      "t1": 238,
+      "cm": 15.9,
+      "on": true
+     },
+     {
+      "k": "RL",
+      "t0": 0,
+      "t1": 58,
+      "cm": 13.4,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 71,
+      "t1": 74.2,
+      "cm": 13.3,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 0,
+      "t1": 58,
+      "cm": 11.5,
+      "on": true
+     },
+     {
+      "k": "FL",
+      "t0": 0,
+      "t1": 59.1,
+      "cm": 11.2,
+      "on": true
+     },
+     {
+      "k": "RR",
+      "t0": 0,
+      "t1": 59.1,
+      "cm": 10.2,
+      "on": true
+     },
+     {
+      "k": "RR",
+      "t0": 69.6,
+      "t1": 73.3,
+      "cm": 10.2,
+      "on": true
+     }
+    ]
+   },
+   "head": {
+    "yawMin": -10.1,
+    "yawMax": 46.1,
+    "pitchMin": -16.1,
+    "pitchMax": 78.4,
+    "yawSpeedP50": 0.5,
+    "yawSpeedP99": 22.1,
+    "yawSpeedMax": 962.9,
+    "atMax": 150.4167,
+    "stillFrac": 49.3,
+    "periodic": {
+     "r": 0.9,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 23.9,
+     "p2pMm": 0,
+     "stillS": 259
+    },
+    "top": {
+     "perMin": 23.9,
+     "p2pMm": 0.5,
+     "stillS": 259
+    }
+   }
+  },
+  "kitten": {
+   "onScreenFrames": 1392,
+   "sole": {
+    "n": 0,
+    "p01": null,
+    "median": null,
+    "p99": null,
+    "min": null,
+    "max": null,
+    "within1cm": null,
+    "bad": []
+   },
+   "belly": {
+    "n": 6934,
+    "min": -10.9,
+    "median": -10.5,
+    "max": 2.2,
+    "bad": [
+     {
+      "from": 0,
+      "to": 288.9,
+      "worstCm": -10.9,
+      "onScreen": true
+     }
+    ]
+   },
+   "slide": {
+    "stances": 0,
+    "maxCm": 0,
+    "over1cm": 0,
+    "worst": []
+   },
+   "head": {
+    "yawMin": 30.5,
+    "yawMax": 77.9,
+    "pitchMin": 0.7,
+    "pitchMax": 18.7,
+    "yawSpeedP50": 0.8,
+    "yawSpeedP99": 3.2,
+    "yawSpeedMax": 165,
+    "atMax": 113.5417,
+    "stillFrac": 33.9,
+    "periodic": {
+     "r": 0.36,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 19.6,
+     "p2pMm": 0,
+     "stillS": 285
+    },
+    "top": {
+     "perMin": 19.8,
+     "p2pMm": 0.5,
+     "stillS": 285
+    }
+   }
+  },
+  "lamb": {
+   "onScreenFrames": 2903,
+   "sole": {
+    "n": 27633,
+    "p01": -5.2,
+    "median": -5.2,
+    "p99": 0,
+    "min": -5.2,
+    "max": 0,
+    "within1cm": 35,
+    "bad": [
+     {
+      "from": 0,
+      "to": 187.7,
+      "worstCm": -5.2,
+      "onScreen": true
+     }
+    ]
+   },
+   "belly": {
+    "n": 6345,
+    "min": -4.6,
+    "median": -3.9,
+    "max": 1.8,
+    "bad": [
+     {
+      "from": 0,
+      "to": 184.5,
+      "worstCm": -4.6,
+      "onScreen": true
+     },
+     {
+      "from": 209,
+      "to": 211.2,
+      "worstCm": 1.8,
+      "onScreen": true
+     },
+     {
+      "from": 212.5,
+      "to": 213.3,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 214.6,
+      "to": 215.4,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 216.7,
+      "to": 217.5,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 218.8,
+      "to": 219.6,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 220.9,
+      "to": 221.7,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 223,
+      "to": 223.8,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 225,
+      "to": 225.9,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 227.1,
+      "to": 228,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 229.3,
+      "to": 230.1,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 231.3,
+      "to": 232.2,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 233.4,
+      "to": 234.3,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 235.5,
+      "to": 236.3,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 237.6,
+      "to": 238.5,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 239.7,
+      "to": 240.5,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 241.8,
+      "to": 242.6,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 243.9,
+      "to": 244.7,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 246,
+      "to": 246.8,
+      "worstCm": 1.3,
+      "onScreen": false
+     },
+     {
+      "from": 248.1,
+      "to": 248.9,
+      "worstCm": 1.3,
+      "onScreen": true
+     }
+    ]
+   },
+   "slide": {
+    "stances": 22,
+    "maxCm": 16.3,
+    "over1cm": 7,
+    "worst": [
+     {
+      "k": "BR",
+      "t0": 0,
+      "t1": 186.5,
+      "cm": 16.3,
+      "on": true
+     },
+     {
+      "k": "BL",
+      "t0": 188.3,
+      "t1": 288.9,
+      "cm": 14,
+      "on": true
+     },
+     {
+      "k": "FL",
+      "t0": 188.5,
+      "t1": 288.9,
+      "cm": 12.3,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 0,
+      "t1": 186.7,
+      "cm": 10.1,
+      "on": true
+     },
+     {
+      "k": "BR",
+      "t0": 189.2,
+      "t1": 288.9,
+      "cm": 9.4,
+      "on": true
+     },
+     {
+      "k": "BL",
+      "t0": 0,
+      "t1": 186.8,
+      "cm": 7.9,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 188.2,
+      "t1": 288.9,
+      "cm": 5.8,
+      "on": true
+     }
+    ]
+   },
+   "head": {
+    "yawMin": -17,
+    "yawMax": 59.5,
+    "pitchMin": -17,
+    "pitchMax": 11.7,
+    "yawSpeedP50": 0.4,
+    "yawSpeedP99": 24.8,
+    "yawSpeedMax": 685.1,
+    "atMax": 186.0417,
+    "stillFrac": 51.1,
+    "periodic": {
+     "r": 0.35,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 0,
+     "p2pMm": 0,
+     "stillS": 278
+    },
+    "top": {
+     "perMin": 28.7,
+     "p2pMm": 10.4,
+     "stillS": 278
+    }
+   }
+  },
+  "cow": {
+   "onScreenFrames": 3696,
+   "sole": {
+    "n": 27736,
+    "p01": 0,
+    "median": 0,
+    "p99": 0.3,
+    "min": 0,
+    "max": 0.3,
+    "within1cm": 100,
+    "bad": []
+   },
+   "belly": {
+    "n": 0,
+    "min": null,
+    "median": null,
+    "max": null,
+    "bad": []
+   },
+   "slide": {
+    "stances": 4,
+    "maxCm": 0.1,
+    "over1cm": 0,
+    "worst": []
+   },
+   "head": {
+    "yawMin": -20.4,
+    "yawMax": 7.4,
+    "pitchMin": -7.5,
+    "pitchMax": 6.8,
+    "yawSpeedP50": 0.4,
+    "yawSpeedP99": 10.2,
+    "yawSpeedMax": 51.2,
+    "atMax": 119.7917,
+    "stillFrac": 51.7,
+    "periodic": {
+     "r": 0.53,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 0,
+     "p2pMm": 0,
+     "stillS": 285
+    },
+    "top": {
+     "perMin": 16.2,
+     "p2pMm": 10.8,
+     "stillS": 285
+    }
+   }
+  }
+ },
+ "sync": {
+  "dog-kitten": {
+   "yaw": -0.21,
+   "yawSpeed": 0,
+   "width": 0.04
+  },
+  "dog-lamb": {
+   "yaw": 0.01,
+   "yawSpeed": 0.01,
+   "width": 0
+  },
+  "dog-cow": {
+   "yaw": 0.02,
+   "yawSpeed": 0,
+   "width": 0
+  },
+  "kitten-lamb": {
+   "yaw": -0.07,
+   "yawSpeed": -0.02,
+   "width": 0
+  },
+  "kitten-cow": {
+   "yaw": -0.04,
+   "yawSpeed": 0.01,
+   "width": 0
+  },
+  "lamb-cow": {
+   "yaw": -0.27,
+   "yawSpeed": 0,
+   "width": 1
+  }
+ }
+}

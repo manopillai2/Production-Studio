@@ -1,0 +1,618 @@
+{
+ "walks": {
+  "mary": {
+   "walks": [],
+   "turns": [],
+   "log": [
+    "mary: event at 30.50 starts late at 31.70 (previous action still running)"
+   ],
+   "feetApartMaxCm": 7,
+   "gaitLayers": {
+    "swayCapturedCm": 0,
+    "swayWantCm": 3.1,
+    "swayAlpha": 0,
+    "swayMaxCm": 0,
+    "counterMaxDeg": 0,
+    "breathPeriodS": 4.3,
+    "legL": 0.465
+   }
+  },
+  "joseph": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_brisk",
+     "from": 72.07,
+     "to": 81.52,
+     "len": 4.84,
+     "k": 1.027,
+     "mps": 0.51
+    },
+    {
+     "id": 1,
+     "clip": "walk_brisk",
+     "from": 88,
+     "to": 96.9,
+     "len": 4.51,
+     "k": 1.029,
+     "mps": 0.51
+    }
+   ],
+   "turns": [
+    {
+     "at": 70.2,
+     "deg": 96,
+     "scale": 1.04
+    },
+    {
+     "at": 86.13,
+     "deg": 136,
+     "scale": 1.48
+    },
+    {
+     "at": 96.93,
+     "deg": 74,
+     "scale": 0.81
+    }
+   ],
+   "log": [
+    "joseph: event at 86.00 starts late at 86.13 (previous action still running)"
+   ],
+   "feetApartMaxCm": 13,
+   "gaitLayers": {
+    "swayCapturedCm": 2.7,
+    "swayWantCm": 4.2,
+    "swayAlpha": 0.07,
+    "swayMaxCm": 1,
+    "counterMaxDeg": 6.5,
+    "breathPeriodS": 4.7,
+    "legL": 0.515
+   }
+  },
+  "ama": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_happy",
+     "from": 54.5,
+     "to": 66.95,
+     "len": 5.52,
+     "k": 1.021,
+     "mps": 0.44
+    },
+    {
+     "id": 1,
+     "clip": "walk_happy",
+     "from": 72.4,
+     "to": 85.66,
+     "len": 5.92,
+     "k": 1.02,
+     "mps": 0.45
+    },
+    {
+     "id": 2,
+     "clip": "walk_happy",
+     "from": 88.72,
+     "to": 99.75,
+     "len": 4.81,
+     "k": 1.023,
+     "mps": 0.44
+    },
+    {
+     "id": 3,
+     "clip": "walk_happy",
+     "from": 160.3,
+     "to": 161.03,
+     "len": 0.19,
+     "k": 0.477,
+     "mps": 0.26
+    },
+    {
+     "id": 4,
+     "clip": "walk_happy",
+     "from": 167.88,
+     "to": 168.61,
+     "len": 0.19,
+     "k": 0.526,
+     "mps": 0.26
+    },
+    {
+     "id": 5,
+     "clip": "walk_happy",
+     "from": 210.03,
+     "to": 221.06,
+     "len": 4.81,
+     "k": 1.023,
+     "mps": 0.44
+    },
+    {
+     "id": 6,
+     "clip": "walk_happy",
+     "from": 250.33,
+     "to": 261.36,
+     "len": 4.81,
+     "k": 1.023,
+     "mps": 0.44
+    }
+   ],
+   "turns": [
+    {
+     "at": 29.4,
+     "deg": 120,
+     "scale": 1.33
+    },
+    {
+     "at": 85.7,
+     "deg": 65,
+     "scale": 0.72
+    },
+    {
+     "at": 87.2,
+     "deg": -35,
+     "scale": 0.39
+    },
+    {
+     "at": 99.8,
+     "deg": 118,
+     "scale": 1.31
+    },
+    {
+     "at": 106.23,
+     "deg": 35,
+     "scale": 0.39
+    },
+    {
+     "at": 109.87,
+     "deg": -35,
+     "scale": 0.39
+    },
+    {
+     "at": 165.2,
+     "deg": -180,
+     "scale": -1
+    },
+    {
+     "at": 168.97,
+     "deg": -173,
+     "scale": 0.96
+    },
+    {
+     "at": 208.5,
+     "deg": 44,
+     "scale": 0.48
+    },
+    {
+     "at": 221.1,
+     "deg": -145,
+     "scale": 0.81
+    },
+    {
+     "at": 248.8,
+     "deg": -35,
+     "scale": 0.39
+    },
+    {
+     "at": 261.4,
+     "deg": 118,
+     "scale": 1.31
+    }
+   ],
+   "log": [
+    "ama: walk 1 (5.92 m from 72.4) arrives 85.66, after 84",
+    "ama: event at 86.60 starts late at 87.19 (previous action still running)",
+    "ama: event at 107.64 starts late at 107.73 (previous action still running)",
+    "ama: walk 5 (4.81 m from 208.5) arrives 221.06, after 221",
+    "ama: walk 6 (4.81 m from 248.8) arrives 261.36, after 261.3",
+    "ama: event at 262.50 starts late at 262.89 (previous action still running)"
+   ],
+   "feetApartMaxCm": 11,
+   "gaitLayers": {
+    "swayCapturedCm": 1.6,
+    "swayWantCm": 3,
+    "swayAlpha": 0.11,
+    "swayMaxCm": 0.9,
+    "counterMaxDeg": 9.8,
+    "breathPeriodS": 3.1,
+    "legL": 0.27
+   }
+  },
+  "pip": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_happy",
+     "from": 54.5,
+     "to": 69.75,
+     "len": 6.66,
+     "k": 0.967,
+     "mps": 0.44
+    },
+    {
+     "id": 1,
+     "clip": "walk_happy",
+     "from": 72.62,
+     "to": 83.95,
+     "len": 4.81,
+     "k": 0.971,
+     "mps": 0.42
+    },
+    {
+     "id": 2,
+     "clip": "walk_happy",
+     "from": 89.22,
+     "to": 100.26,
+     "len": 4.67,
+     "k": 0.972,
+     "mps": 0.42
+    },
+    {
+     "id": 3,
+     "clip": "walk_happy",
+     "from": 152.62,
+     "to": 153.74,
+     "len": 0.36,
+     "k": 0.628,
+     "mps": 0.33
+    },
+    {
+     "id": 4,
+     "clip": "walk_happy",
+     "from": 159.28,
+     "to": 160.4,
+     "len": 0.36,
+     "k": 0.656,
+     "mps": 0.33
+    },
+    {
+     "id": 5,
+     "clip": "walk_happy",
+     "from": 209.02,
+     "to": 220.06,
+     "len": 4.67,
+     "k": 0.972,
+     "mps": 0.42
+    },
+    {
+     "id": 6,
+     "clip": "walk_happy",
+     "from": 249.62,
+     "to": 260.66,
+     "len": 4.67,
+     "k": 0.972,
+     "mps": 0.42
+    }
+   ],
+   "turns": [
+    {
+     "at": 29.8,
+     "deg": -40,
+     "scale": 0.44
+    },
+    {
+     "at": 71,
+     "deg": 36,
+     "scale": 0.4
+    },
+    {
+     "at": 84,
+     "deg": 63,
+     "scale": 0.7
+    },
+    {
+     "at": 87.6,
+     "deg": -49,
+     "scale": 0.54
+    },
+    {
+     "at": 100.3,
+     "deg": 69,
+     "scale": 0.76
+    },
+    {
+     "at": 151,
+     "deg": -38,
+     "scale": 0.42
+    },
+    {
+     "at": 156.47,
+     "deg": 180,
+     "scale": 1
+    },
+    {
+     "at": 160.77,
+     "deg": -142,
+     "scale": 0.79
+    },
+    {
+     "at": 207.4,
+     "deg": 83,
+     "scale": 0.91
+    },
+    {
+     "at": 220.1,
+     "deg": -131,
+     "scale": 0.73
+    },
+    {
+     "at": 248,
+     "deg": -49,
+     "scale": 0.54
+    },
+    {
+     "at": 260.7,
+     "deg": 69,
+     "scale": 0.76
+    }
+   ],
+   "log": [
+    "pip: event at 10.60 starts late at 10.70 (previous action still running)",
+    "pip: walk 0 (6.66 m from 54.5) arrives 69.75, after 69",
+    "pip: walk 2 (4.67 m from 87.6) arrives 100.26, after 100",
+    "pip: event at 153.40 starts late at 153.74 (previous action still running)",
+    "pip: event at 156.30 starts late at 156.44 (previous action still running)",
+    "pip: walk 5 (4.67 m from 207.4) arrives 220.06, after 219.8",
+    "pip: walk 6 (4.67 m from 248) arrives 260.66, after 260.5"
+   ],
+   "feetApartMaxCm": 7,
+   "gaitLayers": {
+    "swayCapturedCm": 1.5,
+    "swayWantCm": 2.9,
+    "swayAlpha": 0.11,
+    "swayMaxCm": 1,
+    "counterMaxDeg": 9.3,
+    "breathPeriodS": 2.75,
+    "legL": 0.235
+   }
+  },
+  "teo": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_happy",
+     "from": 52.4,
+     "to": 70.49,
+     "len": 6.81,
+     "k": 0.876,
+     "mps": 0.38
+    },
+    {
+     "id": 1,
+     "clip": "walk_happy",
+     "from": 70.49,
+     "to": 81.52,
+     "len": 3.97,
+     "k": 0.882,
+     "mps": 0.36
+    },
+    {
+     "id": 2,
+     "clip": "walk_happy",
+     "from": 90.5,
+     "to": 100.26,
+     "len": 3.46,
+     "k": 0.885,
+     "mps": 0.35
+    },
+    {
+     "id": 3,
+     "clip": "walk_happy",
+     "from": 195.97,
+     "to": 196.79,
+     "len": 0.33,
+     "k": 0.87,
+     "mps": 0.4
+    },
+    {
+     "id": 4,
+     "clip": "walk_happy",
+     "from": 213.9,
+     "to": 215.45,
+     "len": 0.48,
+     "k": 0.602,
+     "mps": 0.31
+    },
+    {
+     "id": 5,
+     "clip": "walk_happy",
+     "from": 233.4,
+     "to": 243.01,
+     "len": 3.4,
+     "k": 0.885,
+     "mps": 0.35
+    },
+    {
+     "id": 6,
+     "clip": "walk_happy",
+     "from": 248.6,
+     "to": 258.36,
+     "len": 3.46,
+     "k": 0.885,
+     "mps": 0.35
+    }
+   ],
+   "turns": [
+    {
+     "at": 29,
+     "deg": 140,
+     "scale": 0.79
+    },
+    {
+     "at": 81.57,
+     "deg": 58,
+     "scale": 0.66
+    },
+    {
+     "at": 100.3,
+     "deg": -109,
+     "scale": 1.22
+    },
+    {
+     "at": 187,
+     "deg": -150,
+     "scale": 0.84
+    },
+    {
+     "at": 193.6,
+     "deg": -173,
+     "scale": -0.97
+    },
+    {
+     "at": 197.17,
+     "deg": -93,
+     "scale": 1.05
+    },
+    {
+     "at": 212.3,
+     "deg": -105,
+     "scale": 1.18
+    },
+    {
+     "at": 222.3,
+     "deg": 86,
+     "scale": 0.97
+    },
+    {
+     "at": 243.07,
+     "deg": 170,
+     "scale": 0.95
+    },
+    {
+     "at": 258.4,
+     "deg": -109,
+     "scale": 1.22
+    }
+   ],
+   "log": [
+    "teo: event at 14.30 starts late at 14.40 (previous action still running)",
+    "teo: walk 0 (6.81 m from 52.4) arrives 70.49, after 70.4",
+    "teo: event at 70.40 starts late at 70.49 (previous action still running)",
+    "teo: walk 2 (3.46 m from 90.5) arrives 100.26, after 100",
+    "teo: event at 194.60 starts late at 195.97 (previous action still running)",
+    "teo: event at 232.60 starts late at 233.40 (previous action still running)",
+    "teo: walk 5 (3.40 m from 232.6) arrives 243.01, after 241.4"
+   ],
+   "feetApartMaxCm": 7,
+   "gaitLayers": {
+    "swayCapturedCm": 1.4,
+    "swayWantCm": 5.3,
+    "swayAlpha": 0.28,
+    "swayMaxCm": 2.6,
+    "counterMaxDeg": 3.6,
+    "breathPeriodS": 2.3,
+    "legL": 0.212
+   }
+  }
+ },
+ "people": {
+  "ama": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": null,
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "handToBabyMinM": 1.274,
+   "handToBabyAt": "209.20 Right",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 79,
+   "stancesSlidingOver15mm": 0,
+   "slideCmMax": 1.1,
+   "slideAt": "223.20 Left",
+   "slideTimes": [],
+   "floatCmMax": 1.3,
+   "floatAt": "260.10 Right",
+   "lowestAnkleCm": -0.1,
+   "legBelowHemCmMedian": -9.6,
+   "legBelowHemCmMin": -9.8
+  },
+  "pip": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": null,
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "handToBabyMinM": 1.187,
+   "handToBabyAt": "262.70 Right",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 94,
+   "stancesSlidingOver15mm": 3,
+   "slideCmMax": 1.8,
+   "slideAt": "249.20 Left",
+   "slideTimes": [
+    221,
+    222,
+    249
+   ],
+   "floatCmMax": 1.9,
+   "floatAt": "212.10 Left",
+   "lowestAnkleCm": -0.2,
+   "legBelowHemCmMedian": -8.4,
+   "legBelowHemCmMin": -8.6
+  },
+  "teo": {
+   "handInBodyCmMax": 0.1,
+   "handInBodyAt": "231.30 Left hand",
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "handToBabyMinM": 0.882,
+   "handToBabyAt": "212.70 Left",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 103,
+   "stancesSlidingOver15mm": 1,
+   "slideCmMax": 2.3,
+   "slideAt": "244.00 Right",
+   "slideTimes": [
+    244
+   ],
+   "floatCmMax": 1.4,
+   "floatAt": "232.30 Right",
+   "lowestAnkleCm": -0.2,
+   "legBelowHemCmMedian": -2.4,
+   "legBelowHemCmMin": -5.1
+  }
+ },
+ "pairs": {
+  "closestPeopleM": 0.15,
+  "at": "256.40",
+  "who": "ama-pip",
+  "childrenWalkClosestM": 9,
+  "childrenWalkAt": null,
+  "childrenWalkWho": ""
+ },
+ "animals": {
+  "doveSpeedMax": 0,
+  "doveAt": null,
+  "lambNoseToToyM": null,
+  "lambAt": null
+ },
+ "notes": [],
+ "headGaps": {
+  "ama-pip": {
+   "minCm": -21.2,
+   "at": 256.1,
+   "framesUnder5cm": 73
+  },
+  "ama-teo": {
+   "minCm": 90.2,
+   "at": 244.4,
+   "framesUnder5cm": 0
+  },
+  "pip-teo": {
+   "minCm": 14.1,
+   "at": 244.4,
+   "framesUnder5cm": 0
+  }
+ }
+}

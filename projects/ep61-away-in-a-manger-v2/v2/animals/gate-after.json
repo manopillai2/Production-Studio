@@ -1,0 +1,142 @@
+{
+ "from": 0,
+ "to": 288.9,
+ "fps": 4,
+ "frames": 1156,
+ "rows": [
+  {
+   "key": "animal|pepper (left foot) / set (manger61)",
+   "frames": 7,
+   "max": 0.03431002581196134,
+   "at": 117,
+   "p": [
+    -2.41,
+    0.07,
+    -4.64
+   ],
+   "mesh": "m_Leftrearpad",
+   "label": "manger61 @(-2.4,0.1,-4.6)",
+   "ranges": [
+    [
+     113.25,
+     113.75
+    ],
+    [
+     115.25,
+     115.25
+    ],
+    [
+     116.75,
+     117.25
+    ]
+   ]
+  },
+  {
+   "key": "animal|pepper (other) / set (manger61)",
+   "frames": 7,
+   "max": 0.020018103706948714,
+   "at": 113.75,
+   "p": [
+    -2.29,
+    0.09,
+    -4.62
+   ],
+   "mesh": "m_Leftfrontsock",
+   "label": "manger61 @(-2.4,0.1,-4.6)",
+   "ranges": [
+    [
+     113.75,
+     113.75
+    ],
+    [
+     115.25,
+     117
+    ]
+   ]
+  },
+  {
+   "key": "animal|pepper (right foot) / set (manger61)",
+   "frames": 6,
+   "max": 0.03416002791392347,
+   "at": 117,
+   "p": [
+    -2.44,
+    0.07,
+    -4.59
+   ],
+   "mesh": "m_Rightrearpad",
+   "label": "manger61 @(-2.4,0.1,-4.6)",
+   "ranges": [
+    [
+     113.25,
+     113.75
+    ],
+    [
+     116.25,
+     117.25
+    ]
+   ]
+  },
+  {
+   "key": "animal|pepper (head) / set (manger61)",
+   "frames": 4,
+   "max": 0.031908835259209754,
+   "at": 117,
+   "p": [
+    -2.47,
+    0.07,
+    -4.6
+   ],
+   "mesh": "m_Rightrearsock",
+   "label": "manger61 @(-2.4,0.1,-4.6)",
+   "ranges": [
+    [
+     113.5,
+     113.75
+    ],
+    [
+     116.75,
+     117
+    ]
+   ]
+  },
+  {
+   "key": "animal|ama (head) / manger58-cow (other)",
+   "frames": 1,
+   "max": 0.02342504952443798,
+   "at": 169.25,
+   "p": [
+    1.73,
+    0.89,
+    -6.74
+   ],
+   "mesh": "m_LeftEye_glint / beastSkin",
+   "label": "other",
+   "ranges": [
+    [
+     169.25,
+     169.25
+    ]
+   ]
+  },
+  {
+   "key": "animal|manger58-cow (other) / ama (head)",
+   "frames": 1,
+   "max": 0.019353074179746833,
+   "at": 169.25,
+   "p": [
+    1.7,
+    0.91,
+    -6.72
+   ],
+   "mesh": "beastSkin / m_head",
+   "label": "head",
+   "ranges": [
+    [
+     169.25,
+     169.25
+    ]
+   ]
+  }
+ ]
+}

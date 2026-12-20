@@ -1,0 +1,7 @@
+(node:20228) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+v1 validation: episode 61, Manger61Stage (Motion Lab cast) (node), 3468 frames at 12 fps (0:00.0-4:48.9), advisory
+V1 VALIDATION episode 61: CANNOT RUN: posing failed: TypeError: X.pos is not a function
+    at sampleLabStage (file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation/adapters/lab-sampler.mjs:118:149)
+    at Object.sample (file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation/adapters/manger61.mjs:64:17)
+    at file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/tools/checks/v1-validation.mjs:52:63

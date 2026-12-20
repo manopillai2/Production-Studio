@@ -1,0 +1,3800 @@
+[
+ {
+  "id": 1,
+  "t": 0,
+  "end": 3.68,
+  "title": "01 PL R1: the connected world at blue hour: the garden child",
+  "fov": 44,
+  "from": [
+   -5.9,
+   4,
+   9.8
+  ],
+  "cropMin": 1,
+  "obsMax": 0.333,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "baby": 7,
+     "manger": 3
+    },
+    "facing": [
+     7,
+     12,
+     10
+    ],
+    "dist": [
+     17.75,
+     17.543,
+     17.583
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.133,
+    "by": {
+     "manger61": 1,
+     "manger": 3,
+     "baby": 1
+    },
+    "facing": [
+     25,
+     23,
+     26
+    ],
+    "dist": [
+     18.23,
+     18.143,
+     18.071
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     3,
+     5,
+     5
+    ],
+    "dist": [
+     6.926,
+     6.759,
+     6.613
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.333,
+    "by": {
+     "manger61": 5
+    },
+    "facing": [
+     142,
+     133,
+     155
+    ],
+    "dist": [
+     8.863,
+     8.708,
+     8.583
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     30,
+     50,
+     30
+    ],
+    "dist": [
+     8.097,
+     7.935,
+     7.809
+    ]
+   }
+  }
+ },
+ {
+  "id": 3,
+  "t": 7.59,
+  "end": 11.49,
+  "title": "03 PL Pip lifts the round loaf from the basket on the garden",
+  "fov": 40,
+  "from": [
+   -8.6,
+   0.8,
+   1.4
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0.127,
+  "fgBy": {
+   "manger61": 73
+  },
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     23,
+     34,
+     20
+    ],
+    "dist": [
+     11.631,
+     11.682,
+     11.643
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     0,
+     2,
+     1
+    ],
+    "dist": [
+     12.448,
+     12.431,
+     12.46
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     172,
+     163,
+     172
+    ],
+    "dist": [
+     2.862,
+     2.901,
+     2.898
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     61,
+     43,
+     59
+    ],
+    "dist": [
+     2.394,
+     2.382,
+     2.394
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     155,
+     180,
+     163
+    ],
+    "dist": [
+     2.141,
+     2.192,
+     2.196
+    ]
+   }
+  }
+ },
+ {
+  "id": 11,
+  "t": 40,
+  "end": 44,
+  "title": "11 C Mary close, singing over the sleeping baby; the halo be",
+  "fov": 34,
+  "from": [
+   -0.35,
+   1.38,
+   -4.75
+  ],
+  "cropMin": 0.6,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.6,
+    "obs": 0,
+    "by": {
+     "baby": 1
+    },
+    "facing": [
+     2,
+     3,
+     14
+    ],
+    "dist": [
+     2.147,
+     2.169,
+     2.174
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     16,
+     16,
+     10
+    ],
+    "dist": [
+     2.42,
+     2.414,
+     2.455
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     8,
+     67,
+     58
+    ],
+    "dist": [
+     12.148,
+     12.14,
+     12.12
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     3,
+     16,
+     29
+    ],
+    "dist": [
+     12.674,
+     12.667,
+     12.599
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     14,
+     37,
+     13
+    ],
+    "dist": [
+     12.092,
+     12.092,
+     12.135
+    ]
+   }
+  }
+ },
+ {
+  "id": 12,
+  "t": 44,
+  "end": 47.84,
+  "title": "12 B \"asleep in the hay\": halo, hay and linen; Mary strokes ",
+  "fov": 32,
+  "from": [
+   0.75,
+   1.1,
+   -5.25
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     31,
+     38,
+     28
+    ],
+    "dist": [
+     1.939,
+     1.701,
+     1.928
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.133,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     50,
+     40,
+     47
+    ],
+    "dist": [
+     1.809,
+     1.787,
+     1.831
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     67,
+     67,
+     61
+    ],
+    "dist": [
+     13.215,
+     13.229,
+     13.198
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     32,
+     1,
+     18
+    ],
+    "dist": [
+     13.767,
+     13.772,
+     13.839
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     17,
+     21,
+     16
+    ],
+    "dist": [
+     13.287,
+     13.293,
+     13.288
+    ]
+   }
+  }
+ },
+ {
+  "id": 15,
+  "t": 53.9,
+  "end": 57,
+  "title": "15 B \"wakes\": the baby's eyes open (the children set off at ",
+  "fov": 32,
+  "from": [
+   -0.15,
+   0.98,
+   -5.35
+  ],
+  "cropMin": 0.667,
+  "obsMax": 0,
+  "fg": 0.003,
+  "fgBy": {
+   "hayManger": 2
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.667,
+    "obs": 0,
+    "by": {
+     "baby": 1
+    },
+    "facing": [
+     3,
+     2,
+     4
+    ],
+    "dist": [
+     1.539,
+     1.544,
+     1.551
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.067,
+    "obs": 0.5,
+    "by": {
+     "baby": 1
+    },
+    "facing": [
+     11,
+     17,
+     11
+    ],
+    "dist": [
+     1.849,
+     1.88,
+     1.829
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     13,
+     21,
+     21
+    ],
+    "dist": [
+     12.711,
+     12.402,
+     12.076
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     44,
+     18,
+     14
+    ],
+    "dist": [
+     13.123,
+     12.887,
+     12.523
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     5,
+     1,
+     1
+    ],
+    "dist": [
+     12.229,
+     11.735,
+     11.245
+    ]
+   }
+  }
+ },
+ {
+  "id": 16,
+  "t": 57,
+  "end": 61.1,
+  "title": "16 LT the walk over the bridge, side by side, Biscuit behind",
+  "fov": 40,
+  "from": [
+   -5.6,
+   2.3,
+   -0.2
+  ],
+  "cropMin": 1,
+  "obsMax": 0.4,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     45,
+     41,
+     41
+    ],
+    "dist": [
+     8.588,
+     8.477,
+     8.343
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     1,
+     5,
+     11
+    ],
+    "dist": [
+     9.198,
+     9.073,
+     8.939
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     15,
+     18,
+     19
+    ],
+    "dist": [
+     4.557,
+     3.927,
+     3.282
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.4,
+    "by": {
+     "teo": 6
+    },
+    "facing": [
+     13,
+     16,
+     20
+    ],
+    "dist": [
+     5.013,
+     4.371,
+     3.76
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     9,
+     8,
+     2
+    ],
+    "dist": [
+     3.86,
+     3.361,
+     2.909
+    ]
+   }
+  }
+ },
+ {
+  "id": 17,
+  "t": 61.1,
+  "end": 64.6,
+  "title": "17 C \"no crying He makes\": the baby smiles up at Mary and sh",
+  "fov": 34,
+  "from": [
+   -0.75,
+   1.45,
+   -4.6
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     14,
+     20,
+     22
+    ],
+    "dist": [
+     2.346,
+     2.346,
+     2.317
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.933,
+    "obs": 0,
+    "by": {
+     "manger": 3
+    },
+    "facing": [
+     10,
+     6,
+     13
+    ],
+    "dist": [
+     2.779,
+     2.759,
+     2.8
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     15,
+     15,
+     16
+    ],
+    "dist": [
+     8.831,
+     8.107,
+     7.443
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     16,
+     5,
+     5
+    ],
+    "dist": [
+     9.436,
+     8.808,
+     8.162
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     3,
+     4,
+     6
+    ],
+    "dist": [
+     8.438,
+     7.879,
+     7.311
+    ]
+   }
+  }
+ },
+ {
+  "id": 19,
+  "t": 68.51,
+  "end": 72.44,
+  "title": "19 SE SE-1 \"look down from the sky\": the Star's eye: the chi",
+  "fov": 46,
+  "from": [
+   -2.2,
+   2.6,
+   -0.45
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     22,
+     27,
+     32
+    ],
+    "dist": [
+     6.809,
+     6.809,
+     6.799
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     13,
+     6,
+     125
+    ],
+    "dist": [
+     7.273,
+     7.263,
+     7.415
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     44,
+     43,
+     38
+    ],
+    "dist": [
+     3.528,
+     3.547,
+     3.513
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     11,
+     47,
+     40
+    ],
+    "dist": [
+     3.57,
+     3.326,
+     3.332
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     9,
+     55,
+     63
+    ],
+    "dist": [
+     3.518,
+     3.217,
+     2.948
+    ]
+   }
+  }
+ },
+ {
+  "id": 21,
+  "t": 76.2,
+  "end": 79.76,
+  "title": "21 B \"lullaby\": the baby's eyes close",
+  "fov": 34,
+  "from": [
+   -0.85,
+   1.08,
+   -5.25
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     30,
+     19,
+     27
+    ],
+    "dist": [
+     1.735,
+     1.749,
+     1.741
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     99,
+     24,
+     91
+    ],
+    "dist": [
+     2.301,
+     2.517,
+     1.744
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     38,
+     46,
+     56
+    ],
+    "dist": [
+     5.358,
+     4.798,
+     4.239
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     40,
+     41,
+     45
+    ],
+    "dist": [
+     4.914,
+     4.341,
+     3.808
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     38,
+     44,
+     52
+    ],
+    "dist": [
+     3.895,
+     3.406,
+     2.956
+    ]
+   }
+  }
+ },
+ {
+  "id": 22,
+  "t": 79.76,
+  "end": 83,
+  "title": "22 RV break 1: the lanterns count: rose at the inn (80.41), ",
+  "fov": 50,
+  "from": [
+   -2.6,
+   1.5,
+   1.3
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     17,
+     19,
+     20
+    ],
+    "dist": [
+     8.517,
+     8.55,
+     8.565
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     17,
+     5,
+     35
+    ],
+    "dist": [
+     6.198,
+     5.936,
+     5.862
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     121,
+     125,
+     133
+    ],
+    "dist": [
+     2.913,
+     3.374,
+     4.001
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     118,
+     128,
+     132
+    ],
+    "dist": [
+     3.41,
+     3.801,
+     4.35
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     129,
+     122,
+     149
+    ],
+    "dist": [
+     4.197,
+     4.516,
+     4.67
+    ]
+   }
+  }
+ },
+ {
+  "id": 27,
+  "t": 99.2,
+  "end": 101.95,
+  "title": "27 KH R3 first look: the sleeping baby with the three childr",
+  "fov": 50,
+  "from": [
+   -0.05,
+   0.95,
+   -4
+  ],
+  "cropMin": 1,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     0,
+     7,
+     63
+    ],
+    "dist": [
+     2.9,
+     2.865,
+     2.867
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     24,
+     24,
+     24
+    ],
+    "dist": [
+     3.133,
+     3.115,
+     3.118
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1
+    },
+    "facing": [
+     147,
+     46,
+     40
+    ],
+    "dist": [
+     3.122,
+     3.077,
+     3.065
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     96,
+     71,
+     58
+    ],
+    "dist": [
+     2.571,
+     2.581,
+     2.516
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     128,
+     73,
+     62
+    ],
+    "dist": [
+     2.488,
+     2.558,
+     2.495
+    ]
+   }
+  }
+ },
+ {
+  "id": 30,
+  "t": 109,
+  "end": 112.4,
+  "title": "30 C Mary close, singing \"the little Lord Jesus\"",
+  "fov": 34,
+  "from": [
+   0.15,
+   1.35,
+   -4.85
+  ],
+  "cropMin": 0.6,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.6,
+    "obs": 0,
+    "by": {
+     "baby": 1
+    },
+    "facing": [
+     7,
+     13,
+     41
+    ],
+    "dist": [
+     2.115,
+     2.116,
+     2.103
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.6,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     28,
+     27,
+     25
+    ],
+    "dist": [
+     2.237,
+     2.232,
+     2.216
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     179,
+     40,
+     35
+    ],
+    "dist": [
+     2.053,
+     2.263,
+     2.277
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     37,
+     38,
+     32
+    ],
+    "dist": [
+     1.864,
+     1.865,
+     1.832
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     50,
+     47,
+     47
+    ],
+    "dist": [
+     1.905,
+     2.041,
+     2.04
+    ]
+   }
+  }
+ },
+ {
+  "id": 34,
+  "t": 124.7,
+  "end": 128,
+  "title": "34 B \"wakes\": the baby opens his eyes and sees the children",
+  "fov": 34,
+  "from": [
+   0.7,
+   1.08,
+   -5.2
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0.182,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0.182,
+    "by": {
+     "manger": 1,
+     "hayManger": 2
+    },
+    "facing": [
+     21,
+     29,
+     21
+    ],
+    "dist": [
+     1.988,
+     1.973,
+     1.972
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.2,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     39,
+     35,
+     39
+    ],
+    "dist": [
+     1.824,
+     1.809,
+     1.818
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     41,
+     42,
+     43
+    ],
+    "dist": [
+     1.66,
+     1.666,
+     1.622
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     47,
+     44,
+     44
+    ],
+    "dist": [
+     1.158,
+     1.179,
+     1.177
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 0.067,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     25,
+     29,
+     22
+    ],
+    "dist": [
+     2.201,
+     2.179,
+     2.181
+    ]
+   }
+  }
+ },
+ {
+  "id": 37,
+  "t": 138,
+  "end": 141.58,
+  "title": "37 SE SE-2 \"look down from the sky\": from the yard, the thre",
+  "fov": 32,
+  "from": [
+   1.5,
+   2.25,
+   -1.2
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     35,
+     15,
+     10
+    ],
+    "dist": [
+     6.051,
+     6.084,
+     6.093
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     45,
+     46,
+     48
+    ],
+    "dist": [
+     5.969,
+     5.947,
+     5.938
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     61,
+     69,
+     64
+    ],
+    "dist": [
+     5.692,
+     5.705,
+     5.761
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     83,
+     86,
+     111
+    ],
+    "dist": [
+     5.128,
+     5.128,
+     5.169
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     57,
+     62,
+     64
+    ],
+    "dist": [
+     5.894,
+     5.89,
+     5.888
+    ]
+   }
+  }
+ },
+ {
+  "id": 38,
+  "t": 141.58,
+  "end": 146,
+  "title": "38 TB Mary rocks the manger by its north rim; everyone watch",
+  "fov": 36,
+  "from": [
+   -1.7,
+   1.45,
+   -3
+  ],
+  "cropMin": 0.933,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     28,
+     32,
+     28
+    ],
+    "dist": [
+     4.111,
+     4.088,
+     4.091
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     8,
+     8,
+     7
+    ],
+    "dist": [
+     4.671,
+     4.657,
+     4.685
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1,
+     "manger": 1
+    },
+    "facing": [
+     27,
+     27,
+     31
+    ],
+    "dist": [
+     4.811,
+     4.8,
+     4.857
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     78,
+     46,
+     38
+    ],
+    "dist": [
+     4.379,
+     4.387,
+     4.408
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 0.933,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     102,
+     95,
+     103
+    ],
+    "dist": [
+     3.301,
+     3.33,
+     3.336
+    ]
+   }
+  }
+ },
+ {
+  "id": 39,
+  "t": 146,
+  "end": 149.8,
+  "title": "39 B \"lullaby\": his eyes close; Teo yawns",
+  "fov": 34,
+  "from": [
+   -0.35,
+   1.12,
+   -5.1
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0.012,
+  "fgBy": {
+   "teo": 7
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     9,
+     15,
+     21
+    ],
+    "dist": [
+     1.736,
+     1.751,
+     1.801
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.133,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     10,
+     10,
+     17
+    ],
+    "dist": [
+     2.18,
+     2.188,
+     2.177
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     18,
+     24,
+     31
+    ],
+    "dist": [
+     2.348,
+     2.381,
+     2.384
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     22,
+     22,
+     25
+    ],
+    "dist": [
+     2.032,
+     2.019,
+     2.013
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     47,
+     49,
+     52
+    ],
+    "dist": [
+     1.492,
+     1.49,
+     1.491
+    ]
+   }
+  }
+ },
+ {
+  "id": 40,
+  "t": 149.8,
+  "end": 152.36,
+  "title": "40 PL break 2: fireflies drift over the stream; Biscuit lowe",
+  "fov": 48,
+  "from": [
+   -9.4,
+   1.9,
+   -3.4
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     81,
+     72,
+     71
+    ],
+    "dist": [
+     9.751,
+     9.76,
+     9.791
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     31,
+     32,
+     32
+    ],
+    "dist": [
+     10.737,
+     10.735,
+     10.731
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     6,
+     11,
+     3
+    ],
+    "dist": [
+     11.316,
+     11.317,
+     11.319
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 0.333,
+    "obs": 1,
+    "by": {
+     "manger61": 5
+    },
+    "facing": [
+     14,
+     32,
+     25
+    ],
+    "dist": [
+     11.105,
+     11.102,
+     11.138
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     164,
+     159,
+     164
+    ],
+    "dist": [
+     8.743,
+     8.759,
+     8.746
+    ]
+   }
+  }
+ },
+ {
+  "id": 42,
+  "t": 157.6,
+  "end": 159.8,
+  "title": "42 KH Pip steps back; Ama gets ready (from the yard)",
+  "fov": 40,
+  "from": [
+   2.3,
+   1,
+   -2.6
+  ],
+  "cropMin": 1,
+  "obsMax": 0.267,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     21,
+     29,
+     21
+    ],
+    "dist": [
+     4.999,
+     5.011,
+     5.022
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.267,
+    "by": {
+     "pip": 4
+    },
+    "facing": [
+     58,
+     57,
+     52
+    ],
+    "dist": [
+     4.704,
+     4.697,
+     4.67
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1
+    },
+    "facing": [
+     79,
+     76,
+     83
+    ],
+    "dist": [
+     4.19,
+     4.289,
+     4.206
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     32,
+     71,
+     60
+    ],
+    "dist": [
+     3.727,
+     3.758,
+     3.725
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     43,
+     61,
+     47
+    ],
+    "dist": [
+     5.036,
+     5.036,
+     5.044
+    ]
+   }
+  }
+ },
+ {
+  "id": 45,
+  "t": 170.88,
+  "end": 174.54,
+  "title": "45 PL \"looked down where He lay\": the whole lit shelter in t",
+  "fov": 36,
+  "from": [
+   -4.6,
+   1.75,
+   2.2
+  ],
+  "cropMin": 1,
+  "obsMax": 0.133,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 4,
+     "baby": 1
+    },
+    "facing": [
+     53,
+     29,
+     33
+    ],
+    "dist": [
+     10.089,
+     10.06,
+     10.04
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 3
+    },
+    "facing": [
+     9,
+     9,
+     8
+    ],
+    "dist": [
+     10.634,
+     10.618,
+     10.616
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.133,
+    "by": {
+     "pip": 2,
+     "manger": 1
+    },
+    "facing": [
+     35,
+     35,
+     35
+    ],
+    "dist": [
+     10.752,
+     10.755,
+     10.761
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     65,
+     87,
+     51
+    ],
+    "dist": [
+     10.238,
+     10.234,
+     10.231
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     109,
+     108,
+     109
+    ],
+    "dist": [
+     9.11,
+     9.112,
+     9.107
+    ]
+   }
+  }
+ },
+ {
+  "id": 48,
+  "t": 182.6,
+  "end": 189.6,
+  "title": "48 PT R5 the lamb rises from its nest and walks to Teo, full",
+  "fov": 40,
+  "from": [
+   -0.9,
+   0.8,
+   -3
+  ],
+  "cropMin": 0.933,
+  "obsMax": 0.071,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 4,
+     "baby": 1
+    },
+    "facing": [
+     12,
+     9,
+     12
+    ],
+    "dist": [
+     3.96,
+     3.966,
+     3.948
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.933,
+    "obs": 0.071,
+    "by": {
+     "manger": 4,
+     "baby": 1
+    },
+    "facing": [
+     18,
+     17,
+     16
+    ],
+    "dist": [
+     4.342,
+     4.344,
+     4.346
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     35,
+     37,
+     18
+    ],
+    "dist": [
+     4.356,
+     4.353,
+     4.328
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     60,
+     41,
+     23
+    ],
+    "dist": [
+     3.803,
+     3.821,
+     3.815
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     80,
+     82,
+     14
+    ],
+    "dist": [
+     3.198,
+     3.206,
+     3.219
+    ]
+   }
+  }
+ },
+ {
+  "id": 49,
+  "t": 189.6,
+  "end": 192.44,
+  "title": "49 B \"wakes\": the baby's eyes open",
+  "fov": 34,
+  "from": [
+   0.75,
+   1.1,
+   -5.3
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0.002,
+  "fgBy": {
+   "hayManger": 1
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 2
+    },
+    "facing": [
+     24,
+     29,
+     17
+    ],
+    "dist": [
+     1.893,
+     1.884,
+     1.939
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.133,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     40,
+     40,
+     49
+    ],
+    "dist": [
+     1.699,
+     1.742,
+     1.704
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     11,
+     45,
+     40
+    ],
+    "dist": [
+     1.509,
+     1.542,
+     1.515
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     15,
+     71,
+     71
+    ],
+    "dist": [
+     1.039,
+     1.065,
+     1.061
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 0.067,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     130,
+     100,
+     68
+    ],
+    "dist": [
+     2.348,
+     2.449,
+     2.504
+    ]
+   }
+  }
+ },
+ {
+  "id": 52,
+  "t": 199.62,
+  "end": 203,
+  "title": "52 KH \"I love Thee\": the three children's hands on their hea",
+  "fov": 44,
+  "from": [
+   -1.5,
+   1.55,
+   -3.7
+  ],
+  "cropMin": 1,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     20,
+     22,
+     23
+    ],
+    "dist": [
+     3.431,
+     3.457,
+     3.452
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     5,
+     7,
+     6
+    ],
+    "dist": [
+     3.989,
+     3.973,
+     3.98
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1
+    },
+    "facing": [
+     24,
+     20,
+     25
+    ],
+    "dist": [
+     4.22,
+     4.194,
+     4.22
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     57,
+     60,
+     38
+    ],
+    "dist": [
+     3.782,
+     3.788,
+     3.786
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     63,
+     25,
+     101
+    ],
+    "dist": [
+     2.639,
+     2.624,
+     2.707
+    ]
+   }
+  }
+ },
+ {
+  "id": 54,
+  "t": 207.06,
+  "end": 210.9,
+  "title": "54 KH Teo steps back to his mark; the lamb lies down beside ",
+  "fov": 40,
+  "from": [
+   0.6,
+   0.95,
+   -3.1
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 2
+    },
+    "facing": [
+     5,
+     10,
+     7
+    ],
+    "dist": [
+     3.88,
+     3.833,
+     3.848
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 4
+    },
+    "facing": [
+     35,
+     36,
+     38
+    ],
+    "dist": [
+     3.922,
+     3.936,
+     3.914
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     46,
+     51,
+     56
+    ],
+    "dist": [
+     3.681,
+     3.672,
+     3.688
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     65,
+     75,
+     96
+    ],
+    "dist": [
+     3.085,
+     3.088,
+     3.06
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     8,
+     106,
+     63
+    ],
+    "dist": [
+     3.469,
+     3.484,
+     3.471
+    ]
+   }
+  }
+ },
+ {
+  "id": 55,
+  "t": 210.9,
+  "end": 215.04,
+  "title": "55 B \"lullaby\": the baby's eyes close; the kitten curls up",
+  "fov": 34,
+  "from": [
+   -0.75,
+   1.12,
+   -5.1
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0.077,
+  "fg": 0.002,
+  "fgBy": {
+   "teo": 1
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     25,
+     17,
+     18
+    ],
+    "dist": [
+     1.775,
+     1.87,
+     1.853
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.867,
+    "obs": 0.077,
+    "by": {
+     "baby": 1,
+     "manger": 2
+    },
+    "facing": [
+     3,
+     3,
+     3
+    ],
+    "dist": [
+     2.393,
+     2.413,
+     2.393
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 0.067,
+    "obs": 0,
+    "by": {
+     "manger": 1
+    },
+    "facing": [
+     4,
+     13,
+     16
+    ],
+    "dist": [
+     2.682,
+     2.693,
+     2.677
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     43,
+     13,
+     13
+    ],
+    "dist": [
+     2.316,
+     2.377,
+     2.379
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     77,
+     77,
+     57
+    ],
+    "dist": [
+     1.24,
+     1.24,
+     1.229
+    ]
+   }
+  }
+ },
+ {
+  "id": 57,
+  "t": 217.9,
+  "end": 224.72,
+  "title": "57 TB the tableau from the yard, everyone at their marks, th",
+  "fov": 36,
+  "from": [
+   -1.9,
+   1.35,
+   -1.9
+  ],
+  "cropMin": 1,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 3
+    },
+    "facing": [
+     19,
+     21,
+     1
+    ],
+    "dist": [
+     5.245,
+     5.034,
+     4.777
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 4
+    },
+    "facing": [
+     17,
+     10,
+     10
+    ],
+    "dist": [
+     5.697,
+     5.532,
+     5.327
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1
+    },
+    "facing": [
+     25,
+     27,
+     33
+    ],
+    "dist": [
+     5.769,
+     5.615,
+     5.447
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     53,
+     60,
+     39
+    ],
+    "dist": [
+     5.299,
+     5.12,
+     4.959
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     102,
+     83,
+     26
+    ],
+    "dist": [
+     4.374,
+     4.221,
+     3.95
+    ]
+   }
+  }
+ },
+ {
+  "id": 58,
+  "t": 224.72,
+  "end": 228.3,
+  "title": "58 C Mary close, singing \"the little Lord Jesus\"",
+  "fov": 34,
+  "from": [
+   0.6,
+   1.42,
+   -4.85
+  ],
+  "cropMin": 0.6,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.667,
+    "obs": 0,
+    "by": {
+     "baby": 2
+    },
+    "facing": [
+     20,
+     17,
+     9
+    ],
+    "dist": [
+     2.176,
+     2.195,
+     2.258
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.6,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     38,
+     37,
+     37
+    ],
+    "dist": [
+     2.145,
+     2.168,
+     2.181
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     38,
+     44,
+     38
+    ],
+    "dist": [
+     2.098,
+     2.111,
+     2.098
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     45,
+     47,
+     57
+    ],
+    "dist": [
+     1.63,
+     1.638,
+     1.613
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     135,
+     31,
+     43
+    ],
+    "dist": [
+     2.268,
+     2.237,
+     2.253
+    ]
+   }
+  }
+ },
+ {
+  "id": 59,
+  "t": 228.3,
+  "end": 232.9,
+  "title": "59 B \"laid down\": Mary tucks the swaddle edge; Teo yawns",
+  "fov": 42,
+  "from": [
+   -0.15,
+   1.1,
+   -4.7
+  ],
+  "cropMin": 0.6,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     4,
+     10,
+     5
+    ],
+    "dist": [
+     1.955,
+     1.942,
+     2.19
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.8,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     17,
+     19,
+     20
+    ],
+    "dist": [
+     2.477,
+     2.481,
+     2.47
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     31,
+     30,
+     27
+    ],
+    "dist": [
+     2.544,
+     2.54,
+     2.474
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     61,
+     60,
+     32
+    ],
+    "dist": [
+     2.059,
+     2.048,
+     2.102
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 0.6,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     62,
+     59,
+     7
+    ],
+    "dist": [
+     1.795,
+     1.792,
+     1.792
+    ]
+   }
+  }
+ },
+ {
+  "id": 61,
+  "t": 236.3,
+  "end": 240.72,
+  "title": "61 KH \"looked down\": everyone to the baby; the hay and the h",
+  "fov": 38,
+  "from": [
+   -1.55,
+   1.2,
+   -3.3
+  ],
+  "cropMin": 1,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 2,
+     "baby": 1
+    },
+    "facing": [
+     25,
+     23,
+     32
+    ],
+    "dist": [
+     3.808,
+     3.813,
+     3.734
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     18,
+     5,
+     8
+    ],
+    "dist": [
+     4.389,
+     4.315,
+     4.325
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1,
+     "manger": 1
+    },
+    "facing": [
+     23,
+     27,
+     29
+    ],
+    "dist": [
+     4.502,
+     4.512,
+     4.514
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     32,
+     62,
+     55
+    ],
+    "dist": [
+     4.047,
+     4.026,
+     4.029
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     25,
+     85,
+     83
+    ],
+    "dist": [
+     2.943,
+     2.956,
+     2.969
+    ]
+   }
+  }
+ },
+ {
+  "id": 62,
+  "t": 240.72,
+  "end": 244.38,
+  "title": "62 TB the halo peaks (242.0): a slow arc along the open fron",
+  "fov": 36,
+  "from": [
+   -0.95,
+   1.55,
+   -1.85
+  ],
+  "cropMin": 1,
+  "obsMax": 0.133,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 4,
+     "baby": 1
+    },
+    "facing": [
+     11,
+     18,
+     34
+    ],
+    "dist": [
+     5.028,
+     4.914,
+     4.834
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     21,
+     18,
+     12
+    ],
+    "dist": [
+     5.414,
+     5.367,
+     5.363
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.133,
+    "by": {
+     "pip": 2
+    },
+    "facing": [
+     37,
+     38,
+     28
+    ],
+    "dist": [
+     5.45,
+     5.443,
+     5.46
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     54,
+     46,
+     38
+    ],
+    "dist": [
+     4.882,
+     4.928,
+     5.001
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     81,
+     81,
+     83
+    ],
+    "dist": [
+     4.407,
+     4.243,
+     4.112
+    ]
+   }
+  }
+ },
+ {
+  "id": 63,
+  "t": 244.38,
+  "end": 247,
+  "title": "63 PT \"asleep in the hay\": Biscuit asleep at his gate statio",
+  "fov": 40,
+  "from": [
+   -2.6,
+   0.5,
+   -1.6
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0.189,
+  "fgBy": {
+   "terrain": 89,
+   "dog": 20
+  },
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     30,
+     30,
+     26
+    ],
+    "dist": [
+     5.8,
+     5.777,
+     5.821
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     9,
+     7,
+     9
+    ],
+    "dist": [
+     6.385,
+     6.4,
+     6.384
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     28,
+     25,
+     34
+    ],
+    "dist": [
+     6.475,
+     6.454,
+     6.423
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     37,
+     38,
+     45
+    ],
+    "dist": [
+     5.974,
+     5.991,
+     5.945
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     96,
+     95,
+     104
+    ],
+    "dist": [
+     4.829,
+     4.822,
+     4.794
+    ]
+   }
+  }
+ },
+ {
+  "id": 64,
+  "t": 247,
+  "end": 249.64,
+  "title": "64 PL \"hay\": the shelter glowing in the beam from the south-",
+  "fov": 36,
+  "from": [
+   -5.5,
+   1.7,
+   1.3
+  ],
+  "cropMin": 1,
+  "obsMax": 0.133,
+  "fg": 0.042,
+  "fgBy": {
+   "manger61": 24
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.133,
+    "by": {
+     "manger": 3,
+     "baby": 1,
+     "teo": 2
+    },
+    "facing": [
+     36,
+     44,
+     43
+    ],
+    "dist": [
+     9.706,
+     9.727,
+     9.742
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 3
+    },
+    "facing": [
+     6,
+     3,
+     2
+    ],
+    "dist": [
+     10.365,
+     10.369,
+     10.362
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 2
+    },
+    "facing": [
+     33,
+     25,
+     21
+    ],
+    "dist": [
+     10.548,
+     10.542,
+     10.563
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     53,
+     68,
+     65
+    ],
+    "dist": [
+     10.099,
+     10.096,
+     10.097
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.133,
+    "by": {
+     "kitten": 2
+    },
+    "facing": [
+     113,
+     108,
+     109
+    ],
+    "dist": [
+     8.727,
+     8.739,
+     8.755
+    ]
+   }
+  }
+ },
+ {
+  "id": 67,
+  "t": 255.9,
+  "end": 258.6,
+  "title": "67 B \"wakes\": he opens his eyes one last time",
+  "fov": 32,
+  "from": [
+   0.3,
+   1.12,
+   -5
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 2
+    },
+    "facing": [
+     1,
+     8,
+     5
+    ],
+    "dist": [
+     1.983,
+     1.929,
+     1.934
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 0.133,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     28,
+     30,
+     29
+    ],
+    "dist": [
+     2.05,
+     2.047,
+     2.06
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     2,
+     36,
+     31
+    ],
+    "dist": [
+     2.031,
+     2.04,
+     2.023
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     1,
+     64,
+     64
+    ],
+    "dist": [
+     1.542,
+     1.547,
+     1.547
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     19,
+     24,
+     32
+    ],
+    "dist": [
+     1.87,
+     1.875,
+     1.849
+    ]
+   }
+  }
+ },
+ {
+  "id": 69,
+  "t": 262.4,
+  "end": 265.13,
+  "title": "69 KH \"no crying He makes\": the baby yawns and smiles; the c",
+  "fov": 48,
+  "from": [
+   -0.45,
+   1.1,
+   -4.3
+  ],
+  "cropMin": 0.933,
+  "obsMax": 0.067,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 6
+    },
+    "facing": [
+     13,
+     8,
+     16
+    ],
+    "dist": [
+     2.587,
+     2.6,
+     2.616
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     18,
+     16,
+     11
+    ],
+    "dist": [
+     2.939,
+     2.944,
+     2.945
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.067,
+    "by": {
+     "pip": 1
+    },
+    "facing": [
+     27,
+     25,
+     26
+    ],
+    "dist": [
+     3.004,
+     3.035,
+     3.054
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 0.933,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     42,
+     47,
+     49
+    ],
+    "dist": [
+     2.581,
+     2.58,
+     2.596
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     62,
+     64,
+     54
+    ],
+    "dist": [
+     1.988,
+     2.017,
+     2.023
+    ]
+   }
+  }
+ },
+ {
+  "id": 70,
+  "t": 265.13,
+  "end": 270.22,
+  "title": "70 C THE CLIMAX \"I love Thee, Lord Jesus\": Mary and Joseph s",
+  "fov": 38,
+  "from": [
+   -0.2,
+   1.3,
+   -3.4
+  ],
+  "cropMin": 1,
+  "obsMax": 0.2,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5,
+     "baby": 1
+    },
+    "facing": [
+     4,
+     2,
+     4
+    ],
+    "dist": [
+     3.516,
+     3.481,
+     3.458
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {
+     "manger": 5
+    },
+    "facing": [
+     24,
+     24,
+     24
+    ],
+    "dist": [
+     3.715,
+     3.736,
+     3.719
+    ]
+   },
+   "ama": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0.2,
+    "by": {
+     "pip": 3
+    },
+    "facing": [
+     37,
+     41,
+     39
+    ],
+    "dist": [
+     3.712,
+     3.674,
+     3.686
+    ]
+   },
+   "pip": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     79,
+     53,
+     49
+    ],
+    "dist": [
+     3.152,
+     3.169,
+     3.159
+    ]
+   },
+   "teo": {
+    "headIn": true,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     56,
+     74,
+     101
+    ],
+    "dist": [
+     2.993,
+     2.948,
+     2.951
+    ]
+   }
+  }
+ },
+ {
+  "id": 71,
+  "t": 270.22,
+  "end": 273.74,
+  "title": "71 SE SE-4 \"look down from the sky\", the widest: high over t",
+  "fov": 50,
+  "from": [
+   -1.5,
+   1.6,
+   4
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     13,
+     19,
+     11
+    ],
+    "dist": [
+     10.979,
+     10.918,
+     10.912
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     27,
+     28,
+     28
+    ],
+    "dist": [
+     11.221,
+     11.234,
+     11.239
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     51,
+     60,
+     48
+    ],
+    "dist": [
+     11.07,
+     11.093,
+     11.132
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     65,
+     68,
+     85
+    ],
+    "dist": [
+     10.514,
+     10.514,
+     10.522
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     17,
+     94,
+     95
+    ],
+    "dist": [
+     10.167,
+     10.24,
+     10.248
+    ]
+   }
+  }
+ },
+ {
+  "id": 72,
+  "t": 273.74,
+  "end": 277,
+  "title": "72 PL R8 the village wakes: the first painted shutter opens ",
+  "fov": 34,
+  "from": [
+   -14.6,
+   2.4,
+   0.5
+  ],
+  "cropMin": 1,
+  "obsMax": 0,
+  "fg": 0,
+  "fgBy": {},
+  "per": {
+   "mary": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     70,
+     68,
+     68
+    ],
+    "dist": [
+     16.117,
+     16.113,
+     16.145
+    ]
+   },
+   "joseph": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     27,
+     24,
+     24
+    ],
+    "dist": [
+     17.072,
+     17.05,
+     17.065
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     0,
+     1,
+     2
+    ],
+    "dist": [
+     17.574,
+     17.552,
+     17.598
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     39,
+     39,
+     20
+    ],
+    "dist": [
+     17.298,
+     17.296,
+     17.32
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     156,
+     150,
+     53
+    ],
+    "dist": [
+     15.237,
+     15.241,
+     15.151
+    ]
+   }
+  }
+ },
+ {
+  "id": 74,
+  "t": 280,
+  "end": 283.54,
+  "title": "74 B \"lullaby\": the baby's eyes close",
+  "fov": 34,
+  "from": [
+   -0.6,
+   1.12,
+   -5
+  ],
+  "cropMin": 0.733,
+  "obsMax": 0,
+  "fg": 0.012,
+  "fgBy": {
+   "teo": 7
+  },
+  "per": {
+   "mary": {
+    "headIn": true,
+    "crop": 0.733,
+    "obs": 0,
+    "by": {
+     "manger": 1,
+     "baby": 1
+    },
+    "facing": [
+     13,
+     2,
+     7
+    ],
+    "dist": [
+     1.905,
+     1.933,
+     1.934
+    ]
+   },
+   "joseph": {
+    "headIn": true,
+    "crop": 0.8,
+    "obs": 0,
+    "by": {
+     "manger": 3
+    },
+    "facing": [
+     8,
+     5,
+     6
+    ],
+    "dist": [
+     2.379,
+     2.376,
+     2.423
+    ]
+   },
+   "ama": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     16,
+     26,
+     20
+    ],
+    "dist": [
+     2.619,
+     2.618,
+     2.634
+    ]
+   },
+   "pip": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     20,
+     24,
+     44
+    ],
+    "dist": [
+     2.28,
+     2.279,
+     2.231
+    ]
+   },
+   "teo": {
+    "headIn": false,
+    "crop": 1,
+    "obs": 0,
+    "by": {},
+    "facing": [
+     72,
+     71,
+     72
+    ],
+    "dist": [
+     1.366,
+     1.373,
+     1.365
+    ]
+   }
+  }
+ }
+]

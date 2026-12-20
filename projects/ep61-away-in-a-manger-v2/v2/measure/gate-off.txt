@@ -1,0 +1,21 @@
+gate replica: 1156 frames 0-288.9 s at 4 fps in 825 s; pairs 19, ranges 28, frames-with-hit 37 (declared contacts skipped)
+ranges frames  max cm   at      pair  [deepest piece | meshes] @point  first ranges
+    2      5    2.8    3.75  cs|mary (head) / set (manger58Baby)  [manger58Baby @(-0.2,1.0,-6.5) | m_mouth_inside] @[-0.28,1.03,-6.53]  3-4 27.5-27.75
+    3      4    2.5  104.25  self|teo (right forearm) / teo (torso)  [torso | m_g_Rightsleeve57 / m_g_tunic] @[-1.19,0.44,-6.09]  104.25-104.5 203-203 231.25-231.25
+    3      4    2.4  103.75  cs|teo (left forearm) / set (manger61_toy)  [manger61_toy @(-1.0,0.4,-6.1) | m_g_Leftsleeve57] @[-0.96,0.4,-6.15]  51.25-51.5 103.75-103.75 121-121
+    2      4    1.7  110.25  self|teo (left forearm) / teo (torso)  [torso | m_g_Leftsleeve57 / m_g_tunic] @[-1.01,0.21,-6.15]  110-110.25 189.25-189.5
+    3      3    1.9   20.25  self|pip (left forearm) / pip (torso)  [torso | m_g_Leftsleeve57 / m_g_vest] @[-10.47,0.44,2.91]  20.25-20.25 28-28 49.25-49.25
+    1      2    2.0      84  cs|joseph (right shin) / set (manger61)  [manger61 @(0.3,0.0,-3.8) | m_g_tunic] @[0.31,0.02,-3.56]  83.75-84
+    2      2    1.8   20.25  self|pip (left hand) / pip (torso)  [torso | m_Lefthand / m_g_vest] @[-10.46,0.39,2.9]  20.25-20.25 28-28
+    1      2    1.6   202.5  self|ama (right forearm) / ama (torso)  [torso | m_g_Rightsleeve57 / m_braid-1_1] @[1.26,0.63,-6.71]  201.75-202.5
+    1      1    2.9     169  animal|manger58-cow (other) / ama (head)  [head | beastSkin / m_head] @[1.7,0.91,-6.74]  169-169
+    1      1    2.8     169  animal|ama (head) / manger58-cow (other)  [other | m_RightLash / beastSkin] @[1.73,0.88,-6.72]  169-169
+    1      1    2.3  168.75  self|ama (right foot) / ama (left foot)  [left foot | m_Rightfoot / m_Leftfoot] @[1.44,0.06,-6.73]  168.75-168.75
+    1      1    2.2  168.75  self|ama (left foot) / ama (right foot)  [right foot | m_Leftfoot / m_Rightfoot] @[1.44,0.05,-6.71]  168.75-168.75
+    1      1    2.1  206.75  cc|mary (torso) / joseph (right hand)  [right hand | m_veil / m_Righthand] @[-0.17,1.08,-6.95]  206.75-206.75
+    1      1    1.9  206.75  cc|joseph (right hand) / mary (torso)  [torso | m_Righthand / m_g_robe] @[-0.19,1.07,-6.92]  206.75-206.75
+    1      1    1.8  206.75  cc|mary (left upperarm) / joseph (right hand)  [right hand | m_g_Leftsleeve57 / m_Righthand] @[-0.18,1.09,-6.95]  206.75-206.75
+    1      1    1.7    94.5  cs|teo (right foot) / set (manger61)  [manger61 @(-1.4,0.0,-4.5) | m_Rightfoot] @[-1.42,0.03,-4.31]  94.5-94.5
+    1      1    1.5  206.75  cc|joseph (right hand) / mary (left upperarm)  [left upperarm | m_Righthand / m_g_Leftsleeve57] @[-0.17,1.06,-6.94]  206.75-206.75
+    1      1    1.5     109  cc|ama (head) / joseph (left hand)  [left hand | m_scarf / m_Lefthand] @[0.95,0.68,-6.64]  109-109
+    1      1    1.5   101.5  cc|mary (left forearm) / joseph (right hand)  [right hand | m_g_Leftsleeve57 / m_Righthand] @[0.01,0.65,-7.04]  101.5-101.5

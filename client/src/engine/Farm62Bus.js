@@ -37,7 +37,7 @@ export function buildBus(G, { R = rnd(6270) } = {}) {
   // glass sheets in the windows (transparent), cream window frames
   for (const [x0, x1, z] of [[-1.1, -0.3, WN + 0.025], [0.8, 1.45, WN + 0.025], [-1.35, -0.55, WS + 0.025], [-0.3, 0.5, WS + 0.025], [0.75, 1.45, WS + 0.025]]) { G_(box(x1 - x0, 0.6, 0.012, (x0 + x1) / 2, 1.15, z, GLASS)); for (const y of [0.85, 1.45]) P(box(x1 - x0 + 0.06, 0.04, 0.07, (x0 + x1) / 2, y, z, CREAM)); for (const x of [x0, x1]) P(box(0.04, 0.64, 0.07, x, 1.15, z, CREAM)); }
   // cream belt stripe along both sides, dark skirt, bumpers, nose and tail
-  for (const z of [WN - 0.004, WS + 0.054]) P(box(3.4, 0.07, 0.02, 0, 0.74, z, CREAM));
+  P(box(3.4, 0.07, 0.02, 0, 0.74, WS + 0.054, CREAM)); /* draft-5: the north belt stripe stops at the doorway (it was a white bar across the open door); the door carries its own piece */ P(box(1.45, 0.07, 0.02, -0.975, 0.74, WN - 0.004, CREAM)); P(box(1.15, 0.07, 0.02, 1.125, 0.74, WN - 0.004, CREAM));
   // end walls: windscreen in the nose, small back window; a grille and lamps
   P(wall(-0.775, 0.775, Y0, Y1, [[-0.62, 0.85, 0.62, 1.5]], 1.65, 0.05, BLUE).rotateY(PI / 2)); P(wall(-0.775, 0.775, Y0, Y1, [[-0.5, 0.9, 0.5, 1.4]], -1.7, 0.05, BLUE).rotateY(PI / 2));
   G_(box(0.012, 0.65, 1.24, 1.675, 1.17, 0, GLASS)); G_(box(0.012, 0.5, 1.0, -1.675, 1.15, 0, GLASS));
@@ -61,7 +61,7 @@ export function buildBus(G, { R = rnd(6270) } = {}) {
   // ---- sliding door: its own mesh outside the wall (z -0.82 .. -0.775), window, handle; slides 0.8 m west
   const doorG = new THREE.Group(); doorG.name = 'farm62_busDoor'; root.add(doorG);
   { const dp = [wall(-0.25, 0.55, Y0, Y1, [[-0.15, 0.85, 0.45, 1.45]], -0.83, 0.05, BLUED), box(0.6, 0.6, 0.012, 0.15, 1.15, -0.805, GLASS)]; const dm = new THREE.Mesh(withUV(dp[0]), VCM2); dm.castShadow = true; doorG.add(dm); const gm = new THREE.Mesh(withUV(dp[1]), glass.material.clone()); gm.renderOrder = 4; doorG.add(gm);
-    const hd = [box(0.14, 0.035, 0.05, 0.48 - 0.15, 0.95, -0.865, '#C9C9CF'), box(0.04, 0.05, 0.06, 0.4 - 0.02, 0.95, -0.85, '#9A9AA2'), box(0.04, 0.05, 0.06, 0.52 - 0.02, 0.95, -0.85, '#9A9AA2'), box(0.8, 0.04, 0.06, 0.15, 1.5, -0.835, CREAM), box(0.8, 0.04, 0.06, 0.15, 0.3, -0.835, CREAM)]; const hm = new THREE.Mesh(mergeGeometries(hd.map(withUV)), VCM); hm.castShadow = true; doorG.add(hm); }
+    const hd = [box(0.14, 0.035, 0.05, 0.48 - 0.15, 0.95, -0.865, '#C9C9CF'), box(0.04, 0.05, 0.06, 0.4 - 0.02, 0.95, -0.85, '#9A9AA2'), box(0.04, 0.05, 0.06, 0.52 - 0.02, 0.95, -0.85, '#9A9AA2'), box(0.8, 0.04, 0.06, 0.15, 1.5, -0.835, CREAM), box(0.8, 0.04, 0.06, 0.15, 0.3, -0.835, CREAM), box(0.8, 0.07, 0.02, 0.15, 0.74, -0.84, CREAM)]; const hm = new THREE.Mesh(mergeGeometries(hd.map(withUV)), VCM); hm.castShadow = true; doorG.add(hm); }
   // ---- folding ramp: two panels hinged at the sill (local z -0.775, x 0.6-0.8 -> 0.3..1.0 local), lies to the ground 13 deg
   const rampX = (BUS.ramp.x0 + BUS.ramp.x1) / 2 - BUS.cx, rampW = BUS.ramp.x1 - BUS.ramp.x0; const L1 = 0.5, L2 = BUS.ramp.len - L1;
   const pivot = new THREE.Group(); pivot.position.set(rampX, BUS.floorY, WN); root.add(pivot); pivot.name = 'farm62_busRamp';

@@ -347,3 +347,7 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 - "More colourful" without a new frame: grade the finished JPEG with `eq=saturation=1.8:gamma=1.15:contrast=1.08`; 1.5 was barely visible.
 - Candidate frames with the film's own title text (first seconds) clash with the thumbnail title; use a frame after 3 s.
 - A user time like "2:48" or "4:10": say which file you used (final with the 5 s intro, or the render). I used the render time for 4:10 without saying so.
+
+## Ep 63 4K (19 Dec 2026)
+- The shared server on :5175 runs with --watch and restarts when server/src changes, which marks running render jobs failed (job lost at 12%: 'Only 0 of 5388 frames arrived'). Render 4K from an own server with its own database: STORAGE_DIR=<copy of studio.sqlite + a junction 'media' -> storage/media>, PORT, CLIENT_DIST=<private build>; remove the junction with a non-recursive delete afterwards.
+- 5388 frames took 27 min with auto workers. Check the peek-size of an animal against its burrow before the final.

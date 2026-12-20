@@ -1,0 +1,362 @@
+{
+ "1": {
+  "mary": {
+   "plantedP95": 0.0008042819433049874,
+   "plantedMax": 0.025045389158042886,
+   "slides": 0,
+   "cadence": 2.37154150197629,
+   "elbowClampPct": 0,
+   "headMax": 134.44280901400148,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.0043984476708454736,
+   "plantedMax": 0.007329218164130779,
+   "slides": 0,
+   "cadence": 2.134387351778661,
+   "elbowClampPct": 0,
+   "headMax": 155.53654079242082,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "2": {
+  "mary": {
+   "plantedP95": 0.0009250676482240884,
+   "plantedMax": 0.003974455697267663,
+   "slides": 0,
+   "cadence": 2.4000000000000052,
+   "elbowClampPct": 0,
+   "headMax": 13.11120041388859,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.00015647444529821644,
+   "plantedMax": 0.004398499238534252,
+   "slides": 0,
+   "cadence": 2.160000000000005,
+   "elbowClampPct": 0,
+   "headMax": 101.86164207733925,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "3": {
+  "mary": {
+   "plantedP95": 0.0009250319488099825,
+   "plantedMax": 0.22908867738644778,
+   "slides": 1,
+   "cadence": 2.5531914893617085,
+   "elbowClampPct": 0,
+   "headMax": 222.03833241537222,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.0004143384910372517,
+   "plantedMax": 0.014685667537155046,
+   "slides": 0,
+   "cadence": 2.1897810218978155,
+   "elbowClampPct": 0,
+   "headMax": 262.6421054201088,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "4": {
+  "mary": {
+   "plantedP95": 0.0007510673722783476,
+   "plantedMax": 0.22903393718266904,
+   "slides": 2,
+   "cadence": 2.4742268041237163,
+   "elbowClampPct": 0,
+   "headMax": 155.06554704484074,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.00038208643719376444,
+   "plantedMax": 0.008833430704421856,
+   "slides": 0,
+   "cadence": 2.319587628865984,
+   "elbowClampPct": 0,
+   "headMax": 105.60645737362125,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "5": {
+  "mary": {
+   "plantedP95": 0.0009250519939870901,
+   "plantedMax": 0.022549151871202287,
+   "slides": 0,
+   "cadence": 2.345679012345684,
+   "elbowClampPct": 0,
+   "headMax": 153.5355182900264,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 2.781009226310705e-7,
+   "plantedMax": 0.004398454507652576,
+   "slides": 0,
+   "cadence": 2.2406639004149427,
+   "elbowClampPct": 0,
+   "headMax": 289.3576630283698,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "6": {
+  "mary": {
+   "plantedP95": 0.0002456409244426553,
+   "plantedMax": 0.05376859046934286,
+   "slides": 1,
+   "cadence": 2.1774193548387144,
+   "elbowClampPct": 0,
+   "headMax": 211.5187232546859,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {
+    "baby": {
+     "p95": 5.029555220338855e-8,
+     "max": 0.00009026485382373136,
+     "n": 720
+    }
+   }
+  },
+  "joseph": {
+   "plantedP95": 0.0004916831050945135,
+   "plantedMax": 0.012152924179582714,
+   "slides": 0,
+   "cadence": 2.0564516129032304,
+   "elbowClampPct": 0,
+   "headMax": 97.24247569205232,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "7": {
+  "mary": {
+   "plantedP95": 0.00014853038677145096,
+   "plantedMax": 0.2290886690297513,
+   "slides": 1,
+   "cadence": 2.3076923076923093,
+   "elbowClampPct": 0,
+   "headMax": 260.3379851843592,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {},
+   "sitHipAboveSeat": {
+    "min": 0.04401353473382977,
+    "max": 0.056055854835868446
+   }
+  },
+  "joseph": {
+   "plantedP95": 0.00009551187164119309,
+   "plantedMax": 0.004398495000503733,
+   "slides": 0,
+   "cadence": 2.201834862385323,
+   "elbowClampPct": 0,
+   "headMax": 278.0022924969462,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {},
+   "sitHipAboveSeat": {
+    "min": 0.0520135347338298,
+    "max": 0.06483119276594235
+   }
+  }
+ },
+ "8": {
+  "mary": {
+   "plantedP95": 0.0000578283291504181,
+   "plantedMax": 0.22906731583321527,
+   "slides": 1,
+   "cadence": 2.5609756097560976,
+   "elbowClampPct": 1.4388489208633093,
+   "headMax": 215.64290108352066,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {
+    "basketM": {
+     "p95": 0.00570344873282974,
+     "max": 0.019839570196936475,
+     "n": 342
+    }
+   },
+   "pickTiltDeg": 41.95903667741763
+  },
+  "joseph": {
+   "plantedP95": 0.0001768575377950057,
+   "plantedMax": 0.018868834239351373,
+   "slides": 0,
+   "cadence": 2.142857142857144,
+   "elbowClampPct": 0,
+   "headMax": 156.34968588248154,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {
+    "boxJ": {
+     "p95": 0.024278853128561477,
+     "max": 0.04274673158524173,
+     "n": 294
+    }
+   },
+   "pickTiltDeg": 39.04707838430655
+  }
+ },
+ "9": {
+  "mary": {
+   "plantedP95": 0.000003993496206066904,
+   "plantedMax": 0.2289250106648194,
+   "slides": 1,
+   "cadence": 2.4390243902439055,
+   "elbowClampPct": 0,
+   "headMax": 224.42923790843915,
+   "head300": 0,
+   "pops": 1,
+   "kneeBack": 0,
+   "miss": {
+    "baby": {
+     "p95": 4.870449819200295e-8,
+     "max": 0.01647713217100248,
+     "n": 600
+    }
+   },
+   "layHipsDropCm": 6.8520648910985855,
+   "layTiltDeg": 32.6288990876101
+  },
+  "joseph": {
+   "plantedP95": 0.00007705008971767,
+   "plantedMax": 0.014832769500314083,
+   "slides": 0,
+   "cadence": 1.7142857142857155,
+   "elbowClampPct": 0,
+   "headMax": 87.42538235203209,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "10": {
+  "mary": {
+   "plantedP95": 0.000002758817516074987,
+   "plantedMax": 0.05279939877286119,
+   "slides": 1,
+   "cadence": null,
+   "elbowClampPct": 0,
+   "headMax": 134.16762657468252,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.000034105523006225947,
+   "plantedMax": 0.0002634882706424003,
+   "slides": 0,
+   "cadence": null,
+   "elbowClampPct": 0,
+   "headMax": 154.52106558017488,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ },
+ "11": {
+  "mary": {
+   "plantedP95": 0.000015468760702217487,
+   "plantedMax": 0.00007722216883571208,
+   "slides": 0,
+   "cadence": null,
+   "elbowClampPct": 0,
+   "headMax": 131.06896214946153,
+   "head300": 0,
+   "pops": 3,
+   "kneeBack": 0,
+   "miss": {
+    "hand": {
+     "p95": 0.005778861009324395,
+     "max": 0.05684637575831344,
+     "n": 87
+    }
+   }
+  },
+  "joseph": {
+   "plantedP95": 6.136573226098259e-9,
+   "plantedMax": 0.0004268355741406516,
+   "slides": 0,
+   "cadence": null,
+   "elbowClampPct": 0,
+   "headMax": 160.1522073237215,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {
+    "hand": {
+     "p95": 0.0015760787591151367,
+     "max": 0.012354692979130907,
+     "n": 93
+    }
+   }
+  }
+ },
+ "12": {
+  "mary": {
+   "plantedP95": 0.0023116830102704487,
+   "plantedMax": 0.22912423552506014,
+   "slides": 1,
+   "cadence": 2.4215246636771353,
+   "elbowClampPct": 0,
+   "headMax": 139.3158969803178,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  },
+  "joseph": {
+   "plantedP95": 0.00000397465548423931,
+   "plantedMax": 0.019216300740591906,
+   "slides": 0,
+   "cadence": 2.1524663677130094,
+   "elbowClampPct": 0,
+   "headMax": 119.18013494234567,
+   "head300": 0,
+   "pops": 0,
+   "kneeBack": 0,
+   "miss": {}
+  }
+ }
+}

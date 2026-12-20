@@ -1,0 +1,633 @@
+{
+ "walks": {
+  "mary": {
+   "walks": [],
+   "turns": [],
+   "log": [
+    "mary: event at 30.50 starts late at 31.70 (previous action still running)"
+   ],
+   "feetApartMaxCm": 7
+  },
+  "joseph": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_brisk",
+     "from": 72.07,
+     "to": 81.52,
+     "len": 4.84,
+     "k": 1.027,
+     "mps": 0.51
+    },
+    {
+     "id": 1,
+     "clip": "walk_brisk",
+     "from": 88,
+     "to": 96.9,
+     "len": 4.51,
+     "k": 1.029,
+     "mps": 0.51
+    }
+   ],
+   "turns": [
+    {
+     "at": 70.2,
+     "deg": 96,
+     "scale": 1.04
+    },
+    {
+     "at": 86.13,
+     "deg": 136,
+     "scale": 1.48
+    },
+    {
+     "at": 96.93,
+     "deg": 74,
+     "scale": 0.81
+    }
+   ],
+   "log": [
+    "joseph: event at 86.00 starts late at 86.13 (previous action still running)"
+   ],
+   "feetApartMaxCm": 13
+  },
+  "ama": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_happy",
+     "from": 54.5,
+     "to": 66.74,
+     "len": 5.52,
+     "k": 1.016,
+     "mps": 0.45
+    },
+    {
+     "id": 1,
+     "clip": "walk_happy",
+     "from": 72.4,
+     "to": 85.44,
+     "len": 5.92,
+     "k": 1.015,
+     "mps": 0.45
+    },
+    {
+     "id": 2,
+     "clip": "walk_happy",
+     "from": 88.29,
+     "to": 99.13,
+     "len": 4.81,
+     "k": 1.019,
+     "mps": 0.44
+    },
+    {
+     "id": 3,
+     "clip": "walk_happy",
+     "from": 160.3,
+     "to": 161.03,
+     "len": 0.19,
+     "k": 0.471,
+     "mps": 0.26
+    },
+    {
+     "id": 4,
+     "clip": "walk_happy",
+     "from": 167.69,
+     "to": 168.42,
+     "len": 0.19,
+     "k": 0.519,
+     "mps": 0.26
+    }
+   ],
+   "turns": [
+    {
+     "at": 29.4,
+     "deg": 120,
+     "scale": 1.34
+    },
+    {
+     "at": 85.5,
+     "deg": 65,
+     "scale": 0.73
+    },
+    {
+     "at": 86.87,
+     "deg": -35,
+     "scale": 0.4
+    },
+    {
+     "at": 99.17,
+     "deg": 118,
+     "scale": 1.32
+    },
+    {
+     "at": 106.2,
+     "deg": 35,
+     "scale": 0.39
+    },
+    {
+     "at": 109.8,
+     "deg": -35,
+     "scale": 0.39
+    },
+    {
+     "at": 165.2,
+     "deg": -180,
+     "scale": -1.01
+    },
+    {
+     "at": 168.8,
+     "deg": -173,
+     "scale": 0.97
+    }
+   ],
+   "log": [
+    "ama: walk 1 (5.92 m from 72.4) arrives 85.44, after 84",
+    "ama: event at 86.60 starts late at 86.86 (previous action still running)"
+   ],
+   "feetApartMaxCm": 11
+  },
+  "pip": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "walk_happy",
+     "from": 54.5,
+     "to": 69.7,
+     "len": 6.58,
+     "k": 1.013,
+     "mps": 0.43
+    },
+    {
+     "id": 1,
+     "clip": "walk_happy",
+     "from": 72.33,
+     "to": 83.76,
+     "len": 4.81,
+     "k": 1.018,
+     "mps": 0.42
+    },
+    {
+     "id": 2,
+     "clip": "walk_happy",
+     "from": 88.93,
+     "to": 100.06,
+     "len": 4.67,
+     "k": 1.018,
+     "mps": 0.42
+    },
+    {
+     "id": 3,
+     "clip": "walk_happy",
+     "from": 152.33,
+     "to": 153.45,
+     "len": 0.36,
+     "k": 0.658,
+     "mps": 0.32
+    },
+    {
+     "id": 4,
+     "clip": "walk_happy",
+     "from": 158.62,
+     "to": 159.74,
+     "len": 0.36,
+     "k": 0.688,
+     "mps": 0.32
+    }
+   ],
+   "turns": [
+    {
+     "at": 29.8,
+     "deg": -40,
+     "scale": 0.45
+    },
+    {
+     "at": 71,
+     "deg": 27,
+     "scale": 0.3
+    },
+    {
+     "at": 83.8,
+     "deg": 63,
+     "scale": 0.71
+    },
+    {
+     "at": 87.6,
+     "deg": -49,
+     "scale": 0.55
+    },
+    {
+     "at": 100.1,
+     "deg": 69,
+     "scale": 0.77
+    },
+    {
+     "at": 151,
+     "deg": -38,
+     "scale": 0.43
+    },
+    {
+     "at": 156.3,
+     "deg": -180,
+     "scale": -1.01
+    },
+    {
+     "at": 160.1,
+     "deg": -142,
+     "scale": 0.8
+    }
+   ],
+   "log": [
+    "pip: event at 10.60 starts late at 10.70 (previous action still running)",
+    "pip: walk 0 (6.58 m from 54.5) arrives 69.70, after 69",
+    "pip: walk 2 (4.67 m from 87.6) arrives 100.06, after 100"
+   ],
+   "feetApartMaxCm": 7
+  },
+  "teo": {
+   "walks": [
+    {
+     "id": 0,
+     "clip": "m61_toddler_walk",
+     "from": 52.4,
+     "to": 68.85,
+     "len": 6.81,
+     "k": 0.974,
+     "mps": 0.41
+    },
+    {
+     "id": 1,
+     "clip": "m61_toddler_walk",
+     "from": 70.4,
+     "to": 80.15,
+     "len": 3.97,
+     "k": 0.964,
+     "mps": 0.41
+    },
+    {
+     "id": 2,
+     "clip": "m61_toddler_walk",
+     "from": 90.5,
+     "to": 99.04,
+     "len": 3.46,
+     "k": 0.959,
+     "mps": 0.41
+    },
+    {
+     "id": 3,
+     "clip": "m61_toddler_walk",
+     "from": 196.02,
+     "to": 196.82,
+     "len": 0.33,
+     "k": 0.982,
+     "mps": 0.42
+    }
+   ],
+   "turns": [
+    {
+     "at": 29,
+     "deg": 140,
+     "scale": 0.78
+    },
+    {
+     "at": 80.5,
+     "deg": 58,
+     "scale": 0.65
+    },
+    {
+     "at": 99.4,
+     "deg": -109,
+     "scale": 1.22
+    },
+    {
+     "at": 187,
+     "deg": -165,
+     "scale": 0.92
+    },
+    {
+     "at": 193.6,
+     "deg": -173,
+     "scale": -0.97
+    },
+    {
+     "at": 197.2,
+     "deg": -93,
+     "scale": 1.05
+    }
+   ],
+   "log": [
+    "teo: event at 14.30 starts late at 14.40 (previous action still running)",
+    "teo: event at 194.60 starts late at 196.02 (previous action still running)"
+   ],
+   "feetApartMaxCm": 7
+  }
+ },
+ "people": {
+  "mary": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": null,
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "layMissCmMax": 0,
+   "layMissAt": "29.20 Right",
+   "handToBabyAt": null,
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 27,
+   "stancesSlidingOver15mm": 5,
+   "slideCmMax": 3.4,
+   "slideAt": "86.30 Left",
+   "slideTimes": [
+    30,
+    2,
+    11,
+    20
+   ],
+   "floatCmMax": 2.1,
+   "floatAt": "20.30 Right",
+   "lowestAnkleCm": 0,
+   "legBelowHemCmMedian": -16,
+   "legBelowHemCmMin": -19.2
+  },
+  "joseph": {
+   "handInBodyCmMax": 3.3,
+   "handInBodyAt": "85.50 Right wrist",
+   "handInBodyFrames": 19,
+   "handInBodyTimes": [
+    84,
+    85,
+    86
+   ],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "handToBabyAt": null,
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 124,
+   "stancesSlidingOver15mm": 16,
+   "slideCmMax": 11.3,
+   "slideAt": "88.10 Right",
+   "slideTimes": [
+    66,
+    71,
+    72,
+    79,
+    86,
+    87,
+    89,
+    90,
+    95,
+    97,
+    82,
+    91,
+    96
+   ],
+   "floatCmMax": 4.3,
+   "floatAt": "95.90 Right",
+   "lowestAnkleCm": -0.1,
+   "legBelowHemCmMedian": -15.3,
+   "legBelowHemCmMin": -22.3
+  },
+  "ama": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": null,
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 0,
+   "gripMissAt": null,
+   "gripMissCmMean": null,
+   "handToBabyMinM": 0.875,
+   "handToBabyAt": "163.80 Right",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 99,
+   "stancesSlidingOver15mm": 16,
+   "slideCmMax": 10,
+   "slideAt": "54.90 Left",
+   "slideTimes": [
+    30,
+    65,
+    84,
+    86,
+    94,
+    99,
+    166,
+    167,
+    169,
+    6,
+    98,
+    170
+   ],
+   "floatCmMax": 5,
+   "floatAt": "64.80 Left",
+   "lowestAnkleCm": 0,
+   "legBelowHemCmMedian": -9.6,
+   "legBelowHemCmMin": -9.8
+  },
+  "pip": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": null,
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 2.1,
+   "gripMissAt": "153.70 Right loaf",
+   "gripMissCmMean": 0,
+   "handToBabyMinM": 0.774,
+   "handToBabyAt": "154.60 Right",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 185,
+   "stancesSlidingOver15mm": 42,
+   "slideCmMax": 6.3,
+   "slideAt": "162.30 Left",
+   "slideTimes": [
+    30,
+    82,
+    84,
+    89,
+    101,
+    152,
+    157,
+    158,
+    160,
+    2,
+    3,
+    16,
+    25,
+    36,
+    45,
+    54,
+    100,
+    105,
+    114,
+    123,
+    132,
+    142,
+    151,
+    162,
+    165,
+    174,
+    183,
+    192,
+    201,
+    210,
+    219,
+    228,
+    238,
+    247,
+    256,
+    268,
+    269,
+    278,
+    287
+   ],
+   "floatCmMax": 2.3,
+   "floatAt": "263.60 Right",
+   "lowestAnkleCm": 0,
+   "legBelowHemCmMedian": -8.4,
+   "legBelowHemCmMin": -8.7
+  },
+  "teo": {
+   "handInBodyCmMax": 0,
+   "handInBodyAt": "231.30 Left hand",
+   "handInBodyFrames": 0,
+   "handInBodyTimes": [],
+   "touchOwnBodyCm": 0,
+   "gripMissCmMax": 9.4,
+   "gripMissAt": "36.20 Left toy",
+   "gripMissCmMean": 0.3,
+   "handToBabyMinM": 0.723,
+   "handToBabyAt": "231.70 Left",
+   "mouthMax": 0,
+   "mouthAt": null,
+   "stances": 268,
+   "stancesSlidingOver15mm": 47,
+   "slideCmMax": 6.9,
+   "slideAt": "189.80 Left",
+   "slideTimes": [
+    28,
+    30,
+    31,
+    81,
+    100,
+    187,
+    193,
+    194,
+    196,
+    198,
+    3,
+    4,
+    14,
+    19,
+    42,
+    43,
+    52,
+    85,
+    104,
+    112,
+    122,
+    131,
+    140,
+    149,
+    158,
+    167,
+    176,
+    185,
+    189,
+    197,
+    201,
+    210,
+    220,
+    229,
+    237,
+    238,
+    247,
+    256,
+    268,
+    269,
+    278,
+    288
+   ],
+   "floatCmMax": 2.6,
+   "floatAt": "27.60 Right",
+   "lowestAnkleCm": -0.2,
+   "legBelowHemCmMedian": -2.4,
+   "legBelowHemCmMin": -8.4
+  }
+ },
+ "pairs": {
+  "closestPeopleM": 0.43,
+  "at": "82.10",
+  "who": "pip-teo",
+  "childrenWalkClosestM": 0.43,
+  "childrenWalkAt": "82.10",
+  "childrenWalkWho": "pip-teo"
+ },
+ "animals": {
+  "doveSpeedMax": 1.91,
+  "doveAt": "278.40",
+  "lambNoseToToyM": 0.144,
+  "lambAt": "193.40"
+ },
+ "notes": [],
+ "headGaps": {
+  "mary-joseph": {
+   "minCm": 21.6,
+   "at": 6.6,
+   "framesUnder5cm": 0
+  },
+  "mary-ama": {
+   "minCm": 109,
+   "at": 166.6,
+   "framesUnder5cm": 0
+  },
+  "mary-pip": {
+   "minCm": 109.6,
+   "at": 156.4,
+   "framesUnder5cm": 0
+  },
+  "mary-teo": {
+   "minCm": 63.6,
+   "at": 230.5,
+   "framesUnder5cm": 0
+  },
+  "joseph-ama": {
+   "minCm": 42.6,
+   "at": 166.7,
+   "framesUnder5cm": 0
+  },
+  "joseph-pip": {
+   "minCm": 72.4,
+   "at": 156.8,
+   "framesUnder5cm": 0
+  },
+  "joseph-teo": {
+   "minCm": 124.1,
+   "at": 85.2,
+   "framesUnder5cm": 0
+  },
+  "ama-pip": {
+   "minCm": -1.6,
+   "at": 108.9,
+   "framesUnder5cm": 19
+  },
+  "ama-teo": {
+   "minCm": 52,
+   "at": 83.2,
+   "framesUnder5cm": 0
+  },
+  "pip-teo": {
+   "minCm": 7.3,
+   "at": 82.4,
+   "framesUnder5cm": 0
+  }
+ }
+}

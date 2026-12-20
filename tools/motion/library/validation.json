@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s63_tap_reach",
+  "frames": 66,
+  "loop": false,
+  "category": "communication",
+  "nan": false,
+  "kneeMin": 11.497368346658693,
+  "kneeMax": 30.813276720859545,
+  "elbowMin": 30.610744453457535,
+  "elbowMax": 112.136715443023,
+  "kneeOff": 0.28451954427679654,
+  "limit": {
+   "worst": null,
+   "over": 0
+  },
+  "spike": 719.6104439122952,
+  "spikeAt": "RightHand@39",
+  "stances": 4,
+  "travelMax": 0.002525546764428165,
+  "travelMed": 0.0022048237994420003,
+  "rollBall": 3.522224274077992,
+  "penetration": 0.8652513350168423,
+  "float": 0.10710360373271527
+ },
+ {
+  "id": "s63_toddle_quick",
+  "frames": 46,
+  "loop": true,
+  "category": "locomotion",
+  "nan": false,
+  "kneeMin": 8.16538998948775,
+  "kneeMax": 88.14626186838639,
+  "elbowMin": 21.1400129013262,
+  "elbowMax": 104.22690027820894,
+  "kneeOff": 0.2848489010535969,
+  "limit": {
+   "worst": null,
+   "over": 0
+  },
+  "spike": 897.7791721755157,
+  "spikeAt": "LeftFoot@37",
+  "stances": 1,
+  "travelMax": 0.002878049446071878,
+  "travelMed": 0.002878049446071878,
+  "rollBall": 17.158076702636947,
+  "penetration": 0,
+  "float": 0.130185819118947,
+  "seam": {
+   "jumpDeg": 9.925547497490411,
+   "maxStepDeg": 29.925972405850523,
+   "hipsJumpCm": 1.9849357826713196,
+   "rootJumpCm": 0.001657826099707577
+  }
+ },
+ {
+  "id": "s63_wave_sleepy",
+  "frames": 128,
+  "loop": false,
+  "category": "communication",
+  "nan": false,
+  "kneeMin": 11.497374345166602,
+  "kneeMax": 19.200125915982923,
+  "elbowMin": 29.472005468994205,
+  "elbowMax": 131.78086876201098,
+  "kneeOff": 0.2846184977778337,
+  "limit": {
+   "worst": null,
+   "over": 0
+  },
+  "spike": 579.6807357063036,
+  "spikeAt": "RightHand@47",
+  "stances": 9,
+  "travelMax": 0.004241958876169042,
+  "travelMed": 0.0019515631664904637,
+  "rollBall": 0.0003214318460012373,
+  "penetration": 0.015970918633032016,
+  "float": 0
+ },
+ {
+  "id": "s63_yawn_slow",
+  "frames": 122,
+  "loop": false,
+  "category": "idle",
+  "nan": false,
+  "kneeMin": 1.149341101022577,
+  "kneeMax": 27.663441202999582,
+  "elbowMin": 21.48636228879229,
+  "elbowMax": 150.51086944390326,
+  "kneeOff": 0.28481280689224225,
+  "limit": {
+   "worst": null,
+   "over": 0
+  },
+  "spike": 859.5232336154357,
+  "spikeAt": "RightToeBase@3",
+  "stances": 3,
+  "travelMax": 0.0023846525966335448,
+  "travelMed": 0.001730614902923741,
+  "rollBall": 2.7851231434270107,
+  "penetration": 1.0059925562331458,
+  "float": 0
+ }
+]

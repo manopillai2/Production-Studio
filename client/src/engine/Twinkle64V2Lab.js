@@ -164,7 +164,7 @@ export class LabCast {
       if (e.walk != null) {
         const pts = [pos, ...e.to]; const route = new Route(pts); if (route.len < 0.03) { pos = e.to.at(-1); continue; }
         const h0 = route.heading(0.05, 0.5); if (h0 != null) turnSegs(h0);
-        const wc = pickClip(lib, e.clip) || walkClip; const c = this.clip(wc); const v = this.rootSpan(wc, 0, c.duration).d / c.duration * rk * sK; // legs per scene second (v2-locomotion: x the stride retarget)
+        const wc = pickClip(lib, e.clip) || walkClip; const c = this.clip(wc); const v = this.rootSpan(wc, 0, c.duration).d / c.duration * rk * sK * (e.vk ?? 1); // legs per scene second (v2-locomotion: x the stride retarget)
         const lenL = route.len / L; const w = { id: walks.length, pts, len: route.len, from: t, segs: [] };
         const sc = this.clip(startClip), pc = this.clip(stopClip);
         const dS = this.rootSpan(startClip, 0.5, sc.duration).d * sK, dP = this.rootSpan(stopClip, 0.4, pc.duration).d * sK;

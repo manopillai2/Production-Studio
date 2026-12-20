@@ -1,0 +1,4 @@
+(()=>{const E=window.__E;E.setSize(960,540);const out={};const ks=[2,3,4,5,14,15,16,24,25,26,30,31,32,33,48,49,50,51,52];
+for(const k of ks){const s=E.times[k];const rows=[];for(const f of [0.2,0.5,0.8]){const t=s.start+(s.end-s.start)*f;E.renderAt(t);const c=E.camera;c.updateMatrixWorld();const A=E.groups[k].glow.actors;const r={};
+for(const n of ['teo','granny','grandpa','ama','bunny']){const a=A[n];if(!a)continue;try{if(a.obj&&!a.obj.visible)continue;const h=a.headPoint?a.headPoint():a.pos('Head');const v=c.position.clone().set(h.x,h.y,h.z);v.applyMatrix4(c.matrixWorldInverse);if(v.z>0)continue;v.applyMatrix4(c.projectionMatrix);if(Math.abs(v.x)<1.02&&Math.abs(v.y)<1.1)r[n]=[+((v.x+1)/2).toFixed(3),+((1-v.y)/2).toFixed(3)];}catch(e){r[n]=String(e.message).slice(0,40)}}rows.push(r)}out[k]=rows}
+E.setSize(540,960);return out})()

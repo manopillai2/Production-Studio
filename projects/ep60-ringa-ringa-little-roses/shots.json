@@ -1,0 +1,3826 @@
+[
+ {
+  "title": "01 W W: Pip/Teo/Ama already playing, Granny and Pepper on the bench, Biscuit trots in, Bea+Nico enter at the gate; all on screen",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 3.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     2,
+     4.3
+    ],
+    "look": [
+     -1.9,
+     0.9,
+     -1
+    ],
+    "fov": 50,
+    "look2": [
+     -1.8,
+     0.9,
+     -0.9
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.4,
+    "aoR": 0.6,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "02 G G-SE: Bea and Nico walk to N1, Pip waves at 6.2; lens east of the ring, 5 m from Bea (no jumpsuit in the foreground)",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 3.4,
+  "end_override": 7.2,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.1,
+     1.1,
+     2.52
+    ],
+    "look": [
+     -1.73,
+     0.85,
+     -0.7
+    ],
+    "fov": 49
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "03 G H0 home: the trio sways on the beat, arc of three",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 7.2,
+  "end_override": 10.6,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.95,
+     2.1
+    ],
+    "look": [
+     -0.6,
+     0.85,
+     -1.3
+    ],
+    "fov": 29
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "04 GL GLR rose frame: \"roses\" 11.12, B2 and B4 flank the trio, big roses behind",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 10.6,
+  "end_override": 12.76,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.6,
+     2
+    ],
+    "look": [
+     -0.6,
+     0.83,
+     -1.3
+    ],
+    "fov": 31
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "05 G G: flower hands \"flowers\" 13.0, noses 15.0, Nico copies at the left edge 15.56; lens east, Bea behind Nico 3.5 m away",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 12.76,
+  "end_override": 16,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.56,
+     0.85,
+     2.49
+    ],
+    "look": [
+     -1.56,
+     0.8,
+     -0.9
+    ],
+    "fov": 56
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "06 G G claps: \"one\" 18.3 \"two\" 19.1, hands in frame (Bea and Nico out of frame)",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 16,
+  "end_override": 19.76,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.7,
+     0.9,
+     1.66
+    ],
+    "look": [
+     -0.6,
+     0.75,
+     -1.4
+    ],
+    "fov": 29
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "07 GL GL full: squat on \"go\" 21.10, Teo plop, feet in frame; tight, each child >= 45% of frame height",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 19.76,
+  "end_override": 21.85,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.06,
+     0.7,
+     1.84
+    ],
+    "look": [
+     -0.6,
+     0.75,
+     -1.4
+    ],
+    "fov": 27
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "08 P P cheat: \"me\" 22.24, Pip points at Nico 23.14, Nico laugh starts 22.6 (lens east of Nico: 3 singers face it)",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 21.85,
+  "end_override": 23.82,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.19,
+     1,
+     1.46
+    ],
+    "look": [
+     -1.9,
+     0.75,
+     -0.9
+    ],
+    "fov": 56
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "09 C C Nico laugh (non-singing): lens 43 deg off his front, look shifted so Bea (0.43 m beside him) falls at the frame edge; live glasses",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 23.82,
+  "end_override": 26,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.62,
+     0.95,
+     1.08
+    ],
+    "look": [
+     -3.1,
+     0.95,
+     0.92
+    ],
+    "fov": 22
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.089,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.25,
+    "env": true,
+    "envAt": [
+     -2.78,
+     0.95,
+     0.27
+    ],
+    "envRate": 2
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.08,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -2.78,
+       0.95,
+       0.27
+      ],
+      "envRate": 2
+     }
+    },
+    {
+     "t": 0.18,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.08,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -2.78,
+       0.95,
+       0.27
+      ],
+      "envRate": 2
+     }
+    },
+    {
+     "t": 1.18,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.09,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -2.78,
+       0.95,
+       0.27
+      ],
+      "envRate": 2
+     }
+    },
+    {
+     "t": 2.18,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -2.78,
+       0.95,
+       0.27
+      ],
+      "envRate": 2
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "10 G L: Pip walks 2.8 m to Nico, Ama pulls Teo up in depth",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 26,
+  "end_override": 31.8,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.24,
+     1,
+     1.92
+    ],
+    "look": [
+     -1,
+     0.8,
+     -0.9
+    ],
+    "fov": 49,
+    "look2": [
+     -1.8,
+     0.8,
+     -0.2
+    ]
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 P P invitation: Pip open hand, Nico looks to Bea 32.0, Bea nods, hands meet 33.3; lens south of the pair, Bea behind them",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 31.8,
+  "end_override": 35.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.16,
+     0.85,
+     2.3
+    ],
+    "look": [
+     -2.66,
+     0.85,
+     0.41
+    ],
+    "fov": 34
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 G G/L: Pip and Nico walk back hand in hand, the gap opens, Granny pats the bench, Bea sits",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 35.4,
+  "end_override": 39,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.35,
+     0.95,
+     2.09
+    ],
+    "look": [
+     -2,
+     0.8,
+     -0.2
+    ],
+    "fov": 52,
+    "look2": [
+     -1.6,
+     0.8,
+     -0.3
+    ]
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "13 G ORB: orbit theta 0 -> -30 (half the ring angle) about C; ring turns clockwise 60 deg from \"-a\" 40.44",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 39,
+  "end_override": 43.52,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.95,
+     2
+    ],
+    "look": [
+     -0.6,
+     0.75,
+     -0.7
+    ],
+    "fov": 31,
+    "to": [
+     -1.95,
+     0.95,
+     1.64
+    ],
+    "linear": true
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 GL GL feet: tiptoe back, \"nice\" 45.56; orbit -30 -> 0 while the ring returns",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 43.52,
+  "end_override": 47.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     0.45,
+     1.55
+    ],
+    "look": [
+     -0.6,
+     0.62,
+     -0.7
+    ],
+    "fov": 32,
+    "to": [
+     -0.6,
+     0.45,
+     1.9
+    ],
+    "linear": true
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 GL GL full: giggle, wiggle, touch the ground (one broad shot, times estimated)",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 47.4,
+  "end_override": 51.6,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.46,
+     0.6,
+     2.21
+    ],
+    "look": [
+     -0.6,
+     0.62,
+     -1.1
+    ],
+    "fov": 47
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 G G: stand back up and stepped spins, four children >= 45% of frame; cut on Nico's stop 54.4",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 51.6,
+  "end_override": 54.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.22,
+     0.9,
+     2.23
+    ],
+    "look": [
+     -0.6,
+     0.8,
+     -1.25
+    ],
+    "fov": 27
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 NC N-C: Nico sees (mouth closes 54.3, bloom opens 55.5, he points); live glasses",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 54.4,
+  "end_override": 57,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.4,
+     1.15,
+     -4.6
+    ],
+    "look": [
+     -0.93,
+     0.78,
+     -1.49
+    ],
+    "fov": 27
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#F6F8FF",
+     "i": 1.2,
+     "from": "sun"
+    },
+    "fill": {
+     "color": "#F4F7FF",
+     "i": 0.85,
+     "from": "camera"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.102,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.25,
+    "env": true,
+    "envAt": [
+     -0.93,
+     0.95,
+     -1.6
+    ],
+    "envRate": 2,
+    "shaft": {
+     "pos": [
+      20,
+      32,
+      20
+     ],
+     "k": 0.2,
+     "color": "#FFF8EC"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -0.93,
+       0.95,
+       -1.6
+      ],
+      "envRate": 2,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.2,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 1.1,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -0.93,
+       0.95,
+       -1.6
+      ],
+      "envRate": 2,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.2,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 2.3,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.11,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -0.93,
+       0.95,
+       -1.6
+      ],
+      "envRate": 2,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.2,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 2.6,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.112,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.25,
+      "env": true,
+      "envAt": [
+       -0.93,
+       0.95,
+       -1.6
+      ],
+      "envRate": 2,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.2,
+       "color": "#FFF8EC"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "18 NW N-W: the children walk to the V at B3 (staggered), seen from the bush side",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 57,
+  "end_override": 62,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.8,
+     -4.9
+    ],
+    "look": [
+     -0.2,
+     1.1,
+     -1.3
+    ],
+    "fov": 55
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#F6F8FF",
+     "i": 1.2,
+     "from": "sun"
+    },
+    "fill": {
+     "color": "#F4F7FF",
+     "i": 0.85,
+     "from": "camera"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ao": 0.4,
+    "aoR": 0.6,
+    "env": false,
+    "shaft": {
+     "pos": [
+      20,
+      32,
+      20
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.112,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 1,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    },
+    {
+     "t": 5,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#F6F8FF",
+       "i": 1.2,
+       "from": "sun"
+      },
+      "fill": {
+       "color": "#F4F7FF",
+       "i": 0.85,
+       "from": "camera"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false,
+      "shaft": {
+       "pos": [
+        20,
+        32,
+        20
+       ],
+       "k": 0.25,
+       "color": "#FFF8EC"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "19 I N-E reveal: the blue butterfly rises 0.25-0.35 m in front of Nico's eye; live glasses",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 62,
+  "end_override": 64.6,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.9,
+     1.1,
+     -4.3
+    ],
+    "look": [
+     -0.25,
+     0.8,
+     -2.6
+    ],
+    "fov": 30
+   },
+   "dof": 1.2,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#F6F8FF",
+     "i": 1.2,
+     "from": "sun"
+    },
+    "fill": {
+     "color": "#F4F7FF",
+     "i": 0.85,
+     "from": "camera"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.25,
+    "env": true,
+    "envAt": [
+     -0.25,
+     0.95,
+     -2.72
+    ],
+    "envRate": 2,
+    "shaft": {
+     "pos": [
+      20,
+      32,
+      20
+     ],
+     "k": 0.3,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "20 NW N-W: openings 1-4 (pink B3 65.0, orange B5 65.7, purple B6 66.4, red B1 67.1)",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 64.6,
+  "end_override": 67.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.8,
+     -4.9
+    ],
+    "look": [
+     0.1,
+     1,
+     -0.9
+    ],
+    "fov": 52
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#F6F8FF",
+     "i": 1.2,
+     "from": "sun"
+    },
+    "fill": {
+     "color": "#F4F7FF",
+     "i": 0.85,
+     "from": "camera"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.26,
+    "threshold": 0.86
+   },
+   "hq": {
+    "ao": 0.4,
+    "aoR": 0.6,
+    "env": false,
+    "shaft": {
+     "pos": [
+      20,
+      32,
+      20
+     ],
+     "k": 0.25,
+     "color": "#FFF8EC"
+    }
+   }
+  }
+ },
+ {
+  "title": "21 G H0/L: walk back to the arc, openings 5-6 (yellow B2 67.8, green B4 68.5)",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 67.4,
+  "end_override": 70.2,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.95,
+     2.1
+    ],
+    "look": [
+     -0.6,
+     1,
+     -1.6
+    ],
+    "fov": 47
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 GL GL/S: ring of seven complete above the heads 73.62 (lens east, Biscuit at D1 out of frame)",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 70.2,
+  "end_override": 74.8,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.67,
+     0.5,
+     2.02
+    ],
+    "look": [
+     -0.6,
+     1.25,
+     -0.9
+    ],
+    "fov": 56
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 S S look-up: rainbow line 76.14, the butterflies rise to 2.8 m 78.40",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 74.8,
+  "end_override": 79,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.5,
+     1.6
+    ],
+    "look": [
+     -0.6,
+     1.25,
+     -0.7
+    ],
+    "fov": 52
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 P E20 hand offer, from the front: Pip, Ama, Nico, Teo heads separate, Nico+Teo hands in frame; offer 80.46, pair dance 81.5",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 79,
+  "end_override": 83,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.9,
+     2.2
+    ],
+    "look": [
+     -0.6,
+     0.7,
+     -1.25
+    ],
+    "fov": 32
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 GL GL: hands up, jump together on \"we\" 86.54; full body incl. feet and the raised arms",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 83,
+  "end_override": 87.2,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.53,
+     0.8,
+     2.15
+    ],
+    "look": [
+     -0.6,
+     0.85,
+     -1.3
+    ],
+    "fov": 27
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 W W: wings open on the bushes seen from the south-east, faces to the lens, Teo waves 88.3",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 87.2,
+  "end_override": 90.2,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.8,
+     1.5,
+     3.2
+    ],
+    "look": [
+     -0.6,
+     1,
+     -2
+    ],
+    "fov": 46
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.4,
+    "aoR": 0.6,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 G E30 bench: four hold hands, Granny and Bea clap along",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 90.2,
+  "end_override": 95.3,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1,
+     0.95,
+     2.07
+    ],
+    "look": [
+     -2.08,
+     0.9,
+     -1.87
+    ],
+    "fov": 45
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 C C Nico + the other three: butterfly lands on his nose 98.18, lifts off 101.22; lens in front of the arc (19 deg off Nico's front), all four faces clear, Biscuit 1.3 m off-frame; live glasses",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 95.3,
+  "end_override": 101.6,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.4,
+     0.95,
+     2.5
+    ],
+    "look": [
+     -0.6,
+     0.85,
+     -1.2
+    ],
+    "fov": 30,
+    "to": [
+     -1.36,
+     0.945,
+     2.315
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.25,
+    "env": true,
+    "envAt": [
+     -0.91,
+     0.95,
+     -1.39
+    ],
+    "envRate": 2
+   }
+  }
+ },
+ {
+  "title": "29 G G claps: hands in frame; front lens, four heads separate, Biscuit (hop 101.4-101.95) 2 m away and out of frame",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 101.6,
+  "end_override": 104,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.31,
+     0.95,
+     2.59
+    ],
+    "look": [
+     -0.6,
+     0.85,
+     -1.25
+    ],
+    "fov": 27
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 GL GL full: all four sit on the grass, landing on \"go\" 105.30; full body incl. feet",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 104,
+  "end_override": 106.4,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.37,
+     0.6,
+     1.71
+    ],
+    "look": [
+     -0.6,
+     0.55,
+     -1.2
+    ],
+    "fov": 27
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.6,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 P YOU: \"me\" hands on chests, \"you\" 109.46 all four point at the lens, push-in 6%, brightest frame",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 106.4,
+  "end_override": 110.2,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.65,
+     1.7
+    ],
+    "look": [
+     -0.6,
+     0.5,
+     -1.1
+    ],
+    "fov": 36,
+    "to": [
+     -0.6,
+     0.641,
+     1.532
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 2.1,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 2.6,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1.016,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.231,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 3.06,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1.03,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.26,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 3.6,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1.014,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.229,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 3.8,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1.009,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.217,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "32 G G: laughter, Biscuit trots to Granny in depth",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 110.2,
+  "end_override": 114.8,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.12,
+     0.75,
+     1.76
+    ],
+    "look": [
+     -1.45,
+     0.6,
+     -1.3
+    ],
+    "fov": 49
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1.009,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.217,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 0.3,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    },
+    {
+     "t": 4.6,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.5,
+      "aoR": 0.4,
+      "env": false
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "33 P P: Pip pulls Nico up, Nico pulls Teo up, both faces",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 114.8,
+  "end_override": 118,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.85,
+     0.9
+    ],
+    "look": [
+     -1.16,
+     0.6,
+     -1.26
+    ],
+    "fov": 34
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 G G: Teo and Ama walk in, the ring closes (r 0.46)",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 118,
+  "end_override": 120,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.75,
+     0.9,
+     2.2
+    ],
+    "look": [
+     -0.6,
+     0.7,
+     -0.7
+    ],
+    "fov": 43
+   },
+   "dof": "auto",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 H H crane (gentler): quarter turn, look up at the blue butterfly, wave, rise; pitch 43 -> 50 deg, faces readable, full ring in frame at the end; fade 128.0-129.96",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 120,
+  "end_override": 129.96,
+  "setting": {
+   "rose60": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     3.3,
+     2.2
+    ],
+    "look": [
+     -0.6,
+     0.6,
+     -0.7
+    ],
+    "fov": 38,
+    "to": [
+     -0.6,
+     5.2,
+     3.2
+    ],
+    "fov2": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF3FF",
+     "ground": "#E2E4DC",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#FFFAF5",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.8,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#EEF2FF",
+     "i": 0.8,
+     "from": "NW"
+    },
+    "env": 0.5,
+    "bg": "#EAF2FF"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.4,
+    "aoR": 0.6,
+    "env": false
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    },
+    {
+     "t": 8,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    },
+    {
+     "t": 8.5,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 0.745,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    },
+    {
+     "t": 9,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 0.49,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    },
+    {
+     "t": 9.5,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 0.235,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    },
+    {
+     "t": 9.96,
+     "cine": {
+      "hemi": {
+       "sky": "#EEF3FF",
+       "ground": "#E2E4DC",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#FFFAF5",
+       "i": 2.1,
+       "pos": [
+        0.5,
+        0.8,
+        0.5
+       ]
+      },
+      "rim": {
+       "color": "#EEF2FF",
+       "i": 0.8,
+       "from": "NW"
+      },
+      "env": 0.5,
+      "bg": "#EAF2FF"
+     },
+     "grade": {
+      "exposure": 0,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.2,
+      "threshold": 0.9
+     },
+     "hq": {
+      "ao": 0.4,
+      "aoR": 0.6,
+      "env": false
+     }
+    }
+   ]
+  }
+ }
+]

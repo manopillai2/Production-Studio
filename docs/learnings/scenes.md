@@ -868,3 +868,59 @@ Flora stream (user: "the trees and the bushes ... should be detailed ... maybe a
 - A night film needs a dark navy dome, screen-space star Points scaled by render height, and practical lamp/lantern lights; a "day" preset with a blue sky reads as day. Colour comes from house and lantern surfaces, never from coloured key lights.
 - Gate dark connected masses (luma < 28 over more than 3% of a still) on every shot; a dark willow mass was v1's "black shatter".
 - When copying a stage for a rework, delete the old contact/touch rows: v1 lap-rest rows averaged with the new pole job and pulled Granny's arm into a T-pose.
+
+## Ep 62 draft 5 (18 Dec 2026): camera for a handover
+- Ice-cream handover was filmed from behind the children (lens north of them, fence posts in front), so the cones were not visible. Rule: for any give / hand-over / serve action put the lens at the SIDE or FRONT of the giver at street level, beside the action (here east, 3.4 m away, fov 32), so the object and both faces are seen; never behind the receivers.
+
+## Ep 63 draft-3 feedback (18 Dec 2026): camera near props
+- A camera within 1 m of a prop (the hat-stand beam) puts the prop over the face: keep lenses >= 1.5 m from props the actor leans on, or cut earlier. When a route changes, re-dump positions and retune every lens that watched it.
+
+## Ep 64 draft-3 feedback (18 Dec 2026): world look, sky lyrics, entrances (user; register v4/USER-FEEDBACK-draft3.md)
+- **World looks artificial -> reuse the liked episode's world.** Sphere-blob trees, candy-saturated box houses with a flat emissive lift, one-colour lawn planes ("marble tile" grass) and sphere-blob flowers all read as fake. Fix: take trees (hero bark+leaf clumps, far trees), instanced grass blades, flower heads (daisy, clover, cornflower, buttercup, lilac) and textured plaster/tile/chimney houses from ep 63 draft 3 (`Sheep63Flora.js`, `Sheep63Set.js`, read-only, copied into new files). A night film keeps the same assets: night comes from light, not neon surfaces. Check close stills beside the reference video.
+- **A song about the sky must show the sky.** On any lyric naming star, moon, cloud, night, light, sky or sparkle: the object is fully in frame on its word, the singer LOOKS at it (gaze within 10 deg), his face stays readable (head yaw <= 115 deg on sung words; pair an over-shoulder shot with a face shot with matched eyeline). Cameras at eye height or lower, never 2.5-9 m looking down at a lane. Count sky-in-frame shots before delivery.
+- **Characters never pop in or out.** Draft 3 switched Ama/Pip visible by time windows mid-shot. Every side character needs a shown entrance and exit (door swing + lit hall, lane edge) and may change visibility only while hidden; otherwise remove them. Check stills 0.2 s either side of each switch.
+- **A passage with nothing to do still moves.** Standing figures in a path shot: replace with a tracking walk under the sky with a small event (shooting star, point).
+- **A flag must do what its name says.** `HOLD_ON=false` still held hands (inverted); test on/off flags with a frame.
+
+## Ep 64 camera angles for toddlers (user, 19 Dec 2026)
+- Videos are for babies and toddlers: cameras stay at least ~2.8 m from the subjects (no face filling the frame, no cheek close-ups), look no more than ~22 degrees up, fov 44-60, faces or clear profiles visible, slow moves. Pulling a lens back mechanically can put it inside a wall, planter or blossom (ep 64 shots 5, 7, 31, 39, 43): view one still per changed shot and reuse a framing already seen to be clean. Granny directly between the lens and Teo hides him: move the lens to the side.
+- Ep 63 v2: a camera re-frame must be checked in a real render of that shot before it is stored as done: four hand-placed cameras (shots 6, 39, 40, 46) rendered as an empty pastel field with no stage and were reverted. After any camera edit compare the final `from` with the OBSTACLES boxes (props <= 1 m ahead or across the sight line to the face need a reframe; stay >= 0.8 m from rail boxes, off the near side of poles); for a beam in the foreground pull the camera back and up so it is a thin bar.
+
+
+## Ep 62 v2 camera (user, 19 Dec 2026)
+Shot 9 lens sat inside a 1.5 m corn shock. Cause: direction.mjs blocked() treated every low:true prop as see-through (corn shocks, scarecrow, bales, pig hut, cart, reeds), ignored the hill surface and animal bodies, and allowed lenses inside solids. Rule: count anything taller than 0.7 m as solid, add hill height and animal boxes, keep the lens 0.6 m from walls. Kids and animals both get straight or 3/4-front angles (faces visible); rear views only when the lyric needs them. Fix applied as LENS3 in direction.mjs (28 shots).
+
+Ep 62 v3: shots 45 / 46 (kids at the stall) had a lens 1.5 m from the kids' eyes; a wide street-side lens 3-4 m away shows the handover.
+
+## Ep 64 preview-v3 feedback (user, 19 Dec 2026)
+- On a line about an object (the bunny), the singer must look at it: head AND eyes, and the look table must hold the object's real position for the whole line.
+- A character that appears and leaves (Ama at her door) must be visible for the whole door-open interval; walk out and back inside it, turn the flag off only behind a closed door.
+- A seated scene longer than ~30 s needs a close-up cut about every 6 s (face, hands, bunny) so it never feels like one camera.
+- A bunny bed must be a real basket/burrow with a rim; the bunny's belly sits below the rim.
+- A prop between lens and face (the tin cup) is removed or moved for close-ups.
+- Ep 63 v3: count shots need one stand object per counted word (red, 2 blue, 3 yellow = 6 hooks ~27 cm apart, alternating heights): a hat that is worn elsewhere cannot also be the one on the stand. In the direction table a {walk: T} mark is the START time of a walk; use `by` for arrival.
+
+Ep 62 v4: sunflowers on the garden row blocked the lens in the shots near the puppy (shots 35-38). Rule: move the object, not only the camera: five sunflowers moved along the north and east rows, the three puppy cameras sit on the street side to the west.
+
+## Ep 64 v4 feedback: every character takes part (user, 19 Dec 2026)
+- User liked v4 ("a great job"), then asked: every character takes part in the whole rhyme. A supporting adult must not be only a prop for the child: give the elders their own moment (Granny and Grandpa hold hands, look at each other) and let them react to the lyrics (look where the child looks, look at the child's joy, nod).
+- The child leads the walk in front; the couple follow, hand in hand. Reactions are head/eye turns and nods only (adults stay simple).
+
+## Ep 64 v5 feedback: camera variety, sky coverage, supporting cast (user, 19 Dec 2026)
+- Never stay on one camera position across several shots: a visibly different angle every shot, or at least every second shot. Ten different places in the first ten shots.
+- A song about the sky needs cut-away shots OF the sky: close-ups/POVs for the star, the moon, the clouds, the shooting star, the wish star, not only the singer looking up.
+- A line that refers to "the sight" ("what a lovely sight to see") needs a shot that shows that sight (reverse POV or a wide of the lit lane and sky), not the faces.
+- Every supporting character (Ama, elders) must have planned shots and a job in the lyric: look at the child or the sky, wave, nod. Appearing and leaving without a job is not allowed.
+- Do not frame only the faces of the group: mix profile, over-the-shoulder, low, wide and POV.
+- Remove unexplained floor objects (the pastel bolster pile): a prop on the floor must be clearly something or be removed.
+- World props: 80% density is the user's preference for this film (trees, bushes, flowers).
+
+Ep 62 v5: teaching films show a round animal picture with its name, top right, during that animal verse (Farm62.js BADGES, render_badges.py + make_badges.py). A gate must be open before anything walks through it.
+- Ep 63 v5 (user): counting/colour lyrics teach children: show a corner badge with the number in the OBJECT'S colour and a "ONE · RED" label while the word is sung (look.number_cues + HAT_COLORS63 in captions.js; server cues stay [t0,t1,n]); keep the label inside the frame. The preview tool (tools/render/preview.mjs) now draws the badge too; before v5 previews never showed it. No 0.35 m camera on a staged shot.
+
+Ep 62 v6: name badges use CC0 / public-domain photos (storage/media/episode-62-cast/badge/CREDITS.txt, chars/make_photo_badges.py) and are drawn after the lens blur (glow.hud) so they stay sharp.
+
+Ep 62 v6: E-I-E-I-O in capitals across the top, colourful blink, the sung letter larger, whenever the line is sung (Farm62.js EIEIO, user 19 Dec 2026).
+
+## Ep 62: water wakes
+Longer continuous swimming made the wake planes fan into thin white lines. Keep wakes small (mother duck only) and check water effects on 4K-size frames after any speed change.

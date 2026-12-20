@@ -1,0 +1,21 @@
+{
+ "v1Validation": true,
+ "singers": [
+  "teo"
+ ],
+ "vocal": {
+  "file": "client/src/engine/twinkle64-data.json",
+  "envKey": "env",
+  "rate": 60,
+  "linesKey": "lines"
+ },
+ "yawns": {
+  "teo": [
+   [
+    198.1,
+    199.3
+   ]
+  ]
+ },
+ "note": "Teo is the only singer; the page runtime reads his mouth against the vocal envelope the mouth track uses."
+}

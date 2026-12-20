@@ -1,0 +1,7 @@
+Proposal (16 Dec 2026), NOT applied: registry/RHYME-STATUS.md has 52 Shorts-folder paths of the form
+  storage/media/shorts/<Rhyme>/Short N - ...
+for these rhymes: Deck the Halls, Jingle Bells, Jolly Old Saint Nicholas, Joy to the World, Ring Your Little Bells, The Twelve Days of Christmas,
+Up on the Housetop, We Three Kings, Whats Beneath the Christmas Tree, Where Is Santa.
+The folders moved to storage/media/shorts/final/<Rhyme>/... (list: logs/shorts-bunny-meadow/shorts-folder-move-2026-12-16.txt).
+Text change on approval: replace 'storage/media/shorts/<Rhyme>/' with 'storage/media/shorts/final/<Rhyme>/' for those ten rhymes only.
+The dashboard does not read these path texts, so nothing is broken until then.

@@ -36,7 +36,7 @@ export const GAIT = {
   // raw (left 49-58: lopsided, the right arm reads held); walk_happy (CMU 142_08) swings 59 / 53 raw, both arms opposite the legs
   // (corr 0.87 / 0.90). Retargeted to a calm adult pace: 1.7 steps/s (102/min, rate x0.95) and stride 1.45 L (0.75 m, x0.91): 0.64 m/s
   joseph: { walkClip: 'walk_happy', cadence: 1.7, strideL: 1.45, swayHip: 0.22, counter: 1.5 /* v2b-joseph: 0.7 left corr -0.02..-0.07 with walk_happy (its chest turns with the pelvis) */, breath: [4.7, 1.0, 0.8, 0.71], idleRate: 0.86, /* idleAlt talk_listen_idle dropped: its arm put his left hand into Ama (5.6 cm, 103-109 s) */ turnLead: [0.24, 0.12] },
-  ama: { walkClip: 'walk_happy', cadence: 2.3, strideL: 1.6, swayHip: 0.26, counter: 1.1, breath: [3.1, 1.0, 0.9, 0.37], idleRate: 1.04, turnLead: [0.2, 0.1], turnK: 1.22 },
+  ama: { walkClip: 'walk_happy', cadence: 2.3, strideL: 1.6, swayHip: 0.26, counter: 1.1, breath: [3.1, 1.0, 0.9, 0.37], idleRate: 1.04, turnLead: [0.2, 0.1], turnK: 1.9 },
   pip: { walkClip: 'walk_happy', cadence: 2.65, strideL: 1.52, swayHip: 0.26, counter: 1.1, breath: [2.75, 1.0, 0.9, 0.55], idleRate: 0.96, turnLead: [0.2, 0.1], turnK: 1.15 /* 1.3 spun his hips 310-350 deg/s at 1:27.8, 2:31.2 */ },
   // the toddler: shorter steps at a higher cadence, a wide base (each ankle 2.2 cm further out while walking), the pelvis carried well
   // over each stance foot (waddle), more pelvic turn, stops and starts (start / stop clips on every walk; see Twinkle64 timelines)

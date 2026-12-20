@@ -1,0 +1,437 @@
+(node:16580) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+t 0.0  0 s
+t 40.0  7 s
+t 80.0  15 s
+t 120.0  24 s
+t 160.0  33 s
+t 200.0  43 s
+t 240.0  51 s
+t 280.0  57 s
+{
+ "from": 0,
+ "to": 288.9,
+ "fps": 12,
+ "frames": 3467,
+ "ms": 58029,
+ "heightField": {
+  "basket": {
+   "meshes": 14,
+   "min": 0.8,
+   "max": 22.6
+  },
+  "nest": {
+   "meshes": 16,
+   "min": 0.8,
+   "max": 15.5
+  },
+  "stall": {
+   "meshes": 15,
+   "min": 0.8,
+   "max": 37.5
+  }
+ },
+ "animals": {
+  "dog": {
+   "onScreenFrames": 581,
+   "sole": {
+    "n": 6912,
+    "p01": 0,
+    "median": 0,
+    "p99": 0.1,
+    "min": 0,
+    "max": 2.3,
+    "within1cm": 99.9,
+    "bad": [
+     {
+      "from": 58,
+      "to": 58.3,
+      "worstCm": 2.3,
+      "onScreen": true
+     }
+    ]
+   },
+   "belly": {
+    "n": 1600,
+    "min": -0.6,
+    "median": -0.6,
+    "max": 2,
+    "bad": [
+     {
+      "from": 150.4,
+      "to": 150.5,
+      "worstCm": 2,
+      "onScreen": true
+     },
+     {
+      "from": 234,
+      "to": 234,
+      "worstCm": 2,
+      "onScreen": false
+     },
+     {
+      "from": 239.3,
+      "to": 239.3,
+      "worstCm": 1.7,
+      "onScreen": false
+     }
+    ]
+   },
+   "slide": {
+    "stances": 112,
+    "maxCm": 2.5,
+    "over1cm": 3,
+    "worst": [
+     {
+      "k": "FL",
+      "t0": 57.7,
+      "t1": 58.3,
+      "cm": 2.5,
+      "on": true
+     },
+     {
+      "k": "FR",
+      "t0": 70.5,
+      "t1": 71.5,
+      "cm": 2.1,
+      "on": true
+     },
+     {
+      "k": "RL",
+      "t0": 70.5,
+      "t1": 71.5,
+      "cm": 2.1,
+      "on": true
+     }
+    ]
+   },
+   "head": {
+    "yawMin": -32.8,
+    "yawMax": 47.7,
+    "pitchMin": -9.5,
+    "pitchMax": 75.9,
+    "yawSpeedP50": 0.7,
+    "yawSpeedP99": 67.1,
+    "yawSpeedMax": 142.5,
+    "atMax": 223.3333,
+    "stillFrac": 45.3,
+    "periodic": {
+     "r": 0.74,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 22.1,
+     "p2pMm": 2.3,
+     "stillS": 231
+    },
+    "top": {
+     "perMin": 21.8,
+     "p2pMm": 0.1,
+     "stillS": 231
+    }
+   }
+  },
+  "kitten": {
+   "onScreenFrames": 749,
+   "sole": {
+    "n": 0,
+    "p01": null,
+    "median": null,
+    "p99": null,
+    "min": null,
+    "max": null,
+    "within1cm": null,
+    "bad": []
+   },
+   "belly": {
+    "n": 3467,
+    "min": -1.8,
+    "median": -0.9,
+    "max": 0.2,
+    "bad": [
+     {
+      "from": 113.3,
+      "to": 113.5,
+      "worstCm": -1.8,
+      "onScreen": true
+     },
+     {
+      "from": 117,
+      "to": 117.3,
+      "worstCm": -1.8,
+      "onScreen": true
+     }
+    ]
+   },
+   "slide": {
+    "stances": 0,
+    "maxCm": 0,
+    "over1cm": 0,
+    "worst": []
+   },
+   "head": {
+    "yawMin": 15,
+    "yawMax": 46,
+    "pitchMin": -0.7,
+    "pitchMax": 24.3,
+    "yawSpeedP50": 0.7,
+    "yawSpeedP99": 8.7,
+    "yawSpeedMax": 60.3,
+    "atMax": 117.1667,
+    "stillFrac": 39.6,
+    "periodic": {
+     "r": 0.37,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 21.7,
+     "p2pMm": 2.4,
+     "stillS": 285
+    },
+    "top": {
+     "perMin": 21.9,
+     "p2pMm": 0.1,
+     "stillS": 285
+    }
+   },
+   "wall": {
+    "maxCm": -1.1,
+    "bad": []
+   }
+  },
+  "lamb": {
+   "onScreenFrames": 1220,
+   "sole": {
+    "n": 13798,
+    "p01": 0,
+    "median": 0,
+    "p99": 0,
+    "min": 0,
+    "max": 0.8,
+    "within1cm": 100,
+    "bad": []
+   },
+   "belly": {
+    "n": 3171,
+    "min": 0.3,
+    "median": 0.8,
+    "max": 1.8,
+    "bad": [
+     {
+      "from": 184.7,
+      "to": 185.3,
+      "worstCm": 1.8,
+      "onScreen": true
+     },
+     {
+      "from": 210,
+      "to": 215.5,
+      "worstCm": 1.8,
+      "onScreen": true
+     },
+     {
+      "from": 216.6,
+      "to": 217.6,
+      "worstCm": 1.4,
+      "onScreen": false
+     },
+     {
+      "from": 218.7,
+      "to": 230.2,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 231.3,
+      "to": 232.3,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 233.3,
+      "to": 234.3,
+      "worstCm": 1.4,
+      "onScreen": false
+     },
+     {
+      "from": 235.4,
+      "to": 244.8,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 245.9,
+      "to": 246.9,
+      "worstCm": 1.4,
+      "onScreen": false
+     },
+     {
+      "from": 248,
+      "to": 249,
+      "worstCm": 1.3,
+      "onScreen": true
+     },
+     {
+      "from": 250.1,
+      "to": 261.6,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 262.7,
+      "to": 263.7,
+      "worstCm": 1.4,
+      "onScreen": false
+     },
+     {
+      "from": 264.8,
+      "to": 265.8,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 266.8,
+      "to": 278.3,
+      "worstCm": 1.4,
+      "onScreen": true
+     },
+     {
+      "from": 279.4,
+      "to": 280.4,
+      "worstCm": 1.4,
+      "onScreen": false
+     },
+     {
+      "from": 281.5,
+      "to": 288.8,
+      "worstCm": 1.4,
+      "onScreen": true
+     }
+    ]
+   },
+   "slide": {
+    "stances": 27,
+    "maxCm": 0.2,
+    "over1cm": 0,
+    "worst": []
+   },
+   "head": {
+    "yawMin": -14.1,
+    "yawMax": 55.3,
+    "pitchMin": -17,
+    "pitchMax": 40.9,
+    "yawSpeedP50": 0.5,
+    "yawSpeedP99": 23.6,
+    "yawSpeedMax": 96.5,
+    "atMax": 193.25,
+    "stillFrac": 49.5,
+    "periodic": {
+     "r": 0.35,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 28.2,
+     "p2pMm": 5.7,
+     "stillS": 278
+    },
+    "top": {
+     "perMin": 28.2,
+     "p2pMm": 1.3,
+     "stillS": 278
+    }
+   },
+   "noseMinCm": 0
+  },
+  "cow": {
+   "onScreenFrames": 1993,
+   "sole": {
+    "n": 13868,
+    "p01": 0,
+    "median": 0,
+    "p99": 0.3,
+    "min": 0,
+    "max": 0.3,
+    "within1cm": 100,
+    "bad": []
+   },
+   "belly": {
+    "n": 0,
+    "min": null,
+    "median": null,
+    "max": null,
+    "bad": []
+   },
+   "slide": {
+    "stances": 4,
+    "maxCm": 0.1,
+    "over1cm": 0,
+    "worst": []
+   },
+   "head": {
+    "yawMin": -28.8,
+    "yawMax": 46.3,
+    "pitchMin": -10.8,
+    "pitchMax": 15.1,
+    "yawSpeedP50": 0.7,
+    "yawSpeedP99": 30.4,
+    "yawSpeedMax": 62.6,
+    "atMax": 168.0833,
+    "stillFrac": 46.8,
+    "periodic": {
+     "r": 0.47,
+     "lagS": 2
+    }
+   },
+   "breath": {
+    "width": {
+     "perMin": 28.9,
+     "p2pMm": 10.6,
+     "stillS": 285
+    },
+    "top": {
+     "perMin": 28.9,
+     "p2pMm": 1.7,
+     "stillS": 285
+    }
+   }
+  }
+ },
+ "sync": {
+  "dog-kitten": {
+   "yaw": -0.13,
+   "yawSpeed": 0.03,
+   "width": -0.21
+  },
+  "dog-lamb": {
+   "yaw": 0,
+   "yawSpeed": 0.03,
+   "width": -0.02
+  },
+  "dog-cow": {
+   "yaw": -0.01,
+   "yawSpeed": -0.04,
+   "width": 0
+  },
+  "kitten-lamb": {
+   "yaw": -0.04,
+   "yawSpeed": -0.01,
+   "width": -0.08
+  },
+  "kitten-cow": {
+   "yaw": -0.03,
+   "yawSpeed": 0.02,
+   "width": -0.01
+  },
+  "lamb-cow": {
+   "yaw": -0.16,
+   "yawSpeed": -0.01,
+   "width": 0.13
+  }
+ }
+}

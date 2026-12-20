@@ -184,9 +184,9 @@ const LENS = {
   5.19: {"cam":{"from":[-1.5,0.55,0],"look":[-2.75,0.6,-2.75],"fov":38,"to":[-1.55,0.552,-0.11]}},
   7.24: {"cam":{"from":[-4.79,0.78,-0.6],"look":[-3.39,0.66,-2.68],"fov":34,"to":[-4.78,0.77,-0.72]}},
   12.26: {"cam":{"from":[-5.61,0.4,-2],"look":[-3,0.86,-2.6],"fov":50}},
-  14.92: {"cam":{"from":[-5.51,0.7,-4.96],"look":[-2.9,0.5,-2.75],"fov":38,"to":[-5.3,0.7,-4.77]}},
-  20.34: {"cam":{"from":[-3.68,0.76,-4.52],"look":[-3,0.66,-2.6],"fov":30}},
-  22.36: {"cam":{"from":[1.67,0.85,-6.14],"look":[-3.33,0.6,-3.54],"fov":36,"to":[1.47,0.85,-6.34]}},
+  14.92: {"cam":{"from":[-0.6,0.9,-3.5],"look":[-3.0,0.5,-2.7],"fov":40,"to":[-1.0,0.9,-3.2],"look2":[-4.6,0.5,-4.2]}}, // CHOREO: follows Teo walking after Berry
+  20.34: {"cam":{"from":[-1.6,0.75,-3.2],"look":[-3.6,0.65,-3.7],"fov":32,"to":[-1.6,0.75,-3.6],"look2":[-3.8,0.65,-4.4]}}, // CHOREO: follows Teo walking after Berry (CAM-V2 reframe broke the stage: restored)
+  22.36: {"cam":{"from":[1.67,0.85,-6.14],"look":[-3.8,0.6,-4.5],"fov":36,"to":[1.47,0.85,-6.34],"look2":[-3.4,0.6,-5.3]}}, // CHOREO: follows Teo walking after Berry
   26.4: {"cam":{"from":[3.7,0.5,-4.6],"look":[5.8,0.55,-6.6],"fov":34}},
   28.5: {"cam":{"from":[-1.47,0.85,-5.76],"look":[-3.62,0.92,-5.58],"fov":30}},
   32.46: {"cam":{"from":[-2.79,0.5,-4.09],"look":[-3.1,0.62,-5.42],"fov":30,"to":[-2.8,0.5,-4.13]}},
@@ -199,7 +199,7 @@ const LENS = {
   52.36: {"cam":{"from":[-2.6,1.2,-0.9],"look":[-3.05,0.5,-4],"fov":34}},
   54.44: {"cam":{"from":[-1.38,1.55,-2.2],"look":[-1.38,0.5,-4.2],"fov":36}},
   68.4: {"cam":{"from":[-0.67,1.16,-1.89],"look":[-0.92,0.7,-4.28],"fov":38,"to":[-0.69,1.16,-2.01]}},
-  71.3: {"cam":{"from":[-0.49,1.1,-3.43],"look":[-1.9,0.55,-4.25],"fov":36,"to":[-0.51,1.09,-3.52]}},
+  71.3: {"cam":{"from":[0.4,1.3,-2.5],"look":[-1.9,0.6,-4.3],"fov":34,"to":[0.4,1.28,-2.6]}}, // CHOREO: was 0.6 m from the beam (cheek on the beam at 73.3)
   73.87: {"cam":{"from":[-0.9,0.95,-1],"look":[-2.55,0.8,-5],"fov":36}},
   75.89: {"cam":{"from":[2,0.75,-5.8],"look":[-1,0.5,-4.3],"fov":34,"look2":[-0.2,0.5,-4]}},
   77.91: {"cam":{"from":[1.54,0.95,-3.2],"look":[0.6,0.75,2.4],"fov":38}},
@@ -214,11 +214,11 @@ const LENS = {
   108.32: {"cam":{"from":[2.62,0.98,0.93],"look":[0.72,0.72,-1.85],"fov":33,"to":[2.58,0.98,0.66]}},
   112.72: {"cam":{"from":[3.08,0.75,-6.22],"look":[0.5,0.45,-3.5],"fov":40,"look2":[0.9,0.5,-5]}},
   117.04: {"cam":{"from":[-12.89,1.05,2.07],"look":[0.4,3,-7],"fov":52}},
-  119.94: {"cam":{"from":[3.88,0.35,-6.88],"look":[1,0.45,-5.8],"fov":40}},
-  123.7: {"cam":{"from":[2.99,1,-2.59],"look":[0.2,0.9,-6.4],"fov":42}},
+  119.94: {"cam":{"from":[3.3,0.8,-3.6],"look":[0.6,0.55,-5.9],"fov":44}}, // v5shots: medium from the south-east, bunny + Teo + hat stand all in frame (the 0.35 m camera was a wall of mound)
+  123.7: {"cam":{"from":[1.6,1.0,-2.6],"look":[-0.1,0.7,-5.7],"fov":44}}, // v5shots: from the north-west so Nico walking past is not in front of the hat hand-over
   128.66: {"cam":{"from":[8.46,0.8,0.25],"look":[0.25,0.6,-5.9],"fov":38,"to":[8.16,2.2,0.95],"look2":[-0.2,0.6,-5.9],"fov2":46}},
   132.78: {"cam":{"from":[0.91,0.45,-3.86],"look":[1.15,0.35,-6.1],"fov":40}},
-  136.44: {"cam":{"from":[-1.98,1,-3.09],"look":[-0.1,0.75,-5.6],"fov":38}},
+  136.44: {"cam":{"from":[-1.98,1.35,-2.3],"look":[-0.1,0.75,-5.6],"fov":38}}, // LEAD v2: back and higher so the hat-stand beam is a thin bar, not a wall
   139.16: {"cam":{"from":[1.64,0.75,-1.39],"look":[0,0.6,-4.4],"fov":36}},
   141.46: {"cam":{"from":[-4.69,0.42,-3.45],"look":[1.3,1.6,-2.25],"fov":56}},
   144.78: {"cam":{"from":[-6.07,0.8,-2.88],"look":[-1.6,0.55,-3.6],"fov":40}},
@@ -384,7 +384,7 @@ if (warn.length && !process.env.FORCE) { console.error('framing notes remain: re
 const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${u}: ${j.error}`); return j; };
 const ep = await call('GET', `/api/episodes/${EP}`); if (ep.id !== 63) throw new Error(`refusing: got episode ${ep.id}`);
 // the episode look: the HQ tier applies only when look.hq is set (PLAN-C 4a: env false, 4096 shadows, ss 2); counting badges 1 / 2 / 3 on the sung numbers (SHOTS-INDEX ruling 16); the rest of the look is kept
-await call('PUT', `/api/episodes/${EP}/look`, { hq: { ss: 2, samples: 8, shadow: 4096, ao: 0.5, aoR: 0.4, env: false, envSize: 256, aniso: 16, maxPx: 16e6 }, number_cues: [[55.18, 58.0, 1], [60.5, 62.7, 2], [62.98, 65.6, 3]] });
+await call('PUT', `/api/episodes/${EP}/look`, { hq: { ss: 2, samples: 8, shadow: 4096, ao: 0.5, aoR: 0.4, env: false, envSize: 256, aniso: 16, maxPx: 16e6 }, number_cues: [[55.18, 59.5, 1], [60.5, 62.98, 2], [62.98, 67.3, 3]] /* colour names come from HAT_COLORS63 in captions.js */ });
 for (const o of ep.scene_shots || []) { if (o.episode_id !== 63) throw new Error(`refusing to delete shot ${o.id} of episode ${o.episode_id}`); await call('DELETE', `/api/scene-shots/${o.id}`); }
 for (const s of shots) { const c = await call('POST', `/api/episodes/${EP}/scene-shots`, { title: s.title }); if (c.episode_id != null && c.episode_id !== 63) throw new Error('created in the wrong episode'); await call('PUT', `/api/scene-shots/${c.id}`, s); }
 fs.writeFileSync(new URL('shots.json', import.meta.url), JSON.stringify(shots, null, 1));

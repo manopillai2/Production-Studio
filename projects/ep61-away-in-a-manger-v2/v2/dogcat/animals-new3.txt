@@ -1,0 +1,11 @@
+(node:1656) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/projects/ep61-away-in-a-manger-v2/v2/animals/animals-check.mjs:54
+  const b = B.beast; const legs = {}; for (const [k, L] of Object.entries(b.legs)) { const meshes = []; L.F.traverse((o) => { if (o.isMesh) meshes.push(o); }); legs[k] = { L, meshes }; }
+                                                                            ^
+
+TypeError: Cannot read properties of undefined (reading 'legs')
+    at beastRig (file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/projects/ep61-away-in-a-manger-v2/v2/animals/animals-check.mjs:54:77)
+    at file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny%20Meadow/projects/ep61-away-in-a-manger-v2/v2/animals/animals-check.mjs:61:62
+
+Node.js v26.14.0

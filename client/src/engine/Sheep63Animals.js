@@ -76,7 +76,9 @@ export function arcPoints(c, r, a0, a1) { const n = max(2, Math.ceil(abs(a1 - a0
 // chars/CAST.md replace H when they differ (the stage prints them; the model is scaled to H, as Beast61 did).
 export const SPECIES = {
   // H = target standing height (m). CAST.md (CHARACTERS, measured) replaces it when it differs: PLAN.md 2.4: Berry 0.56 m at the shoulder, 0.85 m long (the head is higher: H is the whole model)
-  sheep: { file: 'episode-63-cast/sheep63', H: 0.66, yawMax: 1.0, pitchMin: -0.5, pitchMax: 0.6, tails: 2, stride: { walk: 0.46, trot: 0.7, pronk: 0.95 }, walkDip: 0.02, breathe: 0.2, bpm: 24, seed: 7, tail: 'wiggle', ear: [2.5, 7], hop: 0.34 },
+  sheep: { file: 'episode-63-cast/sheep63', H: 0.66, yawMax: 1.0, pitchMin: -0.5, pitchMax: 0.6, tails: 2, stride: { walk: 0.46, trot: 0.7, pronk: 0.8 }, walkDip: 0.02, breathe: 0.2, bpm: 24, seed: 7, tail: 'wiggle', ear: [2.5, 7], hop: 0.34 },
+  // v3 (user 18 Dec): a small lamb (white GLB scaled to 0.40 m, bouncy: hops and trots beside the ewes); instantiate with Beast63.create('lamb', load, { name })
+  lamb: { file: 'episode-63-cast/sheep63_white', H: 0.40, yawMax: 1.0, pitchMin: -0.5, pitchMax: 0.6, tails: 2, stride: { walk: 0.3, trot: 0.46, pronk: 0.55 }, walkDip: 0.012, breathe: 0.2, bpm: 34, seed: 21, tail: 'wiggle', ear: [2, 5], hop: 0.3 },
   flock: { file: 'episode-63-cast/sheep63', H: 0.62, yawMax: 1.0, pitchMin: -0.5, pitchMax: 0.6, tails: 2, stride: { walk: 0.44, trot: 0.68 }, walkDip: 0.02, breathe: 0.2, bpm: 22, seed: 12, tail: 'wiggle', ear: [4, 10], hop: 0 },
 };
 const PAIR = { FL: 0, RR: 0, FR: 0.5, RL: 0.5 };
@@ -139,10 +141,15 @@ export class Beast63 {
     const u0 = S.walk != null && walkK > 0.05 ? S.walk / C : 0; const cyc = u0 - floor(u0);
     const hopK = (P.hop || 0) * (S.hop ?? 1); let rise = 0;
     if (walkK > 0.3 && hopK) { if (S.gait === 'pronk') { const q = clamp((cyc - gait.beta) / (1 - gait.beta)); rise = hopK * P.H * sin(PI * q); } else if (S.gait === 'canter') rise = hopK * P.H * 0.5 * (1 - cos(TAU * cyc)); else if (S.gait === 'trot') rise = hopK * P.H * 0.3 * 0.5 * (1 - cos(2 * TAU * cyc)); }
-    const dip = down * this.lieDrop() * k - roll * 0.02;
-    A.reset(); A.holder.position.set(S.x, floorH - dip - walkK * P.walkDip * k + rise, S.z); A.holder.rotation.set(S.gait === 'canter' && walkK > 0.3 ? -0.06 * sin(TAU * cyc) : 0, S.heading, roll * 1.35, 'YXZ'); A.holder.scale.setScalar(k);
+    // v3 leap (user 18 Dec, "the way it jumps is awkward"): the pronk is a real hop: crouch through the stance (landing compression, then loading),
+    // push off nose up, TUCK the legs at the apex (hind more), reach nose down for the landing, land into the next crouch (bounce)
+    let crouch = 0, tuck = 0, hopPitch = 0; const isHop = walkK > 0.3 && S.gait === 'pronk' && hopK > 0;
+    if (isHop) { if (cyc < gait.beta) { const sq = cyc / gait.beta; crouch = 0.075 * P.H * sin(PI * sq) ; hopPitch = 0.12 * cos(PI * sq); } else { const q = clamp((cyc - gait.beta) / (1 - gait.beta)); tuck = sin(PI * q); hopPitch = -0.12 * cos(PI * q); } }
+    const dip = down * this.lieDrop() * k - roll * 0.02 + crouch;
+    A.reset(); const wk = S.gait === 'walk' || S.gait === 'trot' ? walkK : 0; const wph = u0 * TAU; // v3 walk: the body bobs twice a cycle (each diagonal pair) and rolls toward the stance pair
+    A.holder.position.set(S.x, floorH - dip - walkK * P.walkDip * k + rise + wk * 0.006 * P.H * (0.5 - 0.5 * cos(2 * wph)), S.z); A.holder.rotation.set((S.gait === 'canter' && walkK > 0.3 ? -0.06 * sin(TAU * cyc) : 0) + (isHop ? -hopPitch : 0) + wk * 0.012 * sin(2 * wph + 0.8), S.heading, roll * 1.35 + wk * (S.gait === 'trot' ? 0.03 : 0.045) * sin(wph), 'YXZ'); A.holder.scale.setScalar(k);
     A.holder.updateMatrixWorld(true); A.hq = A.holder.getWorldQuaternion(new THREE.Quaternion());
-    if (walkK > 0.01 && S.walk != null) { const ph = u0 * TAU; A.turn('Hips', 0, 0, sin(ph) * 0.025 * walkK); A.turn('Chest', 0, sin(ph) * 0.02 * walkK, 0); if (S.gait === 'canter' || S.gait === 'pronk') A.turn('Spine', -0.1 * sin(ph + 1) * walkK, 0, 0); }
+    if (walkK > 0.01 && S.walk != null) { const ph = u0 * TAU; A.turn('Hips', 0, 0, sin(ph) * 0.025 * walkK); A.turn('Chest', 0, sin(ph) * 0.05 * walkK, 0); A.turn('Spine', 0.02 * sin(2 * ph) * walkK, 0, 0); if (S.gait === 'canter' || S.gait === 'pronk') A.turn('Spine', -0.1 * sin(ph + 1) * walkK, 0, 0); }
     // breathing (flank morph at the species rate) + chest lift
     const bw = breathWave(breathCycles(t, o.bpm || [[0, P.bpm]]), sd + 2) - 0.45; this.morph('breathe', clamp((bw + 0.45) * P.breathe * (1 + 0.3 * down))); A.turn('Chest', -0.004 * bw, 0, 0);
     // head: look (limited yaw / pitch), idle held drifts, the toss (neigh), the nibble dip
@@ -153,7 +160,8 @@ export class Beast63 {
     const lift = clamp(S.lift), low = clamp(S.low), toss = clamp(S.toss);
     pitch += -0.3 * lift - 0.2 * low + down * 0.12 - toss * 0.5; yaw = clamp(yaw, -P.yawMax, P.yawMax);
     pitch = clamp(pitch, P.pitchMin - 0.15, S.headDip != null ? 1.2 : P.pitchMax + 0.2);
-    A.turn('Neck', pitch * 0.45, yaw * 0.45, 0); A.turn('Head', pitch * 0.55, yaw * 0.55, held(t, sd + 5, 4.1) * 0.04 + toss * 0.12 * sin(t * 18));
+    const bob = (S.gait === 'walk' || S.gait === 'trot') && S.walk != null ? walkK * (S.gait === 'trot' ? 0.05 : 0.07) * sin(2 * u0 * TAU + 1.3) : 0; // head bob
+    A.turn('Neck', pitch * 0.45 + bob * 0.6, yaw * 0.45, 0); A.turn('Head', pitch * 0.55 + bob * 0.4 - (isHop ? hopPitch * 0.5 : 0), yaw * 0.55, held(t, sd + 5, 4.1) * 0.04 + toss * 0.12 * sin(t * 18));
     this.stats.yaw = yaw; this.stats.pitch = pitch;
     // jaw: the sound (S.jaw 0..1, up to 0.45 rad), cud / nibble (S.chew), the cow's low
     const chew = clamp(S.chew ?? 0); const cy = 0.5 - 0.5 * cos(TAU * t / (kind === 'cow' || kind === 'calf' ? 1.0 : 0.45));
@@ -177,7 +185,7 @@ export class Beast63 {
       if (walkK > 1e-3 && this.path && S.walk != null) {
         const q = S.walk / C + ph; const n = floor(q); const x = q - n;
         const anchor = (c) => { const Q = this.path.atGait((c - ph) * C); const oo = V((r.x + sx) * k, 0, r.z * k + C * beta * 0.5).applyAxisAngle(Y, Q.heading); const w = V(Q.x + oo.x, 0, Q.z + oo.z); w.y = support(w.x, w.z) + L.sole * k; return w; };
-        let wt; if (x < beta) wt = anchor(n); else { const qq = (x - beta) / (1 - beta); wt = anchor(n).lerp(anchor(n + 1), smooth(qq)); lifted = sin(PI * qq); wt.y += lifted * 0.06 * P.H * 0.5 * gait.lift + (S.gait === 'pronk' || S.gait === 'canter' ? rise * 0.8 : 0); }
+        let wt; if (x < beta) wt = anchor(n); else { const qq = (x - beta) / (1 - beta); wt = anchor(n).lerp(anchor(n + 1), smooth(qq)); lifted = sin(PI * qq); if (S.gait === 'pronk') { const bt = standAt().add(V(0, 0, (front ? 0.03 : -0.05) * k * 1).applyQuaternion(yawQ)); wt.lerp(bt, Math.pow(sin(PI * qq), 0.55) * 0.92); } wt.y += lifted * 0.06 * P.H * 0.5 * gait.lift + (S.gait === 'pronk' || S.gait === 'canter' ? rise * 0.8 : 0) + (S.gait === 'pronk' ? tuck * (front ? 0.045 : 0.10) * P.H : 0); }
         target = target.lerp(wt, smooth(clamp(((S.speed || 0) - 0.01) / 0.2))); /* FIXA: the feet settle onto the stand marks over the slow tail of a stop (0.21 to 0.01 m/s), not in 0.03 m/s */
       }
       let knee = target.clone().add(L.knee.clone().multiplyScalar(k).applyQuaternion(yawQ));
@@ -214,10 +222,10 @@ const BLEGS = [
 ];
 const BFACES = [[0, -20], [120.2, -16], [121.7, -16]];
 const HOP63 = { len: 0.22, air: 0.34, pause: [0.18, 0.5], height: 0.045 };
-function bunnyTable(end = 182) {
+export function bunnyTable(end = 182, LEGS = BLEGS) {
   const dt = 1 / 60; const n = Math.ceil(end / dt) + 2; const T = { dt, x: new Float32Array(n), z: new Float32Array(n), h: new Float32Array(n), hy: new Float32Array(n), air: new Float32Array(n), mv: new Float32Array(n), back: new Uint8Array(n) };
   let at = [BUNNY.BB[0], BUNNY.BB[1]]; const hops = [];
-  for (const [a, b, pts, o = {}] of BLEGS) {
+  for (const [a, b, pts, o = {}] of LEGS) {
     const route = new Route([at, ...pts]); const nh = Math.max(1, Math.round(route.len / HOP63.len)); const dl = route.len / nh;
     const pause = nh > 1 ? clamp(((b - a) - nh * HOP63.air) / (nh - 1), HOP63.pause[0], 1.2) : 0; let t = a + (nh === 1 ? 0 : 0);
     for (let i = 0; i < nh; i++) { const p = i === 0 ? 0 : pause * (0.8 + 0.4 * noise(i, a)); t += p; hops.push({ t0: t, t1: t + HOP63.air, s0: i * dl, s1: (i + 1) * dl, route, back: !!o.back }); t += HOP63.air; }

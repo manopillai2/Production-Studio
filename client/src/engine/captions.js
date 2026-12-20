@@ -211,9 +211,10 @@ function sparkle(ctx, x, y, r, rot, color) {
   for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * 0.28 : r; ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); }
   ctx.closePath(); ctx.fill(); ctx.restore();
 }
+const HAT_COLORS63 = { 1: ['red', '#e5383b'], 2: ['blue', '#2f6fe0'], 3: ['yellow', '#f5c518'] }; // 'One little red hat, two little blue, three little yellow ones'
 export function drawNumberBadge(ctx, w, h, t, cues, o = {}) { // o: { cx, cy, r } in px (Shorts place it in the portrait safe zone)
   const c = (cues || []).find((q) => t >= q[0] && t < q[1]); if (!c) return;
-  const [t0, t1, n] = c; const k = t - t0, left = t1 - t; const col = NUM_COLORS[n] || '#ff7a59';
+  const [t0, t1, n, cname, chex] = c; const k = t - t0, left = t1 - t; const col = chex || NUM_COLORS[n] || '#ff7a59'; // c[3], c[4] (opt-in, ep 63): the colour name + hex the lyric is saying, so the badge teaches number AND colour
   const pop = k < 0.32 ? easeOutBack(clamp01(k / 0.32)) : 1;
   const out = left < 0.4 ? clamp01(left / 0.4) : 1; // the last 0.4 s: it sparkles, swells and fades
   const bob = 1 + 0.035 * Math.sin(k * 7);
@@ -231,7 +232,13 @@ export function drawNumberBadge(ctx, w, h, t, cues, o = {}) { // o: { cx, cy, r 
   const txt = String(n); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `800 ${Math.round(R * (txt.length > 1 ? 1.12 : 1.42))}px ${BRAND_FONT}`;
   ctx.lineJoin = 'round'; ctx.lineWidth = R * 0.14; ctx.strokeStyle = '#2b2140'; ctx.strokeText(txt, cx, cy + R * 0.06); ctx.fillStyle = '#ffffff'; ctx.fillText(txt, cx, cy + R * 0.06);
   // the number word under the badge, so children can read it too
-  const wd = NUM_WORDS[n]; if (wd) { ctx.font = `800 ${Math.round(R * 0.36)}px ${BRAND_FONT}`; ctx.lineWidth = R * 0.1; ctx.strokeStyle = '#2b2140'; ctx.strokeText(wd, cx, cy + R * 1.38); ctx.fillStyle = '#ffffff'; ctx.fillText(wd, cx, cy + R * 1.38); }
+  if (cname) { // number + colour label in the hat's own colour: ONE · RED
+    const lab = (NUM_WORDS[n] + ' · ' + cname).toUpperCase(); ctx.font = `800 ${Math.round(R * 0.4)}px ${BRAND_FONT}`; const tw = ctx.measureText(lab).width, ph = R * 0.62, pw = tw + R * 0.5, py = cy + R * 1.38, lx = Math.min(cx, ctx.canvas.width - pw / 2 - R * 0.3); // a long label (THREE · YELLOW) stays inside the frame
+    ctx.shadowColor = 'rgba(43,33,64,0.45)'; ctx.shadowBlur = R * 0.2; ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.roundRect(lx - pw / 2 - R * 0.06, py - ph / 2 - R * 0.06, pw + R * 0.12, ph + R * 0.12, ph / 2); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = col; ctx.beginPath(); ctx.roundRect(lx - pw / 2, py - ph / 2, pw, ph, ph / 2); ctx.fill();
+    ctx.lineJoin = 'round'; ctx.lineWidth = R * 0.12; ctx.strokeStyle = '#2b2140'; ctx.strokeText(lab, lx, py + R * 0.03); ctx.fillStyle = '#ffffff'; ctx.fillText(lab, lx, py + R * 0.03);
+  } else {
+  const wd = NUM_WORDS[n]; if (wd) { ctx.font = `800 ${Math.round(R * 0.36)}px ${BRAND_FONT}`; ctx.lineWidth = R * 0.1; ctx.strokeStyle = '#2b2140'; ctx.strokeText(wd, cx, cy + R * 1.38); ctx.fillStyle = '#ffffff'; ctx.fillText(wd, cx, cy + R * 1.38); } }
   // sparkles: a ring pops with the badge, a burst leaves with it
   const ring = k < 0.7 ? 1 - k / 0.7 : 0, burst = left < 0.4 ? 1 - left / 0.4 : 0;
   for (let i = 0; i < 8; i++) {
@@ -266,6 +273,6 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });
-  if (look.number_cues) drawNumberBadge(ctx, w, h, t, look.number_cues);
+  if (look.number_cues) drawNumberBadge(ctx, w, h, t, look.number_cues.map((q) => (/baa baa black sheep/i.test(`${title} ${look.title_text || ''}`) && HAT_COLORS63[q[2]]) ? [q[0], q[1], q[2], ...HAT_COLORS63[q[2]]] : q)); // ep 63: number n = the hat colour the lyric names (server cues stay [t0, t1, n])
   if (look.watermark) drawWatermark(ctx, w, h);
 }

@@ -1,0 +1,20 @@
+// Working stills of a scene at given song times (for the build; not a deliverable). usage: STUDIO_URL=... node tools/stills.mjs <ep> <outDir> <t1,t2,...> [WxH]
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { CHROME } from 'file:///C:/Users/manop/OneDrive/Desktop/Projects/Bunny Meadow/tools/browser-path.mjs';
+const [ep, out, jobsFile, size = '960x540'] = process.argv.slice(2); const times=''; const [W, H] = size.split('x').map(Number); const B = process.env.STUDIO_URL || 'http://localhost:5176';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); const port = 9700 + Math.floor(Math.random() * 200); fs.mkdirSync(out, { recursive: true });
+const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${path.join(os.tmpdir(), 'stills-' + port)}`, '--window-size=1600,1200', '--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', 'about:blank'], { stdio: 'ignore' });
+let t; for (let i = 0; i < 80 && !t; i++) { await sleep(500); try { t = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((x) => x.type === 'page'); } catch {} }
+const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => ws.addEventListener('open', r)); let id = 0; const pend = new Map();
+ws.addEventListener('message', (e) => { const m = JSON.parse(e.data); if (m.method === 'Runtime.exceptionThrown') console.log('EXC', (m.params.exceptionDetails.exception?.description || '').slice(0, 500)); if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') console.log('ERR', m.params.args.map((a) => a.value || a.description).join(' ').slice(0, 400)); const p = pend.get(m.id); if (p) { pend.delete(m.id); p(m.result); } });
+const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async (e) => { const r = await send('Runtime.evaluate', { expression: e, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || 'page error'); return r.result?.value; };
+await send('Runtime.enable'); await send('Page.enable'); await send('Emulation.setDeviceMetricsOverride', { width: 1600, height: 1200, deviceScaleFactor: 1, mobile: false });
+await send('Page.navigate', { url: `${B}/#/project/${ep}/export` });
+const button = `[...document.querySelectorAll('button')].find(b=>b.textContent.includes('Generate Preview'))`;
+for (let i = 0; i < 120; i++) { await sleep(500); if (await ev(`!!${button}`)) break; } await ev(`${button}.click(), 1`);
+for (let i = 0; i < 600; i++) { await sleep(500); if (await ev(`!!window.__sceneEngine && !document.querySelector('.scene-overlay')`)) break; } await sleep(1500);
+await ev(`(()=>{ const E = window.__sceneEngine; E.setSize(${W}, ${H}); window.__job = (j) => { const k = E.shotIndexAt(j.t); const sh = E.times[k].shot; if (j.toy) { sh.camera.toy = { ...sh.camera.toy, ...j.toy }; } E.renderAt(j.t); const gl = E.groups[k].glow; const info = {}; for (const n of ['teo','granny','ama','bunny']) { const a = gl?.actors?.[n]; if (a) { try { const p = a.headPoint ? a.headPoint() : a.pos('Head'); const a0 = -30 * Math.PI / 180, c = Math.cos(a0), sn = Math.sin(a0); const wx = 8.0 + p.x * c + p.z * sn, wz = -0.45 - p.x * sn + p.z * c; info[n] = [wx, p.y, wz].map((v) => +v.toFixed(2)); info[n+'_vis'] = a.holder ? a.holder.visible : null; } catch (e) { info[n] = String(e).slice(0,40); } } } return { shot: k + 1, info, img: E.renderer.domElement.toDataURL('image/jpeg', 0.88) }; }; return 1; })()`);
+const jobs = JSON.parse(fs.readFileSync(jobsFile, 'utf8'));
+const res = {};
+for (const j of jobs) { try { const r = await ev(`window.__job(${JSON.stringify(j)})`); fs.writeFileSync(path.join(out, `${j.name}.jpg`), Buffer.from(r.img.split(',')[1], 'base64')); console.log(j.name, 'shot', r.shot, JSON.stringify(r.info)); } catch (e) { console.log('FAIL', j.name, String(e).slice(0, 300)); } }
+proc.kill(); process.exit(0);

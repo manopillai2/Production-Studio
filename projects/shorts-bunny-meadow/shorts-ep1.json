@@ -1,0 +1,280 @@
+{
+ "film": "little-by-little-watch-it-glow",
+ "episode": 1,
+ "introOffset": 5,
+ "source_srt": "storage/media/exports/episode-1/final/Little-by-Little-The-Lantern-House-4K.srt",
+ "audio": "storage/media/episode/1/1796005539404-Twinkle_1_.mp3",
+ "note": "segments and framing are SCENE seconds / shot indexes (film = scene + 5); captions and audio: film time. framing=[cx_from,cx_to,zoom,cy] on the 16:9 film frame. No engine change.",
+ "approved_words": "once done, proceed with 4k of these 10 shorts (user, 16 Dec 2026)",
+ "approved_4k_words": "once done, proceed with 4k of these 10 shorts (user, 16 Dec 2026)",
+ "framing": {
+  "3": [
+   0.4,
+   0.4,
+   0.75
+  ],
+  "4": [
+   0.63,
+   0.6,
+   0.85
+  ],
+  "5": [
+   0.55,
+   0.55,
+   0.8,
+   0.6
+  ],
+  "6": [
+   0.42,
+   0.42,
+   1.0,
+   0.7
+  ],
+  "7": [
+   0.55,
+   0.55,
+   0.9,
+   0.58
+  ],
+  "8": [
+   0.55,
+   0.55,
+   0.8,
+   0.6
+  ],
+  "9": [
+   0.38,
+   0.38,
+   1.0,
+   0.7
+  ],
+  "10": [
+   0.4,
+   0.45,
+   1.0,
+   0.6
+  ],
+  "11": [
+   0.42,
+   0.5,
+   0.95
+  ],
+  "12": [
+   0.55,
+   0.6,
+   0.85,
+   0.55
+  ],
+  "13": [
+   0.5,
+   0.55,
+   0.8,
+   0.6
+  ],
+  "14": [
+   0.3,
+   0.4,
+   0.95,
+   0.55
+  ],
+  "15": [
+   0.38,
+   0.45,
+   1.0,
+   0.55
+  ],
+  "16": [
+   0.5,
+   0.5,
+   1.0,
+   0.55
+  ],
+  "17": [
+   0.38,
+   0.4,
+   1.0,
+   0.6
+  ],
+  "22": [
+   0.5,
+   0.55,
+   0.8,
+   0.42
+  ],
+  "23": [
+   0.55,
+   0.55,
+   0.75
+  ],
+  "24": [
+   0.45,
+   0.45,
+   0.9,
+   0.6
+  ],
+  "25": [
+   0.45,
+   0.45,
+   1.0,
+   0.68
+  ],
+  "26": [
+   0.35,
+   0.35,
+   1.0,
+   0.62
+  ],
+  "27": [
+   0.6,
+   0.55,
+   0.6,
+   0.58
+  ],
+  "28": [
+   0.42,
+   0.45,
+   0.8,
+   0.38
+  ],
+  "29": [
+   0.45,
+   0.5,
+   0.7,
+   0.62
+  ],
+  "30": [
+   0.35,
+   0.4,
+   0.8,
+   0.4
+  ],
+  "31": [
+   0.3,
+   0.6,
+   0.7
+  ],
+  "32": [
+   0.45,
+   0.55,
+   1.0
+  ],
+  "33": [
+   0.45,
+   0.5,
+   1.0
+  ],
+  "34": [
+   0.45,
+   0.55,
+   0.62,
+   0.45
+  ],
+  "36": [
+   0.5,
+   0.45,
+   0.78,
+   0.55
+  ],
+  "37": [
+   0.5,
+   0.5,
+   1.0
+  ],
+  "38": [
+   0.43,
+   0.43,
+   1.0,
+   0.55
+  ],
+  "39": [
+   0.45,
+   0.45,
+   0.95,
+   0.58
+  ],
+  "40": [
+   0.5,
+   0.5,
+   0.9,
+   0.55
+  ],
+  "41": [
+   0.5,
+   0.5,
+   0.75,
+   0.55
+  ]
+ },
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "little-by-little-watch-it-glow",
+   "title": "Little by Little, Watch It Glow!",
+   "badge": "",
+   "segments": [
+    [
+     12.0,
+     33.0
+    ]
+   ],
+   "film_start": 16.95,
+   "film_end": 38.0
+  },
+  {
+   "id": 2,
+   "slug": "ding-ding-ring-ring",
+   "title": "Golden Bells Go Ding Ding Ding",
+   "badge": "",
+   "segments": [
+    [
+     33.4,
+     53.7
+    ]
+   ],
+   "film_start": 38.35,
+   "film_end": 58.7
+  },
+  {
+   "id": 3,
+   "slug": "lights-on-ooh-ahh",
+   "title": "Lights On! Ooh! Ahh!",
+   "badge": "",
+   "segments": [
+    [
+     65.9,
+     82.8
+    ]
+   ],
+   "film_start": 70.85,
+   "film_end": 87.8
+  },
+  {
+   "id": 4,
+   "slug": "baby-puts-the-star-on-top",
+   "title": "Baby Puts the Star on Top",
+   "badge": "",
+   "segments": [
+    [
+     82.8,
+     109.2
+    ]
+   ],
+   "film_start": 87.75,
+   "film_end": 114.2
+  },
+  {
+   "id": 5,
+   "slug": "come-sit-down-the-tree-is-bright",
+   "title": "Come Sit Down, the Tree Is Bright",
+   "badge": "",
+   "segments": [
+    [
+     112.2,
+     135.0
+    ]
+   ],
+   "film_start": 117.15,
+   "film_end": 140.0
+  }
+ ]
+}

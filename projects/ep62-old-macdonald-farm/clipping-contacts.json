@@ -1,0 +1,8 @@
+{
+ "episode": 62,
+ "note": "v2: TRUE intended contacts only, no waivers. Held props (ball, cones, bunch, leaf) and pets are declared by the stage (collision()); the hug and the belly laugh remain.",
+ "contacts": [
+  {"a":"nico","aPart":"arm|hand|torso|head","b":"macdonald","bPart":"torso|arm|hand|head","from":189.3,"to":192,"maxDepthCm":6,"reason":"Nico hugs MacDonald"},
+  {"a":"macdonald","aPart":"hand|forearm","b":"macdonald","bPart":"torso","from":83.3,"to":86.4,"maxDepthCm":6,"reason":"MacDonald's belly laugh, hands on belly"}
+ ]
+}

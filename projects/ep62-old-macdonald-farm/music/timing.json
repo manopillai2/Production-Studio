@@ -1,0 +1,464 @@
+{
+ "song": "Old McDonald had a farm.mp3",
+ "duration": 208.32,
+ "bpm": 150,
+ "beat_s": 0.4,
+ "method": "faster-whisper small word times aligned by token order to LYRICS.txt",
+ "sections": [
+  {
+   "label": "Playful Instrumental Intro",
+   "lines": []
+  },
+  {
+   "label": "Verse 1 - Cow",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 12.22,
+     "end": 15.64,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 16.14,
+     "end": 18.3,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Little cows love eating grass,",
+     "start": 19.04,
+     "end": 21.94,
+     "heard": "Little cows love eating grass"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 22.52,
+     "end": 24.9,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Moo moo in the morning,",
+     "start": 25.500000000000004,
+     "end": 27.16,
+     "heard": "Moo moo in the morning"
+    },
+    {
+     "text": "Moo moo in the sun,",
+     "start": 27.34,
+     "end": 28.72,
+     "heard": "Moo moo in the sun"
+    },
+    {
+     "text": "Wagging tails and walking round,",
+     "start": 28.92,
+     "end": 30.38,
+     "heard": "Wiking tails and walking round"
+    },
+    {
+     "text": "Having lots of fun.",
+     "start": 30.48,
+     "end": 31.96,
+     "heard": "having lots of fun"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 32.2,
+     "end": 34.78,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 35.22,
+     "end": 37.34,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Verse 2 - Duck",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 37.96,
+     "end": 41.24,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 41.68,
+     "end": 43.94,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Yellow ducks swim in the pond,",
+     "start": 44.7,
+     "end": 47.58,
+     "heard": "Yellow duck swim in the pond"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 48.12,
+     "end": 50.48,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Quack quack while swimming,",
+     "start": 50.48,
+     "end": 52.38,
+     "heard": "Quack quack while swimming"
+    },
+    {
+     "text": "Quack quack while playing,",
+     "start": 52.92,
+     "end": 54.04,
+     "heard": "Quack quack while playing"
+    },
+    {
+     "text": "Flapping wings and splashing round,",
+     "start": 54.3,
+     "end": 55.96,
+     "heard": "Flapping wings and splashing round"
+    },
+    {
+     "text": "Happy ducks are swaying.",
+     "start": 56.16,
+     "end": 57.6,
+     "heard": "Happy ducks are swaying"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 57.82,
+     "end": 60.4,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 60.92,
+     "end": 62.96,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Verse 3 - Pig",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 63.54,
+     "end": 66.8,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 67.36,
+     "end": 69.68,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Little piggies love the mud,",
+     "start": 70.32,
+     "end": 73.1,
+     "heard": "Little piggies love the mud"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 73.72,
+     "end": 75.92,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Oink oink in the puddles,",
+     "start": 75.92,
+     "end": 78.1,
+     "heard": "Oink oink in the puddles"
+    },
+    {
+     "text": "Oink oink in the hay,",
+     "start": 78.1,
+     "end": 79.62,
+     "heard": "Oink oink in the hay"
+    },
+    {
+     "text": "Wiggling their curly tails,",
+     "start": 79.88,
+     "end": 81.58,
+     "heard": "Wiggling the curly tails"
+    },
+    {
+     "text": "Playing all the day.",
+     "start": 81.68,
+     "end": 82.96,
+     "heard": "playing all the day"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 83.36,
+     "end": 86.02,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 86.34,
+     "end": 88.58,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Playful Instrumental Break",
+   "lines": []
+  },
+  {
+   "label": "Verse 4 - Sheep",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 95.78,
+     "end": 98.82,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 99.4,
+     "end": 101.56,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Fluffy sheep jump on the hill,",
+     "start": 101.56,
+     "end": 105.18,
+     "heard": "Fluffy sheep jump on the hill"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 105.72,
+     "end": 107.72999999999999,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Baa baa in the meadow,",
+     "start": 108.34,
+     "end": 110,
+     "heard": "Ba ba in the meadow"
+    },
+    {
+     "text": "Baa baa by the tree,",
+     "start": 110.2,
+     "end": 111.54,
+     "heard": "Ba ba by the tree"
+    },
+    {
+     "text": "Little lambs are hopping round,",
+     "start": 111.74,
+     "end": 113.54,
+     "heard": "Little lambs are hopping round"
+    },
+    {
+     "text": "Happy as can be.",
+     "start": 113.78,
+     "end": 114.88,
+     "heard": "happy as can be"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 115.38,
+     "end": 117.94,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 118.36,
+     "end": 120.62,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Verse 5 - Horse",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 121.12,
+     "end": 124.4,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 124.92,
+     "end": 127.26,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Little horses run and play,",
+     "start": 127.26,
+     "end": 130.76,
+     "heard": "Little horses run and play"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 131.12,
+     "end": 133.32,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Neigh neigh in the morning,",
+     "start": 133.92,
+     "end": 135.52,
+     "heard": "Nay nay in the morning"
+    },
+    {
+     "text": "Neigh neigh in the breeze,",
+     "start": 135.74,
+     "end": 137.22,
+     "heard": "Nay nay in the breeze"
+    },
+    {
+     "text": "Running through the fields of green,",
+     "start": 137.48,
+     "end": 139.16,
+     "heard": "Running through the fields of green"
+    },
+    {
+     "text": "Under shady trees.",
+     "start": 139.16,
+     "end": 140.66,
+     "heard": "under shady trees"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 141,
+     "end": 143.58,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 144.16,
+     "end": 146.18,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Verse 6 - Dog",
+   "lines": [
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 146.56,
+     "end": 150.02,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 150.56,
+     "end": 152.7,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Little puppies wag their tails,",
+     "start": 152.7,
+     "end": 156.44,
+     "heard": "Little puppies wag their tails"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 156.86,
+     "end": 159.22,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Woof woof by the garden,",
+     "start": 159.52,
+     "end": 161.14,
+     "heard": "woof By woof the garden"
+    },
+    {
+     "text": "Woof woof by the gate,",
+     "start": 161.3,
+     "end": 162.84,
+     "heard": "woof by woof the gate"
+    },
+    {
+     "text": "Playing with their little friends,",
+     "start": 163.02,
+     "end": 164.8,
+     "heard": "Playing with their little friends"
+    },
+    {
+     "text": "Every day is great.",
+     "start": 164.8,
+     "end": 166.14,
+     "heard": "every day is great"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 166.56,
+     "end": 169.22,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 169.8,
+     "end": 171.96,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Final Chorus",
+   "lines": [
+    {
+     "text": "Clap your hands and sing along,",
+     "start": 172.56,
+     "end": 175.48,
+     "heard": "Clap your hands and sing along"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 176.04,
+     "end": 178.3,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Happy animals everywhere,",
+     "start": 179.28,
+     "end": 181.88,
+     "heard": "Happy animals everywhere"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 182.12,
+     "end": 184.88,
+     "heard": "E I E I O"
+    },
+    {
+     "text": "Wave goodbye to all our friends,",
+     "start": 184.96,
+     "end": 188.52,
+     "heard": "Wave goodbye to all our friends"
+    },
+    {
+     "text": "We'll come back again.",
+     "start": 188.82,
+     "end": 190.96,
+     "heard": "We'll come back again"
+    },
+    {
+     "text": "Old MacDonald had a farm,",
+     "start": 192.08,
+     "end": 194.82,
+     "heard": "Old MacDonald had a farm"
+    },
+    {
+     "text": "E-I-E-I-O!",
+     "start": 195.36,
+     "end": 198.88,
+     "heard": "E I E I O"
+    }
+   ]
+  },
+  {
+   "label": "Gentle Instrumental Outro",
+   "lines": []
+  }
+ ]
+}

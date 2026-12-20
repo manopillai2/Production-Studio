@@ -1,0 +1,405 @@
+{
+ "from": 0,
+ "to": 288.9,
+ "fps": 4,
+ "frames": 1156,
+ "rows": [
+  {
+   "key": "cs|mary (head) / set (manger58Baby)",
+   "frames": 5,
+   "max": 0.02755061139875063,
+   "at": 3.75,
+   "p": [
+    -0.28,
+    1.03,
+    -6.53
+   ],
+   "mesh": "m_mouth_inside",
+   "label": "manger58Baby @(-0.2,1.0,-6.5)",
+   "ranges": [
+    [
+     3,
+     4
+    ],
+    [
+     27.5,
+     27.75
+    ]
+   ]
+  },
+  {
+   "key": "self|teo (right forearm) / teo (torso)",
+   "frames": 4,
+   "max": 0.025364602394969415,
+   "at": 104.25,
+   "p": [
+    -1.19,
+    0.44,
+    -6.09
+   ],
+   "mesh": "m_g_Rightsleeve57 / m_g_tunic",
+   "label": "torso",
+   "ranges": [
+    [
+     104.25,
+     104.5
+    ],
+    [
+     203,
+     203
+    ],
+    [
+     231.25,
+     231.25
+    ]
+   ]
+  },
+  {
+   "key": "cs|teo (left forearm) / set (manger61_toy)",
+   "frames": 4,
+   "max": 0.023610025489924715,
+   "at": 103.75,
+   "p": [
+    -0.96,
+    0.4,
+    -6.15
+   ],
+   "mesh": "m_g_Leftsleeve57",
+   "label": "manger61_toy @(-1.0,0.4,-6.1)",
+   "ranges": [
+    [
+     51.25,
+     51.5
+    ],
+    [
+     103.75,
+     103.75
+    ],
+    [
+     121,
+     121
+    ]
+   ]
+  },
+  {
+   "key": "self|teo (left forearm) / teo (torso)",
+   "frames": 4,
+   "max": 0.016937053023890026,
+   "at": 110.25,
+   "p": [
+    -1.01,
+    0.21,
+    -6.15
+   ],
+   "mesh": "m_g_Leftsleeve57 / m_g_tunic",
+   "label": "torso",
+   "ranges": [
+    [
+     110,
+     110.25
+    ],
+    [
+     189.25,
+     189.5
+    ]
+   ]
+  },
+  {
+   "key": "self|pip (left forearm) / pip (torso)",
+   "frames": 3,
+   "max": 0.01925376912765827,
+   "at": 20.25,
+   "p": [
+    -10.47,
+    0.44,
+    2.91
+   ],
+   "mesh": "m_g_Leftsleeve57 / m_g_vest",
+   "label": "torso",
+   "ranges": [
+    [
+     20.25,
+     20.25
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     49.25,
+     49.25
+    ]
+   ]
+  },
+  {
+   "key": "cs|joseph (right shin) / set (manger61)",
+   "frames": 2,
+   "max": 0.020387525057351676,
+   "at": 84,
+   "p": [
+    0.31,
+    0.02,
+    -3.56
+   ],
+   "mesh": "m_g_tunic",
+   "label": "manger61 @(0.3,0.0,-3.8)",
+   "ranges": [
+    [
+     83.75,
+     84
+    ]
+   ]
+  },
+  {
+   "key": "self|pip (left hand) / pip (torso)",
+   "frames": 2,
+   "max": 0.01788132665989271,
+   "at": 20.25,
+   "p": [
+    -10.46,
+    0.39,
+    2.9
+   ],
+   "mesh": "m_Lefthand / m_g_vest",
+   "label": "torso",
+   "ranges": [
+    [
+     20.25,
+     20.25
+    ],
+    [
+     28,
+     28
+    ]
+   ]
+  },
+  {
+   "key": "self|ama (right forearm) / ama (torso)",
+   "frames": 2,
+   "max": 0.016218903320658513,
+   "at": 202.5,
+   "p": [
+    1.26,
+    0.63,
+    -6.71
+   ],
+   "mesh": "m_g_Rightsleeve57 / m_braid-1_1",
+   "label": "torso",
+   "ranges": [
+    [
+     201.75,
+     202.5
+    ]
+   ]
+  },
+  {
+   "key": "animal|manger58-cow (other) / ama (head)",
+   "frames": 1,
+   "max": 0.02886283414036683,
+   "at": 169,
+   "p": [
+    1.7,
+    0.91,
+    -6.74
+   ],
+   "mesh": "beastSkin / m_head",
+   "label": "head",
+   "ranges": [
+    [
+     169,
+     169
+    ]
+   ]
+  },
+  {
+   "key": "animal|ama (head) / manger58-cow (other)",
+   "frames": 1,
+   "max": 0.02805045507036,
+   "at": 169,
+   "p": [
+    1.73,
+    0.88,
+    -6.72
+   ],
+   "mesh": "m_RightLash / beastSkin",
+   "label": "other",
+   "ranges": [
+    [
+     169,
+     169
+    ]
+   ]
+  },
+  {
+   "key": "self|ama (right foot) / ama (left foot)",
+   "frames": 1,
+   "max": 0.02343354130310411,
+   "at": 168.75,
+   "p": [
+    1.44,
+    0.06,
+    -6.73
+   ],
+   "mesh": "m_Rightfoot / m_Leftfoot",
+   "label": "left foot",
+   "ranges": [
+    [
+     168.75,
+     168.75
+    ]
+   ]
+  },
+  {
+   "key": "self|ama (left foot) / ama (right foot)",
+   "frames": 1,
+   "max": 0.021996416781382123,
+   "at": 168.75,
+   "p": [
+    1.44,
+    0.05,
+    -6.71
+   ],
+   "mesh": "m_Leftfoot / m_Rightfoot",
+   "label": "right foot",
+   "ranges": [
+    [
+     168.75,
+     168.75
+    ]
+   ]
+  },
+  {
+   "key": "cc|mary (torso) / joseph (right hand)",
+   "frames": 1,
+   "max": 0.020885111762740816,
+   "at": 206.75,
+   "p": [
+    -0.17,
+    1.08,
+    -6.95
+   ],
+   "mesh": "m_veil / m_Righthand",
+   "label": "right hand",
+   "ranges": [
+    [
+     206.75,
+     206.75
+    ]
+   ]
+  },
+  {
+   "key": "cc|joseph (right hand) / mary (torso)",
+   "frames": 1,
+   "max": 0.018856810496118342,
+   "at": 206.75,
+   "p": [
+    -0.19,
+    1.07,
+    -6.92
+   ],
+   "mesh": "m_Righthand / m_g_robe",
+   "label": "torso",
+   "ranges": [
+    [
+     206.75,
+     206.75
+    ]
+   ]
+  },
+  {
+   "key": "cc|mary (left upperarm) / joseph (right hand)",
+   "frames": 1,
+   "max": 0.018096533906304352,
+   "at": 206.75,
+   "p": [
+    -0.18,
+    1.09,
+    -6.95
+   ],
+   "mesh": "m_g_Leftsleeve57 / m_Righthand",
+   "label": "right hand",
+   "ranges": [
+    [
+     206.75,
+     206.75
+    ]
+   ]
+  },
+  {
+   "key": "cs|teo (right foot) / set (manger61)",
+   "frames": 1,
+   "max": 0.01689483215796895,
+   "at": 94.5,
+   "p": [
+    -1.42,
+    0.03,
+    -4.31
+   ],
+   "mesh": "m_Rightfoot",
+   "label": "manger61 @(-1.4,0.0,-4.5)",
+   "ranges": [
+    [
+     94.5,
+     94.5
+    ]
+   ]
+  },
+  {
+   "key": "cc|joseph (right hand) / mary (left upperarm)",
+   "frames": 1,
+   "max": 0.015414961820760074,
+   "at": 206.75,
+   "p": [
+    -0.17,
+    1.06,
+    -6.94
+   ],
+   "mesh": "m_Righthand / m_g_Leftsleeve57",
+   "label": "left upperarm",
+   "ranges": [
+    [
+     206.75,
+     206.75
+    ]
+   ]
+  },
+  {
+   "key": "cc|ama (head) / joseph (left hand)",
+   "frames": 1,
+   "max": 0.015054323819760788,
+   "at": 109,
+   "p": [
+    0.95,
+    0.68,
+    -6.64
+   ],
+   "mesh": "m_scarf / m_Lefthand",
+   "label": "left hand",
+   "ranges": [
+    [
+     109,
+     109
+    ]
+   ]
+  },
+  {
+   "key": "cc|mary (left forearm) / joseph (right hand)",
+   "frames": 1,
+   "max": 0.015044571085456088,
+   "at": 101.5,
+   "p": [
+    0.01,
+    0.65,
+    -7.04
+   ],
+   "mesh": "m_g_Leftsleeve57 / m_Righthand",
+   "label": "right hand",
+   "ranges": [
+    [
+     101.5,
+     101.5
+    ]
+   ]
+  }
+ ]
+}

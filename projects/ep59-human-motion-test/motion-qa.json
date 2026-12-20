@@ -1,0 +1,7 @@
+{
+ "episode": 59,
+ "humanMotion": true,
+ "adapter": "humantest59",
+ "stage": "natural",
+ "notes": "Ep 59 Human Motion Test (low-res validation): the movement test film of the Human Motion System, stage HumanTest59 (setting.humanTest59). Adapter tools/checks/motion-qa/adapters/humantest59.mjs (adds the seated hip height and the picked-up objects)."
+}

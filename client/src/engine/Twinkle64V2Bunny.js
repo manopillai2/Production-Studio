@@ -35,7 +35,7 @@ export const SIT_H = 0.24; // PLAN.md 4 (CAST.md: measured)
 // coordinates (the nest kit at the origin, the V2 world rotated around it), so every V2 point below goes through K() (V2 frame -> kit frame: translate by -NC, rotate +30 deg; headings + 30).
 const K = (x, z) => { const dx = x - 8.0, dz = z + 0.45, c = Math.cos(Math.PI / 6), s = Math.sin(Math.PI / 6); return [dx * c + dz * s, -dx * s + dz * c]; };
 const KH = (h) => h + 30;
-export const BMARK = { BB: [...K(-2.4, -3.42), KH(0)], C_B: [...K(-0.12, 0.45), KH(-123)], BS: [0.30, -0.08, -90] }; // C_B: beside Teo's lens side at the LP0 stop (-0.5, 0.2), facing him; BS: the nest (kit)
+export const BMARK = { BB: [...K(-2.4, -3.42), KH(0)], C_B: [...K(-0.12, 0.45), KH(-123)], BS: [-0.42, -0.22, -90] }; // C_B: beside Teo's lens side at the LP0 stop (-0.5, 0.2), facing him; BS: the nest (kit)
 /** legs: [from, to, [[x, z], ...] route points after the start]; faces [[t, deg]]: where it turns to when still */
 export const LEGS = [
   [105.5, 113.5, [K(-1.7, -2.4), K(-0.9, -0.9), [BMARK.C_B[0], BMARK.C_B[1]]]], // wakes at 103.3 and hops out after them to the LP0 stop

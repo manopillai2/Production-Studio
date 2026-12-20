@@ -1,0 +1,170 @@
+{
+ "song": "Ringa Ringa Little Roses.mp3",
+ "duration": 129.96,
+ "tempo_bpm": 123,
+ "beat_s": 0.488,
+ "method": "faster-whisper small.en word times (verses 1, 3, 4, verse 2 lines 1-2); verse 2 lines 3-4 NOT recognised: estimated at the same ~4.1 s line spacing, confirmed by the loudness break at 54-57 s; UPDATE 17 Dec: verse 2 lines 3-4 re-timed from measured spectral-flux onsets (word-level not recognised): giggle ~47.5, wiggle ~48.3, touch ~49.0, ground ~50.0, stand 51.4, turn ~52.9, around ~53.8-54.4",
+ "sections": [
+  {
+   "label": "intro",
+   "start": 0,
+   "end": 7.5,
+   "type": "instrumental"
+  },
+  {
+   "label": "verse1",
+   "start": 7.7,
+   "end": 24,
+   "lines": [
+    {
+     "text": "Ringa ringa little roses",
+     "start": 7.7,
+     "end": 11.6
+    },
+    {
+     "text": "Tiny flowers, tiny noses",
+     "start": 12.8,
+     "end": 15.8
+    },
+    {
+     "text": "Clap your hands, one and two",
+     "start": 16.3,
+     "end": 19.8
+    },
+    {
+     "text": "Down we go, me and you!",
+     "start": 20.3,
+     "end": 23.8
+    }
+   ]
+  },
+  {
+   "label": "break1",
+   "start": 24,
+   "end": 39,
+   "type": "instrumental (15 s: a long dance/play stretch)"
+  },
+  {
+   "label": "verse2",
+   "start": 39.3,
+   "end": 55.5,
+   "lines": [
+    {
+     "text": "Ringa ringa round we go",
+     "start": 39.3,
+     "end": 43.2
+    },
+    {
+     "text": "Little footsteps, nice and slow",
+     "start": 43.5,
+     "end": 47.3,
+     "est": false
+    },
+    {
+     "text": "Giggle, wiggle, touch the ground",
+     "start": 47.5,
+     "end": 51.2,
+     "est": "onset-measured"
+    },
+    {
+     "text": "Stand back up and turn around!",
+     "start": 51.4,
+     "end": 55.4,
+     "est": "onset-measured"
+    }
+   ]
+  },
+  {
+   "label": "break2",
+   "start": 55.5,
+   "end": 70.5,
+   "type": "instrumental (15 s)"
+  },
+  {
+   "label": "verse3",
+   "start": 70.7,
+   "end": 87.2,
+   "lines": [
+    {
+     "text": "Ringa ringa butterflies",
+     "start": 70.7,
+     "end": 74.5
+    },
+    {
+     "text": "Pretty colors in the skies",
+     "start": 74.8,
+     "end": 78.8
+    },
+    {
+     "text": "Hold my hand and dance with me",
+     "start": 79.1,
+     "end": 82.9
+    },
+    {
+     "text": "Happy little friends are we!",
+     "start": 83.2,
+     "end": 87.2
+    }
+   ]
+  },
+  {
+   "label": "break3",
+   "start": 87.2,
+   "end": 90.5,
+   "type": "instrumental (short)"
+  },
+  {
+   "label": "verse4",
+   "start": 90.7,
+   "end": 110.2,
+   "lines": [
+    {
+     "text": "Ringa ringa little roses",
+     "start": 90.7,
+     "end": 94.9
+    },
+    {
+     "text": "Tiny flowers, tiny noses",
+     "start": 95.3,
+     "end": 99
+    },
+    {
+     "text": "Clap your hands, one and two",
+     "start": 99.3,
+     "end": 103.6
+    },
+    {
+     "text": "Down we go, me and you!",
+     "start": 104.1,
+     "end": 110.2
+    }
+   ]
+  },
+  {
+   "label": "outro",
+   "start": 110.2,
+   "end": 129.96,
+   "type": "gentle instrumental, fading"
+  }
+ ],
+ "beat_phase_s": 0.266,
+ "beat_phase_note": "spectral-flux onsets 7-24 s, beat 0.4876 s, concentration 0.69: beats at 0.266+k*0.4876",
+ "verse2_onsets_s": [
+  47.53,
+  48,
+  48.27,
+  48.53,
+  49.01,
+  49.26,
+  50.48,
+  50.72,
+  51.41,
+  51.92,
+  52.43,
+  52.9,
+  53.39,
+  53.79,
+  54.42,
+  54.9
+ ]
+}

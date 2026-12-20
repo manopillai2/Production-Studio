@@ -1,0 +1,10 @@
+{
+  "note": "Ep 64 v2 rig clip rows for assets (CAST-05): ama61 v3, pip61 v3, kitten, ep 62 ducks, plus the v1 rows. Paths relative to storage/media (served at /media/...). Stage loads by path; add the rows through the server/DB route before the first draft (builders do not touch the DB).",
+  "rows": [
+    { "id": "ama61v3", "kind": "rig", "path": "episode-61-cast/v3/ama61.glb", "bones": 71, "height_m": 1.15, "rig": "v3 (fingers, 40 morphs); stands behind the lane window sill (1.4, 0.6, -2.95), heading 0" },
+    { "id": "pip61v3", "kind": "rig", "path": "episode-61-cast/v3/pip61.glb", "bones": 71, "height_m": 1.00, "rig": "v3 (fingers, 40 morphs); stands on his bedroom floor y 1.85 at (11.72, -0.2), heading -90" },
+    { "id": "kitten61", "kind": "rig", "path": "episode-61-cast/kitten.glb", "height_m": 0.25, "rig": "ep 61 pet rig (Manger61Pets); NOT wired in the v2 cast module (cut order)" },
+    { "id": "duck62_mama", "kind": "rig", "path": "episode-62-cast/duck62_mama.glb", "rig": "ep 62 duck; NOT wired (cut order)" },
+    { "id": "duck62_duckling", "kind": "rig", "path": "episode-62-cast/duck62_duckling.glb", "rig": "ep 62 duckling x3; NOT wired (cut order)" }
+  ]
+}

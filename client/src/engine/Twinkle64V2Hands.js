@@ -91,15 +91,17 @@ export function solveHands(A, jobs, rest = 0.18, pen = null) { // pen(A, side) -
       p.multiplyScalar(1 / sum); n.normalize(); f.normalize(); c /= sum;
       const out = list.reduce((a, x) => max(a, x.elbowOut || 0), 0); // ep 61 fix 2: a job may ask for the elbow out to the side (hands low in front of a robe)
       const pole = A.pos(`${side}ForeArm`).sub(A.pos(`${side}Arm`)).normalize().add(A.dir(m * (0.35 + out), -0.25, -0.1));
+      const holdW = list.reduce((a, x) => (x.kind === 'hold' ? max(a, x.w) : a), 0); const held = holdW > 1e-3;
+      if (held) pole.lerp(A.dir(m * 0.12, -1, -0.55), min(1, holdW)); // v6b: a held hand: the elbow hangs down and a little back (never a sideways chicken wing), blended in with the hold
       const chain = [`${side}Arm`, `${side}ForeArm`, `${side}Hand`].map((b) => A.b[b]); const q0 = chain.map((b) => b.quaternion.clone()); // the arm before any IK (retries start from it)
       const solve = (pl) => { chain.forEach((b, i) => b.quaternion.copy(q0[i])); A.holder.updateMatrixWorld(true); reachPalm(A, side, m, p, n, f, top, pl);
-        for (let it = 0; it < 3 && top > 0.2 && A.body; it++) { const fc = forearmClear(A, side, m); if (fc.pen < 0.002) break; pl.addScaledVector(A.dir(m, 0, 0), 1.6 * min(1, fc.pen / 0.012)); reachPalm(A, side, m, p, n, f, top, pl); } };
+        for (let it = 0; it < 3 && !held && top > 0.2 && A.body; it++) { const fc = forearmClear(A, side, m); if (fc.pen < 0.002) break; pl.addScaledVector(A.dir(m, 0, 0), 1.6 * min(1, fc.pen / 0.012)); reachPalm(A, side, m, p, n, f, top, pl); } };
       solve(pole.clone());
       // 17 Dec (last clipping pass: forearms 2-6 cm in the vest / tunic / robe while carrying, laying, pointing; a sleeve in the big head):
       // the same section test as the Lab's arm clearance, after the IK; the palm stays on its point, the ELBOW swings out (pole), the
       // farther the deeper, and the best of the tries is kept (never a shorter reach, never a damped swing)
       // (out, then down, back, and down-in: a hand holding something beside the body may need its elbow lower rather than wider)
-      if (pen && top > 0.05) { const d0 = pen(A, side); if (d0 > 0.004) { let best = { d: d0, pl: null }, last = null;
+      if (pen && !held && top > 0.05) { /* a held hand keeps its hanging elbow */ const d0 = pen(A, side); if (d0 > 0.004) { let best = { d: d0, pl: null }, last = null;
         const dirs = [A.dir(m, -0.15, 0), V(0, -1, 0), A.dir(0, -0.3, -1), A.dir(-m * 0.5, -1, 0), A.dir(0, -0.2, 1)]; // final pass: last, FORWARD (a forearm across the chest, the elbow against the front of the robe: Mary 28.9)
         out: for (const dv of dirs) for (const k of [0.8, 1.6, 3.0]) { const pl = pole.clone().addScaledVector(dv, k); solve(pl.clone()); last = pl; const d = pen(A, side); if (d < best.d - 1e-4) best = { d, pl }; if (d < 0.003) break out; }
         if (best.pl !== last) solve(best.pl ? best.pl.clone() : pole.clone()); } }

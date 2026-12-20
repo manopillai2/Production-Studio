@@ -116,7 +116,7 @@ def on_surface(body, inner, out_dir, r):
     hit = bvh.ray_cast(Vector(inner), od)          # from inside the head outward: the head surface (from outside the ray met the ear first)
     return (hit[0] - od * r * 0.38) if hit[0] is not None else Vector(inner)
 
-def eye_parts(c, r, out_dir, lid_col, name):
+def eye_parts(c, r, out_dir, lid_col, name, cute=False):
     """a drawn eye at c (radius r) looking along out_dir: white, iris, pupil, glint, + the upper lid cap (basis open, shape key shut)"""
     objs = []; od = Vector(out_dir).normalized(); q = Vector((0, -1, 0)).rotation_difference(od)
     def sph(nm, cc, rr, sc, mat):
@@ -126,15 +126,24 @@ def eye_parts(c, r, out_dir, lid_col, name):
         o.data.materials.append(mat); o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = q; o.location = cc
         for p in me.polygons: p.use_smooth = True
         objs.append(o); return o
-    W = flat_mat(name + 'white', '#fbf8f2', 0.35); I = flat_mat(name + 'iris', '#3b2414', 0.3); P = flat_mat(name + 'pupil', '#0c0806', 0.2); G = flat_mat(name + 'glint', '#ffffff', 0.1)
+    W = flat_mat(name + 'white', '#fbf8f2', 0.35); I = flat_mat(name + 'iris', '#1f130d' if cute else '#3b2414', 0.15 if cute else 0.3); P = flat_mat(name + 'pupil', '#050303', 0.1 if cute else 0.2); G = flat_mat(name + 'glint', '#ffffff', 0.1)
     sph(name + '_white', Vector(c), r, (1.0, 0.55, 1.12), W)
-    sph(name + '_iris', Vector(c) + od * r * 0.42, r * 0.68, (1, 0.25, 1.08), I)
-    sph(name + '_pupil', Vector(c) + od * r * 0.52, r * 0.4, (1, 0.2, 1.1), P)
+    if cute:   # big round shiny dark eye: a large dark iris, a bigger glint high up and a small second sparkle low (CAST-08 drawn face)
+        sph(name + '_iris', Vector(c) + od * r * 0.42, r * 0.88, (1, 0.25, 1.08), I)
+        sph(name + '_pupil', Vector(c) + od * r * 0.55, r * 0.62, (1, 0.2, 1.1), P)
+    else:
+        sph(name + '_iris', Vector(c) + od * r * 0.42, r * 0.68, (1, 0.25, 1.08), I)
+        sph(name + '_pupil', Vector(c) + od * r * 0.52, r * 0.4, (1, 0.2, 1.1), P)
     up = q @ Vector((0, 0, 1)); side = q @ Vector((1, 0, 0))
-    sph(name + '_glint', Vector(c) + od * r * 0.6 + up * r * 0.32 - side * r * 0.22, r * 0.16, (1, 0.3, 1), G)
+    if cute:
+        sph(name + '_glint', Vector(c) + od * r * 0.66 + up * r * 0.36 - side * r * 0.26, r * 0.27, (1, 0.3, 1), G)
+        sph(name + '_glint2', Vector(c) + od * r * 0.64 - up * r * 0.34 + side * r * 0.3, r * 0.11, (1, 0.3, 1), G)
+    else:
+        sph(name + '_glint', Vector(c) + od * r * 0.6 + up * r * 0.32 - side * r * 0.22, r * 0.16, (1, 0.3, 1), G)
     # lid: a cap of a sphere 1.1 r over the eye, polar angle from the top 0..th; basis th 0.95 rad (open), key th 2.75 (shut)
     L = flat_mat(name + 'lid', lid_col, 0.6) if isinstance(lid_col, str) else lid_col
     def lidverts(th):
+        th = th if not cute or th > 2 else 0.62
         out = []
         for i in range(10):
             a = th * min(i, 8) / 8
@@ -211,66 +220,99 @@ def build(kind):
                  'EarL': (hp((0.12, -1.02, 1.25)), hp((0.38, -1.02, 1.21)), 'Head'), 'EarR': (hp((-0.12, -1.02, 1.25)), hp((-0.38, -1.02, 1.21)), 'Head')}
         brk = (1.0, -0.15, 0.55, 0.035, 0.33, 0.92)       # zc, yc, ly, amp, norm, wsz
         wsz = 1.0
-    elif fam in ('lamb', 'cloud', 'ewe', 'berry', 'flock'):
-        ewe = fam in ('ewe', 'berry', 'flock'); berry = fam == 'berry'; flock = fam == 'flock'; BZ = 0.06 if ewe else 0.0
-        ob, mb = mball(kind, 0.0075 * SCL)
-        ell(mb, (0, 0.03, 0.27 + BZ), (0.115 * (1.08 if ewe else 1), 0.19 * (1.08 if ewe else 1), 0.105 * (1.1 if ewe else 1)))
-        rng = np.random.default_rng(7 if not ewe else 17); wool = []
-        for _ in range(170 if not ewe else 120):
+    elif fam in ('ewe', 'berry', 'flock'):
+        ewe = True; berry = fam == 'berry'; flock = fam == 'flock'; BZ = 0.06 if ewe else 0.0
+        ob, mb = mball(kind, 0.0062 * SCL)
+        # v4 CUTE (19 Dec): a round cloud body of many big overlapping curly tufts, a bigger head, a fluffy forehead fringe, a soft round muzzle,
+        # big round eyes, short thick legs with small dark hooves, a woolly tail. Leg points, bone heads / tails and body centre are UNCHANGED (gait).
+        ell(mb, (0, 0.03, 0.27 + BZ), (0.125, 0.20, 0.115))
+        rng = np.random.default_rng(17); wool = []
+        for _ in range(340):
             u = rng.normal(size=3); u /= np.linalg.norm(u)
-            if u[2] < -0.55: continue
-            if ewe:   # big overlapping tufts on a slightly wider shell: a scalloped cloud silhouette
-                c = (u[0] * 0.158, 0.03 + u[1] * 0.235, 0.27 + BZ + u[2] * 0.135); rr = rng.uniform(0.048, 0.066)
-            else:
-                c = (u[0] * 0.125, 0.03 + u[1] * 0.2, 0.27 + BZ + u[2] * 0.115); rr = rng.uniform(0.028, 0.04)
+            if u[2] < -0.5: continue
+            if u[1] < -0.55 and u[2] > -0.1: u[1] *= 0.6; u /= np.linalg.norm(u)     # fewer wool balls ahead of the shoulder (the head stays clear)
+            c = (u[0] * 0.176, 0.03 + u[1] * 0.246, 0.27 + BZ + u[2] * 0.152); rr = rng.uniform(0.036, 0.054)
             ball(mb, c, rr); wool.append(c)
-        cap(mb, (0, -0.13, 0.30 + BZ), (0, -0.19, 0.36 + BZ), 0.06)
-        for _ in range(16 if not ewe else 22):
-            a = rng.uniform(0, 2 * math.pi); ball(mb, (0.05 * math.cos(a), -0.16 + 0.03 * math.sin(a), 0.34 + BZ + rng.uniform(-0.02, 0.03)), 0.042 * (1.1 if ewe else 1))
-        ell(mb, (0, -0.235, 0.385 + BZ), (0.052, 0.065, 0.055)); ell(mb, (0, -0.29 - (0.02 if ewe else 0), 0.36 + BZ), (0.034, 0.045 * (1.3 if ewe else 1), 0.034))
-        for k in range(6 if not ewe else 12): ball(mb, (rng.uniform(-0.035, 0.035), -0.205 + rng.uniform(-0.025, 0.02), 0.435 + BZ + rng.uniform(-0.01, 0.025)), 0.022 * (1.15 if ewe else 1.75))   # wool topknot between the ears
-        for s in (1, -1): cap(mb, (s * 0.04, -0.22, 0.4 + BZ), (s * 0.075, -0.22, 0.395 + BZ), 0.012); ell(mb, (s * 0.105, -0.215, 0.385 + BZ - (0.012 if ewe else 0)), (0.055 if ewe else 0.04, 0.014 if ewe else 0.012, 0.03 if ewe else 0.019))
+        # soft curly collar (ruff) round the neck, so the head sits in a cloud
+        for k in range(26):
+            a = 2 * math.pi * k / 26; ball(mb, (0.062 * math.cos(a), -0.155 + 0.03 * math.sin(a), 0.335 + BZ + 0.05 * math.sin(a + 0.6) * 0.5), 0.046)
+        cap(mb, (0, -0.13, 0.30 + BZ), (0, -0.19, 0.36 + BZ), 0.065)
+        HB = 1.42                                                          # a slightly larger head
+        ell(mb, (0, -0.238, 0.385 + BZ), (0.052 * HB, 0.060 * HB, 0.054 * HB))                              # skull (rounder)
+        ell(mb, (0, -0.292, 0.357 + BZ), (0.036 * HB, 0.040 * HB, 0.031 * HB))                              # soft rounded muzzle
+        for s in (1, -1): ball(mb, (s * 0.034, -0.272, 0.352 + BZ), 0.027)                                  # round cheeks
+        # forehead fringe: a fluffy curly tuft sitting above and slightly ahead of the eyes, plus a topknot
+        for k in range(15): ball(mb, (rng.uniform(-0.042, 0.042), -0.250 + rng.uniform(-0.02, 0.012), 0.452 + BZ + rng.uniform(-0.012, 0.032)), rng.uniform(0.022, 0.032))
+        for dx in (-0.03, 0.0, 0.03): ball(mb, (dx, -0.285 + abs(dx) * 0.7, 0.452 + BZ - abs(dx) * 0.4), 0.021)
+        for s in (1, -1):   # drooping rounded ears (a short thick base capsule + a big soft paddle)
+            cap(mb, (s * 0.045, -0.225, 0.405 + BZ), (s * 0.082, -0.225, 0.395 + BZ), 0.017); ell(mb, (s * 0.128, -0.222, 0.372 + BZ), (0.082, 0.021, 0.050))
         F = [(0.065, -0.12, 0.22 + BZ), (0.065, -0.115, 0.15 + BZ * 0.4), (0.065, -0.12, 0.09), (0.065, -0.115, 0.03), (0.065, -0.122, 0.0)]
         R = [(0.065, 0.14, 0.24 + BZ), (0.07, 0.10, 0.16 + BZ * 0.4), (0.065, 0.17, 0.10), (0.065, 0.155, 0.03), (0.065, 0.148, 0.0)]
         for s in (1, -1):
             f = [(s * x, y, z) for x, y, z in F]; r = [(s * x, y, z) for x, y, z in R]
-            chain(mb, f, [0.03, 0.017, 0.015, 0.014]); chain(mb, r, [0.035, 0.018, 0.015, 0.014])
+            chain(mb, f, [0.036, 0.027, 0.025, 0.024]); chain(mb, r, [0.040, 0.029, 0.026, 0.024])        # short thick legs (the points are the old ones)
             for leg in (f, r):
                 g = leg[-1]
-                for c in (1, -1): ell(mb, (g[0] + c * 0.008, g[1] - 0.005, 0.012), (0.01, 0.017, 0.014))
+                for c in (1, -1): ell(mb, (g[0] + c * 0.009, g[1] - 0.006, 0.013), (0.011, 0.019, 0.015))
             A['F' + ('L' if s > 0 else 'R')] = f; A['R' + ('L' if s > 0 else 'R')] = r
         T = [(0, 0.21, 0.3 + BZ), (0, 0.245, 0.25 + BZ), (0, 0.255, 0.2 + BZ)]
-        chain(mb, T, [0.03, 0.025]); ball(mb, T[-1], 0.03)
-        body = to_mesh(ob, 30000)
-        if fam == 'cloud': face_c, leg_c, ear_c, muz_c = '#5b4540', '#5b4540', '#6a504a', '#3a2c28'
-        elif berry: face_c, leg_c, ear_c, muz_c = '#3b2e2a', '#2b2a31', '#4d3a35', '#54443f'
-        elif flock: face_c, leg_c, ear_c, muz_c = '#bfa09c', '#9b8480', '#c9a3a0', '#9c7f7c'
-        elif ewe: face_c, leg_c, ear_c, muz_c = '#e6d3c6', '#e2cdbc', '#ebcdbe', '#b99e92'
-        else: face_c, leg_c, ear_c, muz_c = '#e2cdb4', '#e2cdb4', '#e7c9b8', '#4a3630'
+        chain(mb, T, [0.03, 0.025]); ball(mb, T[-1], 0.048); ball(mb, (0.018, 0.262, 0.215 + BZ), 0.034); ball(mb, (-0.018, 0.262, 0.215 + BZ), 0.034); ball(mb, (0, 0.27, 0.235 + BZ), 0.034)   # tiny woolly pom-pom tail
+        body = to_mesh(ob, 40000)
+        ymin = min(v.co.y for v in body.data.vertices) / SCL; print('YMIN', ymin)
+        # curly tuft bumps: push the wool outward in rounded Voronoi cells (clouds of curls); not on the face, ears, legs or hooves
+        me_ = body.data; me_.calc_normals() if hasattr(me_, 'calc_normals') else None
+        for v in me_.vertices:
+            x, y, z = v.co / SCL
+            w = sm01((y + 0.205) / 0.05) * sm01((z - 0.19) / 0.06) + sm01((z - 0.43) / 0.02) * sm01((0.05 - abs(x)) / 0.02) * sm01((-0.2 - y) / 0.02) * 0.6
+            if w <= 0.0: continue
+            d = noise.voronoi(Vector((x * 24 + 11, y * 24, z * 24)))[0][0]
+            v.co = v.co + v.normal * (0.0105 * SCL * min(1.0, w) * (sm01(1.0 - d / 0.85) - 0.35))
+        if berry: face_c, leg_c, ear_c, muz_c, nose_c = '#7a5a4c', '#6b5045', '#7a5a4c', '#8a6a5c', '#e58f9c'
+        elif flock: face_c, leg_c, ear_c, muz_c, nose_c = '#f4dccf', '#f2dcd0', '#f4dccf', '#f2cfc6', '#f08fa0'
+        else: face_c, leg_c, ear_c, muz_c, nose_c = '#f3dccd', '#f1d9cc', '#f4dccf', '#f2cfc6', '#f08fa0'
+        EARIN = '#f4b4be'
         def col(p):
             x, y, z = p
             if z > 0.1: z = z - BZ * sm01((z - 0.1) / 0.1)
-            if z < 0.03: return hexc('#15151a' if berry else '#2c221f')
-            if y < (-0.31 if ewe else -0.285) and z < 0.38: return hexc(muz_c)
-            if y < -0.205 and z < 0.42 and abs(x) < 0.06: return hexc(face_c)
-            if abs(x) > (0.095 if ewe else 0.07) and y < -0.19 and y > -0.25 and z > 0.37: return hexc(ear_c)
+            if z < 0.034: return hexc('#2a1d1a')                                                   # small dark hooves
+            if ((x / 0.028) ** 2 + ((z - 0.332) / 0.020) ** 2 < 1.0) and y < ymin + 0.03: return hexc(nose_c)          # rosy-pink nose (round)
+            if y < ymin + 0.07 and abs(x) < 0.05:                                                    # tiny smile: a soft dark curve under the nose
+                sm = 0.318 - 0.0 - 0.014 * (1 - (x / 0.034) ** 2) if abs(x) < 0.034 else 9
+                if abs(z - (0.306 + 0.0 + 0.012 * (abs(x) / 0.034) ** 2)) < 0.0035 and abs(x) < 0.034: return hexc('#5a2f33')
+            if y < -0.31 and z < 0.385: return hexc(muz_c)
+            if abs(x) > 0.07 and y < -0.185 and y > -0.262 and z > 0.31:                              # ears: a soft pink inner (oval) with a brown / cream rim
+                return hexc(EARIN) if (y < -0.222 and ((abs(x) - 0.130) / 0.056) ** 2 + ((z - 0.372) / 0.030) ** 2 < 1.0) else hexc(ear_c)
+            fw = sm01((0.085 - abs(x)) / 0.02) * sm01((-0.205 - y) / 0.02) * sm01((0.465 - z) / 0.03) * sm01((z - 0.285) / 0.02)       # the face patch, soft edges
+            if fw > 0.5: return hexc(face_c)
             if z < 0.2 and (abs(y + 0.12) < 0.05 or abs(y - 0.14) < 0.06) and z < 0.17: return hexc(leg_c)
-            if berry:    # charcoal wool (about #24252B) with cool silver tips on the outer curls
-                n = noise.noise(Vector((x * 38 + 3, y * 38, z * 38))) + 0.5 * noise.noise(Vector((x * 110 + 7, y * 110, z * 110)))
-                base = hexc('#26272d'); tip = hexc('#4b505e'); sil = hexc('#727889')
-                if n > 0.72: return sil
-                if n > 0.30: return mixc(base, tip, (n - 0.30) / 0.42)
-                return mixc(hexc('#1f2025'), base, max(0.0, min(1.0, (n + 0.6) / 0.9)))
-            if flock:    # cream-white tufts with warm grey shade between them
-                n = noise.noise(Vector((x * 38 + 5, y * 38, z * 38))) + 0.4 * noise.noise(Vector((x * 100 + 2, y * 100, z * 100)))
-                return mixc(hexc('#cfc6b4'), hexc('#faf5e8'), max(0.0, min(1.0, (n + 0.55) / 0.95)))
-            return hexc('#f9f6ee') if ewe else hexc('#f3ebda')
-        painter(body, col); nimg = normal_tex(kind + '_wool', 'wool', seed=9 if not ewe else 21); mat = coat_mat(kind + '_wool', nimg, 0.8, 0.92)
-        if berry: mat = coat_mat(kind + '_wool', nimg, 0.9, 0.95)
+            n = noise.noise(Vector((x * 22 + 3, y * 22, z * 22))) * 0.8 + 0.35 * noise.noise(Vector((x * 70 + 7, y * 70, z * 70)))
+            t = max(0.0, min(1.0, (n + 0.55) / 1.1))
+            if berry:    # warm soft charcoal-brown wool with silver-lavender highlights on the curls
+                return mixc(mixc(hexc('#4a3c3c'), hexc('#62504f'), t), hexc('#a8969e'), max(0.0, (t - 0.8) / 0.2) * 0.3)
+            return mixc(hexc('#efe6d4'), hexc('#fffaee'), t)       # creamy white wool, warm shade in the curls
+        painter(body, col)
+        # cavity shading: darker in the folds between tufts, lighter on the curl tops, so the wool reads as clouds even under flat white light
+        import bmesh as _bm
+        bmx = _bm.new(); bmx.from_mesh(body.data); bmx.verts.ensure_lookup_table()
+        P0 = [v.co.copy() for v in bmx.verts]; Pc = P0
+        for _ in range(4):
+            Pn = []
+            for v in bmx.verts:
+                nb = [Pc[e.other_vert(v).index] for e in v.link_edges]
+                Pn.append(sum(nb, Vector()) / len(nb) if nb else Pc[v.index])
+            Pc = Pn
+        ca = body.data.color_attributes['Col']
+        for v in bmx.verts:
+            cav = (v.normal.dot(P0[v.index] - Pc[v.index])) / (0.007 * SCL)           # > 0 convex (curl top), < 0 concave (fold)
+            cc = max(-1.0, min(1.0, cav)); k = 1.0 + 0.40 * cc if v.co.z > 0.07 * SCL else 1.0
+            c0 = ca.data[v.index].color; tint = hexc('#b4a3aa') if berry else hexc('#fff6e6'); m = max(0.0, cc) * 0.30 if v.co.z > 0.07 * SCL else 0.0
+            ca.data[v.index].color = (c0[0] * k * (1 - m) + tint[0] * m, c0[1] * k * (1 - m) + tint[1] * m, c0[2] * k * (1 - m) + tint[2] * m, 1.0)
+        bmx.free()
+        nimg = normal_tex(kind + '_wool', 'wool', seed=21); mat = coat_mat(kind + '_wool', nimg, 0.3, 0.9)
         eyes = []
         for s, nm in ((1, 'L'), (-1, 'R')):
-            od = (s * 0.5, -0.82, 0.2); er = 0.032 if berry else 0.027   # Berry: big round eyes
-            eyes += eye_parts(on_surface(body, S((s * 0.012, -0.25, 0.39 + BZ)), od, er * SCL), er * SCL, od, ('#34323a' if berry else ('#e2cdb4' if not ewe else '#e2cdbc')), 'eye' + nm)
+            od = (s * 0.62, -0.78, 0.12); er = 0.041
+            eyes += eye_parts(on_surface(body, S((s * 0.024, -0.255, 0.388 + BZ)), od, er * SCL), er * SCL, od, ('#7a5a4c' if berry else '#f2dcd0'), 'eye' + nm, cute=True)
         bones = {'Hips': ((0, 0.17, 0.27), (0, 0.04, 0.27), None), 'Spine': ((0, 0.04, 0.27), (0, -0.07, 0.28), 'Hips'), 'Chest': ((0, -0.07, 0.28), (0, -0.14, 0.3), 'Spine'),
                  'Neck': ((0, -0.14, 0.3), (0, -0.2, 0.37), 'Chest'), 'Head': ((0, -0.2, 0.37), (0, -0.3, 0.38), 'Neck'), 'Jaw': ((0, -0.24, 0.355), (0, -0.315, 0.345), 'Head'),
                  'EarL': ((0.04, -0.22, 0.4), (0.14, -0.22, 0.385), 'Head'), 'EarR': ((-0.04, -0.22, 0.4), (-0.14, -0.22, 0.385), 'Head')}
@@ -501,8 +543,9 @@ def build(kind):
     for nm in segs: body.vertex_groups.new(name=nm)
     sz = wsz * SCL
     for v in body.data.vertices:
-        p = v.co; ds = sorted(((dseg(p, *segs[nm]), nm) for nm in segs))[:3]
-        ws = [(1 / (d + 0.01 * sz) ** 5, nm) for d, nm in ds]; s_ = sum(w for w, _ in ws)
+        p = v.co; sheep = fam in ('ewe', 'berry', 'flock')
+        ds = sorted(((dseg(p, *segs[nm]), nm) for nm in segs))[:(4 if sheep else 3)]
+        ws = [(1 / (d + (0.16 if sheep else 0.01) * sz) ** (2.2 if sheep else 5), nm) for d, nm in ds]; s_ = sum(w for w, _ in ws)   # sheep: softer blend = no wool tear at the shoulder when a leg swings
         for w, nm in ws:
             if w / s_ > 0.02: body.vertex_groups[nm].add([v.index], w / s_, 'REPLACE')
     zc, yc, ly, amp, norm, _ = brk; zc, yc, ly, amp, norm = zc * SCL, yc * SCL, ly * SCL, amp * SCL, norm * SCL

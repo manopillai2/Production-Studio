@@ -30,7 +30,7 @@ import { faceWeights, applyFace, exprAt, singMouth } from './Twinkle64V2Face.js'
 import { Gaze64 } from './Twinkle64V2Gaze.js';
 import { buildGifts, GiftTracks } from './Twinkle64V2Props.js';
 import { Twinkle64Bunny, BMARK } from './Twinkle64V2Bunny.js';
-import { CAST_V2, NAMES_V2, MARKS_V2, LAMPS as LAMPS_V2, RAISE_AT, specsV2, prepareSpecV2, buildV2Cast, updateV2Cast, afterHandsV2, contactsV2 } from './Twinkle64V2Cast.js';
+import { CAST_V2, NAMES_V2, MARKS_V2, SIT_T, SIT_D, LAMPS as LAMPS_V2, RAISE_AT, HOLD_WIN, COUPLE_OFF, specsV2, prepareSpecV2, buildV2Cast, updateV2Cast, afterHandsV2, contactsV2 } from './Twinkle64V2Cast.js';
 import { worldToKit, kitToWorld } from './Twinkle64V2Set.js';
 import { TEX } from './Twinkle64Tex.js';
 import { STAR as STAR1, MOON as MOON1 } from './Twinkle64Sky.js';
@@ -49,7 +49,7 @@ export const END = 252; // song 251.76 s
 // ------------------------------------------------------------------ the cast (chars/CAST.md: MEASURED values replace these when the builder has written it)
 // [name, file candidates (media-relative; the first that loads), height, headRatio, build, armOut deg, armClear margin]
 export const CAST = CAST_V2;
-export const NAMES = NAMES_V2; const CORE = ['teo', 'granny']; // the singer and the lamplighter get the full look / layers / face machinery; Ama and Pip are window people (Lab body + wave clips)
+export const NAMES = NAMES_V2; const CORE = ['teo', 'granny', 'grandpa']; // the singer and the lamplighter get the full look / layers / face machinery; Ama and Pip are window people (Lab body + wave clips)
 export const SECONDARY = { gain: 2.2, freq: 1.35, zeta: 0.24 }; // the Lab's cloth springs
 
 // ------------------------------------------------------------------ the world (PLAN.md 5; the set's marks win when it has them)
@@ -112,22 +112,32 @@ export function timelines(m, seatTop = SEAT_TOP) {
 
 // look keys [t, target, weight, ease s]: a person | 'bunny' | 'star' | 'moon' | 'cb' | 'lights' | 'fstar' | 'light:F1..F3' | 'cup' | 'lantern' | 'clock' | 'hand:Left|Right' | 'camera' | [x, y, z] | null (let go)
 export const LOOK = {
-  teo: [[0, 'granny', 0.7, 0.5], [1.2, 'camera', 0.9, 0.5], [1.9, 'camera', 0.85, 0.4], [2.4, null, 0, 0.6], [8.4, 'star', 0.85, 0.7], [9.6, null, 0, 0.4], [10.9, 'granny', 0.8, 0.5], [11.52, 'camera', 0.7, 0.6], [15.62, 'camera', 0.9, 0.5], [17.22, 'camera', 0.7, 0.5],
-    [20.5, 'camera', 0.8, 0.8], [20.9, 'camera', 0.6, 0.4], [23.28, 'camera', 0.85, 0.5], [28.0, 'camera', 0.7, 0.6], [29.52, 'granny', 0.8, 0.7], [35.04, 'lensUp', 0.85, 0.7], [38.0, 'camera', 0.7, 0.6], [40.3, 'camera', 0.5, 0.4], [41.6, 'camera', 0.8, 0.5], [44.8, 'camera', 0.85, 0.3], [45.6, 'camera', 0.8, 0.5], [47.6, 'bunny', 0.9, 0.5], [48.4, 'camera', 0.5, 0.5], [49.2, null, 0, 0.6],
-    [55.0, 'bunny', 0.6, 0.5], [58.8, 'bunny', 0.15, 0.4], [62.5, 'bunny', 0.8, 0.4], [63.6, 'bunny', 0.9, 0.4], [65.56, 'camera', 0.9, 0.3], [67.3, 'camera', 0.7, 0.5], [75.52, 'bunny', 0.9, 0.6], [86.8, 'bunny', 0.8, 0.5], [88.0, 'camera', 0.8, 0.6], [91.48, 'camera', 0.8, 0.5], [93.6, 'camera', 0.7, 0.5], [96.4, 'camera', 0.8, 0.6], [97.4, 'camera', 0.9, 0.4], [98.4, null, 0, 0.6], [100.8, 'bunny', 0.8, 0.5], [102.0, null, 0, 0.6],
-    [104.0, 'bunny', 0.8, 0.6], [110.3, null, 0, 0.4], [112.0, null, 0, 0.4], [115.6, 'camera', 0.8, 0.5], [116.8, 'camera', 0.8, 0.4], [117.9, 'camera', 0.8, 0.4], [126.6, 'camera', 0.7, 0.5], [128.6, 'camera', 0.8, 0.6], [131.36, 'camera', 0.9, 0.4], [134.0, 'camera', 0.9, 0.3], [135.2, 'camera', 0.85, 0.4], [138.24, 'camera', 0.8, 0.5], [141.6, 'light:F1', 0.9, 0.3],
-    [143.4, 'light:F2', 0.9, 0.2], [143.62, 'light:F3', 0.9, 0.2], [144.8, 'camera', 0.8, 0.6], [146.72, 'camera', 0.85, 0.6], [149.9, 'camera', 0.85, 0.6], [150.8, null, 0, 0.6], [159.9, 'bunny', 0.9, 0.5], [170.0, 'bunny', 0.9, 0.6],
-    [177.4, 'camera', 0.8, 0.4], [179.32, 'camera', 0.8, 0.4], [187.82, 'camera', 0.9, 0.5], [188.7, 'camera', 0.8, 0.4], [189.6, 'bunny', 0.85, 0.7], [198.2, null, 0, 0.4], [199.0, 'bunny', 0.9, 0.5], [200.8, 'bunny', 0.8, 0.5], [201.18, 'camera', 0.6, 0.6],
-    [204.08, 'camera', 0.9, 0.4], [206.0, 'camera', 0.8, 0.5], [209.27, 'camera', 0.7, 0.5], [211.82, 'camera', 0.9, 0.4], [213.0, 'bunny', 0.8, 0.4], [215.0, 'bunny', 0.7, 0.6], [217.2, 'bunny', 0.85, 0.6], [230.22, 'bunny', 0.85, 0.3], [231.9, 'bunny', 0.9, 0.5], [234.76, 'camera', 0.8, 0.4], [236.6, null, 0, 0.8]],
-  granny: [[0, 'teo', 0.8, 0.5], [0.8, 'teo', 0.8, 0.5], [2.3, 'teo', 0.9, 0.5], [47.0, 'bunny', 0.7, 0.6], [49.6, 'teo', 0.8, 0.8], [65.0, null, 0, 0.8], [78.5, 'bunny', 0.7, 0.8], [98.0, 'teo', 0.85, 0.5],
-    [115.4, 'lights', 0.7, 0.8], [138.0, 'teo', 0.85, 0.6], [168.6, 'teo', 0.85, 0.5], [174.6, 'teo', 0.6, 0.8], [186.0, 'teo', 0.6, 0.8], [190.0, 'teo', 0.8, 0.8], [196.2, 'teo', 0.8, 0.5], [198.6, 'teo', 0.9, 0.4], [205.3, 'teo', 0.7, 0.6], [208.0, 'teo', 0.85, 0.7],
-    [237.04, 'teo', 0.9, 0.6], [243.4, 'teo', 0.9, 0.4], [247.0, 'teo', 0.8, 0.7]],
+  // perf4 (user 18 Dec item 13, PLAN-V4 sky grammar): Teo is the singer of the whole song and LOOKS AT what the line names: the faint star / star (L0, L3, 201-212),
+  // the moon (L5 and the shooting star walk 50-52.6), the clouds (71.5, 'cb' the cloud boat), the lamps and lights (L10-L15), the cloud of white (174.6), the
+  // moonlight (186), the wishes to the star (206-212) and the sky until he sleeps (224.5-236). Between the sky lines: Granny / the bunny as before.
+  teo: [[0, 'granny', 0.7, 0.5], [1.8, null, 0, 0.6], [8.4, 'star', 0.9, 0.7], [11.3, 'star', 0.9, 0.5], [23.0, 'star', 0.85, 0.5], [29.52, 'granny', 0.8, 0.7], [34.6, 'star', 0.9, 0.6], [40.9, 'granny', 0.8, 0.6], [47.0, null, 0, 0.5],
+    [49.6, 'star', 0.9, 0.6], [52.9, null, 0, 0.5], [55.0, 'bunny', 0.6, 0.5], [58.8, 'bunny', 0.15, 0.4], [62.5, 'bunny', 0.8, 0.4], [63.6, 'moon', 0.9, 0.5], [69.4, 'cb', 0.9, 0.5], [75.0, 'bunny', 0.9, 0.6], [86.8, 'bunny', 0.8, 0.5], [88.0, null, 0, 0.6], [93.0, 'star', 0.7, 0.6], [98.0, null, 0, 0.6],
+    [100.8, 'bunny', 0.8, 0.5], [102.0, null, 0, 0.6], [104.0, 'bunny', 0.8, 0.6], [110.3, null, 0, 0.4], [115.2, 'lights', 0.85, 0.5], [138.0, null, 0, 0.5],
+    [141.6, 'light:F1', 0.9, 0.3], [143.25, 'light:F2', 0.9, 0.2], [143.62, 'light:F3', 0.9, 0.2], [145.0, 'lights', 0.8, 0.6], [150.8, null, 0, 0.6], [159.9, 'bunny', 0.9, 0.5], [170.0, 'bunny', 0.9, 0.6],
+    [174.4, 'cb', 0.9, 0.5], [180.0, 'star', 0.8, 0.5], [185.7, 'moon', 0.9, 0.5], [191.5, 'bunny', 0.85, 0.7], [198.2, null, 0, 0.4], [199.0, 'bunny', 0.9, 0.5], [200.8, 'star', 0.9, 0.5],
+    [212.3, 'bunny', 0.8, 0.4], [217.2, 'bunny', 0.85, 0.6], [218.0, 'star', 0.8, 0.6], [224.3, 'bunny', 0.9, 0.5], [230.6, 'star', 0.85, 0.7], [236.6, null, 0, 0.8]],
+  // v5 (PLAN-V5 participation table): the elders follow Teo's joy: they look at him, at the sky objects he sings to, at the lamps, the door and the bunny, and at EACH OTHER (heads <= 60 deg, eyes the rest)
+  granny: [[0, 'teo', 0.8, 0.5], [5.0, 'lamp:L1', 0.7, 0.6], [6.5, 'grandpa', 0.8, 0.7], [8.2, 'teo', 0.7, 0.6], [10.0, 'star', 0.75, 0.7], [15.2, 'star', 0.7, 0.5], [16.0, 'grandpa', 0.85, 0.6], [18.5, 'teo', 0.8, 0.6], [24.0, 'teo', 0.8, 0.6], [28.0, 'grandpa', 0.8, 0.7], [30.5, 'teo', 0.8, 0.6], [33.0, 'grandpa', 0.85, 0.7], [36.0, 'star', 0.75, 0.7], [41.0, 'teo', 0.8, 0.6], [44.0, 'teo', 0.85, 0.5],
+    [47.0, 'bunny', 0.7, 0.6], [50.3, 'star', 0.7, 0.6], [51.8, 'grandpa', 0.8, 0.6], [55.0, 'grandpa', 0.8, 0.6], [57.0, 'teo', 0.8, 0.6], [63.8, 'moon', 0.7, 0.7], [67.3, 'grandpa', 0.8, 0.6], [69.6, 'cb', 0.7, 0.7], [75.5, 'bunny', 0.75, 0.7], [79.7, 'grandpa', 0.8, 0.6], [81.5, 'bunny', 0.75, 0.6], [87.5, 'teo', 0.8, 0.6], [91.0, 'grandpa', 0.85, 0.6], [98.0, 'teo', 0.8, 0.6], [100.0, 'grandpa', 0.85, 0.6], [103.2, 'bunny', 0.75, 0.6], [106.0, 'teo', 0.8, 0.6],
+    [111.0, 'lamp:LP0', 0.7, 0.6], [118.0, 'teo', 0.8, 0.6], [121.5, 'lamp:LP0', 0.7, 0.6], [124.0, 'teo', 0.8, 0.6], [127.4, 'door', 0.8, 0.5], [131.5, 'grandpa', 0.85, 0.6], [134.0, 'lights', 0.75, 0.6], [138.0, 'teo', 0.8, 0.6], [141.8, 'lights', 0.8, 0.5], [146.7, 'grandpa', 0.85, 0.7], [150.0, 'teo', 0.8, 0.6], [159.9, 'bunny', 0.7, 0.6], [162.4, 'teo', 0.8, 0.6], [168.6, 'grandpa', 0.85, 0.6], [172.0, 'teo', 0.8, 0.6], [174.6, 'cb', 0.7, 0.7], [180.0, 'star', 0.7, 0.6], [185.9, 'moon', 0.7, 0.7], [191.8, 'grandpa', 0.85, 0.7], [198.0, 'teo', 0.8, 0.6], [201.0, 'star', 0.75, 0.7],
+    [207.0, 'lights', 0.75, 0.6], [210.0, 'grandpa', 0.8, 0.6], [211.6, 'door', 0.8, 0.5], [216.3, 'grandpa', 0.85, 0.6], [218.5, 'star', 0.7, 0.6], [224.0, 'teo', 0.8, 0.6], [228.2, 'grandpa', 0.85, 0.6], [237.04, 'teo', 0.9, 0.6], [240.5, 'grandpa', 0.9, 0.6], [243.9, 'star', 0.8, 0.7], [247.5, 'teo', 0.8, 0.7]],
 };
+{ // v6: 'each other' rows on the walk last at most 2.0 s, then back to Teo (the elders must not look away from the walk for long; the seated end keeps its long exchanges)
+  const L = LOOK.granny; for (let i = L.length - 1; i >= 0; i--) { const r = L[i]; if (r[1] !== 'grandpa' || r[0] >= 160) continue; const nx = L[i + 1] ? L[i + 1][0] : 1e9; if (nx - r[0] > 2.4) L.splice(i + 1, 0, [r[0] + 2.0, 'teo', 0.8, 0.6]); } }
+{ const sw = { grandpa: 'granny', granny: 'grandpa' }; LOOK.grandpa = LOOK.granny.map(([t, g, w, e]) => [t + 0.25, g === 'grandpa' ? 'granny' : g, w, e]); void sw; // Grandpa looks where she looks, a beat later, and at HER where she looks at him
+  for (let i = 0; i < LOOK.grandpa.length; i++) { const r = LOOK.grandpa[i]; if (r[1] === 'star' && r[0] > 40 && r[0] < 60) r[1] = 'teo'; } // small differences
+}
 // faces: mood key lists [t, value, ease s] (Twinkle64Face); smiles are closed-lip for everyone but the singer (only Teo sings)
 export const MOOD = {
   teo: { smile: [[2.0, 0.65], [3.4, 0.35], [40.3, 0.7], [43.0, 0.5], [45.3, 0.85], [47.5, 0.45], [62.0, 0.6], [64.0, 0.35], [97.5, 0.8], [99.5, 0.45], [112.0, 0.8], [115.4, 0.5], [120.0, 0.7], [123.0, 0.5], [144.42, 0.85], [148.0, 0.5], [166.0, 0.4], [168.64, 0.55], [171.0, 0.4], [199.5, 0.8], [201.0, 0.5], [234.76, 0.9], [237.2, 0.5], [240.0, 0.25]],
     wide: [[3.0, 0.3], [4.0, 0.1], [9.0, 0.35], [10.8, 0.05], [15.62, 0.35], [17.0, 0.1], [65.0, 0.4], [67.0, 0.1], [106.8, 0.3], [108.5, 0.05], [116.0, 0.3], [118.0, 0.1]],
     lids: [[154.0, 0.1, 1.0], [162.0, 0.1, 1.0], [180.0, 0.2, 2.0], [198.0, 0.25, 1.0], [199.5, 0.05, 0.6], [237.0, 0.25, 1.5]] },
+  grandpa: { smile: [[0.8, 0.7], [2.4, 0.5], [44.5, 0.8], [47.0, 0.5], [98.0, 0.75], [100.0, 0.5], [144.4, 0.75], [148.0, 0.5], [168.8, 0.8], [172.0, 0.5], [199.2, 0.75], [201.5, 0.55], [237.0, 0.7], [239.0, 0.55]] },
   granny: { smile: [[0.8, 0.75], [2.4, 0.55], [44.5, 0.85], [47.0, 0.55], [98.0, 0.8], [100.0, 0.55], [144.4, 0.8], [148.0, 0.55], [168.8, 0.85], [172.0, 0.55], [199.2, 0.8], [201.5, 0.6], [237.0, 0.75], [239.0, 0.6]] },
 };
 // Teo's non-singing mouth: the big silent yawn (declared, PLAN.md 7: 198.3-200.7), jaw <= 0.45 with the eyes squeezed
@@ -135,11 +145,11 @@ const YAWN = { teo: [[198.1, 199.3]] };
 // sleep and the heavy blinks (PLAN-B 3): one slow 350-450 ms blink at the end of each V4 line, the eyes-closed demonstration (164.5-165.4, the one
 // allowed eyes-shut window while singing: "Close your eyes"), eyes closing over 1.2 s from 240.5 and shut to the end
 const HEAVY = [167.0, 173.6, 179.5, 185.6, 191.5, 197.6]; const SHUT = { teo: [[164.5, 165.4, 0.25, 0.3]] };
-const ASLEEP = 236.6; // eyes close 236.6-237.6 (shots-plan S5: 'eyes close 236.6'; was 240.5)
+const ASLEEP = 236.16; // eyes close 236.6-237.6 (shots-plan S5: 'eyes close 236.6'; was 240.5)
 // where a look fades (none needed for two seated / standing people facing the same way)
 const LOOK_FADE = {};
 // NODS [t, depth]: Teo's thanks for the clock 200.9, Granny's nods at his heart-hands and the star
-const NODS = { teo: [[2.2, 0.7], [141.08, 0.8], [201.0, 1.0]], granny: [[2.0, 0.8], [44.8, 0.8], [200.1, 0.7]] };
+const NODS = { teo: [[2.2, 0.7], [141.08, 0.8], [201.0, 1.0]], granny: [[2.0, 0.8], [22.0, 0.7], [44.8, 0.8], [129.2, 0.7], [141.8, 0.6], [166.2, 0.7], [212.9, 0.7], [238.17, 0.8], [241.12, 0.8], [244.8, 0.8]], grandpa: [[2.3, 0.7], [22.3, 0.6], [45.1, 0.7], [129.4, 0.7], [143.5, 0.6], [212.9, 0.7], [238.4, 0.7], [241.12, 0.8], [244.9, 0.8]] }; // perf4: Granny's slow nods in the last shots (PLAN-V4)
 // keyed layers (PLAN-B 3 habits): inhale lifts (visible 0.4-0.6 s before the line), the lullaby rock (cycle 4 beats ~2.96 s; 2 beats in V3), lean toward a target
 const INHALE = [11.0, 63.6, 93.0, 114.9, 161.8, 168.2, 174.2, 200.7];
 const VERSES = [[11.52, 47.04, 2.96, 0.035], [64.16, 98.8, 2.96, 0.035], [115.4, 150.48, 1.48, 0.03], [162.36, 198.08, 2.96, 0.04], [201.18, 237.04, 2.96, 0.035]];
@@ -147,7 +157,7 @@ const SWELL = [179.9, 185.9]; // the biggest rock of the film (6 % of height)
 // lean [from, to, deg (forward / down), target]: spine pitched over the pelvis (the hands do the reaching, the lean brings the shoulder to the work)
 const LEAN = {
   teo: [[29.8, 33.0, 6], [58.8, 66.2, -14], [80.2, 86.8, 4], [78.0, 80.2, -10], [91.6, 94.4, -12], [113.0, 115.8, 12], [126.8, 131.8, 8], [164.2, 166.4, 22], [169.4, 173.2, 10], [191.96, 198.0, 15], [199.0, 204.0, -16], [204.0, 206.3, -8], [212.4, 214.6, 32], [224.0, 228.6, 10]],
-  granny: [[194.4, 198.8, 28], [199.0, 204.4, 24], [235.0, 243.6, 22], [243.4, 246.8, 22]],
+  granny: [],
 };
 // ARM_ADJ: [from, to, { outL, outR, swingL, swingR, maxDeg, margin }] windows where the clearance is raised (filled from the gate)
 const ARM_ADJ = { teo: [[236.3, 237.7, { outR: 3.5 }], [167.9, 168.7, { outR: 3.5 }], [174.7, 175.5, { outR: 3.5 }], [228.4, 229.2, { outR: 3.5 }], [25.7, 27.0, { outL: 3.5 }], [20.9, 34.0, { outR: 12 }], [81.0, 87.0, { outR: 12 }], [116.0, 122.0, { outR: 24 }], [177.0, 182.0, { outR: 12 }], [176.0, 178.0, { outR: 12 }]], granny: [[44.4, 47.5, { outR: 3.5 }], [240.2, 240.8, { outL: 2.5 }], [0.3, 245.0, { outL: 14 }], [46.5, 50.0, { outL: 16 }], [115.0, 122.5, { outL: 24 }]] }; // r8: arm clearance while the head turns to its (reachable) look targets
@@ -176,7 +186,7 @@ export function touchTable(seatTop = SEAT_TOP) {
     return o; };
   const TABLE = [
     // ---- Act 1
-    ['granny', 'Left', 0.5, 2.9, 'point', STAR], // S1: her LEFT arm at the star 0.8
+    // perf4: Granny's LEFT arm pointing at the star (0.5-2.9) is gone: that hand is Teo's (hand-hold) and 'keep Granny simply walking' (user 18 Dec items 3, 4)
     ['teo', 'Left', 11.3, 14.8, 'reach', TWK, { curl: (t) => 0.12 + 0.4 * (0.5 + 0.5 * sin(TAU * t / 0.74)) }], // twinkle fingers, one open-close per beat (11.52-14.42)
     ['teo', 'Right', 11.3, 14.8, 'reach', TWK, { curl: (t) => 0.12 + 0.4 * (0.5 + 0.5 * sin(TAU * t / 0.74)) }],
     ['teo', 'Left', 15.2, 22.6, 'point', STAR], // 15.62 "star": he points with the LEFT index over his left shoulder; 17.84 "Shining" the left arm lifts up-and-back toward the star (the point holds)
@@ -196,8 +206,8 @@ export function touchTable(seatTop = SEAT_TOP) {
     ['teo', 'Right', 80.8, 86.8, 'reach', (t) => ({ abs: [CONTACT.BLANKET[0] - 0.03 + 0.27, CONTACT.BLANKET[1] + pats([81.2, 85.1], 0.045)(t), CONTACT.BLANKET[2]], exact: true, free: true, n: 'down', fing: 'fwd' }), { curl: () => 0.1, out: 4.5 }], // pats the fixed blanket at 81.2 and 85.1 (palm gap <= 1.5 cm at the pat)
     ['teo', 'Right', 91.9, 93.7, 'shh', undefined, { out: 6 }], // "Waiting for the morning light": a hush finger
     // ---- Act 3
-    ['teo', 'Left', 112.9, 115.6, 'reach', () => ({ abs: [BMARK.C_B[0] - 0.03, 0.32, BMARK.C_B[1] - 0.10], exact: true, free: true, n: 'up', fing: 'fwd' }), { curl: () => 0.25, out: 7 }], // offers his hand low; it sniffs 113.5-115 (nose >= 1 cm off)
-    ['teo', 'Left', 119.4, 121.5, 'reach', () => ({ f: 0.50, u: -0.08, s: 0.16, n: 'up', fing: 'fwd' }), { out: 5.0 }], ['teo', 'Right', 119.4, 121.5, 'reach', () => ({ f: 0.50, u: -0.08, s: 0.16, n: 'up', fing: 'fwd' }), { out: 3.0 }], // open palms at chest on 'glow' 120.04
+    // perf4: v1 relic removed (Teo's hand offer / chest palms at the lamp walk clipped his own torso, PLAN-V4)
+    // perf4: v1 relic removed (Teo's hand offer / chest palms at the lamp walk clipped his own torso, PLAN-V4)
     ['teo', 'Left', 126.8, 132.4, 'reach', () => ({ f: 0.62, u: 0.05, s: 0.0, n: 'up', fing: 'fwd' }), { curl: () => 0.5 }], // cupped hands (both) toward the nearest light on 'one' 129.2, never closer than 0.3 m
     ['teo', 'Left', 121.5, 126.4, 'reach', (t) => ({ f: 0.3, u: -0.12 + 0.2 * wave(t, 1 / 1.48, 1), s: 0.85, n: 'down', fing: 'fwd' })], ['teo', 'Right', 121.5, 126.4, 'reach', (t) => ({ f: 0.3, u: -0.12 - 0.2 * wave(t, 1 / 1.48, 1), s: 0.85, n: 'down', fing: 'fwd' })], // breeze: arms out, a 2-beat sway
     ['teo', 'Right', 126.8, 132.4, 'reach', () => ({ f: 0.62, u: 0.05, s: 0.0, n: 'up', fing: 'fwd' }), { curl: () => 0.5 }], // "One by one": a cupped hand toward the lights, never touching
@@ -205,23 +215,23 @@ export function touchTable(seatTop = SEAT_TOP) {
     ['teo', 'Right', 141.6, 143.4, 'point', FIREFLY.F1], ['teo', 'Right', 143.25, 143.7, 'point', FIREFLY.F2], ['teo', 'Left', 143.5, 145.2, 'point', FIREFLY.F3], // the count, one finger, two, three (141.85, 143.50, 143.70)
     ['teo', 'Right', 146.3, 149.4, 'reach', () => ({ f: 0.3, u: 0.1, s: 0.9, n: 'up', fing: 'fwd' })], ['teo', 'Left', 146.3, 149.4, 'reach', () => ({ f: 0.3, u: 0.1, s: 0.9, n: 'up', fing: 'fwd' })], // "What a lovely sight": arms open
     // ---- Act 4 (seated, back to the bolster)
-    ['teo', 'Left', 164.3, 166.4, 'pet', 'bunny', { out: 6 }], ['teo', 'Left', 169.4, 173.4, 'pet', 'bunny', { out: 3 }], ['teo', 'Left', 193.0, 195.4, 'pet', 'bunny'], // the strokes
+    // major-fix: row removed (v1 relic / clipped his own torso or head)
     ['granny', 'Right', 171.6, 174.4, 'heart'], // second pride, answers at 172.16
     ['teo', 'Right', 177.0, 180.0, 'point', 'CB'], // "Sail upon a cloud of white": right index at the cloud-boat
     ['teo', 'Right', 180.2, 186.0, 'reach', (t) => ({ f: 0.55, u: -0.05, s: 0.32 + 0.2 * sin(TAU * t / 4.2), n: 'down', fing: 'fwd' }), { curl: () => 0.15 }], // a palm-down hand glides like a little boat (<= 0.15 m/s)
     // ---- Act 5
     ['granny', 'Right', 196.0, 203.9, 'reach', gr, { curl: () => 0.3, out: 5.5 }], // into the tin cup, out to the hand-over point, back to the lap
-    ['teo', 'Right', 198.2, 199.7, 'cheek'], // rubs his eye (the yawn 198.3-200.7)
-    ['teo', 'Right', 198.6, 201.8, 'reach', give, { curl: () => 0.3, out: 3.0 }], // takes the clock (the swap in GiftTracks puts the clock into his fist)
+    // major-fix: row removed (v1 relic / clipped his own torso or head)
+    // major-fix: row removed (v1 relic / clipped his own torso or head)
     ['teo', 'Left', 201.2, 205.0, 'reach', (t) => ({ f: 0.56, u: -0.03, s: 0.3, n: 'fwd', fing: 'up' }), { curl: (t) => 0.1 + 0.25 * (0.5 + 0.5 * sin(TAU * t / 0.74)) }], // the sleepier one-hand twinkle
     ['teo', 'Left', 205.0, 206.6, 'point', STAR],
-    ['teo', 'Right', 201.8, 207.2, 'reach', () => ({ abs: [-0.54, 0.345, CONTACT.HAND[2] + 0.06], exact: true, free: true, n: 'up', fing: 'fwd' }), { curl: () => 0.4, out: 3.0 }], // holds the clock low and out to his side until he lifts it
-    ['teo', 'Right', 206.3, 212.4, 'reach', (t) => ({ f: lerp(0.66, 0.75, mj((t - 206.3) / 2.5)), u: lerp(0.0, 0.22, mj((t - 206.3) / 1.5)), s: 0.95, n: 'in', fing: 'up' }), { curl: () => 0.5 }], // holds the clock up and out
+    // major-fix: row removed (v1 relic / clipped his own torso or head)
+    // major-fix: row removed (v1 relic / clipped his own torso or head)
     ['teo', 'Left', 208.4, 212.4, 'reach', (t) => ({ f: 0.6 + 0.2 * mj((t - 208.8) / 3), u: 0.3, s: lerp(0.35, 0.55, mj((t - 209.6) / 2.4)), n: 'up', fing: 'fwd' })], // wishes: near (hands 0.15 m apart) to far (>= 0.55 m)
     ['teo', 'Left', 218.1, 223.2, 'reach', (t) => ({ f: lerp(0.3, 0.5, mj((t - 220.0) / 3)), u: 0.1, s: lerp(0.9, 0.5, mj((t - 220.0) / 3)), n: { a: 'out', b: 'in', k: mj((t - 220.0) / 3) }, fing: 'fwd' })], // "Wrap the world": arms open wide, then in
     ['teo', 'Right', 218.1, 223.2, 'reach', (t) => ({ f: lerp(0.3, 0.5, mj((t - 220.0) / 3)), u: 0.1, s: lerp(0.9, 0.5, mj((t - 220.0) / 3)), n: { a: 'out', b: 'in', k: mj((t - 220.0) / 3) }, fing: 'fwd' })],
     ['teo', 'Right', 225.7, 228.9, 'reach', (t) => ({ f: 0.5, u: lerp(-0.3, 0.0, mj((t - 225.7) / 3)), s: 0.25, n: 'up', fing: 'fwd' })], // sunrise hand, palm up, rising
-    ['teo', 'Left', 224.5, 237.2, 'pet', 'bunnyRest'], // his arm over the bunny (224.5-237)
+    // major-fix: Teo's arm over the bunny (224.5-237) removed: forearm 9 cm into his own torso
     ['teo', 'Right', 232.5, 234.9, 'reach', (t) => ({ f: 0.5, u: 0.25, s: 0.7 + wave(t, 2.2, 0.12), n: 'fwd', fing: 'up' })], // "greet": a small wave hello
     ['granny', 'Left', 3.2, 31.0, 'reach', lapRest, { curl: () => 0.2, out: 2 }], ['granny', 'Left', 36.0, 238.8, 'reach', lapRest, { curl: () => 0.2, out: 2 }], ['granny', 'Left', 243.6, 250.0, 'reach', lapRest, { curl: () => 0.2, out: 2 }],
     ['granny', 'Right', 3.2, 31.0, 'reach', lapRestR, { curl: () => 0.2, out: 2 }],
@@ -233,7 +243,7 @@ export function touchTable(seatTop = SEAT_TOP) {
     ['granny', 'Right', 243.5, 246.8, 'point3', { p: knob, n: [-1, 0, 0], f: [0, -1, 0] }, { curl: () => 0.4, out: 2.0 }], // turns the lantern knob to 15 %
   ];
   const OUT = TABLE.filter((r) => !(r[0] === 'granny' && ((typeof r[5] === 'function' && r[5].name?.startsWith('lapRest')) || r[4] === 'point3'))); // V2: she stands and walks (no lap rests); her knob job is the cast's pole job
-  OUT.clockGrip = clockGrip;
+  OUT.clockGrip = () => null; void clockGrip; // major-fix: the v1 dandelion clock is out of the film (it clipped Teo's head 13 cm and his forearm into his head); no grips, parked below ground
   return OUT;
 }
 
@@ -247,8 +257,8 @@ function specToKit(S) {
 }
 function convertV2Marks() {
   if (V2DONE) return; V2DONE = true;
-  MARKS_V2.BENCH = [7.17, -1.10, 45]; // the bench pelvis = the kit's GB (-1.04, -0.15, 75); the pole stand beside her right front, clear of the tin cup
-  MARKS_V2.AMA = [1.0, -1.80, 0, 0.0]; MARKS_V2.TS = [7.98, -0.115, -45]; MARKS_V2.STAND = [7.08, -0.26, 0]; /* r5: Teo's seat 0.25 m east of before; his approach is bent south round the tin cup (see below) */ /* clip fix r2: clear of the door step */ MARKS_V2.PIP = [11.35, -0.2, -90, 1.85]; // Pip on his little balcony outside the upstairs window; // standing at her window (the room box is phase 2: she stands in front of the glass)
+  MARKS_V2.BENCH = [7.20, 0.35, -135]; MARKS_V2.BENCH2 = [6.70, 0.88, -135]; /* v5: the nest bench seats two: Granny (7.20, 0.35), Grandpa on her left (6.81, 0.74) */ /* perf4 PLAN-V4 nest: Granny's bench at (7.12, 0.43) facing north-west; the set builder places the bench to match */ // the bench pelvis = the kit's GB (-1.04, -0.15, 75); the pole stand beside her right front, clear of the tin cup
+  MARKS_V2.AMA = [0.75, -2.8, 0, 0.0]; /* v4: hidden inside the wall behind her front door (0.85,-2.4); Cast.js events walk her out */ MARKS_V2.TS = [7.9, -0.35, -135]; MARKS_V2.STAND = [7.08, -0.26, 0]; /* r5: Teo's seat 0.25 m east of before; his approach is bent south round the tin cup (see below) */ /* clip fix r2: clear of the door step */ MARKS_V2.PIP = [11.35, -0.2, -90, 1.85]; // Pip on his little balcony outside the upstairs window; // standing at her window (the room box is phase 2: she stands in front of the glass)
   V2SPECS = specToKit(specsV2(MARKS_V2)); for (const e of V2SPECS.teo.events) if (e.walk === 144.4 && e.to.length === 2) e.to.splice(1, 0, [-0.55, 1.05]); // r5: Teo goes round the south of the tin cup and Granny's knees to his seat for (const n of ['teo', 'granny']) for (const e of V2SPECS[n].events) if (e.walk === 114.4) e.walk = n === 'teo' ? 114.9 : 115.0; // the S24 walk starts after the LP0 raise
   for (const k of Object.keys(MARKS_V2)) { const m = MARKS_V2[k]; const [x, z] = worldToKit(m[0], m[1]); m[0] = x; m[1] = z; if (m[2] != null) m[2] += HD; }
   for (const k of Object.keys(LAMPS_V2)) { const m = LAMPS_V2[k]; const [x, z] = worldToKit(m[0], m[2]); m[0] = x; m[2] = z; }
@@ -256,6 +266,85 @@ function convertV2Marks() {
   const k3 = (x, y, z) => { const [a, b] = worldToKit(x, z); return [a, y, b]; };
   FIREFLY.F1 = k3(3.0, 1.55, -2.25); FIREFLY.F2 = k3(3.6, 1.80, -2.25); FIREFLY.F3 = k3(4.2, 1.55, -2.25); FIREFLY.FH = FIREFLY.F2.slice(); FIREFLY.FS = FIREFLY.F2.slice();
   { const [bx, bz] = worldToKit(-2.4, -3.52); CONTACT.BLANKET = [bx, 0.115, bz]; }
+}
+// ------------------------------------------------------------------ perf4: Teo walks ABREAST of Granny wherever they hold hands (user 18 Dec, draft 3 items 8, 9)
+// Cause of the draft-3 clip at shot 23 (115-121 s): Teo's S24 route (LP0T -> S24T) and Granny's (LP0G -> S24G) CROSSED, and Teo (his walk starts 114.9, hers 115.0 + a longer turn)
+// overtook into her path: the pair were 0.20 m apart (shoulders 9 cm) at 120.4 s. Cause of "hands not touching": the pair walked 0.65-1.0 m apart and the palms faced away.
+// Now, for the six walks the two share (Granny walks 0-5), Teo's route is Granny's planned route moved HOLD_OFF (0.42 m) to her left, started at the same moment
+// (after both pre-turns), at the same 0.30 m/s; the hold windows are her real walk windows.
+const HOLD_MAP = [[0.0, 0], [5.7, 1], [45.8, 2], [97.2, 3], [114.4, 4], [129.6, 5]]; // [Teo's walk event time, Granny's walk index]
+export function alignHold(lab, specs) {
+  const log = []; const gw = lab.compile('granny', specs.granny).walks; const T = specs.teo;
+  const dirOf = (a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1]; const l = Math.hypot(dx, dz) || 1; return [dx / l, dz / l]; };
+  const offs = (P, off = HOLD_OFF) => P.map((q, i) => { const a = i > 0 ? dirOf(P[i - 1], q) : null, b = i + 1 < P.length ? dirOf(q, P[i + 1]) : null; let d = a && b ? [a[0] + b[0], a[1] + b[1]] : (a || b); const l = Math.hypot(d[0], d[1]) || 1; d = [d[0] / l, d[1] / l];
+    return [q[0] + d[1] * off, q[1] - d[0] * off]; }); // left of the travel direction (heading 0 = +z, 90 = +x: left = (dz, -dx))
+  const events = T.events; HOLD_WIN.length = 0;
+  for (const [key, k] of HOLD_MAP) {
+    const e = events.find((x) => x.walk != null && Math.abs(x.walk - key) < 0.06); const g = gw[k]; if (!e || !g) { log.push(`hold map ${key}/${k} missing`); continue; }
+    let pos = T.start.slice(0, 2); for (const x of events.filter((y) => y.walk != null && y.walk < e.walk - 1e-6).sort((a, b) => a.walk - b.walk)) pos = x.to.at(-1); // where Teo stands when this walk starts
+    const O = offs(g.pts); const P0 = g.pts[0]; const near = Math.hypot(O[0][0] - pos[0], O[0][1] - pos[1]) <= 0.4;
+    // a sidestep first when Teo's side of Granny changes (her new heading puts his old place in front of her / through her): round her at 0.6 m, never across her
+    if (key === 114.4) for (let i = events.length - 1; i >= 0; i--) if (events[i].turn != null && Math.abs(events[i].turn - 112.6) < 0.01) events.splice(i, 1); // no turn to the lens between the walks: he goes round her at once
+    if (key === 114.4) { // S24: Granny turns 96 deg right at the lamp, so Teo's place at her old left is ON her new path (draft 3 clipped here): he walks the left parallel line AHEAD of her (no sidestep across her), the hold is taken again when she arrives beside him
+      e.to = offs(g.pts, 0.55).slice(1); e.walk = g.from - 3.4; e.vk = 1.3; delete e.by; log.push(`walk 4: Granny ${g.from.toFixed(2)}-${g.to.toFixed(2)}, Teo walks ahead on a line 0.55 m to her left from ${e.walk.toFixed(2)}, NO hold (her arm swing would meet his head)`); continue; }
+    let pre = null; const tip = key === 97.2 ? events.find((x) => x.walk === 94.0) : null;
+    if (!near) { const vc = [pos[0] - P0[0], pos[1] - P0[1]], vn = [O[0][0] - P0[0], O[0][1] - P0[1]]; const lc = Math.hypot(...vc) || 1, ln = Math.hypot(...vn) || 1; const ang = Math.acos(Math.max(-1, Math.min(1, (vc[0] * vn[0] + vc[1] * vn[1]) / (lc * ln)))) / D2R;
+      const to = []; if (lc < 1.5 && ang > 30) { let m = [vc[0] / lc + vn[0] / ln, vc[1] / lc + vn[1] / ln]; let lm = Math.hypot(...m); if (lm < 0.2) { m = [-vn[1] / ln, vn[0] / ln]; lm = 1; } to.push([P0[0] + 0.6 * m[0] / lm, P0[1] + 0.6 * m[1] / lm]); } to.push(O[0]);
+      if (tip) { tip.to = to; const d0 = dirOf(to.at(-1), O[1] || O[0]); tip.face = Math.atan2(d0[0], d0[1]) / D2R; pre = tip; } else { pre = { walk: g.from - 6, to, short: true, vk: 1.2 }; events.push(pre); } }
+    e.to = direct ? O.slice() : (O.slice(1).length ? O.slice(1) : [O[0]]); delete e.by; e.walk = g.from;
+    const mine = () => lab.compile('teo', T).walks.find((w) => Math.abs(w.pts.at(-1)[0] - e.to.at(-1)[0]) < 1e-6 && Math.abs(w.pts.at(-1)[1] - e.to.at(-1)[1]) < 1e-6 && w.len > 0.5 * g.len);
+    for (let it = 0; it < 8; it++) { const m = mine(); if (!m) break; const d = g.from - m.from; if (Math.abs(d) < 0.03) break; if (d < 0 && pre && pre.walk + d > g.from - 8) pre.walk += d; else if (!pre) e.walk += d; else break; }
+    for (let pass = 0; pass < 2; pass++) { const m0 = mine(); if (m0) { const r = (m0.to - m0.from) / (g.to - g.from); if (Math.abs(r - 1) > 0.02) e.vk = clamp((e.vk ?? 1) * r, 0.7, 1.3); }
+      for (let it = 0; it < 6; it++) { const m = mine(); if (!m) break; const d = g.from - m.from; if (Math.abs(d) < 0.03) break; if (d < 0 && pre && pre.walk + d > g.from - 8) pre.walk += d; else if (!pre) e.walk += d; else break; } }
+    const tw = mine(); HOLD_WIN.push([k === 0 ? -0.8 : g.from - 0.3, key === 97.2 ? g.to - 0.4 : g.to + 0.4]);
+    log.push(`walk ${k}: Granny ${g.from.toFixed(2)}-${g.to.toFixed(2)} (${g.len.toFixed(2)} m), Teo ${tw ? tw.from.toFixed(2) + '-' + tw.to.toFixed(2) + ' (' + tw.len.toFixed(2) + ' m, vk ' + (e.vk ?? 1).toFixed(2) + ')' : 'n/a'}${pre ? ', sidestep from ' + pre.walk.toFixed(2) : ''}`);
+  }
+  HOLD_WIN.sort((a, b) => a[0] - b[0]); for (let i = HOLD_WIN.length - 2; i >= 0; i--) if (HOLD_WIN[i + 1][0] - HOLD_WIN[i][1] < 4.5) { HOLD_WIN[i][1] = HOLD_WIN[i + 1][1]; HOLD_WIN.splice(i + 1, 1); } // pauses shorter than 4.5 s between two walks: they keep holding hands (a free hand would swing into his head)
+  log.push('hold windows ' + JSON.stringify(HOLD_WIN.map((w) => w.map((x) => +x.toFixed(1)))));
+  return log;
+}
+// ------------------------------------------------------------------ v5: the couple (PLAN-V5): Grandpa = Granny's route moved COUPLE_OFF (0.56 m) to her left, Teo walks IN FRONT of them (L m ahead, 0.28 m left of her route = centred between the elders)
+const TEO_AHEAD = [[0.0, 0, 1.8], [5.7, 1, 1.8], [97.2, 3, 2.0], [114.4, 4, 1.8], [129.6, 5, 2.0]]; // [Teo's walk event time, Granny's walk index, metres ahead]
+export function alignCouple(lab, specs) {
+  const log = []; const G = specs.granny, P = specs.grandpa, T = specs.teo; const gw = lab.compile('granny', G).walks;
+  const dirOf = (a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1]; const l = Math.hypot(dx, dz) || 1; return [dx / l, dz / l]; };
+  const offs = (Q, off) => Q.map((q, i) => { const a = i > 0 ? dirOf(Q[i - 1], q) : null, b = i + 1 < Q.length ? dirOf(q, Q[i + 1]) : null; let d = a && b ? [a[0] + b[0], a[1] + b[1]] : (a || b); const l = Math.hypot(d[0], d[1]) || 1; d = [d[0] / l, d[1] / l]; return [q[0] + d[1] * off, q[1] - d[0] * off]; }); // left of the travel direction
+  const advance = (Q, L) => { const R = Q.map((q) => q.slice()); const d = dirOf(R.at(-2), R.at(-1)); R.push([R.at(-1)[0] + d[0] * L, R.at(-1)[1] + d[1] * L]); let left = L; while (R.length > 2 && left > 1e-6) { const seg = Math.hypot(R[1][0] - R[0][0], R[1][1] - R[0][1]); if (seg <= left) { left -= seg; R.shift(); } else { const u = left / seg; R[0] = [R[0][0] + (R[1][0] - R[0][0]) * u, R[0][1] + (R[1][1] - R[0][1]) * u]; left = 0; } } return R; };
+  // ---- Grandpa: Granny's timeline, every route moved 0.56 m to her left
+  { const h = G.start[2] * D2R; P.start = [G.start[0] + COUPLE_OFF * Math.cos(h), G.start[1] - COUPLE_OFF * Math.sin(h), G.start[2]];
+    P.events = G.events.map((e) => ({ ...e, ...(Array.isArray(e.to) ? { to: e.to.map((q) => q.slice()) } : {}) })); const bench = MARKS_V2.BENCH, bench2 = MARKS_V2.BENCH2;
+    const wk = P.events.filter((e) => e.walk != null).sort((a, b) => a.walk - b.walk);
+    wk.forEach((e, k) => { const g = gw[k]; if (!g) return; const O = offs(g.pts, COUPLE_OFF); e.to = O.slice(1); e.vk = 0.935; delete e.by; const last = g.pts.at(-1); const gn = gw[k + 1]; const hn = e.face != null ? e.face * D2R : (gn && gn.from - g.to < 8 ? Math.atan2(gn.pts[1][0] - gn.pts[0][0], gn.pts[1][1] - gn.pts[0][1]) : null); if (hn != null) { const hh = hn; e.to[e.to.length - 1] = [last[0] + COUPLE_OFF * Math.cos(hh), last[1] - COUPLE_OFF * Math.sin(hh)]; } /* abreast of her FACING, not of the last path segment */ if (Math.hypot(last[0] - bench[0], last[1] - bench[1]) < 0.02) e.to[e.to.length - 1] = [bench2[0], bench2[1]]; const hl = MARKS_V2.HLG; if (hl && Math.hypot(last[0] - hl[0], last[1] - hl[1]) < 0.3 && hn != null) e.to[e.to.length - 1] = [last[0] - 0.8 * Math.sin(hn) + 0.35 * Math.cos(hn), last[1] - 0.8 * Math.cos(hn) - 0.35 * Math.sin(hn)]; /* v6: at the lamp stop Grandpa waits behind-left (Teo sits 0.9 m east of her) */ });
+    for (const e of P.events) if (e.act != null && e.act >= 162) e.act += 0.2; else if (e.idle != null && e.idle >= 162) e.idle += 0.2;
+    for (let pass = 0; pass < 3; pass++) { const pw = lab.compile('grandpa', P).walks; wk.forEach((e, k) => { const g = gw[k], m = pw[k]; if (!g || !m) return; const r = (m.to - m.from) / (g.to - g.from); if (Math.abs(r - 1) > 0.015) e.vk = clamp(e.vk * r, 0.8, 1.2); const d = g.from - m.from; if (Math.abs(d) > 0.05) e.walk += d; }); }
+    const pw = lab.compile('grandpa', P).walks; log.push('grandpa walks ' + pw.map((m, k) => `${k}: ${m.from.toFixed(1)}-${m.to.toFixed(1)} (granny ${gw[k] ? gw[k].from.toFixed(1) + '-' + gw[k].to.toFixed(1) : '-'}, vk ${wk[k]?.vk?.toFixed(2)})`).join('; ')); }
+  // ---- Teo: in front of them
+  const events = T.events; for (let i = events.length - 1; i >= 0; i--) if (events[i].turn != null && [10.1, 112.6, 121.1, 138.8].some((q) => Math.abs(events[i].turn - q) < 0.02)) events.splice(i, 1);
+  for (const [key, k, L] of TEO_AHEAD) {
+    const e = events.find((x) => x.walk != null && Math.abs(x.walk - key) < 0.06); const g = gw[k]; if (!e || !g) { log.push(`couple map ${key}/${k} missing`); continue; }
+    let O = advance(offs(g.pts, COUPLE_OFF / 2), L); if (g.len < L && k !== 0) O = [O.at(-1)]; // v6: a short Granny walk: Teo just walks to the point L ahead (his route must not start 0.5 m past her stop)
+    { const gn = gw[k + 1]; if (key === 97.2 && gn && gn.from - g.to < 8) { const dn = dirOf(gn.pts[0], gn.pts[1]); const q = g.pts.at(-1); O[O.length - 1] = [q[0] + dn[0] * L + dn[1] * COUPLE_OFF / 2, q[1] + dn[1] * L - dn[0] * COUPLE_OFF / 2]; } } // his stop is ahead of the NEXT walk's heading (he no longer crosses the couple's path)
+    let pos = T.start.slice(0, 2); for (const x of events.filter((y) => y.walk != null && y.walk < e.walk - 1e-6).sort((a, b) => a.walk - b.walk)) pos = x.to.at(-1);
+    if (k === 0) { T.start = [O[0][0], O[0][1], T.start[2]]; pos = O[0]; }
+    let pre = null; const tip = key === 97.2 ? events.find((x) => x.walk === 94.0) : null;
+    const single = O.length === 1; const dpre = Math.hypot(O[0][0] - pos[0], O[0][1] - pos[1]); const dir1 = O[1] ? dirOf(O[0], O[1]) : [0, 0]; if (single) O = [O[0]]; const back = (O[0][0] - pos[0]) * dir1[0] + (O[0][1] - pos[1]) * dir1[1] < 0; const skip0 = dpre > 0.4 && dpre <= 1.6 && !tip && back && !!O[1]; const direct = (single && !tip) || (dpre > 0.4 && dpre <= 1.6 && !tip && !back); // v6: a short re-join is part of the same walk (a separate pre-walk queued behind the previous walk made Teo 4 s late)
+    if (dpre > 0.4 && !direct && !skip0) { const to = [O[0]]; if (tip) { tip.to = to; const d0 = dirOf(to.at(-1), O[1] || O[0]); tip.face = Math.atan2(d0[0], d0[1]) / D2R; pre = tip; } else { pre = { walk: g.from - 7, to, short: true, vk: 1.2 }; events.push(pre); } }
+    e.to = direct ? O.slice() : (O.slice(1).length ? O.slice(1) : [O[0]]); delete e.by; e.walk = g.from; e.vk = 1;
+    const mine = () => lab.compile('teo', T).walks.find((w) => Math.abs(w.pts.at(-1)[0] - e.to.at(-1)[0]) < 1e-6 && Math.abs(w.pts.at(-1)[1] - e.to.at(-1)[1]) < 1e-6 && w.len > 0.5 * g.len);
+    for (let pass = 0; pass < 2; pass++) { const m0 = mine(); if (m0) { const r = (m0.to - m0.from) / (g.to - g.from); if (Math.abs(r - 1) > 0.02) e.vk = clamp(e.vk * r, 0.7, 1.4); }
+      for (let it = 0; it < 6; it++) { const m = mine(); if (!m) break; const d = g.from - m.from; if (Math.abs(d) < 0.03) break; if (d < 0 && pre && pre.walk + d > g.from - 9) pre.walk += d; else if (!pre) e.walk += d; else break; } }
+    const tw = mine(); log.push(`walk ${k}: Granny ${g.from.toFixed(2)}-${g.to.toFixed(2)} (${g.len.toFixed(2)} m), Teo ${tw ? tw.from.toFixed(2) + '-' + tw.to.toFixed(2) + ' (vk ' + e.vk.toFixed(2) + ')' : 'n/a'} ${L} m ahead${pre ? ', pre-walk from ' + pre.walk.toFixed(2) : ''}`);
+  }
+  // ---- touches A (44.3-45.6) and B (139.0-141.6): Teo walks BACK round the outer side to stand 0.38 m in front of Grandpa's left shoulder, Grandpa's left palm on his curls (A) / left shoulder (B)
+  const gpw = lab.compile('grandpa', P).walks; const stand = (kWalk, tFrom, tFace) => { const m = gpw[kWalk]; if (!m) return null; const q = m.pts.at(-1); const q0 = m.pts.at(-2); const d = dirOf(q0, q); const left = [d[1], -d[0]];
+    const X = [q[0] + left[0] * 0.2 + d[0] * 0.55, q[1] + left[1] * 0.2 + d[1] * 0.55]; const out = [q[0] + left[0] * 1.0 + d[0] * 0.9, q[1] + left[1] * 1.0 + d[1] * 0.9]; return { X, out, face: Math.atan2(-d[0], -d[1]) / D2R, tFrom, tFace }; };
+  for (const [kW, tFrom, tFace, nextWalk] of [[5, 138.8, 139.4, 144.4]]) { const st = stand(kW, tFrom, tFace); if (!st) continue; const nxt = events.find((x) => x.walk != null && Math.abs(x.walk - nextWalk) < 0.06); if (!nxt) continue;
+    if (kW === 5) { nxt.walk = 140.5; nxt.vk = 1.0; delete nxt.by; continue; } // touch B: Teo is still walking when Grandpa's hand would reach: it is skipped by the reach gate; he leaves ahead of them
+    events.push({ walk: st.tFrom, to: [st.out, st.X], short: true, vk: 1.5 }, { turn: st.tFace, to: st.face }); log.push(`touch stand for walk ${kW}: ${st.X.map((v) => v.toFixed(2))}`); }
+  { const sitAt = (n, sp) => { let tt = 0; for (const sg of lab.compile(n, sp).segs) { if (String(sg.clip).includes('sit_chair_down')) return tt; tt += sg.dur; } return null; }; const a0 = sitAt('granny', G), a1 = sitAt('grandpa', P); // the seat layer and the held hands follow the planned sit-down
+    if (a0 != null) { SIT_T[0] = a0 + 0.1; SIT_T[1] = a0 + 1.5; if (a1 != null) SIT_D[0] = a1 - a0; HOLD_WIN[4][1] = Math.min(HOLD_WIN[4][1], 160.4); HOLD_WIN[5][0] = a1 != null ? a1 + 1.8 : a0 + 2.0; log.push(`sit: Granny ${a0.toFixed(1)}, Grandpa ${a1?.toFixed(1)}`); } }
+  events.sort((a, b) => (a.walk ?? a.turn ?? a.act ?? a.idle ?? a.upper ?? 0) - (b.walk ?? b.turn ?? b.act ?? b.idle ?? b.upper ?? 0));
+  return log;
 }
 export class Twinkle64V2Stage {
   /** opts (tests): { load(rel) -> Promise<scene>, set, lib, readJSON, bunny, gaze } */
@@ -286,13 +375,15 @@ export class Twinkle64V2Stage {
     const lib = opts.lib || await MotionLib.load({ readJSON: opts.readJSON });
     const footFloor = (x, z) => { let g = s.ground(x, z); for (const [dx, dz] of [[0.08, 0], [-0.08, 0], [0, 0.08], [0, -0.08]]) g = max(g, s.ground(x + dx, z + dz)); return g; };
     s.lab = new LabCast(lib, footFloor); s.specs = V2SPECS; const tb = Date.now();
-    for (const n of NAMES) {
-      const A = s.actors[n]; const L = A.restPos.Hips.y; const sp = s.specs[n]; prepareSpecV2(n, sp, A);
-      if (n === 'teo') { const G = GAIT.teo; G.strideL = clamp(2 * (globalThis.T64_VT || 0.34) / (L * clipGait(lib, G.walkClip).cadence), 0.7, 1.75); }
-      if (n !== 'granny') gaitSpec(n, sp, lib);
-      if (n !== 'granny') sp.feetGap = { d: 2 * Math.abs(A.restPos.LeftFoot.x - A.restPos.Hips.x) + 0.012, len: 0.13 * A.height };
-      sp.armOut = s.P[n].armOut; s.lab.bake(n, A, sp, { secondary: SECONDARY });
-    }
+    const ORDER = ['granny', 'grandpa', ...NAMES.filter((x) => x !== 'granny' && x !== 'grandpa')]; const EL = (n) => n === 'granny' || n === 'grandpa';
+    for (const n of ORDER) { // v5: prepare every spec, lay Grandpa and Teo along Granny's planned walks, then bake
+      const A = s.actors[n]; const sp = s.specs[n]; prepareSpecV2(n, sp, A);
+      if (n === 'teo') { const G = GAIT.teo; G.strideL = clamp(2 * (globalThis.T64_VT || 0.34) / (A.restPos.Hips.y * clipGait(lib, G.walkClip).cadence), 0.7, 1.75); }
+      if (!EL(n)) gaitSpec(n, sp, lib);
+      if (!EL(n)) sp.feetGap = { d: 2 * Math.abs(A.restPos.LeftFoot.x - A.restPos.Hips.x) + 0.012, len: 0.13 * A.height };
+      sp.armOut = s.P[n].armOut; }
+    s.holdLog = alignCouple(s.lab, s.specs);
+    for (const n of ORDER) s.lab.bake(n, s.actors[n], s.specs[n], { secondary: SECONDARY });
     s.bakeMs = Date.now() - tb;
     // the clock (Granny's tin cup -> Teo's hand -> the quilt), the bunny
     s.gifts = buildGifts(); for (const g of Object.values(s.gifts)) s.group.add(g.group);
@@ -352,6 +443,8 @@ export class Twinkle64V2Stage {
     if (target === 'lantern') return V(CONTACT.LN[0], this.seatTop + CONTACT.LN[1] + 0.14, CONTACT.LN[2]);
     if (target === 'clock') return this.gifts.clock.group.getWorldPosition(V()).add(V(0, 0.2, 0));
     if (target.startsWith('light:')) return V(...FIREFLY[target.slice(6)]);
+    if (target.startsWith('lamp:')) { const q = LAMPS_V2[target.slice(5)]; return q ? V(q[0], q[1] - 0.2, q[2]) : null; } // v5: the lamp heads the elders look at
+    if (target === 'door') { const [x, z] = worldToKit(0.85, -2.4); return V(x, 1.1, z); } // Ama's lit doorway
     if (target.startsWith('hand:')) { const A = this.actors[n]; return A ? A.pos(`${target.slice(5)}Hand`) : null; }
     if (this.actors[target]) return this.actors[target].headPoint().add(V(0, -0.06, 0));
     return null;
@@ -394,7 +487,7 @@ export class Twinkle64V2Stage {
   touches(n, t, A) {
     const jobs = [];
     for (const [who, side, from, to, kind, arg, o] of this.TOUCH) {
-      if (who !== n) continue; if (who === 'granny' && kind === 'reach' && o && o.out === 2) continue; /* v2: the v1 seated lap-rest rows (out 2) dragged her standing arms to the old lap marks: T-pose */ const w = touchW(t, from, to); if (w < 1e-3) continue; let g = null; const a = typeof arg === 'function' ? arg(t) : arg;
+      if (who !== n) continue; if (who === 'granny') continue; /* perf4 (PLAN-V4): Granny has no keyed arm flourishes: walk, stop, hold hand, sit, folded hands */ if (who === 'granny' && kind === 'reach' && o && o.out === 2) continue; /* v2: the v1 seated lap-rest rows (out 2) dragged her standing arms to the old lap marks: T-pose */ let w = touchW(t, from, to); if ((n === 'teo' && side === 'Right') || (n === 'granny' && side === 'Left')) w *= 1 - (this.cast?.holdW || 0); /* perf4: the held hand is the hold's, not the gestures' */ if (w < 1e-3) continue; let g = null; const a = typeof arg === 'function' ? arg(t) : arg;
       if (kind === 'pet') g = this.petTarget(t, from, a);
       else if (kind === 'point' && a === 'CB') g = gestureTarget(A, side, 'point', (() => { const q = cloudBoatAt(t); q[0] -= 70; return q; })()) /* the boat is behind-right of him (north): aimed 70 m further west so the arm stays beside him, not back into the pillow */;
       else if (kind === 'point3') g = gestureTarget(A, side, 'point3', { p: a.p, n: a.n, f: a.f });
@@ -418,9 +511,10 @@ export class Twinkle64V2Stage {
   }
   face(n, t) {
     const A = this.actors[n]; const T = this.lab.B[n];
-    const mouth = n === 'teo' ? (this.sing || this.mouth)(t) : null; // the singer only (STORY-03, FACE-02): Granny closed smile, bunny nose only
+    let mouth = n === 'teo' ? (this.sing || this.mouth)(t) : null;
+    if (mouth) { mouth = { ...mouth }; for (const k of Object.keys(mouth)) mouth[k] = Math.min(k === 'viseme_PP' ? 0.6 : 0.95, mouth[k] * (k === 'jawOpen' ? 1.5 : k.startsWith('viseme_') && k !== 'viseme_PP' ? 1.35 : 1)); } // perf4 (user 18 Dec item 13): strong, readable lip movement for the singer (jaw x1.5, vowels x1.35; bilabials still close) // the singer only (STORY-03, FACE-02): Granny closed smile, bunny nose only
     const G = this.gaze ? { blink: this.gaze.blink(n, t), look: this.gaze.lookWeights(n), droop: this.gaze.eye[n]?.droop || 0, flash: this.gaze.eye[n]?.flash || 0, expr: exprAt(n, t) } : null;
-    const F = faceWeights(T, t, MOOD[n] || {}, mouth, { smile: n === 'granny' ? 0.5 : 0.42 }, G);
+    const F = faceWeights(T, t, MOOD[n] || {}, mouth, { smile: n === 'granny' ? 0.5 : n === 'grandpa' ? 0.46 : 0.42 }, G);
     if (n !== 'teo') F.w.jawOpen = 0;
     if (n === 'teo') {
       const yw = wins(t, YAWN.teo, 0.35, 0.4); // the declared non-singing mouth movement; eyes squeeze
@@ -440,7 +534,7 @@ export class Twinkle64V2Stage {
   // ---------------------------------------------------------------- the bunny's context
   support(x, z) { // a paw stands on: the basket's cushion (0.06 over the lawn) or the flush mattress, else the ground
     const g = this.ground(x, z) + (hypot(x - 1.32, z + 0.26) < 0.4 || hypot(x - 1.72, z + 1.9) < 0.4 ? 0.02 : 0); const bb = this.marks.BB; const bs = this.marks.BS; if (bs && hypot(x - bs[0], z - bs[1]) < 0.55) return max(g, 0.135); // r7: +0.02; the quilt's top beside Teo (gate: fur 4 cm into it)
-    return hypot(x - bb[0], z - bb[1]) < 0.40 ? max(g, 0.18) : g; // the V2 cot's cushion top ~0.085; r6: +0.04 so the sleeping bunny's torso sits on it
+    return hypot(x - bb[0], z - bb[1]) < 0.30 ? max(g, 0.045) : g; // v4fix: sunk in the basket cushion (top 0.115-0.13, rim top 0.19). the V2 cot's cushion top ~0.085; r6: +0.04 so the sleeping bunny's torso sits on it
   }
   bunnyLook(t) {
     const B = BUNNY_LOOK; let p = null, w = 0;
@@ -463,7 +557,7 @@ export class Twinkle64V2Stage {
     for (const n of CORE) this.layers(n, t);
     // the bunny from the bodies' posed positions (its look and sniff target them), then everything that looks at or touches it
     const teo = this.actors.teo; const hand = t > 112 && t < 116 ? V(BMARK.C_B[0] - 0.03, 0.32, BMARK.C_B[1] - 0.10) : null;
-    this.bunny.pose(t, { ground: (x, z) => this.ground(x, z) + (hypot(x - this.marks.BS[0], z - this.marks.BS[1]) < 0.6 ? 0.065 : hypot(x - this.marks.BB[0], z - this.marks.BB[1]) < 0.5 ? 0 : hypot(x - 1.32, z + 0.26) < 0.4 || hypot(x - 1.72, z + 1.9) < 0.4 ? 0.02 : 0), support: (x, z) => this.support(x, z), look: this.bunnyLook(t), echo: this.echoCues, hand });
+    this.bunny.pose(t, { ground: (x, z) => this.ground(x, z) + (hypot(x - this.marks.BS[0], z - this.marks.BS[1]) < 0.6 ? 0.065 : hypot(x - this.marks.BB[0], z - this.marks.BB[1]) < 0.5 ? (0.045 + 0.045 * this.bunny.stateAt(t).lie) * (1 - Math.min(1, Math.max(0, (hypot(x - this.marks.BB[0], z - this.marks.BB[1]) - 0.25) / 0.2))) : /* v4fix: the lying bunny's body line follows the GROUND (the pose ignores support), so the ground at the basket is the cushion top */ hypot(x - 1.32, z + 0.26) < 0.4 || hypot(x - 1.72, z + 1.9) < 0.4 ? 0.02 : 0), support: (x, z) => this.support(x, z), look: this.bunnyLook(t), echo: this.echoCues, hand });
     this.group.updateMatrixWorld(true);
     const giftJobs = this.giftT.place(t, this.actors); this.gifts.clock.update?.(t);
     for (const n of NAMES) this.actors[n].holder.updateMatrixWorld(true);
@@ -495,7 +589,7 @@ const BUNNY_LOOK = [[0, 'teo', 0.75, 0.8], [3.0, 'star', 0.5, 1.0], [8.0, 'teo',
 
 /** the dandelion clock: Granny's tin cup -> her hand (picked 198.4) -> Teo's hand (200.2, swap) -> the quilt (laid down 213.2) */
 export function giftTracks(seatTop = SEAT_TOP) {
-  return { clock: [{ t: 0, rest: [CONTACT.TC[0] + 0.012, seatTop + CONTACT.TC[1] + 0.012, CONTACT.TC[2] + 0.018, 0, 6] }, { t: 198.4, held: 'granny', hand: 'Right' }, { t: 201.15, held: 'teo', hand: 'Right' }, { t: 213.2, rest: [-0.62, 0.095, 0.40, 90, 90] }] };
+  return { clock: [{ t: 0, rest: [0, -50, 0, 0, 0] }] }; // major-fix: the clock is parked far below the ground for the whole film (v1 relic, clipped Teo's head)
 }
 
 /** the echo cues (PLAN-B 2): the bunny copies 60-70 % of Teo's gestures a beat later (V1 0.35-0.45 s, V2 0.6-0.8, V3 0.3-0.4, V4 1.0-1.3, none after 196.94) */

@@ -236,3 +236,15 @@ Validation stream: user feedback item 3 (clipping, hovering, floating, attachmen
 - **Never change a shared hand-offset constant globally** (a sed on `thighR + handR` pushed standing hands 10 cm into the torso). Change it per posture.
 - **Rotating ring:** the planted-foot cadence drives the pelvis drop: 7/4/3 cm at 1.0/0.75/0.6 x beat. Use 0.6 x beat for a full 360 turn; hip height stays within 2 cm.
 - **Rose skirt contact on a bench (Granny/Bea, 2.5 cm) is a natural contact that still needs the user to declare it;** never waive it alone.
+
+## Ep 62 draft 5 (18 Dec 2026): entrance clipping, designed out (user)
+- Cause 1: MacDonald stood on the street beside the bus ramp and the kids walked through him. Rule: do not fix by pose; place the adult INSIDE the farm, off the children's route and out of the lens line of the arrival shots (checked: kids' path vs his station >= 1.5 m, no shot camera line through him). The door then opens by itself.
+- Cause 2: a girl's head showed through the CLOSED bus door because the seats were 0.3 m behind the wall: keep riders >= 0.55 m behind a wall and door (BUS_IN).
+- Cause 3: a cream belt stripe ran across the doorway, so after the door opened a white bar stayed at the children's waists and they 'crossed' it. Rule: trim decorative bands at every opening; the door carries its own piece.
+- Cause 4: a leader walked straight through the children's arc (171.9-176 s, 0.1 m from Teo). Route round the end of the arc.
+
+## Ep 63 draft-3 -> draft-4 (18 Dec 2026)
+- Draft-4 scan: 123 visible (21 high) from 159 (25 high). User's "clipping at 66" was 1:05-1:06 (shot 18): Teo's left forearm into his torso 6.6 cm, cause = tap across the body (use the same-side hand); the new hat-stand beam also met Teo's cheek (73.5) and Berry's head met a stand post (60): move marks/lens, not the pose. "Shot 66" does not exist in a 52-shot film: read as a time (PROC-09) and report the interpretation.
+
+## Gate policy: major only (user, 18 Dec 2026)
+- User: "restrict the clipping gate to only fix major issues; small things are fine; record it in the tool and tell the other sessions." The gate (tools/checks/clipping/gate.mjs) now fails only on visible undeclared HIGH findings (>= 40 px, or 25 px for 0.75 s, or >= 8 cm), a partial scan or a scan error. Medium and low are accepted and listed. CLIPPING_STRICT=1 restores strict. gate.mjs is excluded from the scanner hash so existing reports stay valid. Still design clipping out at plan stage and fix cheap ones; do not spend rounds on low/medium rows.

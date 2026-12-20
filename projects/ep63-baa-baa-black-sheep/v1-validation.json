@@ -1,0 +1,9 @@
+{
+ "v1Validation": true,
+ "version": "v1",
+ "singers": ["teo"],
+ "nonSingers": ["granny", "ama", "nico"],
+ "vocal": { "file": "client/src/engine/sheep63-data.json", "envKey": "env60", "rate": 60, "linesKey": "lines" },
+ "yawns": { "teo": [[159.4, 160.6]] },
+ "note": "Teo is the only singer (all 33 lines). Granny, Ama and Nico never mouth. Berry the ewe is an animal (jaw on sung Baa syllables only)."
+}

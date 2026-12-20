@@ -1,0 +1,6744 @@
+{
+ "sum": {
+  "frames": 157,
+  "from": 20,
+  "to": 33,
+  "fps": 12,
+  "Left": {
+   "supportFrames": 132,
+   "palmGapCm": {
+    "min": 1.1,
+    "max": 1.1,
+    "mean": 1.1
+   },
+   "hoverOver2cm": [],
+   "deepestHandCm": -0.75,
+   "deepestAt": 31.167,
+   "penOver1_5": [],
+   "withdraw": {
+    "from": 31,
+    "to": 31.917,
+    "deepestHandCm": -0.75
+   }
+  },
+  "Right": {
+   "supportFrames": 132,
+   "palmGapCm": {
+    "min": 0.35,
+    "max": 0.35,
+    "mean": 0.35
+   },
+   "hoverOver2cm": [],
+   "deepestHandCm": -0.54,
+   "deepestAt": 20,
+   "penOver1_5": [],
+   "withdraw": {
+    "from": 31,
+    "to": 31.917,
+    "deepestHandCm": -0.42
+   }
+  },
+  "headOverHipCm": {
+   "min": 7,
+   "minAt": 30.75,
+   "carryMin": 15.2,
+   "max": 19.2
+  },
+  "kneeFlexMax": 62.9,
+  "pelvisDropMaxCm": 5.5,
+  "trunkMaxDeg": 32.8,
+  "atPlacement": {
+   "t": 30.583,
+   "knee": [
+    62.7,
+    54.2
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.5,
+   "hipOverFeetCm": 3.4
+  },
+  "hay": [
+   {
+    "t": 33,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 37,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 41,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 45,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 49,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 53,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 57,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 61,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 65,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 69,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 73,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 77,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 81,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 85,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 89,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 93,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 97,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 101,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 105,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 109,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 113,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 117,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 121,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 125,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 129,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 133,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 137,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 141,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 145,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 149,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 153,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 157,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 161,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 165,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 169,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 173,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 177,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 181,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 185,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 189,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 193,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 197,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 201,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 205,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 209,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 213,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 217,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 221,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 225,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 229,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 233,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 237,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 241,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 245,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 249,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 253,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 257,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 261,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 265,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 269,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 273,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 277,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 281,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   },
+   {
+    "t": 285,
+    "points": 27722,
+    "inside": 0,
+    "deepestCm": 0,
+    "upperPoke": 0,
+    "where": null
+   }
+  ],
+  "hayWorst": {
+   "t": 33,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  "hayUpperPokeMax": 0,
+  "hayNest": {
+   "lumpMoved": 5,
+   "strandsLowered": 144,
+   "maxDrop": 0.1360000000000001,
+   "faceFix": 6
+  },
+  "breath": {
+   "ampMm": 1.66,
+   "perMin": 34,
+   "window": "60-120 s"
+  },
+  "eyes": {
+   "openings60s": 5
+  },
+  "late": {
+   "samples": 1454,
+   "babyDriftCmPlusRad": 0,
+   "driftAt": null,
+   "handsNearBabyMinCm": {
+    "mary Left": {
+     "min": -0.68,
+     "at": 229.07
+    },
+    "mary Right": {
+     "min": -1.81,
+     "at": 45.35
+    }
+   },
+   "strokeTuckPalmGapCm": {
+    "min": 0.22,
+    "max": 1.01,
+    "n": 112,
+    "minAt": "45.39 Right stroke"
+   }
+  }
+ },
+ "rows": [
+  {
+   "t": 20,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 39.5,
+    "foreBabyCm": 8.63
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 9.34,
+    "foreBabyCm": 9.34
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    16.6,
+    14.8
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 15.6,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.876
+  },
+  {
+   "t": 20.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 40.15,
+    "foreBabyCm": 10.25
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 8.64,
+    "foreBabyCm": 8.64
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    19.4,
+    11.8
+   ],
+   "pelvisDropCm": 1.2,
+   "trunkDeg": 14.6,
+   "hipOverFeetCm": 6.1,
+   "babyY": 0.894
+  },
+  {
+   "t": 20.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 40.3,
+    "foreBabyCm": 11.37
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 8.16,
+    "foreBabyCm": 8.16
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    21.9,
+    8.3
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 14.3,
+   "hipOverFeetCm": 6.7,
+   "babyY": 0.908
+  },
+  {
+   "t": 20.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.76,
+    "foreBabyCm": 10.66
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 7.18,
+    "foreBabyCm": 7.18
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    23.2,
+    7.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 12.7,
+   "hipOverFeetCm": 7.1,
+   "babyY": 0.912
+  },
+  {
+   "t": 20.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 38.42,
+    "foreBabyCm": 9.12
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 5.89,
+    "foreBabyCm": 5.89
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    23.7,
+    7.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 11.5,
+   "hipOverFeetCm": 7.1,
+   "babyY": 0.903
+  },
+  {
+   "t": 20.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.31,
+    "foreBabyCm": 9.78
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 6.71,
+    "foreBabyCm": 6.71
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    25.2,
+    9.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 8.6,
+   "hipOverFeetCm": 6.4,
+   "babyY": 0.933
+  },
+  {
+   "t": 20.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 39.15,
+    "foreBabyCm": 9.91
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 7.78,
+    "foreBabyCm": 7.78
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    24.2,
+    12.5
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 5.8,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.984
+  },
+  {
+   "t": 20.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.36,
+    "foreBabyCm": 9.61
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.36,
+    "foreBabyCm": 8.36
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    19.3,
+    16.4
+   ],
+   "pelvisDropCm": 1.2,
+   "trunkDeg": 5.3,
+   "hipOverFeetCm": 5.5,
+   "babyY": 1.013
+  },
+  {
+   "t": 20.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 39.51,
+    "foreBabyCm": 9.88
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 8.88,
+    "foreBabyCm": 8.88
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.6,
+    18
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 5.3,
+   "hipOverFeetCm": 5.7,
+   "babyY": 1.026
+  },
+  {
+   "t": 20.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 39.62,
+    "foreBabyCm": 10.06
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 9.31,
+    "foreBabyCm": 9.31
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.6
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 5.6,
+   "hipOverFeetCm": 6,
+   "babyY": 1.034
+  },
+  {
+   "t": 20.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.5,
+    "job": "baby",
+    "foreHeadCm": 39.7,
+    "foreBabyCm": 10.13
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.64,
+    "foreBabyCm": 8.64
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.7
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 6.1,
+   "hipOverFeetCm": 6.1,
+   "babyY": 1.035
+  },
+  {
+   "t": 20.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.5,
+    "job": "baby",
+    "foreHeadCm": 39.92,
+    "foreBabyCm": 10.6
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.72,
+    "foreBabyCm": 8.72
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    22.1
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 7.1,
+   "hipOverFeetCm": 6.4,
+   "babyY": 1.042
+  },
+  {
+   "t": 21,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.5,
+    "job": "baby",
+    "foreHeadCm": 39.88,
+    "foreBabyCm": 10.7
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.7,
+    "foreBabyCm": 8.7
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    21.6
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 8,
+   "hipOverFeetCm": 6.4,
+   "babyY": 1.04
+  },
+  {
+   "t": 21.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.66,
+    "foreBabyCm": 10.38
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.6,
+    "foreBabyCm": 8.6
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    20.6
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 8.6,
+   "hipOverFeetCm": 6.2,
+   "babyY": 1.034
+  },
+  {
+   "t": 21.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.45,
+    "foreBabyCm": 10.28
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.49,
+    "foreBabyCm": 8.49
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.9
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 9.1,
+   "hipOverFeetCm": 6,
+   "babyY": 1.028
+  },
+  {
+   "t": 21.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.33,
+    "foreBabyCm": 10.3
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.33,
+    "foreBabyCm": 8.33
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.4
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 9.4,
+   "hipOverFeetCm": 5.9,
+   "babyY": 1.025
+  },
+  {
+   "t": 21.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.35,
+    "foreBabyCm": 10.49
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.37,
+    "foreBabyCm": 8.37
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.4
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.3,
+   "hipOverFeetCm": 5.7,
+   "babyY": 1.025
+  },
+  {
+   "t": 21.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.64,
+    "foreBabyCm": 10.71
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.62,
+    "foreBabyCm": 8.62
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.2,
+   "hipOverFeetCm": 5.6,
+   "babyY": 1.03
+  },
+  {
+   "t": 21.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.77,
+    "foreBabyCm": 10.6
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.84,
+    "foreBabyCm": 8.84
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    15.4
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.4,
+   "hipOverFeetCm": 5.5,
+   "babyY": 1.031
+  },
+  {
+   "t": 21.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.97,
+    "foreBabyCm": 10.63
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.65,
+    "foreBabyCm": 9.65
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.5,
+   "hipOverFeetCm": 5.4,
+   "babyY": 1.027
+  },
+  {
+   "t": 21.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.71,
+    "foreBabyCm": 10.34
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 10.89,
+    "foreBabyCm": 10.89
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13.4
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 11.3,
+   "hipOverFeetCm": 5.3,
+   "babyY": 1.011
+  },
+  {
+   "t": 21.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.42,
+    "foreBabyCm": 9.54
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 11.06,
+    "foreBabyCm": 11.06
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13.9
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 13.3,
+   "hipOverFeetCm": 5.1,
+   "babyY": 0.977
+  },
+  {
+   "t": 21.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.15,
+    "foreBabyCm": 10.01
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 11.1,
+    "foreBabyCm": 11.1
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    14.8
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 16.1,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.935
+  },
+  {
+   "t": 21.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39,
+    "foreBabyCm": 12.25
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 11.94,
+    "foreBabyCm": 11.94
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    15.9
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 19.5,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.913
+  },
+  {
+   "t": 22,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.36,
+    "foreBabyCm": 12.92
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 11.26,
+    "foreBabyCm": 11.26
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.1
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 21.8,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.899
+  },
+  {
+   "t": 22.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.75,
+    "foreBabyCm": 13.05
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 8.86,
+    "foreBabyCm": 8.86
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.9
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 21.4,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.89
+  },
+  {
+   "t": 22.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.31,
+    "foreBabyCm": 11.45
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 7.68,
+    "foreBabyCm": 7.68
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 20.5,
+   "hipOverFeetCm": 6,
+   "babyY": 0.864
+  },
+  {
+   "t": 22.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 37.78,
+    "foreBabyCm": 8.76
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 6.31,
+    "foreBabyCm": 6.31
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 20.7,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.827
+  },
+  {
+   "t": 22.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 37.14,
+    "foreBabyCm": 6.06
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.87,
+    "foreBabyCm": 5.87
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.1
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 19.1,
+   "hipOverFeetCm": 6,
+   "babyY": 0.821
+  },
+  {
+   "t": 22.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 36.99,
+    "foreBabyCm": 5.23
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 6.35,
+    "foreBabyCm": 6.35
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.8
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 16.3,
+   "hipOverFeetCm": 6,
+   "babyY": 0.835
+  },
+  {
+   "t": 22.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 36.92,
+    "foreBabyCm": 5.27
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 6.51,
+    "foreBabyCm": 6.51
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.3
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 13.6,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.849
+  },
+  {
+   "t": 22.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 35.52,
+    "foreBabyCm": 4.19
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.7,
+    "foreBabyCm": 5.7
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.5
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 12.6,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.841
+  },
+  {
+   "t": 22.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.65,
+    "job": "baby",
+    "foreHeadCm": 34.94,
+    "foreBabyCm": 4.26
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.49,
+    "foreBabyCm": 5.49
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.8
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 12,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.843
+  },
+  {
+   "t": 22.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.67,
+    "job": "baby",
+    "foreHeadCm": 34.36,
+    "foreBabyCm": 4.51
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.42,
+    "foreBabyCm": 5.42
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.5
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.1,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.85
+  },
+  {
+   "t": 22.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.69,
+    "job": "baby",
+    "foreHeadCm": 34.06,
+    "foreBabyCm": 4.77
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.89,
+    "foreBabyCm": 5.89
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.6
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 10.9,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.852
+  },
+  {
+   "t": 22.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.69,
+    "job": "baby",
+    "foreHeadCm": 34.2,
+    "foreBabyCm": 4.64
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.45,
+    "foreBabyCm": 5.45
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 10.8,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.851
+  },
+  {
+   "t": 23,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.66,
+    "job": "baby",
+    "foreHeadCm": 34.74,
+    "foreBabyCm": 4.28
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 4.92,
+    "foreBabyCm": 4.92
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.5
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 11.2,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.845
+  },
+  {
+   "t": 23.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 35.53,
+    "foreBabyCm": 4.55
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 4.7,
+    "foreBabyCm": 4.7
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.8
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.7,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.84
+  },
+  {
+   "t": 23.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 36.17,
+    "foreBabyCm": 5.64
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 5.3,
+    "foreBabyCm": 5.3
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.4
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 12.4,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.84
+  },
+  {
+   "t": 23.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 36.47,
+    "foreBabyCm": 5.64
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 5.45,
+    "foreBabyCm": 5.45
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.3
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 12.2,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.842
+  },
+  {
+   "t": 23.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 36.32,
+    "foreBabyCm": 5.12
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 5.15,
+    "foreBabyCm": 5.15
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.5
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.5,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.841
+  },
+  {
+   "t": 23.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.65,
+    "job": "baby",
+    "foreHeadCm": 35.74,
+    "foreBabyCm": 4.75
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 4.12,
+    "foreBabyCm": 4.12
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 10.1,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.842
+  },
+  {
+   "t": 23.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.69,
+    "job": "baby",
+    "foreHeadCm": 35.63,
+    "foreBabyCm": 5.35
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 4.56,
+    "foreBabyCm": 4.56
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.2
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 8.8,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.848
+  },
+  {
+   "t": 23.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 35.3,
+    "foreBabyCm": 5.73
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 4.76,
+    "foreBabyCm": 4.76
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 6.9,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.85
+  },
+  {
+   "t": 23.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.79,
+    "job": "baby",
+    "foreHeadCm": 33.92,
+    "foreBabyCm": 4.96
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 4.02,
+    "foreBabyCm": 4.02
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.7
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 4.7,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.832
+  },
+  {
+   "t": 23.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 30.72,
+    "foreBabyCm": 4.22
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.71,
+    "job": "baby",
+    "foreHeadCm": 2.66,
+    "foreBabyCm": 2.66
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 3.5,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.781
+  },
+  {
+   "t": 23.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.99,
+    "job": "baby",
+    "foreHeadCm": 26.34,
+    "foreBabyCm": 2.09
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.78,
+    "job": "baby",
+    "foreHeadCm": 1.57,
+    "foreBabyCm": 1.57
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.9
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 3.5,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.732
+  },
+  {
+   "t": 23.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.99,
+    "job": "baby",
+    "foreHeadCm": 26.79,
+    "foreBabyCm": 2.46
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.76,
+    "job": "baby",
+    "foreHeadCm": 1.61,
+    "foreBabyCm": 1.61
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 3.7,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.739
+  },
+  {
+   "t": 24,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 30.83,
+    "foreBabyCm": 4.57
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.67,
+    "job": "baby",
+    "foreHeadCm": 2.72,
+    "foreBabyCm": 2.72
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.4
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 3.8,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.791
+  },
+  {
+   "t": 24.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.83,
+    "job": "baby",
+    "foreHeadCm": 33.56,
+    "foreBabyCm": 5.12
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 4.05,
+    "foreBabyCm": 4.05
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.9
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 4.5,
+   "hipOverFeetCm": 6,
+   "babyY": 0.837
+  },
+  {
+   "t": 24.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.79,
+    "job": "baby",
+    "foreHeadCm": 34.76,
+    "foreBabyCm": 5.02
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 4.47,
+    "foreBabyCm": 4.47
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.8
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 6.2,
+   "hipOverFeetCm": 6,
+   "babyY": 0.85
+  },
+  {
+   "t": 24.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.76,
+    "job": "baby",
+    "foreHeadCm": 35.53,
+    "foreBabyCm": 4.8
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 3.81,
+    "foreBabyCm": 3.81
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.6
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 8.1,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.846
+  },
+  {
+   "t": 24.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "baby",
+    "foreHeadCm": 35.97,
+    "foreBabyCm": 4.7
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 3.66,
+    "foreBabyCm": 3.66
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.5
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.1,
+   "hipOverFeetCm": 6,
+   "babyY": 0.842
+  },
+  {
+   "t": 24.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 36.85,
+    "foreBabyCm": 5.15
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 3.75,
+    "foreBabyCm": 3.75
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 10.1,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.843
+  },
+  {
+   "t": 24.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "baby",
+    "foreHeadCm": 37.2,
+    "foreBabyCm": 6.13
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 3.65,
+    "foreBabyCm": 3.65
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.1
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.842
+  },
+  {
+   "t": 24.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 36.9,
+    "foreBabyCm": 5.86
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 3.39,
+    "foreBabyCm": 3.39
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.3,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.839
+  },
+  {
+   "t": 24.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 36.17,
+    "foreBabyCm": 5.37
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 3.39,
+    "foreBabyCm": 3.39
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    14.6
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.6,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.837
+  },
+  {
+   "t": 24.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 35.28,
+    "foreBabyCm": 4.89
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 3.99,
+    "foreBabyCm": 3.99
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13.7
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 11.9,
+   "hipOverFeetCm": 5.1,
+   "babyY": 0.841
+  },
+  {
+   "t": 24.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "baby",
+    "foreHeadCm": 34.55,
+    "foreBabyCm": 4.98
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 4.95,
+    "foreBabyCm": 4.95
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13.4
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 11.7,
+   "hipOverFeetCm": 5.3,
+   "babyY": 0.846
+  },
+  {
+   "t": 24.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.72,
+    "job": "baby",
+    "foreHeadCm": 34.51,
+    "foreBabyCm": 5.05
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 5.2,
+    "foreBabyCm": 5.2
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    13.1
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 11.9,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.846
+  },
+  {
+   "t": 25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.69,
+    "job": "baby",
+    "foreHeadCm": 34.76,
+    "foreBabyCm": 4.97
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 4.8,
+    "foreBabyCm": 4.8
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    15.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 12.4,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.844
+  },
+  {
+   "t": 25.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.66,
+    "job": "baby",
+    "foreHeadCm": 35.27,
+    "foreBabyCm": 5.02
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 5.16,
+    "foreBabyCm": 5.16
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.2
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 13.4,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.836
+  },
+  {
+   "t": 25.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 35.77,
+    "foreBabyCm": 4.93
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 5.24,
+    "foreBabyCm": 5.24
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    16.5
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 14,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.835
+  },
+  {
+   "t": 25.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 36.99,
+    "foreBabyCm": 5.81
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 6.58,
+    "foreBabyCm": 6.58
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.7
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 15.1,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.843
+  },
+  {
+   "t": 25.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 36.7,
+    "foreBabyCm": 5.44
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.86,
+    "foreBabyCm": 5.86
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.8
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 18,
+   "hipOverFeetCm": 6.1,
+   "babyY": 0.824
+  },
+  {
+   "t": 25.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 37.14,
+    "foreBabyCm": 6.17
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 5.46,
+    "foreBabyCm": 5.46
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    20.8
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 20.2,
+   "hipOverFeetCm": 6.2,
+   "babyY": 0.816
+  },
+  {
+   "t": 25.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 38.48,
+    "foreBabyCm": 8.52
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 6.33,
+    "foreBabyCm": 6.33
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    22.3
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 20.4,
+   "hipOverFeetCm": 6.4,
+   "babyY": 0.833
+  },
+  {
+   "t": 25.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.17,
+    "foreBabyCm": 11.73
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 7.68,
+    "foreBabyCm": 7.68
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    22
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 20.8,
+   "hipOverFeetCm": 6.4,
+   "babyY": 0.865
+  },
+  {
+   "t": 25.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.59,
+    "foreBabyCm": 13.41
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 9.24,
+    "foreBabyCm": 9.24
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    20
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 22.1,
+   "hipOverFeetCm": 6.1,
+   "babyY": 0.894
+  },
+  {
+   "t": 25.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.13,
+    "foreBabyCm": 13.06
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 11.32,
+    "foreBabyCm": 11.32
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.3
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 21.1,
+   "hipOverFeetCm": 6,
+   "babyY": 0.906
+  },
+  {
+   "t": 25.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.9,
+    "foreBabyCm": 11.28
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 11.93,
+    "foreBabyCm": 11.93
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    10.8,
+    17.5
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 18.1,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.916
+  },
+  {
+   "t": 25.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.13,
+    "foreBabyCm": 10.46
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 10.18,
+    "foreBabyCm": 10.18
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    20.3,
+    16.1
+   ],
+   "pelvisDropCm": 1.2,
+   "trunkDeg": 14.6,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.942
+  },
+  {
+   "t": 26,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.64,
+    "foreBabyCm": 10.81
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.34,
+    "foreBabyCm": 9.34
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    24.5,
+    12.5
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 11.7,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.984
+  },
+  {
+   "t": 26.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.98,
+    "foreBabyCm": 11.3
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.64,
+    "foreBabyCm": 9.64
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    25.1,
+    8.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 9.8,
+   "hipOverFeetCm": 6.6,
+   "babyY": 1.012
+  },
+  {
+   "t": 26.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 40.07,
+    "foreBabyCm": 11.09
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.15,
+    "foreBabyCm": 9.15
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    23.6,
+    7.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 8.5,
+   "hipOverFeetCm": 7.1,
+   "babyY": 1.026
+  },
+  {
+   "t": 26.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.82,
+    "foreBabyCm": 10.81
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.72,
+    "foreBabyCm": 8.72
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    22.9,
+    7.3
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 8.2,
+   "hipOverFeetCm": 7.1,
+   "babyY": 1.028
+  },
+  {
+   "t": 26.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.68,
+    "foreBabyCm": 10.74
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.64,
+    "foreBabyCm": 8.64
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    21.5,
+    8.7
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 8.1,
+   "hipOverFeetCm": 6.6,
+   "babyY": 1.028
+  },
+  {
+   "t": 26.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.38,
+    "foreBabyCm": 10.17
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.45,
+    "foreBabyCm": 8.45
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    18.8,
+    12.5
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 8.7,
+   "hipOverFeetCm": 6,
+   "babyY": 1.022
+  },
+  {
+   "t": 26.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.37,
+    "foreBabyCm": 9.97
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.49,
+    "foreBabyCm": 8.49
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    16.7,
+    15.2
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 9,
+   "hipOverFeetCm": 5.6,
+   "babyY": 1.022
+  },
+  {
+   "t": 26.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.39,
+    "foreBabyCm": 9.91
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 8.79,
+    "foreBabyCm": 8.79
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    11.2,
+    17.4
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 9.1,
+   "hipOverFeetCm": 5.3,
+   "babyY": 1.025
+  },
+  {
+   "t": 26.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.55,
+    "foreBabyCm": 9.99
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 9.18,
+    "foreBabyCm": 9.18
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.3
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 9.1,
+   "hipOverFeetCm": 5.3,
+   "babyY": 1.031
+  },
+  {
+   "t": 26.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.5,
+    "job": "baby",
+    "foreHeadCm": 39.7,
+    "foreBabyCm": 10.18
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 9.5,
+    "foreBabyCm": 9.5
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.4
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 8.5,
+   "hipOverFeetCm": 5.3,
+   "babyY": 1.037
+  },
+  {
+   "t": 26.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 39.48,
+    "foreBabyCm": 9.75
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 9.11,
+    "foreBabyCm": 9.11
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    20
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 7.5,
+   "hipOverFeetCm": 5.3,
+   "babyY": 1.034
+  },
+  {
+   "t": 26.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 39.25,
+    "foreBabyCm": 9.4
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.79,
+    "foreBabyCm": 9.79
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    21.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 6.7,
+   "hipOverFeetCm": 5.2,
+   "babyY": 1.028
+  },
+  {
+   "t": 27,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 39.19,
+    "foreBabyCm": 9.34
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 10.67,
+    "foreBabyCm": 10.67
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    21.7
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 6.2,
+   "hipOverFeetCm": 5.2,
+   "babyY": 1.026
+  },
+  {
+   "t": 27.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 39.05,
+    "foreBabyCm": 9.01
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 10.27,
+    "foreBabyCm": 10.27
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    20.9
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 6.1,
+   "hipOverFeetCm": 4.9,
+   "babyY": 1.02
+  },
+  {
+   "t": 27.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 38.88,
+    "foreBabyCm": 8.61
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 9.03,
+    "foreBabyCm": 9.03
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.8
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 5.8,
+   "hipOverFeetCm": 4.6,
+   "babyY": 1.01
+  },
+  {
+   "t": 27.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.64,
+    "foreBabyCm": 8.34
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 8.05,
+    "foreBabyCm": 8.05
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    18.5
+   ],
+   "pelvisDropCm": 0.7,
+   "trunkDeg": 5.3,
+   "hipOverFeetCm": 4.6,
+   "babyY": 0.98
+  },
+  {
+   "t": 27.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.55,
+    "foreBabyCm": 8.83
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 7.09,
+    "foreBabyCm": 7.09
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    17.1
+   ],
+   "pelvisDropCm": 0.8,
+   "trunkDeg": 7.4,
+   "hipOverFeetCm": 4.7,
+   "babyY": 0.937
+  },
+  {
+   "t": 27.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 38.95,
+    "foreBabyCm": 9.46
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 6.33,
+    "foreBabyCm": 6.33
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    8.6,
+    15.9
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 9.8,
+   "hipOverFeetCm": 5,
+   "babyY": 0.918
+  },
+  {
+   "t": 27.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 40.18,
+    "foreBabyCm": 11.33
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 7.43,
+    "foreBabyCm": 7.43
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    11,
+    13.9
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 11.1,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.927
+  },
+  {
+   "t": 27.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.51,
+    "job": "baby",
+    "foreHeadCm": 40.21,
+    "foreBabyCm": 11.4
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 8.02,
+    "foreBabyCm": 8.02
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    11.9,
+    11.8
+   ],
+   "pelvisDropCm": 0.9,
+   "trunkDeg": 12.9,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.912
+  },
+  {
+   "t": 27.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 39.87,
+    "foreBabyCm": 10.22
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 8.35,
+    "foreBabyCm": 8.35
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    13.9,
+    9.8
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 12.8,
+   "hipOverFeetCm": 6.2,
+   "babyY": 0.897
+  },
+  {
+   "t": 27.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.88,
+    "foreBabyCm": 8.17
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 8.87,
+    "foreBabyCm": 8.87
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    15.5,
+    8.2
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 14,
+   "hipOverFeetCm": 6.5,
+   "babyY": 0.874
+  },
+  {
+   "t": 27.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 38.37,
+    "foreBabyCm": 7.24
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 8.8,
+    "foreBabyCm": 8.8
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    16.5,
+    8.3
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 14.5,
+   "hipOverFeetCm": 6.5,
+   "babyY": 0.867
+  },
+  {
+   "t": 27.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 37.3,
+    "foreBabyCm": 5.64
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 8.84,
+    "foreBabyCm": 8.84
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    14.5,
+    13.2
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 13.8,
+   "hipOverFeetCm": 6.2,
+   "babyY": 0.867
+  },
+  {
+   "t": 28,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 36.01,
+    "foreBabyCm": 4.31
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 8.71,
+    "foreBabyCm": 8.71
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    11,
+    16.1
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 15.3,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.854
+  },
+  {
+   "t": 28.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 36.2,
+    "foreBabyCm": 3.13
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 8.81,
+    "foreBabyCm": 8.81
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    19.8
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 16.9,
+   "hipOverFeetCm": 5.5,
+   "babyY": 0.843
+  },
+  {
+   "t": 28.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 36.19,
+    "foreBabyCm": 3.08
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 8.6,
+    "foreBabyCm": 8.6
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    22.1
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 17.4,
+   "hipOverFeetCm": 5.6,
+   "babyY": 0.833
+  },
+  {
+   "t": 28.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.57,
+    "job": "baby",
+    "foreHeadCm": 37.32,
+    "foreBabyCm": 4.66
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 8.47,
+    "foreBabyCm": 8.47
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    23.7
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 18.8,
+   "hipOverFeetCm": 5.9,
+   "babyY": 0.834
+  },
+  {
+   "t": 28.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.32,
+    "foreBabyCm": 6.43
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 8.77,
+    "foreBabyCm": 8.77
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    26.2
+   ],
+   "pelvisDropCm": 1.1,
+   "trunkDeg": 19,
+   "hipOverFeetCm": 6.4,
+   "babyY": 0.843
+  },
+  {
+   "t": 28.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 38.62,
+    "foreBabyCm": 8.08
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 9.15,
+    "foreBabyCm": 9.15
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    27.8
+   ],
+   "pelvisDropCm": 1.2,
+   "trunkDeg": 18.4,
+   "hipOverFeetCm": 6.8,
+   "babyY": 0.852
+  },
+  {
+   "t": 28.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.55,
+    "job": "baby",
+    "foreHeadCm": 38.61,
+    "foreBabyCm": 7.44
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 9.34,
+    "foreBabyCm": 9.34
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    30.4
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 18.2,
+   "hipOverFeetCm": 6.9,
+   "babyY": 0.852
+  },
+  {
+   "t": 28.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 37.84,
+    "foreBabyCm": 5.85
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.62,
+    "job": "baby",
+    "foreHeadCm": 9.03,
+    "foreBabyCm": 9.03
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    31.4
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 18,
+   "hipOverFeetCm": 7,
+   "babyY": 0.842
+  },
+  {
+   "t": 28.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 36.6,
+    "foreBabyCm": 4.1
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 9.11,
+    "foreBabyCm": 9.11
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    33.9
+   ],
+   "pelvisDropCm": 1.5,
+   "trunkDeg": 17.6,
+   "hipOverFeetCm": 7.1,
+   "babyY": 0.835
+  },
+  {
+   "t": 28.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 35.7,
+    "foreBabyCm": 1.91
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.58,
+    "job": "baby",
+    "foreHeadCm": 9.27,
+    "foreBabyCm": 9.27
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    36.6
+   ],
+   "pelvisDropCm": 1.7,
+   "trunkDeg": 17.1,
+   "hipOverFeetCm": 7.3,
+   "babyY": 0.833
+  },
+  {
+   "t": 28.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.66,
+    "job": "baby",
+    "foreHeadCm": 34.77,
+    "foreBabyCm": 1.17
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.6,
+    "foreBabyCm": 9.6
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    38.3
+   ],
+   "pelvisDropCm": 1.8,
+   "trunkDeg": 17.5,
+   "hipOverFeetCm": 7.5,
+   "babyY": 0.831
+  },
+  {
+   "t": 28.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.67,
+    "job": "baby",
+    "foreHeadCm": 34.39,
+    "foreBabyCm": 1.1
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.54,
+    "job": "baby",
+    "foreHeadCm": 9.76,
+    "foreBabyCm": 9.76
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    37.9
+   ],
+   "pelvisDropCm": 1.7,
+   "trunkDeg": 18.1,
+   "hipOverFeetCm": 7.5,
+   "babyY": 0.833
+  },
+  {
+   "t": 29,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.67,
+    "job": "baby",
+    "foreHeadCm": 34.74,
+    "foreBabyCm": 1.2
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 9.28,
+    "foreBabyCm": 9.28
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    36.8
+   ],
+   "pelvisDropCm": 1.7,
+   "trunkDeg": 18.6,
+   "hipOverFeetCm": 7.1,
+   "babyY": 0.826
+  },
+  {
+   "t": 29.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 36.25,
+    "foreBabyCm": 2.37
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.52,
+    "job": "baby",
+    "foreHeadCm": 8.7,
+    "foreBabyCm": 8.7
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    7.3,
+    33.1
+   ],
+   "pelvisDropCm": 1.6,
+   "trunkDeg": 18.6,
+   "hipOverFeetCm": 6.2,
+   "babyY": 0.829
+  },
+  {
+   "t": 29.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 37.95,
+    "foreBabyCm": 5.52
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.53,
+    "job": "baby",
+    "foreHeadCm": 8.46,
+    "foreBabyCm": 8.46
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.6,
+   "knee": [
+    8.4,
+    23
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 19.8,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.832
+  },
+  {
+   "t": 29.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "baby",
+    "foreHeadCm": 39.71,
+    "foreBabyCm": 7.84
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.56,
+    "job": "baby",
+    "foreHeadCm": 9.01,
+    "foreBabyCm": 9.01
+   },
+   "headOverHipCm": 15.2,
+   "pitchDeg": 12.7,
+   "knee": [
+    13.5,
+    12.2
+   ],
+   "pelvisDropCm": 1.4,
+   "trunkDeg": 21.2,
+   "hipOverFeetCm": 5.7,
+   "babyY": 0.834
+  },
+  {
+   "t": 29.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 40.42,
+    "foreBabyCm": 8.45
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 9.79,
+    "foreBabyCm": 9.52
+   },
+   "headOverHipCm": 15.3,
+   "pitchDeg": 12.8,
+   "knee": [
+    20.9,
+    17.4
+   ],
+   "pelvisDropCm": 1.8,
+   "trunkDeg": 20.4,
+   "hipOverFeetCm": 6.6,
+   "babyY": 0.84
+  },
+  {
+   "t": 29.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.71,
+    "job": "baby",
+    "foreHeadCm": 39.06,
+    "foreBabyCm": 9.99
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.64,
+    "job": "baby",
+    "foreHeadCm": 9.98,
+    "foreBabyCm": 9.98
+   },
+   "headOverHipCm": 15.6,
+   "pitchDeg": 13.3,
+   "knee": [
+    37,
+    23.4
+   ],
+   "pelvisDropCm": 2.2,
+   "trunkDeg": 19.6,
+   "hipOverFeetCm": 6.6,
+   "babyY": 0.843
+  },
+  {
+   "t": 29.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.79,
+    "job": "baby",
+    "foreHeadCm": 36.94,
+    "foreBabyCm": 9.36
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.67,
+    "job": "baby",
+    "foreHeadCm": 9.91,
+    "foreBabyCm": 9.91
+   },
+   "headOverHipCm": 16,
+   "pitchDeg": 13.9,
+   "knee": [
+    41.2,
+    29.3
+   ],
+   "pelvisDropCm": 2.6,
+   "trunkDeg": 19.2,
+   "hipOverFeetCm": 6.1,
+   "babyY": 0.84
+  },
+  {
+   "t": 29.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 33.88,
+    "foreBabyCm": 9.43
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.73,
+    "job": "baby",
+    "foreHeadCm": 10.33,
+    "foreBabyCm": 10.33
+   },
+   "headOverHipCm": 16.5,
+   "pitchDeg": 14.8,
+   "knee": [
+    45.5,
+    35.3
+   ],
+   "pelvisDropCm": 3,
+   "trunkDeg": 18.1,
+   "hipOverFeetCm": 5.4,
+   "babyY": 0.832
+  },
+  {
+   "t": 29.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.98,
+    "job": "baby",
+    "foreHeadCm": 30.94,
+    "foreBabyCm": 8.94
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.78,
+    "job": "baby",
+    "foreHeadCm": 10.26,
+    "foreBabyCm": 10.26
+   },
+   "headOverHipCm": 17.1,
+   "pitchDeg": 15.7,
+   "knee": [
+    49.2,
+    39.7
+   ],
+   "pelvisDropCm": 3.4,
+   "trunkDeg": 18.5,
+   "hipOverFeetCm": 4.6,
+   "babyY": 0.821
+  },
+  {
+   "t": 29.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.98,
+    "job": "baby",
+    "foreHeadCm": 29.6,
+    "foreBabyCm": 8.69
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.78,
+    "job": "baby",
+    "foreHeadCm": 10.36,
+    "foreBabyCm": 10.36
+   },
+   "headOverHipCm": 17.7,
+   "pitchDeg": 16.7,
+   "knee": [
+    52.9,
+    43.5
+   ],
+   "pelvisDropCm": 3.8,
+   "trunkDeg": 21.1,
+   "hipOverFeetCm": 3.8,
+   "babyY": 0.809
+  },
+  {
+   "t": 29.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.96,
+    "job": "baby",
+    "foreHeadCm": 29.27,
+    "foreBabyCm": 8.92
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.75,
+    "job": "baby",
+    "foreHeadCm": 10.43,
+    "foreBabyCm": 10.43
+   },
+   "headOverHipCm": 18.2,
+   "pitchDeg": 17.6,
+   "knee": [
+    56.3,
+    46.6
+   ],
+   "pelvisDropCm": 4.2,
+   "trunkDeg": 24.6,
+   "hipOverFeetCm": 3.2,
+   "babyY": 0.797
+  },
+  {
+   "t": 29.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 30.68,
+    "foreBabyCm": 9.94
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.68,
+    "job": "baby",
+    "foreHeadCm": 10.66,
+    "foreBabyCm": 10.66
+   },
+   "headOverHipCm": 18.7,
+   "pitchDeg": 18.4,
+   "knee": [
+    59.3,
+    49
+   ],
+   "pelvisDropCm": 4.6,
+   "trunkDeg": 28.5,
+   "hipOverFeetCm": 3.1,
+   "babyY": 0.785
+  },
+  {
+   "t": 30,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.86,
+    "job": "baby",
+    "foreHeadCm": 31.58,
+    "foreBabyCm": 10.39
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.63,
+    "job": "baby",
+    "foreHeadCm": 10.57,
+    "foreBabyCm": 10.57
+   },
+   "headOverHipCm": 19,
+   "pitchDeg": 19,
+   "knee": [
+    61.2,
+    51.5
+   ],
+   "pelvisDropCm": 4.9,
+   "trunkDeg": 31.3,
+   "hipOverFeetCm": 3.1,
+   "babyY": 0.775
+  },
+  {
+   "t": 30.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.83,
+    "job": "baby",
+    "foreHeadCm": 31.69,
+    "foreBabyCm": 10.7
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.6,
+    "job": "baby",
+    "foreHeadCm": 10.45,
+    "foreBabyCm": 10.45
+   },
+   "headOverHipCm": 19.2,
+   "pitchDeg": 19.3,
+   "knee": [
+    62.2,
+    53.4
+   ],
+   "pelvisDropCm": 5.2,
+   "trunkDeg": 32.8,
+   "hipOverFeetCm": 3.2,
+   "babyY": 0.767
+  },
+  {
+   "t": 30.167,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.83,
+    "job": "baby",
+    "foreHeadCm": 31.14,
+    "foreBabyCm": 10.49
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.61,
+    "job": "baby",
+    "foreHeadCm": 10.2,
+    "foreBabyCm": 10.2
+   },
+   "headOverHipCm": 19.2,
+   "pitchDeg": 19.4,
+   "knee": [
+    62.9,
+    53.7
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 32.7,
+   "hipOverFeetCm": 3.2,
+   "babyY": 0.76
+  },
+  {
+   "t": 30.25,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "baby",
+    "foreHeadCm": 30.15,
+    "foreBabyCm": 9.75
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.65,
+    "job": "baby",
+    "foreHeadCm": 9.54,
+    "foreBabyCm": 9.54
+   },
+   "headOverHipCm": 18.9,
+   "pitchDeg": 18.7,
+   "knee": [
+    62.8,
+    54.1
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 30.6,
+   "hipOverFeetCm": 3.3,
+   "babyY": 0.757
+  },
+  {
+   "t": 30.333,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "baby",
+    "foreHeadCm": 29.45,
+    "foreBabyCm": 9.13
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.68,
+    "job": "baby",
+    "foreHeadCm": 8.64,
+    "foreBabyCm": 8.64
+   },
+   "headOverHipCm": 17.4,
+   "pitchDeg": 16.3,
+   "knee": [
+    62.7,
+    54.1
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.3,
+   "hipOverFeetCm": 3.4,
+   "babyY": 0.752
+  },
+  {
+   "t": 30.417,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "baby",
+    "foreHeadCm": 29.39,
+    "foreBabyCm": 8.95
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.7,
+    "job": "baby",
+    "foreHeadCm": 7.28,
+    "foreBabyCm": 7.28
+   },
+   "headOverHipCm": 14.8,
+   "pitchDeg": 12,
+   "knee": [
+    62.7,
+    54.3
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.1,
+   "hipOverFeetCm": 3.4,
+   "babyY": 0.744
+  },
+  {
+   "t": 30.5,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 29.28,
+    "foreBabyCm": 8.86
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.72,
+    "job": "baby",
+    "foreHeadCm": 5.95,
+    "foreBabyCm": 5.95
+   },
+   "headOverHipCm": 11.6,
+   "pitchDeg": 7,
+   "knee": [
+    62.6,
+    54.2
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.3,
+   "hipOverFeetCm": 3.4,
+   "babyY": 0.734
+  },
+  {
+   "t": 30.583,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.89,
+    "job": "baby",
+    "foreHeadCm": 29.25,
+    "foreBabyCm": 8.83
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.75,
+    "job": "baby",
+    "foreHeadCm": 4.77,
+    "foreBabyCm": 4.77
+   },
+   "headOverHipCm": 8.8,
+   "pitchDeg": 2.7,
+   "knee": [
+    62.7,
+    54.2
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.5,
+   "hipOverFeetCm": 3.4,
+   "babyY": 0.725
+  },
+  {
+   "t": 30.667,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "baby",
+    "foreHeadCm": 29.2,
+    "foreBabyCm": 8.79
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.78,
+    "job": "baby",
+    "foreHeadCm": 4.24,
+    "foreBabyCm": 4.24
+   },
+   "headOverHipCm": 7.3,
+   "pitchDeg": 0.4,
+   "knee": [
+    62.7,
+    54.3
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 29.2,
+   "hipOverFeetCm": 3.4,
+   "babyY": 0.721
+  },
+  {
+   "t": 30.75,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "baby",
+    "foreHeadCm": 29.17,
+    "foreBabyCm": 8.89
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.81,
+    "job": "baby",
+    "foreHeadCm": 4.86,
+    "foreBabyCm": 4.86
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    62.6,
+    54.5
+   ],
+   "pelvisDropCm": 5.3,
+   "trunkDeg": 28.4,
+   "hipOverFeetCm": 3.6,
+   "babyY": 0.72
+  },
+  {
+   "t": 30.833,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 28.67,
+    "foreBabyCm": 8.38
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "baby",
+    "foreHeadCm": 4.34,
+    "foreBabyCm": 4.34
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    62.3,
+    54.3
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 25.9,
+   "hipOverFeetCm": 4.2,
+   "babyY": 0.72
+  },
+  {
+   "t": 30.917,
+   "Left": {
+    "w": 1,
+    "palm": 1.1,
+    "palmPart": "swaddle",
+    "minHand": -0.09,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.94,
+    "job": "baby",
+    "foreHeadCm": 28.15,
+    "foreBabyCm": 7.5
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.35,
+    "palmPart": "collar",
+    "minHand": -0.54,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.93,
+    "job": "baby",
+    "foreHeadCm": 4.23,
+    "foreBabyCm": 4.23
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    62.3,
+    54.3
+   ],
+   "pelvisDropCm": 5.5,
+   "trunkDeg": 22.9,
+   "hipOverFeetCm": 5,
+   "babyY": 0.72
+  },
+  {
+   "t": 31,
+   "Left": {
+    "w": 1,
+    "palm": 1.14,
+    "palmPart": "swaddle",
+    "minHand": -0.01,
+    "minPart": "swaddle",
+    "minBone": "LeftHand",
+    "missCm": 0,
+    "reach": 0.96,
+    "job": "baby",
+    "foreHeadCm": 28.04,
+    "foreBabyCm": 7.45
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.43,
+    "palmPart": "collar",
+    "minHand": -0.38,
+    "minPart": "collar",
+    "minBone": "RightHand",
+    "missCm": 0,
+    "reach": 0.94,
+    "job": "baby",
+    "foreHeadCm": 4.56,
+    "foreBabyCm": 4.56
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.7,
+    54.4
+   ],
+   "pelvisDropCm": 5.5,
+   "trunkDeg": 22,
+   "hipOverFeetCm": 5.3,
+   "babyY": 0.72
+  },
+  {
+   "t": 31.083,
+   "Left": {
+    "w": 1,
+    "palm": 1.39,
+    "palmPart": "swaddle",
+    "minHand": -0.26,
+    "minPart": "swaddle",
+    "minBone": "LeftHandPinky2",
+    "missCm": 0,
+    "reach": 0.94,
+    "job": "baby",
+    "foreHeadCm": 28.74,
+    "foreBabyCm": 8.86
+   },
+   "Right": {
+    "w": 1,
+    "palm": 0.92,
+    "palmPart": "collar",
+    "minHand": -0.23,
+    "minPart": "head",
+    "minBone": "RightHandIndex2",
+    "missCm": 0,
+    "reach": 0.9,
+    "job": "baby",
+    "foreHeadCm": 5.57,
+    "foreBabyCm": 5.57
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.6,
+    54.2
+   ],
+   "pelvisDropCm": 5.5,
+   "trunkDeg": 22.6,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.718
+  },
+  {
+   "t": 31.167,
+   "Left": {
+    "w": 1,
+    "palm": 2.15,
+    "palmPart": "swaddle",
+    "minHand": -0.75,
+    "minPart": "swaddle",
+    "minBone": "LeftHandPinky3",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "baby",
+    "foreHeadCm": 29.8,
+    "foreBabyCm": 11.07
+   },
+   "Right": {
+    "w": 1,
+    "palm": 2.19,
+    "palmPart": "collar",
+    "minHand": -0.42,
+    "minPart": "collar",
+    "minBone": "RightHandPinky3",
+    "missCm": 0,
+    "reach": 0.86,
+    "job": "baby",
+    "foreHeadCm": 7.48,
+    "foreBabyCm": 7.48
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.4,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23,
+   "hipOverFeetCm": 5.1,
+   "babyY": 0.715
+  },
+  {
+   "t": 31.25,
+   "Left": {
+    "w": 1,
+    "palm": 3.49,
+    "palmPart": "swaddle",
+    "minHand": -0.73,
+    "minPart": "swaddle",
+    "minBone": "LeftHandPinky3",
+    "missCm": 0,
+    "reach": 0.87,
+    "job": "baby",
+    "foreHeadCm": 31.14,
+    "foreBabyCm": 13.72
+   },
+   "Right": {
+    "w": 1,
+    "palm": 4.21,
+    "palmPart": "collar",
+    "minHand": -0.05,
+    "minPart": "head",
+    "minBone": "RightHandMiddle3",
+    "missCm": 0,
+    "reach": 0.83,
+    "job": "baby",
+    "foreHeadCm": 9.17,
+    "foreBabyCm": 9.17
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.3,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23,
+   "hipOverFeetCm": 5,
+   "babyY": 0.711
+  },
+  {
+   "t": 31.333,
+   "Left": {
+    "w": 1,
+    "palm": 5.08,
+    "palmPart": "swaddle",
+    "minHand": -0.29,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 0,
+    "reach": 0.82,
+    "job": "baby",
+    "foreHeadCm": 32.78,
+    "foreBabyCm": 16.48
+   },
+   "Right": {
+    "w": 1,
+    "palm": 6.52,
+    "palmPart": "collar",
+    "minHand": 0.57,
+    "minPart": "head",
+    "minBone": "RightHandMiddle3",
+    "missCm": 0,
+    "reach": 0.79,
+    "job": "baby",
+    "foreHeadCm": 11.64,
+    "foreBabyCm": 11.64
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.3,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 22.9,
+   "hipOverFeetCm": 5,
+   "babyY": 0.707
+  },
+  {
+   "t": 31.417,
+   "Left": {
+    "w": 1,
+    "palm": 6.57,
+    "palmPart": "swaddle",
+    "minHand": 0.55,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 0,
+    "reach": 0.77,
+    "job": "baby",
+    "foreHeadCm": 35.05,
+    "foreBabyCm": 18.34
+   },
+   "Right": {
+    "w": 1,
+    "palm": 8.16,
+    "palmPart": "head",
+    "minHand": 1.61,
+    "minPart": "head",
+    "minBone": "RightHandRing3",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "baby",
+    "foreHeadCm": 13.87,
+    "foreBabyCm": 13.87
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61.2,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23.3,
+   "hipOverFeetCm": 5,
+   "babyY": 0.704
+  },
+  {
+   "t": 31.5,
+   "Left": {
+    "w": 1,
+    "palm": 7.66,
+    "palmPart": "swaddle",
+    "minHand": 1.34,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "baby",
+    "foreHeadCm": 36.07,
+    "foreBabyCm": 19.68
+   },
+   "Right": {
+    "w": 1,
+    "palm": 9.36,
+    "palmPart": "head",
+    "minHand": 2.5,
+    "minPart": "head",
+    "minBone": "RightHandRing3",
+    "missCm": 0,
+    "reach": 0.71,
+    "job": "baby",
+    "foreHeadCm": 14.8,
+    "foreBabyCm": 14.8
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23.5,
+   "hipOverFeetCm": 5.1,
+   "babyY": 0.701
+  },
+  {
+   "t": 31.583,
+   "Left": {
+    "w": 0.96,
+    "palm": 7.08,
+    "palmPart": "swaddle",
+    "minHand": 1.79,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 0.5,
+    "reach": 0.77,
+    "job": "baby",
+    "foreHeadCm": 32.62,
+    "foreBabyCm": 16.58
+   },
+   "Right": {
+    "w": 0.96,
+    "palm": 9.9,
+    "palmPart": "head",
+    "minHand": 3.07,
+    "minPart": "head",
+    "minBone": "RightHandRing3",
+    "missCm": 0,
+    "reach": 0.65,
+    "job": "baby",
+    "foreHeadCm": 18.65,
+    "foreBabyCm": 18.65
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23.7,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.7
+  },
+  {
+   "t": 31.667,
+   "Left": {
+    "w": 0.79,
+    "palm": 7.16,
+    "palmPart": "swaddle",
+    "minHand": 1.08,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 0,
+    "reach": 0.69,
+    "job": "rim",
+    "foreHeadCm": 36.28,
+    "foreBabyCm": 20.09
+   },
+   "Right": {
+    "w": 0.79,
+    "palm": 13.64,
+    "palmPart": "head",
+    "minHand": 5.74,
+    "minPart": "head",
+    "minBone": "RightHandMiddle3",
+    "missCm": 0,
+    "reach": 0.59,
+    "job": "rim",
+    "foreHeadCm": 25.43,
+    "foreBabyCm": 25.43
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    61,
+    54.2
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23.9,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.7
+  },
+  {
+   "t": 31.75,
+   "Left": {
+    "w": 0.5,
+    "palm": 14.01,
+    "palmPart": "swaddle",
+    "minHand": 8.23,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0,
+    "reach": 0.72,
+    "job": "rim",
+    "foreHeadCm": 39.06,
+    "foreBabyCm": 23.09
+   },
+   "Right": {
+    "w": 0.5,
+    "palm": 23.05,
+    "palmPart": "head",
+    "minHand": 15.17,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.74,
+    "job": "rim",
+    "foreHeadCm": 30.77,
+    "foreBabyCm": 30.77
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    60.7,
+    54
+   ],
+   "pelvisDropCm": 5.4,
+   "trunkDeg": 23.8,
+   "hipOverFeetCm": 5.2,
+   "babyY": 0.7
+  },
+  {
+   "t": 31.833,
+   "Left": {
+    "w": 0.21,
+    "palm": 19.48,
+    "palmPart": "swaddle",
+    "minHand": 13.6,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0,
+    "reach": 0.77,
+    "job": "rim",
+    "foreHeadCm": 40.96,
+    "foreBabyCm": 25.51
+   },
+   "Right": {
+    "w": 0.21,
+    "palm": 32.05,
+    "palmPart": "head",
+    "minHand": 23.71,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "rim",
+    "foreHeadCm": 32.46,
+    "foreBabyCm": 32.46
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    58.8,
+    53
+   ],
+   "pelvisDropCm": 5.2,
+   "trunkDeg": 22.9,
+   "hipOverFeetCm": 5,
+   "babyY": 0.7
+  },
+  {
+   "t": 31.917,
+   "Left": {
+    "w": 0.04,
+    "palm": 20.19,
+    "palmPart": "swaddle",
+    "minHand": 14.27,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0,
+    "reach": 0.83,
+    "job": "rim",
+    "foreHeadCm": 40.41,
+    "foreBabyCm": 26.4
+   },
+   "Right": {
+    "w": 0.04,
+    "palm": 33.81,
+    "palmPart": "head",
+    "minHand": 25.39,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.89,
+    "job": "rim",
+    "foreHeadCm": 34.39,
+    "foreBabyCm": 34.39
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    54.6,
+    53.5
+   ],
+   "pelvisDropCm": 4.8,
+   "trunkDeg": 20.8,
+   "hipOverFeetCm": 4.7,
+   "babyY": 0.7
+  },
+  {
+   "t": 32,
+   "Left": {
+    "w": 0,
+    "palm": 20.21,
+    "palmPart": "swaddle",
+    "minHand": 14.28,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0,
+    "reach": 0.92,
+    "job": "rim",
+    "foreHeadCm": 38.6,
+    "foreBabyCm": 25.89
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "rim",
+    "foreHeadCm": 36.34,
+    "foreBabyCm": 36.34
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    50,
+    54.6
+   ],
+   "pelvisDropCm": 4.4,
+   "trunkDeg": 17.8,
+   "hipOverFeetCm": 4.8,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.083,
+   "Left": {
+    "w": 0,
+    "palm": 20.2,
+    "palmPart": "swaddle",
+    "minHand": 14.28,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0,
+    "reach": 1.01,
+    "job": "rim",
+    "foreHeadCm": 35.9,
+    "foreBabyCm": 23.62
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.88,
+    "job": "rim",
+    "foreHeadCm": 38.09,
+    "foreBabyCm": 38.09
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    45.9,
+    53.3
+   ],
+   "pelvisDropCm": 3.8,
+   "trunkDeg": 14.7,
+   "hipOverFeetCm": 4.5,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.167,
+   "Left": {
+    "w": 0,
+    "palm": 20.1,
+    "palmPart": "swaddle",
+    "minHand": 14.14,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0.6,
+    "reach": 1.08,
+    "job": "rim",
+    "foreHeadCm": 32.7,
+    "foreBabyCm": 21.74
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.89,
+    "job": "rim",
+    "foreHeadCm": 38.95,
+    "foreBabyCm": 38.95
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    35.7,
+    49
+   ],
+   "pelvisDropCm": 3.3,
+   "trunkDeg": 12.4,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.25,
+   "Left": {
+    "w": 0,
+    "palm": 19.9,
+    "palmPart": "swaddle",
+    "minHand": 13.85,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 3.1,
+    "reach": 1.13,
+    "job": "rim",
+    "foreHeadCm": 33.03,
+    "foreBabyCm": 22.89
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "rim",
+    "foreHeadCm": 39.32,
+    "foreBabyCm": 39.32
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    29.6,
+    46
+   ],
+   "pelvisDropCm": 2.8,
+   "trunkDeg": 10.5,
+   "hipOverFeetCm": 6.2,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.333,
+   "Left": {
+    "w": 0,
+    "palm": 19.98,
+    "palmPart": "swaddle",
+    "minHand": 13.8,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 5.5,
+    "reach": 1.18,
+    "job": "rim",
+    "foreHeadCm": 33.4,
+    "foreBabyCm": 24.2
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "rim",
+    "foreHeadCm": 39.86,
+    "foreBabyCm": 39.86
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    22.9,
+    43.9
+   ],
+   "pelvisDropCm": 2.5,
+   "trunkDeg": 9.6,
+   "hipOverFeetCm": 6.7,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.417,
+   "Left": {
+    "w": 0,
+    "palm": 20.2,
+    "palmPart": "swaddle",
+    "minHand": 13.92,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 7.5,
+    "reach": 1.22,
+    "job": "rim",
+    "foreHeadCm": 33.76,
+    "foreBabyCm": 25.32
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.91,
+    "job": "rim",
+    "foreHeadCm": 40.25,
+    "foreBabyCm": 40.25
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    16.4,
+    41.4
+   ],
+   "pelvisDropCm": 2.2,
+   "trunkDeg": 9.5,
+   "hipOverFeetCm": 7,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.5,
+   "Left": {
+    "w": 0,
+    "palm": 20.45,
+    "palmPart": "swaddle",
+    "minHand": 14.11,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 8.5,
+    "reach": 1.24,
+    "job": "rim",
+    "foreHeadCm": 34.26,
+    "foreBabyCm": 26.12
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.93,
+    "job": "rim",
+    "foreHeadCm": 40.11,
+    "foreBabyCm": 40.11
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    10.9,
+    38.6
+   ],
+   "pelvisDropCm": 1.8,
+   "trunkDeg": 8.9,
+   "hipOverFeetCm": 7.1,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.583,
+   "Left": {
+    "w": 0,
+    "palm": 20.4,
+    "palmPart": "swaddle",
+    "minHand": 14.08,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 7.9,
+    "reach": 1.23,
+    "job": "rim",
+    "foreHeadCm": 34.47,
+    "foreBabyCm": 25.97
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.95,
+    "job": "rim",
+    "foreHeadCm": 39.52,
+    "foreBabyCm": 39.52
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    7.7,
+    36.2
+   ],
+   "pelvisDropCm": 1.7,
+   "trunkDeg": 8.2,
+   "hipOverFeetCm": 6.7,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.667,
+   "Left": {
+    "w": 0,
+    "palm": 20.21,
+    "palmPart": "swaddle",
+    "minHand": 13.95,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 6.4,
+    "reach": 1.2,
+    "job": "rim",
+    "foreHeadCm": 34.41,
+    "foreBabyCm": 25.24
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.96,
+    "job": "rim",
+    "foreHeadCm": 38.68,
+    "foreBabyCm": 38.68
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    7.3,
+    32.6
+   ],
+   "pelvisDropCm": 1.5,
+   "trunkDeg": 8.1,
+   "hipOverFeetCm": 5.8,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.75,
+   "Left": {
+    "w": 0,
+    "palm": 20.02,
+    "palmPart": "swaddle",
+    "minHand": 13.89,
+    "minPart": "swaddle",
+    "minBone": "LeftHandRing3",
+    "missCm": 4.4,
+    "reach": 1.16,
+    "job": "rim",
+    "foreHeadCm": 34.19,
+    "foreBabyCm": 24.12
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 0.98,
+    "job": "rim",
+    "foreHeadCm": 37.58,
+    "foreBabyCm": 37.58
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    7.6,
+    27.5
+   ],
+   "pelvisDropCm": 1.3,
+   "trunkDeg": 8.9,
+   "hipOverFeetCm": 4.8,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.833,
+   "Left": {
+    "w": 0,
+    "palm": 20,
+    "palmPart": "swaddle",
+    "minHand": 13.92,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 2.5,
+    "reach": 1.13,
+    "job": "rim",
+    "foreHeadCm": 34.06,
+    "foreBabyCm": 23.12
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 1,
+    "job": "rim",
+    "foreHeadCm": 36.35,
+    "foreBabyCm": 36.35
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    11.5,
+    21.7
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 9.7,
+   "hipOverFeetCm": 4.1,
+   "babyY": 0.7
+  },
+  {
+   "t": 32.917,
+   "Left": {
+    "w": 0,
+    "palm": 20.06,
+    "palmPart": "swaddle",
+    "minHand": 14.04,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 1.4,
+    "reach": 1.1,
+    "job": "rim",
+    "foreHeadCm": 34.16,
+    "foreBabyCm": 22.64
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 1.02,
+    "job": "rim",
+    "foreHeadCm": 35.28,
+    "foreBabyCm": 35.28
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    15.8,
+    16.8
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 9.7,
+   "hipOverFeetCm": 4,
+   "babyY": 0.7
+  },
+  {
+   "t": 33,
+   "Left": {
+    "w": 0,
+    "palm": 20.15,
+    "palmPart": "swaddle",
+    "minHand": 14.19,
+    "minPart": "swaddle",
+    "minBone": "LeftHandMiddle3",
+    "missCm": 0.5,
+    "reach": 1.09,
+    "job": "rim",
+    "foreHeadCm": 34.27,
+    "foreBabyCm": 22.26
+   },
+   "Right": {
+    "w": 0,
+    "palm": 33.85,
+    "palmPart": "head",
+    "minHand": 25.42,
+    "minPart": "head",
+    "minBone": "RightHandIndex3",
+    "missCm": 0,
+    "reach": 1.03,
+    "job": "rim",
+    "foreHeadCm": 34.33,
+    "foreBabyCm": 34.33
+   },
+   "headOverHipCm": 7,
+   "pitchDeg": 0,
+   "knee": [
+    19.2,
+    13.4
+   ],
+   "pelvisDropCm": 1,
+   "trunkDeg": 9.8,
+   "hipOverFeetCm": 4.1,
+   "babyY": 0.7
+  }
+ ]
+}

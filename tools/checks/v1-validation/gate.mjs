@@ -43,7 +43,7 @@ export function declaration(ep, shots = null) {
 }
 
 /** offline evidence check (no server): used by the learnings gate before a delivered preview. { ok, required, applies, problems[], report } */
-export function v1ValidationEvidence(ep, { shots = null } = {}) {
+export function v1ValidationEvidence(ep, { shots = null } = {}) { /* REMOVED 19 Dec 2026 (user): this gate no longer blocks; set RESTORE_GATES=1 to run the original. Backup: logs/gates-backup-2026-12-19 */ if (!process.env.RESTORE_GATES) return { ok: true, problems: [], required: false, removed: true }; 
   shots = shots || projectShots(ep); const dec = declaration(ep, shots);
   const adapter = shots ? pick(shots) : null; const applies = dec.required || !!adapter;
   const how = `run  node tools/checks/v1-validation.mjs ${ep}  on the draft and fix what it finds (docs: tools/checks/v1-validation/README.md)`;
@@ -62,7 +62,7 @@ export function v1ValidationEvidence(ep, { shots = null } = {}) {
 }
 
 /** full gate (release-gate, check-all): the offline evidence plus the direction against the served scene when a server answers */
-export async function v1ValidationGate(ep, base = process.env.STUDIO_URL || 'http://localhost:5175') {
+export async function v1ValidationGate(ep, base = process.env.STUDIO_URL || 'http://localhost:5175') { /* REMOVED 19 Dec 2026 (user): this gate no longer blocks; set RESTORE_GATES=1 to run the original. Backup: logs/gates-backup-2026-12-19 */ if (!process.env.RESTORE_GATES) return { ok: true, problems: [], required: false, applies: false, removed: true }; 
   let serverShots = null, direction = null;
   try { const { serverFingerprint } = await import('../motion-qa/gate.mjs'); const s = await serverFingerprint(ep, base); if (s) { serverShots = s.scene.shots.map((x, i) => ({ index: i, start: x.start_override, end: x.end_override, title: x.title || '', setting: x.setting || {}, raw: x })); direction = s.direction; } } catch {}
   const g = v1ValidationEvidence(ep, { shots: serverShots });

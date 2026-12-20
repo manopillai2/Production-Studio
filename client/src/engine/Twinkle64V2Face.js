@@ -34,7 +34,8 @@ export const EXPR = {
   // Granny (listener, never sings, closed warm smile)
   granny: [[0, 'tender'], [0.8, 'joyful'], [2.4, 'tender'], [11.52, 'tender'], [44.5, 'joyful'], [47.0, 'tender'], [81.2, 'tender'], [98.0, 'joyful'], [115.4, 'wonder'], [123.0, 'tender'], [144.42, 'joyful'], [150.0, 'tender'], [166.8, 'joyful'], [172.0, 'tender'], [198.1, 'tender'], [199.2, 'joyful'], [201.18, 'tender'], [205.3, 'wonder'], [212.0, 'tender'], [230.22, 'joyful'], [237.04, 'tender'], [239.0, 'tender']],
 };
-const PH = { teo: 5.3, granny: 0.3 };
+EXPR.grandpa = EXPR.granny.map(([t, p]) => [t + 0.3, p]); // v5: Grandpa Tom, the same warm closed smile a beat later
+const PH = { teo: 5.3, granny: 0.3, grandpa: 1.9 };
 /** the emotional base offsets at t (presets cross-fade over 1.2 s) + a slow drift (breath-like, +-0.03), so no face is frozen */
 export function exprAt(n, t) {
   const K = EXPR[n] || []; const o = { smile: 0, brow: 0, wide: 0, squint: 0, droop: 0 };

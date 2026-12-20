@@ -1,5 +1,8 @@
 # Learnings: Movement, hands and animals
 
+## Ep 62: smoothing a glTF mesh
+Weld vertices by position before smoothing: glTF splits them at seams, and smoothing the halves separately opens cracks. Check every changed model close up, not only small in the film.
+
 ## 5. Body animation and gestures
 
 - **Engine.** `MoveMaker.js` makes procedural moves (wave, clap, jump, nod, bow, spin…). `SceneEngine._body` mixes them per character with the rig's walk and run clips.
@@ -477,3 +480,72 @@ Workstream LOCOMOTION (user item 1): gaits, foot planting, crouch, idles. Code i
 - **The bunny's lying height comes from the stage `support()` function, not `ctx.ground`** (posePet reads `S.support`).
 - **v1-validation page adapter has no singers/vocal data**: every sung mouth is flagged 'mouthing'; the film's only singer needs `meta.singers` in the adapter (tool follow-up, not an engine fault).
 - **Timing is the user's to approve:** lyric line timing stays unapproved until the user says so.
+
+## Ep 62 draft 5 (18 Dec 2026): the walk the user liked, and the runners
+- User compared two moments of Nico's walk in draft 4: 3:14 ("awkward") and 3:15 ("walks best"). Cause (measured with Farm62Stage in node: `lab.B.nico.segs`): 193.97-195.77 s was the captured start_walk_b clip, from 195.77 s the walk_happy cruise cycle. Rule: ALL people (also MacDonald and the toddler) use the cruise clip walk_happy only, no start / stop clips: `spec.startStop = false`, `spec.walkOnly = true` (Farm62Lab.compile ignores a per-walk clip). Side effect: walks are shorter, people arrive earlier, so re-check spacing (check.mjs) after the change.
+- Foal canter (4 independent leg phases, hoofs 0.3 m up, forelegs thrown high) read as a mess in a close still. Fix: canter and pronk are mapped to a trot (diagonal pairs FL+RR / FR+RL, stance 0.5, lift as the Jingle Bells horse in Jingle5.js poseHorse: duty 0.48-0.62, small body bob). Always look at a close still from the side (`tools/preview/stills-cam-tmp.mjs` with CAM) before keeping a new gait.
+
+## Ep 63 draft-3 feedback (18 Dec 2026): sitting adult, kid beside the animal, hat grip, sheep gait
+- User: Granny "bending for no reason", kid movement "awkward, is he dancing?", kid sings about the sheep but never looks at it, sheep walk and jump awkward, hat held wrongly. Cause of the "bending": a captured sit or stand idle carries its own forward trunk lean (about 11 deg for the toddler, 12-30 deg for seated Granny). Measure hips-to-neck lean from vertical per frame (median, p90, max) and cancel it in the Spine/Spine1/Spine2 chain only (head turned 60% of the correction to keep the gaze); legs and feet untouched so nothing slides. Ep 63 result: Teo median 11.7 -> 1.0 deg, Granny 11.6 -> 2.6 deg. Keep real bends (Ama 43 deg crouch stays).
+- An adult's job in a scene is ONE clear action with hands only (knit at chest height, small nod); no torso flourishes. The user cannot tell what a fussy action means ("is he dancing?"): every kid move must have a visible intent (walk beside the animal, point at it, clap, wave); remove arm-open ta-da, knee bobs, small hops and wiggles that serve no lyric.
+- When a lyric is about a creature, the singer moves WITH it and looks at it: follow route behind/beside the animal, gaze targets on the creature for the whole line, camera follows both (shot lens moves with the route: re-dump positions63.json, retune lenses). The Lab turn clips delay a walk by about 3 s: drop a turn event placed just before a walk. A run clip captured at 3 m/s cannot be played under the 0.6 m/s walk cap: use the brisk toddler walk, say so, and let the animal run ahead.
+- Tap or touch a target with the hand on the SAME side as the target (a right-hand tap on a peg at his left put the forearm 6.6 cm into his own torso at 1:05).
+- Hat grip: held by the BRIM (fingers outside, thumb on the rim), crown and pom out in front of the fist, never by the pom ("plunger"); the receiver of a hand-over takes the opposite side of the rim; rest scale equals in-hand scale (no size jump); pose searched against head and torso capsules with dome and rim points (>= 6 cm).
+- Four-legged hop (sheep, lamb): crouch (knees bend as the body drops), push off with nose up, feet drawn in under the body (hind legs tuck more) at the apex, nose down on landing, bounce. Feet pinned at their extended anchors in the air read as a pogo stick and tear the skin. Walk and trot: body bob each diagonal pair, body roll toward the stance pair, chest counter-twist, head bob. Test a gait through a standalone 12 fps strip page with 25 cm ground ticks before any full build (10 minutes, found three faults a code read missed).
+
+## Ep 64 draft-3 feedback (18 Dec 2026): keep adults simple, hands really touch
+- **Companion adults only walk, stop, look (head only), sit, nod.** Keyed arm flourishes (lamp raises, elbow "hang", gold lift), chest pitch while walking and ankle/elbow bends read as artificial. Measure chest pitch RAW clip vs PLAYED per frame; if played leans more than raw find the layer that adds it (IK, gaze, robe, lean). Never damp the capture.
+- **Held hands touch.** Parallel routes at a spacing from measured shoulders and reach (e.g. 0.57 m for a 1.45 m adult and 0.9 m toddler), matched speeds within 5%, hold point at the adult's natural hanging hand height, palm gap <= 1.5 cm on EVERY hold frame, release 0.6 s before turns and stops (a hold released during a turn swings the IK target through the body: clipping at ep 64 shot 24). Routes never cross while holding (crossing = forearm in the child's head, shot 23). A fade-out of the hold with distance reads as "almost holding".
+- **Final seated shots are simple:** sit, rest a hand on the pet, nod. Toddler floor-sit facing the sky or lean on a bolster; no complicated moves.
+- **The singer is the whole film:** full-strength mouth from the vocal envelope, and he looks at what he sings about.
+- Ep 63 draft-5 (user: 'the grandma movement is still there'): a seated knitter whose hands sit low and far forward (0.2 x height forward, 0.15 x height above the hips, elbows out) reaches and bows her head even with the trunk lean cancelled. Put the hands at the lower chest (0.15 forward, 0.25 up, tucked elbows), keep look-downs under 2 s, and check the FIRST shots of the film at 3, 9 and 30 s, because the user watches from the start.
+- Ep 63 final round (18-19 Dec 2026): a toddler RUN. Teo's Lab leg unit is ~0.21 m, so `run_jog` at its own speed gives only ~0.65 m/s; rate 1.2 with stride 1.5 gives ~1.1 m/s (route scale k ~1.4); start the run from a spot that already faces the heading (no turn clip: the Lab turn costs ~3 s), blend 0.55 (0.3 slid the first stance 12 cm), and let the animal run ahead on a matching loop. Measured: foot drift max 4.6 cm (verse 1), 9.4 cm at the verse-3 stop (open: needs a run_stop or longer ease-out). Route the runner clear of other walkers (Teo at x 1.2 crossed Nico at x 1.4 -> head-head 15 cm; moving the line to x 0.3 cleared it). Release a hand-hold BEFORE the partner turns away (Nico's forearm swung into his torso 8.8 cm at 108.7-110.4).
+- Fix-round discipline: an agent that cannot fix a high in one try should revert and say so; moving a character to dodge one overlap created Berry/flower overlaps (ep 63). Fix at the cause or declare a real intended contact (hat pulled over curls) instead of shuffling marks.
+
+## Ep 63 v2 (19 Dec 2026)
+- Held object (Teddy): place it from the holder's BODY frame (Spine2, chest, pushed clear of the clothes) and aim the palms at it by IK. Placing it from the captured palms and then aiming the palms at it is circular: the hands hang in idle and the object floats beside them (Teddy hung at the hip, 9 cm off the hands). To judge a hold use a camera 0.9-1.3 m from the holder's Spine2; shot cameras are too wide.
+- A short locomotion segment blended straight from idle moves the root while the idle's planted feet are still locked: give runs the start and stop clips (ss flag in the Lab walk event). Start a chase a beat before the leader's leap so the follower is not idle.
+- Garments weighted to the thigh bones swing out behind the pelvis in a bend: keep the rear panel on the Hips and make the back narrower than the front (outfit63.py thigh_w_back). A sheep skin-blend offset/exponent alone does not remove a shoulder smear: needs per-vertex front-leg weight cleanup (still open).
+
+
+## Ep 62 v3 horse and spacing (user, 19 Dec 2026)
+User, twice: use the Jingle Bells horse and its walk. Foals Ginger and Pebble are now Horse62 (client/src/engine/Farm62Horse.js): the Jingle5 bramble.glb rig, sleigh tack hidden, Jingle poseHorse leg cycle (phase from distance / 1.7 native m, duty 0.62 walk to 0.48 trot, diagonal pairs at the trot, lift 0.13 + 0.12 * trot), scaled 1.15 / 1.5. Never swap in a different horse mesh.
+Clipping causes: MacDonald walked down x = -3 through the cows feeding at the first station (start moved to (-1.6, 3.1), no walk past the cows); Patch slept at (3.05, 4.9), inside the kennel wall (now (3.15, 4.6) at the door).
+
+## Ep 63 v3 (19 Dec 2026)
+- Hat give: check the giver's arm length against the receiver's head first (a 1 m gap makes a flying hat whatever the path). Drive the hat from the PALMS (brim sides as palm targets) and after IK seat it at the midpoint of the actual palms; hands stay on the brim until it rests on the head, then slide off sideways.
+- Freeze a seated idle with a single held captured frame (rate 0): Spine2 moves <= 5 mm. Never hide a prop at weight 0 (needles, knitted piece): keep it and blend its position between lap and hands; hiding is the pop the user sees.
+- Chest-vs-hips twist: measure Spine2 yaw minus Hips yaw per frame before judging by eye (mocap turns and walk starts reached 60-130 deg). A soft cap of 12 deg shared over Spine/Spine1/Spine2 with the head keeping its look (up to 75 deg off the chest) is cheaper than re-timing turn clips; skip spot-turn clips for changes under 45 deg and let the walk arc at <= 60 deg/s.
+
+
+## Ep 62 v4 animals (user, 19 Dec 2026)
+User: the Jingle Bells horse walks and looks right (perfect walk, shiny coat); build the farm animals the same way. Done: projects/ep62-old-macdonald-farm/chars/build_farm62.py (cow, calf, pig, dot, ewe, puff, cloud), build_foal62.py (Ginger, Pebble: the ep 44 v5 horse without tack, own coat), build_dog62.py (Biscuit, Patch: the ep 44 v5 puppy, own coat), exported to storage/media/episode-62-cast/j/. Pose: client/src/engine/Farm62Animal.js (Animal62): Jingle Quad rig, leg cycle from distance / (1.9 x leg length), diagonal pairs at the trot, lying / sitting / rolling / grazing postures, jaw bone for moo, bleat and chew. Native heights scale each model to the plan H. Cue "hop" in animalCues62 is a gait factor (1), not metres: it lifted every animal 1 m until it was ignored for non-dogs.
+Patch slept inside the kennel wall and clipped the picket on his way out; he now lies at the door and leaves through the 0.7 m gap of the garden fence (x 2.4, z 3.6-4.3).
+
+## Ep 63 v4 sheep, the Jingle way (user, 19 Dec 2026)
+- User pointed at the ep 62 feedback: animals must be built like the Jingle Bells horse (own geometry, Quad rig, distance-driven leg cycle, shiny coat). Ep 63 Berry, the white ewes and the lamb now use storage/media/episode-63-cast/j/{berry,ewe,lamb}.glb (chars/build_sheep63_j.py) and client/src/engine/Sheep63Animal.js (copy of the Farm62Animal ideas; old Beast63 kept behind ?sheepOld=1). Hops are separate timed events blended over the walk: crouch, hind push-off, tuck, front feet land first; raise the foot targets with the body in flight or the IK stretches to the ground.
+- Rebuilding a model on a new rig must be compared with the previous delivered look in a stage render before wiring: the first rig build lost the fluffy cute look (pig snout, flat clumps, red-brown wool) and needed a second model pass. Verify the colour in the stage light, not in Blender.
+
+## Ep 64 v5: elders hold hands (user, 19 Dec 2026)
+- Couple walk: the partner's route is the lead's route moved ~0.56 m sideways, same start time, speeds matched (rate ~0.94 for the taller one); palm gap <=1.5 cm on held frames.
+- Release the held hands 0.6 s before any turn over 30 deg and re-take them 0.5 s after; seated, one hand rests on the seat and the other lies over it (no crossing).
+- Reactions of non-singers: head/eye turns and nods only, closed smiles.
+
+## Ep 64 v5 feedback: couples (user, 19 Dec 2026)
+- Walking partners need ROOM: ~0.85-0.95 m apart centre to centre, the child >=0.9 m from each adult, so no shoulder merges or overlaps.
+- Do not hold hands all the time: walk free with natural arm swing, hold in chosen windows, release before turns and at stops.
+- A hand-hold must look human: relaxed elbows slightly bent, hands at hip height, fingers lightly round each other; stop the frame and look at it before delivering.
+- Supporting characters must not look away from the action: default look is at the child or along the walk, never behind.
+
+
+## Ep 62 v5 (user, 19 Dec 2026)
+Sheep looked like they moved without moving their legs and the puppy legs ran fast while it moved slowly. Cause: stride and lift were set per leg length, and pigs / dogs have very short chains (0.13 / 0.19 m); a 2 m/s puppy made 4.9 cycles per second. Fix: stride x leg length raised (ewe 2.7, pig 3.0, dog 3.2), lift about 0.3; race arcs shortened. Watch a gait at 12 fps before delivery.
+
+## Ep 63 v5 (19 Dec 2026)
+- Seat height comes from the rig's measured knee-to-floor height, not human furniture: cartoon adults have very short legs (Granny knee ~0.27 m; cushion top 0.22). An unreachable sit IK target silently leaves the feet floating and the thighs through the cushion: read hip/knee/ankle world positions and look from a low camera ~2 m away.
+- Kids: a chest-twist cap alone leaves owl heads. Limit head against the chest softly after all lean layers: yaw <= 68, down <= 32, up <= 26, side tilt <= 12 deg (22 for a cheek or sleep). Arm limits in look() do not reach IK-driven hands: fix those at the hand target (Ama's arms still go ~75 deg back at the 121-131 s grabs, open). One-hand face gestures read as a broken arm in wide shots: relaxed arms plus a look.
+- Low pegs/props: never use lean_pick_low / lean_pick_up (head hits the ground at a 0.45 m peg); use squat_pick_up, or raise the peg. Check a clip's lowest head point >= ground + 0.55 m.
+
+
+## Ep 62 v6 (user, 19 Dec 2026)
+Cattle, sheep, pigs and dogs walk in the lateral sequence: left hind, left fore, right hind, right fore. The shared Jingle offsets stepped them in the diagonal (primate) order; only the foals keep those (the user likes them). Older Beast62-rig models walk on the Quad cycle after chars/to_quad.py renames the bones. Compare existing studio models before building new ones.

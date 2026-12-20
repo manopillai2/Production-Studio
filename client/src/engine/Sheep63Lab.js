@@ -143,8 +143,8 @@ export class LabCast {
     // shorter than its own blend (0.13 s, 0.07 s) cut the blend chain (act -> idle -> turn: the turn blends only from the idle): the act
     // now holds its last pose to the next event instead (a held clip; a pingpong act still gets the idle)
     const fillIdle = (to) => { if (to - t < 0.05) return; const lastS = segs.at(-1); if (spec.gait && to - t < 0.6 && lastS && lastS.kind !== 'idle' && !lastS.pingpong) { lastS.dur += to - t; t = to; return; } const id = alt && to - t > 4 && idle === idle0 && (nFill++ % 2 === 1) ? alt : idle; /* V1 validation: the alternate stand idle only replaces the default idle, never a seated one */ segs.push({ clip: id, dur: to - t, pingpong: true, at: spec.gait ? this.calmAt(id, R) : R() * 3, rate: iR, blend: 0.5, kind: 'idle' }); t = to; };
-    const turnSegs = (to) => { // a turn on the spot to heading `to` (rad); returns its duration
-      const need = wrap(to - H); if (Math.abs(need) < 25 * D2R) { H = to; return 0; }
+    const turnSegs = (to, fromWalk = false) => { // a turn on the spot to heading `to` (rad); returns its duration
+      const need = wrap(to - H); if (Math.abs(need) < (spec.softTurn ? (fromWalk ? 75 : 45) : 25) * D2R) { H = to; return 0; } /* v3 (user item 5): a relaxed child does not pivot for a small change: the walk's own capped turn (turnRate) or the head and eyes take it */
       const big = Math.abs(need) > 130 * D2R; const ids = need > 0 ? (big ? ['turn_180_L', 'turn_180_R:m'] : ['turn_in_place_90_L', 'turn_in_place_90_R:m']) : (big ? ['turn_180_R', 'turn_180_L:m'] : ['turn_in_place_90_R', 'turn_in_place_90_L:m']);
       const id = pickClip(lib, ids); if (!id) { H = to; return 0; }
       const c = this.clip(id); const rate = rT; const dur = c.duration / rate; const tw = { id: turns.length, to, from: H, seg: segs.length };
@@ -163,18 +163,18 @@ export class LabCast {
       }
       if (e.walk != null) {
         const pts = [pos, ...e.to]; const route = new Route(pts); if (route.len < 0.03) { pos = e.to.at(-1); continue; }
-        const h0 = route.heading(0.05, 0.5); if (h0 != null && !e.side) turnSegs(h0); /* ep 63: side: a shuffle along a rail, the body keeps its heading (no turn, a few steps) */
-        const wc = pickClip(lib, e.clip) || walkClip; const c = this.clip(wc); const v = this.rootSpan(wc, 0, c.duration).d / c.duration * rk * sK; // legs per scene second (v2-locomotion: x the stride retarget)
+        const h0 = route.heading(0.05, 0.5); if (h0 != null && !e.side && !e.noTurn) turnSegs(h0, true); /* ep 63: side: a shuffle along a rail, the body keeps its heading (no turn, a few steps) */
+        const rkW = e.rate ?? rk, sKW = e.strideK ?? sK; /* RUN 18 Dec: a run event sets its own playback rate / stride (the route speed = the run clip's own pace x the child's leg) */ const wc = pickClip(lib, e.clip) || walkClip; const c = this.clip(wc); const v = this.rootSpan(wc, 0, c.duration).d / c.duration * rkW * sKW; // legs per scene second (v2-locomotion: x the stride retarget)
         const lenL = route.len / L; const w = { id: walks.length, pts, len: route.len, from: t, segs: [], side: !!e.side };
         const sc = this.clip(startClip), pc = this.clip(stopClip);
         const dS = this.rootSpan(startClip, 0.5, sc.duration).d * sK, dP = this.rootSpan(stopClip, 0.4, pc.duration).d * sK;
-        if (lenL > dS + dP + v * 0.6 && !e.short && !e.side && spec.startStop !== false) {
+        if (lenL > dS + dP + v * 0.6 && !e.short && !e.side && (spec.startStop !== false || e.ss)) { // MOTION 19 Dec: e.ss = a run that takes off with the start clip and stops with the stop clip (feet stayed planted)
           const tS = (sc.duration - 0.5) / rk, tP = (pc.duration - 0.4) / rk; const tL = Math.max(0.6, (lenL - dS - dP) / v);
           w.segs.push(segs.length); segs.push({ clip: startClip, dur: tS, at: 0.5, rate: rk, blend: 0.4, kind: 'walk', walk: w.id });
-          w.segs.push(segs.length); segs.push({ clip: wc, dur: tL, at: 0, rate: rk, blend: 0.4, kind: 'walk', walk: w.id });
+          w.segs.push(segs.length); segs.push({ clip: wc, dur: tL, at: 0, rate: e.ss ? rkW : rk, blend: e.ss ? 0.5 : 0.4, kind: 'walk', walk: w.id });
           w.segs.push(segs.length); segs.push({ clip: stopClip, dur: tP, at: 0.4, rate: rk, blend: 0.4, kind: 'walk', walk: w.id }); t += tS + tL + tP;
         } else { // a few steps: the cruise clip alone, blended in and out of the idle
-          const tL = Math.max(0.7, lenL / v + 0.35); w.segs.push(segs.length); segs.push({ clip: wc, dur: tL, at: 0.15, rate: rk, blend: 0.35, kind: 'walk', walk: w.id, short: true }); t += tL;
+          const tL = Math.max(0.7, lenL / v + 0.35); w.segs.push(segs.length); segs.push({ clip: wc, dur: tL, at: e.at ?? 0.15, rate: rkW, blend: e.blend ?? 0.35, kind: 'walk', walk: w.id, short: true }); t += tL;
         }
         w.to = t; w.clip = wc; walks.push(w); pos = e.to.at(-1);
         if (e.by != null && t > e.by + 0.05) log.push(`${name}: walk ${w.id} (${route.len.toFixed(2)} m from ${e.t}) arrives ${t.toFixed(2)}, after ${e.by}`);
@@ -605,7 +605,7 @@ export class LabCast {
       const hip = A.pos(`${s}UpLeg`); const thigh = A.restPos[`${s}UpLeg`].distanceTo(A.restPos[`${s}Leg`]), shin = A.restPos[`${s}Leg`].distanceTo(A.restPos[`${s}Foot`]); const leg = thigh + shin;
       let tx, tz; const fm = S.feet?.[s];
       const floorAt = (x, z) => Math.max(this.ground(x, z), S.floor ? S.floor(x, z) : 0);
-      if (fm) { tx = fm[0]; tz = fm[1]; } else { const side = m * (S.footGap ?? 0.09); tx = hip.x + fw.x * 0.3 + lat.x * side; tz = hip.z + fw.z * 0.3 + lat.z * side; }
+      if (fm) { tx = fm[0]; tz = fm[1]; } else { const side = m * (S.footGap ?? 0.09); const fa = S.legFwd ?? 0.3; tx = hip.x + fw.x * fa + lat.x * side; tz = hip.z + fw.z * fa + lat.z * side; }
       // reachable: the ankle within 0.97 of the leg from the hip (the foot is brought back under the knee if the mark is too far)
       for (let it = 0; it < 6; it++) { const y = floorAt(tx, tz) + ankH; const dy = hip.y - y; const dh = Math.hypot(tx - hip.x, tz - hip.z); const reach = Math.sqrt(Math.max(0.0004, (0.97 * leg) ** 2 - dy * dy)); if (dh <= reach) break; const k = reach / dh; tx = hip.x + (tx - hip.x) * k; tz = hip.z + (tz - hip.z) * k; }
       const target = V(tx, floorAt(tx, tz) + ankH, tz); const foot = A.b[`${s}Foot`]; const fq = foot.getWorldQuaternion(Q()); const toe = A.b[`${s}ToeBase`]; const tq = toe ? toe.getWorldQuaternion(Q()) : null;

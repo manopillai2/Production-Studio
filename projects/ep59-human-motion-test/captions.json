@@ -1,0 +1,70 @@
+{
+ "total": 152.5,
+ "lines": [
+  {
+   "text": "Human Motion Test (low-res validation)",
+   "start": 0,
+   "end": 3
+  },
+  {
+   "text": "1. Normal walk: front",
+   "start": 3,
+   "end": 11
+  },
+  {
+   "text": "2. Normal walk: side",
+   "start": 11,
+   "end": 22
+  },
+  {
+   "text": "3. Toward and away from the camera",
+   "start": 22,
+   "end": 37
+  },
+  {
+   "text": "4. Starting and stopping",
+   "start": 37,
+   "end": 49
+  },
+  {
+   "text": "5. Turning 90 and 180 degrees",
+   "start": 49,
+   "end": 63
+  },
+  {
+   "text": "6. Walking carrying the baby",
+   "start": 63,
+   "end": 75
+  },
+  {
+   "text": "7. Sitting down and standing up",
+   "start": 75,
+   "end": 91
+  },
+  {
+   "text": "8. Bending to pick something up",
+   "start": 91,
+   "end": 103
+  },
+  {
+   "text": "9. Placing the baby in the manger",
+   "start": 103,
+   "end": 116.5
+  },
+  {
+   "text": "10. Natural idle",
+   "start": 116.5,
+   "end": 127.5
+  },
+  {
+   "text": "11. A kind word and a smile",
+   "start": 127.5,
+   "end": 140.5
+  },
+  {
+   "text": "12. Walking in long clothing",
+   "start": 140.5,
+   "end": 152.5
+  }
+ ]
+}

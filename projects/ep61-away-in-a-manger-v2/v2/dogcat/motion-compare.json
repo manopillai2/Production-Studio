@@ -1,0 +1,22 @@
+{
+ "pup.glb": {
+  "tailTip": {
+   "p2p_cm": 8.91,
+   "maxStep_cm": 3.14
+  },
+  "earTip": {
+   "p2p_cm": 3.95,
+   "maxStep_cm": 1.5
+  }
+ },
+ "pup2.glb": {
+  "tailTip": {
+   "p2p_cm": 9.24,
+   "maxStep_cm": 3.25
+  },
+  "earTip": {
+   "p2p_cm": 4.73,
+   "maxStep_cm": 1.5
+  }
+ }
+}

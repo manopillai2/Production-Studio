@@ -1,0 +1,268 @@
+[
+ {
+  "id": "m64_turn_90_quick_R",
+  "file": "clips/m64_turn_90_quick_R.json",
+  "frames": 44,
+  "duration": 1.4667,
+  "source": "CMU 69_18",
+  "sourceRange": [
+   2.5,
+   3.967
+  ],
+  "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "category": "locomotion",
+  "tags": [
+   "turn",
+   "in-place",
+   "90",
+   "right",
+   "quick",
+   "ep64"
+  ],
+  "loop": false,
+  "age": "adult",
+  "speed": 0,
+  "strideLen": 0,
+  "cadence": 0,
+  "rootDisplacement": [
+   0,
+   0,
+   -93.88
+  ],
+  "footContactFrames": {
+   "lf": [
+    [
+     0,
+     43
+    ]
+   ],
+   "rf": [
+    [
+     0,
+     43
+    ]
+   ]
+  },
+  "handContactFrames": null,
+  "entryPose": "stand",
+  "exitPose": "stand",
+  "emotion": "neutral",
+  "targets": [],
+  "intendedSpeedBand": "normal",
+  "rootMode": "turn",
+  "description": "Quick 90 degree turn on the spot to the right (about 1.4 s, 82 deg/s mean), then settle.",
+  "notes": "CMU 69_18 first quick pivot, about 90 deg in 1.1 s (82 deg/s) plus 0.3 s settle. For 82 deg at 159.0 and 87 deg at 104.4 (PLAN story map).",
+  "qa": {
+   "stanceTravelRetargetCm": 3.85,
+   "stanceTravelBakedCm": 0,
+   "pivotStances": 1,
+   "heelLiftFrames": 0,
+   "handFloorFrames": 0,
+   "limitFix": {},
+   "hipsDropMaxCm": 0.24,
+   "headLevelDeg": -8.7,
+   "trunkLevelDeg": 0,
+   "rig": "mary.glb"
+  }
+ },
+ {
+  "id": "m64_turn_90_quick_L",
+  "file": "clips/m64_turn_90_quick_L.json",
+  "frames": 44,
+  "duration": 1.4667,
+  "source": "CMU 69_18 (mirrored)",
+  "sourceRange": [
+   2.5,
+   3.967
+  ],
+  "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "category": "locomotion",
+  "tags": [
+   "turn",
+   "in-place",
+   "90",
+   "left",
+   "quick",
+   "mirrored",
+   "ep64"
+  ],
+  "loop": false,
+  "age": "adult",
+  "speed": 0,
+  "strideLen": 0,
+  "cadence": 0,
+  "rootDisplacement": [
+   0,
+   0,
+   93.88
+  ],
+  "footContactFrames": {
+   "lf": [
+    [
+     0,
+     43
+    ]
+   ],
+   "rf": [
+    [
+     0,
+     43
+    ]
+   ]
+  },
+  "handContactFrames": null,
+  "entryPose": "stand",
+  "exitPose": "stand",
+  "emotion": "neutral",
+  "targets": [],
+  "intendedSpeedBand": "normal",
+  "rootMode": "turn",
+  "description": "Mirror of m64_turn_90_quick_R.",
+  "notes": "",
+  "qa": {
+   "stanceTravelRetargetCm": 3.85,
+   "stanceTravelBakedCm": 0,
+   "pivotStances": 1,
+   "heelLiftFrames": 0,
+   "handFloorFrames": 0,
+   "limitFix": {},
+   "hipsDropMaxCm": 0.24,
+   "headLevelDeg": -8.7,
+   "trunkLevelDeg": 0,
+   "rig": "mary.glb"
+  }
+ },
+ {
+  "id": "m64_turn_170_R",
+  "file": "clips/m64_turn_170_R.json",
+  "frames": 78,
+  "duration": 2.6,
+  "source": "CMU 69_18",
+  "sourceRange": [
+   2.5,
+   5.1
+  ],
+  "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "category": "locomotion",
+  "tags": [
+   "turn",
+   "in-place",
+   "170",
+   "right",
+   "quick",
+   "ep64"
+  ],
+  "loop": false,
+  "age": "adult",
+  "speed": 0,
+  "strideLen": 0,
+  "cadence": 0,
+  "rootDisplacement": [
+   0,
+   0,
+   -172.6
+  ],
+  "footContactFrames": {
+   "lf": [
+    [
+     0,
+     77
+    ]
+   ],
+   "rf": [
+    [
+     0,
+     77
+    ]
+   ]
+  },
+  "handContactFrames": null,
+  "entryPose": "stand",
+  "exitPose": "stand",
+  "emotion": "neutral",
+  "targets": [],
+  "intendedSpeedBand": "normal",
+  "rootMode": "turn",
+  "description": "Stepped turn of about 170 degrees on the spot to the right (2.6 s, 68 deg/s mean).",
+  "notes": "CMU 69_18 two quick pivots in a row (-84 to -253 deg, about 170 deg in 2.5 s, 68 deg/s mean, 0.35 s pause between). Start 0.5 s before the PLAN turn at 9.6 (allowed: B may move a body action <= 0.5 s).",
+  "qa": {
+   "stanceTravelRetargetCm": 3.92,
+   "stanceTravelBakedCm": 0,
+   "pivotStances": 2,
+   "heelLiftFrames": 0,
+   "handFloorFrames": 0,
+   "limitFix": {},
+   "hipsDropMaxCm": 0.69,
+   "headLevelDeg": -8.5,
+   "trunkLevelDeg": 0,
+   "rig": "mary.glb"
+  }
+ },
+ {
+  "id": "m64_turn_170_L",
+  "file": "clips/m64_turn_170_L.json",
+  "frames": 78,
+  "duration": 2.6,
+  "source": "CMU 69_18 (mirrored)",
+  "sourceRange": [
+   2.5,
+   5.1
+  ],
+  "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "category": "locomotion",
+  "tags": [
+   "turn",
+   "in-place",
+   "170",
+   "left",
+   "quick",
+   "mirrored",
+   "ep64"
+  ],
+  "loop": false,
+  "age": "adult",
+  "speed": 0,
+  "strideLen": 0,
+  "cadence": 0,
+  "rootDisplacement": [
+   0,
+   0,
+   172.6
+  ],
+  "footContactFrames": {
+   "lf": [
+    [
+     0,
+     77
+    ]
+   ],
+   "rf": [
+    [
+     0,
+     77
+    ]
+   ]
+  },
+  "handContactFrames": null,
+  "entryPose": "stand",
+  "exitPose": "stand",
+  "emotion": "neutral",
+  "targets": [],
+  "intendedSpeedBand": "normal",
+  "rootMode": "turn",
+  "description": "Mirror of m64_turn_170_R.",
+  "notes": "",
+  "qa": {
+   "stanceTravelRetargetCm": 3.92,
+   "stanceTravelBakedCm": 0,
+   "pivotStances": 2,
+   "heelLiftFrames": 0,
+   "handFloorFrames": 0,
+   "limitFix": {},
+   "hipsDropMaxCm": 0.69,
+   "headLevelDeg": -8.5,
+   "trunkLevelDeg": 0,
+   "rig": "mary.glb"
+  }
+ }
+]

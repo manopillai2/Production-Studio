@@ -1,0 +1,68 @@
+{
+ "scene": "walk-front",
+ "who": "mary",
+ "t0": 3,
+ "t1": 7,
+ "table": {
+  "twist": {
+   "lab": 19,
+   "source": 19,
+   "ep59": 13.8,
+   "ep59source": 9.1
+  },
+  "pelvisYaw": {
+   "lab": 10.7,
+   "source": 10.7,
+   "ep59": 16.9,
+   "ep59source": 16.1
+  },
+  "swingL": {
+   "lab": 39.9,
+   "source": 40,
+   "ep59": 26,
+   "ep59source": 14.3
+  },
+  "elbowL": {
+   "lab": 19.9,
+   "source": 19.9,
+   "ep59": 18.9,
+   "ep59source": 12
+  },
+  "clavL": {
+   "lab": 5.8,
+   "source": 5.8,
+   "ep59": 4.2,
+   "ep59source": 7.8
+  },
+  "headY": {
+   "lab": 3.2,
+   "source": 3.2,
+   "ep59": 1,
+   "ep59source": 0.5
+  },
+  "hipsY": {
+   "lab": 3.1,
+   "source": 3.1,
+   "ep59": 1.1,
+   "ep59source": 0
+  },
+  "hipsX": {
+   "lab": 4.2,
+   "source": 4.2,
+   "ep59": 3.5,
+   "ep59source": 0
+  },
+  "headYaw": {
+   "lab": 27.6,
+   "source": 27.6,
+   "ep59": 82.6,
+   "ep59source": 12
+  },
+  "thighL": {
+   "lab": 49.7,
+   "source": 49.3,
+   "ep59": 41.3,
+   "ep59source": 52.1
+  }
+ }
+}

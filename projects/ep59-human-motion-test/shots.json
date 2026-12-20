@@ -1,0 +1,952 @@
+[
+ {
+  "title": "1. Normal walk: front view",
+  "line_from": 0,
+  "line_to": 1,
+  "start_override": 0,
+  "end_override": 11,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     0.95,
+     0.6
+    ],
+    "look": [
+     0,
+     0.78,
+     -4.6
+    ],
+    "fov": 30,
+    "to": [
+     0,
+     0.95,
+     4.2
+    ],
+    "look2": [
+     0,
+     0.78,
+     -0.4
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "2. Normal walk: side view",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 11,
+  "end_override": 22,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.7,
+     1,
+     5.6
+    ],
+    "look": [
+     -2.2,
+     0.8,
+     -0.4
+    ],
+    "fov": 30,
+    "look2": [
+     1.4,
+     0.8,
+     -0.4
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "3. Walking toward and away from the camera (one take)",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 22,
+  "end_override": 37,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1,
+     5
+    ],
+    "look": [
+     0,
+     0.8,
+     -1
+    ],
+    "fov": 30
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "4. Starting and stopping (weight shift, first and last steps)",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 37,
+  "end_override": 49,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     1,
+     5.8
+    ],
+    "look": [
+     -1.4,
+     0.8,
+     -0.4
+    ],
+    "fov": 32,
+    "look2": [
+     0.6,
+     0.8,
+     -0.4
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "5. Turning: 90 degrees while walking, 180 degrees on the spot",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 49,
+  "end_override": 63,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     2,
+     4.6
+    ],
+    "look": [
+     0,
+     0.6,
+     -0.6
+    ],
+    "fov": 34
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "6. Walking while carrying the baby (head and body supported)",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 63,
+  "end_override": 75,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.4,
+     1.05,
+     1.9
+    ],
+    "look": [
+     1.2,
+     0.8,
+     -3.4
+    ],
+    "fov": 30,
+    "to": [
+     -2.6,
+     1.05,
+     4.4
+    ],
+    "look2": [
+     -0.2,
+     0.8,
+     -0.6
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "7. Sitting down and standing up (approach, turn, feet, bend, lower, contact, settle)",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 75,
+  "end_override": 91,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.6,
+     1.05,
+     4.2
+    ],
+    "look": [
+     0,
+     0.45,
+     -0.6
+    ],
+    "fov": 36
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "8. Bending and picking up an object (look, reach, contact, lift, recover)",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 91,
+  "end_override": 103,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.4,
+     1,
+     4.2
+    ],
+    "look": [
+     0.2,
+     0.55,
+     -0.5
+    ],
+    "fov": 34
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "9. Placing the baby in the manger (look, feet, bend, lower, contact, release, return)",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 103,
+  "end_override": 116.5,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.6,
+     1.1,
+     -5.2
+    ],
+    "look": [
+     -0.9,
+     0.75,
+     -4.3
+    ],
+    "fov": 34,
+    "look2": [
+     -0.2,
+     0.75,
+     -5.9
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10. Natural idle: breathing, weight shifts, blinks, small habits",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 116.5,
+  "end_override": 127.5,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1,
+     4.4
+    ],
+    "look": [
+     0,
+     0.78,
+     0
+    ],
+    "fov": 30
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11. Two people: a kind word, a smile, eye contact, hands (a)",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 127.5,
+  "end_override": 132.5,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.95,
+     1.25,
+     2.3
+    ],
+    "look": [
+     0.15,
+     1,
+     0
+    ],
+    "fov": 30
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11. Two people: a kind word, a smile, eye contact, hands (b)",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 132.5,
+  "end_override": 140.5,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.95,
+     1.25,
+     2.3
+    ],
+    "look": [
+     -0.15,
+     0.98,
+     0
+    ],
+    "fov": 30
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12. Walking in long clothing: robe, cloak and hem follow the legs",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 140.5,
+  "end_override": 152.5,
+  "setting": {
+   "humanTest59": true,
+   "humanMotion": "natural"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.4,
+     0.6,
+     4.6
+    ],
+    "look": [
+     -2.2,
+     0.6,
+     -0.4
+    ],
+    "fov": 32,
+    "look2": [
+     1.2,
+     0.6,
+     -0.4
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.22,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ }
+]

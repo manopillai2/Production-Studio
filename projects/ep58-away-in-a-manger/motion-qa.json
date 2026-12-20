@@ -1,0 +1,7 @@
+{
+ "episode": 58,
+ "humanMotion": true,
+ "adapter": "manger58",
+ "stage": "auto",
+ "notes": "Ep 58 is the first film of the Human Motion System (docs/animation/ARCHITECTURE.md). humanMotion true: check-all treats motion-qa as blocking and preview.mjs refuses a delivered (non --draft) preview without a PASSING, up-to-date report (node tools/checks/motion-qa.mjs 58). stage auto: the natural stage when the shots select manger58Move 'natural', else v1. The delivered v1 FAILS by design (calibration run 16 Dec 2026)."
+}

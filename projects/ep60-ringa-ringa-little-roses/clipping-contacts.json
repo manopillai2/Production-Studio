@@ -1,0 +1,346 @@
+{
+ "episode": 60,
+ "note": "Ep 60 Ringa Ringa Little Roses. Only the hand-in-hand holds of Rose60Dance.JOINS (the scripted joined hands); every contact is capped at 3 cm. No body, head, leg or set contact is declared: those are fixed in the poses (Rose60Body.js keepOut / legNeed / headsApart).",
+ "contacts": [
+  {
+   "a": "bea",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 0.10000000000000003,
+   "to": 6.7,
+   "maxDepthCm": 3,
+   "reason": "Bea and Nico walk in hand in hand (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 33.1,
+   "to": 39.3,
+   "maxDepthCm": 3,
+   "reason": "Pip and Nico hold hands (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 40,
+   "to": 47.8,
+   "maxDepthCm": 3,
+   "reason": "Teo and Nico hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 40,
+   "to": 47.8,
+   "maxDepthCm": 3,
+   "reason": "Pip and Nico hold hands (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "ama",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 40,
+   "to": 47.8,
+   "maxDepthCm": 3,
+   "reason": "Ama and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 69.9,
+   "to": 75.1,
+   "maxDepthCm": 3,
+   "reason": "Teo and Nico hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 69.9,
+   "to": 75.1,
+   "maxDepthCm": 3,
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 69.9,
+   "to": 75.1,
+   "maxDepthCm": 3,
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "teo",
+   "bPart": "hand|forearm",
+   "from": 80.16,
+   "to": 83.2,
+   "maxDepthCm": 3,
+   "reason": "Nico and Teo hold hands (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 80.16,
+   "to": 83.2,
+   "maxDepthCm": 3,
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 82.7,
+   "to": 86.3,
+   "maxDepthCm": 3,
+   "reason": "Teo and Nico hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 82.7,
+   "to": 86.3,
+   "maxDepthCm": 3,
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 82.7,
+   "to": 86.3,
+   "maxDepthCm": 3,
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 89.7,
+   "to": 94.5,
+   "maxDepthCm": 3,
+   "reason": "Teo and Nico hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 89.7,
+   "to": 94.5,
+   "maxDepthCm": 3,
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 89.7,
+   "to": 94.5,
+   "maxDepthCm": 3,
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 115,
+   "to": 117.3,
+   "maxDepthCm": 3,
+   "reason": "Pip and Nico hold hands (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "teo",
+   "bPart": "hand|forearm",
+   "from": 116.3,
+   "to": 118.5,
+   "maxDepthCm": 3,
+   "reason": "Nico and Teo hold hands (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "reason": "Teo and Nico hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "ama",
+   "aPart": "hand|forearm",
+   "b": "teo",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "reason": "Ama and Teo hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)"
+  },
+  {
+   "a": "granny",
+   "aPart": "thigh",
+   "b": "granny",
+   "bPart": "m_g_skirt",
+   "maxDepthCm": 4.5,
+   "reason": "garment shell over own body: m_g_skirt drapes on the thigh"
+  },
+  {
+   "a": "granny",
+   "aPart": "shin",
+   "b": "granny",
+   "bPart": "m_g_skirt",
+   "maxDepthCm": 4.5,
+   "reason": "garment shell over own body: m_g_skirt drapes on the shin"
+  },
+  {
+   "a": "granny",
+   "aPart": "torso",
+   "b": "granny",
+   "bPart": "m_g_skirt",
+   "maxDepthCm": 4.5,
+   "reason": "garment shell over own body: m_g_skirt drapes on the torso"
+  },
+  {
+   "a": "nico",
+   "aPart": "thigh",
+   "b": "nico",
+   "bPart": "short60",
+   "maxDepthCm": 3.5,
+   "reason": "garment shell over own body: short60 drapes on the thigh"
+  },
+  {
+   "a": "pip",
+   "aPart": "torso",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "maxDepthCm": 3.5,
+   "reason": "garment shell over own body: m_g_pina drapes on the torso"
+  },
+  {
+   "a": "teo",
+   "aPart": "thigh",
+   "b": "teo",
+   "bPart": "m_g_seat",
+   "maxDepthCm": 3.5,
+   "reason": "garment shell over own body: m_g_seat drapes on the thigh"
+  },
+  {
+   "a": "teo",
+   "aPart": "thigh",
+   "b": "teo",
+   "bPart": "m_hips",
+   "maxDepthCm": 3.5,
+   "reason": "garment shell over own body: m_hips drapes on the thigh"
+  },
+  {
+   "a": "kitten",
+   "aPart": "torso",
+   "b": "kitten",
+   "bPart": "m_bib",
+   "maxDepthCm": 2,
+   "reason": "garment shell over own body: m_bib drapes on the torso"
+  },
+  {
+   "a": "ama",
+   "aPart": "foot",
+   "b": "ama",
+   "bPart": "shaft",
+   "maxDepthCm": 3,
+   "reason": "garment shell over own body: shaft drapes on the foot"
+  },
+  {
+   "a": "ama",
+   "aPart": "foot",
+   "b": "ama",
+   "bPart": "shoeroll",
+   "maxDepthCm": 3,
+   "reason": "garment shell over own body: shoeroll drapes on the foot"
+  },
+  {
+   "a": "teo",
+   "aPart": "foot",
+   "b": "teo",
+   "bPart": "shaft",
+   "maxDepthCm": 3,
+   "reason": "garment shell over own body: shaft drapes on the foot"
+  },
+  {
+   "a": "teo",
+   "aPart": "foot",
+   "b": "teo",
+   "bPart": "shoeroll",
+   "maxDepthCm": 3,
+   "reason": "garment shell over own body: shoeroll drapes on the foot"
+  },
+  {
+   "a": "bea",
+   "aPart": "forearm",
+   "b": "bea",
+   "bPart": "m_Rightarm",
+   "maxDepthCm": 2,
+   "reason": "garment shell over own body: sleeve drapes on the forearm"
+  },
+  {
+   "a": "pip",
+   "aPart": "thigh",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "maxDepthCm": 3.5,
+   "reason": "garment shell over own body: apron drapes on the thigh"
+  },
+  {
+   "a": "nico",
+   "aPart": "foot",
+   "b": "nico",
+   "bPart": "shaft",
+   "maxDepthCm": 3.2,
+   "reason": "garment shell over own body: shoe shaft over the foot"
+  }
+ ]
+}

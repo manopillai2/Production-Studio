@@ -1,0 +1,84 @@
+{
+  "about": "Ep 58 natural performance (Human Motion System, stage Manger58Natural, opt-in setting.manger58Move = 'natural'). Same song map, shots, cameras and story as v1. Times are song seconds. Marks: names resolve to the set's marks (ML, MM, MBf = Mary's stand by the bale, JSf = Joseph's stand by the stool, JM, JF, JHOOK, GATE, JBESIDE, JCLIMAX) or [x, z]. Edit THIS file to change the performance, not the engine (docs/animation/USAGE.md).",
+  "beat": { "t0": 0.4334, "len": 0.6502, "bar": 3 },
+  "marks": { "MBf": [-0.77, -5.37], "JSf": [0.92, -5.31], "JM": [1.02, -6.0], "JHOOK": [1.14, -3.56], "GATE": [0.15, 4.1], "JBESIDE": [0.15, -5.34], "JCLIMAX": [-0.05, -5.4] },
+  "cast": {
+    "mary": { "latK": 1.0, "balance": { "walkShare": 0.24 }, "clips": { "walk": "walk_slow", "idle": "idle_stand_b" }, "hand": "Right", "habits": ["loose", "clasp", "restFront", "chest", "sleeve"], "breath": [13, 15.5], "emotionBase": { "tenderness": 0.35, "happiness": 0.2 }, "flexMax": 0.62, "crouchMax": 0.075, "strideK": 0.95, "swing": 0.8, "replantP": 0.4, "headCalm": 170 },
+    "joseph": { "latK": 1.0, "hipsTwist": 0.5, "balance": { "walkShare": 0.18 }, "clips": { "walk": "walk_slow", "idle": "idle_stand_b" }, "hand": "Right", "habits": ["loose", "belt", "behind", "clasp", "oneBelt", "sleeve"], "breath": [12, 14.5], "emotionBase": { "kindness": 0.35, "relaxation": 0.25 }, "flexMax": 0.5, "crouchMax": 0.08, "strideK": 1.0, "swing": 1.0, "replantP": 0.5, "headCalm": 190 }
+  },
+  "routes": {
+    "mary": {
+      "start": [-3.3, 6.05],
+      "walks": [
+        [-2.5, 9.6, [-0.72, 3.8]],
+        [10.45, 27.25, [-0.7, 2.1], [-1.0, 0.9], [-1.02, -1.0], [-0.45, -3.0], "ML"],
+        [69.3, 71.9, "MBf"],
+        [136.2, 138.0, "MM"],
+        [148.0, 150.5, [-0.88, -5.62], "ML"],
+        [155.5, 158.0, "MBf"],
+        [207.0, 209.6, "ML"],
+        [215.9, 218.4, "MBf"],
+        [226.4, 229.1, "ML"],
+        [236.4, 239.1, "MBf"],
+        [260.8, 262.6, "MM"],
+        [273.4, 275.2, "MBf"]
+      ],
+      "faces": [[0, 136], [9.7, 178, 0.6], [27.35, 175, 0.8], [72.0, 112, 1.2], [138.1, 105, 0.8], [150.6, 175, 0.6], [158.1, 115, 1.9], [209.7, 175, 1.0], [218.5, 118, 1.2], [229.2, 175, 1.0], [239.2, 118, 1.9], [262.7, 100, 0.8], [275.3, 118, 1.9]]
+    },
+    "joseph": {
+      "start": [-2.82, 5.25],
+      "walks": [
+        [-2.5, 9.8, "GATE"],
+        [10.6, 24.55, [0.12, 2.2], [-0.17, 0.55], [0.4, -1.0], [1.0, -2.6], "JHOOK"],
+        [27.3, 36.0, [0.9, -3.58], [1.0, -4.4], "JM"],
+        [71.4, 73.2, "JSf"],
+        [88.6, 92.6, "JF"],
+        [135.4, 139.4, "JSf"],
+        [158.9, 166.7, [1.1, -4.0], [1.0, -1.6]],
+        [172.8, 180.6, [1.1, -4.0], "JSf"],
+        [190.8, 195.6, [0.4, -5.2], "JBESIDE"],
+        [202.2, 206.8, [0.4, -5.2], "JSf"],
+        [259.0, 264.8, [0.4, -5.2], "JCLIMAX"],
+        [273.6, 278.6, [0.4, -5.2], "JSf"]
+      ],
+      "faces": [[0, 128], [9.9, 174, 0.6], [24.75, 165, 1.0], [36.1, -75, 1.0], [73.3, -95, 1.45], [92.7, 0, 0.8], [139.5, -100, 1.4], [166.8, 180, 2.0], [180.7, -100, 1.4], [195.7, -112, 0.8], [206.9, -100, 1.9], [264.9, 170, 1.4], [278.1, -100, 1.4]]
+    }
+  },
+  "gaze": {
+    "mary": [[0, "baby"], [5.5, "joseph"], [7.2, "baby"], [11.0, "ahead"], [13.0, "baby"], [19.4, "manger"], [22.6, "joseph"], [24.4, "manger"], [26.6, "baby"], [33.3, "star"], [35.6, "baby"], [59.0, "baby"], [72.3, "joseph"], [75.8, "baby"], [83.0, "star"], [85.2, "baby"], [102.3, "star"], [104.6, "baby"], [107.8, "lamb"], [110.5, "baby"], [121.0, "cow"], [123.5, "baby"], [139.2, "star"], [141.0, "baby"], [147.6, "manger"], [150.0, "baby"], [168.3, "star"], [170.0, "baby"], [181.0, "joseph"], [183.0, "baby"], [203.6, "star"], [206.0, "baby"], [233.4, "star"], [235.8, "baby"], [262.9, "baby"], [270.2, "joseph"], [272.0, "baby"]],
+    "joseph": [[0, "ahead"], [6.0, "mary"], [8.6, "gate"], [11.4, "ahead"], [22.5, "hook"], [27.0, "ahead"], [28.4, "baby"], [33.3, "star"], [36.4, "baby"], [55.5, "cow"], [57.0, "baby"], [73.0, "mary"], [76.4, "baby"], [86.2, "ahead"], [93.0, "lamb"], [102.4, "star"], [105.4, "lamb"], [111.0, "baby"], [121.0, "cow"], [123.5, "baby"], [134.0, "ahead"], [139.6, "baby"], [158.6, "ahead"], [167.6, "star"], [172.6, "ahead"], [181.0, "baby"], [190.0, "baby"], [199.8, "mary"], [201.6, "baby"], [203.0, "ahead"], [209.0, "baby"], [233.4, "star"], [236.2, "baby"], [264.0, "baby"], [270.4, "mary"], [272.2, "baby"]]
+  },
+  "emotion": {
+    "mary": [[0, { "tenderness": 0.6 }], [33.2, { "wonder": 0.6, "tenderness": 0.2 }], [35.8, { "wonder": 0, "tenderness": 0.7 }], [44.2, { "affection": 0.6 }], [48.0, { "affection": 0.2, "happiness": 0.4 }], [60.3, { "happiness": 0.6 }], [65.0, { "affection": 0.8, "happiness": 0.3 }], [72.3, { "affection": 0.3, "kindness": 0.5 }], [76.0, { "kindness": 0.2, "tenderness": 0.6 }], [107.6, { "curiosity": 0.4 }], [111.0, { "curiosity": 0, "happiness": 0.5 }], [121.0, { "curiosity": 0.3 }], [124.0, { "curiosity": 0, "happiness": 0.6 }], [142.0, { "comfort": 0.7, "happiness": 0.2 }], [150.7, { "concern": 0.25, "comfort": 0.3 }], [153.5, { "concern": 0, "tenderness": 0.9 }], [162.0, { "comfort": 0.6 }], [192.4, { "happiness": 0.7, "comfort": 0.2 }], [199.6, { "affection": 0.9 }], [207.5, { "tenderness": 0.9, "affection": 0.4 }], [215.0, { "relaxation": 0.5, "affection": 0.2 }], [230.0, { "tenderness": 0.8 }], [240.7, { "affection": 0.6, "relaxation": 0.3 }], [259.1, { "happiness": 0.7 }], [265.1, { "affection": 1.0, "happiness": 0.4 }], [276.0, { "relaxation": 0.8, "affection": 0.4, "happiness": 0.1 }]],
+    "joseph": [[0, { "kindness": 0.4 }], [22.5, { "curiosity": 0.2 }], [27.0, { "curiosity": 0, "affection": 0.4 }], [33.3, { "wonder": 0.6 }], [36.4, { "wonder": 0, "affection": 0.6 }], [65.0, { "affection": 0.9 }], [73.0, { "kindness": 0.6, "affection": 0.3 }], [93.0, { "curiosity": 0.4 }], [107.6, { "kindness": 0.8, "curiosity": 0 }], [111.0, { "happiness": 0.4 }], [139.6, { "affection": 0.5 }], [167.6, { "wonder": 0.8 }], [172.6, { "wonder": 0, "comfort": 0.4 }], [181.0, { "affection": 0.6 }], [192.4, { "happiness": 0.6 }], [199.8, { "affection": 0.8 }], [209.0, { "tenderness": 0.5 }], [264.0, { "affection": 1.0, "happiness": 0.3 }], [276.0, { "relaxation": 0.7 }]]
+  },
+  "actions": {
+    "mary": [
+      { "type": "carry", "from": -5, "to": 31.25, "out": 0.5, "note": "the walk to the stable with the baby in both arms" },
+      { "type": "lay", "contact": 29.65, "note": "THE LAY DOWN (shot 7): look at the place 27.0, bend hips/knees/spine 27.65-29.2, lower with both hands, contact 29.65, release 29.85-31.15, back up slowly to 32.65" },
+      { "type": "touch", "side": "Right", "from": 44.6, "to": 46.9, "kind": "stroke", "bend": 0.75 },
+      { "type": "lean", "from": 65.2, "to": 68.8, "amount": 0.9, "note": "shot 14: both lean in over the manger" },
+      { "type": "gesture", "side": "Left", "from": 69.6, "to": 72.0, "kind": "heart" },
+      { "type": "gesture", "side": "Left", "from": 134.3, "to": 136.0, "kind": "heart" },
+      { "type": "touch", "side": "Right", "from": 143.0, "to": 146.6, "kind": "rimRock", "bend": 0.55, "note": "shot 32: Mary rocks the manger edge" },
+      { "type": "carry", "from": 151.4, "to": 214.25, "in": 0.5, "out": 0.5 },
+      { "type": "lift", "off": 153.1, "note": "shot 34: bend 150.7, hands in and under 151.4-152.65, lift off 153.1, rise to the chest 154.35, straighten 155.4" },
+      { "type": "rock", "from": 162.0, "to": 189.0, "note": "rocking him in her arms, one sway per 3-beat bar" },
+      { "type": "rock", "from": 203.6, "to": 207.0, "amount": 0.7 },
+      { "type": "lay", "contact": 212.65, "note": "shot 47: lays him back, landing on 'lullaby'" },
+      { "type": "touch", "side": "Left", "from": 230.2, "to": 232.0, "kind": "tuck", "bend": 0.8 },
+      { "type": "touch", "side": "Right", "from": 265.6, "to": 269.6, "kind": "rimRock", "bend": 0.45, "note": "the climax: her hand on the manger edge, rocking it gently, eyes on the baby" },
+      { "type": "rock", "from": 276.0, "to": 283.5, "amount": 0.45 }
+    ],
+    "joseph": [
+      { "type": "habit", "from": 7.5, "to": 11.6, "name": "loose", "note": "at the gate Mary is close behind him with the baby: hands at his sides, not behind his back" },
+      { "type": "lantern", "hang": [24.7, 26.05], "note": "carried ahead of the right hip, elbow bent, forearm forward (clear of thigh and robe); hung on the hook, let go after" },
+      { "type": "lean", "from": 65.0, "to": 68.6, "amount": 0.8 },
+      { "type": "gesture", "side": "Right", "from": 107.6, "to": 111.0, "kind": "welcome", "note": "shot 24: Joseph opens one palm to the lamb" },
+      { "type": "lean", "from": 196.0, "to": 199.8, "amount": 0.6, "note": "the finger moment: he leans toward the baby in her arms" },
+      { "type": "habit", "from": 200.0, "to": 202.4, "name": "behind", "note": "after the finger moment his hands go behind his back: the belt hand swept through Mary's arm and the baby beside him" },
+      { "type": "lean", "from": 265.3, "to": 270.2, "amount": 0.85, "note": "the climax: he leans in over the manger" }
+    ]
+  },
+  "hold": { "fwd": 0.15, "dy": -0.15, "tilt": 0.2 }
+}

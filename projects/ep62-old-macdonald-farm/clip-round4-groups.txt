@@ -1,0 +1,146 @@
+round4: 249 faults
+5 (1/4/0) 3.7cm ama:right hand ~ ama:torso  | 165.8, 0, 57.8, 116.2, 205.4
+5 (1/1/3) 5.9cm 12:left shin ~ 12:right shin  | 127.3, 132, 130.1, 135.6, 139.7
+2 (1/1/0) 10.0cm biscuit:head ~ nico:torso  | 90.5, 165
+2 (1/1/0) 9.6cm pip:head ~ pip:left forearm  | 157.7, 163
+2 (1/0/1) 7.0cm patch:head ~ set:farm62_daisy @(4.3,0.2,3.2)  | 153.3, 165.1
+1 (1/0/0) 12.8cm macdonald:left upperarm ~ pip:head  | 13.7
+1 (1/0/0) 12.1cm 0:right thigh ~ 1:head  | 29.4
+1 (1/0/0) 5.5cm 6:left thigh ~ 7:head  | 73.8
+1 (1/0/0) 16.0cm macdonald:other ~ pip:head  | 84.3
+1 (1/0/0) 9.3cm 9:left thigh ~ pip:torso  | 110.5
+1 (1/0/0) 9.7cm 10:left thigh ~ 8:tail  | 111
+1 (1/0/0) 9.9cm 10:right thigh ~ biscuit:head  | 112.6
+1 (1/0/0) 10.1cm 10:head ~ biscuit:head  | 115.9
+1 (1/0/0) 10.0cm 8:left shin ~ biscuit:head  | 117.5
+1 (1/0/0) 7.8cm teo:head ~ teo:right forearm  | 133
+1 (1/0/0) 8.8cm pip:torso ~ set:farm62 @(6.2,0.5,-1.3)  | 139.5
+1 (1/0/0) 9.6cm patch:head ~ set:farm62 @(5.2,0.4,3.6)  | 146.6
+1 (1/0/0) 6.2cm patch:head ~ set:farm62_lupin @(4.1,0.3,3.2)  | 152.8
+1 (1/0/0) 8.9cm patch:head ~ set:farm62 @(3.9,0.2,2.9)  | 153.1
+1 (1/0/0) 18.1cm macdonald:right upperarm ~ nico:head  | 181.3
+1 (1/0/0) 8.8cm macdonald:left shin ~ set:farm62_ball @(1.0,0.2,5.3)  | 181.8
+1 (1/0/0) 9.4cm biscuit:head ~ set:farm62_gateLeafW @(-1.2,0.3,6.9)  | 181.9
+1 (1/0/0) 9.7cm nico:left hand ~ nico:torso  | 189.7
+1 (1/0/0) 9.0cm nico:torso ~ set:farm62_gateLeafE @(1.2,0.3,6.3)  | 197.8
+7 (0/5/2) 3.1cm nico:right hand ~ nico:torso  | 23.3, 58.5, 73.8, 100.5, 169.9, 0, 185.3
+7 (0/4/3) 3.7cm macdonald:head ~ macdonald:right hand  | 58.2, 136.9, 141.1, 188.3, 93.2, 202.8, 32.3
+8 (0/2/6) 2.9cm macdonald:m_g_Rightturn57 ~ macdonald:right shin  | 53.4, 114.2, 160.8, 179.6, 24.8, 37.8, 145.9, 172.7
+3 (0/2/1) 5.8cm 11:left shin ~ 11:right shin  | 134.3, 137.6, 165.1
+7 (0/1/6) 2.3cm pip:right hand ~ pip:torso  | 202.1, 0, 40.8, 73.8, 64.3, 154.3, 197.9
+3 (0/1/2) 3.2cm macdonald:left hand ~ set:farm62_gateLeafE @(1.2,0.3,6.3)  | 11, 9.1, 15.9
+3 (0/1/2) 5.8cm 11:left thigh ~ 11:right shin  | 143.6, 127.1, 141.2
+2 (0/1/1) 5.6cm 0:left thigh ~ 0:right shin  | 19.2, 202.9
+2 (0/1/1) 3.4cm 2:torso ~ set:farm62 @(-4.5,-0.0,-1.6)  | 45.4, 89.2
+2 (0/1/1) 4.0cm 3:torso ~ set:farm62 @(-4.6,-0.1,-1.7)  | 46.4, 43.6
+2 (0/1/1) 4.1cm 5:torso ~ set:farm62 @(-4.2,0.4,-2.4)  | 50.5, 45.5
+2 (0/1/1) 5.8cm macdonald:left forearm ~ pip:head  | 180, 9.2
+1 (0/1/0) 5.1cm macdonald:right foot ~ set:farm62_grass @(1.6,0.1,5.7)  | 11.1
+1 (0/1/0) 5.9cm ama:head ~ pip:head  | 22.8
+1 (0/1/0) 4.5cm 0:left shin ~ 0:right thigh  | 28.7
+1 (0/1/0) 6.7cm 0:left shin ~ 0:right shin  | 32.6
+1 (0/1/0) 6.9cm set:farm62 @(-1.9,0.2,3.7) ~ teo:torso  | 38
+1 (0/1/0) 7.3cm 2:torso ~ set:farm62 @(-4.4,0.0,-2.0)  | 41.4
+1 (0/1/0) 4.2cm 2:left shin ~ set:farm62_pebbles @(-4.3,0.0,-2.1)  | 42
+1 (0/1/0) 4.2cm 3:left shin ~ set:farm62_pebbles @(-4.3,0.0,-2.1)  | 43.3
+1 (0/1/0) 4.5cm nico:right foot ~ set:farm62_pebbles @(-3.9,0.0,0.3)  | 48.4
+1 (0/1/0) 4.1cm 4:torso ~ set:farm62 @(-4.6,-0.1,-1.7)  | 48.5
+1 (0/1/0) 4.1cm 5:torso ~ set:farm62_pebbles @(-4.7,0.0,-2.2)  | 50.9
+1 (0/1/0) 3.0cm 3:torso ~ set:farm62_lilyPads @(-5.3,-0.0,-0.2)  | 53
+1 (0/1/0) 4.3cm 5:torso ~ set:farm62_lilyPads @(-5.3,-0.0,-0.2)  | 56.3
+1 (0/1/0) 3.1cm pip:right foot ~ set:farm62_pebbles @(-3.3,0.0,-0.1)  | 56.7
+1 (0/1/0) 4.2cm pip:right foot ~ set:farm62_pebbles @(-3.5,-0.0,-1.2)  | 59
+1 (0/1/0) 4.9cm macdonald:right foot ~ set:farm62_grass @(-3.2,0.1,-3.0)  | 59.5
+1 (0/1/0) 3.9cm pip:left thigh ~ set:farm62_daisy @(-3.3,0.2,-2.1)  | 60.8
+1 (0/1/0) 3.2cm 7:torso ~ set:farm62 @(-3.5,0.4,-6.9)  | 63.5
+1 (0/1/0) 5.2cm ama:right hand ~ set:farm62 @(0.6,0.2,-3.6)  | 87.8
+1 (0/1/0) 7.9cm 8:head ~ biscuit:head  | 112.6
+1 (0/1/0) 7.0cm 9:other ~ biscuit:torso  | 113.2
+1 (0/1/0) 4.1cm pip:head ~ pip:right forearm  | 122.4
+1 (0/1/0) 4.6cm 11:right foot ~ set:farm62 @(14.4,0.1,-0.2)  | 125.7
+1 (0/1/0) 3.0cm ama:right forearm ~ nico:left hand  | 133.5
+1 (0/1/0) 6.5cm pip:left hand ~ set:farm62_ball @(5.0,0.1,1.5)  | 158.9
+1 (0/1/0) 4.1cm pip:left hand ~ set:farm62_ball @(4.9,0.3,1.6)  | 162.3
+1 (0/1/0) 4.3cm macdonald:left shin ~ set:farm62_grass @(1.2,0.1,5.6)  | 182.8
+1 (0/1/0) 2.1cm nico:right forearm ~ set:farm62_gateLeafE @(1.2,0.6,6.9)  | 188.3
+1 (0/1/0) 2.5cm macdonald:left hand ~ set:farm62_gateLeafE @(1.2,0.6,6.9)  | 191.7
+1 (0/1/0) 5.3cm macdonald:right hand ~ nico:torso  | 197.6
+1 (0/1/0) 3.4cm ama:right foot ~ set:farm62_grass @(-1.6,0.1,8.3)  | 198.2
+1 (0/1/0) 5.4cm teo:head ~ teo:left hand  | 203.7
+12 (0/0/12) 2.4cm macdonald:left shin ~ macdonald:m_g_Leftturn57  | 12.2, 88.5, 148.7, 151.6, 158.3, 183.3, 8.3, 29.5, 101, 164.1, 168.1, 198.1
+8 (0/0/8) 2.3cm 0:Mesh ~ 0:head  | 38.2, 43.6, 82.1, 49.6, 61.1, 63.5, 84.3, 88.6
+7 (0/0/7) 2.5cm nico:m_g_Rightshort60 ~ nico:right thigh  | 6.5, 47.7, 91.7, 181.9, 129.2, 155.8, 203.5
+7 (0/0/7) 2.1cm 8:Mesh ~ 8:head  | 106.2, 133.4, 140.3, 146.9, 182, 200.9, 207
+6 (0/0/6) 3.1cm patch:torso ~ set:farm62 @(5.2,0.0,3.6)  | 12.3, 63.5, 25.5, 38, 73.8, 127.3
+5 (0/0/5) 1.8cm 12:left foot ~ set:farm62 @(15.0,0.1,-0.4)  | 63.5, 106.6, 41.7, 70.3, 124.2
+4 (0/0/4) 2.8cm macdonald:left shin ~ macdonald:right shin  | 5.4, 175.7, 102.8, 186.5
+4 (0/0/4) 2.7cm nico:left thigh ~ nico:m_g_Leftshort60  | 16.3, 116.9, 139, 122.2
+4 (0/0/4) 1.6cm patch:tail ~ set:farm62_cosmos @(4.4,0.1,3.5)  | 157.8, 159.4, 162.9, 152.9
+3 (0/0/3) 2.7cm ama:left foot ~ ama:right foot  | 9.4, 151.6, 183.4
+3 (0/0/3) 1.5cm biscuit:left foot ~ biscuit:right foot  | 113.8, 132.5, 145.3
+2 (0/0/2) 2.1cm nico:left foot ~ nico:right foot  | 9.7, 206.2
+2 (0/0/2) 3.8cm nico:head ~ teo:head  | 18.8, 95.8
+2 (0/0/2) 1.6cm 7:left shin ~ 7:right foot  | 70, 72.2
+2 (0/0/2) 5.1cm nico:head ~ pip:head  | 100.3, 107.3
+2 (0/0/2) 1.8cm 12:Mesh ~ 12:head  | 147.7, 196.7
+1 (0/0/1) 3.9cm macdonald:left hand ~ set:farm62 @(2.6,0.3,7.5)  | 0.3
+1 (0/0/1) 2.1cm macdonald:left forearm ~ macdonald:m_Leftarm  | 3.2
+1 (0/0/1) 2.4cm macdonald:m_g_seat ~ macdonald:right thigh  | 15.1
+1 (0/0/1) 3.0cm ama:left foot ~ ama:m_Leftshoeroll  | 24.6
+1 (0/0/1) 1.7cm pip:left hand ~ set:farm62 @(-2.0,0.2,3.4)  | 24.8
+1 (0/0/1) 3.4cm ama:right upperarm ~ macdonald:left hand  | 32.6
+1 (0/0/1) 2.2cm pip:left foot ~ set:farm62_stems @(-3.3,0.1,-2.1)  | 60.9
+1 (0/0/1) 1.6cm 7:left foot ~ 7:right foot  | 73.3
+1 (0/0/1) 3.1cm macdonald:m_g_shirt ~ macdonald:torso  | 83.5
+1 (0/0/1) 1.7cm macdonald:right shin ~ set:farm62_grass @(-3.2,0.1,-3.5)  | 89
+1 (0/0/1) 2.7cm pip:left forearm ~ set:farm62 @(-1.0,0.3,-5.0)  | 89.6
+1 (0/0/1) 3.5cm ama:left thigh ~ set:farm62_clover @(2.0,0.6,-4.7)  | 92.1
+1 (0/0/1) 2.9cm pip:left foot ~ set:farm62_grass @(1.7,1.0,-7.5)  | 98
+1 (0/0/1) 3.1cm pip:right thigh ~ set:farm62_clover @(2.1,1.2,-7.4)  | 99.4
+1 (0/0/1) 1.7cm 9:head ~ nico:right hand  | 112.8
+1 (0/0/1) 1.6cm biscuit:head ~ nico:right forearm  | 113.3
+1 (0/0/1) 7.8cm macdonald:head ~ set:farm62 @(6.1,1.5,2.7)  | 153.6
+1 (0/0/1) 1.7cm nico:right hand ~ set:farm62_ball @(1.0,0.2,5.3)  | 181.3
+1 (0/0/1) 2.5cm nico:left foot ~ set:farm62_grass @(1.3,0.1,5.4)  | 181.3
+1 (0/0/1) 3.1cm macdonald:right hand ~ set:farm62_gateLeafE @(1.2,0.3,6.3)  | 183.7
+1 (0/0/1) 1.8cm pip:left hand ~ set:farm62_ball @(1.0,0.2,5.3)  | 186.9
+1 (0/0/1) 1.9cm ama:left thigh ~ ama:right thigh  | 187.2
+1 (0/0/1) 3.5cm nico:right foot ~ set:farm62_grass @(1.2,0.1,6.1)  | 197.6
+1 (0/0/1) 2.0cm macdonald:right hand ~ set:farm62_gateLeafE @(1.2,0.6,6.9)  | 198.4
+1 (0/0/1) 2.2cm ama:head ~ ama:right hand  | 202.9
+1 (0/0/1) 10.2cm macdonald:torso ~ set:farm62 @(2.6,0.3,6.3)  | 5.1
+1 (0/0/1) 2.4cm 0:tail ~ set:farm62_clover @(-5.1,0.2,4.6)  | 18.9
+1 (0/0/1) 9.6cm ama:left hand ~ ama:torso  | 26.8
+1 (0/0/1) 2.9cm 1:left shin ~ 1:right thigh  | 32.9
+1 (0/0/1) 1.5cm 1:left thigh ~ 1:right thigh  | 36.7
+1 (0/0/1) 2.9cm 3:tail ~ 4:head  | 43.4
+1 (0/0/1) 4.4cm 4:torso ~ 5:other  | 44.4
+1 (0/0/1) 4.3cm 4:torso ~ set:farm62_lilyPads @(-5.4,-0.0,-0.2)  | 55
+1 (0/0/1) 2.0cm macdonald:left shin ~ set:farm62_daisy @(-3.4,0.2,-2.7)  | 59.5
+1 (0/0/1) 1.6cm 1:Mesh_2 ~ 1:head  | 60
+1 (0/0/1) 2.5cm 6:tail ~ set:farm62 @(-3.5,0.4,-6.9)  | 66.5
+1 (0/0/1) 5.5cm 6:head ~ 7:left thigh  | 68.9
+1 (0/0/1) 1.5cm 6:left shin ~ 6:right foot  | 71.8
+1 (0/0/1) 1.6cm 7:left shin ~ 7:right shin  | 74.5
+1 (0/0/1) 1.7cm teo:right forearm ~ teo:torso  | 75.7
+1 (0/0/1) 1.5cm 6:left shin ~ 6:right shin  | 76.4
+1 (0/0/1) 2.1cm ama:left foot ~ set:farm62_stems @(2.0,0.5,-4.7)  | 92.5
+1 (0/0/1) 2.8cm pip:right thigh ~ set:farm62_grass @(1.3,0.9,-7.0)  | 96.4
+1 (0/0/1) 2.0cm pip:right thigh ~ set:farm62_stems @(2.1,1.1,-7.4)  | 99.6
+1 (0/0/1) 1.7cm macdonald:right hand ~ nico:right forearm  | 102.2
+1 (0/0/1) 1.6cm teo:left thigh ~ teo:m_g_seat  | 104
+1 (0/0/1) 2.8cm set:farm62_clover @(3.3,0.9,-5.0) ~ teo:torso  | 105.1
+1 (0/0/1) 1.8cm ama:head ~ ama:right forearm  | 133.7
+1 (0/0/1) 4.8cm nico:head ~ nico:right forearm  | 134.6
+1 (0/0/1) 24.9cm 12:other ~ set:farm62 @(13.4,1.3,-4.1)  | 135.1
+1 (0/0/1) 5.5cm 12:left shin ~ 12:right thigh  | 141.5
+1 (0/0/1) 2.8cm patch:head ~ set:farm62_stems @(4.3,0.1,3.2)  | 153.5
+1 (0/0/1) 3.1cm macdonald:right hand ~ set:farm62 @(6.2,0.3,1.2)  | 159.6
+1 (0/0/1) 2.0cm 1:Mesh_5 ~ 1:head  | 184.3
+1 (0/0/1) 1.5cm patch:left foot ~ patch:right foot  | 185.6
+1 (0/0/1) 2.0cm ama:right hand ~ teo:head  | 185.8
+1 (0/0/1) 2.1cm nico:left hand ~ set:farm62_gateLeafE @(1.2,0.3,6.9)  | 186.6
+1 (0/0/1) 2.1cm teo:head ~ teo:right hand  | 186.9
+1 (0/0/1) 10.3cm macdonald:head ~ nico:head  | 192.3
+1 (0/0/1) 4.1cm macdonald:right shin ~ set:farm62_grass @(1.4,0.1,6.8)  | 201.1
+1 (0/0/1) 1.8cm 1:left thigh ~ 1:right shin  | 203

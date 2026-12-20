@@ -1,0 +1,20 @@
+{
+ "walk-side": {
+  "footL": 0.672,
+  "shinL": 0.298,
+  "footR": 0.612,
+  "shinR": 0.031
+ },
+ "walk-front": {
+  "footL": 0.632,
+  "shinL": 0.299,
+  "footR": 0.059,
+  "shinR": 0.07
+ },
+ "rest-side": {
+  "footL": 0.684,
+  "shinL": 0.241,
+  "footR": 0.162,
+  "shinR": 0.0
+ }
+}

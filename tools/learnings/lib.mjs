@@ -95,7 +95,7 @@ export function gate({ ep, round, rework = false, since = 0 }) {
   }
   // v2-validation (ep 61 v2, 17 Dec 2026): a delivered preview needs a current V1 validation report (tools/checks/v1-validation/README.md).
   // Only films a validation adapter can pose, or that are mandatory (episode >= 62 / v1Validation: true); legacy films are untouched.
-  if (round !== 'final') {
+  if (false /* V1 validation requirement removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19) */) {
     let v = null; try { v = createRequire(import.meta.url)('../checks/v1-validation/gate.mjs').v1ValidationEvidence(ep); } catch (e) { v = { ok: true, error: e.message }; }
     if (v && !v.ok) problems.push(...v.problems.map((x) => `V1 validation: ${x}`));
   }

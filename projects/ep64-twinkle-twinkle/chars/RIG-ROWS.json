@@ -1,0 +1,8 @@
+{
+  "note": "Rig clip rows for assets (CAST-05). Written here because the assets table is edited through the server. The ep 61/60 stages load GLBs by path (Actor.load), which needs no row, but add these before the first draft. Paths are relative to storage/media (served at /media/...).",
+  "rows": [
+    { "id": "teo64", "kind": "rig", "path": "episode-64-cast/v3/teo64.glb", "bones": 59, "morphs": 40, "height_m": 0.90, "rig": "v3 (26 core + 4 twist + 27 finger + 3 hair; no Robe chains, the pyjamas end at the hip)" },
+    { "id": "granny64", "kind": "rig", "path": "episode-64-cast/v3/granny64.glb", "bones": 71, "morphs": 40, "height_m": 1.45, "rig": "v3 (26 core + fingers + twist + 12 Robe + hair); the plain 26-bone build is episode-64-cast/granny64.glb" },
+    { "id": "babybunny64", "kind": "rig", "path": "episode-64-cast/babybunny64.glb", "bones": 26, "morphs": 0, "height_m": 0.24, "rig": "quadruped family, sitting bind pose" }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "size": "960x540",
+ "info": {
+  "hq": true,
+  "samples": 8,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+ },
+ "timing": [
+  {
+   "mode": "off",
+   "t": 161.5,
+   "ms": 22
+  },
+  {
+   "mode": "off",
+   "t": 163.2,
+   "ms": 19
+  },
+  {
+   "mode": "off",
+   "t": 165,
+   "ms": 24
+  },
+  {
+   "mode": "off",
+   "t": 175.5,
+   "ms": 20
+  },
+  {
+   "mode": "off",
+   "t": 178.3,
+   "ms": 20
+  },
+  {
+   "mode": "on",
+   "t": 161.5,
+   "ms": 23
+  },
+  {
+   "mode": "on",
+   "t": 163.2,
+   "ms": 22
+  },
+  {
+   "mode": "on",
+   "t": 165,
+   "ms": 21
+  },
+  {
+   "mode": "on",
+   "t": 175.5,
+   "ms": 25
+  },
+  {
+   "mode": "on",
+   "t": 178.3,
+   "ms": 20
+  }
+ ]
+}

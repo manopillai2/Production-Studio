@@ -1,0 +1,9128 @@
+{
+ "version": 1,
+ "generated": "2026-12-17T02:52:12.307Z",
+ "fps": 30,
+ "rig": {
+  "reference": "storage/media/episode-58-cast/mary.glb",
+  "bones": 26,
+  "legLength": "hip joint height above the ground at bind (Hips bind y; Mary 0.465 m). Clip hips/root values are in these units."
+ },
+ "format": "docs/animation/ARCHITECTURE.md (clip format) and tools/motion/FORMAT.md (conventions)",
+ "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+ "credit": "Some motion data from mocap.cs.cmu.edu (Carnegie Mellon University Graphics Lab Motion Capture Database; created with funding from NSF EIA-0196217). BVH conversion by Bruce Hahne (cgspeed).",
+ "terms": "CMU: \"You may include this data in commercially-sold products, but you may not resell this data directly, even in converted form.\" Keep the raw and retargeted files in the private repository; never sell or give them away as files.",
+ "descriptionCredit": "Motion capture: some motion data from mocap.cs.cmu.edu (CMU Graphics Lab Motion Capture Database, funded by NSF EIA-0196217).",
+ "poses": {
+  "stand": "standing upright, feet under the hips, arms down",
+  "walk": "mid-gait (any phase of a walk cycle)",
+  "sit_chair": "seated on a chair/stool/bench, thighs about horizontal, feet on the floor",
+  "sit_floor": "seated on the floor",
+  "kneel": "kneeling on one or both knees",
+  "squat": "deep squat / crouch, heels near the hips",
+  "bend": "standing, trunk bent forward from the hips, hands low",
+  "carry": "standing or walking with both hands holding an object in front of the body",
+  "hold": "standing with arms cradling something against the chest (baby-like hold)",
+  "lying": "lying on the ground"
+ },
+ "clips": [
+  {
+   "id": "walk_normal",
+   "file": "clips/walk_normal.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 91_29",
+   "sourceRange": [
+    12.367,
+    14.867
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "gait"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.9601,
+   "strideLen": 1.2001,
+   "cadence": 1.6,
+   "rootDisplacement": [
+    0,
+    2.4002,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      22
+     ],
+     [
+      37,
+      59
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      3
+     ],
+     [
+      18,
+      41
+     ],
+     [
+      56,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Normal adult walk, two stride cycles, straight.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.35,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 12,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 27.6,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_slow",
+   "file": "clips/walk_slow.json",
+   "frames": 127,
+   "duration": 4.2333,
+   "source": "CMU 91_10",
+   "sourceRange": [
+    4.6,
+    8.833
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "gait",
+    "slow"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.5527,
+   "strideLen": 1.1699,
+   "cadence": 0.945,
+   "rootDisplacement": [
+    0,
+    2.3397,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      44
+     ],
+     [
+      64,
+      108
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      10
+     ],
+     [
+      30,
+      76
+     ],
+     [
+      97,
+      126
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Slow walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.83,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 12,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 31.7,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_fast",
+   "file": "clips/walk_fast.json",
+   "frames": 24,
+   "duration": 0.8,
+   "source": "CMU 91_17",
+   "sourceRange": [
+    3.733,
+    4.533
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "gait",
+    "fast",
+    "hurry"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 1.8026,
+   "strideLen": 1.4421,
+   "cadence": 2.5,
+   "rootDisplacement": [
+    0,
+    1.4421,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      11
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      0
+     ],
+     [
+      12,
+      22
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Quick walk (hurrying).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.27,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 6,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 14.5,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_careful",
+   "file": "clips/walk_careful.json",
+   "frames": 74,
+   "duration": 2.4667,
+   "source": "CMU 77_28",
+   "sourceRange": [
+    15.933,
+    18.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "gait",
+    "careful"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.9943,
+   "strideLen": 1.2263,
+   "cadence": 1.622,
+   "rootDisplacement": [
+    0,
+    2.4526,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      21
+     ],
+     [
+      39,
+      58
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      2
+     ],
+     [
+      19,
+      40
+     ],
+     [
+      58,
+      73
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "careful",
+   "rootMode": "travel",
+   "description": "Careful walk, deliberate placed steps.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 10.89,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 9,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.38,
+    "headLevelDeg": -10.4,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "idle_stand_a",
+   "file": "clips/idle_stand_a.json",
+   "frames": 138,
+   "duration": 4.6,
+   "source": "CMU 40_10",
+   "sourceRange": [
+    47,
+    51.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "idle",
+   "tags": [
+    "idle",
+    "stand",
+    "breathing",
+    "calm"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.217,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      94
+     ],
+     [
+      120,
+      137
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      134
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Standing idle, calm, upright, small sway (waiting).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 7.77,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 8,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.95,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "idle_stand_b",
+   "file": "clips/idle_stand_b.json",
+   "frames": 222,
+   "duration": 7.4,
+   "source": "CMU 77_02",
+   "sourceRange": [
+    0.2,
+    7.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "idle",
+   "tags": [
+    "idle",
+    "stand",
+    "weight-shift",
+    "relaxed"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      221
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      221
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Standing idle with the weight on one leg and slow weight shifts (CMU 139_02 Shifting Weight is the same file).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.47,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.83,
+    "headLevelDeg": -18,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "start_walk",
+   "file": "clips/start_walk.json",
+   "frames": 102,
+   "duration": 3.4,
+   "source": "CMU 91_29",
+   "sourceRange": [
+    1.6,
+    5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "start",
+    "transition",
+    "walk"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.4634,
+   "strideLen": 1.0503,
+   "cadence": 0.882,
+   "rootDisplacement": [
+    -0.1691,
+    1.5664,
+    -3.26
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      61
+     ],
+     [
+      76,
+      100
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      41
+     ],
+     [
+      52,
+      80
+     ],
+     [
+      95,
+      101
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "From standing still into a normal walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.49,
+    "stanceTravelBakedCm": 0.46,
+    "pivotStances": 0,
+    "heelLiftFrames": 10,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 22,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stop_walk",
+   "file": "clips/stop_walk.json",
+   "frames": 71,
+   "duration": 2.3667,
+   "source": "CMU 16_33",
+   "sourceRange": [
+    0,
+    2.367
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "stop",
+    "transition",
+    "walk"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.7167,
+   "strideLen": 0.8481,
+   "cadence": 1.69,
+   "rootDisplacement": [
+    -0.1323,
+    1.6911,
+    -1.29
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ],
+     [
+      20,
+      41
+     ],
+     [
+      54,
+      70
+     ]
+    ],
+    "rf": [
+     [
+      3,
+      23
+     ],
+     [
+      38,
+      70
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk to a stop and stand.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.97,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 6,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "turn_in_place_90_R",
+   "file": "clips/turn_in_place_90_R.json",
+   "frames": 56,
+   "duration": 1.8667,
+   "source": "CMU 69_18",
+   "sourceRange": [
+    0.9,
+    2.767
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "90",
+    "right"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    -95.48
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      55
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      55
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Turn 90 degrees to the right on the spot (small pivot steps).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 5.93,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": -9.4,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "turn_in_place_90_L",
+   "file": "clips/turn_in_place_90_L.json",
+   "frames": 56,
+   "duration": 1.8667,
+   "source": "CMU 69_18 (mirrored)",
+   "sourceRange": [
+    0.9,
+    2.767
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "90",
+    "left",
+    "mirrored"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    95.48
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      55
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      55
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Turn 90 degrees to the left on the spot (mirror of the right turn).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 5.93,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": -9.4,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "turn_180_R",
+   "file": "clips/turn_180_R.json",
+   "frames": 98,
+   "duration": 3.2667,
+   "source": "CMU 69_18",
+   "sourceRange": [
+    0.9,
+    4.167
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "180",
+    "right"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    -184.63
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      97
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      97
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Turn around (180 degrees, to the right) on the spot.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 5.93,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": -9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "turn_180_L",
+   "file": "clips/turn_180_L.json",
+   "frames": 98,
+   "duration": 3.2667,
+   "source": "CMU 69_18 (mirrored)",
+   "sourceRange": [
+    0.9,
+    4.167
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "180",
+    "left",
+    "mirrored"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    184.63
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      97
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      97
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Turn around (180 degrees, to the left) on the spot (mirror).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 5.93,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": -9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_brisk",
+   "file": "clips/walk_brisk.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 81_04",
+   "sourceRange": [
+    3.3,
+    5.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "gait",
+    "brisk"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 1.1426,
+   "strideLen": 1.4283,
+   "cadence": 1.6,
+   "rootDisplacement": [
+    0,
+    2.8566,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      24
+     ],
+     [
+      41,
+      58
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      5
+     ],
+     [
+      21,
+      40
+     ],
+     [
+      57,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Brisk purposeful walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.41,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 7,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftHand": "reset(median 75)"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 24.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_relaxed",
+   "file": "clips/walk_relaxed.json",
+   "frames": 97,
+   "duration": 3.2333,
+   "source": "CMU 142_13",
+   "sourceRange": [
+    14.333,
+    17.567
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "relaxed"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.6765,
+   "strideLen": 1.0937,
+   "cadence": 1.237,
+   "rootDisplacement": [
+    0,
+    2.1873,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      31
+     ],
+     [
+      48,
+      80
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      6
+     ],
+     [
+      23,
+      54
+     ],
+     [
+      71,
+      96
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "relaxed",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Relaxed, easy walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.23,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 13,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 22.6,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_elderly",
+   "file": "clips/walk_elderly.json",
+   "frames": 33,
+   "duration": 1.1,
+   "source": "CMU 142_07",
+   "sourceRange": [
+    8.667,
+    9.767
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "elderly",
+    "old"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.3018,
+   "strideLen": 0.3319,
+   "cadence": 1.818,
+   "rootDisplacement": [
+    0,
+    0.3319,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      27
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      9
+     ],
+     [
+      16,
+      32
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Elderly walk: short shuffling steps, stooped.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.36,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": -21.1,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_childish",
+   "file": "clips/walk_childish.json",
+   "frames": 73,
+   "duration": 2.4333,
+   "source": "CMU 142_01",
+   "sourceRange": [
+    16.7,
+    19.133
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "childish",
+    "playful"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.761,
+   "strideLen": 0.9259,
+   "cadence": 1.644,
+   "rootDisplacement": [
+    0,
+    1.8518,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      31
+     ],
+     [
+      43,
+      61
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      7
+     ],
+     [
+      25,
+      45
+     ],
+     [
+      58,
+      72
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "playful",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Childish, bouncy walk (adult acting).",
+   "notes": "Adult performer acting childish; for real children use worker B procedural scaling (FORMAT.md 5).",
+   "qa": {
+    "stanceTravelRetargetCm": 1.91,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 10,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 25.2,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_happy",
+   "file": "clips/walk_happy.json",
+   "frames": 67,
+   "duration": 2.2333,
+   "source": "CMU 142_08",
+   "sourceRange": [
+    8.667,
+    10.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "happy",
+    "emotion"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 1.4261,
+   "strideLen": 1.5925,
+   "cadence": 1.791,
+   "rootDisplacement": [
+    0,
+    3.185,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      17
+     ],
+     [
+      34,
+      50
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      1
+     ],
+     [
+      17,
+      34
+     ],
+     [
+      51,
+      66
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Happy, light quick walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.28,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 10,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 21.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_sad",
+   "file": "clips/walk_sad.json",
+   "frames": 108,
+   "duration": 3.6,
+   "source": "CMU 142_15",
+   "sourceRange": [
+    3.567,
+    7.167
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "sad",
+    "emotion"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.5796,
+   "strideLen": 1.0433,
+   "cadence": 1.111,
+   "rootDisplacement": [
+    0,
+    2.0866,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      41
+     ],
+     [
+      57,
+      90
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      12
+     ],
+     [
+      30,
+      64
+     ],
+     [
+      81,
+      107
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "sad",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Sad walk, slumped, head down.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.38,
+    "stanceTravelBakedCm": 0.26,
+    "pivotStances": 0,
+    "heelLiftFrames": 14,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_shy",
+   "file": "clips/walk_shy.json",
+   "frames": 80,
+   "duration": 2.6667,
+   "source": "CMU 142_19",
+   "sourceRange": [
+    14.633,
+    17.3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "style",
+    "shy",
+    "emotion"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.6615,
+   "strideLen": 0.8821,
+   "cadence": 1.5,
+   "rootDisplacement": [
+    0,
+    1.7641,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      37
+     ],
+     [
+      51,
+      71
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      11
+     ],
+     [
+      29,
+      54
+     ],
+     [
+      65,
+      79
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "shy",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Shy walk.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.98,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 12,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -5.8,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_sneak",
+   "file": "clips/walk_sneak.json",
+   "frames": 42,
+   "duration": 1.4,
+   "source": "CMU 139_29",
+   "sourceRange": [
+    11.833,
+    13.233
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "careful",
+    "sneak",
+    "quiet"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.5669,
+   "strideLen": 0.7937,
+   "cadence": 1.429,
+   "rootDisplacement": [
+    0,
+    0.7937,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      31
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      12
+     ],
+     [
+      23,
+      41
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "careful",
+   "rootMode": "travel",
+   "description": "Sneaking walk (quiet, crouched).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.5,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.77,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_turn_90_L",
+   "file": "clips/walk_turn_90_L.json",
+   "frames": 107,
+   "duration": 3.5667,
+   "source": "CMU 69_24",
+   "sourceRange": [
+    0,
+    3.567
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "turn",
+    "90",
+    "left"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.6599,
+   "strideLen": 0.7845,
+   "cadence": 1.682,
+   "rootDisplacement": [
+    1.9378,
+    1.3358,
+    90.34
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      14,
+      37
+     ],
+     [
+      51,
+      72
+     ],
+     [
+      86,
+      106
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      16
+     ],
+     [
+      32,
+      55
+     ],
+     [
+      69,
+      89
+     ],
+     [
+      103,
+      106
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walking 90 degree left turn.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.87,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 18,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": -5.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_turn_90_R",
+   "file": "clips/walk_turn_90_R.json",
+   "frames": 131,
+   "duration": 4.3667,
+   "source": "CMU 69_20",
+   "sourceRange": [
+    0,
+    4.367
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "turn",
+    "90",
+    "right"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.4824,
+   "strideLen": 0.6019,
+   "cadence": 1.603,
+   "rootDisplacement": [
+    -1.6685,
+    1.2861,
+    -75.23
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      10,
+      36
+     ],
+     [
+      50,
+      74
+     ],
+     [
+      89,
+      113
+     ],
+     [
+      127,
+      130
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      17
+     ],
+     [
+      31,
+      54
+     ],
+     [
+      66,
+      92
+     ],
+     [
+      107,
+      130
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walking 90 degree right turn.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.65,
+    "stanceTravelBakedCm": 0.12,
+    "pivotStances": 0,
+    "heelLiftFrames": 17,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_turn_smooth_90_L",
+   "file": "clips/walk_turn_smooth_90_L.json",
+   "frames": 92,
+   "duration": 3.0667,
+   "source": "CMU 69_31",
+   "sourceRange": [
+    0,
+    3.067
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "turn",
+    "90",
+    "left",
+    "smooth"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.8132,
+   "strideLen": 0.9975,
+   "cadence": 1.63,
+   "rootDisplacement": [
+    2.0316,
+    1.4463,
+    88.82
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      2
+     ],
+     [
+      17,
+      37
+     ],
+     [
+      52,
+      74
+     ],
+     [
+      90,
+      91
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      19
+     ],
+     [
+      35,
+      55
+     ],
+     [
+      70,
+      91
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walking smooth (curved) 90 degree left turn.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.82,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 15,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_turn_smooth_90_R",
+   "file": "clips/walk_turn_smooth_90_R.json",
+   "frames": 114,
+   "duration": 3.8,
+   "source": "CMU 69_28",
+   "sourceRange": [
+    0,
+    3.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "turn",
+    "90",
+    "right",
+    "smooth"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.7035,
+   "strideLen": 0.8912,
+   "cadence": 1.579,
+   "rootDisplacement": [
+    -1.8958,
+    1.885,
+    -88.36
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      21
+     ],
+     [
+      36,
+      57
+     ],
+     [
+      72,
+      93
+     ],
+     [
+      107,
+      113
+     ]
+    ],
+    "rf": [
+     [
+      16,
+      40
+     ],
+     [
+      53,
+      75
+     ],
+     [
+      90,
+      110
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walking smooth (curved) 90 degree right turn.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.03,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 17,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stop_walk_b",
+   "file": "clips/stop_walk_b.json",
+   "frames": 90,
+   "duration": 3,
+   "source": "CMU 133_11",
+   "sourceRange": [
+    1.6,
+    4.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "stop",
+    "transition",
+    "walk"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.6177,
+   "strideLen": 0.7413,
+   "cadence": 1.667,
+   "rootDisplacement": [
+    0.1466,
+    1.8474,
+    13.55
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ],
+     [
+      16,
+      26
+     ],
+     [
+      39,
+      89
+     ]
+    ],
+    "rf": [
+     [
+      4,
+      16
+     ],
+     [
+      27,
+      39
+     ],
+     [
+      50,
+      89
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk, stop and settle (second performer).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.84,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 10,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 28.2,
+    "trunkLevelDeg": -18.1,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "start_walk_b",
+   "file": "clips/start_walk_b.json",
+   "frames": 69,
+   "duration": 2.3,
+   "source": "CMU 133_11",
+   "sourceRange": [
+    4.3,
+    6.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "start",
+    "transition",
+    "walk"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.7301,
+   "strideLen": 1.1195,
+   "cadence": 1.304,
+   "rootDisplacement": [
+    -0.2981,
+    1.6526,
+    -3.7
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      31
+     ],
+     [
+      42,
+      52
+     ],
+     [
+      66,
+      68
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      41
+     ],
+     [
+      53,
+      65
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Start walking from standing (second performer).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.5,
+    "stanceTravelBakedCm": 0.09,
+    "pivotStances": 0,
+    "heelLiftFrames": 9,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 22.4,
+    "trunkLevelDeg": -19.7,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stop_walk_slow",
+   "file": "clips/stop_walk_slow.json",
+   "frames": 86,
+   "duration": 2.8667,
+   "source": "CMU 16_34",
+   "sourceRange": [
+    0,
+    2.867
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "stop",
+    "transition",
+    "walk",
+    "slow"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.7461,
+   "strideLen": 1.0694,
+   "cadence": 1.395,
+   "rootDisplacement": [
+    -0.1764,
+    2.1315,
+    -0.12
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      16,
+      34
+     ],
+     [
+      48,
+      85
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      17
+     ],
+     [
+      31,
+      54
+     ],
+     [
+      64,
+      85
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Slow walk to a stop.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.81,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 8,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 7.9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "walk_hand_hold",
+   "file": "clips/walk_hand_hold.json",
+   "frames": 56,
+   "duration": 1.8667,
+   "source": "CMU 22_08",
+   "sourceRange": [
+    0,
+    1.867
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "hand-hold",
+    "interaction",
+    "together"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 1.0594,
+   "strideLen": 1.9776,
+   "cadence": 1.071,
+   "rootDisplacement": [
+    -0.095,
+    1.9753,
+    -15.58
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      18,
+      39
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      19
+     ],
+     [
+      38,
+      55
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [],
+    "r": [
+     [
+      0,
+      55
+     ]
+    ]
+   },
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk holding hands with a partner on the right, arms swinging.",
+   "notes": "No clean full stride in the source: not a loop.",
+   "qa": {
+    "stanceTravelRetargetCm": 2.23,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 6,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 5.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_chair_down",
+   "file": "clips/sit_chair_down.json",
+   "frames": 45,
+   "duration": 1.5,
+   "source": "CMU 143_18",
+   "sourceRange": [
+    0.3,
+    1.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "chair",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      44
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      44
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "sit_chair",
+   "emotion": "neutral",
+   "targets": [
+    "chair"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Sit down on a chair (seat about 0.6 leg lengths high).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.44,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightShoulder": "45 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0.05,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_chair_idle",
+   "file": "clips/sit_chair_idle.json",
+   "frames": 29,
+   "duration": 0.9667,
+   "source": "CMU 143_18",
+   "sourceRange": [
+    4,
+    4.967
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "chair",
+    "idle"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      28
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      28
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "sit_chair",
+   "emotion": "neutral",
+   "targets": [
+    "chair"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Seated on a chair, idle.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.33,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightShoulder": "29 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stand_up_chair",
+   "file": "clips/stand_up_chair.json",
+   "frames": 42,
+   "duration": 1.4,
+   "source": "CMU 143_18",
+   "sourceRange": [
+    2.2,
+    3.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "chair",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      41
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      41
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "chair"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Stand up from a chair.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.06,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightShoulder": "42 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0.41,
+    "headLevelDeg": 6.6,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stand_up_chair_b",
+   "file": "clips/stand_up_chair_b.json",
+   "frames": 84,
+   "duration": 2.8,
+   "source": "CMU 111_09",
+   "sourceRange": [
+    2.2,
+    5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "chair",
+    "transition",
+    "effort"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      83
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "chair"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Get up from a chair, pushing with the hands (slower, more effort).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.56,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 5,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 18.6,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_chair_idle_b",
+   "file": "clips/sit_chair_idle_b.json",
+   "frames": 66,
+   "duration": 2.2,
+   "source": "CMU 111_09",
+   "sourceRange": [
+    0,
+    2.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "chair",
+    "idle"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      65
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      65
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "sit_chair",
+   "emotion": "neutral",
+   "targets": [
+    "chair"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Seated, hands back on the seat, getting ready to stand.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.46,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_stool_down",
+   "file": "clips/sit_stool_down.json",
+   "frames": 78,
+   "duration": 2.6,
+   "source": "CMU 13_01",
+   "sourceRange": [
+    2.6,
+    5.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "stool",
+    "high",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.385,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ],
+     [
+      10,
+      77
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      77
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "sit_chair",
+   "emotion": "neutral",
+   "targets": [
+    "stool",
+    "high seat"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Sit on a high stool (seat about 0.85 leg lengths).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.14,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.37,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_stool_idle",
+   "file": "clips/sit_stool_idle.json",
+   "frames": 138,
+   "duration": 4.6,
+   "source": "CMU 13_01",
+   "sourceRange": [
+    13,
+    17.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "stool",
+    "idle"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      15
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "sit_chair",
+   "emotion": "neutral",
+   "targets": [
+    "stool",
+    "high seat"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Seated on a high stool, idle.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.02,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stand_up_stool",
+   "file": "clips/stand_up_stool.json",
+   "frames": 48,
+   "duration": 1.6,
+   "source": "CMU 13_01",
+   "sourceRange": [
+    17.6,
+    19.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "stool",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.25,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      10,
+      47
+     ]
+    ],
+    "rf": [
+     [
+      10,
+      47
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "stool"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Get down from a high stool.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.24,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.97,
+    "headLevelDeg": 9.8,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_sad_face_in_hands",
+   "file": "clips/sit_sad_face_in_hands.json",
+   "frames": 171,
+   "duration": 5.7,
+   "source": "CMU 22_03",
+   "sourceRange": [
+    0.5,
+    6.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "sit",
+    "sad",
+    "cry",
+    "emotion"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      170
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      170
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "sit_chair",
+   "emotion": "sad",
+   "targets": [
+    "bench"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Seated, bent forward, face in the hands (grief).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.91,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sit_floor_idle",
+   "file": "clips/sit_floor_idle.json",
+   "frames": 102,
+   "duration": 3.4,
+   "source": "CMU 111_06",
+   "sourceRange": [
+    2.8,
+    6.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "floor",
+    "idle"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.588,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      75
+     ],
+     [
+      79,
+      101
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      32
+     ],
+     [
+      45,
+      95
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_floor",
+   "exitPose": "sit_floor",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Sitting on the floor leaning back on the hands.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.69,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 40,
+    "limitFix": {
+     "LeftHand": "reset(median 84)",
+     "LeftToeBase": "16 frames clamped to 50",
+     "RightToeBase": "4 frames clamped to 50",
+     "RightFoot": "7 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "kneel_down",
+   "file": "clips/kneel_down.json",
+   "frames": 32,
+   "duration": 1.0667,
+   "source": "CMU 111_03",
+   "sourceRange": [
+    1.2,
+    2.267
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "kneel",
+   "tags": [
+    "kneel",
+    "floor",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      28
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      31
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "kneel",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Go down into a low kneel / crouch with both hands reaching to the ground in front.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.93,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftFoot": "4 frames clamped to 72",
+     "RightFoot": "1 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "kneel_inspect_ground",
+   "file": "clips/kneel_inspect_ground.json",
+   "frames": 81,
+   "duration": 2.7,
+   "source": "CMU 77_08",
+   "sourceRange": [
+    1,
+    3.7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "kneel",
+   "tags": [
+    "crouch",
+    "kneel",
+    "inspect",
+    "reach",
+    "low"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      80
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      55,
+      60
+     ]
+    ],
+    "r": [
+     [
+      55,
+      61
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "ground",
+    "manger"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Crouch down and examine something on the ground with both hands, then rise.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.37,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 81,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "crouch_inspect_ground_b",
+   "file": "clips/crouch_inspect_ground_b.json",
+   "frames": 102,
+   "duration": 3.4,
+   "source": "CMU 77_08",
+   "sourceRange": [
+    4,
+    7.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "kneel",
+   "tags": [
+    "crouch",
+    "inspect",
+    "reach",
+    "low"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      101
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      101
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "ground",
+    "manger"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Second crouch to look at and touch something low.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.8,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 78,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "squat_pick_up",
+   "file": "clips/squat_pick_up.json",
+   "frames": 72,
+   "duration": 2.4,
+   "source": "CMU 69_70",
+   "sourceRange": [
+    2,
+    4.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "squat",
+    "pick-up",
+    "knees",
+    "object"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.667,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ],
+     [
+      12,
+      24
+     ],
+     [
+      45,
+      66
+     ]
+    ],
+    "rf": [
+     [
+      1,
+      23
+     ],
+     [
+      48,
+      71
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      34,
+      41
+     ]
+    ],
+    "r": []
+   },
+   "entryPose": "stand",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Squat down (knees) and pick an object up from the ground.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.92,
+    "stanceTravelBakedCm": 0.22,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftFoot": "18 frames clamped to 72",
+     "RightFoot": "16 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "squat_place_down",
+   "file": "clips/squat_place_down.json",
+   "frames": 66,
+   "duration": 2.2,
+   "source": "CMU 69_70",
+   "sourceRange": [
+    6.3,
+    8.5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "squat",
+    "place",
+    "set-down",
+    "object"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.364,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      1
+     ],
+     [
+      8,
+      52
+     ],
+     [
+      61,
+      65
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      23
+     ],
+     [
+      38,
+      65
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "carry",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Squat and set an object down on the ground.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.85,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftFoot": "7 frames clamped to 72",
+     "RightFoot": "4 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0.07,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "bend_pick_up",
+   "file": "clips/bend_pick_up.json",
+   "frames": 102,
+   "duration": 3.4,
+   "source": "CMU 26_09",
+   "sourceRange": [
+    0.5,
+    3.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "bend",
+    "pick-up",
+    "reach",
+    "low"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      101
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      101
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bend (hips and knees) and pick something up with one hand.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.35,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 27,
+    "limitFix": {
+     "RightHand": "reset(median 173)"
+    },
+    "hipsDropMaxCm": 0.14,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "bend_waist_pick_up_box",
+   "file": "clips/bend_waist_pick_up_box.json",
+   "frames": 99,
+   "duration": 3.3,
+   "source": "CMU 115_01",
+   "sourceRange": [
+    0.3,
+    3.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "bend",
+    "waist",
+    "pick-up",
+    "box",
+    "lift"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      98
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      98
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "box",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bend from the waist, pick up a box with both hands and lift it.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.91,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 42,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.03,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "lift_box_knees",
+   "file": "clips/lift_box_knees.json",
+   "frames": 78,
+   "duration": 2.6,
+   "source": "CMU 115_06",
+   "sourceRange": [
+    0.2,
+    2.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "squat",
+    "pick-up",
+    "box",
+    "lift",
+    "knees"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      77
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      77
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "box",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bend the knees, pick a box up and lift it high.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.42,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.97,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "lift_from_ground",
+   "file": "clips/lift_from_ground.json",
+   "frames": 114,
+   "duration": 3.8,
+   "source": "CMU 26_10",
+   "sourceRange": [
+    0.6,
+    4.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "bend",
+    "lift",
+    "two-hands",
+    "low"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      113
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      113
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      51,
+      60
+     ]
+    ],
+    "r": [
+     [
+      48,
+      56
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bend down, lift something with both hands to chest height, hold.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.21,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 86,
+    "limitFix": {
+     "LeftHand": "reset(median 72)"
+    },
+    "hipsDropMaxCm": 0.18,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "place_down",
+   "file": "clips/place_down.json",
+   "frames": 72,
+   "duration": 2.4,
+   "source": "CMU 69_72",
+   "sourceRange": [
+    6.8,
+    9.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "bend",
+    "place",
+    "set-down",
+    "reach"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.833,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      71
+     ]
+    ],
+    "rf": [
+     [
+      3,
+      51
+     ],
+     [
+      64,
+      71
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "carry",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground",
+    "manger"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Lean over and set an object down low (one hand leading).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.38,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 32,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.91,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "lean_pick_up",
+   "file": "clips/lean_pick_up.json",
+   "frames": 60,
+   "duration": 2,
+   "source": "CMU 69_72",
+   "sourceRange": [
+    2.2,
+    4.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "bend",
+    "pick-up",
+    "reach",
+    "lean"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.5,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      11,
+      59
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      56
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Lean over and pick an object up.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.87,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 30,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.69,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_box_walk",
+   "file": "clips/carry_box_walk.json",
+   "frames": 37,
+   "duration": 1.2333,
+   "source": "CMU 111_36",
+   "sourceRange": [
+    9.467,
+    10.7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "walk",
+    "loop",
+    "box",
+    "two-hands"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.9709,
+   "strideLen": 1.1974,
+   "cadence": 1.622,
+   "rootDisplacement": [
+    0,
+    1.1974,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      19
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      2
+     ],
+     [
+      17,
+      36
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      0,
+      36
+     ]
+    ],
+    "r": [
+     [
+      0,
+      36
+     ]
+    ]
+   },
+   "entryPose": "carry",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "box"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk carrying a box in front with both hands.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 6.6,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.17,
+    "headLevelDeg": 15.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_box_idle",
+   "file": "clips/carry_box_idle.json",
+   "frames": 30,
+   "duration": 1,
+   "source": "CMU 69_69",
+   "sourceRange": [
+    3.3,
+    4.3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "idle",
+    "box",
+    "two-hands"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      29
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      29
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      0,
+      29
+     ]
+    ],
+    "r": [
+     [
+      0,
+      29
+     ]
+    ]
+   },
+   "entryPose": "carry",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "box"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Standing holding an object in front with both hands.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.56,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 10,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_basket_walk",
+   "file": "clips/carry_basket_walk.json",
+   "frames": 42,
+   "duration": 1.4,
+   "source": "CMU 143_13",
+   "sourceRange": [
+    1.8,
+    3.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "walk",
+    "basket",
+    "two-hands",
+    "hurry"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 1.3816,
+   "strideLen": 0.7737,
+   "cadence": 3.571,
+   "rootDisplacement": [
+    -1.9341,
+    0.0203,
+    -102.42
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      6
+     ],
+     [
+      15,
+      22
+     ],
+     [
+      31,
+      36
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      15
+     ],
+     [
+      24,
+      30
+     ],
+     [
+      38,
+      41
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      0,
+      41
+     ]
+    ],
+    "r": [
+     [
+      0,
+      41
+     ]
+    ]
+   },
+   "entryPose": "carry",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "basket"
+   ],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Hurrying with a laundry basket held in front.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.45,
+    "stanceTravelBakedCm": 0.65,
+    "pivotStances": 0,
+    "heelLiftFrames": 7,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightShoulder": "42 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": -6.9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_heavy_box",
+   "file": "clips/carry_heavy_box.json",
+   "frames": 114,
+   "duration": 3.8,
+   "source": "CMU 79_25",
+   "sourceRange": [
+    0.8,
+    4.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "heavy",
+    "box",
+    "effort"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      113
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      113
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "box",
+    "heavy"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Shift a heavy box: lift, turn and put it back down.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.18,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 12,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 62)"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_suitcase_walk",
+   "file": "clips/carry_suitcase_walk.json",
+   "frames": 52,
+   "duration": 1.7333,
+   "source": "CMU 70_01",
+   "sourceRange": [
+    2.2,
+    3.933
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "walk",
+    "loop",
+    "one-hand",
+    "bag"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.6817,
+   "strideLen": 1.1815,
+   "cadence": 1.154,
+   "rootDisplacement": [
+    0,
+    1.1815,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      33
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      9
+     ],
+     [
+      26,
+      51
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [],
+    "r": [
+     [
+      0,
+      51
+     ]
+    ]
+   },
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [
+    "bag",
+    "lantern",
+    "suitcase"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk carrying a light case in the right hand (also lantern/bag).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.67,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 8.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "carry_pick_up_walk",
+   "file": "clips/carry_pick_up_walk.json",
+   "frames": 150,
+   "duration": 5,
+   "source": "CMU 69_69",
+   "sourceRange": [
+    1.6,
+    6.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "carry",
+   "tags": [
+    "carry",
+    "pick-up",
+    "walk",
+    "turn"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.2025,
+   "strideLen": 0.3375,
+   "cadence": 1.2,
+   "rootDisplacement": [
+    0.12,
+    -1.0052,
+    -0.07
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      9
+     ],
+     [
+      17,
+      99
+     ],
+     [
+      113,
+      131
+     ],
+     [
+      145,
+      149
+     ]
+    ],
+    "rf": [
+     [
+      5,
+      83
+     ],
+     [
+      94,
+      116
+     ],
+     [
+      129,
+      149
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "carry",
+   "emotion": "neutral",
+   "targets": [
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk up, pick an object up from the ground and walk on carrying it.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.8,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 11,
+    "handFloorFrames": 30,
+    "limitFix": {
+     "Neck": "31 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "hold_baby_idle",
+   "file": "clips/hold_baby_idle.json",
+   "frames": 180,
+   "duration": 6,
+   "source": "CMU 79_89",
+   "sourceRange": [
+    0.6,
+    6.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "baby",
+   "tags": [
+    "hold",
+    "baby",
+    "cradle",
+    "rock"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      179
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      179
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      15,
+      168
+     ]
+    ],
+    "r": [
+     [
+      15,
+      168
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "tender",
+   "targets": [
+    "baby"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Take a baby into the arms, cradle and rock it, then lower the arms.",
+   "notes": "Imaginary baby in the source; hand spacing must be fitted to the prop by arm IK.",
+   "qa": {
+    "stanceTravelRetargetCm": 2.57,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightHand": "reset(median 84)"
+    },
+    "hipsDropMaxCm": 0.64,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "wave_hello",
+   "file": "clips/wave_hello.json",
+   "frames": 71,
+   "duration": 2.3667,
+   "source": "CMU 141_16",
+   "sourceRange": [
+    0.1,
+    2.467
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "wave",
+    "hello",
+    "greeting",
+    "gesture"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.423,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      70
+     ]
+    ],
+    "rf": [
+     [
+      9,
+      40
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Wave hello with one hand.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.6,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 8,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 79)"
+    },
+    "hipsDropMaxCm": 0.63,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "wave_big",
+   "file": "clips/wave_big.json",
+   "frames": 153,
+   "duration": 5.1,
+   "source": "CMU 143_25",
+   "sourceRange": [
+    0.2,
+    5.3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "wave",
+    "greeting",
+    "gesture",
+    "big"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      152
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      152
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Big repeated waving.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.49,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightShoulder": "153 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0.4,
+    "headLevelDeg": 10.9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "wave_short",
+   "file": "clips/wave_short.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 111_37",
+   "sourceRange": [
+    0.1,
+    2.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "wave",
+    "greeting",
+    "gesture"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      74
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Short wave.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.09,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.13,
+    "headLevelDeg": 9.9,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "point_direction",
+   "file": "clips/point_direction.json",
+   "frames": 156,
+   "duration": 5.2,
+   "source": "CMU 139_25",
+   "sourceRange": [
+    0.2,
+    5.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "point",
+    "directions",
+    "gesture",
+    "explain",
+    "crouch",
+    "to-child"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.154,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      35
+     ],
+     [
+      42,
+      51
+     ],
+     [
+      54,
+      111
+     ],
+     [
+      117,
+      155
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      43
+     ],
+     [
+      50,
+      103
+     ],
+     [
+      108,
+      119
+     ],
+     [
+      122,
+      155
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Give directions to someone smaller: bend down, explain, then point far ahead with the right arm (point at 4.5-5.4 s).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.62,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "Neck": "31 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0.92,
+    "headLevelDeg": -14.8,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "shrug",
+   "file": "clips/shrug.json",
+   "frames": 63,
+   "duration": 2.1,
+   "source": "CMU 141_21",
+   "sourceRange": [
+    0.1,
+    2.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "shrug",
+    "gesture",
+    "dont-know"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.952,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      62
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      27
+     ],
+     [
+      31,
+      37
+     ],
+     [
+      40,
+      62
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Shrug (I don't know).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.92,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightHand": "1 frames clamped to 85",
+     "LeftToeBase": "reset(median 81)"
+    },
+    "hipsDropMaxCm": 1.09,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "talk_explain",
+   "file": "clips/talk_explain.json",
+   "frames": 144,
+   "duration": 4.8,
+   "source": "CMU 18_08",
+   "sourceRange": [
+    9.6,
+    14.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "talk",
+    "explain",
+    "gesture",
+    "conversation"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      143
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      143
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Talking, explaining with both hands.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.6,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.28,
+    "headLevelDeg": 5.5,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "talk_listen_idle",
+   "file": "clips/talk_listen_idle.json",
+   "frames": 198,
+   "duration": 6.6,
+   "source": "CMU 18_08",
+   "sourceRange": [
+    3,
+    9.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "talk",
+    "listen",
+    "idle",
+    "conversation",
+    "nod"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      197
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      197
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Conversation idle: listening, small head and hand motion.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.47,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.11,
+    "headLevelDeg": 11.4,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "talk_story",
+   "file": "clips/talk_story.json",
+   "frames": 105,
+   "duration": 3.5,
+   "source": "CMU 138_11",
+   "sourceRange": [
+    0.1,
+    3.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "talk",
+    "story",
+    "gesture"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.714,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      6
+     ],
+     [
+      22,
+      45
+     ],
+     [
+      61,
+      81
+     ],
+     [
+      98,
+      104
+     ]
+    ],
+    "rf": [
+     [
+      3,
+      26
+     ],
+     [
+      40,
+      63
+     ],
+     [
+      80,
+      99
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Telling a story with gestures.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.44,
+    "stanceTravelBakedCm": 0.38,
+    "pivotStances": 0,
+    "heelLiftFrames": 12,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "bow",
+   "file": "clips/bow.json",
+   "frames": 101,
+   "duration": 3.3667,
+   "source": "CMU 111_02",
+   "sourceRange": [
+    0.1,
+    3.467
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "bow",
+    "greeting",
+    "respect"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.297,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      23
+     ],
+     [
+      87,
+      100
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      100
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bow.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.18,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.39,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "curtsey",
+   "file": "clips/curtsey.json",
+   "frames": 95,
+   "duration": 3.1667,
+   "source": "CMU 141_26",
+   "sourceRange": [
+    0.1,
+    3.267
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "curtsey",
+    "greeting",
+    "respect"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 2.526,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      1
+     ],
+     [
+      11,
+      19
+     ],
+     [
+      29,
+      37
+     ],
+     [
+      45,
+      55
+     ],
+     [
+      64,
+      81
+     ]
+    ],
+    "rf": [
+     [
+      21,
+      23
+     ],
+     [
+      39,
+      65
+     ],
+     [
+      70,
+      73
+     ],
+     [
+      85,
+      87
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Curtsey.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.91,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightHand": "5 frames clamped to 85",
+     "LeftToeBase": "reset(median 82)",
+     "LeftFoot": "1 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0.16,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "handshake",
+   "file": "clips/handshake.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 18_01",
+   "sourceRange": [
+    0,
+    2.5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "handshake",
+    "greeting",
+    "interaction",
+    "walk-up"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.0293,
+   "strideLen": 0.0489,
+   "cadence": 1.2,
+   "rootDisplacement": [
+    -0.0493,
+    0.0542,
+    129.93
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      26
+     ],
+     [
+      32,
+      45
+     ],
+     [
+      56,
+      74
+     ]
+    ],
+    "rf": [
+     [
+      15,
+      63
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [],
+    "r": [
+     [
+      30,
+      60
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Walk up to someone and shake hands (right hand).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.31,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 6,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.67,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "high_five",
+   "file": "clips/high_five.json",
+   "frames": 48,
+   "duration": 1.6,
+   "source": "CMU 141_22",
+   "sourceRange": [
+    0,
+    1.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "high-five",
+    "greeting",
+    "interaction",
+    "happy"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 2.0942,
+   "strideLen": 1.6754,
+   "cadence": 2.5,
+   "rootDisplacement": [
+    -0.0792,
+    3.3499,
+    -4.31
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      18,
+      23
+     ],
+     [
+      37,
+      44
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      2
+     ],
+     [
+      9,
+      17
+     ],
+     [
+      46,
+      47
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Run up and give a high five.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 70)",
+     "RightToeBase": "1 frames clamped to 50",
+     "LeftFoot": "3 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "comfort_hands_on_shoulders",
+   "file": "clips/comfort_hands_on_shoulders.json",
+   "frames": 111,
+   "duration": 3.7,
+   "source": "CMU 22_05",
+   "sourceRange": [
+    0.6,
+    4.3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "comfort",
+    "console",
+    "interaction",
+    "hands-on-shoulders"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.811,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      7,
+      48
+     ],
+     [
+      54,
+      110
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      31
+     ],
+     [
+      36,
+      110
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      12,
+      110
+     ]
+    ],
+    "r": [
+     [
+      12,
+      110
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "tender",
+   "targets": [
+    "partner_shoulders"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Comfort someone with both hands on their shoulders.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.26,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.7,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -8.7,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "shelter_child",
+   "file": "clips/shelter_child.json",
+   "frames": 129,
+   "duration": 4.3,
+   "source": "CMU 22_10",
+   "sourceRange": [
+    0,
+    4.3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "protect",
+    "shelter",
+    "child",
+    "interaction"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 2.558,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      8
+     ],
+     [
+      17,
+      32
+     ],
+     [
+      38,
+      52
+     ],
+     [
+      58,
+      69
+     ],
+     [
+      78,
+      88
+     ],
+     [
+      96,
+      128
+     ]
+    ],
+    "rf": [
+     [
+      6,
+      22
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      47,
+      60
+     ],
+     [
+      66,
+      82
+     ],
+     [
+      87,
+      101
+     ],
+     [
+      107,
+      128
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "protective",
+   "targets": [
+    "child"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Shelter a smaller person from harm (arms around, turning).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 6.83,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 6,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.38,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -16.7,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "happy_bounce",
+   "file": "clips/happy_bounce.json",
+   "frames": 189,
+   "duration": 6.3,
+   "source": "CMU 79_69",
+   "sourceRange": [
+    0.3,
+    6.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "happy",
+    "joy",
+    "bounce",
+    "emotion"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      188
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      188
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Very happy: bouncing, arms up.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.23,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 61)"
+    },
+    "hipsDropMaxCm": 1.31,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "laugh",
+   "file": "clips/laugh.json",
+   "frames": 177,
+   "duration": 5.9,
+   "source": "CMU 79_70",
+   "sourceRange": [
+    0.3,
+    6.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "laugh",
+    "happy",
+    "emotion"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      176
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      176
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Laughing.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.71,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftHand": "1 frames clamped to 85",
+     "LeftToeBase": "reset(median 60)",
+     "Neck": "13 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0.93,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "sad_slump",
+   "file": "clips/sad_slump.json",
+   "frames": 255,
+   "duration": 8.5,
+   "source": "CMU 79_71",
+   "sourceRange": [
+    0.3,
+    8.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "sad",
+    "slump",
+    "emotion"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.353,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      254
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      73
+     ],
+     [
+      83,
+      137
+     ],
+     [
+      158,
+      169
+     ],
+     [
+      182,
+      254
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "sad",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Sad: slumping, head down.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.96,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 61)"
+    },
+    "hipsDropMaxCm": 0.79,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "scared",
+   "file": "clips/scared.json",
+   "frames": 207,
+   "duration": 6.9,
+   "source": "CMU 79_73",
+   "sourceRange": [
+    0.3,
+    7.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "scared",
+    "fear",
+    "emotion",
+    "flinch"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      206
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      206
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "scared",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Scared: flinch and shrink back.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.28,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 59)",
+     "Neck": "14 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "stretch_yawn",
+   "file": "clips/stretch_yawn.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 141_13",
+   "sourceRange": [
+    0.1,
+    3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "idle",
+   "tags": [
+    "stretch",
+    "yawn",
+    "tired",
+    "idle"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.034,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      33
+     ],
+     [
+      57,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      35
+     ],
+     [
+      58,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Stretch and yawn.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.23,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 5,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.53,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "idle_hands_on_hips",
+   "file": "clips/idle_hands_on_hips.json",
+   "frames": 120,
+   "duration": 4,
+   "source": "CMU 40_10",
+   "sourceRange": [
+    14.8,
+    18.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "idle",
+   "tags": [
+    "idle",
+    "stand",
+    "hands-on-hips",
+    "waiting"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.75,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      70
+     ],
+     [
+      90,
+      119
+     ]
+    ],
+    "rf": [
+     [
+      7,
+      41
+     ],
+     [
+      60,
+      119
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Standing idle, hands at the waist.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.28,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 3,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.04,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -4.7,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "curious_lean_reach",
+   "file": "clips/curious_lean_reach.json",
+   "frames": 120,
+   "duration": 4,
+   "source": "CMU 13_10",
+   "sourceRange": [
+    0.5,
+    4.5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "emotion",
+   "tags": [
+    "reach",
+    "tiptoe",
+    "curious",
+    "look-up"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.5,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      8
+     ],
+     [
+      15,
+      41
+     ],
+     [
+      47,
+      51
+     ],
+     [
+      75,
+      93
+     ],
+     [
+      98,
+      114
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      79
+     ],
+     [
+      88,
+      105
+     ],
+     [
+      111,
+      119
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "curious",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Reach up on tiptoe (curious, reaching for something high).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.85,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 5,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "peek_a_boo",
+   "file": "clips/peek_a_boo.json",
+   "frames": 90,
+   "duration": 3,
+   "source": "CMU 141_18",
+   "sourceRange": [
+    0.1,
+    3.1
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "play",
+    "peek-a-boo",
+    "child",
+    "hands-face"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      66
+     ],
+     [
+      72,
+      89
+     ]
+    ],
+    "rf": [
+     [
+      77,
+      82
+     ],
+     [
+      86,
+      89
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Peek-a-boo: hands over the face and open.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.47,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "reset(median 77)"
+    },
+    "hipsDropMaxCm": 1.03,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "airplane_play",
+   "file": "clips/airplane_play.json",
+   "frames": 177,
+   "duration": 5.9,
+   "source": "CMU 143_36",
+   "sourceRange": [
+    0.2,
+    6.1
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "play",
+    "airplane",
+    "arms-out",
+    "run"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.5864,
+   "strideLen": 2.3067,
+   "cadence": 0.508,
+   "rootDisplacement": [
+    0.9604,
+    3.3241,
+    98.87
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      11
+     ],
+     [
+      150,
+      152
+     ],
+     [
+      155,
+      176
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      14
+     ],
+     [
+      154,
+      176
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Playing airplane: arms out, swooping around.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.15,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightToeBase": "7 frames clamped to 50",
+     "RightShoulder": "177 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0.52,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "hopscotch",
+   "file": "clips/hopscotch.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 75_13",
+   "sourceRange": [
+    0.1,
+    3
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "play",
+    "hop",
+    "hopscotch",
+    "jump"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.7577,
+   "strideLen": 0.6278,
+   "cadence": 2.414,
+   "rootDisplacement": [
+    -0.023,
+    2.1972,
+    181.68
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      4
+     ],
+     [
+      30,
+      39
+     ],
+     [
+      46,
+      54
+     ],
+     [
+      62,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      7
+     ],
+     [
+      14,
+      23
+     ],
+     [
+      30,
+      38
+     ],
+     [
+      46,
+      54
+     ],
+     [
+      62,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Hopscotch hops.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.53,
+    "stanceTravelBakedCm": 0.3,
+    "pivotStances": 1,
+    "heelLiftFrames": 11,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "run_jog",
+   "file": "clips/run_jog.json",
+   "frames": 22,
+   "duration": 0.7333,
+   "source": "CMU 35_17",
+   "sourceRange": [
+    0.333,
+    1.067
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "run",
+    "jog",
+    "loop",
+    "gait"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 3.1071,
+   "strideLen": 2.2785,
+   "cadence": 2.727,
+   "rootDisplacement": [
+    0,
+    2.2785,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ]
+    ],
+    "rf": [
+     [
+      11,
+      15
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "run",
+   "exitPose": "run",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Easy jog, one stride cycle (flight phase, bent elbows).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 24.9,
+    "trunkLevelDeg": -7.6,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "run_jog_b",
+   "file": "clips/run_jog_b.json",
+   "frames": 23,
+   "duration": 0.7667,
+   "source": "CMU 35_18",
+   "sourceRange": [
+    0.3,
+    1.067
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "run",
+    "jog",
+    "loop",
+    "gait"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 3.0679,
+   "strideLen": 2.3521,
+   "cadence": 2.609,
+   "rootDisplacement": [
+    0,
+    2.3521,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      5
+     ]
+    ],
+    "rf": [
+     [
+      12,
+      17
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "run",
+   "exitPose": "run",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Easy jog, second take.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 19,
+    "trunkLevelDeg": -7.1,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "run_fast",
+   "file": "clips/run_fast.json",
+   "frames": 22,
+   "duration": 0.7333,
+   "source": "CMU 09_01",
+   "sourceRange": [
+    0.4,
+    1.133
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "run",
+    "loop",
+    "gait",
+    "fast"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 3.5313,
+   "strideLen": 2.5896,
+   "cadence": 2.727,
+   "rootDisplacement": [
+    0,
+    2.5896,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      11,
+      14
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "run",
+   "exitPose": "run",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Run (faster than the jog).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 32.5,
+    "trunkLevelDeg": -8.5,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "run_start",
+   "file": "clips/run_start.json",
+   "frames": 45,
+   "duration": 1.5,
+   "source": "CMU 143_03",
+   "sourceRange": [
+    0.5,
+    2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "run",
+    "start",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 2.5538,
+   "strideLen": 7.6613,
+   "cadence": 0.667,
+   "rootDisplacement": [
+    0.2312,
+    3.8237,
+    7.59
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      26
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      19
+     ],
+     [
+      26,
+      30
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "run",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "From standing into a fast run.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.8,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightToeBase": "1 frames clamped to 50",
+     "RightShoulder": "45 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 19.6,
+    "trunkLevelDeg": -10.8,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "run_stop",
+   "file": "clips/run_stop.json",
+   "frames": 51,
+   "duration": 1.7,
+   "source": "CMU 143_02",
+   "sourceRange": [
+    0,
+    1.7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "run",
+    "stop",
+    "transition"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 2.4541,
+   "strideLen": 4.172,
+   "cadence": 1.176,
+   "rootDisplacement": [
+    -0.4224,
+    4.1505,
+    7.99
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      23,
+      50
+     ]
+    ],
+    "rf": [
+     [
+      24,
+      50
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "run",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "fast",
+   "rootMode": "travel",
+   "description": "Run to a stop and stand.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.53,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightToeBase": "3 frames clamped to 50",
+     "RightShoulder": "51 frames clamped to 40"
+    },
+    "hipsDropMaxCm": 0.09,
+    "headLevelDeg": 8.3,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_clap_beat",
+   "file": "clips/r60_clap_beat.json",
+   "frames": 60,
+   "duration": 2,
+   "source": "CMU 18_15",
+   "sourceRange": [
+    28.933,
+    30.933
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "clap",
+    "clapping",
+    "applause",
+    "hands-together",
+    "beat",
+    "loop",
+    "happy",
+    "chest",
+    "ep60"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      59
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      59
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Clapping in front of the chest: four claps in 2.0 s (about 120 bpm), loopable. CMU 18_15 chicken-dance claps slowed 2.5x.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.8,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.22,
+    "headLevelDeg": 20,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_twirl_R",
+   "file": "clips/r60_twirl_R.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 55_01",
+   "sourceRange": [
+    3,
+    5.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "twirl",
+    "spin",
+    "turn",
+    "whirl",
+    "dance",
+    "right",
+    "on-the-spot",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.724,
+   "rootDisplacement": [
+    0,
+    0,
+    384.67
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      0
+     ],
+     [
+      11,
+      45
+     ],
+     [
+      51,
+      71
+     ],
+     [
+      86,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      12
+     ],
+     [
+      35,
+      56
+     ],
+     [
+      66,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Twirl one full turn on the spot with stepped feet, arms out (dance whirl).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 4.13,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 3,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "8 frames clamped to 50",
+     "RightToeBase": "3 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 0.94,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_twirl_L",
+   "file": "clips/r60_twirl_L.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 55_01 (mirrored)",
+   "sourceRange": [
+    3,
+    5.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "twirl",
+    "spin",
+    "turn",
+    "whirl",
+    "dance",
+    "left",
+    "mirrored",
+    "on-the-spot",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.724,
+   "rootDisplacement": [
+    0,
+    0,
+    -384.67
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      12
+     ],
+     [
+      35,
+      56
+     ],
+     [
+      66,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      0
+     ],
+     [
+      11,
+      45
+     ],
+     [
+      51,
+      71
+     ],
+     [
+      86,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Twirl one full turn on the spot (mirror).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 4.13,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 3,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "3 frames clamped to 50",
+     "RightToeBase": "8 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 0.94,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_jump_land",
+   "file": "clips/r60_jump_land.json",
+   "frames": 54,
+   "duration": 1.8,
+   "source": "CMU 16_01",
+   "sourceRange": [
+    0.4,
+    2.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "jump",
+    "land",
+    "play",
+    "in-place",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.111,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      19
+     ],
+     [
+      34,
+      53
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      19
+     ],
+     [
+      34,
+      53
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Small jump on the spot: crouch, take off, land with bent knees, settle.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.63,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.52,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_jump_big",
+   "file": "clips/r60_jump_big.json",
+   "frames": 84,
+   "duration": 2.8,
+   "source": "CMU 13_39",
+   "sourceRange": [
+    0,
+    2.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "jump",
+    "land",
+    "play",
+    "big",
+    "joy",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.714,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      40
+     ],
+     [
+      58,
+      83
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      40
+     ],
+     [
+      58,
+      83
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Big jump for joy: deep crouch, high jump, landing.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.39,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.08,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_hop_happy",
+   "file": "clips/r60_hop_happy.json",
+   "frames": 48,
+   "duration": 1.6,
+   "source": "CMU 49_02",
+   "sourceRange": [
+    1.6,
+    3.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "hop",
+    "jump",
+    "bounce",
+    "happy",
+    "loop",
+    "play",
+    "ep60"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.25,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      9,
+      18
+     ],
+     [
+      33,
+      40
+     ]
+    ],
+    "rf": [
+     [
+      9,
+      18
+     ],
+     [
+      33,
+      40
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Happy hopping on the spot: two jumps (1.6 s), loopable.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.86,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.22,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_jump_forward_small",
+   "file": "clips/r60_jump_forward_small.json",
+   "frames": 45,
+   "duration": 1.5,
+   "source": "CMU 91_43",
+   "sourceRange": [
+    0.3,
+    1.8
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "jump",
+    "hop",
+    "forward",
+    "small",
+    "play",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.4045,
+   "strideLen": 0.6067,
+   "cadence": 1.333,
+   "rootDisplacement": [
+    0.021,
+    0.6063,
+    -0.63
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      15
+     ],
+     [
+      29,
+      44
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      15
+     ],
+     [
+      29,
+      44
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Small jump forward with a landing.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.12,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightToeBase": "2 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_sidestep_R",
+   "file": "clips/r60_sidestep_R.json",
+   "frames": 88,
+   "duration": 2.9333,
+   "source": "CMU 111_26",
+   "sourceRange": [
+    1.033,
+    3.967
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "sidestep",
+    "side-step",
+    "sideways",
+    "ring",
+    "circle",
+    "slow",
+    "loop",
+    "right",
+    "ep60"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.3225,
+   "strideLen": 0.473,
+   "cadence": 1.364,
+   "rootDisplacement": [
+    0,
+    0.9459,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      32
+     ],
+     [
+      42,
+      77
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      10
+     ],
+     [
+      22,
+      54
+     ],
+     [
+      66,
+      87
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Slow walking sideways (side steps), loopable.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.12,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 10,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.85,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_sidestep_L",
+   "file": "clips/r60_sidestep_L.json",
+   "frames": 88,
+   "duration": 2.9333,
+   "source": "CMU 111_26 (mirrored)",
+   "sourceRange": [
+    1.767,
+    4.7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "sidestep",
+    "side-step",
+    "sideways",
+    "ring",
+    "circle",
+    "slow",
+    "loop",
+    "left",
+    "mirrored",
+    "ep60"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 0.3305,
+   "strideLen": 0.4847,
+   "cadence": 1.364,
+   "rootDisplacement": [
+    0,
+    0.9695,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      32
+     ],
+     [
+      44,
+      76
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      10
+     ],
+     [
+      20,
+      55
+     ],
+     [
+      66,
+      87
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "travel",
+   "description": "Slow walking sideways (mirror).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.86,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 5,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.86,
+    "headLevelDeg": 5.4,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_wiggle_bottom",
+   "file": "clips/r60_wiggle_bottom.json",
+   "frames": 72,
+   "duration": 2.4,
+   "source": "CMU 18_15",
+   "sourceRange": [
+    9,
+    11.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "wiggle",
+    "bottom",
+    "hips",
+    "dance",
+    "tail-feathers",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      71
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      71
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Bottom wiggle: knees bent, hips shaking side to side (chicken-dance tail feathers).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.57,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.63,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_squat_rise",
+   "file": "clips/r60_squat_rise.json",
+   "frames": 66,
+   "duration": 2.2,
+   "source": "CMU 22_14",
+   "sourceRange": [
+    0.9,
+    3.1
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "squat",
+    "crouch",
+    "rise",
+    "knees",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.909,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      19
+     ],
+     [
+      36,
+      65
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      21
+     ],
+     [
+      34,
+      65
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Squat down and rise on the spot.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 2.65,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftFoot": "12 frames clamped to 72",
+     "RightFoot": "7 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0.46,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_sit_ground_down",
+   "file": "clips/r60_sit_ground_down.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 113_14",
+   "sourceRange": [
+    4.9,
+    7.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "floor",
+    "ground",
+    "fall-down",
+    "ring-a-roses",
+    "transition",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.4,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      74
+     ]
+    ],
+    "rf": [
+     [
+      8,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "sit_floor",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Drop from standing to sitting on the ground (all fall down).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.89,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 22,
+    "limitFix": {
+     "LeftToeBase": "1 frames clamped to 50",
+     "RightToeBase": "2 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_get_up_floor",
+   "file": "clips/r60_get_up_floor.json",
+   "frames": 45,
+   "duration": 1.5,
+   "source": "CMU 111_08",
+   "sourceRange": [
+    9.9,
+    11.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "floor",
+    "ground",
+    "get-up",
+    "transition",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      44
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      44
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_floor",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Rise from a squat to standing (second half of getting up from the floor; for the full get-up use r60_get_up_floor_full).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.13,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 29,
+    "limitFix": {
+     "Neck": "13 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_get_up_floor_full",
+   "file": "clips/r60_get_up_floor_full.json",
+   "frames": 90,
+   "duration": 3,
+   "source": "CMU 111_08",
+   "sourceRange": [
+    8.4,
+    11.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "floor",
+    "ground",
+    "get-up",
+    "transition",
+    "full",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.667,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      3,
+      89
+     ]
+    ],
+    "rf": [
+     [
+      3,
+      89
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_floor",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Full get-up from sitting on the floor: through a deep squat to standing (3 s).",
+   "notes": "LeftFoot dorsiflexion 85.9 deg in the deep squat is over the 75 deg table (flagged by validate.mjs).",
+   "qa": {
+    "stanceTravelRetargetCm": 3.94,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 3,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 119,
+    "limitFix": {
+     "LeftFoot": "31 frames clamped to 72",
+     "RightFoot": "18 frames clamped to 72",
+     "Neck": "19 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_help_up_giver",
+   "file": "clips/r60_help_up_giver.json",
+   "frames": 81,
+   "duration": 2.7,
+   "source": "CMU 22_01",
+   "sourceRange": [
+    2.3,
+    5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "help-up",
+    "pull-up",
+    "interaction",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.481,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      23
+     ],
+     [
+      31,
+      45
+     ],
+     [
+      59,
+      79
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      11
+     ],
+     [
+      19,
+      64
+     ],
+     [
+      74,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hands"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Pull a seated person up (giver).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 9,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.43,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_help_up_receiver",
+   "file": "clips/r60_help_up_receiver.json",
+   "frames": 105,
+   "duration": 3.5,
+   "source": "CMU 22_02",
+   "sourceRange": [
+    0,
+    3.5
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "help-up",
+    "pulled-up",
+    "stand-up",
+    "interaction",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.571,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      77
+     ],
+     [
+      92,
+      104
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      64
+     ],
+     [
+      72,
+      98
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_chair",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hands"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Being pulled up from sitting (receiver).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.97,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 4,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "RightHand": "3 frames clamped to 85"
+    },
+    "hipsDropMaxCm": 0.56,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_tiptoe_walk",
+   "file": "clips/m61_tiptoe_walk.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 136_27",
+   "sourceRange": [
+    4.5,
+    7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "tiptoe",
+    "on-toes",
+    "quiet",
+    "ep61"
+   ],
+   "loop": true,
+   "age": "adult",
+   "speed": 1.0767,
+   "strideLen": 1.3459,
+   "cadence": 1.6,
+   "rootDisplacement": [
+    0,
+    2.6917,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      21
+     ],
+     [
+      38,
+      45
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      2
+     ],
+     [
+      19,
+      39
+     ],
+     [
+      59,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "careful",
+   "rootMode": "travel",
+   "description": "Tiptoe walk: on the balls of the feet, quiet short steps (T6 / pass 1 doorway, pass 4 exit).",
+   "notes": "Adult performer walking on the balls of the feet (heels never down). Contacts are 0.5 (ball pivot) by design.",
+   "qa": {
+    "stanceTravelRetargetCm": 0,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 14.8,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_toddler_walk",
+   "file": "clips/m61_toddler_walk.json",
+   "frames": 19,
+   "duration": 0.6333,
+   "source": "CMU 133_21",
+   "sourceRange": [
+    3.067,
+    3.7
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "loop",
+    "toddler",
+    "baby-styled",
+    "ep61"
+   ],
+   "loop": true,
+   "age": "toddler-styled",
+   "speed": 1.4809,
+   "strideLen": 0.9379,
+   "cadence": 3.158,
+   "rootDisplacement": [
+    0,
+    0.9379,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      8
+     ]
+    ],
+    "rf": [
+     [
+      9,
+      17
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "walk",
+   "exitPose": "walk",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Toddler-styled walk loop for Teo (adult acting a baby walk).",
+   "notes": "CMU subject 133 \"Baby Styled Walk\": adult acting a toddler (wide base, arms out). No real child mocap exists (MOTION-SOURCES.md).",
+   "qa": {
+    "stanceTravelRetargetCm": 0.74,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.64,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -26.9,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_toddler_walk_start_stop",
+   "file": "clips/m61_toddler_walk_start_stop.json",
+   "frames": 120,
+   "duration": 4,
+   "source": "CMU 133_21",
+   "sourceRange": [
+    1.6,
+    5.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "walk",
+    "start",
+    "stop",
+    "toddler",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "toddler-styled",
+   "speed": 0.8587,
+   "strideLen": 0.9814,
+   "cadence": 1.75,
+   "rootDisplacement": [
+    0.2012,
+    3.4291,
+    20.18
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      33
+     ],
+     [
+      44,
+      52
+     ],
+     [
+      63,
+      72
+     ],
+     [
+      85,
+      119
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      22
+     ],
+     [
+      32,
+      42
+     ],
+     [
+      53,
+      61
+     ],
+     [
+      74,
+      86
+     ],
+     [
+      102,
+      119
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Toddler-styled: start from standing, about three steps, stop (Teo steps forward to give, T11b).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.96,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 8,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": -23.2,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_give_object_L",
+   "file": "clips/m61_give_object_L.json",
+   "frames": 69,
+   "duration": 2.3,
+   "source": "CMU 22_13",
+   "sourceRange": [
+    1.6,
+    3.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "give",
+    "hand-over",
+    "pass",
+    "interaction",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      68
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      68
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      15,
+      39
+     ]
+    ],
+    "r": []
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand",
+    "object"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Hand an object over to a partner with the left hand, then withdraw.",
+   "notes": "Source: A passes a soda can to B with the LEFT hand (one hand). Second hand and grip points are layered by IK (MOVE-14).",
+   "qa": {
+    "stanceTravelRetargetCm": 0.53,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.23,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_give_object_R",
+   "file": "clips/m61_give_object_R.json",
+   "frames": 69,
+   "duration": 2.3,
+   "source": "CMU 22_13 (mirrored)",
+   "sourceRange": [
+    1.6,
+    3.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "give",
+    "hand-over",
+    "pass",
+    "interaction",
+    "mirrored",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      68
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      68
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [],
+    "r": [
+     [
+      15,
+      39
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand",
+    "object"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Mirror of m61_give_object_L (right hand gives).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.53,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.23,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_receive_object",
+   "file": "clips/m61_receive_object.json",
+   "frames": 81,
+   "duration": 2.7,
+   "source": "CMU 23_13",
+   "sourceRange": [
+    1.7,
+    4.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "receive",
+    "take",
+    "hand-over",
+    "interaction",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      80
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      33,
+      80
+     ]
+    ],
+    "r": [
+     [
+      18,
+      80
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand",
+    "object"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Receive an object from a partner (right hand reaches, left joins), hold it at the chest.",
+   "notes": "Source: B takes the can with the right hand, the left hand joins; cut before B drinks.",
+   "qa": {
+    "stanceTravelRetargetCm": 0.84,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.32,
+    "headLevelDeg": 6.1,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_receive_object_L",
+   "file": "clips/m61_receive_object_L.json",
+   "frames": 81,
+   "duration": 2.7,
+   "source": "CMU 23_13 (mirrored)",
+   "sourceRange": [
+    1.7,
+    4.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "receive",
+    "take",
+    "hand-over",
+    "interaction",
+    "mirrored",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      80
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [
+     [
+      18,
+      80
+     ]
+    ],
+    "r": [
+     [
+      33,
+      80
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "partner_hand",
+    "object"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Mirror of m61_receive_object (left hand reaches first).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 0.84,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.32,
+    "headLevelDeg": 6.1,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_place_on_shelf",
+   "file": "clips/m61_place_on_shelf.json",
+   "frames": 81,
+   "duration": 2.7,
+   "source": "CMU 80_27",
+   "sourceRange": [
+    0.9,
+    3.6
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "place",
+    "set-down",
+    "shelf",
+    "reach",
+    "standing",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      80
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      80
+     ]
+    ]
+   },
+   "handContactFrames": {
+    "l": [],
+    "r": [
+     [
+      27,
+      48
+     ]
+    ]
+   },
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "shelf",
+    "ledge",
+    "table",
+    "object"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Standing reach forward and set an object on a raised surface (shelf, ledge, table), then withdraw.",
+   "notes": "Source \"setting glass of water\" on a raised surface, standing, right hand leading.",
+   "qa": {
+    "stanceTravelRetargetCm": 2.04,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 2,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_crouch_to_child",
+   "file": "clips/m61_crouch_to_child.json",
+   "frames": 92,
+   "duration": 3.0667,
+   "source": "CMU 139_25",
+   "sourceRange": [
+    1,
+    4.067
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "communication",
+   "tags": [
+    "crouch",
+    "shallow",
+    "bend",
+    "to-child",
+    "welcome",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0.22,
+   "strideLen": 0.3374,
+   "cadence": 1.304,
+   "rootDisplacement": [
+    0.0024,
+    0.6748,
+    -13.92
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      11
+     ],
+     [
+      18,
+      27
+     ],
+     [
+      30,
+      87
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      19
+     ],
+     [
+      26,
+      79
+     ],
+     [
+      84,
+      91
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "child"
+   ],
+   "intendedSpeedBand": "normal",
+   "rootMode": "travel",
+   "description": "Step to a smaller person, shallow crouch (knees, hips about 0.8 leg lengths), hold, rise.",
+   "notes": "The first part of point_direction (CMU 139_25) without the point: one step in, bend the knees to hips 0.79 L (about 0.2 L down), hold, rise.",
+   "qa": {
+    "stanceTravelRetargetCm": 2.48,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "Neck": "4 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0.49,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_lean_pick_low",
+   "file": "clips/m61_lean_pick_low.json",
+   "frames": 63,
+   "duration": 2.1,
+   "source": "CMU 69_73",
+   "sourceRange": [
+    2.1,
+    4.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "pick-up",
+    "lean",
+    "one-hand",
+    "no-kneel",
+    "ep61"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.952,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      21
+     ],
+     [
+      50,
+      62
+     ]
+    ],
+    "rf": [
+     [
+      8,
+      61
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "flower",
+    "object",
+    "ground"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Lean over from the waist and pick a small thing off the ground with the right hand (flower), stand up.",
+   "notes": "Waist lean with the free leg lifted behind, knees nearly straight (no kneel, no deep crouch); right hand to the ground.",
+   "qa": {
+    "stanceTravelRetargetCm": 5.22,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 3,
+    "handFloorFrames": 35,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.38,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_sit_floor_wide",
+   "file": "clips/r60_sit_floor_wide.json",
+   "frames": 102,
+   "duration": 3.4,
+   "source": "CMU 111_06",
+   "sourceRange": [
+    2.8,
+    6.2
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "floor",
+    "idle",
+    "knees-apart",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.588,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      75
+     ],
+     [
+      79,
+      101
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      32
+     ],
+     [
+      45,
+      95
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_floor",
+   "exitPose": "sit_floor",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Sitting on the floor leaning back on the hands, knees apart (hips abducted 28 deg) so the legs cannot overlap.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 1.7,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 40,
+    "limitFix": {
+     "LeftHand": "reset(median 84)",
+     "LeftToeBase": "16 frames clamped to 50",
+     "RightToeBase": "4 frames clamped to 50",
+     "RightFoot": "7 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_twirl_wide_R",
+   "file": "clips/r60_twirl_wide_R.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 55_01",
+   "sourceRange": [
+    3,
+    5.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "twirl",
+    "spin",
+    "turn",
+    "whirl",
+    "dance",
+    "right",
+    "on-the-spot",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.724,
+   "rootDisplacement": [
+    0,
+    0,
+    384.67
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      0
+     ],
+     [
+      11,
+      45
+     ],
+     [
+      51,
+      71
+     ],
+     [
+      86,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      12
+     ],
+     [
+      35,
+      56
+     ],
+     [
+      66,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Twirl one full turn on the spot with the hips abducted 14 deg (thighs apart).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 56.13,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 4,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "8 frames clamped to 50",
+     "RightToeBase": "3 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_twirl_wide_L",
+   "file": "clips/r60_twirl_wide_L.json",
+   "frames": 87,
+   "duration": 2.9,
+   "source": "CMU 55_01 (mirrored)",
+   "sourceRange": [
+    3,
+    5.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "play",
+   "tags": [
+    "twirl",
+    "spin",
+    "turn",
+    "whirl",
+    "dance",
+    "left",
+    "mirrored",
+    "on-the-spot",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 1.724,
+   "rootDisplacement": [
+    0,
+    0,
+    -384.67
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      12
+     ],
+     [
+      35,
+      56
+     ],
+     [
+      66,
+      86
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      0
+     ],
+     [
+      11,
+      45
+     ],
+     [
+      51,
+      71
+     ],
+     [
+      86,
+      86
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "happy",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "turn",
+   "description": "Mirrored wide twirl.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 56.13,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 4,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftToeBase": "3 frames clamped to 50",
+     "RightToeBase": "8 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 1.4,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_sit_down_wide",
+   "file": "clips/r60_sit_down_wide.json",
+   "frames": 75,
+   "duration": 2.5,
+   "source": "CMU 113_14",
+   "sourceRange": [
+    4.9,
+    7.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "sit",
+   "tags": [
+    "sit",
+    "floor",
+    "ground",
+    "fall-down",
+    "ring-a-roses",
+    "transition",
+    "knees-apart",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.4,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      74
+     ]
+    ],
+    "rf": [
+     [
+      8,
+      74
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "sit_floor",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "All fall down, hips abducting to 50 deg as the child lands (matches r60_sit_floor_wide).",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 6.14,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 22,
+    "limitFix": {
+     "LeftToeBase": "1 frames clamped to 50",
+     "RightToeBase": "2 frames clamped to 50"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "r60_get_up_wide",
+   "file": "clips/r60_get_up_wide.json",
+   "frames": 90,
+   "duration": 3,
+   "source": "CMU 111_08",
+   "sourceRange": [
+    8.4,
+    11.4
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "stand",
+   "tags": [
+    "stand-up",
+    "floor",
+    "ground",
+    "get-up",
+    "transition",
+    "knees-apart",
+    "ep60"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.667,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      3,
+      89
+     ]
+    ],
+    "rf": [
+     [
+      3,
+      89
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "sit_floor",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Get up from the floor with the hips returning from 50 deg abduction.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 15.39,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 3,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 119,
+    "limitFix": {
+     "LeftFoot": "31 frames clamped to 72",
+     "RightFoot": "18 frames clamped to 72",
+     "Neck": "19 frames clamped to 55"
+    },
+    "hipsDropMaxCm": 0,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m61_crouch_greet",
+   "file": "clips/m61_crouch_greet.json",
+   "frames": 63,
+   "duration": 2.1,
+   "source": "CMU 22_14",
+   "sourceRange": [
+    0.8,
+    2.9
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "bend",
+   "tags": [
+    "crouch",
+    "squat",
+    "knees",
+    "welcome",
+    "to-child",
+    "ep61",
+    "v2"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0.952,
+   "rootDisplacement": [
+    0,
+    0,
+    0
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      22
+     ],
+     [
+      39,
+      62
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      24
+     ],
+     [
+      37,
+      62
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [
+    "child",
+    "knees"
+   ],
+   "intendedSpeedBand": "slow",
+   "rootMode": "inplace",
+   "description": "Real knee crouch (squat) with an upright back, down, (hold), up: Joseph's welcome crouch to the children (T8).",
+   "notes": "CMU 22_14 \"alternating squats\" (subject A), the first squat: knee unlock 0.8-1.0 s (anticipation), knees and hips bend together with an upright back (trunk 24-27 deg), hips 0.65 L at 1.40 s (knees 115 deg), bottom 0.37 L at 1.75 s, rise to standing by 2.6 s, settle. For a welcome crouch the Lab plays the descent to 1.40 s, holds near the bottom at a slow rate (the settle) and plays the rise from the same height (2.12 s); hands to the thighs by IK.",
+   "qa": {
+    "stanceTravelRetargetCm": 2.69,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 0,
+    "heelLiftFrames": 1,
+    "handFloorFrames": 0,
+    "limitFix": {
+     "LeftFoot": "12 frames clamped to 72",
+     "RightFoot": "7 frames clamped to 72"
+    },
+    "hipsDropMaxCm": 0.25,
+    "headLevelDeg": 0,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m64_turn_90_quick_R",
+   "file": "clips/m64_turn_90_quick_R.json",
+   "frames": 44,
+   "duration": 1.4667,
+   "source": "CMU 69_18",
+   "sourceRange": [
+    2.5,
+    3.967
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "90",
+    "right",
+    "quick",
+    "ep64"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    -93.88
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      43
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      43
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "turn",
+   "description": "Quick 90 degree turn on the spot to the right (about 1.4 s, 82 deg/s mean), then settle.",
+   "notes": "CMU 69_18 first quick pivot, about 90 deg in 1.1 s (82 deg/s) plus 0.3 s settle. For 82 deg at 159.0 and 87 deg at 104.4 (PLAN story map).",
+   "qa": {
+    "stanceTravelRetargetCm": 3.85,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.24,
+    "headLevelDeg": -8.7,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m64_turn_90_quick_L",
+   "file": "clips/m64_turn_90_quick_L.json",
+   "frames": 44,
+   "duration": 1.4667,
+   "source": "CMU 69_18 (mirrored)",
+   "sourceRange": [
+    2.5,
+    3.967
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "90",
+    "left",
+    "quick",
+    "mirrored",
+    "ep64"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    93.88
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      43
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      43
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "turn",
+   "description": "Mirror of m64_turn_90_quick_R.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.85,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 1,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.24,
+    "headLevelDeg": -8.7,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m64_turn_170_R",
+   "file": "clips/m64_turn_170_R.json",
+   "frames": 78,
+   "duration": 2.6,
+   "source": "CMU 69_18",
+   "sourceRange": [
+    2.5,
+    5.1
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "170",
+    "right",
+    "quick",
+    "ep64"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    -172.6
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      77
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      77
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "turn",
+   "description": "Stepped turn of about 170 degrees on the spot to the right (2.6 s, 68 deg/s mean).",
+   "notes": "CMU 69_18 two quick pivots in a row (-84 to -253 deg, about 170 deg in 2.5 s, 68 deg/s mean, 0.35 s pause between). Start 0.5 s before the PLAN turn at 9.6 (allowed: B may move a body action <= 0.5 s).",
+   "qa": {
+    "stanceTravelRetargetCm": 3.92,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.69,
+    "headLevelDeg": -8.5,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  },
+  {
+   "id": "m64_turn_170_L",
+   "file": "clips/m64_turn_170_L.json",
+   "frames": 78,
+   "duration": 2.6,
+   "source": "CMU 69_18 (mirrored)",
+   "sourceRange": [
+    2.5,
+    5.1
+   ],
+   "license": "CMU free for commercial use, no resale; credit: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "category": "locomotion",
+   "tags": [
+    "turn",
+    "in-place",
+    "170",
+    "left",
+    "quick",
+    "mirrored",
+    "ep64"
+   ],
+   "loop": false,
+   "age": "adult",
+   "speed": 0,
+   "strideLen": 0,
+   "cadence": 0,
+   "rootDisplacement": [
+    0,
+    0,
+    172.6
+   ],
+   "footContactFrames": {
+    "lf": [
+     [
+      0,
+      77
+     ]
+    ],
+    "rf": [
+     [
+      0,
+      77
+     ]
+    ]
+   },
+   "handContactFrames": null,
+   "entryPose": "stand",
+   "exitPose": "stand",
+   "emotion": "neutral",
+   "targets": [],
+   "intendedSpeedBand": "normal",
+   "rootMode": "turn",
+   "description": "Mirror of m64_turn_170_R.",
+   "notes": "",
+   "qa": {
+    "stanceTravelRetargetCm": 3.92,
+    "stanceTravelBakedCm": 0,
+    "pivotStances": 2,
+    "heelLiftFrames": 0,
+    "handFloorFrames": 0,
+    "limitFix": {},
+    "hipsDropMaxCm": 0.69,
+    "headLevelDeg": -8.5,
+    "trunkLevelDeg": 0,
+    "rig": "mary.glb"
+   }
+  }
+ ]
+}

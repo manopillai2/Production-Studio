@@ -1,0 +1,10 @@
+(node:24748) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+gate replica: 1156 frames 0-288.9 s at 4 fps in 224 s; pairs 6, ranges 11, frames-with-hit 26
+ranges frames  max cm   at      pair  [deepest piece | meshes] @point  first ranges
+    3      7    3.4     117  animal|pepper (left foot) / set (manger61)  [manger61 @(-2.4,0.1,-4.6) | m_Leftrearpad] @[-2.41,0.07,-4.64]  113.25-113.75 115.25-115.25 116.75-117.25
+    2      7    2.0  113.75  animal|pepper (other) / set (manger61)  [manger61 @(-2.4,0.1,-4.6) | m_Leftfrontsock] @[-2.29,0.09,-4.62]  113.75-113.75 115.25-117
+    2      6    3.4     117  animal|pepper (right foot) / set (manger61)  [manger61 @(-2.4,0.1,-4.6) | m_Rightrearpad] @[-2.44,0.07,-4.59]  113.25-113.75 116.25-117.25
+    2      4    3.2     117  animal|pepper (head) / set (manger61)  [manger61 @(-2.4,0.1,-4.6) | m_Rightrearsock] @[-2.47,0.07,-4.6]  113.5-113.75 116.75-117
+    1      1    2.3  169.25  animal|ama (head) / manger58-cow (other)  [other | m_LeftEye_glint / beastSkin] @[1.73,0.89,-6.74]  169.25-169.25
+    1      1    1.9  169.25  animal|manger58-cow (other) / ama (head)  [head | beastSkin / m_head] @[1.7,0.91,-6.72]  169.25-169.25

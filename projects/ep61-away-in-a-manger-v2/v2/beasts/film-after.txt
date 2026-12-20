@@ -1,0 +1,8 @@
+load s 6.3 v61 true true
+cow stance hoof cm [ 0, 0.14 ] worst [ 0.14, 65.75, 'FL' ] n 4624 | lifted/lying hoof cm null | yaw deg [ -24.52, 20.13 ] pitch deg [ -27.62, 14.19 ] | breathe morph [ 0, 0.29 ] | box h [ 1.21, 1.21 ] | flank width p-p mm (morph range x per-side amp x2) 17.2
+lamb stance hoof cm [ -1.39, 1.79 ] worst [ 1.79, 189.75, 'FL' ] n 360 | lifted/lying hoof cm [ -1.73, 1.42 ] | yaw deg [ -13.32, 50.71 ] pitch deg [ -25.66, 68.76 ] | breathe morph [ 0, 0.58 ] | box h [ 0.34, 0.45 ] | flank width p-p mm (morph range x per-side amp x2) 13.4
+50 rest 1.00 lowest vertex vs nest support cm -1.67 at -2.443,0.043,-6.968 top y 0.369
+186 rest 0.00 lowest vertex vs nest support cm -0.00 at -2.649,0.060,-6.823 top y 0.510
+200 rest 0.00 lowest vertex vs nest support cm -0.00 at -2.207,0.008,-6.088 top y 0.466
+212 rest 1.00 lowest vertex vs nest support cm -1.67 at -1.993,-0.009,-6.218 top y 0.318
+230 rest 1.00 lowest vertex vs nest support cm -1.67 at -1.993,-0.009,-6.218 top y 0.319

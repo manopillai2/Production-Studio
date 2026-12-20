@@ -1,0 +1,116 @@
+{
+ "episode": 33,
+ "total": 226,
+ "lines": [
+  {
+   "text": "Walk - front view (both, side by side)",
+   "start": 0,
+   "end": 10
+  },
+  {
+   "text": "Walk - side view (Mary in front, Joseph behind)",
+   "start": 10,
+   "end": 20
+  },
+  {
+   "text": "Walk - three-quarter view",
+   "start": 20,
+   "end": 30
+  },
+  {
+   "text": "Walk - away from the camera (back view)",
+   "start": 30,
+   "end": 39
+  },
+  {
+   "text": "Slow walk (first half), then fast walk",
+   "start": 39,
+   "end": 50
+  },
+  {
+   "text": "Run - start, jog, stop (side view)",
+   "start": 50,
+   "end": 60
+  },
+  {
+   "text": "Run - toward the camera (three-quarter)",
+   "start": 60,
+   "end": 68
+  },
+  {
+   "text": "Sit down, sit still, stand up (Mary: chair, Joseph: bench)",
+   "start": 68,
+   "end": 78
+  },
+  {
+   "text": "Start walking from standing, then stop",
+   "start": 78,
+   "end": 89
+  },
+  {
+   "text": "Turn on the spot: 90 degrees, then 180 degrees",
+   "start": 89,
+   "end": 100
+  },
+  {
+   "text": "Turn 90 degrees while walking",
+   "start": 100,
+   "end": 110
+  },
+  {
+   "text": "Bend and pick up, hold, put down (Mary: from the waist, Joseph: with the knees)",
+   "start": 110,
+   "end": 122
+  },
+  {
+   "text": "Walk carrying a basket (Mary) and a box (Joseph)",
+   "start": 122,
+   "end": 132
+  },
+  {
+   "text": "Mary carries the baby in her arms while they walk, then stops",
+   "start": 132,
+   "end": 142
+  },
+  {
+   "text": "Wave hello (Mary), point the way (Joseph)",
+   "start": 142,
+   "end": 152
+  },
+  {
+   "text": "Joseph explains with his hands; Mary listens, then shrugs",
+   "start": 152,
+   "end": 163
+  },
+  {
+   "text": "Joseph bows, Mary curtseys",
+   "start": 163,
+   "end": 172
+  },
+  {
+   "text": "Walk holding hands (no hug clip exists: hands on shoulders at the end)",
+   "start": 172,
+   "end": 182
+  },
+  {
+   "text": "Standing: breathing, weight shifts, looking around, blinking",
+   "start": 182,
+   "end": 194
+  },
+  {
+   "text": "Body language: happy (0-4 s), sad (4-8 s), scared (8-12 s)",
+   "start": 194,
+   "end": 206
+  },
+  {
+   "text": "Kneel down and look at the ground (Mary), crouch (Joseph)",
+   "start": 206,
+   "end": 217
+  },
+  {
+   "text": "Faces: blinking, eyes looking around, smile, talking",
+   "start": 217,
+   "end": 226
+  }
+ ]
+}

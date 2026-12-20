@@ -1,0 +1,463 @@
+{
+ "sections": [
+  {
+   "label": "Magical Instrumental Intro",
+   "lines": []
+  },
+  {
+   "label": "Verse 1",
+   "lines": [
+    {
+     "i": 0,
+     "start": 11.52,
+     "end": 17.22,
+     "text": "Twinkle, twinkle, little star,",
+     "section": "Verse 1"
+    },
+    {
+     "i": 1,
+     "start": 17.84,
+     "end": 23.28,
+     "text": "Shining where the angels are.",
+     "section": "Verse 1"
+    },
+    {
+     "i": 2,
+     "start": 23.28,
+     "end": 29.52,
+     "text": "Paint the night with gentle gold,",
+     "section": "Verse 1"
+    },
+    {
+     "i": 3,
+     "start": 29.52,
+     "end": 35.04,
+     "text": "Tell a tale that dreams unfold.",
+     "section": "Verse 1"
+    },
+    {
+     "i": 4,
+     "start": 35.04,
+     "end": 40.9,
+     "text": "Sparkle softly over me,",
+     "section": "Verse 1"
+    },
+    {
+     "i": 5,
+     "start": 40.9,
+     "end": 47.04,
+     "text": "Fill my heart with melody.",
+     "section": "Verse 1"
+    }
+   ]
+  },
+  {
+   "label": "Verse 2",
+   "lines": [
+    {
+     "i": 6,
+     "start": 64.16,
+     "end": 69.58,
+     "text": "Little moon with silver light,",
+     "section": "Verse 2"
+    },
+    {
+     "i": 7,
+     "start": 69.58,
+     "end": 75.52,
+     "text": "Guide the clouds across the night.",
+     "section": "Verse 2"
+    },
+    {
+     "i": 8,
+     "start": 75.52,
+     "end": 81.16,
+     "text": "Baby bunny rests its head,",
+     "section": "Verse 2"
+    },
+    {
+     "i": 9,
+     "start": 81.16,
+     "end": 87.16,
+     "text": "Snuggled in a cozy bed.",
+     "section": "Verse 2"
+    },
+    {
+     "i": 10,
+     "start": 87.16,
+     "end": 92.42,
+     "text": "Flowers close their petals tight,",
+     "section": "Verse 2"
+    },
+    {
+     "i": 11,
+     "start": 93.52,
+     "end": 98.8,
+     "text": "Waiting for the morning light.",
+     "section": "Verse 2"
+    }
+   ]
+  },
+  {
+   "label": "Verse 3",
+   "lines": [
+    {
+     "i": 12,
+     "start": 115.4,
+     "end": 120.96,
+     "text": "Little lights begin to glow,",
+     "section": "Verse 3"
+    },
+    {
+     "i": 13,
+     "start": 121.58,
+     "end": 126.64,
+     "text": "Dancing where the breezes blow.",
+     "section": "Verse 3"
+    },
+    {
+     "i": 14,
+     "start": 126.64,
+     "end": 132.7,
+     "text": "One by one they softly shine,",
+     "section": "Verse 3"
+    },
+    {
+     "i": 15,
+     "start": 132.7,
+     "end": 138.24,
+     "text": "Making pretty patterns fine.",
+     "section": "Verse 3"
+    },
+    {
+     "i": 16,
+     "start": 138.24,
+     "end": 144.42,
+     "text": "Count them with me, one, two, three,",
+     "section": "Verse 3"
+    },
+    {
+     "i": 17,
+     "start": 144.42,
+     "end": 150.48,
+     "text": "What a lovely sight to see.",
+     "section": "Verse 3"
+    }
+   ]
+  },
+  {
+   "label": "Gentle Instrumental Break",
+   "lines": []
+  },
+  {
+   "label": "Verse 4",
+   "lines": [
+    {
+     "i": 18,
+     "start": 162.36,
+     "end": 167.86,
+     "text": "Close your eyes, my little dear,",
+     "section": "Verse 4"
+    },
+    {
+     "i": 19,
+     "start": 168.64,
+     "end": 173.9,
+     "text": "Happy dreams are waiting near.",
+     "section": "Verse 4"
+    },
+    {
+     "i": 20,
+     "start": 174.64,
+     "end": 179.88,
+     "text": "Sail upon a cloud of white,",
+     "section": "Verse 4"
+    },
+    {
+     "i": 21,
+     "start": 179.88,
+     "end": 185.94,
+     "text": "Through the peaceful, gentle night.",
+     "section": "Verse 4"
+    },
+    {
+     "i": 22,
+     "start": 185.94,
+     "end": 191.96,
+     "text": "Let the moonlight softly gleam,",
+     "section": "Verse 4"
+    },
+    {
+     "i": 23,
+     "start": 191.96,
+     "end": 198.08,
+     "text": "As you find a lovely dream.",
+     "section": "Verse 4"
+    }
+   ]
+  },
+  {
+   "label": "Verse 5",
+   "lines": [
+    {
+     "i": 24,
+     "start": 201.18,
+     "end": 206.32,
+     "text": "Twinkle, twinkle, little star,",
+     "section": "Verse 5"
+    },
+    {
+     "i": 25,
+     "start": 206.32,
+     "end": 212.44,
+     "text": "Send your wishes near and far.",
+     "section": "Verse 5"
+    },
+    {
+     "i": 26,
+     "start": 212.44,
+     "end": 218.08,
+     "text": "Keep the sleeping meadow bright,",
+     "section": "Verse 5"
+    },
+    {
+     "i": 27,
+     "start": 218.08,
+     "end": 224.14,
+     "text": "Wrap the world in tender light.",
+     "section": "Verse 5"
+    },
+    {
+     "i": 28,
+     "start": 224.14,
+     "end": 230.22,
+     "text": "When the morning comes to play,",
+     "section": "Verse 5"
+    },
+    {
+     "i": 29,
+     "start": 230.22,
+     "end": 237.04,
+     "text": "We will greet a happy day.",
+     "section": "Verse 5"
+    }
+   ]
+  },
+  {
+   "label": "Peaceful Instrumental Outro",
+   "lines": []
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "start": 11.52,
+   "end": 17.22,
+   "text": "Twinkle, twinkle, little star,",
+   "section": "Verse 1"
+  },
+  {
+   "i": 1,
+   "start": 17.84,
+   "end": 23.28,
+   "text": "Shining where the angels are.",
+   "section": "Verse 1"
+  },
+  {
+   "i": 2,
+   "start": 23.28,
+   "end": 29.52,
+   "text": "Paint the night with gentle gold,",
+   "section": "Verse 1"
+  },
+  {
+   "i": 3,
+   "start": 29.52,
+   "end": 35.04,
+   "text": "Tell a tale that dreams unfold.",
+   "section": "Verse 1"
+  },
+  {
+   "i": 4,
+   "start": 35.04,
+   "end": 40.9,
+   "text": "Sparkle softly over me,",
+   "section": "Verse 1"
+  },
+  {
+   "i": 5,
+   "start": 40.9,
+   "end": 47.04,
+   "text": "Fill my heart with melody.",
+   "section": "Verse 1"
+  },
+  {
+   "i": 6,
+   "start": 64.16,
+   "end": 69.58,
+   "text": "Little moon with silver light,",
+   "section": "Verse 2"
+  },
+  {
+   "i": 7,
+   "start": 69.58,
+   "end": 75.52,
+   "text": "Guide the clouds across the night.",
+   "section": "Verse 2"
+  },
+  {
+   "i": 8,
+   "start": 75.52,
+   "end": 81.16,
+   "text": "Baby bunny rests its head,",
+   "section": "Verse 2"
+  },
+  {
+   "i": 9,
+   "start": 81.16,
+   "end": 87.16,
+   "text": "Snuggled in a cozy bed.",
+   "section": "Verse 2"
+  },
+  {
+   "i": 10,
+   "start": 87.16,
+   "end": 92.42,
+   "text": "Flowers close their petals tight,",
+   "section": "Verse 2"
+  },
+  {
+   "i": 11,
+   "start": 93.52,
+   "end": 98.8,
+   "text": "Waiting for the morning light.",
+   "section": "Verse 2"
+  },
+  {
+   "i": 12,
+   "start": 115.4,
+   "end": 120.96,
+   "text": "Little lights begin to glow,",
+   "section": "Verse 3"
+  },
+  {
+   "i": 13,
+   "start": 121.58,
+   "end": 126.64,
+   "text": "Dancing where the breezes blow.",
+   "section": "Verse 3"
+  },
+  {
+   "i": 14,
+   "start": 126.64,
+   "end": 132.7,
+   "text": "One by one they softly shine,",
+   "section": "Verse 3"
+  },
+  {
+   "i": 15,
+   "start": 132.7,
+   "end": 138.24,
+   "text": "Making pretty patterns fine.",
+   "section": "Verse 3"
+  },
+  {
+   "i": 16,
+   "start": 138.24,
+   "end": 144.42,
+   "text": "Count them with me, one, two, three,",
+   "section": "Verse 3"
+  },
+  {
+   "i": 17,
+   "start": 144.42,
+   "end": 150.48,
+   "text": "What a lovely sight to see.",
+   "section": "Verse 3"
+  },
+  {
+   "i": 18,
+   "start": 162.36,
+   "end": 167.86,
+   "text": "Close your eyes, my little dear,",
+   "section": "Verse 4"
+  },
+  {
+   "i": 19,
+   "start": 168.64,
+   "end": 173.9,
+   "text": "Happy dreams are waiting near.",
+   "section": "Verse 4"
+  },
+  {
+   "i": 20,
+   "start": 174.64,
+   "end": 179.88,
+   "text": "Sail upon a cloud of white,",
+   "section": "Verse 4"
+  },
+  {
+   "i": 21,
+   "start": 179.88,
+   "end": 185.94,
+   "text": "Through the peaceful, gentle night.",
+   "section": "Verse 4"
+  },
+  {
+   "i": 22,
+   "start": 185.94,
+   "end": 191.96,
+   "text": "Let the moonlight softly gleam,",
+   "section": "Verse 4"
+  },
+  {
+   "i": 23,
+   "start": 191.96,
+   "end": 198.08,
+   "text": "As you find a lovely dream.",
+   "section": "Verse 4"
+  },
+  {
+   "i": 24,
+   "start": 201.18,
+   "end": 206.32,
+   "text": "Twinkle, twinkle, little star,",
+   "section": "Verse 5"
+  },
+  {
+   "i": 25,
+   "start": 206.32,
+   "end": 212.44,
+   "text": "Send your wishes near and far.",
+   "section": "Verse 5"
+  },
+  {
+   "i": 26,
+   "start": 212.44,
+   "end": 218.08,
+   "text": "Keep the sleeping meadow bright,",
+   "section": "Verse 5"
+  },
+  {
+   "i": 27,
+   "start": 218.08,
+   "end": 224.14,
+   "text": "Wrap the world in tender light.",
+   "section": "Verse 5"
+  },
+  {
+   "i": 28,
+   "start": 224.14,
+   "end": 230.22,
+   "text": "When the morning comes to play,",
+   "section": "Verse 5"
+  },
+  {
+   "i": 29,
+   "start": 230.22,
+   "end": 237.04,
+   "text": "We will greet a happy day.",
+   "section": "Verse 5"
+  }
+ ]
+}

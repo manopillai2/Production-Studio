@@ -1,0 +1,25 @@
+{
+ "episode": 61,
+ "status": "FAIL",
+ "required": false,
+ "partial": "only animals, 12 fps",
+ "at": "2026-12-18T00:17:36.324Z",
+ "counts": {
+  "critical": 0,
+  "high": 1,
+  "medium": 3,
+  "low": 3
+ },
+ "areas": {
+  "animals": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 3,
+    "low": 3
+   },
+   "line": "animals: FAIL (0 critical, 1 high, 3 medium, 3 low); worst lamb paw-floating 0:00.0-3:06.2: FL hoof 7.6 cm above the floor while standing"
+  }
+ }
+}

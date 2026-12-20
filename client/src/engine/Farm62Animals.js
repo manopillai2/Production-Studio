@@ -12,6 +12,7 @@
 // chars/CAST.md names can be added in one place. Face and bill points are MEASURED from the skinned meshes at create (no hand-typed model numbers).
 // EVERY gait here is untested in the Lab; v1 is its first review (PLAN-B 2.9 item 4).
 import * as THREE from 'three';
+import { Animal62, farmSpeciesOf } from './Farm62Animal.js';
 import { Actor } from './Roof45Rig.js';
 import { posePet, breathCycles, breathWave, sched, petLook } from './Manger61Pets.js';
 
@@ -94,7 +95,7 @@ export const SPECIES = {
 const PAIR = { FL: 0, RR: 0, FR: 0.5, RL: 0.5 };
 const GAITS = {
   walk: { beta: 0.66, ph: { RL: 0, FL: 0.75, RR: 0.5, FR: 0.25 }, lift: 0.6, hop: 0 }, // four-beat lateral sequence: hind left, fore left, hind right, fore right
-  trot: { beta: 0.45, ph: PAIR, lift: 0.9, hop: 0.012 },
+  trot: { beta: 0.5, ph: PAIR, lift: 1.0, hop: 0.012 },
   canter: { beta: 0.36, ph: { RL: 0, RR: 0.67, FL: 0.67, FR: 0.34 }, lift: 1.0, hop: 1 },
   pronk: { beta: 0.3, ph: { FL: 0, FR: 0, RL: 0, RR: 0 }, lift: 0.7, hop: 1 },
 };
@@ -118,6 +119,7 @@ function faceLocal(A, headBone, front = V(0, 0, 1), jaw = null) {
 export class Beast62 {
   /** load(rel) -> Promise<scene>; kind: a SPECIES key; opts { name, coat? ('Rosie' | 'Dot' | 'Ginger' | 'Pebble' | 'Cloud'), H? } */
   static async create(kind, load, opts = {}) {
+    if (kind !== 'duck' && farmSpeciesOf(opts.name, kind)) return Animal62.create(kind, load, opts); // v4 (user): every farm animal is built and posed like the Jingle Bells horse
     opts = { ...opts, file: opts.file || SPECIES[kind].file }; const scene = await load(opts.file); const b = new Beast62(kind, scene, opts);
     // mud layers (piglet_*_mud62_v2.glb: m_mud_legs, m_mud_roll skinned on the same skeleton): rebound to this skeleton, faded in with state.mud (legs from 0, roll from 0.35)
     const mf = opts.mud || (kind === 'pig' ? (opts.file || '').replace('piglet_', 'piglet_').replace(/piglet_(\w+?)62_v2/, 'piglet_$1_mud62_v2') : null);
@@ -235,7 +237,7 @@ export const ALIAS = {
 const pick = (A, list) => list.find((n) => A.b[n]) || null;
 export class Duck62 {
   /** load(rel); opts { name, file, H (m, 0.45 mama / 0.18 duckling), seedOff } */
-  static async create(load, opts = {}) { return new Duck62(await load(opts.file || 'episode-62-cast/duck62_mama_v2'), opts); }
+  static async create(load, opts = {}) { return new Duck62(await load(opts.file || 'episode-62-cast/q/duck_yellow_mama'), opts); }
   constructor(scene, opts = {}) {
     this.name = opts.name || 'duck'; this.Hw = opts.H || 0.45; const A = new Actor(scene, `farm62-${this.name}`); this.A = A; this.k = (opts.H || 0.45) / max(0.05, A.H); this.v62 = true; this.kind = 'duck';
     this.group = A.holder; this.holder = A.holder; this.b = A.b; this.morphs = A.morphs; this.restPos = A.restPos; this.restQ = A.restQ; this.seed = 13 + (opts.seedOff || 0);
@@ -259,7 +261,7 @@ export class Duck62 {
     let yr = S.yawRate ?? 0; if (S.yawRate == null && this.path && this.path.at) { const h1 = this.path.at(t).heading, h0 = this.path.at(max(0, t - 1 / 24)).heading; yr = wrapA(h1 - h0) * 24; } /* pure of t: finite difference of the path's own heading, no carried state */ this.yawRate = yr;
     const pph = TAU * 2.2 * t + sd * 1.3; const pad = swim ? clamp((S.speed || 0) / 0.05) : 0;
     const bob = swim ? 0.010 * Hn * sin(TAU * 0.5 * t + sd * 2) + pad * 0.003 * Hn * sin(pph * 2) : 0;
-    const y = swim ? S.waterY - 0.12 * this.Hw + bob + rise * 0.07 * Hn : support(S.x, S.z);
+    const y = swim ? S.waterY - 0.34 * this.Hw + bob + rise * 0.07 * Hn : support(S.x, S.z);
     const roll = swim ? clamp(-yr * 0.2, -0.14, 0.14) + 0.03 * sin(TAU * 0.37 * t + sd * 2.3) : 0;
     const pitchB = swim ? 0.022 * sin(TAU * 0.5 * t + sd) + pad * 0.02 * sin(pph + 0.7) - rise * 0.35 + dab * 1.75 : 0; // tip-up 100 deg (1.75 rad)
     A.reset(); const hop = S.hop || 0; A.holder.position.set(S.x, y + hop, S.z); A.holder.rotation.set(pitchB, S.heading, roll, 'YXZ'); A.holder.scale.setScalar(k); A.holder.updateMatrixWorld(true); A.hq = A.holder.getWorldQuaternion(new THREE.Quaternion());
@@ -304,6 +306,7 @@ export class Duck62 {
 /** pose a dog (Roof45Rig Actor of pup2 / patch): posePet + the farm extras. S: posePet's state + { bow (play-bow 0..1), shake (0..1), spin (rad, absolute),
  *  bound (0..1, the playful gallop: hind legs push, body rises), hop (m) } */
 export function poseDog(A, S, t, ground, H = 0.46, seed = 4) {
+  if (A.animal62) { A.setState({ x: S.x, z: S.z, heading: S.heading, speed: S.speed || 0, walk: S.walk ? S.walk.g : null, gait: (S.speed || 0) > 0.5 || (S.bound || 0) > 0.5 ? 'trot' : 'walk', ground, look: S.look, lookWeight: S.lookW ?? 0, sit: S.sit, lie: S.lie, bow: S.bow, shake: S.shake, bound: S.bound, sniff: S.sniff, wag: S.wag, hop: S.hop, spin: S.spin, yawn: S.yawn, headDown: S.headDown, pant: S.pant }); A.pose62(t); return; }
   const bow = clamp(S.bow || 0), shake = clamp(S.shake || 0), bound = clamp(S.bound || 0);
   const s2 = { ...S, heading: S.heading + (S.spin || 0), y: S.y != null ? S.y + (S.hop || 0) : undefined };
   posePet(A, s2, t, ground, H, seed);
@@ -376,19 +379,19 @@ const RIPPLES = {}; export const ripples62 = (id) => RIPPLES[id] || [];
 function duckPlan62(END) {
   const PC = POND62.c, PR = POND62.r; const R = rng(62); const door = POND62.house, rampEnd = POND62.ramp;
   const inP = (p, f) => ((p[0] - PC[0]) / (PR[0] * f)) ** 2 + ((p[1] - PC[1]) / (PR[1] * f)) ** 2;
-  const legs = [[41.7, 44.7, [[rampEnd[0], rampEnd[1]]], { ease: 'trap' }], [44.7, 46.5, [[-4.85, 0.62]], { ease: 'trap' }]]; const faces = []; const Fa = 53.4, Fb = 56.0;
-  let lastTurn = 0, t = 46.5, cur = [-4.85, 0.62], h = hdgDeg(rampEnd, cur) * D2R;
+  const legs = [[41.7, 44.7, [[rampEnd[0], rampEnd[1]]], { ease: 'trap' }], [44.7, 46.5, [[-4.55, 0.95]], { ease: 'trap' }]]; const faces = []; const Fa = 54.1, Fb = 55.3;
+  let lastTurn = 0, t = 46.5, cur = [-4.55, 0.95], h = hdgDeg(rampEnd, cur) * D2R;
   while (t < END + 4) {
-    let pause = 2.3 + R() * 2.0; if (t < Fb && t + pause > Fa && t < Fa + 0.4) pause = max(pause, Fb - t); // the mama's flap pause
+    let pause = 0.15 + R() * 0.25; // v7 (user: "duck stucks"): she keeps swimming, only the flap has a real pause if (t < Fb && t + pause > Fa && t < Fa + 0.4) pause = max(pause, Fb - t); // the mama's flap pause
     const tg0 = t + pause; let found = null;
     for (let i = 0; i < 40 && !found; i++) { const turn = (R() * 2 - 1) * 1.0 * (i < 30 ? 1 : 1.5); const a = h + turn; const D = 0.75 + R() * 0.5; const p = [cur[0] + D * sin(a), cur[1] + D * cos(a)]; if (inP(p, 0.72) < 1 && !(turn * lastTurn > 0 && abs(turn) + abs(lastTurn) > 1.5)) { found = { p, D, a }; lastTurn = turn; } }
     if (!found) { const toC = hdgDeg(cur, PC) * D2R; for (const D of [0.5, 0.4, 0.3]) { const a = h + clamp(wrapA(toC - h), -1.7, 1.7); const p = [cur[0] + D * sin(a), cur[1] + D * cos(a)]; if (inP(p, 0.8) < 1 || D === 0.3) { found = { p, D, a }; break; } } }
-    let { p, D, a } = found; let dg = D / 0.15; if (tg0 < Fb && tg0 + dg > Fa) { if (tg0 < Fa - 2.2) { dg = Fa - 0.1 - tg0; D *= dg / (D / 0.15); p = [cur[0] + D * sin(a), cur[1] + D * cos(a)]; } else { t = Fb; continue; } }
+    let { p, D, a } = found; let dg = D / 0.26; if (tg0 < Fb && tg0 + dg > Fa) { if (tg0 < Fa - 0.6) { dg = Fa - 0.1 - tg0; D *= dg / (D / 0.26); p = [cur[0] + D * sin(a), cur[1] + D * cos(a)]; } else { t = Fb; continue; } }
     faces.push([t + 0.5, a / D2R]); const perp = [cos(a), -sin(a)]; const w = (R() * 2 - 1) * 0.08; const mid = [cur[0] + 0.5 * D * sin(a) + perp[0] * w, cur[1] + 0.5 * D * cos(a) + perp[1] * w];
     legs.push([tg0, tg0 + dg, [mid, p], { ease: 'trap' }]); t = tg0 + dg + 0.05; cur = p; h = a;
   }
   const mamaPath = new Path62([door[0], door[1], hdgDeg(door, rampEnd)], legs, faces, { end: END + 2, turnRate: 0.95, tau: 0.15 });
-  const out = [{ id: 'mama', kind: 'duck', file: 'episode-62-cast/duck62_mama_v2', H: 0.45, seedOff: 0, from: 41.5, path: mamaPath }];
+  const out = [{ id: 'mama', kind: 'duck', file: 'episode-62-cast/q/duck_yellow_mama', H: 0.45, seedOff: 0, from: 41.5, path: mamaPath }];
   const gap0 = [0, 0.5, 0.82, 1.14];
   const gAt = (t2) => mamaPath.distAt(t2);
   const base = (i) => (t2) => { const gap = gap0[i] + 0.1 * (0.5 + 0.5 * sin(0.45 * t2 + 2.1 * i)); /* catch-up spurts: the gap breathes by 10 cm */ const dd = gAt(t2) - gap; const Q = mamaPath.atDist(dd), Q0 = mamaPath.atDist(dd - 0.05), Q1 = mamaPath.atDist(dd + 0.05); const ln = hypot(Q1.x - Q0.x, Q1.z - Q0.z); const tl = ln > 0.005 ? atan2(Q1.x - Q0.x, Q1.z - Q0.z) : null; /* the trail's own tangent: the leader's heading jumps inside a turn in place */ const wv = tl == null ? 0 : 0.05 * sin(0.9 * t2 + 1.7 * i) * clamp((t2 - 44.7) / 2) * clamp(ln / 0.08); return tl == null ? [Q.x, Q.z] : [Q.x + cos(tl) * wv, Q.z - sin(tl) * wv]; };
@@ -403,7 +406,7 @@ function duckPlan62(END) {
     pf[i] = posFn;
     let from = 42.0; for (let tt = 41.7; tt < 60; tt += 0.05) if (gAt(tt) >= gap0[i] + 0.06) { from = tt - 0.15; break; }
     const q0 = mamaPath.atDist(0);
-    out.push({ id: `d${i}`, kind: 'duck', file: 'episode-62-cast/duck62_duckling_v2', H: 0.18, seedOff: i, from, path: new Path62([q0.x, q0.z, hdgDeg(door, rampEnd)], [], [], { end: END + 2, turnRate: 0.95, tau: 0.15, posFn }) });
+    out.push({ id: `d${i}`, kind: 'duck', file: 'episode-62-cast/q/duck_yellow_duckling', H: 0.18, seedOff: i, from, path: new Path62([q0.x, q0.z, hdgDeg(door, rampEnd)], [], [], { end: END + 2, turnRate: 0.95, tau: 0.15, posFn }) });
   }
   EV.mama = scheduleDuck(mamaPath, 'mama', 11, 46.6, END, [{ type: 'flap', a: 54.3, b: 55.1 }]);
   for (let i = 1; i <= 3; i++) EV[`d${i}`] = scheduleDuck(out[i].path, `d${i}`, 20 + i * 7, 47.5, END, i === 3 ? [{ type: 'dab', a: 50.4, amp: 0.45, hold: 0.5 }] : []);
@@ -418,12 +421,12 @@ function pigPlan62(END) {
   // Rosie: sniffs the hut yard, trots to the wallow, plops 68.92, rolls 69.4-71.8, up, trots to Teo's puddle, splashes 75.92, nuzzles it, shakes 80.5, then wanders the mud
   const rosie = new Path62([-1.75, -3.05, 40], [
     [64.0, 66.0, [[-1.55, -2.55]]], [66.2, 68.2, [[-1.5, -2.15], [-1.25, -1.95]]], [68.3, 68.92, [[wl[0] - 0.05, wl[1] - 0.03]]],
-    [73.1, 75.7, [[-0.9, -1.0], [-0.4, -0.75], [0.3, -0.68]], { ease: 'trap' }], [79.7, 80.4, [[0.12, -0.92]]],
+    [73.1, 75.7, [[-0.9, -1.08], [-0.5, -0.98], [0.0, -0.95]], { ease: 'trap' }], [79.7, 80.4, [[-0.12, -1.08]]],
     [83.0, 86.5, [[-0.4, -1.45], [-1.05, -1.72]]], [96.0, 99.5, [[-1.15, -2.4], [-1.9, -2.8]]], [118.0, 121.0, [[-1.2, -2.7], [-0.7, -3.0]]], [141.0, 144.0, [[-1.3, -2.2], [-0.9, -1.55]]], [164.0, 167.0, [[-1.7, -2.4]]],
   ], [[63.0, 40], [70.0, 90], [75.9, 20], [80.4, 15], [150, 100]], { end: END + 2, turnRate: 2.6 });
   // Dot: noses along the south side 66-68, trough 72.6-76.4, oinks 78.10 on the way, flops into the hay 79.3 (edge of the heap), wags, naps, then wakes
   const dot = new Path62([-0.4, -3.1, -30], [
-    [63.4, 65.6, [[-0.9, -2.95], [-1.3, -3.1]]], [66.0, 68.2, [[-1.05, -2.7], [-0.62, -2.4]]], [69.8, 72.5, [[-0.5, -2.0], [-0.3, -1.65], [-0.18, -1.42]], { ease: 'trap' }],
+    [63.4, 65.6, [[-0.9, -2.95], [-1.3, -3.1]]], [66.0, 68.2, [[-1.05, -2.7], [-0.62, -2.4]]], [69.8, 72.5, [[-0.45, -2.2], [-0.35, -1.7], [-0.55, -1.02]], { ease: 'trap' }],
     [76.5, 79.2, [[-0.9, -1.25], [-1.45, -1.15], [-1.78, -1.16]], { ease: 'trap' }], [88.2, 90.5, [[-1.75, -1.5]]], [104.0, 107.0, [[-0.7, -2.7], [0.2, -2.6]]], [126.0, 129.0, [[-0.3, -2.3]]], [150.0, 153.0, [[-0.35, -1.9], [0.0, -1.6]]], [170.0, 173.0, [[-0.5, -2.5]]],
   ], [[63.0, 20], [72.5, 90], [79.3, 170], [90.5, 60], [150, 120]], { end: END + 2, turnRate: 2.6 });
   return [{ id: 'rosie', kind: 'pig', file: 'episode-62-cast/piglet_rosie62_v2', seedOff: 0, from: 62.8, path: rosie }, { id: 'dot', kind: 'pig', file: 'episode-62-cast/piglet_dot62_v2', seedOff: 1, from: 62.8, path: dot }];
@@ -442,9 +445,9 @@ function stockPlan62(END) {
   L.push({ id: 'puff', kind: 'lamb', file: 'episode-62-cast/lamb62_v3', path: new Path62([2.9, -1.1, -120], [[105.3, 106.3, [[2.5, -0.8]], { ease: 'trap' }], [106.7, 107.5, [[2.0, -0.35]], { ease: 'trap' }], [109.7, 112.2, [[2.6, -1.3], [3.7, -2.5]], { ease: 'trap' }], [128, 134, [[3.8, -2.9]]], [160, 166, [[3.9, -2.2]]]], [[100, -120], [107.5, 150], [111.4, -110]], { end: END + 2, turnRate: 2.2 }) });
   // Cloud: pronks 103.46, the circle race round the east flank 110.6-114.4 (Biscuit behind), butts Snowy 117
   const rc = [3.5, -1.1], rr = [0.75, 0.45];
-  L.push({ id: 'cloud', kind: 'lamb', file: 'episode-62-cast/cloud62_v3', path: new Path62([3.0, -2.4, -80], [[103.46, 104.9, [[3.3, -1.7], [3.7, -1.2]]], arcLeg(110.6, 114.4, rc, rr, 90, 450, { ease: 'trap' }), [114.6, 116.8, [[3.0, -1.6], [2.4, -2.15]], { ease: 'trap' }], [123.5, 127.0, [[3.0, -2.0], [3.1, -2.7]]], [140, 146, [[3.1, -2.2]]]], [[104.9, 160], [116.6, -100], [123, -90]], { end: END + 2, turnRate: 2.2 }) });
+  L.push({ id: 'cloud', kind: 'lamb', file: 'episode-62-cast/cloud62_v3', path: new Path62([3.0, -2.4, -80], [[103.46, 104.9, [[3.3, -1.7], [3.7, -1.2]]], arcLeg(110.6, 114.4, rc, rr, 90, 340, { ease: 'trap' }), [114.6, 116.8, [[3.0, -1.6], [2.4, -2.15]], { ease: 'trap' }], [123.5, 127.0, [[3.0, -2.0], [3.1, -2.7]]], [140, 146, [[3.1, -2.2]]]], [[104.9, 160], [116.6, -100], [123, -90]], { end: END + 2, turnRate: 2.2 }) });
   // the foals: Ginger bold, outer ring, canters 126.9-139.4 and arrives at the rail 141; Pebble cautious, inner ring the other way, grazes 129.5 / 132.0, scratches 142-144
-  const fc = FEED62.foalRing.c, fr = FEED62.foalRing.r, fr2 = [1.9, 0.52]; const g0 = ringPt(fc, fr, 20);
+  const fc = FEED62.foalRing.c, fr = FEED62.foalRing.r, fr2 = [1.9, 0.25]; const g0 = ringPt(fc, fr, 20);
   L.push({ id: 'ginger', kind: 'foal', file: 'episode-62-cast/foal_ginger62_v3', legSpread: 0.07, path: new Path62([10.9, 2.5, -110], [[124.9, 126.9, [g0], { ease: 'trap' }], arcLeg(126.9, 139.4, fc, fr, 20, 540, { ease: 'trap' }), [139.4, 141.0, [[4.6, 2.0], [4.28, 2.1]]], [152, 158, [[5.6, 2.4]]], [160, 166, [[7.4, 2.5]]]], [[141.0, 270], [158, 250], [166, 200]], { end: END + 2, turnRate: 2.0 }) });
   const p0 = ringPt(fc, fr2, 200); const pa = (a0, a1) => arcPoints(fc, fr2, a0, a1);
   L.push({ id: 'pebble', kind: 'foal', file: 'episode-62-cast/foal_pebble62_v3', legSpread: 0.05, path: new Path62([p0[0], p0[1], 70], [[125.8, 129.3, pa(200, 110), { ease: 'trap' }], [131.4, 131.95, pa(110, 100)], [133.9, 139.7, pa(100, -150), { ease: 'trap' }], [139.9, 141.7, [[5.2, 0.55], [4.55, 0.18]]], [145.0, 150.0, [[5.5, 0.9]]], [160, 165, [[7.0, 1.0]]]], [[141.7, 270], [150, 280], [165, 180]], { end: END + 2, turnRate: 2.0 }) });
@@ -457,13 +460,13 @@ function dogPlan62(END) {
   const b1 = S('S1', 1.45, 0.0), b2 = S('S2', 1.35, -0.2), b3 = S('S3', 1.4, -0.1), b4 = S('S4', 1.3, 0.1), b5 = S('S5', 1.3, 0.0), b6 = S('S6', 1.35, 0.4), b7 = S('S7', 1.5, 0.1);
   const biscuit = new Path62([0.95, 7.45, 180], [
     [4.6, 6.4, [[0.95, 6.15]], { ease: 'trap' }], [7.4, 10.6, [[0.3, 5.7], [-0.4, 4.9]], { ease: 'trap' }], [19.0, 25.0, [b1]], [33.6, 42.0, [[-1.0, 2.8], b2]], [58.3, 66.4, [[-1.4, 1.0], b3]],
-    [97.0, 106.5, [[1.3, 0.2], b4]], [108.6, 111.0, [ringPt([3.5, -1.1], [1.1, 0.55], 80)], { ease: 'trap' }], arcLeg(111.0, 115.4, [3.5, -1.1], [1.1, 0.55], 80, 440, { ease: 'trap' }), [116.0, 117.4, [[2.9, -0.2], [2.2, 0.0]]], [117.5, 119.6, [[3.1, -0.8], [3.15, -0.2]]],
+    [97.0, 106.5, [[1.3, 0.2], b4]], [108.6, 111.0, [ringPt([3.5, -1.1], [1.1, 0.55], 80)], { ease: 'trap' }], arcLeg(111.0, 115.4, [3.5, -1.1], [1.1, 0.55], 80, 330, { ease: 'trap' }), [116.0, 117.4, [[2.9, -0.2], [2.2, 0.0]]], [117.5, 119.6, [[3.1, -0.8], [3.15, -0.2]]],
     [119.8, 128.5, [[2.8, 0.7], [2.9, 1.9], b5]], [144.4, 153.8, [[2.2, 3.3], b6]], [162.2, 167.2, [[1.2, 3.8], b7]],
     [177.2, 181.2, [[0.2, 5.0], [0.55, 5.5]]], [196.0, 203.0, [[0.45, 5.7]]], [203.3, 204.6, [[0.95, 6.15], [0.95, 7.3]], { ease: 'trap' }],
   ], [[0, 180], [25.0, face('S1', b1)], [42.0, face('S2', b2)], [66.4, face('S3', b3)], [106.5, face('S4', b4)], [128.5, face('S5', b5)], [153.8, face('S6', b6)], [167.2, face('S7', b7)], [181.2, 90], [193, 100], [203, 180]], { end: END + 2, turnRate: 3.6, tau: 0.18 });
   const p6 = S('S6', 1.5, -0.7), p7 = S('S7', -1.5, 0.1);
-  const patch = new Path62([3.05, 4.9, -90], [
-    [150.6, 153.4, [[3.0, 4.1], [2.1, 3.95], [1.9, 3.3], p6], { ease: 'trap' }], [164.0, 168.4, [[2.2, 4.9], [1.4, 5.1], p7], { ease: 'trap' }],
+  const patch = new Path62([3.15, 4.6, -90], [
+    [150.6, 153.4, [[2.72, 4.55], [2.58, 4.05], [2.1, 3.95], [1.9, 3.3], p6], { ease: 'trap' }], [164.0, 168.4, [[2.2, 4.9], [1.4, 5.1], p7], { ease: 'trap' }],
     [185.0, 190.0, [[0.0, 4.9], [-0.5, 5.3]], { ease: 'trap' }],
   ], [[0, -90], [153.5, face('S6', p6)], [168.4, face('S7', p7)], [190, 120]], { end: END + 2, turnRate: 3.6, tau: 0.18 });
   return { biscuit, patch };
@@ -494,7 +497,7 @@ export function mkAnimals62({ END = 210 } = {}) {
 const GAIT_WINDOWS = { cloud: [[103.46, 104.9, 'pronk'], [110.6, 114.4, 'pronk']], puff: [[109.7, 111.3, 'pronk']], ginger: [[126.9, 139.4, 'canter']], pebble: [[125.8, 129.3, 'trot'], [133.9, 139.7, 'trot']] };
 /** gait per animal and time; speed in m/s (the path's) picks walk / trot where nothing is declared */
 export function gaitAt62(id, t, speed = 0) {
-  for (const [a, b, g] of GAIT_WINDOWS[id] || []) if (t >= a && t <= b) return g;
+  for (const [a, b, g] of GAIT_WINDOWS[id] || []) if (t >= a && t <= b) return g === 'canter' || g === 'pronk' ? 'trot' : g; /* draft-5 (user): canter / pronk limbs were a mess; every runner trots like the Jingle Bells horse (diagonal pairs) */
   if (id === 'rosie' || id === 'dot') return speed > 0.42 ? 'trot' : 'walk'; if (id === 'ginger' || id === 'pebble') return speed > 0.9 ? 'trot' : 'walk'; if (id === 'puff' || id === 'cloud' || id === 'snowy') return speed > 0.55 ? 'trot' : 'walk'; return 'walk';
 }
 const GRAZE = { daisy: [[34.5, 150], [157, 176], [183, 208]], calf: [[36.5, 178], [185, 208]], snowy: [[101.6, 116.8], [119, 150], [172, 208]], cloud: [[117.5, 130], [190, 208]], puff: [[112, 128]], pebble: [[129.5, 131.3], [132.0, 133.8], [145.5, 160]], ginger: [[142.5, 150], [159, 208]], dot: [[88.5, 150]], rosie: [[84, 96]] };

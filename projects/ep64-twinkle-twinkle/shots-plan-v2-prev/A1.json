@@ -1,0 +1,282 @@
+[
+ {
+  "n": 1,
+  "start": 0,
+  "end": 3,
+  "family": "MWS",
+  "title": "Walk in hand in hand",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -4.7,
+   0.85,
+   -0.2
+  ],
+  "look": [
+   -8,
+   0.95,
+   -0.5
+  ],
+  "fov": 42,
+  "from2": [
+   -5,
+   0.85,
+   -0.25
+  ],
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0",
+  "action": "walk in hand in hand, lantern lit; lit houses, stars over roofs"
+ },
+ {
+  "n": 2,
+  "start": 3,
+  "end": 8.85,
+  "family": "LOW",
+  "title": "Granny lights lamp L1",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -6.4,
+   0.7,
+   2.3
+  ],
+  "look": [
+   -7.4,
+   1.25,
+   0.2
+  ],
+  "fov": 38,
+  "from2": [
+   -6.5,
+   0.72,
+   2.2
+  ],
+  "look2": [
+   -7.5,
+   1.9,
+   0.1
+  ],
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0",
+  "action": "Granny lights L1 (5.2), light pool; Teo O + bounce; walk on 6.3; tilt up to lamp at 5.0"
+ },
+ {
+  "n": 3,
+  "start": 8.85,
+  "end": 14.42,
+  "family": "MS2",
+  "title": "Look back at the faint star",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -4.6,
+   0.7,
+   0.5
+  ],
+  "look": [
+   -6.3,
+   1,
+   -1
+  ],
+  "fov": 38,
+  "from2": [
+   -4.6,
+   0.7,
+   0.3
+  ],
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0",
+  "action": "look-back at faint star (twinkle 9.0); Granny points; turn; Twinkle twinkle"
+ },
+ {
+  "n": 4,
+  "start": 14.42,
+  "end": 17.84,
+  "family": "MCU",
+  "title": "Little star blooms",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -5.1,
+   0.55,
+   -0.2
+  ],
+  "look": [
+   -6.2,
+   1.05,
+   -1.2
+  ],
+  "fov": 30,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0",
+  "action": "little star: look-back, STAR BLOOMS 15.62, face lit by flare"
+ },
+ {
+  "n": 5,
+  "start": 17.84,
+  "end": 23.28,
+  "family": "MS",
+  "title": "Shining where the angels are",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -4.6,
+   0.75,
+   0.75
+  ],
+  "look": [
+   -6.4,
+   0.95,
+   -0.95
+  ],
+  "fov": 36,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0",
+  "action": "sings to Granny, arm up; angel twinkles 21.16; Granny nods"
+ },
+ {
+  "n": 6,
+  "start": 23.28,
+  "end": 29.52,
+  "family": "CRANE",
+  "title": "Paint the night with gold",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -6,
+   1.2,
+   2.2
+  ],
+  "look": [
+   -6.4,
+   1.6,
+   -18
+  ],
+  "fov": 54,
+  "from2": [
+   -6.1,
+   2.6,
+   2.25
+  ],
+  "look2": [
+   -6.4,
+   3.5,
+   -30
+  ],
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N0N1",
+  "action": "brush arc; valley lamps wave on 25.0-29.4; gold trail"
+ },
+ {
+  "n": 7,
+  "start": 29.52,
+  "end": 35.04,
+  "family": "MS",
+  "title": "Tell a tale that dreams unfold",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -4.3,
+   0.85,
+   1.5
+  ],
+  "look": [
+   -6.4,
+   0.85,
+   -1
+  ],
+  "fov": 36,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N1",
+  "action": "book hands open 33.68; Granny copies"
+ },
+ {
+  "n": 8,
+  "start": 35.04,
+  "end": 40.9,
+  "family": "MCU",
+  "title": "Sparkle softly over me",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -5,
+   0.6,
+   -0.1
+  ],
+  "look": [
+   -6.2,
+   0.8,
+   -1.15
+  ],
+  "fov": 30,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N1",
+  "action": "twinkles, star breathes, me 40.3"
+ },
+ {
+  "n": 9,
+  "start": 40.9,
+  "end": 47.04,
+  "family": "MS",
+  "title": "Fill my heart with melody",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   -4.5,
+   0.8,
+   0.95
+  ],
+  "look": [
+   -6.4,
+   0.85,
+   -1
+  ],
+  "fov": 38,
+  "from2": [
+   -4.6,
+   0.8,
+   0.65
+  ],
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N1",
+  "action": "hands on heart; Granny 44.5; takes her hand 46.3"
+ }
+]

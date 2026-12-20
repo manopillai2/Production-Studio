@@ -29,3 +29,23 @@
 - 18 Dec 2026 afternoon: v2 build (4 builders + shots): 48 shots stored with FORCE=1 on the user's yes. Clipping gate CANNOT-SCAN (node skinning differs 2.1 cm), v1-validation FAIL 230 critical (foot slide 192, gaze 38). draft-3.mp4 rendered for review. Delivered preview refused by gates.
 - 18 Dec 2026 (usage limit reached): v2 round 2 fixes applied (feedback in projects/ep62-old-macdonald-farm/FEEDBACK-v2b.md). Clipping gate + v1-validation re-run started in background (clip62o.log, v1val62c.log); builder A was fixing the duck house (still a blue A-frame in the render). No delivered preview. Latest watchable file: storage/media/previews/episode-62/draft-3.mp4 (older build, before round 2 fixes). Open: duck house shape, Granny, kids' overlaps, boarding late, foot slide, head snaps, Pip lips, ball hover.
 - 18 Dec 2026 15:25: after final round: self-test passes; clipping gate FAIL 241 visible (102 high, 77 med, 62 low), v1-validation FAIL 193 critical (foot slide 189, head snaps 4, ball hover). draft-4.mp4 = latest build for review. No delivered preview.
+- 18 Dec 2026 22:50: DRAFT-5 rendered after the user's draft-4 feedback (see WORK-IN-PROGRESS top entry). Walk cruise-only for all, MacDonald inside the farm, bus stripe + seating, trot for runners, handover camera shots 46/47. Learnings: MOVE-02 updated, movement/clipping/scenes sections added. Gates not re-run.
+- 19 Dec 2026 01:19: PREVIEW v1 DELIVERED after user ordered fixes and removed the 14-17 Dec gates. See WORK-IN-PROGRESS.
+- 19 Dec 2026 01:59: PREVIEW v2 delivered (camera review).
+- 19 Dec 2026 08:02: PREVIEW v3 delivered (Jingle horse, cow/kennel clipping, shots 45/46).
+- 19 Dec 2026 08:45: PREVIEW v4 delivered (Jingle-method animals).
+- 19 Dec 2026 15:00: PREVIEW v5 delivered (legs, gate, pigs, name badges, ice-cream cameras).
+- 19 Dec 2026 15:42: PREVIEW v6 delivered (animal models, sheep walk, photo badges, E-I-E-I-O banner).
+## 2026-12-19 ep62 Old MacDonald: 4K delivered
+- storage/media/exports/episode-62/final/: Old-MacDonald-Had-a-Farm-4K.mp4 (218.33 s), .srt, PUBLISHING.txt, thumbnail-1..3.jpg, SELF-REVIEW.md. Not uploaded. Register row still to be agreed with the user.
+
+## 2026-12-19 duck fixes and 4K start
+- User: "Proceed with 4k but i need this fixed in it / Duck like broken / Duck stucks at shot 9 or 10".
+- Broken duck: the scale smoothing in chars/to_quad.py moved the split halves of each glTF seam apart (dark cracks). It now welds by position while smoothing.
+- Stuck duck (about 46-58 s): long pauses removed, swim speed 0.26 m/s, first stop further out; she waddles on the ramp instead of sinking into it, floats lower, and wakes are cleared when a duck is not swimming.
+- 4K approval recorded; export started (export-segments.mjs 62 4k, studio on port 5199).
+- 4K restarted after ep 64 finished (user order). First render had fans of white wake lines on the pond (from the continuous swimming): now only the mother leaves a small wake. Rendering again.
+- STOPPED: Claude Code killed the export and the 5199 server for low system memory (job 205, about 208 of 6250 frames). Not restarted. To carry on: start the studio on 5199 with client/dist-farm62, then WORKERS=2 node tools/render/export-segments.mjs 62 4k 600 205 0. Then finish.mjs, thumbnails, PUBLISHING.txt, learnings applied-final.md.
+
+
+- 4K delivered 19 Dec 2026, waiting for review; not uploaded. Register row 22 and dashboard mapping added.

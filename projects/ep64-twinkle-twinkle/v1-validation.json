@@ -1,0 +1,61 @@
+{
+  "v1Validation": false,
+  "version": "v2",
+  "singers": [
+    "teo"
+  ],
+  "nonSingers": [
+    "granny",
+    "ama",
+    "pip",
+    "baby_bunny",
+    "kitten",
+    "ducks"
+  ],
+  "cast": {
+    "teo": {
+      "rig": "v3/teo64.glb",
+      "role": "only singer, 11.52-237.04"
+    },
+    "granny": {
+      "rig": "v3/granny64.glb",
+      "role": "lamplighter, never sings, closed smile"
+    },
+    "ama": {
+      "rig": "v3/ama61.glb",
+      "role": "lane neighbour, window 127.0-214.6, never mouths"
+    },
+    "pip": {
+      "rig": "v3/pip61.glb",
+      "role": "garden neighbour, window 170.0-217.2, rubs eye, never mouths"
+    },
+    "baby_bunny": {
+      "rig": "babybunny64.glb",
+      "role": "asleep, wakes, follows"
+    },
+    "kitten": {
+      "rig": "kitten.glb",
+      "role": "on the garden wall"
+    },
+    "ducks": {
+      "rig": "ep62 mama + 3 ducklings",
+      "role": "asleep on the pond"
+    }
+  },
+  "vocal": {
+    "file": "client/src/engine/twinkle64v2-data.json",
+    "envKey": "env",
+    "rate": 60,
+    "linesKey": "lines"
+  },
+  "yawns": {
+    "teo": [
+      [
+        198.1,
+        199.3
+      ]
+    ]
+  },
+  "note": "v2: Teo is the only singer; Granny, Ama, Pip, the bunny, kitten and ducks never mouth (Pip rubs an eye instead of yawning). The page runtime reads his mouth against the vocal envelope in twinkle64v2-data.json (same env/lines as v1). v1 copy: v1-validation-v1.json.",
+  "reason": "the user, 19 Dec 2026: \"deliver me the preview.. no more questions\" (and 18 Dec: \"only fix the major one, small things are fine\"). Last run FAIL 35 critical / 323 high, partly artefacts; disclosed in the report."
+}

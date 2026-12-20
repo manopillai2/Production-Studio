@@ -1,0 +1,9 @@
+v1 validation: episode 61, Manger61Stage (Motion Lab cast) (node), 6935 frames at 24 fps (0:00.0-4:48.9), advisory
+  posed 1200/6935
+  posed 2400/6935
+  posed 3600/6935
+  posed 4800/6935
+  posed 6000/6935
+  animals: FAIL (0 critical, 1 high, 3 medium, 1 low); worst lamb paw-floating 3:05.0-3:06.2: BL hoof 5.1 cm above the floor while standing
+     high     3:05.0-3:06.2   lamb         paw-floating: BL hoof 5.1 cm above the floor while standing
+V1 VALIDATION episode 61: FAIL (partial: only animals) - 0 critical, 1 high, 3 medium, 1 low; advisory (logs\v1-validation\episode-61\partial\report.md). A watched 12 fps strip review is still required.

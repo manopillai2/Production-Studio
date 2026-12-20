@@ -1,0 +1,265 @@
+[
+ {
+  "n": 29,
+  "start": 150.48,
+  "end": 156.4,
+  "family": "MS",
+  "title": "Through the rose arch",
+  "cast": [
+   "T",
+   "G",
+   "B",
+   "K"
+  ],
+  "from": [
+   10.2,
+   0.8,
+   0.6
+  ],
+  "look": [
+   5.8,
+   1,
+   -0.3
+  ],
+  "fov": 38,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N3N4",
+  "action": "through the arch toward lens; bunny ahead; kitten stretches (lens in garden looking west)"
+ },
+ {
+  "n": 30,
+  "start": 156.4,
+  "end": 162.36,
+  "family": "MS",
+  "title": "Granny lights her last lamp",
+  "cast": [
+   "T",
+   "G",
+   "B"
+  ],
+  "from": [
+   7,
+   0.75,
+   1.8
+  ],
+  "look": [
+   7.5,
+   0.6,
+   -0.7
+  ],
+  "fov": 38,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4",
+  "action": "Granny lights HL 160.4, pole to stand; Teo sits; bunny settles; bloom cut 160.9"
+ },
+ {
+  "n": 31,
+  "start": 162.36,
+  "end": 167.86,
+  "family": "MCU",
+  "title": "Close your eyes, my little dear",
+  "cast": [
+   "T",
+   "B",
+   "G"
+  ],
+  "from": [
+   7.25,
+   0.52,
+   0.75
+  ],
+  "look": [
+   7.7,
+   0.5,
+   -0.45
+  ],
+  "fov": 32,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4",
+  "action": "stroke; eyes close 166.82"
+ },
+ {
+  "n": 32,
+  "start": 167.86,
+  "end": 173.9,
+  "family": "MS",
+  "title": "Happy dreams are waiting near",
+  "cast": [
+   "T",
+   "G",
+   "B",
+   "P"
+  ],
+  "from": [
+   6.75,
+   0.72,
+   1
+  ],
+  "look": [
+   7.35,
+   0.55,
+   -0.7
+  ],
+  "fov": 36,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4",
+  "action": "lean back, smile; Granny nod; Pip peeks"
+ },
+ {
+  "n": 33,
+  "start": 173.9,
+  "end": 179.88,
+  "family": "MWSUP",
+  "title": "Sail upon a cloud of white",
+  "cast": [
+   "T",
+   "G"
+  ],
+  "from": [
+   7.1,
+   0.45,
+   1.3
+  ],
+  "look": [
+   7.6,
+   4,
+   -12
+  ],
+  "fov": 46,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4",
+  "action": "boat appears; point 177.92"
+ },
+ {
+  "n": 34,
+  "start": 179.88,
+  "end": 185.94,
+  "family": "WIDE",
+  "title": "Through the peaceful gentle night",
+  "cast": [
+   "T",
+   "G",
+   "B"
+  ],
+  "from": [
+   8.6,
+   0.95,
+   2.3
+  ],
+  "look": [
+   6,
+   6.5,
+   -25
+  ],
+  "fov": 50,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4swell",
+  "action": "moon in the boat; boat-rock hand; Granny rocks"
+ },
+ {
+  "n": 35,
+  "start": 185.94,
+  "end": 191.96,
+  "family": "MCU",
+  "title": "Let the moonlight softly gleam",
+  "cast": [
+   "T",
+   "B",
+   "G"
+  ],
+  "from": [
+   7.15,
+   1.05,
+   0.55
+  ],
+  "look": [
+   7.65,
+   0.55,
+   -0.4
+  ],
+  "fov": 30,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4beam",
+  "action": "moonbeam 187.82; slow blinks"
+ },
+ {
+  "n": 36,
+  "start": 191.96,
+  "end": 198.08,
+  "family": "MS",
+  "title": "As you find a lovely dream",
+  "cast": [
+   "T",
+   "G",
+   "B",
+   "P"
+  ],
+  "from": [
+   6.3,
+   0.8,
+   0.35
+  ],
+  "look": [
+   7.9,
+   0.5,
+   -0.3
+  ],
+  "fov": 36,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4",
+  "action": "bunny dreams; stroke 193-195; Pip rubs eye (lens west looking east)"
+ },
+ {
+  "n": 37,
+  "start": 198.08,
+  "end": 201.18,
+  "family": "MS",
+  "title": "Silent yawn, the quilt",
+  "cast": [
+   "T",
+   "G",
+   "B"
+  ],
+  "from": [
+   6.9,
+   0.85,
+   0.95
+  ],
+  "look": [
+   7.55,
+   0.5,
+   -0.6
+  ],
+  "fov": 36,
+  "from2": null,
+  "look2": null,
+  "fov2": null,
+  "dof": 0.25,
+  "light": "N4N5",
+  "action": "silent yawn; Granny tucks quilt 199.2-201.0"
+ }
+]

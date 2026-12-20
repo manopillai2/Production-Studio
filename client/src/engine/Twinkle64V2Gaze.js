@@ -33,10 +33,10 @@ const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 
 /** the drawn eye: eyeLook weight -> equivalent eye-in-head angle (iris 3.05 mm per weight in a 6.75 mm free travel; read as below) */
 export const EYE = { yawPerW: 13.5, pitchPerW: 10, wMax: 1.3 }; // limits 17.6 deg yaw, 13 deg pitch (1.6: the iris crossed the drawn white by 3 mm, headclip.mjs; the head takes the rest past 15 / 10 deg)
-export const HEAD = { yawMax: 1.2, yawMaxOf: { granny: 1.5 }, /* r7: seated Granny: head up to 100 deg from her hips when her torso has turned 20-25 deg toward him */ chestShareOf: { granny: 0.1 }, smooth: 0.8, /* V1 validation: the aim is smoothed over 0.8 s (head <= 300 deg/s) */ pitchUp: -0.5, pitchDown: 0.45, pitchDownOf: { mary: 0.62 }, pitchUpOf: { mary: -0.35 }, /* Mary up 20 deg: tipped further back her hair came 7 mm out through the back of her veil (headclip, 237.3) */ /* v1: yaw 1.0 (the children stand 80-95 deg from the baby at their marks); Mary 0.5 down: the manger is 43-46 deg below her eyes */ shareY: 0.85, shareP: 0.8, glanceShare: 0.3, latency: 0.07 };
+export const HEAD = { yawMax: 1.2, yawMaxOf: { granny: 1.2, grandpa: 1.2, teo: 1.55 }, /* r7: seated Granny: head up to 100 deg from her hips when her torso has turned 20-25 deg toward him */ chestShareOf: { granny: 0.1, grandpa: 0.1 }, smooth: 0.8, /* V1 validation: the aim is smoothed over 0.8 s (head <= 300 deg/s) */ pitchUp: -0.5, pitchDown: 0.45, pitchDownOf: { mary: 0.62, teo: 1.0, granny: 0.44, grandpa: 0.44 }, pitchUpOf: { mary: -0.35, granny: -0.44, grandpa: -0.44 }, /* Mary up 20 deg: tipped further back her hair came 7 mm out through the back of her veil (headclip, 237.3) */ /* v1: yaw 1.0 (the children stand 80-95 deg from the baby at their marks); Mary 0.5 down: the manger is 43-46 deg below her eyes */ shareY: 0.85, shareP: 0.8, glanceShare: 0.3, latency: 0.07 };
 const KIDS = ['teo'];
 /** reaction delays (PLAN-B 2.2) for the copyable group looks below */
-const DELAY = { granny: 0.25, teo: 0.35 };
+const DELAY = { granny: 0.25, grandpa: 0.3, teo: 0.35 };
 const STAR = 'star';
 /** looking up at the star from INSIDE the stable: the star stands right above the roof (83-86 deg up from the manger); the look goes up
  *  and out through the open front instead (about 40 deg up), where the light comes in (PLAN-B: "look up through the opening") */
@@ -51,11 +51,12 @@ export const GAZE_EXTRA = (() => {
   return E;
 })();
 // where no glance may be generated (besides walks, acts, touches, gifts, nods: computed): windows the clipping passes tuned by hand
-const NO_GLANCE = { teo: [[0, 3.0], [11.0, 17.0], [58.0, 63.0], [81.0, 87.0], [138.0, 145.0], [162.0, 168.0], [198.0, 201.5], [212.0, 215.0], [225.0, 238.0]], granny: [[43.0, 46.0], [198.5, 202.0], [238.5, 248.0]] };
+const NO_GLANCE = { teo: [[0, 3.0], [11.0, 17.0], [58.0, 63.0], [81.0, 87.0], [138.0, 145.0], [162.0, 168.0], [198.0, 201.5], [212.0, 215.0], [225.0, 238.0]], granny: [[43.0, 46.0], [198.5, 202.0], [238.5, 248.0]], grandpa: [[43.0, 46.0], [198.5, 202.0], [238.5, 248.0]] };
 /** who a person may glance at, by time (people present near them) */
 const POOL = {
   teo: (t) => (t < 47 ? ['granny'] : t < 150 ? ['bunny', 'granny'] : ['bunny', 'granny']),
-  granny: (t) => (t < 47 ? ['teo'] : ['teo', 'bunny']),
+  granny: (t) => (t < 150 ? ['teo'] : ['teo', 'grandpa', 'bunny']), // v6: on the walk the elders only glance at Teo (never behind)
+  grandpa: (t) => (t < 150 ? ['teo'] : ['teo', 'granny', 'bunny']),
 };
 
 export class Gaze64 {
@@ -166,11 +167,11 @@ export class Gaze64 {
     // judged from the body's heading averaged over +-2.4 s: a target near the fade range otherwise faded in and out with every hip sway of
     // the captured idle (Teo 3:19-4:47: head 340-390 deg/s every 2-6 s, v1-validation head-snap; the weight swung 0.4-0.6 each sway)
     const slowY = (P) => { const q = this._qbi; this._qbi = this.bodyQ(n, 24).invert(); const d = this.dirOf(n, P, e); this._qbi = q; return d; };
-    const valid = (d, P) => { if (P) d = slowY(P); return (1 - clamp((abs(d.y) - (n === 'granny' ? 2.2 : 1.7)) / 1.1)) * (1 - fadeWin * mj((abs(d.y) - 1.6) / 0.8)); };
+    const valid = (d, P) => { if (P) d = slowY(P); return (1 - clamp((abs(d.y) - ((n === 'granny' || n === 'grandpa') ? 2.2 : n === 'teo' && t > 150 ? 2.45 : 1.7)) / 1.1)) * (1 - fadeWin * mj((abs(d.y) - 1.6) / 0.8)); };
     // head targets: share of the direction (glance: small share); recursive head economy for small shifts (depth <= 6)
     // the eyes take at most 15 deg of yaw / 10 deg of pitch comfortably: the head takes its share, or more when that would leave the eyes at their edge
     const part = (x, sh, comfort) => Math.sign(x) * max(abs(x) * sh, abs(x) - comfort);
-    const full = (s, d) => { const g = s.kind === 'glance'; return { y: part(d.y, g ? HEAD.glanceShare : HEAD.shareY, 15 * D2R), p: part(d.p, g ? HEAD.glanceShare : HEAD.shareP, 10 * D2R) }; };
+    const full = (s, d) => { const g = s.kind === 'glance'; const full1 = n === 'teo' && t > 150 && !g; /* v4fix: at the nest the bunny is 0.2-0.5 m away, below and beside him: the head takes the whole direction (eyes only fine-tune) so he visibly looks AT it */ return { y: part(d.y, g ? HEAD.glanceShare : full1 ? 1 : HEAD.shareY, 15 * D2R), p: part(d.p, g ? HEAD.glanceShare : full1 ? 1 : HEAD.shareP, 10 * D2R) }; };
     const headOf = (j, d, depth = 0) => {
       const s = S[j]; const f = full(s, d); if (j <= 0 || depth > 5 || s.kind === 'glance' || s.target == null) return f;
       const sp = S[j - 1]; if (sp.target == null || sp.kind === 'glance') return f; const Pq = pts(sp); if (!Pq) return f; const dq = this.dirOf(n, Pq, e);
@@ -195,6 +196,7 @@ export class Gaze64 {
         const fadeJ = 0; void fadeJ; const r = aimAt(tt, j, cj, pj, Pcj, Ppj, dcj, dpj, ampj, headOf(j, dcj), j > 0 ? headOf(j - 1, dpj) : headOf(j, dcj));
         const wr = (x) => Math.atan2(Math.sin(x), Math.cos(x)); sy += H.y + wr(r.H.y - H.y); sp += r.H.p; sw += r.w; sf += H0f + wr(r.fullY - H0f); nn++; }
       this.t = keepT; this._qbi = keepQ; H = { y: sy / nn, p: sp / nn }; w = sw / nn; fullY = sf / nn; }
+    if (n === 'granny' || n === 'grandpa') { const wk = (this.S.lab?.report?.[n]?.walks || []).reduce((m, q) => max(m, mj((t - q.from + 0.3) / 0.5) * (1 - mj((t - q.to - 0.3) / 0.5))), 0); w *= 1 - 0.0 * wk; } // perf4 (user 18 Dec items 3, 4): Granny walks SIMPLY: eyes ahead, no chest / head turn toward Teo
     if (w > 1e-3) {
       // the chest takes 40 % of the smoothed yaw (MOVE-12; v1's formula, on the smoothed direction instead of the instantaneous one)
       const cq = A.b.Spine2.getWorldQuaternion(new THREE.Quaternion()).multiply(A.restQ.Spine2.clone().invert()); const cf = V(0, 0, 1).applyQuaternion(cq).applyQuaternion(Qbi);
@@ -203,7 +205,7 @@ export class Gaze64 {
       // swung Joseph's returning hand 7 cm into Mary at 3:26.75 and Mary's forearm into his hand at 3:55-3:57; Teo's heart hand at 3:22.5)
       let near = 9; const c0 = A.pos('Spine2'); for (const [m, B] of Object.entries(this.S.actors)) if (m !== n && B.b?.Spine2) { const c1 = B.pos('Spine2'); near = min(near, hypot(c1.x - c0.x, c1.z - c0.z)); }
       const tw = (this.touchW[n] || []).reduce((m, [a, b]) => max(m, mj((t - a + 0.6) / 0.4) * (1 - mj((t - b) / 0.5))), 0);
-      const chestK = n === 'granny' ? sstep((near - 0.75) / 0.4) : 1 - tw; /* r8: Granny's lap-rest hands are always 'placed': her torso still turns toward Teo */ void near; /* tried: no chest share within an arm's reach of another body. Worse: Joseph's captured chest sway then put his right hand into Mary's forearm 43 times (gate replica); the chest share toward his target keeps him clear */
+      const chestK = (n === 'granny' || n === 'grandpa') ? sstep((near - 0.75) / 0.4) : 1 - tw; /* r8: Granny's lap-rest hands are always 'placed': her torso still turns toward Teo */ void near; /* tried: no chest share within an arm's reach of another body. Worse: Joseph's captured chest sway then put his right hand into Mary's forearm 43 times (gate replica); the chest share toward his target keeps him clear */
       const yawC = clamp(fullY, -1.2, 1.2) * w * chestK + have * (1 - chestK); const csh = HEAD.chestShareOf?.[n] ?? 0.2; this.turnB(A, 'Spine1', Qb, 0, (yawC - have) * csh); this.turnB(A, 'Spine2', Qb, 0, (yawC - have) * csh);
       // neck 40 % / head 60 % of what is left, toward the head target (from the head's current, captured + chest, direction)
       const hq = A.b.Head.getWorldQuaternion(new THREE.Quaternion()).multiply(A.restQ.Head.clone().invert()); const hf = V(0, 0, 1).applyQuaternion(hq).applyQuaternion(Qbi);

@@ -8,10 +8,11 @@
 // Warm colour only on small objects (SCENE-02): red / yellow / blue are the saturated colours of the hats, the plush and the wool are low-saturation.
 // EVERY movement of these props is untested in the Lab; v1 is its first review.
 import * as THREE from 'three';
+import { palmAt } from './Manger58Hands.js';
 import { GiftTracks } from './Sheep63Gift.js'; // a copy of Manger61Props.GiftTracks with the ep 63 changes (hold weights, lift hook)
 
 const { PI, sin, max, min } = Math;
-const HAT_TILT = 55 * PI / 180; // a carried hat hangs out from the hand (see HatTracks.heldPose)
+
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const clamp = (x, a = 0, b = 1) => max(a, min(b, x));
 const mj = (u) => { const c = clamp(u); return c * c * c * (c * (c * 6 - 15) + 10); };
@@ -30,11 +31,11 @@ function knitTex(base, dark, rows = 14, cols = 10) {
 }
 
 // ------------------------------------------------------------------ the six hats
-export const HAT_COLOURS = { r1: '#c9393c', b1: '#4a74c4', b2: '#4a74c4', y1: '#e6c23a', y2: '#e6c23a', y3: '#e6c23a' };
+export const HAT_COLOURS = { r1: '#c9393c', r2: '#c9393c', b1: '#4a74c4', b2: '#4a74c4', y1: '#e6c23a', y2: '#e6c23a', y3: '#e6c23a' };
 const HAT_H = 0.135; // crown top to rim at scale 1 (m)
 /** one knitted bobble hat (origin = the bobble's top, hangs along -y, +z = the front) */
 /** the CHARACTERS hat GLBs (hat63_*.glb: origin = the brim centre, the pom-pom up): pom height and brim radius from their .info.json */
-export const HAT_GLB = { r1: 'hat63_red', b1: 'hat63_blue', b2: 'hat63_blue', y1: 'hat63_yellow', y2: 'hat63_yellow', y3: 'hat63_yellow' };
+export const HAT_GLB = { r1: 'hat63_red', r2: 'hat63_red', b1: 'hat63_blue', b2: 'hat63_blue', y1: 'hat63_yellow', y2: 'hat63_yellow', y3: 'hat63_yellow' };
 export const HAT_INFO = { hat63_red: { pom: 0.301, radius: 0.232 }, hat63_blue: { pom: 0.301, radius: 0.232 }, hat63_yellow: { pom: 0.301, radius: 0.232 }, hat63_yellow_sheep: { pom: 0.161, radius: 0.124 }, hat63_yellow_teddy: { pom: 0.109, radius: 0.081 }, hat63_yellow_bunny: { pom: 0.109, radius: 0.081 } };
 const shadowed = (o) => { o.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); return o; };
 export function buildHat(id = 'r1', scene = null, info = null, alts = {}) {
@@ -67,7 +68,7 @@ export function buildTeddy(scene = null) {
     for (const s of [-1, 1]) { mesh(g, new THREE.SphereGeometry(0.035, 10, 8), fur, [s * 0.075, 0.33, 0]); mesh(g, new THREE.SphereGeometry(0.04, 10, 8), fur, [s * 0.12, 0.14, 0.04], [0.8, 1.4, 0.8]); mesh(g, new THREE.SphereGeometry(0.045, 10, 8), fur, [s * 0.07, 0.03, 0.09], [1, 0.7, 1.3]); mesh(g, new THREE.SphereGeometry(0.012, 8, 6), dark, [s * 0.035, 0.27, 0.09]); }
     mesh(g, new THREE.SphereGeometry(0.014, 8, 6), dark, [0, 0.245, 0.125]); mesh(g, new THREE.CircleGeometry(0.03, 12), std('#6f94d2'), [0.121, 0.15, 0.06], null, [0, PI / 2, 0]); // the cornflower paw patch
   }
-  return { group: g, kind: 'teddy', hands: 'both', h: 0.32, w: 0.21, /* clip63b B2: Teo's palms are 0.19 apart at full reach (grip gap 11.5 cm at 131-133.6 with 0.25) */ d: 0.14, gap: 0.07, liftK: 0.62, centre: 1, gripY: 0.15, palmAbs: 0.010, palmOut: 0.8, fingersIn: 0.3, fingersFwd: 0.8, len: 0.32, grip: { one: V(0, 0.15, 0) }, headLocal: V(0, 0.255, 0.01), headTop: 0.095 };
+  return { group: g, kind: 'teddy', hands: 'both', h: 0.32, w: 0.21, /* clip63b B2: Teo's palms are 0.19 apart at full reach (grip gap 11.5 cm at 131-133.6 with 0.25) */ d: 0.14, gap: 0.03, hug: true, hugLift: -0.02, liftK: 0.62, centre: 1, gripY: 0.15, palmAbs: 0.010, palmOut: 0.8, fingersIn: 0.3, fingersFwd: 0.8, len: 0.32, grip: { one: V(0, 0.15, 0) }, headLocal: V(0, 0.255, 0.01), headTop: 0.095 };
 }
 
 // ------------------------------------------------------------------ the blanket (a hinged flap, no cloth simulation)
@@ -112,7 +113,7 @@ export function buildBlanket() {
 export function buildSheepProps({ teddyScene = null, hats = {}, clone = (x) => x } = {}) {
   const o = { teddy: buildTeddy(teddyScene), blanket: buildBlanket() };
   const alt = (id) => (id === 'y1' ? { teddy: 'hat63_yellow_teddy' } : id === 'y2' ? { berry: 'hat63_yellow_sheep' } : id === 'y3' ? { clover: 'hat63_yellow_bunny' } : {});
-  for (const id of ['r1', 'b1', 'b2', 'y1', 'y2', 'y3']) {
+  for (const id of ['r1', 'r2', 'b1', 'b2', 'y1', 'y2', 'y3']) {
     const name = HAT_GLB[id]; if (!hats[name]) { o[id] = buildHat(id); continue; }
     const alts = {}; for (const [who, nm] of Object.entries(alt(id))) if (hats[nm]) alts[who] = [clone(hats[nm]), HAT_INFO[nm]];
     o[id] = buildHat(id, clone(hats[name]), HAT_INFO[name], alts);
@@ -124,7 +125,7 @@ export function buildSheepProps({ teddyScene = null, hats = {}, clone = (x) => x
 /** the hat rail pegs (PLAN.md 2.5: pegs on the NORTH face at y 0.52, B1 x -2.0, B2 -1.72, Y1 -1.32, Y2 -1.04, Y3 -0.76); the hats hang from them */
 /** the children's hair stands out round the head: the brim sits this much higher (m) and the hat is this much wider (clipping rows 5, 6: hat 12 cm / 2-4 cm in Teo's curls) */
 const HAIR_RISE = { teo: 0.012, ama: 0.01, nico: 0.012 }; const HAIR_W = { teo: 1.1, ama: 1.08, nico: 1.1 }; const HAIR_H = { teo: 1.2, ama: 1.18, nico: 1.2 }; /* round 5 (user: 'not fit for him'): a snug knit cap: width ~ the head + hair, a taller crown, the cuff at the hairline (the 1.32 x 1.22 x +5 cm beret floated like a pancake) */ /* round 4: curls / braids still poked through the crown at the back (Teo 15 cm at 29.9): the hat is taller and wider */ // clip63b fix B: worn hats 3-10 cm in the curls / braids at the brim: wider and 1.5 cm higher so the rim rests ON the hair
-export const PEGS = { b1: [-2.0, 0.52, -4.115], b2: [-1.72, 0.52, -4.115], y1: [-1.32, 0.52, -4.115], y2: [-1.04, 0.52, -4.115], y3: [-0.76, 0.52, -4.115] }; // rail moved 4 cm north with Sheep63Set (round 4)
+export const PEGS = { r2: [-2.05, 0.50, -4.115], b1: [-1.78, 0.44, -4.115], b2: [-1.51, 0.50, -4.115], y1: [-1.24, 0.44, -4.115], y2: [-0.97, 0.50, -4.115], y3: [-0.70, 0.44, -4.115] }; /* v3 item 6: SIX hooks 27 cm apart; the stand RED hat r2 stays on its hook all film (Granny's gift is r1) */ /* ep 63 feedback 2 item 6: the new wooden hat stand, hooks hang from the top beam at staggered heights (Sheep63Set 'HR') */ // rail moved 4 cm north with Sheep63Set (round 4)
 export const BASKET = [-4.55, 0.40, -5.8]; // the red hat on top of the yarn basket (YB)
 /** Granny's lap (chair GC at (-3.9, -6.2) heading 40, seat 0.44): the blanket folded on her lap */
 export const LAP = [-3.702, 0.60, -5.972, 40, 0]; // 8 cm (12 put Teo's right forearm 3 cm in it at 30.5-34) further along her facing (heading 40) than before: the 0.34 m deep bundle cleared her belly (clip63b: torso 3.7-8.7 cm in the wool)
@@ -137,8 +138,9 @@ export function giftTracks63() {
   const peg = (id) => ({ t: 0, rest: [...PEGS[id], 0, 0] });
   return {
     teddy: [{ t: 0, rest: TEDDY_BENCH }, { t: 130.2, held: 'teo', hand: 'both' }, { t: 133.6, held: 'teo', hand: 'Left' }, { t: 152.9, rest: TEDDY_LAP }],
-    blanket: [{ t: 0, rest: LAP }, { t: 24.6, held: 'granny', hand: 'both' }, { t: 28.2, rest: LAP }, { t: 154.0, held: 'granny', hand: 'both' }, { t: 155.2, rest: LAID }],
-    r1: [{ t: 0, rest: [...BASKET, 0, 0] }, { t: 28.5, held: 'granny', hand: 'Right' }, { t: 30.2, rest: [0, 0, 0, 0, 0], worn: 'teo' }],
+    blanket: [{ t: 0, rest: LAP }, { t: 24.6, held: 'granny', hand: 'both' }, { t: 27.2, rest: LAP }, { t: 154.0, held: 'granny', hand: 'both' }, { t: 155.2, rest: LAID }],
+    r1: [{ t: 0, rest: [...BASKET, 0, 0] }, { t: 28.3, held: 'granny', hand: 'both' }, { t: 30.2, rest: [0, 0, 0, 0, 0], worn: 'teo' }],
+    r2: [peg('r2')],
     b1: [peg('b1'), { t: 72.2, held: 'teo', hand: 'Left' }, { t: 85.4, held: 'nico', hand: 'Left' }, { t: 91.8, rest: [0, 0, 0, 0, 0], worn: 'nico' }],
     b2: [peg('b2'), { t: 72.9, held: 'teo', hand: 'Right' }, { t: 89.0, held: 'ama', hand: 'Right' }, { t: 93.3, rest: [0, 0, 0, 0, 0], worn: 'ama' }],
     y1: [peg('y1'), { t: 121.5, held: 'ama', hand: 'Right' }, { t: 128.2, held: 'teo', hand: 'Right' }, { t: 129.8, rest: [0, 0, 0, 0, 0], worn: 'teddy' }],
@@ -152,7 +154,7 @@ export const HANDOVERS = [['b1', 'teo', 'Right', 84.0, 85.9], ['b2', 'teo', 'Lef
 /** GiftTracks + worn states: a rest key with `worn` has no fixed pose: restPose() asks the stage's resolver (`resolve(who, id) -> { pos, quat }`, the crown seat of the wearer's
  *  CURRENT head pose); hats are scaled to the wearer (FIT); refit() re-seats worn hats from the final head pose (after the look and the hand IK) */
 export class HatTracks extends GiftTracks {
-  constructor(props, tracks, move = 0.8) { super(props, tracks, move); for (const [id, K] of Object.entries(tracks)) for (const k of K) k._id = id; this.resolve = null; this.fit = FIT; this.restScale = 0.42; this.carryScale = 0.5; this.supports = null; this.actors = null; }
+  constructor(props, tracks, move = 0.8) { super(props, tracks, move); for (const [id, K] of Object.entries(tracks)) for (const k of K) k._id = id; this.resolve = null; this.fit = FIT; this.restScale = 0.5; this.carryScale = 0.5; /* item 6: the hats on the stand are the same size as in the hand (no size pop), 23 cm wide */ this.supports = null; this.actors = null; }
   restPose(key) {
     if (key.worn && this.resolve) { const r = this.resolve(key.worn, key._id); if (r) { const P = this.props[key._id]; if (P && !P.wornVariant) { const sc = (this.fit[key.worn]?.h ?? 1) * (HAIR_H[key.worn] || 1); r.pos.addScaledVector(V(0, 1, 0).applyQuaternion(r.quat), (P.pom || 0) * sc + (HAIR_RISE[key.worn] || 0)); } return r; } }
     return super.restPose(key);
@@ -164,11 +166,40 @@ export class HatTracks extends GiftTracks {
     for (const [id, K] of Object.entries(this.tracks)) for (let i = 1; i < K.length; i++) {
       const c = K[i], p = K[i - 1]; if (!c.held || !p.held || c.held === p.held) continue; const t0 = c.t - 1.0; if (t < t0 || t >= c.t) continue; /* v1-validation (handover >= 0.3 s with both hands on it): the receiver's hand arrives over 0.5 s and is on it for the last 0.5 s before the swap */
       const P = this.props[id], A = actors[c.held]; if (!P || !A) continue; const w = mj((t - t0) / 0.5); const sides = c.hand === 'both' ? ['Left', 'Right'] : [c.hand];
-      for (const side of sides) { const g = this.gripOf(P, side, A, c.hand !== 'both', 'held', 0); jobs.push({ who: c.held, side, ...g, w, curl: c.hand !== 'both' ? 0.85 : 0.35, prop: id }); }
+      for (const side of sides) { const g = this.gripOf(P, side, A, c.hand !== 'both', 'recv', 0); jobs.push({ who: c.held, side, ...g, w, curl: c.hand !== 'both' ? 0.85 : 0.35, prop: id }); }
     }
     for (const [id, P] of Object.entries(this.props)) { if (P.kind !== 'hat') continue; const S = this.state(id, t); const w = S.rest?.worn; const useVar = !!w && P.variants?.[w] && ((S.mode === 'rest' || S.mode === 'leave') || (S.mode === 'place' && S.k > 0.5)); P.setVariant?.(useVar ? w : null); P.wornVariant = useVar; const f = this.fitOf(S, P); P.group.scale.set(f.w, f.h, f.w); P.group.updateMatrixWorld(true); }
-    this.pullOn(t, actors, jobs); this.clearOfPeople(t, actors, jobs);
+    this.pullOn(t, actors, jobs); this.clearOfPeople(t, actors, jobs); this.giveRed(t, actors, jobs);
     return jobs;
+  }
+  /** v3 (user 19 Dec: "the hat is flying: the hat should touch the granny's hand"): Granny's red hat is driven by her HANDS, not by a flight path. The hat's brim sides ARE the palm targets at every
+   *  frame (hat and hands in the same frame): she reaches (27.7-28.3), takes it by the brim with both palms, lifts it to her chest height and brings it over Teo's head (hover 17 cm above the crown),
+   *  holds a beat, lowers it onto the crown (29.75-30.2), keeps the palms on the brim a beat, then the hands slide off sideways and let go (30.5-31.3). Outside this window the base tracks rule (basket / worn). */
+  giveRed(t, actors, jobs) {
+    if (this._red && this._red.t !== t) this._red = null;
+    const P = this.props.r1, G = actors.granny, W = actors.teo; if (!P || !G || !W || !this.resolve) return;
+    const T0 = 27.7, TG = 28.3, TA = 29.65, TL = 29.8, TF = 30.2, TR0 = 30.5, TR1 = 31.3; if (t < T0 || t > TR1) return;
+    for (let i = jobs.length - 1; i >= 0; i--) if (jobs[i].prop === 'r1') jobs.splice(i, 1);
+    const sc = P.group.scale.y, sw = P.group.scale.x, pom = (P.pom || 0.3) * sc, R = (P.radius || 0.232) * sw; const up = V(0, 1, 0);
+    const crown = this.resolve('teo', 'r1'); if (!crown) return; const upH = V(0, 1, 0).applyQuaternion(crown.quat); const Bf = crown.pos.clone();
+    const B0 = this.restPose(this.tracks.r1[0]).pos.clone().addScaledVector(up, -(P.pom || 0.3) * this.restScale); const Bo = Bf.clone().addScaledVector(upH, 0.17);
+    const sp = G.pos('Spine2'); const fw = G.dir(0, 0, 1); fw.y = 0; fw.normalize(); const toT = Bo.clone().sub(sp); toT.y = 0; if (toT.lengthSq() > 1e-6) toT.normalize(); else toT.copy(fw);
+    const Bs = sp.clone().addScaledVector(toT, 0.25).add(V(0, -0.2, 0)); /* the show point: just in front of her chest */ const C1 = Bs.clone().lerp(B0, 0.1).add(V(0, 0.06, 0));
+    let Bc; const e = (a, b) => mj((t - a) / (b - a));
+    if (t < TG) Bc = B0.clone(); else if (t < TA) { const u = e(TG, TA); const a = B0.clone().lerp(C1, u), b = C1.clone().lerp(Bo, u); Bc = a.lerp(b, u); /* a quadratic arc: up and toward Teo with no stop in the middle */ }
+    else if (t < TL) Bc = Bo.clone(); else { const u = e(TL, TF); Bc = Bo.clone().lerp(Bf, u); }
+    if (t >= TF) Bc = Bf.clone();
+    const q = new THREE.Quaternion().slerp(crown.quat, e(TL, TF)); /* upright while carried; turns to the head's own axis as it lowers */ const Y = up.clone().applyQuaternion(q);
+    P.group.position.copy(Bc).addScaledVector(Y, pom + 0.012 * (t >= TF ? 1 : e(TL, TF))); P.group.quaternion.copy(q); P.group.updateMatrixWorld(true); this._red = { t, Y: Y.clone(), off: pom + 0.012 * (t >= TF ? 1 : e(TL, TF)), fk: t < TG || t >= TF ? 0 : 1 - 0.85 * e(TL, TF) };
+    // the palms: on the brim sides, across from each other, perpendicular to the way from her chest to the hat (her left hand on her left side)
+    const d = Bc.clone().sub(sp); d.y = 0; if (d.lengthSq() < 1e-6) d.copy(fw); d.normalize(); const lat = V(d.z, 0, -d.x); if (lat.dot(G.dir(1, 0, 0)) < 0) lat.negate();
+    const wIn = e(T0, TG) * 0.89 + (t >= TG ? 0.11 : 0), wOut = 1 - e(TR0, TR1); const w = Math.min(wIn, wOut);
+    const slide = e(TR0 + 0.05, TR1 - 0.2); const ph = t < TG ? 0 : 1;
+    for (const [side, m] of [['Left', 1], ['Right', -1]]) {
+      const out = lat.clone().multiplyScalar(m); const rim = Bc.clone().addScaledVector(Y, 0.028).addScaledVector(out, R + 0.004 + 0.07 * slide).addScaledVector(Y, 0.035 * slide);
+      const f = d.clone().multiplyScalar(0.55).addScaledVector(Y, -0.35).addScaledVector(out, -0.1).normalize();
+      jobs.push({ who: 'granny', side, p: rim, n: out.clone().negate(), f, w: ph && t < TR0 ? 1 : w, curl: 0.4, prop: 'r1' });
+    }
   }
   /** a hat in transit (picked from the peg, handed over, being pulled on) never passes through a head or torso: its bounding sphere is pushed out of every body capsule (the hand follows it, hand jobs are re-aimed at the moved hat) */
   clearOfPeople(t, actors, jobs) {
@@ -211,27 +242,35 @@ export class HatTracks extends GiftTracks {
       }
     }
   }
-  /** a hat carried by its pom hangs OUT from the holder's body (55 deg: the brim swings away, the pom toward the body), so the knit is not in his tunic (clipping rows 13, 17, 20-23: torso 5-9 cm in the hats) */
+  /** ITEM 8 (user, 18 Dec 2026: "check every frame how a human holds a hat"): a hat in ONE hand is held BY THE BRIM, the way a person carries a cap: the rim edge between the
+   *  fingers (outside) and the thumb (inside the opening), the crown up and leaning a little toward the holder, the hat's body out in front of the fist (the rim point nearest the holder is
+   *  the grip). The grip is a rim point; the pose is searched over tilt and heading about the fist so the whole knit (axis, dome, rim ring) stays >= 6 cm from every head and torso. The hat is round,
+   *  so its own spin about its axis is free (it is turned so the grip point faces the holder). GRIP_RIM = the grip in hat units (pom top = origin, rim at y = -pom, radius R). */
+  gripLocal(P, far = false) { const s = this.carryScale; const R = (P.radius || 0.232) * s, h = (P.pom || 0.3) * s; return V(0, -h + 0.016, (far ? -1 : 1) * (R - 0.012)); }
   heldPose(P, key, actors) {
     const pose = super.heldPose(P, key, actors); if (P.kind !== 'hat' || key.hand === 'both') return pose; const A = actors[key.held]; if (!A) return pose;
     const away = A.pos(`${key.hand}Hand`).sub(A.pos('Spine2')); away.y = 0; if (away.lengthSq() < 1e-6) away.copy(A.dir(0, 0, 1)); away.normalize();
-    const c = pose.pos.clone().add(P.grip.one.clone().applyQuaternion(pose.quat));
-    // clip63b fix B (heads and torsos 5-19 cm in carried hats): the hat swings about the fist (the grip never moves) to the heading / tilt that keeps the whole knit (axis + brim ring)
-    // >= 6 cm (soft margin) from every person's head (hair included) and torso, nearest to the plain "hangs away from the holder" pose
-    const bodies = this.bodies(actors); const len = (P.pom || 0.15) * this.carryScale, R = (P.radius || 0.1) * this.carryScale; let best = null;
-    const ax = V(), e1 = V(), e2 = V(), pt = V(), seg = V(), ab = V();
-    for (const tilt of [HAT_TILT, 75 * PI / 180, 92 * PI / 180]) for (let a = 0; a < 12; a++) {
-      const az = (a === 0 ? 0 : a % 2 ? (a + 1) / 2 : -a / 2) * 30 * PI / 180; // 0, +30, -30, +60 ... 180 deg off "away"
-      const dir = away.clone().applyAxisAngle(V(0, 1, 0), az); const U = V(0, Math.cos(tilt), 0).addScaledVector(dir, -Math.sin(tilt)).normalize();
-      ax.copy(U).multiplyScalar(-1); e1.copy(ax).cross(Math.abs(ax.y) > 0.9 ? V(1, 0, 0) : V(0, 1, 0)).normalize(); e2.copy(ax).cross(e1).normalize();
-      let cost = 0.02 * Math.abs(az) / PI + 0.01 * (tilt - HAT_TILT) / (35 * PI / 180);
-      for (const f of [0.35, 0.7, 1]) for (let k = 0; k < (f < 0.5 ? 1 : 6); k++) {
-        pt.copy(c).addScaledVector(ax, len * f); if (f >= 0.5) pt.addScaledVector(e1, R * f * Math.cos(k * PI / 3)).addScaledVector(e2, R * f * Math.sin(k * PI / 3));
-        for (const o of bodies) { seg.copy(o.b).sub(o.a); const l2 = seg.lengthSq(); const u = l2 > 1e-9 ? clamp(ab.copy(pt).sub(o.a).dot(seg) / l2) : 0; const d = ab.copy(o.a).addScaledVector(seg, u).distanceTo(pt) - o.r; if (d < 0.06) cost += (0.06 - d) * (0.06 - d) * 400; }
-      }
-      if (!best || cost < best.cost - 1e-9) best = { cost, U: U.clone() };
+    const side = key.hand === 'Left' ? 1 : -1; const gl = this.gripLocal(P); const s = this.carryScale; const len = (P.pom || 0.3) * s, R = (P.radius || 0.232) * s;
+    const c = pose.pos.clone().add(P.grip.one.clone().applyQuaternion(pose.quat)); // the fist point (fistFrame puts the old grip into the curled fingers)
+    const bodies = this.bodies(actors); let best = null; const up = V(0, 1, 0), Zl = V(0, 0, 1); const pt = V(), seg = V(), ab = V(), qy = new THREE.Quaternion(); const loc = [];
+    for (const f of [0.0, 0.35, 0.7]) loc.push(V(0, -len * f, 0)); for (const [rf, yf] of [[1, 1], [0.8, 0.75], [0.6, 0.45]]) for (let k = 0; k < 8; k++) loc.push(V(R * rf * Math.cos(k * PI / 4), -len * yf, R * rf * Math.sin(k * PI / 4)));
+    for (const tilt of [22 * PI / 180, 45 * PI / 180, 70 * PI / 180]) for (let a = 0; a < 12; a++) {
+      const az = (a === 0 ? 0 : a % 2 ? (a + 1) / 2 : -a / 2) * 30 * PI / 180; const dir = away.clone().applyAxisAngle(up, az); const U = V(0, Math.cos(tilt), 0).addScaledVector(dir, -Math.sin(tilt)).normalize(); // crown leans toward the holder
+      const q = new THREE.Quaternion().setFromUnitVectors(up, U); const z = Zl.clone().applyQuaternion(q); z.addScaledVector(U, -z.dot(U)); const want = away.clone().negate(); want.addScaledVector(U, -want.dot(U)); // the grip point faces the holder
+      if (z.lengthSq() > 1e-6 && want.lengthSq() > 1e-6) { z.normalize(); want.normalize(); const ang = Math.atan2(U.dot(z.clone().cross(want)), z.dot(want)); q.premultiply(qy.setFromAxisAngle(U, ang)); }
+      const o = c.clone().sub(gl.clone().applyQuaternion(q)); let cost = 0.02 * Math.abs(az) / PI + 0.01 * (tilt - 22 * PI / 180) / (48 * PI / 180);
+      for (const l of loc) { pt.copy(l).applyQuaternion(q).add(o); for (const bo of bodies) { seg.copy(bo.b).sub(bo.a); const l2 = seg.lengthSq(); const u = l2 > 1e-9 ? clamp(ab.copy(pt).sub(bo.a).dot(seg) / l2) : 0; const d = ab.copy(bo.a).addScaledVector(seg, u).distanceTo(pt) - bo.r; if (d < 0.06) cost += (0.06 - d) * (0.06 - d) * 400; } }
+      if (!best || cost < best.cost - 1e-9) best = { cost, q: q.clone(), o };
     }
-    const q = new THREE.Quaternion().setFromUnitVectors(V(0, 1, 0), best.U); return { pos: c.sub(P.grip.one.clone().applyQuaternion(q)), quat: q };
+    void side; return { pos: best.o, quat: best.q };
+  }
+  /** a palm on the hat: one-hand holds use the rim point (the giver's near side; the receiver of a hand-over takes the opposite side of the rim), palm facing the hat's body, fingers under / outside the rim */
+  gripOf(P, side, A, one = P.hands === 'one', mode = '', down = 0) {
+    if (P.kind !== 'hat' || !one) return super.gripOf(P, side, A, one, mode, down);
+    const q = P.group.quaternion, pos = P.group.position; const gl = this.gripLocal(P, mode === 'recv'); const p = gl.clone().applyQuaternion(q).add(pos);
+    const centre = V(0, -(P.pom || 0.3) * this.carryScale * 0.6, 0).applyQuaternion(q).add(pos); const n = centre.clone().sub(p); n.y *= 0.3; n.normalize(); // palm toward the hat's body
+    const Y = V(0, 1, 0).applyQuaternion(q); const f = Y.clone().negate().addScaledVector(n, 0.3).normalize(); // fingers curl under the rim, thumb on the inside
+    return { p: p.addScaledVector(n, -0.012 * (A.height || 1)), n, f };
   }
   /** people as obstacles for a carried hat: head sphere (hair: +12 %) and torso capsule Hips - Neck (0.11 of the height) */
   bodies(actors) {
@@ -273,6 +312,8 @@ export class HatTracks extends GiftTracks {
   }
   refit(t, actors) {
     super.refit(t, actors);
+    // v3: while Granny carries the red hat the hat sits where her PALMS are (hand leads, hat follows): never a hat in the air beside a hand that fell short of it
+    if (this._red && this._red.t === t && this._red.fk > 0 && actors.granny) { const R = this._red, P = this.props.r1, A = actors.granny; const mid = palmAt(A, 'Left').add(palmAt(A, 'Right')).multiplyScalar(0.5); const o = mid.addScaledVector(R.Y, -0.028 + R.off); P.group.position.lerp(o, R.fk); P.group.updateMatrixWorld(true); }
     for (const [id, P] of Object.entries(this.props)) { const S = this.state(id, t); if ((S.mode !== 'rest' && S.mode !== 'leave') || !S.rest?.worn) continue; const r = this.restPose(S.rest); P.group.position.copy(r.pos); P.group.quaternion.copy(r.quat); P.group.updateMatrixWorld(true); }
     this.updateSupports(t);
   }

@@ -1,0 +1,4702 @@
+[
+ {
+  "title": "01 MWS Walk in hand in hand",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 2.948,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.7,
+     0.85,
+     -0.2
+    ],
+    "look": [
+     -8,
+     0.95,
+     -0.5
+    ],
+    "fov": 42,
+    "to": [
+     -5,
+     0.85,
+     -0.25
+    ],
+    "look2": [
+     -8,
+     0.95,
+     -0.5
+    ],
+    "fov2": 42
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 1500,
+    "milky": 0.35,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "02 LOW Granny lights lamp L1",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 2.948,
+  "end_override": 8.844,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.4,
+     0.7,
+     2.3
+    ],
+    "look": [
+     -7.4,
+     1.25,
+     0.2
+    ],
+    "fov": 38,
+    "to": [
+     -6.5,
+     0.72,
+     2.2
+    ],
+    "look2": [
+     -7.5,
+     1.9,
+     0.1
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 1500,
+    "milky": 0.35,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "03 MS2 Look back at the faint star",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 8.844,
+  "end_override": 14.42,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.6,
+     0.7,
+     0.5
+    ],
+    "look": [
+     -6.3,
+     1,
+     -1
+    ],
+    "fov": 38,
+    "to": [
+     -4.6,
+     0.7,
+     0.3
+    ],
+    "look2": [
+     -6.3,
+     1,
+     -1
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 1500,
+    "milky": 0.35,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "04 MCU Little star blooms",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 14.42,
+  "end_override": 17.84,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.1,
+     0.55,
+     -0.2
+    ],
+    "look": [
+     -6.2,
+     1.05,
+     -1.2
+    ],
+    "fov": 30,
+    "to": [
+     -5.144,
+     0.57,
+     -0.24
+    ],
+    "look2": [
+     -6.2,
+     1.05,
+     -1.2
+    ],
+    "fov2": 30
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 1500,
+    "milky": 0.35,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "05 MS Shining where the angels are",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 17.84,
+  "end_override": 23.28,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.6,
+     0.75,
+     0.75
+    ],
+    "look": [
+     -6.4,
+     0.95,
+     -0.95
+    ],
+    "fov": 36,
+    "to": [
+     -4.672,
+     0.758,
+     0.682
+    ],
+    "look2": [
+     -6.4,
+     0.95,
+     -0.95
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 1500,
+    "milky": 0.35,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "06 CRANE Paint the night with gold",
+  "line_from": 1,
+  "line_to": 2,
+  "start_override": 23.28,
+  "end_override": 29.52,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6,
+     1.2,
+     2.2
+    ],
+    "look": [
+     -6.4,
+     1.6,
+     -18
+    ],
+    "fov": 54,
+    "to": [
+     -6.1,
+     2.6,
+     2.25
+    ],
+    "look2": [
+     -6.4,
+     3.5,
+     -30
+    ],
+    "fov2": 54
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9aa6ee",
+     "ground": "#353c78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#e9eeff",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#c8d4ff",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307f"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.42,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2050,
+    "milky": 0.4,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N0N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "07 MS Tell a tale that dreams unfold",
+  "line_from": 2,
+  "line_to": 3,
+  "start_override": 29.52,
+  "end_override": 35.04,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.3,
+     0.85,
+     1.5
+    ],
+    "look": [
+     -6.4,
+     0.85,
+     -1
+    ],
+    "fov": 36,
+    "to": [
+     -4.384,
+     0.85,
+     1.4
+    ],
+    "look2": [
+     -6.4,
+     0.85,
+     -1
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "08 MCU Sparkle softly over me",
+  "line_from": 3,
+  "line_to": 4,
+  "start_override": 35.04,
+  "end_override": 40.9,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5,
+     0.6,
+     -0.1
+    ],
+    "look": [
+     -6.2,
+     0.8,
+     -1.15
+    ],
+    "fov": 30,
+    "to": [
+     -5.048,
+     0.608,
+     -0.142
+    ],
+    "look2": [
+     -6.2,
+     0.8,
+     -1.15
+    ],
+    "fov2": 30
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "09 MS Fill my heart with melody",
+  "line_from": 4,
+  "line_to": 5,
+  "start_override": 40.9,
+  "end_override": 47.04,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.5,
+     0.8,
+     0.95
+    ],
+    "look": [
+     -6.4,
+     0.85,
+     -1
+    ],
+    "fov": 38,
+    "to": [
+     -4.6,
+     0.8,
+     0.65
+    ],
+    "look2": [
+     -6.4,
+     0.85,
+     -1
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "10 TRK Walk along the wall",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 47.04,
+  "end_override": 53.064,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.3,
+     0.85,
+     -0.7
+    ],
+    "look": [
+     -5.6,
+     0.85,
+     -1.2
+    ],
+    "fov": 40,
+    "to": [
+     -3.9,
+     0.85,
+     -1.3
+    ],
+    "look2": [
+     -4.9,
+     0.85,
+     -1.7
+    ],
+    "fov2": 40
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "11 HIGH Park reveal, the moon cloud",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 53.064,
+  "end_override": 58.96,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     3.6,
+     0.8
+    ],
+    "look": [
+     -3.4,
+     0,
+     -4.2
+    ],
+    "fov": 46,
+    "to": [
+     -0.6,
+     3.6,
+     0.8
+    ],
+    "look2": [
+     -2.8,
+     0,
+     -4.2
+    ],
+    "fov2": 46
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.42
+    },
+    "sun": {
+     "color": "#E9EEFF",
+     "i": 0.32,
+     "pos": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBD"
+ },
+ {
+  "title": "12 MSL Shore path to the cot",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 58.96,
+  "end_override": 64.16,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2,
+     0.55,
+     -1.5
+    ],
+    "look": [
+     -2.7,
+     0.75,
+     -3.8
+    ],
+    "fov": 36,
+    "to": [
+     -2.028,
+     0.558,
+     -1.592
+    ],
+    "look2": [
+     -2.7,
+     0.75,
+     -3.8
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9aa6ee",
+     "ground": "#353c78",
+     "i": 0.435
+    },
+    "sun": {
+     "color": "#e7edff",
+     "i": 0.535,
+     "pos": [
+      -0.137,
+      0.429,
+      0.033
+     ]
+    },
+    "rim": {
+     "color": "#c8d4ff",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307f"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 0.5,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N1N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "13 MWS Little moon with silver light",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 64.16,
+  "end_override": 69.58,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.55,
+     0.75,
+     -1.2
+    ],
+    "look": [
+     -2.75,
+     1.4,
+     -6
+    ],
+    "fov": 44,
+    "to": [
+     -2.55,
+     0.75,
+     -1.2
+    ],
+    "look2": [
+     -2.9,
+     2.6,
+     -9
+    ],
+    "fov2": 44
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "14 MCU Guide the clouds",
+  "line_from": 6,
+  "line_to": 7,
+  "start_override": 69.58,
+  "end_override": 75.52,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.2,
+     0.7,
+     -3
+    ],
+    "look": [
+     -2.45,
+     0.85,
+     -3.85
+    ],
+    "fov": 30,
+    "to": [
+     0.094,
+     0.706,
+     -3.034
+    ],
+    "look2": [
+     -2.45,
+     0.85,
+     -3.85
+    ],
+    "fov2": 30
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "15 MS Baby bunny rests its head",
+  "line_from": 7,
+  "line_to": 8,
+  "start_override": 75.52,
+  "end_override": 81.16,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.75,
+     0.6,
+     -1.6
+    ],
+    "look": [
+     -2.4,
+     0.35,
+     -3.45
+    ],
+    "fov": 36,
+    "to": [
+     -1.776,
+     0.59,
+     -1.674
+    ],
+    "look2": [
+     -2.4,
+     0.35,
+     -3.45
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "16 CU Snuggled in a cozy bed",
+  "line_from": 8,
+  "line_to": 9,
+  "start_override": 81.16,
+  "end_override": 87.16,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.15,
+     0.38,
+     -1.75
+    ],
+    "look": [
+     -2.4,
+     0.32,
+     -3.45
+    ],
+    "fov": 30,
+    "to": [
+     -2.16,
+     0.378,
+     -1.818
+    ],
+    "look2": [
+     -2.4,
+     0.32,
+     -3.45
+    ],
+    "fov2": 30
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TBG"
+ },
+ {
+  "title": "17 MWS Flowers close their petals",
+  "line_from": 9,
+  "line_to": 10,
+  "start_override": 87.16,
+  "end_override": 92.42,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.7,
+     0.95,
+     -1.1
+    ],
+    "look": [
+     -2.75,
+     0.55,
+     -4.6
+    ],
+    "fov": 44,
+    "to": [
+     -2.702,
+     0.934,
+     -1.24
+    ],
+    "look2": [
+     -2.75,
+     0.55,
+     -4.6
+    ],
+    "fov2": 44
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "18 MS Waiting for the morning light",
+  "line_from": 10,
+  "line_to": 11,
+  "start_override": 92.42,
+  "end_override": 98.8,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.45,
+     0.7,
+     -2.05
+    ],
+    "look": [
+     -2.25,
+     0.7,
+     -3.7
+    ],
+    "fov": 38,
+    "to": [
+     -1.482,
+     0.7,
+     -2.116
+    ],
+    "look2": [
+     -2.25,
+     0.7,
+     -3.7
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "19 TRK Walk out of the park",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 98.8,
+  "end_override": 103.18,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.6,
+     0.85,
+     0.2
+    ],
+    "look": [
+     -1.3,
+     0.8,
+     -2.2
+    ],
+    "fov": 40,
+    "to": [
+     0.4,
+     0.85,
+     0
+    ],
+    "look2": [
+     -1.3,
+     0.8,
+     -2.2
+    ],
+    "fov2": 40
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "20 CUB Bunny wakes and hops out",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 103.18,
+  "end_override": 107.6,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.1,
+     0.32,
+     -3.95
+    ],
+    "look": [
+     -2.3,
+     0.3,
+     -3.2
+    ],
+    "fov": 34,
+    "to": [
+     -3.068,
+     0.319,
+     -3.92
+    ],
+    "look2": [
+     -2.3,
+     0.3,
+     -3.2
+    ],
+    "fov2": 34
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "BTG"
+ },
+ {
+  "title": "21 TRK The bunny follows",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 107.6,
+  "end_override": 112.024,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.3,
+     0.8,
+     0.4
+    ],
+    "look": [
+     -0.6,
+     0.6,
+     -0.9
+    ],
+    "fov": 40,
+    "to": [
+     1,
+     0.8,
+     0.2
+    ],
+    "look2": [
+     -0.6,
+     0.6,
+     -0.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.75,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.44,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "22 LOW Granny lights the first lane lamp",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 112.024,
+  "end_override": 115.4,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.6,
+     0.75,
+     1
+    ],
+    "look": [
+     -0.55,
+     1.4,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     1.514,
+     0.776,
+     1
+    ],
+    "look2": [
+     -0.55,
+     1.4,
+     1
+    ],
+    "fov2": 46
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9aa6ee",
+     "ground": "#353c78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#e4ebff",
+     "i": 0.675,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#c8d4ff",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307f"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.45,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N2N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "23 TRKW Little lights begin to glow",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 115.4,
+  "end_override": 120.96,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.4,
+     0.85,
+     0.1
+    ],
+    "look": [
+     0.8,
+     0.9,
+     -0.8
+    ],
+    "fov": 42,
+    "to": [
+     3,
+     0.85,
+     0
+    ],
+    "look2": [
+     0.8,
+     0.9,
+     -0.8
+    ],
+    "fov2": 42
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "24 MS Dancing where the breezes blow",
+  "line_from": 12,
+  "line_to": 13,
+  "start_override": 120.96,
+  "end_override": 126.64,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.4,
+     0.75,
+     0.8
+    ],
+    "look": [
+     1.2,
+     1,
+     -0.4
+    ],
+    "fov": 38,
+    "to": [
+     3.2,
+     0.75,
+     0.65
+    ],
+    "look2": [
+     1.2,
+     1,
+     -0.4
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "25 MS One by one, Ama waves",
+  "line_from": 13,
+  "line_to": 14,
+  "start_override": 126.64,
+  "end_override": 132.7,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.3,
+     0.85,
+     1.3
+    ],
+    "look": [
+     1.3,
+     1,
+     -1.5
+    ],
+    "fov": 36,
+    "to": [
+     2.26,
+     0.856,
+     1.188
+    ],
+    "look2": [
+     1.3,
+     1,
+     -1.5
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBA"
+ },
+ {
+  "title": "26 HIGH Making pretty patterns",
+  "line_from": 14,
+  "line_to": 15,
+  "start_override": 132.7,
+  "end_override": 138.24,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2,
+     4,
+     1.9
+    ],
+    "look": [
+     3,
+     0.4,
+     -1
+    ],
+    "fov": 44,
+    "to": [
+     2.6,
+     4.6,
+     1.4
+    ],
+    "look2": [
+     3,
+     0.4,
+     -1
+    ],
+    "fov2": 44
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBK"
+ },
+ {
+  "title": "27 MCU The count 1 2 3",
+  "line_from": 15,
+  "line_to": 16,
+  "start_override": 138.24,
+  "end_override": 144.42,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5,
+     0.65,
+     0.7
+    ],
+    "look": [
+     3.6,
+     1.05,
+     -1.2
+    ],
+    "fov": 38,
+    "to": [
+     4.7,
+     0.65,
+     0.4
+    ],
+    "look2": [
+     3.6,
+     1.05,
+     -1.2
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "28 WIDE What a lovely sight to see",
+  "line_from": 16,
+  "line_to": 17,
+  "start_override": 144.42,
+  "end_override": 150.48,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.3,
+     1.5,
+     2.25
+    ],
+    "look": [
+     3.8,
+     1.4,
+     -8
+    ],
+    "fov": 48,
+    "to": [
+     3,
+     2.3,
+     2.25
+    ],
+    "look2": [
+     4,
+     2.2,
+     -14
+    ],
+    "fov2": 48
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.52,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3peak",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "29 MS Through the rose arch",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 150.48,
+  "end_override": 156.4,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.2,
+     0.8,
+     0.6
+    ],
+    "look": [
+     5.8,
+     1,
+     -0.3
+    ],
+    "fov": 38,
+    "to": [
+     10.053,
+     0.807,
+     0.57
+    ],
+    "look2": [
+     5.8,
+     1,
+     -0.3
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#a0a9f0",
+     "ground": "#353c78",
+     "i": 0.465
+    },
+    "sun": {
+     "color": "#e4ebff",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#c8d4ff",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307f"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N3N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBK"
+ },
+ {
+  "title": "30 MS Granny lights her last lamp",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 156.4,
+  "end_override": 162.36,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7,
+     0.75,
+     1.8
+    ],
+    "look": [
+     7.5,
+     0.6,
+     -0.7
+    ],
+    "fov": 38,
+    "to": [
+     7.02,
+     0.744,
+     1.7
+    ],
+    "look2": [
+     7.5,
+     0.6,
+     -0.7
+    ],
+    "fov2": 38
+   },
+   "dof": 0.25,
+   "transition": "bloom"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "31 MCU Close your eyes, my little dear",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 162.36,
+  "end_override": 167.86,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.25,
+     0.52,
+     0.75
+    ],
+    "look": [
+     7.7,
+     0.5,
+     -0.45
+    ],
+    "fov": 32,
+    "to": [
+     7.268,
+     0.519,
+     0.702
+    ],
+    "look2": [
+     7.7,
+     0.5,
+     -0.45
+    ],
+    "fov2": 32
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TBG"
+ },
+ {
+  "title": "32 MS Happy dreams are waiting near",
+  "line_from": 18,
+  "line_to": 19,
+  "start_override": 167.86,
+  "end_override": 173.9,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.75,
+     0.72,
+     1
+    ],
+    "look": [
+     7.35,
+     0.55,
+     -0.7
+    ],
+    "fov": 36,
+    "to": [
+     6.774,
+     0.713,
+     0.932
+    ],
+    "look2": [
+     7.35,
+     0.55,
+     -0.7
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBP"
+ },
+ {
+  "title": "33 MWSUP Sail upon a cloud of white",
+  "line_from": 19,
+  "line_to": 20,
+  "start_override": 173.9,
+  "end_override": 179.88,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.1,
+     0.45,
+     1.3
+    ],
+    "look": [
+     7.6,
+     4,
+     -12
+    ],
+    "fov": 46,
+    "to": [
+     7.105,
+     0.489,
+     1.155
+    ],
+    "look2": [
+     7.6,
+     4,
+     -12
+    ],
+    "fov2": 46
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "34 WIDE Through the peaceful gentle night",
+  "line_from": 20,
+  "line_to": 21,
+  "start_override": 179.88,
+  "end_override": 185.94,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.6,
+     0.95,
+     2.3
+    ],
+    "look": [
+     6,
+     6.5,
+     -25
+    ],
+    "fov": 50,
+    "to": [
+     8.586,
+     0.98,
+     2.154
+    ],
+    "look2": [
+     6,
+     6.5,
+     -25
+    ],
+    "fov2": 50
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#B0B5F6",
+     "ground": "#353C78",
+     "i": 0.51
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.5,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4swell",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "35 MCU Let the moonlight softly gleam",
+  "line_from": 21,
+  "line_to": 22,
+  "start_override": 185.94,
+  "end_override": 191.96,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.15,
+     1.05,
+     0.55
+    ],
+    "look": [
+     7.65,
+     0.55,
+     -0.4
+    ],
+    "fov": 30,
+    "to": [
+     7.17,
+     1.03,
+     0.512
+    ],
+    "look2": [
+     7.65,
+     0.55,
+     -0.4
+    ],
+    "fov2": 30
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.48,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4beam",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TBG"
+ },
+ {
+  "title": "36 MS As you find a lovely dream",
+  "line_from": 22,
+  "line_to": 23,
+  "start_override": 191.96,
+  "end_override": 198.08,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.3,
+     0.8,
+     0.35
+    ],
+    "look": [
+     7.9,
+     0.5,
+     -0.3
+    ],
+    "fov": 36,
+    "to": [
+     6.364,
+     0.788,
+     0.324
+    ],
+    "look2": [
+     7.9,
+     0.5,
+     -0.3
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#A6ACF2",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2600,
+    "milky": 0.45,
+    "heroStar": 0.35,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBP"
+ },
+ {
+  "title": "37 MS Silent yawn, the quilt",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 198.08,
+  "end_override": 201.18,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.9,
+     0.85,
+     0.95
+    ],
+    "look": [
+     7.55,
+     0.5,
+     -0.6
+    ],
+    "fov": 36,
+    "to": [
+     6.926,
+     0.836,
+     0.888
+    ],
+    "look2": [
+     7.55,
+     0.5,
+     -0.6
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#a0a9f0",
+     "ground": "#353c78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#e4ebff",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#c8d4ff",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307f"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 2800,
+    "milky": 0.55,
+    "heroStar": 0.775,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N4N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "38 MCU Twinkle twinkle little star",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 201.18,
+  "end_override": 206.32,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.4,
+     0.42,
+     0.65
+    ],
+    "look": [
+     7.7,
+     1.7,
+     -3.2
+    ],
+    "fov": 32,
+    "to": [
+     7.411,
+     0.467,
+     0.508
+    ],
+    "look2": [
+     7.7,
+     1.7,
+     -3.2
+    ],
+    "fov2": 32
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "39 WIDE Send your wishes near and far",
+  "line_from": 24,
+  "line_to": 25,
+  "start_override": 206.32,
+  "end_override": 212.44,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.9,
+     1.35,
+     2.2
+    ],
+    "look": [
+     6,
+     2.4,
+     -6
+    ],
+    "fov": 48,
+    "to": [
+     8.85,
+     1.368,
+     2.06
+    ],
+    "look2": [
+     6,
+     2.4,
+     -6
+    ],
+    "fov2": 48
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGB"
+ },
+ {
+  "title": "40 MWS Keep the sleeping meadow bright",
+  "line_from": 25,
+  "line_to": 26,
+  "start_override": 212.44,
+  "end_override": 215.4,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.9,
+     0.9,
+     1.7
+    ],
+    "look": [
+     3.5,
+     1.4,
+     -4.2
+    ],
+    "fov": 40,
+    "to": [
+     6.825,
+     0.911,
+     1.57
+    ],
+    "look2": [
+     3.5,
+     1.4,
+     -4.2
+    ],
+    "fov2": 40
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGA"
+ },
+ {
+  "title": "41 MS Pip waves goodnight",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 215.4,
+  "end_override": 218.08,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6,
+     1,
+     -0.2
+    ],
+    "look": [
+     8.6,
+     1.2,
+     -0.4
+    ],
+    "fov": 40,
+    "to": [
+     6.104,
+     1.008,
+     -0.208
+    ],
+    "look2": [
+     8.6,
+     1.2,
+     -0.4
+    ],
+    "fov2": 40
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBPK"
+ },
+ {
+  "title": "42 CRANE Wrap the world in tender light",
+  "line_from": 26,
+  "line_to": 27,
+  "start_override": 218.08,
+  "end_override": 224.14,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.6,
+     1.7,
+     1.5
+    ],
+    "look": [
+     7.4,
+     0.8,
+     -6
+    ],
+    "fov": 56,
+    "to": [
+     8.4,
+     4.5,
+     1
+    ],
+    "look2": [
+     10,
+     12,
+     -40
+    ],
+    "fov2": 56
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.53
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.5,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5peak",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBAPK"
+ },
+ {
+  "title": "43 MCU When the morning comes to play",
+  "line_from": 27,
+  "line_to": 28,
+  "start_override": 224.14,
+  "end_override": 230.22,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.2,
+     0.5,
+     0.6
+    ],
+    "look": [
+     7.65,
+     0.48,
+     -0.45
+    ],
+    "fov": 32,
+    "to": [
+     7.218,
+     0.499,
+     0.558
+    ],
+    "look2": [
+     7.65,
+     0.48,
+     -0.45
+    ],
+    "fov2": 32
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TBG"
+ },
+ {
+  "title": "44 MS We will greet a happy day",
+  "line_from": 28,
+  "line_to": 29,
+  "start_override": 230.22,
+  "end_override": 237.04,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.8,
+     0.7,
+     1.05
+    ],
+    "look": [
+     7.35,
+     0.52,
+     -0.7
+    ],
+    "fov": 36,
+    "to": [
+     6.822,
+     0.693,
+     0.98
+    ],
+    "look2": [
+     7.35,
+     0.52,
+     -0.7
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.48
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.46,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N5",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "45 MS Granny rests her hand on his shoulder",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 237.04,
+  "end_override": 243.5,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.5,
+     0.85,
+     0.55
+    ],
+    "look": [
+     7.35,
+     0.6,
+     -0.65
+    ],
+    "fov": 36,
+    "to": [
+     6.534,
+     0.84,
+     0.502
+    ],
+    "look2": [
+     7.35,
+     0.6,
+     -0.65
+    ],
+    "fov2": 36
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 0.98,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N6",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TG"
+ },
+ {
+  "title": "46 MCU The lamplighter turns her lantern down",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 243.5,
+  "end_override": 246.895,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.2,
+     0.8,
+     0.2
+    ],
+    "look": [
+     7.2,
+     0.75,
+     -0.8
+    ],
+    "fov": 34,
+    "to": [
+     6.24,
+     0.798,
+     0.16
+    ],
+    "look2": [
+     7.2,
+     0.75,
+     -0.8
+    ],
+    "fov2": 34
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 0.98,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N6",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "GT"
+ },
+ {
+  "title": "47 RISE Rise over the sleeping town to the star",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 246.895,
+  "end_override": 251.76,
+  "setting": {
+   "twinkle64v2": true,
+   "twinkle64Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.6,
+     1.2,
+     1.6
+    ],
+    "look": [
+     7.5,
+     0.3,
+     -0.5
+    ],
+    "fov": 50,
+    "to": [
+     7.4,
+     9,
+     2.5
+    ],
+    "look2": [
+     12,
+     40,
+     -90
+    ],
+    "fov2": 50
+   },
+   "dof": 0.25,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "night",
+   "cine": {
+    "hemi": {
+     "sky": "#9AA6EE",
+     "ground": "#353C78",
+     "i": 0.45
+    },
+    "sun": {
+     "color": "#E4EBFF",
+     "i": 0.6,
+     "pos": [
+      -0.575,
+      0.358,
+      -0.735
+     ]
+    },
+    "rim": {
+     "color": "#C8D4FF",
+     "i": 1
+    },
+    "env": 0.3,
+    "bg": "#24307F"
+   },
+   "grade": {
+    "exposure": 0.98,
+    "sat": 1.16,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#121838",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.4,
+    "threshold": 0.72
+   },
+   "night": {
+    "dome": {
+     "top": "#141A4F",
+     "mid": "#24307F",
+     "horizon": "#4A4CA4",
+     "glow": "#8C7CCB",
+     "glowI": 0.45
+    },
+    "stars": 3000,
+    "milky": 0.65,
+    "heroStar": 1.2,
+    "moon": 1,
+    "skyGlowRim": {
+     "color": "#D8E2FF",
+     "i": 0.35
+    }
+   },
+   "preset_id": "N6",
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.5,
+    "env": false
+   }
+  },
+  "_cast": "TGBAPK"
+ }
+]

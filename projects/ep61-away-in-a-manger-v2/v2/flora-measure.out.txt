@@ -1,0 +1,45 @@
+﻿
+== draft-10 trees: 33476 triangles, 2 meshes (draw calls before shadows), NaN 0
+box [[-21.69,-0.74,-15.27],[10.26,10.1,13.97]]
+instanced {}
+
+== draft-11 trees: 96346 triangles, 10 meshes (draw calls before shadows), NaN 0
+box [[-21.69,-0.25,-14.8],[9.92,10.1,13.97]]
+instanced {"manger61_leaves_olive":2520,"manger61_leaves_almond":396,"manger61_leaves_pomegranate":1188,"manger61_leaves_lemon":396,"manger61_leaves_fig":528,"manger61_leaves_cypress":936,"manger61_fruit":196}
+
+obstacles identical: true
+O1@-9,-8.5 r0.36 h4 | O2@7,1.5 r0.32 h4 | O3@-7.5,-11 r0.44 h4 | O4@7.5,-9.5 r0.38 h4 | PL1@6.5,6.5 r0.38 h8 | PL2@-13.5,10.5 r0.35 h8 | PL3@-18,6 r0.39 h8 | AL@-5.9,-4.8 r0.23 h3 | PG@3.9,1.2 r0.20 h3 | LM@-12.3,2 r0.21 h3 | FG@6.5,-3 r0.26 h3 | CY1@-15.5,4 r0.40 h6.5 | CY2@9,-11 r0.40 h7.5 | CY3@-13,-6 r0.40 h5.5
+
+tree      reach10 reach11   top10  top11   trunkside-clearance(0.3-1.6m above ground) 10 / 11
+O1         3.31    3.32    4.94   4.82     0.41 / 0.41
+O2         2.67    2.45    3.79   3.75     0.37 / 0.38
+O3         4.46    4.43    5.17   5.14     0.49 / 0.50
+O4         3.66    3.58    3.45   3.61     0.43 / 0.43
+PL1        4.08    4.08    7.76   7.76     0.45 / 0.45
+PL2        4.44    4.44    6.68   6.68     0.40 / 0.40
+PL3        3.85    3.85    8.60   8.60     0.46 / 0.46
+AL         2.61    2.43    3.90   3.70     0.32 / -
+PG         2.42    2.48    3.38   3.39     0.26 / 0.25
+LM         1.60    1.47    3.16   2.76     0.55 / 0.27
+FG         3.29    3.66    3.60   3.64     0.32 / 0.33
+CY1        3.54    3.54    8.96   8.96     0.45 / 0.46
+CY2        3.22    2.67    7.10   7.13     0.46 / 0.45
+CY3        3.06    2.70    5.00   5.07     0.45 / 0.45
+lowest canopy (non-trunk) point above ground O1 1.69 -> 1.51
+lowest canopy (non-trunk) point above ground O2 1.41 -> 1.16
+lowest canopy (non-trunk) point above ground O3 1.62 -> 1.40
+lowest canopy (non-trunk) point above ground O4 0.63 -> 0.66
+lowest canopy (non-trunk) point above ground PL1 1.76 -> 1.76
+lowest canopy (non-trunk) point above ground PL2 1.48 -> 1.48
+lowest canopy (non-trunk) point above ground PL3 1.43 -> 1.43
+lowest canopy (non-trunk) point above ground AL 1.59 -> 1.86
+lowest canopy (non-trunk) point above ground PG 1.35 -> 1.20
+lowest canopy (non-trunk) point above ground LM 1.49 -> 1.36
+lowest canopy (non-trunk) point above ground FG 1.72 -> 1.31
+lowest canopy (non-trunk) point above ground CY1 0.50 -> 0.91
+lowest canopy (non-trunk) point above ground CY2 0.50 -> 0.89
+lowest canopy (non-trunk) point above ground CY3 2.08 -> 0.78
+wind update fn: function clumps 5964 fruit 196
+
+== full set: 540235 triangles, 114 meshes, NaN 0, built in 777 ms; shrubs {"lavender":139,"rosemary":80}
+S.update(12.5) ok

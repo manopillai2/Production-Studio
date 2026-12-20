@@ -1,0 +1,12 @@
+(node:22380) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+gate replica: 19 frames 206-207.5 s at 12 fps in 5 s; pairs 8, ranges 8, frames-with-hit 9 (declared contacts skipped)
+ranges frames  max cm   at      pair  [deepest piece | meshes] @point  first ranges
+    1      2    2.8  206.83  cc|mary (left forearm) / joseph (right hand)  [right hand | m_g_Leftsleeve57 / m_Righthand] @[-0.05,0.81,-7.01]  206.83-206.92
+    1      1    7.1  206.75  cc|joseph (right hand) / mary (torso)  [torso | m_Righthand / m_g_robe] @[-0.18,1.04,-6.93]  206.75-206.75
+    1      1    3.6  206.83  cc|joseph (right hand) / mary (left forearm)  [left forearm | m_Righthand / m_g_Leftsleeve57] @[-0.05,0.78,-6.92]  206.83-206.83
+    1      1    3.5  206.83  cc|joseph (right hand) / mary (left upperarm)  [left upperarm | m_Righthand / m_g_Leftsleeve57] @[-0.06,0.85,-6.97]  206.83-206.83
+    1      1    3.5  206.83  cc|mary (left upperarm) / joseph (right hand)  [right hand | m_g_Leftsleeve57 / m_Righthand] @[-0.06,0.82,-7.01]  206.83-206.83
+    1      1    3.5  206.75  cc|mary (torso) / joseph (right hand)  [right hand | m_veil / m_Righthand] @[-0.16,1.08,-7.02]  206.75-206.75
+    1      1    3.1  206.83  cc|joseph (right forearm) / mary (left upperarm)  [left upperarm | m_Righthand / m_g_Leftsleeve57] @[-0.04,0.85,-6.98]  206.83-206.83
+    1      1    1.7  206.67  cc|mary (head) / joseph (right hand)  [right hand | m_veil / m_Righthand] @[-0.14,1.39,-6.99]  206.67-206.67

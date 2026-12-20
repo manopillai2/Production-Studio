@@ -39,3 +39,13 @@
 - 18 Dec 2026: user rejected v1; PLAN-V2.md saved (creative director, Opus); builder a34f1fd resumed for phase 1 (sky+town).
 - 18 Dec 2026 12:12: v2 draft-2 rendered; clipping FAIL 17 visible; no delivered v2 (gates). Snapshots: snap49/snap38/snap30. Report to user.
 - 18 Dec 2026: v3 rework (wide cameras per PLAN-V3 from creative director, Teo walk_childish, Granny arm/ankle fixes, softer paint hand). draft-3.mp4 rendered; clipping FAIL 32 visible (4 high); no delivered version; validation/learnings not run.
+- 19 Dec 2026: ep 64 v4 rework built (world from ep 63, sky cameras, Ama door, simple Granny); gates FAIL (clipping 11 shallow highs, v1-validation 35 critical); no preview-v2; draft-4 only. See v4/LOG-*.md.
+- 19 Dec 2026: ep 64 draft-5 (toddler cameras) rendered and sent; delivered preview-v2 still blocked by clipping (11 shallow highs) and v1-validation gates; opt-out/contact declarations need the user's go-ahead.
+- 19 Dec 2026: gates removed by user; preview-v2 delivered (--feedback). WIP updated.
+- 19 Dec 2026: preview-v3 delivered (Opus camera plan applied, one stills review, 2 shots fixed).
+- 19 Dec 2026: preview-v4 delivered (gaze to bunny, Ama visibility, bunny basket, 10 close-ups).
+- 19 Dec 2026: user feedback on v4: add Grandpa, elders hold hands and take part in the lyrics. Register v4/USER-FEEDBACK-v4-grandpa.md. Opus plan + Grandpa character build started.
+- 19 Dec 2026: preview-v5 delivered (Grandpa Tom, couple walk, elders react to lyrics).
+- 19 Dec 2026: user feedback on v5 saved (v4/USER-FEEDBACK-v5.md, 12 items). Builder (spacing, natural hands, gaze, Ama, props 80%, bolsters) + Opus camera redesign running; learnings recorded.
+- 19 Dec 2026: preview-v6 delivered.
+- 19 Dec 2026: 4K made and channel package written; release gate: only self-review/muted viewing open.

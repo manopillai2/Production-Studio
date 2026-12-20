@@ -1,0 +1,230 @@
+{
+ "film": "old-macdonald-had-a-farm",
+ "episode": 62,
+ "introOffset": 0,
+ "source_srt": "storage/media/exports/episode-62/final/Old-MacDonald-Had-a-Farm-4K.srt",
+ "audio": "storage/media/exports/episode-62/final/Old-MacDonald-Had-a-Farm-4K.mp4",
+ "note": "segments are SCENE seconds (film = scene + 5). The engine's E-I-E-I-O letters and animal badges are placed for 16:9, so they are hidden (hud=null) and redrawn by ffmpeg in the portrait safe area.",
+ "framing": {
+  "3": [
+   0.45,
+   0.42,
+   0.65,
+   0.62
+  ],
+  "4": [
+   0.4,
+   0.46,
+   0.55,
+   0.55
+  ],
+  "5": [
+   0.4,
+   0.47,
+   0.55,
+   0.64
+  ],
+  "8": [
+   0.6,
+   0.6,
+   0.7,
+   0.58
+  ],
+  "9": [
+   0.48,
+   0.72,
+   0.6,
+   0.6
+  ],
+  "10": [
+   0.5,
+   0.5,
+   0.58,
+   0.6
+  ],
+  "11": [
+   0.36,
+   0.36,
+   0.62,
+   0.6
+  ],
+  "14": [
+   0.75,
+   0.75,
+   0.6,
+   0.62
+  ],
+  "15": [
+   0.5,
+   0.55,
+   0.55,
+   0.62
+  ],
+  "16": [
+   0.42,
+   0.48,
+   0.65,
+   0.62
+  ],
+  "17": [
+   0.45,
+   0.7,
+   0.6,
+   0.62
+  ],
+  "18": [
+   0.45,
+   0.55,
+   0.45,
+   0.62
+  ],
+  "35": [
+   0.54,
+   0.57,
+   0.6,
+   0.6
+  ],
+  "36": [
+   0.43,
+   0.5,
+   0.62,
+   0.62
+  ],
+  "37": [
+   0.45,
+   0.45,
+   0.6,
+   0.62
+  ],
+  "38": [
+   0.45,
+   0.6,
+   0.55,
+   0.6
+  ],
+  "40": [
+   0.5,
+   0.5,
+   0.36,
+   0.58
+  ],
+  "41": [
+   0.52,
+   0.52,
+   0.37,
+   0.58
+  ],
+  "42": [
+   0.5,
+   0.5,
+   0.36,
+   0.58
+  ],
+  "43": [
+   0.4,
+   0.52,
+   0.5,
+   0.6
+  ],
+  "44": [
+   0.38,
+   0.38,
+   0.6,
+   0.6
+  ]
+ },
+ "approved_words": "",
+ "approved_4k_words": "",
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "feed-the-cow",
+   "title": "Feed the Cow, Moo Moo!",
+   "badge": "",
+   "segments": [
+    [
+     12.2,
+     32.1
+    ]
+   ],
+   "film_start": 17.2,
+   "film_end": 37.1,
+   "badgeCue": {
+    "name": "cow",
+    "from": 24.04,
+    "to": 42.34
+   }
+  },
+  {
+   "id": 2,
+   "slug": "ducklings-quack-quack",
+   "title": "Ducklings Say Quack Quack",
+   "badge": "",
+   "segments": [
+    [
+     41.6,
+     57.74
+    ]
+   ],
+   "film_start": 46.6,
+   "film_end": 62.74,
+   "badgeCue": {
+    "name": "duck",
+    "from": 49.7,
+    "to": 67.96
+   }
+  },
+  {
+   "id": 3,
+   "slug": "muddy-little-piggies",
+   "title": "Muddy Little Piggies",
+   "badge": "",
+   "segments": [
+    [
+     67.36,
+     83.1
+    ]
+   ],
+   "film_start": 72.36,
+   "film_end": 88.1,
+   "badgeCue": {
+    "name": "pig",
+    "from": 75.32,
+    "to": 93.58
+   }
+  },
+  {
+   "id": 4,
+   "slug": "puppies-play-together",
+   "title": "Puppies Play Together",
+   "badge": "",
+   "segments": [
+    [
+     152.75,
+     166.5
+    ]
+   ],
+   "film_start": 157.75,
+   "film_end": 171.5,
+   "badgeCue": {
+    "name": "puppy",
+    "from": 157.7,
+    "to": 176.96
+   }
+  },
+  {
+   "id": 5,
+   "slug": "clap-and-sing-along",
+   "title": "Clap Your Hands and Sing Along",
+   "badge": "",
+   "segments": [
+    [
+     169.8,
+     184.9
+    ]
+   ],
+   "film_start": 174.8,
+   "film_end": 189.9
+  }
+ ]
+}

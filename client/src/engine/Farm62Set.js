@@ -290,7 +290,7 @@ export function buildFarm62() {
         vcyl(0.1, 0.1, 0.05, '#4A3220', 0, 0, 0.01, hd, 16).rotation.x = PI / 2; vcyl(0.065, 0.065, 0.058, '#33220F', 0, 0, 0.012, hd, 12).rotation.x = PI / 2; vcyl(0.12, 0.12, 0.03, '#6E7A38', 0, 0, -0.03, hd, 14).rotation.x = PI / 2; // dark centre, green back
         for (let ring = 0; ring < 2; ring++) for (let k = 0; k < 18; k++) { const a = k / 18 * PI * 2 + ring * 0.17; const R0 = ring ? 0.135 : 0.115; const pet = vbx(0.045 - ring * 0.006, 0.12 - ring * 0.012, 0.008, ring ? '#E89A10' : '#F2B820', cos(a) * R0, sin(a) * R0, ring ? -0.004 : 0.004, hd); pet.rotation.z = a + PI / 2; }
         ob('sunflower' + seed, x, z, 0.12, hgt, { low: false }); };
-      for (const [x, z, h, sd] of [[2.8, 3.75, 1.9, 11], [3.05, 3.65, 1.45, 12], [2.7, 3.95, 1.15, 13], [4.8, 3.75, 1.7, 14], [5.05, 3.85, 2.05, 15], [4.62, 3.95, 1.35, 16], [4.95, 5.2, 1.35, 17], [4.7, 5.3, 1.6, 18]]) flower(x, z, h, sd); }
+      for (const [x, z, h, sd] of [[4.4, 3.65, 1.9, 11], [3.8, 3.65, 1.45, 12], [5.0, 4.4, 1.15, 13], [4.8, 3.75, 1.7, 14], [5.05, 3.85, 2.05, 15], [4.62, 3.95, 1.35, 16], [3.3, 3.7, 1.35, 17], [4.1, 3.8, 1.6, 18]]) flower(x, z, h, sd); }
     for (const [x, z, r, c] of [[4.4, 5.25, 0.15, '#E8832A'], [4.8, 5.3, 0.12, '#D86A1E'], [3.5, 3.9, 0.13, '#F09A38']]) pumpkin(gd, x, z, r, c); }
   const flora = createFlora({ ...ctx, free: freeF });
 
@@ -329,7 +329,7 @@ export function buildFarm62() {
     SP: mk(-1.2, -2.0, 0), MD: mk(-1.0, -1.8, 0), PH: mk(-2.3, -3.0, 30), PH_DOOR: mk(-2.3 + sin(rad(30)) * 0.5, -3.0 + cos(rad(30)) * 0.5, 30), HY: mk(-2.35, -1.2, 0), TP: mk(0.55, -0.05, 0), TROUGH: mk(0.15, -1.4, 0),
     HL: mk(3.1, -3.3, 0), T1: mk(3.4, -3.7, 0), R1: mk(3.9, -4.1, 80, { seat: ground62(3.9, -4.1) + 0.25 }),
     PK: mk(7.6, 1.4, 0), FOAL_LOOP: { x: 7.6, z: 1.4, y: 0, h: 0, rx: 2.9, rz: 1.1 }, O1: mk(9.8, -1.6, 0), O2: mk(12.9, 2.2, 0), FR: { x: 3.45, z: 2.1, y: 0.62, h: 90 },
-    GD: mk(3.8, 4.5, 0), GG: mk(2.4, 3.6, 0, { openAt: 152.7, shutAt: 153.6 }), KN: mk(3.3, 4.6, -90), KN_DOOR: mk(2.92, 4.6, -90), FH: mk(8.8, 4.5, 180), FH_DOOR: mk(8.8, 3.5, 180),
+    GD: mk(3.8, 4.5, 0), GG: mk(2.4, 3.6, 0, { openAt: 150.6, shutAt: 153.6 }), KN: mk(3.3, 4.6, -90), KN_DOOR: mk(2.92, 4.6, -90), FH: mk(8.8, 4.5, 180), FH_DOOR: mk(8.8, 3.5, 180),
     BN: mk(-3.0, -8.2, 0), SILO: mk(0.4, -8.8, 0), WP: mk(6.6, -7.6, 0), TRACTOR: mk(-0.6, -5.3, -70), LS: { x: 6, z: 6, y: 0, h: 0 },
     GATE_E: { x: 0.8, z: GZ, y: 0, h: 0 }, GATE_W: { x: -0.8, z: GZ, y: 0, h: 0 },
   };
@@ -350,7 +350,7 @@ export function buildFarm62() {
 
     for (const L of letters) { let b = 0, gl = 0; for (let g = 0; g < LET_T.length; g++) { const s0 = LET_T[g][L.j]; if (t < s0 - 0.05 || t > LET_E[g][4] + 3) continue; if (g === LET_T.length - 1) { const e0 = LET_E[g][L.j]; b = max(b, bump(t, s0, e0 - s0)); gl = max(gl, up(t, s0, 0.2) * (1 - up(t, 198.9, 1.6))); } else { b = max(b, bump(t, s0, 0.34)); gl = max(gl, 0.55 * bump(t, s0, 0.55)); } }
       L.g.scale.setScalar(1 + 0.25 * b); L.gl.material.opacity = 0.7 * gl; L.gl.visible = gl > 0.002; }
-    const gg = up(t, 152.7, 0.9); if (S.props.gardenGate) S.props.gardenGate.group.rotation.y = -(PI / 2) + (PI / 2) * gg; // the garden gate swings inward (east) 152.7-153.6
+    const gg = up(t, 150.6, 0.8); if (S.props.gardenGate) S.props.gardenGate.group.rotation.y = -(PI / 2) + (PI / 2) * gg; // the garden gate swings inward (east) 150.6-151.4, before Patch leaves (user: "coming out when the fence is closed")
 
     const dk = S.props.duckDoor; dk.panel.position.y = dk.lift * up(t, dk.slide[0], dk.slide[1] - dk.slide[0]);
     // windpump: 0.4 rev/s, 1.2 rev/s in the gust 136.9-139.5 (continuous angle)
@@ -362,7 +362,7 @@ export function buildFarm62() {
     for (const r of rings) { const k = r.kind; let ph = -1, op = 0; if (k.loop) { ph = ((t / k.period + k.ph) % 1 + 1) % 1; op = 0.4 * (1 - ph) * smooth(ph / 0.1); } else { const u = (t - k.burst) / k.dur; if (u >= 0 && u <= 1) { ph = u; op = 0.55 * (1 - u) * smooth(u / 0.08); } }
       r.m.visible = ph >= 0 && op > 0.002; if (r.m.visible) { r.m.scale.setScalar(r.size * (0.18 + 0.82 * ph)); r.m.material.opacity = op; } }
   };
-  { const gp = new THREE.Group(); gp.position.set(2.4, 0, 3.6); gp.rotation.y = -PI / 2; G.add(gp); const m = new THREE.Mesh(mergeG([...[0.1, 0.22, 0.34, 0.46].map((y) => boxG(0.7, 0.035, 0.03, 0.35, y, 0, '#F2EFE6')), ...Array.from({ length: 6 }, (_, i) => boxG(0.05, 0.5, 0.02, 0.05 + i * 0.12, 0.27, 0.02, '#F6F4EE'))]), VCM); m.castShadow = true; gp.add(m); S.props.gardenGate = { group: gp, hinge: V(2.4, 0, 3.6), openAt: 152.7, shutAt: 153.6 }; }
+  { const gp = new THREE.Group(); gp.position.set(2.4, 0, 3.6); gp.rotation.y = -PI / 2; G.add(gp); const m = new THREE.Mesh(mergeG([...[0.1, 0.22, 0.34, 0.46].map((y) => boxG(0.7, 0.035, 0.03, 0.35, y, 0, '#F2EFE6')), ...Array.from({ length: 6 }, (_, i) => boxG(0.05, 0.5, 0.02, 0.05 + i * 0.12, 0.27, 0.02, '#F6F4EE'))]), VCM); m.castShadow = true; gp.add(m); S.props.gardenGate = { group: gp, hinge: V(2.4, 0, 3.6), openAt: 150.6, shutAt: 153.6 }; }
   S.update(0);
   return S;
 }

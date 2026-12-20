@@ -66,7 +66,7 @@ reported visible); such findings are flagged `hiddenBehindEdge`. Hidden ones (be
 the gate, because the audience cannot see them; they still matter if a later camera change reveals them.
 
 **Severity:** high = 40 px or more on a 1080-line screen, or 25 px for 0.75 s or longer, or 8 cm deep or more; medium = 15 px, or
-8 px for 0.75 s or longer, or 4 cm deep; else low. Every visible undeclared finding fails the gate, whatever its severity.
+8 px for 0.75 s or longer, or 4 cm deep; else low. **Policy change (user, 18 Dec 2026, permanent, every film): only HIGH findings fail the gate** (visible, undeclared, not waived). Medium and low visible faults are reported and accepted; fix them when cheap. A partial scan or scan error still fails. `CLIPPING_STRICT=1` restores the old rule (every visible finding fails). Implemented in `tools/checks/clipping/gate.mjs` (outside the scanner hash, so existing reports stay valid).
 
 **Between frames (swept test):** the 30 fps final lies between the 24 fps samples. Wherever two nearby parts can close a gap by more
 than 3 cm between frames (figure-figure, a figure's own parts, figure-prop, figure-solid set), in-between samples are added (up to 8

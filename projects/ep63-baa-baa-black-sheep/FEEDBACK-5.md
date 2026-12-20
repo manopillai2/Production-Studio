@@ -1,0 +1,10 @@
+# Ep 63 user feedback on preview v4 (19 Dec 2026)
+User words: "So it is good, but what you want to correct are this: the grandma's sitting posture. Let the grandma's feet touch the floor, which means you can reduce the height of the chair so that it looks natural. The second thing is her leg is having clipping issue with the chair, it is going through that. Fix it. And what is happening at shot 36 and shot 37? Both the kids' head are going under the floor, under the ground, having a clipping issue. In that shot it's not even clear what they are doing. Detail it or maybe have a different shot instead of this. And the bunny is not looking cute. Maybe you can replace it or recreate the bunny and have a perfect moment. And overall you would want to focus on all the movements that all three kids are doing. There is a quality issue in terms of how they twist their head, how they bend their hand, leg, everything. So there is a quality issue in terms of human movements replication. Work on it and give me the best version in the next preview."
+| # | Item | Owner | Status |
+| 1 | Granny seated: feet flat on the floor, lower the chair so it looks natural | SEAT | done |
+| 2 | Granny's legs go through the chair: fix | SEAT | done |
+| 3 | Shots 36 and 37: kids' heads under the ground; unclear action: make it clear or replace the shot | SHOTS | done (Nico half-covers Teo ~126 s) |
+| 4 | Bunny not cute: recreate/replace it, give it a perfect moment | BUNNY | done (motion not watched) |
+| 5 | All three kids: head twist, arm bend, leg bend quality: human movement replication | KIDS | partly (Ama arm-back at grabs open) |
+| 6 | Deliver the best version as the next preview (v5) | lead | done: preview-v5 |
+| 7 | NEW (mid-round): "the lyrics help kids learn numbers 1, 2, 3 and the colours of the hats; whenever the lyric meets it, show the number and the colour in a corner of the screen, e.g. BLUE blue ONE1, so kids learn" | lead | done in code: the corner badge now shows the number in the hat colour with a label ONE · RED / TWO · BLUE / THREE · YELLOW (captions.js HAT_COLORS63, cues 55.18-59.5, 60.5-62.98, 62.98-67.3); verify in the render |

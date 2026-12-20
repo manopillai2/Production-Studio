@@ -45,7 +45,7 @@
 
 ## Ep 60 rework rounds, 17 Dec 2026
 - **Honour the time the user asks for (1 to 1h15 minutes).** On the last round I stopped at about 25 minutes; report the real duration and do not stop early to save tokens unless the user said so.
-- **The user wants self-review:** run the draft, look at 30-40 stills, run the gate, fix, rerun; and report honestly what was not watched at speed.
+- **Self-review is ONE pass (superseded 18 Dec 2026, see "Review once"):** run the draft, look at 30-40 stills, run the gate, fix once, deliver; report honestly what was not watched at speed.
 - **Peers:** message the other session before and after every build, render or gate on :5198; when asked, finish the current step, release, and wait for its message.
 - **The 4K package** (intro, end card, PUBLISHING.txt, B5c thumbnails) is part of the 4K job.
 
@@ -54,3 +54,12 @@
 - A 7-minute time-boxed model attempt delivered a partial fix (hay only, box unchanged) and the user rejected it. When the user says quality first, give the stream 45-50 minutes and require stills viewed and iterated; do not trade quality for a deadline.
 - Test shot loop (about 5 min once the models are built): `node tools/render/preview.mjs <ep> --draft --shots <N>` re-renders one shot (the other shots come from the cache unchecked), then `ffmpeg -ss <t> -t 5` cuts the clip. Shot number: read the burned-in "shot N" label at that time in the previous draft.
 - A second session's long job (4K) blocks the shared server and `dist-manger`: model work can continue, renders wait. A private test server is possible (`CLIENT_DIST=<dir> PORT=<port> node server/src/index.js`, `STUDIO_URL` for the tools) but stays one heavy process at a time on this GPU.
+
+## Review once (user, 18 Dec 2026, ep 64 draft-3 feedback)
+- Applies to every delivery: draft, preview, review copy, final. Review the rendered result ONE time (stills/12 fps strips of changed shots, gate and validation numbers), fix what that pass found, and hand it over. Do not loop review -> fix -> review; do not start a second reviewer or visual-review pass. The user reviews the rest.
+- Why: loops made earlier films worse (CLAUDE.md 0a) and delayed delivery. Gates that must pass (clipping, learnings) still run; they are checks, not review rounds, but are not repeated just to polish.
+- In reports state: what the single pass found, what was fixed, what remains (honestly).
+
+## Ep 64 4K (19 Dec 2026)
+- Run one 4K export at a time: two sessions' exports ran the PC out of memory and the harness stopped the job.
+- Resume with `export-segments.mjs <ep> 4k 600 <job> <first missing frame>` and set MAX_WORKERS (WORKERS alone only sets the starting count); check storage/tmp/render-<job> for gaps first.

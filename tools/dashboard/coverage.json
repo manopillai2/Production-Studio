@@ -1,6 +1,7 @@
 {
   "_note": "Maps every production folder and episode number to its rhyme # in registry/RHYME-STATUS.md. The dashboard flags any folder or episode that is NOT listed here as UNTRACKED. Add a line here whenever a production is created (skill: track-production).",
   "folders": {
+    "ep64-twinkle-twinkle": 21,
     "ep55-we-three-kings": 14,
     "ep56-joy-to-the-world": 15,
     "ep57-we-wish-you-a-merry-christmas": 16,
@@ -27,6 +28,8 @@
     "ep61-away-in-a-manger-v2": 17,
     "ep59-human-motion-test": 19,
     "ep60-ringa-ringa-little-roses": 18,
+    "ep63-baa-baa-black-sheep": 20,
+    "ep62-old-macdonald-farm": 22,
     "human-motion-lab": 19
   },
   "episodes": {
@@ -57,7 +60,10 @@
     "58": 17,
     "59": 19,
     "60": 18,
-    "61": 17
+    "62": 22,
+    "63": 20,
+    "61": 17,
+    "64": 21
   },
   "ignore": [
     "brand-logo",

@@ -1,0 +1,25 @@
+S 1 mary   planted p95 0.001 max 0.025 slides 0 cad 2.37 elbowClamp 0.0% head max 134 >300 0 pops 0 kneeBack 0
+S 1 joseph planted p95 0.004 max 0.007 slides 0 cad 2.13 elbowClamp 0.0% head max 156 >300 0 pops 0 kneeBack 0
+S 2 mary   planted p95 0.001 max 0.004 slides 0 cad 2.40 elbowClamp 0.0% head max 13 >300 0 pops 0 kneeBack 0
+S 2 joseph planted p95 0.000 max 0.004 slides 0 cad 2.16 elbowClamp 0.0% head max 102 >300 0 pops 0 kneeBack 0
+S 3 mary   planted p95 0.001 max 0.229 slides 1 cad 2.55 elbowClamp 0.0% head max 222 >300 0 pops 0 kneeBack 0
+S 3 joseph planted p95 0.000 max 0.015 slides 0 cad 2.19 elbowClamp 0.0% head max 263 >300 0 pops 0 kneeBack 0
+S 4 mary   planted p95 0.001 max 0.229 slides 2 cad 2.47 elbowClamp 0.0% head max 155 >300 0 pops 0 kneeBack 0
+S 4 joseph planted p95 0.000 max 0.009 slides 0 cad 2.32 elbowClamp 0.0% head max 106 >300 0 pops 0 kneeBack 0
+S 5 mary   planted p95 0.001 max 0.023 slides 0 cad 2.35 elbowClamp 0.0% head max 154 >300 0 pops 0 kneeBack 0
+S 5 joseph planted p95 0.000 max 0.004 slides 0 cad 2.24 elbowClamp 0.0% head max 289 >300 0 pops 0 kneeBack 0
+S 6 mary   planted p95 0.000 max 0.054 slides 1 cad 2.18 elbowClamp 0.0% head max 212 >300 0 pops 0 kneeBack 0 | baby miss p95 0.0cm max 0.0cm (720)
+S 6 joseph planted p95 0.000 max 0.012 slides 0 cad 2.06 elbowClamp 0.0% head max 97 >300 0 pops 0 kneeBack 0
+S 7 mary   planted p95 0.000 max 0.229 slides 1 cad 2.31 elbowClamp 0.0% head max 260 >300 0 pops 0 kneeBack 0 | hip joints above seat 4.4..5.6 cm
+S 7 joseph planted p95 0.000 max 0.004 slides 0 cad 2.20 elbowClamp 0.0% head max 278 >300 0 pops 0 kneeBack 0 | hip joints above seat 5.2..6.5 cm
+S 8 mary   planted p95 0.000 max 0.229 slides 1 cad 2.56 elbowClamp 1.4% head max 216 >300 0 pops 0 kneeBack 0 | basketM miss p95 0.6cm max 2.0cm (342) | pick trunk tilt 42deg
+S 8 joseph planted p95 0.000 max 0.019 slides 0 cad 2.14 elbowClamp 0.0% head max 156 >300 0 pops 0 kneeBack 0 | boxJ miss p95 2.4cm max 4.3cm (294) | pick trunk tilt 39deg
+S 9 mary   planted p95 0.000 max 0.229 slides 1 cad 2.44 elbowClamp 0.0% head max 224 >300 0 pops 1 kneeBack 0 | baby miss p95 0.0cm max 1.6cm (600) | lay hips drop 6.9cm tilt 33deg
+S 9 joseph planted p95 0.000 max 0.015 slides 0 cad 1.71 elbowClamp 0.0% head max 87 >300 0 pops 0 kneeBack 0
+S10 mary   planted p95 0.000 max 0.053 slides 1 cad - elbowClamp 0.0% head max 134 >300 0 pops 0 kneeBack 0
+S10 joseph planted p95 0.000 max 0.000 slides 0 cad - elbowClamp 0.0% head max 155 >300 0 pops 0 kneeBack 0
+S11 mary   planted p95 0.000 max 0.000 slides 0 cad - elbowClamp 0.0% head max 131 >300 0 pops 3 kneeBack 0 | hand miss p95 0.6cm max 5.7cm (87)
+S11 joseph planted p95 0.000 max 0.000 slides 0 cad - elbowClamp 0.0% head max 160 >300 0 pops 0 kneeBack 0 | hand miss p95 0.2cm max 1.2cm (93)
+S12 mary   planted p95 0.002 max 0.229 slides 1 cad 2.42 elbowClamp 0.0% head max 139 >300 0 pops 0 kneeBack 0
+S12 joseph planted p95 0.000 max 0.019 slides 0 cad 2.15 elbowClamp 0.0% head max 119 >300 0 pops 0 kneeBack 0
+9 person-scenes with slides / foot speed / head / pops to look at

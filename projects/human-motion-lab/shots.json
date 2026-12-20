@@ -1,0 +1,1902 @@
+[
+ {
+  "title": "Walk, front view",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 10,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     0.95,
+     0.4
+    ],
+    "look": [
+     0,
+     0.72,
+     -3.2
+    ],
+    "fov": 36,
+    "linear": true,
+    "to": [
+     -0.016,
+     0.95,
+     5.39
+    ],
+    "look2": [
+     -0.016,
+     0.72,
+     1.79
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Walk, side view",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 10,
+  "end_override": 20,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     0.9,
+     4.2
+    ],
+    "look": [
+     -1.9,
+     0.72,
+     0
+    ],
+    "fov": 38,
+    "linear": true,
+    "to": [
+     3.461,
+     0.9,
+     4.2
+    ],
+    "look2": [
+     3.461,
+     0.72,
+     0
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Walk, three-quarter view",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 20,
+  "end_override": 30,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.365,
+     1,
+     -0.025
+    ],
+    "look": [
+     0,
+     0.72,
+     -3
+    ],
+    "fov": 38,
+    "linear": true,
+    "to": [
+     -2.365,
+     1,
+     5.336
+    ],
+    "look2": [
+     0,
+     0.72,
+     2.361
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Walk away from the camera",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 30,
+  "end_override": 39,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.05,
+     5.4
+    ],
+    "look": [
+     0,
+     0.72,
+     2
+    ],
+    "fov": 38,
+    "linear": true,
+    "to": [
+     0,
+     1.05,
+     0.575
+    ],
+    "look2": [
+     0,
+     0.72,
+     -2.825
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Slow walk, then fast walk (a)",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 39,
+  "end_override": 44.5,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.65,
+     0.9,
+     4.2
+    ],
+    "look": [
+     -2.65,
+     0.72,
+     0
+    ],
+    "fov": 38,
+    "linear": true,
+    "to": [
+     -1.224,
+     0.9,
+     4.2
+    ],
+    "look2": [
+     -1.224,
+     0.72,
+     0
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Slow walk, then fast walk (b)",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 44.5,
+  "end_override": 50,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.224,
+     0.9,
+     4.6
+    ],
+    "look": [
+     -1.224,
+     0.72,
+     0
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     3.203,
+     0.9,
+     4.6
+    ],
+    "look2": [
+     3.203,
+     0.72,
+     0
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Run, side view (a)",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 50,
+  "end_override": 52,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.7,
+     0.9,
+     4
+    ],
+    "look": [
+     -3.7,
+     0.72,
+     0
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     -2.039,
+     0.9,
+     3.935
+    ],
+    "look2": [
+     -2.039,
+     0.72,
+     -0.065
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Run, side view (b)",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 52,
+  "end_override": 57.4,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.558,
+     0.9,
+     4.309
+    ],
+    "look": [
+     -2.039,
+     0.72,
+     -0.065
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     6.096,
+     0.9,
+     3.483
+    ],
+    "look2": [
+     5.616,
+     0.72,
+     -0.891
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Run, side view (c)",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 57.4,
+  "end_override": 60,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.094,
+     0.9,
+     3.08
+    ],
+    "look": [
+     5.616,
+     0.72,
+     -0.891
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     6.905,
+     0.9,
+     3.07
+    ],
+    "look2": [
+     6.426,
+     0.72,
+     -0.901
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Run toward the camera",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 60,
+  "end_override": 68,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.738,
+     1,
+     -3.056
+    ],
+    "look": [
+     0,
+     0.72,
+     -6.5
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     -2.856,
+     1,
+     7.264
+    ],
+    "look2": [
+     -0.118,
+     0.72,
+     3.82
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Sit down, sit, stand up",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 68,
+  "end_override": 78,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.402,
+     1,
+     3.053
+    ],
+    "look": [
+     0.025,
+     0.72,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Start walking, stop",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 78,
+  "end_override": 89,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.9,
+     0.95,
+     4.6
+    ],
+    "look": [
+     -2.9,
+     0.72,
+     0
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     0.028,
+     0.95,
+     4.809
+    ],
+    "look2": [
+     0.028,
+     0.72,
+     0.209
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Turn on the spot",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 89,
+  "end_override": 100,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.613,
+     1.1,
+     3.288
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 38,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Turn while walking",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 100,
+  "end_override": 110,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.962,
+     1.2,
+     -1.501
+    ],
+    "look": [
+     -0.9,
+     0.72,
+     2.1
+    ],
+    "fov": 40,
+    "linear": true,
+    "to": [
+     -0.871,
+     1.2,
+     -3.667
+    ],
+    "look2": [
+     -3.734,
+     0.72,
+     -0.066
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Pick up and put down",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 110,
+  "end_override": 122,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.365,
+     1,
+     2.975
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Carry a basket and a box",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 122,
+  "end_override": 132,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.188,
+     1,
+     2.613
+    ],
+    "look": [
+     -2.1,
+     0.72,
+     0
+    ],
+    "fov": 38,
+    "linear": true,
+    "to": [
+     5.743,
+     1,
+     2.613
+    ],
+    "look2": [
+     2.455,
+     0.72,
+     0
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Carry the baby",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 132,
+  "end_override": 142,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.016,
+     1.05,
+     0.362
+    ],
+    "look": [
+     0.1,
+     0.72,
+     -2.3
+    ],
+    "fov": 36,
+    "linear": true,
+    "to": [
+     -2.016,
+     1.05,
+     2.179
+    ],
+    "look2": [
+     0.1,
+     0.72,
+     -0.482
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Wave and point",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 142,
+  "end_override": 152,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1,
+     3.6
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Talk and shrug",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 152,
+  "end_override": 163,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.05,
+     3.4
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 34,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Bow and curtsey",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 163,
+  "end_override": 172,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.24,
+     1,
+     2.818
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Hold hands and walk",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 172,
+  "end_override": 182,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.116,
+     1,
+     -0.138
+    ],
+    "look": [
+     0,
+     0.72,
+     -2.8
+    ],
+    "fov": 36,
+    "linear": true,
+    "to": [
+     -2.131,
+     1,
+     1.868
+    ],
+    "look2": [
+     -0.015,
+     0.72,
+     -0.794
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Lively idle",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 182,
+  "end_override": 194,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.05,
+     3
+    ],
+    "look": [
+     0,
+     0.78,
+     0
+    ],
+    "fov": 34,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Happy, sad, scared",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 194,
+  "end_override": 206,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.24,
+     1,
+     2.818
+    ],
+    "look": [
+     0,
+     0.72,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Kneel and crouch",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 206,
+  "end_override": 217,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.24,
+     0.9,
+     2.818
+    ],
+    "look": [
+     0,
+     0.55,
+     0
+    ],
+    "fov": 36,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "Face close-up",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 217,
+  "end_override": 226,
+  "setting": {
+   "humanLab": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.3,
+     1.9
+    ],
+    "look": [
+     0,
+     1.18,
+     0
+    ],
+    "fov": 30,
+    "linear": true
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#EEF2FF",
+     "ground": "#DAD6DC",
+     "i": 0.74
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 1.55,
+     "pos": [
+      0.6,
+      0.62,
+      0.75
+     ]
+    },
+    "rim": {
+     "color": "#E8EEFF",
+     "i": 0.7
+    },
+    "env": 0.45,
+    "bg": "#E4ECF4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.02,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.1,
+    "bloom": 0.2,
+    "threshold": 0.9
+   },
+   "hq": {
+    "ao": 0.5,
+    "aoR": 0.4,
+    "env": false
+   }
+  }
+ }
+]

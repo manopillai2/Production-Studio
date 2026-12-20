@@ -1,0 +1,92 @@
+{
+ "episode": 61,
+ "note": "Intended contact only. Stage collision() exports the hand holds (baby carry, posy, loaf, toy lamb). Declared here: resting animals in their nests, the baby on the hay, soles on the thin rug/straw floor, gifts resting on the shelves. Real faults (cow in the wall, bodies in shelves, limbs in props) are NOT declared.",
+ "contacts": [
+  {
+   "a": "manger58-lamb",
+   "b": "set",
+   "near": [
+    -2.5,
+    0.1,
+    -6.9
+   ],
+   "radius": 0.7,
+   "maxDepthCm": 4,
+   "reason": "LB: the lamb rests in its straw nest (soft straw ring gives way under the belly and legs)"
+  },
+  {
+   "a": "pepper",
+   "b": "set",
+   "near": [
+    -2.4,
+    0.08,
+    -4.6
+   ],
+   "radius": 0.4,
+   "maxDepthCm": 4,
+   "reason": "KB: Pepper lies in the hay bed of her wicker basket (thin hay gives way)"
+  },
+  {
+   "a": "dog",
+   "b": "set|ground",
+   "near": [
+    -3.9,
+    0.05,
+    -0.6
+   ],
+   "radius": 0.9,
+   "maxDepthCm": 2,
+   "reason": "DG: Biscuit lies at his station on the grass (blades give way under the belly)"
+  },
+  {
+   "a": "manger58Baby|set:manger58Baby",
+   "b": "set:hay|set:hayManger",
+   "maxDepthCm": 4,
+   "reason": "M: the baby rests on the hay in the manger (hay gives way 4 cm)"
+  },
+  {
+   "a": "pip|teo|ama|mary|joseph",
+   "aPart": "foot",
+   "b": "set",
+   "near": [
+    0.1,
+    0,
+    -6.4
+   ],
+   "radius": 2.4,
+   "maxDepthCm": 1.5,
+   "reason": "RG: soles on the 12 mm woven rug and straw floor (children and adults stand on it; pile compresses)"
+  },
+  {
+   "a": "pip|teo|ama|mary|joseph",
+   "aPart": "foot",
+   "b": "ground",
+   "maxDepthCm": 1,
+   "reason": "soles on the ground (planted feet, grass and floor give way 1 cm)"
+  },
+  {
+   "a": "set:manger61_loaf|set:manger61_posy|set:manger61_toy",
+   "b": "set",
+   "near": [
+    0.69,
+    0.5,
+    -6.3
+   ],
+   "radius": 0.45,
+   "maxDepthCm": 1.5,
+   "reason": "ESh: the loaf and the posy rest on the east shelf"
+  },
+  {
+   "a": "set:manger61_toy",
+   "b": "set",
+   "near": [
+    -0.69,
+    0.5,
+    -6.2
+   ],
+   "radius": 0.4,
+   "maxDepthCm": 1.5,
+   "reason": "WSh: the toy lamb rests on the west shelf"
+  }
+ ]
+}

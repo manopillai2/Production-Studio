@@ -1,0 +1,5440 @@
+[
+ {
+  "title": "01 WI intro: Berry bounds west past Teo, he toddles after her; Granny knits, hut, oak, rail with 5 hats, the burrow nose",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 5.19,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -8.45,
+     1.4,
+     -1.88
+    ],
+    "look": [
+     -2.2,
+     0.85,
+     -4.62
+    ],
+    "fov": 46
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.003
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000,
+    "shaft": {
+     "pos": [
+      44.53,
+      29.57,
+      -1.72
+     ],
+     "k": 0.2,
+     "color": "#FFFDF6"
+    }
+   }
+  }
+ },
+ {
+  "title": "02 FB Teo ends his walk into D1 and faces the lens; Berry lands her third leap beside him",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 5.19,
+  "end_override": 7.24,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.5,
+     0.55,
+     0
+    ],
+    "look": [
+     -2.75,
+     0.6,
+     -2.75
+    ],
+    "fov": 38,
+    "to": [
+     -1.55,
+     0.552,
+     -0.11
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.006
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "03 TW \"Baa baa\": the ta-da, arms open to Berry; her ear flick, she springs off",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 7.24,
+  "end_override": 12.26,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.79,
+     0.78,
+     -0.6
+    ],
+    "look": [
+     -3.39,
+     0.66,
+     -2.68
+    ],
+    "fov": 34,
+    "to": [
+     -4.78,
+     0.77,
+     -0.72
+    ]
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.01
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "04 SK \"playing in the sun\": face and arms up into the sun, the white disc top corner, Berry skips an arc behind him",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 12.26,
+  "end_override": 14.92,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.61,
+     0.4,
+     -2
+    ],
+    "look": [
+     -3,
+     0.86,
+     -2.6
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.014
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000,
+    "shaft": {
+     "pos": [
+      47.36,
+      28.57,
+      -1.16
+     ],
+     "k": 0.2,
+     "color": "#FFFDF6"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 1.02
+      },
+      "sun": {
+       "color": "#fffaf5",
+       "i": 2,
+       "pos": [
+        0.883,
+        0.469,
+        0.013
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 0.9
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        47.36,
+        28.57,
+        -1.24
+       ],
+       "k": 0.2,
+       "color": "#FFFDF6"
+      }
+     }
+    },
+    {
+     "t": 1.82,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 1.02
+      },
+      "sun": {
+       "color": "#fffaf5",
+       "i": 2,
+       "pos": [
+        0.883,
+        0.469,
+        0.014
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 0.9
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        47.36,
+        28.57,
+        -1.13
+       ],
+       "k": 0.2,
+       "color": "#FFFDF6"
+      }
+     }
+    },
+    {
+     "t": 2.42,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 1.02
+      },
+      "sun": {
+       "color": "#fffaf5",
+       "i": 2,
+       "pos": [
+        0.883,
+        0.469,
+        0.015
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 0.9
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        47.36,
+        28.57,
+        -1.1
+       ],
+       "k": 0.35,
+       "color": "#FFFDF6"
+      }
+     }
+    },
+    {
+     "t": 2.66,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 1.02
+      },
+      "sun": {
+       "color": "#fffaf5",
+       "i": 2,
+       "pos": [
+        0.883,
+        0.469,
+        0.015
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 0.9
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.1,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        47.36,
+        28.57,
+        -1.08
+       ],
+       "k": 0.35,
+       "color": "#FFFDF6"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "05 FB \"jumping through the meadow\": Berry leaps, Teo crouches then copies with two hops, feet in frame",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 14.92,
+  "end_override": 20.34,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.6,
+     0.9,
+     -3.5
+    ],
+    "look": [
+     -3,
+     0.5,
+     -2.7
+    ],
+    "fov": 40,
+    "to": [
+     -1,
+     0.9,
+     -3.2
+    ],
+    "look2": [
+     -4.6,
+     0.5,
+     -4.2
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.018
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "06 CU \"having lots of fun\": two claps with a bounce, the first step of a turn",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 20.34,
+  "end_override": 22.36,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     0.75,
+     -3.2
+    ],
+    "look": [
+     -3.6,
+     0.65,
+     -3.7
+    ],
+    "fov": 32,
+    "to": [
+     -1.6,
+     0.75,
+     -3.6
+    ],
+    "look2": [
+     -3.8,
+     0.65,
+     -4.4
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.022
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "07 FB \"fun / wool to make\": toddles toward Granny, Berry trots ahead and out left",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 22.36,
+  "end_override": 26.4,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.67,
+     0.85,
+     -6.14
+    ],
+    "look": [
+     -3.8,
+     0.6,
+     -4.5
+    ],
+    "fov": 36,
+    "to": [
+     1.47,
+     0.85,
+     -6.34
+    ],
+    "look2": [
+     -3.4,
+     0.6,
+     -5.3
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.883,
+      0.469,
+      0.025
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "08 PT sheep cutaway: Cotton, the white ewe, strolls to the next patch of grass, wool lines",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 26.4,
+  "end_override": 28.5,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.7,
+     0.5,
+     -4.6
+    ],
+    "look": [
+     5.8,
+     0.55,
+     -6.6
+    ],
+    "fov": 34
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.02
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.882,
+      0.469,
+      0.028
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "09 IN \"wool to make a hat\": Granny sets the red hat on Teo, he beams and pats the ear flaps",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 28.5,
+  "end_override": 32.46,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.47,
+     0.85,
+     -5.76
+    ],
+    "look": [
+     -3.62,
+     0.92,
+     -5.58
+    ],
+    "fov": 30
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#fffaf5",
+     "i": 2,
+     "pos": [
+      0.876,
+      0.481,
+      0.034
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.9
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "10 CU \"wool to keep us cozy\": Berry lowers her head, his cheek on her wool on \"cozy\"",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 32.46,
+  "end_override": 35.5,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.79,
+     0.5,
+     -4.09
+    ],
+    "look": [
+     -3.1,
+     0.62,
+     -5.42
+    ],
+    "fov": 30,
+    "to": [
+     -2.8,
+     0.5,
+     -4.13
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.906
+    },
+    "sun": {
+     "color": "#fffbf6",
+     "i": 2.025,
+     "pos": [
+      0.828,
+      0.559,
+      0.055
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.913
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.103,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.237,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "11 TW \"and a little mat\": Berry steps onto the mat, turns, lies down; Teo points",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 35.5,
+  "end_override": 39.53,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.7,
+     0.6,
+     -2.46
+    ],
+    "look": [
+     -2.75,
+     0.4,
+     -5.7
+    ],
+    "fov": 36
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.919
+    },
+    "sun": {
+     "color": "#fffcf9",
+     "i": 2.075,
+     "pos": [
+      0.771,
+      0.633,
+      0.072
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.938
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.108,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.232,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "12 LH \"Baa baa\": Teo claps up on each Baa, Berry rises hind end first, Granny looks up",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 39.53,
+  "end_override": 42.3,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.23,
+     0.85,
+     -4.07
+    ],
+    "look": [
+     -2.95,
+     0.62,
+     -5.6
+    ],
+    "fov": 32,
+    "to": [
+     -1.18,
+     0.87,
+     -4.17
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.933
+    },
+    "sun": {
+     "color": "#fffdfc",
+     "i": 2.131,
+     "pos": [
+      0.71,
+      0.699,
+      0.085
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.966
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.113,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.227,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "13 PT sheep cutaway: Daisy, the white ewe, hops about in a bouncy trot",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 42.3,
+  "end_override": 44.42,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6,
+     0.45,
+     -3.4
+    ],
+    "look": [
+     8.2,
+     0.5,
+     -5.3
+    ],
+    "fov": 34
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.062
+    },
+    "sun": {
+     "color": "#fffefd",
+     "i": 2.167,
+     "pos": [
+      0.662,
+      0.744,
+      0.092
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.983
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.117,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.223,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "14 LH \"dancing on the grass\": knee bounce, a quarter turn on \"grass\", feet on the lawn; Granny claps",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 44.42,
+  "end_override": 47.1,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     0.4,
+     -1.89
+    ],
+    "look": [
+     -3.05,
+     0.5,
+     -4.05
+    ],
+    "fov": 38,
+    "to": [
+     -2.05,
+     0.4,
+     -1.79
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.948
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.191,
+     "pos": [
+      0.613,
+      0.784,
+      0.097
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 0.996
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.119,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.221,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "15 TW \"waving to the\": Teo sees the children and gives a shy wave, Berry walks between them",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 47.1,
+  "end_override": 50.3,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.36,
+     0.8,
+     -1.63
+    ],
+    "look": [
+     -3.05,
+     0.6,
+     -3.75
+    ],
+    "fov": 32,
+    "to": [
+     -4.28,
+     0.8,
+     -1.8
+    ]
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.07
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.2,
+     "pos": [
+      0.564,
+      0.819,
+      0.105
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "16 WI \"children\": the reveal: Ama waves back big, Nico small, Teo waves bigger (declared wide, Teo small)",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 50.3,
+  "end_override": 52.36,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.93,
+     1.35,
+     -3.37
+    ],
+    "look": [
+     -1.9,
+     0.7,
+     -0.8
+    ],
+    "fov": 50
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.2,
+     "pos": [
+      0.56,
+      0.819,
+      0.125
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "17 TW \"watching as they pass\": Teo stands wistful, Granny looks at him then at the hat rail",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 52.36,
+  "end_override": 54.44,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.6,
+     1.2,
+     -0.9
+    ],
+    "look": [
+     -3.05,
+     0.5,
+     -4
+    ],
+    "fov": 34
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.2,
+     "pos": [
+      0.556,
+      0.819,
+      0.14
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "18 IN LOCKED counting: \"one little red hat, two little blue, three little yellow ones\": taps on the pegs, one lens, hats above the caption band",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 54.44,
+  "end_override": 68.4,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.38,
+     1.55,
+     -2.2
+    ],
+    "look": [
+     -1.38,
+     0.5,
+     -4.2
+    ],
+    "fov": 36
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.2,
+     "pos": [
+      0.538,
+      0.819,
+      0.2
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "19 PV \"made for me and you\": direct address, palm on chest on \"me\", both palms out to the lens on \"you\" (70.58)",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 68.4,
+  "end_override": 71.3,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.67,
+     1.16,
+     -1.89
+    ],
+    "look": [
+     -0.92,
+     0.7,
+     -4.28
+    ],
+    "fov": 38,
+    "to": [
+     -0.69,
+     1.16,
+     -2.01
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.2,
+     "pos": [
+      0.512,
+      0.819,
+      0.259
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.037,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2.2,
+       "pos": [
+        0.517,
+        0.819,
+        0.249
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.22,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 1.3,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2.2,
+       "pos": [
+        0.512,
+        0.819,
+        0.258
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.032,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.22,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.18,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2.2,
+       "pos": [
+        0.509,
+        0.819,
+        0.264
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.06,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.22,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.9,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.95
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2.2,
+       "pos": [
+        0.506,
+        0.819,
+        0.269
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.038,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.12,
+      "bloom": 0.22,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "20 IN the idea: Teo takes the two blue hats off their pegs and hugs them to his chest",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 71.3,
+  "end_override": 73.87,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.4,
+     1.3,
+     -2.5
+    ],
+    "look": [
+     -1.9,
+     0.6,
+     -4.3
+    ],
+    "fov": 34,
+    "to": [
+     0.4,
+     1.28,
+     -2.6
+    ]
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.199,
+     "pos": [
+      0.511,
+      0.811,
+      0.283
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.22,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "21 GR he asks Granny with a look; she nods; he turns east",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 73.87,
+  "end_override": 75.89,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.9,
+     0.95,
+     -1
+    ],
+    "look": [
+     -2.55,
+     0.8,
+     -5
+    ],
+    "fov": 36
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.948
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.194,
+     "pos": [
+      0.519,
+      0.797,
+      0.308
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.121,
+    "bloom": 0.221,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "22 FB the brave walk east along the rail, the hats carried, Berry behind",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 75.89,
+  "end_override": 77.91,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2,
+     0.75,
+     -5.8
+    ],
+    "look": [
+     -1,
+     0.5,
+     -4.3
+    ],
+    "fov": 34,
+    "look2": [
+     -0.2,
+     0.5,
+     -4
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.946
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.185,
+     "pos": [
+      0.525,
+      0.784,
+      0.331
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.122,
+    "bloom": 0.222,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "23 GR the children notice: Ama points, both turn and walk toward him",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 77.91,
+  "end_override": 79.93,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.54,
+     0.95,
+     -3.2
+    ],
+    "look": [
+     0.6,
+     0.75,
+     2.4
+    ],
+    "fov": 38
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.063
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.173,
+     "pos": [
+      0.53,
+      0.771,
+      0.354
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.123,
+    "bloom": 0.223,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "24 TW hesitation: Teo stops and looks at the hats, Berry nudges, he smiles and steps off",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 79.93,
+  "end_override": 81.95,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.82,
+     0.7,
+     -2
+    ],
+    "look": [
+     -0.15,
+     0.5,
+     -3.95
+    ],
+    "fov": 34,
+    "to": [
+     -2.75,
+     0.69,
+     -2.05
+    ]
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.94
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.159,
+     "pos": [
+      0.534,
+      0.757,
+      0.377
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.124,
+    "bloom": 0.224,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "25 WI converging: Teo walks the last metres, the children close in; Berry grazes",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 81.95,
+  "end_override": 83.97,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.5,
+     1.5,
+     -4.4
+    ],
+    "look": [
+     0.3,
+     0.6,
+     -1.8
+    ],
+    "fov": 42
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.936
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.143,
+     "pos": [
+      0.536,
+      0.743,
+      0.401
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.126,
+    "bloom": 0.226,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "26 TW gift one: Teo holds out a blue hat, Nico takes it with both hands, Ama watches",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 83.97,
+  "end_override": 87,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.35,
+     0.95,
+     -3.18
+    ],
+    "look": [
+     1.1,
+     0.7,
+     -1.6
+    ],
+    "fov": 34
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.93
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.122,
+     "pos": [
+      0.538,
+      0.725,
+      0.431
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.128,
+    "bloom": 0.228,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "27 GR gift two: Ama crouches a little, takes the second blue hat, hand on heart",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 87,
+  "end_override": 91.04,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.26,
+     1.15,
+     -3.74
+    ],
+    "look": [
+     0.4,
+     0.65,
+     -1.55
+    ],
+    "fov": 34
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 1.042
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.09,
+     "pos": [
+      0.537,
+      0.699,
+      0.473
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.131,
+    "bloom": 0.231,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "28 GR hats on! the children turn to the lens and pull the blue hats on, Teo claps",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 91.04,
+  "end_override": 94.07,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.88,
+     0.65,
+     2.57
+    ],
+    "look": [
+     0.7,
+     0.75,
+     -1.6
+    ],
+    "fov": 36,
+    "to": [
+     -0.88,
+     0.63,
+     2.34
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.915
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.059,
+     "pos": [
+      0.533,
+      0.672,
+      0.515
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.134,
+    "bloom": 0.234,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "29 WI the ring forms and starts: hands joined, side-steps on the beat, Berry pronks around the arc",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 94.07,
+  "end_override": 99.12,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.25,
+     1.5,
+     6
+    ],
+    "look": [
+     0,
+     0.6,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     3.95,
+     1.6,
+     6
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.907
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.029,
+     "pos": [
+      0.524,
+      0.64,
+      0.563
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.137,
+    "bloom": 0.237,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "30 PT meadow friends watch: Clover peeks out of her burrow, Teddy on his bench",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 99.12,
+  "end_override": 101.14,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.05,
+     0.3,
+     -5.1
+    ],
+    "look": [
+     1.1,
+     0.22,
+     -6.7
+    ],
+    "fov": 30
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.902
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.009,
+     "pos": [
+      0.512,
+      0.611,
+      0.604
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.139,
+    "bloom": 0.239,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "31 LH the ring climax: arms swing, joined hands go up, Berry leaps behind them",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 101.14,
+  "end_override": 104.6,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.57,
+     0.48,
+     0.56
+    ],
+    "look": [
+     0.7,
+     0.9,
+     -1.8
+    ],
+    "fov": 38,
+    "to": [
+     -0.57,
+     0.6,
+     0.56
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.001,
+     "pos": [
+      0.501,
+      0.588,
+      0.636
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "32 TW \"Baa baa black sheep\": the ring opens, Teo calls, Berry trots through the gap and stops by him",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 104.6,
+  "end_override": 108.32,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.68,
+     0.74,
+     2.97
+    ],
+    "look": [
+     0.85,
+     0.6,
+     -1.6
+    ],
+    "fov": 36
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2,
+     "pos": [
+      0.483,
+      0.574,
+      0.662
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "33 PV \"come and play with me\": direct address, the beckoning scoop ending on his chest; the lens backs away as he sets off",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 108.32,
+  "end_override": 112.72,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.62,
+     0.98,
+     0.93
+    ],
+    "look": [
+     0.72,
+     0.72,
+     -1.85
+    ],
+    "fov": 33,
+    "to": [
+     2.58,
+     0.98,
+     0.66
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2,
+     "pos": [
+      0.461,
+      0.574,
+      0.677
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "34 LT \"running through the flowers\": a toddle-run north, Ama and Nico beside him, Berry ahead",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 112.72,
+  "end_override": 117.04,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.08,
+     0.75,
+     -6.22
+    ],
+    "look": [
+     0.5,
+     0.45,
+     -3.5
+    ],
+    "fov": 40,
+    "look2": [
+     0.9,
+     0.5,
+     -5
+    ]
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2,
+     "pos": [
+      0.438,
+      0.574,
+      0.692
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2,
+       "pos": [
+        0.449,
+        0.574,
+        0.685
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 4.08,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2,
+       "pos": [
+        0.427,
+        0.574,
+        0.699
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 4.32,
+     "cine": {
+      "hemi": {
+       "sky": "#eef3ff",
+       "ground": "#dde4d2",
+       "i": 0.9
+      },
+      "sun": {
+       "color": "#ffffff",
+       "i": 2,
+       "pos": [
+        0.426,
+        0.574,
+        0.7
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.02,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.24,
+      "threshold": 0.88
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "35 SK \"underneath the tree\": the whole oak in frame, all four arrive under it and turn to the lens",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 117.04,
+  "end_override": 119.94,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -12.89,
+     1.05,
+     2.07
+    ],
+    "look": [
+     0.4,
+     3,
+     -7
+    ],
+    "fov": 52
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.9
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2,
+     "pos": [
+      0.418,
+      0.574,
+      0.705
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.24,
+    "threshold": 0.88
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "36 PT \"happy little bunny\": Clover hops out and sits up, nose twitch; Teo points, Nico crouches",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 119.94,
+  "end_override": 123.7,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.3,
+     0.8,
+     -3.6
+    ],
+    "look": [
+     0.6,
+     0.55,
+     -5.9
+    ],
+    "fov": 44
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef3ff",
+     "ground": "#dde4d2",
+     "i": 0.899
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 1.978,
+     "pos": [
+      0.401,
+      0.532,
+      0.746
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1.004
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.241,
+    "threshold": 0.879
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "37 GR \"happy little bear\": Ama gives a yellow hat, Teo dresses Teddy and hugs him to the lens",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 123.7,
+  "end_override": 128.66,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.6,
+     1,
+     -2.6
+    ],
+    "look": [
+     -0.1,
+     0.7,
+     -5.7
+    ],
+    "fov": 44
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#dde3d4",
+     "i": 0.894
+    },
+    "sun": {
+     "color": "#fffefd",
+     "i": 1.807,
+     "pos": [
+      0.372,
+      0.431,
+      0.822
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1.032
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.023,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.25,
+    "threshold": 0.874
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "38 CR \"all our meadow friends\": the single crane rise; the hat lands on Berry on \"friends\"; all six hats at the top",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 128.66,
+  "end_override": 132.78,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.46,
+     0.8,
+     0.25
+    ],
+    "look": [
+     0.25,
+     0.6,
+     -5.9
+    ],
+    "fov": 38,
+    "to": [
+     8.16,
+     2.2,
+     0.95
+    ],
+    "look2": [
+     -0.2,
+     0.6,
+     -5.9
+    ],
+    "fov2": 46
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#edf2ff",
+     "ground": "#dce1d6",
+     "i": 0.886
+    },
+    "sun": {
+     "color": "#fffefb",
+     "i": 1.566,
+     "pos": [
+      0.327,
+      0.32,
+      0.889
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1.072
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.027,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.262,
+    "threshold": 0.866
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "39 IN \"have some wool to share\": Nico sets the third hat down, Clover drags it into her burrow",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 132.78,
+  "end_override": 136.44,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.91,
+     0.45,
+     -3.86
+    ],
+    "look": [
+     1.15,
+     0.35,
+     -6.1
+    ],
+    "fov": 40
+   },
+   "dof": 1.1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#edf1ff",
+     "ground": "#dce0d8",
+     "i": 0.881
+    },
+    "sun": {
+     "color": "#fffdfa",
+     "i": 1.421,
+     "pos": [
+      0.28,
+      0.221,
+      0.934
+     ]
+    },
+    "rim": {
+     "color": "#eaf0ff",
+     "i": 1.097
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.055,
+    "sat": 1.12,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.269,
+    "threshold": 0.861
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#edf1ff",
+       "ground": "#dce1d7",
+       "i": 0.883
+      },
+      "sun": {
+       "color": "#fffdfb",
+       "i": 1.475,
+       "pos": [
+        0.303,
+        0.268,
+        0.915
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1.087
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.029,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.266,
+      "threshold": 0.863
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.32,
+     "cine": {
+      "hemi": {
+       "sky": "#edf1ff",
+       "ground": "#dce0d8",
+       "i": 0.88
+      },
+      "sun": {
+       "color": "#fffdfa",
+       "i": 1.411,
+       "pos": [
+        0.273,
+        0.208,
+        0.939
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1.098
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.06,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.269,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 3.66,
+     "cine": {
+      "hemi": {
+       "sky": "#edf1ff",
+       "ground": "#dce0d8",
+       "i": 0.88
+      },
+      "sun": {
+       "color": "#fffdfa",
+       "i": 1.4,
+       "pos": [
+        0.255,
+        0.174,
+        0.951
+       ]
+      },
+      "rim": {
+       "color": "#eaf0ff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.039,
+      "sat": 1.12,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.14,
+      "bloom": 0.27,
+      "threshold": 0.86
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "40 GR \"Baa baa\": goodbye waves; Teo sets off with Teddy, Berry falls in behind",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 136.44,
+  "end_override": 139.16,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.98,
+     1.35,
+     -2.3
+    ],
+    "look": [
+     -0.1,
+     0.75,
+     -5.6
+    ],
+    "fov": 38
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#edf1ff",
+     "ground": "#d7dcd6",
+     "i": 0.873
+    },
+    "sun": {
+     "color": "#fffdfa",
+     "i": 0.964,
+     "pos": [
+      0.224,
+      0.147,
+      0.963
+     ]
+    },
+    "rim": {
+     "color": "#e9efff",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.031,
+    "sat": 1.122,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.143,
+    "bloom": 0.273,
+    "threshold": 0.858
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "41 FB \"black sheep\": the walk out to the open sky, Berry follows on his east-rear diagonal",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 139.16,
+  "end_override": 141.46,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.64,
+     0.75,
+     -1.39
+    ],
+    "look": [
+     0,
+     0.6,
+     -4.4
+    ],
+    "fov": 36
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#ebefff",
+     "ground": "#bdc4cc",
+     "i": 0.839
+    },
+    "sun": {
+     "color": "#fffdfa",
+     "i": 0.012,
+     "pos": [
+      0.881,
+      0.312,
+      0.356
+     ]
+    },
+    "rim": {
+     "color": "#e7edff",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.035,
+    "sat": 1.13,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.161,
+    "bloom": 0.286,
+    "threshold": 0.85
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#ecf0ff",
+       "ground": "#cbd1d1",
+       "i": 0.856
+      },
+      "sun": {
+       "color": "#fffdfa",
+       "i": 0.203,
+       "pos": [
+        0.192,
+        0.121,
+        0.974
+       ]
+      },
+      "rim": {
+       "color": "#e8eeff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.033,
+      "sat": 1.126,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.152,
+      "bloom": 0.279,
+      "threshold": 0.854
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 0.84,
+     "cine": {
+      "hemi": {
+       "sky": "#ecf0ff",
+       "ground": "#c1c8ce",
+       "i": 0.843
+      },
+      "sun": {
+       "color": "#fffdfa",
+       "i": 0,
+       "pos": [
+        0.173,
+        0.105,
+        0.979
+       ]
+      },
+      "rim": {
+       "color": "#e7edff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.035,
+      "sat": 1.129,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.158,
+      "bloom": 0.284,
+      "threshold": 0.851
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.3,
+     "cine": {
+      "hemi": {
+       "sky": "#ebefff",
+       "ground": "#adb6c7",
+       "i": 0.821
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 0.29,
+       "pos": [
+        0.864,
+        0.362,
+        0.349
+       ]
+      },
+      "rim": {
+       "color": "#e6ecff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.037,
+      "sat": 1.135,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.169,
+      "bloom": 0.292,
+      "threshold": 0.845
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.3,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "42 SK \"stars are shining bright\": Teo points up, the hero stars blaze, the moon",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 141.46,
+  "end_override": 144.78,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.69,
+     0.42,
+     -3.45
+    ],
+    "look": [
+     1.3,
+     1.6,
+     -2.25
+    ],
+    "fov": 56
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eaeeff",
+     "ground": "#9ba7c1",
+     "i": 0.803
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.096,
+     "pos": [
+      0.836,
+      0.433,
+      0.338
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.1
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.139,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.179,
+    "bloom": 0.299,
+    "threshold": 0.841
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000,
+    "shaft": {
+     "pos": [
+      45.46,
+      26.4,
+      16.81
+     ],
+     "k": 0.15,
+     "color": "#F4F7FF"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#ebefff",
+       "ground": "#adb6c7",
+       "i": 0.821
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 0.29,
+       "pos": [
+        0.864,
+        0.362,
+        0.349
+       ]
+      },
+      "rim": {
+       "color": "#e6ecff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.037,
+      "sat": 1.135,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.169,
+      "bloom": 0.292,
+      "threshold": 0.845
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        47.17,
+        22.14,
+        17.5
+       ],
+       "k": 0.15,
+       "color": "#F4F7FF"
+      }
+     }
+    },
+    {
+     "t": 2.54,
+     "cine": {
+      "hemi": {
+       "sky": "#eaeeff",
+       "ground": "#98a4c0",
+       "i": 0.8
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.819,
+        0.469,
+        0.331
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.1
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.18,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        44.43,
+        28.59,
+        16.4
+       ],
+       "k": 0.15,
+       "color": "#F4F7FF"
+      }
+     }
+    },
+    {
+     "t": 3.32,
+     "cine": {
+      "hemi": {
+       "sky": "#eaeeff",
+       "ground": "#97a3c0",
+       "i": 0.797
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.818,
+        0.471,
+        0.33
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.104
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.18,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        44.39,
+        28.67,
+        16.38
+       ],
+       "k": 0.15,
+       "color": "#F4F7FF"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "43 FB \"time to stop our playing\": the sleepy walk home, he rubs one eye",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 144.78,
+  "end_override": 147.6,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.07,
+     0.8,
+     -2.88
+    ],
+    "look": [
+     -1.6,
+     0.55,
+     -3.6
+    ],
+    "fov": 40
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e9edff",
+     "ground": "#94a0bd",
+     "i": 0.781
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.817,
+      0.473,
+      0.33
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.124
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "44 PT sheep cutaway: Daisy, the white ewe, stretches and yawns at dusk",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 147.6,
+  "end_override": 149.34,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.2,
+     0.45,
+     -3.2
+    ],
+    "look": [
+     7.7,
+     0.5,
+     -5.5
+    ],
+    "fov": 32
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e7ecff",
+     "ground": "#8b97b7",
+     "i": 0.742
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.815,
+      0.477,
+      0.329
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.173
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "45 TW \"time to say goodnight\": Granny cups his cheek, Berry lies down on the mat",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 149.34,
+  "end_override": 152.04,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.65,
+     0.85,
+     -5.51
+    ],
+    "look": [
+     -3.4,
+     0.75,
+     -5.6
+    ],
+    "fov": 34
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.813,
+      0.481,
+      0.328
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8894b6",
+       "i": 0.73
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.814,
+        0.479,
+        0.329
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.188
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.18,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 1.48,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.813,
+        0.481,
+        0.328
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.18,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.7,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.812,
+        0.483,
+        0.328
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.04,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.18,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.45,
+      "aoR": 0.25,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "46 TP \"snuggle in your blanket\": two backward steps, a staged sit on the cushion, Granny swings the blanket over him",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 152.04,
+  "end_override": 157.34,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.38,
+     1.25,
+     -3.65
+    ],
+    "look": [
+     -3.1,
+     0.35,
+     -5.85
+    ],
+    "fov": 42
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.809,
+      0.488,
+      0.327
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.034,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.189,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "47 CU \"close your sleepy eyes\": he settles Berry, stroking her neck, her eyes close, his droop",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 157.34,
+  "end_override": 160.78,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.4,
+     1.7,
+     -3.3
+    ],
+    "look": [
+     -2.95,
+     0.5,
+     -5.95
+    ],
+    "fov": 28,
+    "to": [
+     -2.4,
+     1.55,
+     -3.4
+    ]
+   },
+   "dof": 1.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.805,
+      0.495,
+      0.325
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.024,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.204,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "48 LH \"dream of pretty flowers\": he leans on Berry, the night flowers glow, fireflies",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 160.78,
+  "end_override": 165.26,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.3,
+     0.9,
+     -6.9
+    ],
+    "look": [
+     -3.2,
+     0.55,
+     -6
+    ],
+    "fov": 38,
+    "to": [
+     -0.4,
+     0.95,
+     -6.9
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.802,
+      0.502,
+      0.324
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.016,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.217,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.3,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "49 SK \"under peaceful skies\": the camera rises, eyes close on \"skies\", stars over the hut",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 165.26,
+  "end_override": 170.66,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.64,
+     0.42,
+     -3.78
+    ],
+    "look": [
+     -3.1,
+     0.55,
+     -5.85
+    ],
+    "fov": 50,
+    "to": [
+     -3.44,
+     1.4,
+     -1.43
+    ],
+    "look2": [
+     -5,
+     2,
+     -8.5
+    ]
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.797,
+      0.51,
+      0.322
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1.005,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.233,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.5,
+    "aoR": 0.4,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000,
+    "shaft": {
+     "pos": [
+      44.3,
+      31.54,
+      16.72
+     ],
+     "k": 0.1,
+     "color": "#F4F7FF"
+    }
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.8,
+        0.506,
+        0.323
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.011,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.224,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        44.35,
+        30.77,
+        15.61
+       ],
+       "k": 0,
+       "color": "#F4F7FF"
+      }
+     }
+    },
+    {
+     "t": 4.04,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.796,
+        0.513,
+        0.322
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1.002,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.238,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        44.28,
+        31.97,
+        17.41
+       ],
+       "k": 0.15,
+       "color": "#F4F7FF"
+      }
+     }
+    },
+    {
+     "t": 5.4,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.795,
+        0.515,
+        0.321
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.24,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.5,
+      "aoR": 0.4,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000,
+      "shaft": {
+       "pos": [
+        44.25,
+        32.3,
+        17.84
+       ],
+       "k": 0.15,
+       "color": "#F4F7FF"
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "title": "50 TW outro: Granny tucks the edge at his shoulder and goes back to her knitting",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 170.66,
+  "end_override": 173.86,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.6,
+     1,
+     -2.5
+    ],
+    "look": [
+     -3.4,
+     0.65,
+     -6
+    ],
+    "fov": 38
+   },
+   "dof": 0.8,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.793,
+      0.518,
+      0.321
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.24,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.45,
+    "aoR": 0.25,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "51 WI night hold: the meadow sleeps, window and lantern glow, fireflies, a breeze in the leaves",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 173.86,
+  "end_override": 177.12,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.2,
+     1.5,
+     -3
+    ],
+    "look": [
+     -2.8,
+     0.6,
+     -6.1
+    ],
+    "fov": 30
+   },
+   "dof": "off",
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.79,
+      0.523,
+      0.319
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.24,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.4,
+    "aoR": 0.6,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   }
+  }
+ },
+ {
+  "title": "52 TP \"baa baa baa\": the sleep-murmur, a tiny mouth, Berry flicks an ear; fade to black 179.2-179.6",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 177.12,
+  "end_override": 179.6,
+  "setting": {
+   "sheep63": true,
+   "sheep63Move": "lab"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.2,
+     1.3,
+     -7.6
+    ],
+    "look": [
+     -3.3,
+     0.5,
+     -6.1
+    ],
+    "fov": 40,
+    "to": [
+     -1.25,
+     1.25,
+     -7.5
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ebff",
+     "ground": "#8692b4",
+     "i": 0.72
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 1.3,
+     "pos": [
+      0.787,
+      0.528,
+      0.318
+     ]
+    },
+    "rim": {
+     "color": "#e4eaff",
+     "i": 1.2
+    },
+    "env": 0.5
+   },
+   "grade": {
+    "exposure": 1,
+    "sat": 1.14,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.24,
+    "bloom": 0.3,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ss": 2,
+    "samples": 8,
+    "shadow": 4096,
+    "ao": 0.55,
+    "aoR": 0.35,
+    "aniso": 16,
+    "env": false,
+    "maxPx": 16000000
+   },
+   "keys": [
+    {
+     "t": 0,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.789,
+        0.526,
+        0.319
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.24,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.08,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.787,
+        0.529,
+        0.318
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 1,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.24,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    },
+    {
+     "t": 2.48,
+     "cine": {
+      "hemi": {
+       "sky": "#e6ebff",
+       "ground": "#8692b4",
+       "i": 0.72
+      },
+      "sun": {
+       "color": "#F2F5FF",
+       "i": 1.3,
+       "pos": [
+        0.786,
+        0.53,
+        0.318
+       ]
+      },
+      "rim": {
+       "color": "#e4eaff",
+       "i": 1.2
+      },
+      "env": 0.5
+     },
+     "grade": {
+      "exposure": 0,
+      "sat": 1.14,
+      "contrast": 1.04,
+      "temp": 0,
+      "shadows": "#000000",
+      "highlights": "#ffffff",
+      "vignette": 0.24,
+      "bloom": 0.3,
+      "threshold": 0.84
+     },
+     "hq": {
+      "ss": 2,
+      "samples": 8,
+      "shadow": 4096,
+      "ao": 0.55,
+      "aoR": 0.35,
+      "aniso": 16,
+      "env": false,
+      "maxPx": 16000000
+     }
+    }
+   ]
+  }
+ }
+]

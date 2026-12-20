@@ -1,0 +1,170 @@
+{
+ "film": "baa-baa-black-sheep",
+ "episode": 63,
+ "introOffset": 0,
+ "source_srt": "storage/media/exports/episode-63/final/Baa-Baa-Black-Sheep-4K.srt",
+ "audio": "storage/media/exports/episode-63/final/Baa-Baa-Black-Sheep-4K.mp4",
+ "note": "segments are SCENE seconds (film = scene + 5); captions and audio in film time",
+ "framing": {
+  "2": [
+   0.47,
+   0.47,
+   0.72,
+   0.55
+  ],
+  "4": [
+   0.52,
+   0.6,
+   0.8,
+   0.55
+  ],
+  "5": [
+   0.76,
+   0.8,
+   0.8,
+   0.55
+  ],
+  "6": [
+   0.46,
+   0.5,
+   0.8
+  ],
+  "8": [
+   0.57,
+   0.62,
+   0.68,
+   0.52
+  ],
+  "9": [
+   0.46,
+   0.5,
+   0.68
+  ],
+  "10": [
+   0.34,
+   0.4,
+   0.6
+  ],
+  "17": [
+   0.5,
+   0.5,
+   0.4,
+   0.56
+  ],
+  "18": [
+   0.5,
+   0.5,
+   0.45,
+   0.56
+  ],
+  "35": [
+   0.66,
+   0.66,
+   0.6,
+   0.55
+  ],
+  "36": [
+   0.62,
+   0.68,
+   0.6,
+   0.55
+  ],
+  "37": [
+   0.5,
+   0.55,
+   1.1,
+   0.5
+  ],
+  "38": [
+   0.63,
+   0.63,
+   0.68
+  ],
+  "44": [
+   0.4,
+   0.5,
+   0.66
+  ],
+  "45": [
+   0.45,
+   0.48,
+   0.9
+  ]
+ },
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "baa-baa-black-sheep",
+   "title": "Baa Baa Black Sheep",
+   "badge": "",
+   "film_start": 12.15,
+   "film_end": 28.6,
+   "segments": [
+    [
+     7.15,
+     23.6
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "count-the-hats",
+   "title": "One Red, Two Blue, Three Yellow",
+   "badge": "",
+   "film_start": 60.1,
+   "film_end": 76.4,
+   "segments": [
+    [
+     55.1,
+     71.4
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "wool-to-make-a-hat",
+   "title": "Wool to Make a Hat",
+   "badge": "",
+   "film_start": 29.1,
+   "film_end": 44.5,
+   "segments": [
+    [
+     24.1,
+     39.5
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "happy-little-bunny",
+   "title": "Happy Little Bunny",
+   "badge": "",
+   "film_start": 124.85,
+   "film_end": 141.4,
+   "segments": [
+    [
+     119.85,
+     136.4
+    ]
+   ],
+   "clamp": [
+    119.85,
+    135.94
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "time-to-say-goodnight",
+   "title": "Time to Say Goodnight",
+   "badge": "",
+   "film_start": 154.25,
+   "film_end": 170.2,
+   "segments": [
+    [
+     149.25,
+     165.2
+    ]
+   ]
+  }
+ ]
+}

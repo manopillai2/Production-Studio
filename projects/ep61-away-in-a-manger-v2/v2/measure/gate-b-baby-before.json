@@ -1,0 +1,84 @@
+{
+ "from": 20,
+ "to": 48,
+ "fps": 4,
+ "frames": 113,
+ "rows": [
+  {
+   "key": "cs|mary (left hand) / set (manger61_hayManger)",
+   "frames": 7,
+   "max": 0.02734249598148415,
+   "at": 31.75,
+   "p": [
+    -0.03,
+    0.69,
+    -6.55
+   ],
+   "mesh": "m_Lefthand",
+   "label": "manger61_hayManger @(0.0,0.6,-6.5)",
+   "ranges": [
+    [
+     30.25,
+     31.75
+    ]
+   ]
+  },
+  {
+   "key": "cs|mary (left forearm) / set (manger61_hayManger)",
+   "frames": 6,
+   "max": 0.029145060478272245,
+   "at": 30,
+   "p": [
+    0.07,
+    0.74,
+    -6.48
+   ],
+   "mesh": "m_g_Leftsleeve57",
+   "label": "manger61_hayManger @(0.0,0.6,-6.4)",
+   "ranges": [
+    [
+     30,
+     31.25
+    ]
+   ]
+  },
+  {
+   "key": "cs|mary (right hand) / set (manger61_hayManger)",
+   "frames": 3,
+   "max": 0.03092108767052307,
+   "at": 31.25,
+   "p": [
+    -0.24,
+    0.66,
+    -6.4
+   ],
+   "mesh": "m_Righthand",
+   "label": "manger61_hayManger @(0.0,0.5,-6.3)",
+   "ranges": [
+    [
+     30.75,
+     31.25
+    ]
+   ]
+  },
+  {
+   "key": "cs|mary (right forearm) / set (manger61_hayManger)",
+   "frames": 3,
+   "max": 0.028873734708415588,
+   "at": 30.75,
+   "p": [
+    -0.26,
+    0.66,
+    -6.4
+   ],
+   "mesh": "m_g_Rightsleeve57",
+   "label": "manger61_hayManger @(0.0,0.5,-6.3)",
+   "ranges": [
+    [
+     30.5,
+     31
+    ]
+   ]
+  }
+ ]
+}

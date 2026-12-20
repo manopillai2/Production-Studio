@@ -1,0 +1,9 @@
+(node:20752) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+gate replica: 1156 frames 0-288.9 s at 4 fps in 272 s; pairs 1, ranges 1, frames-with-hit 751
+ranges frames  max cm   at      pair  [deepest piece | meshes] @point  first ranges
+    1    751    2.0     142  animal|manger58-lamb (other) / set (manger61)  [manger61 @(-2.5,0.0,-6.9) | beastSkin] @[-2.43,0.04,-6.84]  0-187.5
+
+real	4m39.656s
+user	0m0.015s
+sys	0m0.015s

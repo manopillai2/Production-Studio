@@ -23,10 +23,17 @@ import { gaitSpec, GAIT } from './Manger61Gait.js';
 import { solveHands, gestureTarget, touchW, strokeTarget, surfaceSnap } from './Farm62Hands.js';
 import { faceWeights, applyFace, exprAt, singMouth, singerMap, sungBy, SOUNDS, Gaze62 } from './Farm62Face.js';
 import { buildFarmProps, buildHat, giftTracks62, tuftScale, GiftTracks } from './Farm62Props.js';
+import { Animal62 } from './Farm62Animal.js';
 import { Beast62, Duck62, Path62, arcPoints, poseDog, SPECIES, mkAnimals62, animalCues62, gaitAt62, duckCue62, dogCues62, POND62, SPLASHES62, shakeDrops62, ripples62, leafPoint62 } from './Farm62Animals.js';
 import * as PROPS from './Farm62Props.js';
 import { PetPath, petLook } from './Manger61Pets.js';
 import DATA from './farm62-data.json';
+/** name badges for the kids (user, 19 Dec 2026): a round picture with the animal's name, top right, while its verse sings about it */
+/** E-I-E-I-O across the top of the screen while it is sung (user, 19 Dec 2026): line start, then each letter's sing time; colourful blink */
+const EIEIO = [[16.14,16.52,16.88,17.3,17.72,18.3],[22.52,22.92,23.24,23.72,24.06,24.9],[35.22,35.74,36.02,36.5,36.92,37.34],[41.68,42.1,42.44,42.9,43.28,43.94],[48.12,48.52,48.9,49.3,49.68,50.48],[60.92,61.34,61.66,62.1,62.52,62.96],[67.36,67.66,68.12,68.48,68.92,69.68],[73.72,74.1,74.5,74.88,75.3,75.92],[86.34,86.94,87.3,87.68,88.14,88.58],[99.4,99.72,100.12,100.5,100.88,101.56],[105.72,106.16,106.52,106.92,107.32,107.73],[118.36,118.92,119.26,119.7,119.96,120.62],[124.92,125.28,125.7,126.1,126.5,127.26],[131.12,131.74,132.12,132.54,132.92,133.32],[144.16,144.52,144.9,145.32,145.62,146.18],[150.56,150.88,151.24,151.68,152.04,152.7],[156.86,157.34,157.68,158.1,158.54,159.22],[169.8,170.14,170.5,170.88,171.22,171.96]];
+const EIEIO_LATE = [[176.04,178.3],[182.12,184.88],[195.36,198.88]]; // final chorus: letters spread evenly
+const HUE = ['#FF3B5C', '#FF9F1C', '#FFE12E', '#35D461', '#2FB6FF', '#B15CFF'];
+const BADGES = [['cow', 19.04, 37.34], ['duck', 44.7, 62.96], ['pig', 70.32, 88.58], ['sheep', 101.56, 120.62], ['horse', 127.26, 146.18], ['puppy', 152.7, 171.96]];
 
 const { PI, sin, cos, min, max, atan2, hypot, abs } = Math; const TAU = 2 * PI; const D2R = PI / 180;
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
@@ -51,25 +58,25 @@ export const KIDS = ['ama', 'pip', 'teo', 'nico'];
 // ep 62 v2: GAIT rows at the clips' OWN pace (rate 1, no stride retarget: ADDED keys 'f62_<name>', ep 61's entries untouched). Layers (sway, counter, breath) stay
 GAIT.nico ??= { walkClip: 'walk_happy', swayHip: 0.26, counter: 1.1, breath: [2.9, 1.0, 0.9, 0.45], idleRate: 1.0, turnLead: [0.2, 0.1] };
 GAIT.macdonald ??= { walkClip: 'walk_normal', swayHip: 0.22, counter: 1.2, breath: [4.6, 1.0, 0.8, 0.6], idleRate: 0.9, turnLead: [0.24, 0.12] };
-for (const n of ['macdonald', 'ama', 'pip', 'nico', 'teo']) GAIT['f62_' + n] = { ...GAIT[n], cadence: undefined, strideL: undefined, turnK: 1, walkClip: n === 'macdonald' ? 'walk_normal' : n === 'pip' ? 'walk_brisk' : n === 'teo' ? 'm61_toddler_walk' : 'walk_happy' };
+for (const n of ['macdonald', 'ama', 'pip', 'nico', 'teo']) GAIT['f62_' + n] = { ...GAIT[n], cadence: undefined, strideL: undefined, turnK: 1, walkClip: 'walk_happy' }; // draft-5 (user, Nico at 3:15): EVERY person walks the walk_happy cruise cycle, no start/stop steps
 export const SECONDARY = { gain: 2.2, freq: 1.35, zeta: 0.24 };
 const ROWS = {};
 
 // ------------------------------------------------------------------ marks and stations (V2-CONTRACT: [x, z, heading deg]; four slots 0.55 m apart across the heading)
 export const STAR = [0, 12.5, 4];
 const CAMPT = [0.4, 1.25, 11.0]; // the 'camera' look is a held world point south of the gate (no snap at a cut)
-const BUS_IN = { ama: [1.2, 7.3, 180], nico: [0.7, 7.3, 180], pip: [1.1, 7.9, 180], teo: [0.6, 7.95, 180] }; // the fast pair sits by the door (they leave first); Pip and the toddler sit behind (leave after) // inside the minibus, facing the north windows
+const BUS_IN = { ama: [1.2, 7.55, 180], nico: [0.7, 7.55, 180], pip: [1.1, 8.05, 180], teo: [0.6, 8.1, 180] }; /* draft-5: deeper inside, no head through the closed door */ // the fast pair sits by the door (they leave first); Pip and the toddler sit behind (leave after) // inside the minibus, facing the north windows
 const RAMP_FOOT = [0.95, 6.1]; const DOOR_IN = [0.95, 7.1];
 const STN = { s1: [-1.75, 4.0, -75], s2: [-2.1, 1.9, -100], s3: [-0.95, 0.4, 180], s4: [1.2, 0.55, 150], s5: [2.3, 2.3, 90], s6: [1.75, 4.0, 75], s7: [0.1, 4.6, 0], s8: [0.2, 6.0, -90] };
 const SEQ = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'];
 const ST = {
-  start: { ...Object.fromEntries(Object.entries(BUS_IN).map(([k, v]) => [k, v])), macdonald: [1.5, 6.55, -90], biscuit: [1.85, 7.6, 180], patch: [3.0, 4.95, -90] },
+  start: { ...Object.fromEntries(Object.entries(BUS_IN).map(([k, v]) => [k, v])), macdonald: [-1.6, 3.1, 40], biscuit: [1.85, 7.6, 180], patch: [3.15, 4.6, -90] },
   tg: { ama: [-1.8, 4.35, 9] }, // Ama picks the bunch here (heap TG (-2.0, 4.75) 0.45 m ahead); Daisy's muzzle meets her right hand (-2.45, 4.3)
   leaf: [0.4, 6.45], hand: { x: -2.45, z: 4.3 },
   puddle: [0.55, -0.05], pond: [-4.6, 1.3],
 };
 const fwdOf = (h) => [Math.sin(h * D2R), Math.cos(h * D2R)]; const latOf = (h) => [Math.cos(h * D2R), -Math.sin(h * D2R)];
-const slotsOf = ([cx, cz, h]) => { const l = latOf(h); return [0, 1, 2, 3].map((i) => [cx + l[0] * (i - 1.5) * 0.55, cz + l[1] * (i - 1.5) * 0.55, h]); };
+const slotsOf = ([cx, cz, h]) => { const l = latOf(h); return [0, 1, 2, 3].map((i) => [cx + l[0] * (i - 1.5) * 0.74, cz + l[1] * (i - 1.5) * 0.74, h]); };
 /** deal the kids to the slots of every station keeping their left-to-right order across the line of travel (lanes never cross) */
 function dealSlots() {
   const KS = ['pip', 'teo', 'ama', 'nico']; const out = {}; let prev = Object.fromEntries(KS.map((k) => [k, [RAMP_FOOT[0] + { pip: 0.2, teo: 0.0, ama: -0.2, nico: -0.4 }[k], RAMP_FOOT[1]]]));
@@ -79,9 +86,10 @@ function dealSlots() {
   return out;
 }
 export const SLOT = dealSlots();
+SLOT.s3.pip = [SLOT.s3.pip[0] - 0.55, SLOT.s3.pip[1], SLOT.s3.pip[2]]; // Pip stood 0.31 m from Teo at the pig pen and clipped (user, v5)
 // the stall queue (S8) is a tight cluster 1-2 m from the ramp: every cone-to-seat walk then fits its contract deadline at x1 (hips >= 0.45 m)
 // v2b: MacDonald serves from the north end of the stall (-1.3, 5.8, facing south-south-east): the rack is in front of his right hand, the children stand on an arc 0.8 m from him (hips >= 0.45 m apart, all in reach, none inside his body)
-SLOT.s8 = { nico: [-0.27, 5.52, 15], pip: [-0.21, 5.88, 15], teo: [-0.41, 6.28, 15], ama: [-0.79, 6.52, 15] };
+SLOT.s8 = { nico: [0.0, 5.35, 15], pip: [0.05, 5.95, 15], teo: [-0.3, 6.4, 15], ama: [-0.85, 6.6, 15] };
 const jit = (n, id) => { let h = 0; for (const c of n + id) h = (h * 31 + c.charCodeAt(0)) % 997; return [((h % 13) - 6) * 0.006, (((h >> 2) % 11) - 5) * 0.006, (((h >> 1) % 21) - 10)]; }; // +-4 cm, +-10 deg: no two stand alike
 const slotOf = (id, n) => { const s = SLOT[id][n]; const j = id === 's8' ? [0, 0, 0] : jit(n, id); return [s[0] + j[0], s[1] + j[1], s[2] + j[2]]; };
 /** MacDonald's place at a station: 1.4 m behind the group, a little to one side, facing the same way (a little turned) */
@@ -103,7 +111,7 @@ function leg(n, id, extra = {}) { const [t, by, dk] = LEGS[id]; const s = slotOf
 export function timelines(m) {
   const S = {}; const K = (n, items, o = {}) => ({ start: [...ST.start[n]], idle: ['idle_stand_a'], walkClip: ['walk_happy'], items, ...o });
   const s1 = (n) => slotOf('s1', n); const gateX = { ama: -0.25, nico: -0.1, pip: 0.2, teo: 0.1 };
-  const pairLane = (n) => (n === 'ama' ? 0.25 : -0.25); // Ama + Nico side by side, 0.5 m apart, from the ramp to S1
+  const pairLane = (n) => (n === 'ama' ? 0.36 : -0.36); // Ama + Nico side by side, 0.5 m apart, from the ramp to S1
   // ---- Pip: walk_brisk with skips; first off the bus after Biscuit; jumps off the ramp's side
   S.pip = K('pip', [
     A(0.4, ['wave_hello', 'wave_short'], { dur: 2.2, blend: 0.3 }),
@@ -120,7 +128,7 @@ export function timelines(m) {
   ]);
   S.teo = K('teo', [
     A(1.0, ['r60_hop_happy'], { dur: 2.6, blend: 0.3 }),
-    W(9.0, [[0.6, 7.0], [0.4, 6.45]], { clip: 'm61_toddler_walk', short: true }),
+    W(9.0, [[0.95, 7.1], [0.95, 6.6], [0.4, 6.45]], { clip: 'm61_toddler_walk', short: true }),
     A(13.5, ['squat_pick_up'], { blend: 0.4 }), // the red maple leaf at (0.6, 5.9)
     W(16.5, [[0.2, 5.5], [-0.5, 4.9], [s1('teo')[0], s1('teo')[1]]], { face: s1('teo')[2], clip: 'm61_toddler_walk' }),
     A(29.2, ['r60_wiggle_bottom'], { dur: 2.4, blend: 0.3 }),
@@ -133,7 +141,7 @@ export function timelines(m) {
   const amaS1 = ST.tg.ama;
   S.ama = K('ama', [
     A(1.0, ['point_direction'], { dur: 2.8, blend: 0.4 }),
-    W(5.4, [[DOOR_IN[0] + pairLane('ama'), 7.0], [0.95 + pairLane('ama') * 0.6, 6.2], [0.35, 5.4], [-0.8, 4.95], [-1.5, 4.65], [amaS1[0], amaS1[1]]], { clip: 'walk_happy', by: 20.8, min: 4.7, face: amaS1[2] }),
+    W(5.4, [[DOOR_IN[0] + pairLane('ama'), 7.0], [0.95 + pairLane('ama') * 0.6, 6.2], [0.3, 5.9], [0.1, 5.3], [-0.8, 4.95], [-1.5, 4.65], [amaS1[0], amaS1[1]]], { clip: 'walk_happy', by: 20.8, min: 4.7, face: amaS1[2] }),
     A(23.8, ['squat_pick_up'], { blend: 0.4 }), // crouch 23.8, hand closes 24.3, rises 24.4-25.0 (the clip's own timing)
     A(28.9, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0, rate: 0.85, dur: 0.71, blend: 0.4 }), A(29.61, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0.6, rate: 0.03, dur: 1.0, blend: 0.15 }), A(30.61, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 1.32, rate: 0.85, dur: 0.92, blend: 0.3 }),
     leg('ama', 's2', { clip: 'walk_happy' }), leg('ama', 's3', { clip: 'walk_happy' }),
@@ -142,7 +150,7 @@ export function timelines(m) {
   ]);
   S.nico = K('nico', [
     A(0.8, ['peek_a_boo', 'curious_lean_reach', 'idle_stand_a'], { dur: 2.6, blend: 0.4 }),
-    W(5.4, [[DOOR_IN[0] + pairLane('nico'), 7.0], [0.95 + pairLane('nico') * 0.6, 6.2], [0.3, 5.95], [-0.8, 5.5], [-1.2, 5.15], [s1('nico')[0], s1('nico')[1]]], { clip: 'walk_happy', by: 20.8, min: 4.9, trim: 0.07, face: s1('nico')[2] }),
+    W(5.4, [[DOOR_IN[0] + pairLane('nico'), 7.0], [0.95 + pairLane('nico') * 0.6, 6.2], [0.1, 5.95], [-0.1, 5.3], [-0.8, 5.5], [-1.2, 5.15], [s1('nico')[0], s1('nico')[1]]], { clip: 'walk_happy', by: 20.8, min: 4.9, trim: 0.07, face: s1('nico')[2] }),
     leg('nico', 's2', { clip: 'walk_normal' }), leg('nico', 's3', { clip: 'walk_normal' }),
     A(79.6, ['r60_wiggle_bottom'], { dur: 2.2, blend: 0.3 }), leg('nico', 's4', { clip: 'm61_tiptoe_walk' }),
     A(109.9, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0, rate: 0.85, dur: 0.71, blend: 0.4 }), A(110.61, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0.6, rate: 0.03, dur: 2.9, blend: 0.15 }), A(113.51, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 1.32, rate: 0.85, dur: 0.92, blend: 0.3 }),
@@ -164,16 +172,14 @@ export function timelines(m) {
   const MD = (id) => mdAt(id); const leadTo = (id, at, by, o = {}) => W(at, [[MD(id)[0], MD(id)[1]]], { face: MD(id)[2], by, clip: 'walk_relaxed', ...o });
   S.macdonald = K('macdonald', [
     A(0.2, ['wave_short', 'wave_hello'], { dur: 1.4, blend: 0.3 }),
-    W(2.5, [[0.55, 6.55]], { clip: 'walk_normal', short: true }), // v2: no side-step clip (its root travels along the heading and slid him toward the bus): he walks west along the bus, the left hand riding the handle (touch 'door' 2.3-4.5)
-    W(4.3, [[-0.15, 6.2]], { clip: 'walk_normal', short: true }),
-    A(8.2, ['f62_open_arms_welcome', 'wave_big'], { dur: 0.9, blend: 0.3 }),
-    W(9.4, [[-0.1, 5.3], [-0.6, 4.8]], { face: 150, clip: 'walk_normal' }),
-    A(14.2, ['f62_open_arms_welcome', 'wave_big'], { dur: 1.4, blend: 0.3 }),
+    A(8.2, ['wave_big', 'wave_short'], { dur: 1.2, blend: 0.3 }),
+    
+    A(14.2, ['wave_big', 'wave_short'], { dur: 1.4, blend: 0.3 }),
     W(19.5, [[mdAt('s1')[0], mdAt('s1')[1]]], { face: mdAt('s1')[2], clip: 'walk_relaxed' }),
     leadTo('s2', 31.9, 41.0), leadTo('s3', 58.6, 64.0, { via: undefined }),
     A(83.4, ['f62_belly_laugh', 'laugh'], { dur: 2.2, blend: 0.4 }), leadTo('s4', 86.4, 96.0), leadTo('s5', 114.0, 121.0),
     A(136.6, ['f62_hand_on_hat', 'wave_short'], { dur: 2.8, blend: 0.4 }), leadTo('s6', 142.6, 146.4), leadTo('s7', 163.2, 171.8),
-    A(167.5, ['f62_open_arms_welcome', 'wave_big'], { dur: 0.8, blend: 0.3 }), W(171.9, [[0.1, 5.25], [-1.0, 5.8]], { face: 20, by: 181.5, clip: 'walk_normal' }),
+    A(167.5, ['f62_open_arms_welcome', 'wave_big'], { dur: 0.8, blend: 0.3 }), W(171.9, [[1.75, 3.6], [1.75, 5.1], [0.3, 5.6], [-1.0, 5.8]], { face: 20, by: 181.5, clip: 'walk_normal' }),
     A(182.5, ['wave_hello', 'wave_short'], { dur: 1.5, blend: 0.4 }),
     A(185.25, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0, rate: 0.85, dur: 0.71, blend: 0.4 }), A(185.96, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 0.6, rate: 0.03, dur: 1.2, blend: 0.15 }), A(187.16, ['m61_crouch_to_child', 'm61_crouch_greet'], { cp: 1.32, rate: 0.85, dur: 0.88, blend: 0.3 }),
     ...['teo', 'pip', 'nico', 'ama'].map((n) => A(CONE_AT[n] - 0.1, ['m61_give_object_R'], { dur: 1.35, cp: 0.3, blend: 0.25 })),
@@ -266,7 +272,7 @@ export function buildTouch(S) {
   tc('ama', 'Right', 23.95, 24.75, 'point3', { p: [-2.0, 0.12, 4.7], n: [0, -1, 0], f: [0, 0, -1] }); // the hand into the cut-grass heap
   tc('ama', 'Right', 24.4, 28.5, 'feed'); tc('ama', 'Left', 25.0, 26.7, 'under');
   tc('ama', 'Left', 29.1, 30.4, 'pet', 'biscuit');
-  tc('macdonald', 'Left', 2.3, 4.5, 'door'); /* the door closes itself (the hand cannot follow the sill from the stall side) */ void 0;
+  /* draft-5: MacDonald stays inside the farm; the door opens by itself */ // tc('macdonald', 'Left', 2.3, 4.5, 'door'); /* the door closes itself (the hand cannot follow the sill from the stall side) */ void 0;
   tc('ama', 'Right', 185.3, 187.0, 'heart'); tc('teo', 'Right', 75.4, 76.4, 'hip'); tc('pip', 'Left', 49.5, 52.5, 'hip'); tc('pip', 'Right', 49.5, 52.5, 'hip');
   tc('nico', 'Right', 110.9, 113.5, 'pet', 'puff'); tc('teo', 'Right', 141.6, 143.8, 'pet', 'ginger'); tc('pip', 'Left', 141.4, 143.6, 'pet', 'ginger');
   tc('macdonald', 'Right', 84.6, 86.0, 'belly'); tc('macdonald', 'Left', 84.6, 86.0, 'belly'); tc('nico', 'Left', 186.1, 187.6, 'hug', 1); tc('nico', 'Right', 186.1, 187.6, 'hug', -1);
@@ -337,7 +343,7 @@ export class Farm62Stage {
     const refL = s.actors.ama.restPos.Hips.y;
     for (const n of NAMES) {
       const A = s.actors[n]; const L = A.restPos.Hips.y; const sp = s.specs[n]; sp.L = L; sp.end = END;
-            gaitSpec('f62_' + n, sp, lib); schedule(s.lab, n, sp); // rate 1, stride as captured (no cadence override); the items are laid end to end
+            gaitSpec('f62_' + n, sp, lib); sp.startStop = false; sp.walkOnly = true; schedule(s.lab, n, sp); // rate 1, stride as captured (no cadence override); the items are laid end to end
       sp.feetGap = { d: 2 * abs(A.restPos.LeftFoot.x - A.restPos.Hips.x) + 0.012 + (n === 'macdonald' ? 0.045 : 0.02), len: 0.13 * A.height, ...(n === 'macdonald' ? { max: 0.1 } : {}) }; // round 3: his walk steps cross the shins (3.4 cm at 51 and 172 s): a wider base
       sp.armOut = s.P[n].armOut; s.lab.bake(n, A, sp, { secondary: SECONDARY });
     }
@@ -360,13 +366,29 @@ export class Farm62Stage {
     }
     s.dogs = {};
     for (const [id, file] of [['biscuit', 'episode-62-cast/biscuit'], ['patch', 'episode-62-cast/patch']]) {
-      const sc = await load(file);
-      const A = new Actor(sc, id); s.group.add(A.holder); s.dogs[id] = { A, path: plan[id], id }; for (const m of A.morphs) m.morphTargetInfluences.fill(0);
+      const A = await Animal62.create('dog', load, { name: id, species: id }); void file;
+      void 0;
+      A.id = id; s.group.add(A.holder); s.dogs[id] = { A, path: plan[id], id }; for (const m of A.morphs) m.morphTargetInfluences.fill(0);
     }
     s.mouth = mouthTrackVoice(DATA.lines, DATA.env60, { gain: 1 });
     s.sing = singMouth(s.mouth, DATA.lines); s.singers = singerMap(DATA.lines);
     s.gaze = opts.gaze === false ? null : new Gaze62(s, { LOOK, NODS, LOOK_FADE, TOUCH });
     s.ballPath = null; s.set.curT = 0;
+    if (!opts.load && typeof document !== 'undefined') {
+      const TL = new THREE.TextureLoader(); s.badges = await Promise.all(BADGES.map(async ([name, a, b]) => {
+        const map = await TL.loadAsync('/media/episode-62-cast/badge/' + name + '.png'); map.colorSpace = THREE.SRGBColorSpace;
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(512 / 620, 1), new THREE.MeshBasicMaterial({ map, transparent: true, depthTest: false, toneMapped: false, fog: false }));
+        m.renderOrder = 999; m.frustumCulled = false; m.visible = false; (s.hud ||= new THREE.Scene()).add(m); return { m, a, b };
+      }));
+      s.banner = ['E', '-', 'I', '-', 'E', '-', 'I', '-', 'O'].map((ch) => {
+        const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+        g.font = '900 210px "Arial Black", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+        g.strokeStyle = '#1B1036'; g.lineWidth = 30; g.strokeText(ch, 128, 140); g.fillStyle = '#FFFFFF'; g.fillText(ch, 128, 140);
+        const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace;
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map, transparent: true, depthTest: false, toneMapped: false, fog: false }));
+        m.renderOrder = 998; m.frustumCulled = false; m.visible = false; (s.hud ||= new THREE.Scene()).add(m); return { m, ch };
+      });
+    }
     return s;
   }
   animal(id) { return this.animals.find((a) => a.id === id) || null; }
@@ -549,13 +571,13 @@ export class Farm62Stage {
     const noseFor = (id) => (id === 'daisy' ? this.bunchPoint(t) : id === 'calf' ? this.leafPoint(t) : id === 'puff' ? this.handPoint('nico', 'Right') : null);
     const bpmOf = (a) => [[0, a.P?.bpm || 30]]; const pond = POND62;
     for (const a of this.animals) {
-      const d = a.def; if (d.from) a.group.visible = t >= d.from - 0.2; if (!a.group.visible) continue;
+      const d = a.def; if (d.from) a.group.visible = t >= d.from - 0.2; if (!a.group.visible) { if (a.kind === 'duck') this.set.waterFx?.addWake?.(V(0, 0, 0), 0, 0, a.id); continue; }
       const p = a.path.at(t); const sp = p.speed;
       if (a.kind === 'duck') {
-        const water = ((p.x - pond.c[0]) / pond.r[0]) ** 2 + ((p.z - pond.c[1]) / pond.r[1]) ** 2 < 1.0; const cue = duckCue62(a.id, t);
+        const water = ((p.x - pond.c[0]) / pond.r[0]) ** 2 + ((p.z - pond.c[1]) / pond.r[1]) ** 2 < 1.0 && !(() => { const R = this.set.ramp; if (!R) return false; const dx = p.x - R.x, dz = p.z - R.z, s = dx * R.fx + dz * R.fz; return s >= 0 && s <= R.len && Math.abs(dx * R.fz - dz * R.fx) <= R.half && R.y0 - R.drop * s > -0.085; })(); /* v7: on the ramp she waddles on the planks, not through them */ const cue = duckCue62(a.id, t);
         const q = jawOf(a.id, t) * (0.5 + 0.5 * sin(t * 28));
         a.setState({ x: p.x, z: p.z, heading: p.heading, speed: sp, walk: p.walk.g, path: a.path, mode: water ? 'swim' : 'waddle', waterY: -0.08, ground: this.ground, flap: cue.flap, quack: q, dabble: cue.dabble, wig: cue.wig, preen: cue.preen, rise: cue.rise, look: this.lookPoint(t < 50 ? 'macdonald' : 'ama'), lookWeight: 0.4 });
-        a.pose62(t); const wf = this.set.waterFx; if (wf && a.fx && water) { try { wf.addWake?.(V(a.fx.x, 0, a.fx.z), a.fx.speed, a.fx.heading, a.id); } catch { /* the water layer may not take it */ } }
+        a.pose62(t); const wf = this.set.waterFx; if (wf && a.fx) { try { wf.addWake?.(V(a.fx.x, 0, a.fx.z), water && a.id === 'mama' ? a.fx.speed * 0.4 : 0, a.fx.heading, a.id); } catch { /* the water layer may not take it */ } }
         continue;
       }
       const cues = animalCues62(a.id, t, { noseFor }); const jaw = jawOf(a.id, t); const gait = gaitAt62(a.id, t, sp);
@@ -579,7 +601,7 @@ export class Farm62Stage {
       const { A, path } = this.dogs[id]; const p = path.at(t); const k = p.walk.k; const c = dogCues62(id, t, k);
       const lk = id === 'biscuit' ? [[0, 'ama', 0.7, 0.8], [25.3, 'daisy', 0.8, 0.4], [28.5, 'ama', 0.7, 1.0], [54.6, 'mama', 0.6, 0.5], [152.8, 'patch', 0.9, 0.4], [154.6, 'teo', 0.7, 0.8], [163.0, 'ball', 0.9, 0.4], [167, 'camera', 0.5, 1]] : [[150.7, 'biscuit', 0.85, 0.5], [154.4, 'teo', 0.7, 0.8], [158.6, 'ball', 0.8, 0.5], [163.0, 'ball', 0.9, 0.4], [170, 'camera', 0.6, 1]];
       const Lk = this.alook(t, lk, A.pos('Hips').add(V(0, 0.25, 0)));
-      poseDog(A, { kind: 'dog', x: p.x, z: p.z, heading: p.heading, walk: p.walk, sit: c.sit, lie: c.lie, bow: c.bow, shake: c.shake, bound: c.bound, sniff: c.sniff, wag: c.wag, look: Lk.p, lookW: Lk.w, eyes: 1 - 0.95 * (id === 'patch' ? c.lie * (t < 150.5 ? 1 : 0) : 0), bpm: [[0, id === 'patch' && c.lie > 0.9 ? 16 : 24]], pant: 0.4 * c.bound, headDown: c.lie * 0.8, flick: -99, hop: c.hop, spin: 0, y: undefined, yawn: c.yawn }, t, this.ground, 0.46, id === 'biscuit' ? 4 : 5);
+      poseDog(A, { kind: 'dog', speed: p.speed, x: p.x, z: p.z, heading: p.heading, walk: p.walk, sit: c.sit, lie: c.lie, bow: c.bow, shake: c.shake, bound: c.bound, sniff: c.sniff, wag: c.wag, look: Lk.p, lookW: Lk.w, eyes: 1 - 0.95 * (id === 'patch' ? c.lie * (t < 150.5 ? 1 : 0) : 0), bpm: [[0, id === 'patch' && c.lie > 0.9 ? 16 : 24]], pant: 0.4 * c.bound, headDown: c.lie * 0.8, flick: -99, hop: c.hop, spin: 0, y: undefined, yawn: c.yawn }, t, this.ground, 0.46, id === 'biscuit' ? 4 : 5);
       { const jo = c.bark > 0.01 ? clamp(0.5 * c.bark * (0.5 + 0.5 * sin(t * 30)) + 0.3 * c.bark) : 0; for (const mm of A.morphs) { const D = mm.morphTargetDictionary; if ('jawOpen' in D) mm.morphTargetInfluences[D.jawOpen] = jo; } }
       if (t > 206.6 && id === 'biscuit' && this.set.bus?.drive) { A.holder.position.x += this.set.bus.drive(t).dx; }
       A.holder.updateMatrixWorld(true);
@@ -587,7 +609,33 @@ export class Farm62Stage {
   }
 
   // ---------------------------------------------------------------- the frame
+  /** the badge is placed in camera space (the farm camera is set before pose) */
+  _badge(t, camera) {
+    for (const { m, a, b } of this.badges || []) {
+      const on = !!camera?.fov && t >= a && t < b; m.visible = on; if (!on) continue;
+      const k = Math.min(1, (t - a) / 0.35, (b - t) / 0.25); const d = 0.6, half = d * Math.tan(camera.fov * Math.PI / 360) / (camera.zoom || 1), h = half * 0.82 * (0.7 + 0.3 * k * (2 - k));
+      camera.updateMatrixWorld(true);
+      m.position.set(half * (camera.aspect || 16 / 9) - half * 0.42, half - half * 0.50, -d).applyMatrix4(camera.matrixWorld); m.quaternion.copy(camera.quaternion); m.scale.setScalar(h); m.material.opacity = k;
+    }
+  }
+
+  _eieio(t, camera) {
+    if (!this.banner) return;
+    let w = EIEIO.find((x) => t >= x[0] && t < x[5] + 0.15);
+    if (!w) { const l = EIEIO_LATE.find((x) => t >= x[0] && t < x[1]); if (l) w = [0, 1, 2, 3, 4, 5].map((i) => l[0] + (l[1] - l[0]) * i / 5); }
+    const on = !!w && !!camera?.fov; for (const { m } of this.banner) m.visible = on; if (!on) return;
+    const d = 0.6, half = d * Math.tan(camera.fov * Math.PI / 360) / (camera.zoom || 1), h = half * 0.30; camera.updateMatrixWorld(true);
+    const sung = [1, 2, 3, 4, 5].reduce((n, i) => (t >= w[i] - 0.34 ? i - 1 : n), 0); const blink = Math.floor(t / 0.2);
+    let li = 0; this.banner.forEach(({ m, ch }, i) => {
+      const letter = ch !== '-'; const k = letter ? li++ : li - 1; const hit = letter && k === sung;
+      m.position.set((i - 4) * h * 0.50, half - h * 0.66, -d).applyMatrix4(camera.matrixWorld); m.quaternion.copy(camera.quaternion);
+      m.scale.setScalar(h * (hit ? 1.28 : 1)); m.material.color.set(HUE[(i + blink) % HUE.length]);
+    });
+  }
+
   pose(t, camera) {
+    this._eieio(t, camera);
+    this._badge(t, camera);
     const cam = camera?.position ? camera.position.clone() : null; this.t = t;
     this.set.update?.(t);
     const [f, k] = this.lab.frameOf(t);

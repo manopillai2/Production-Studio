@@ -575,7 +575,7 @@ def outfit_ama():
     common_skin_parts(); bv = body_bvh()
     teal, dark, lilac, thread, white, coral = '#13908c', '#0d6f6d', '#b893e6', '#f4ead2', '#fbf7ee', '#f2867c'
     hem = hip_y - 0.66 * (hip_y - knee_y)     # mid thigh
-    g = COAT = Loft('tunic', NT, hem, coat_keys(hem, 1.00, 1.14, 1.30, rzk=0.92), bvh=bv, na=72, folds=0.038, waves=(5, 8, 12), back_drop=0.010 * H, top_fn=neck_fn(), weights=thigh_w, hang=WAIST)
+    g = COAT = Loft('tunic', NT, hem, coat_keys(hem, 1.00, 1.12, 1.24, rzk=0.80), bvh=bv, na=72, folds=0.038, waves=(5, 8, 12), back_drop=0.010 * H, top_fn=neck_fn(), weights=thigh_w_back, hang=WAIST)
     P = g.paint(1024, 512, teal); P.cotton(0.0052, 0.0004); R = g.ref_r
     hh = P.T - P.g['HEM']
     P.put(P.cov(np.abs(hh - 0.034 * H) - 0.0075 * H), lilac)               # hem band
@@ -1421,6 +1421,16 @@ def outfit_teo63(hat=None):
             small_ball(f'tuft{k}', (hm, hl, hd)[k % 3], tuple(hair_point(a_, q_, 1.10)), (hx * 0.075, hx * 0.17, hx * 0.075), 'Head', seg=8, rings=6, tilt=tl)
     if hat: hat57(HATC[hat], hat_t, P=1.14, pom=HATP[hat], brim=0.16, brim_col=HATB[hat])
 
+def thigh_w_back(p):
+    # v2: the rear panel of a pinafore follows the pelvis, not the thighs, so a deep bend does not swing it out behind as a balloon
+    w = thigh_w(p)
+    if p.y >= hip_y + 0.05 * H or p.z >= 0: return w
+    k = 0.85 * sm01(-p.z / (torso_rx * 0.25))
+    th = w.get('LeftUpLeg', 0) + w.get('RightUpLeg', 0)
+    mv = th * k
+    out = {'Hips': w.get('Hips', 0) + mv, 'LeftUpLeg': w.get('LeftUpLeg', 0) * (1 - k), 'RightUpLeg': w.get('RightUpLeg', 0) * (1 - k)}
+    return out
+
 def outfit_ama63(hat=None):
     global COAT
     common_skin_parts(); bv = body_bvh()
@@ -1428,7 +1438,7 @@ def outfit_ama63(hat=None):
     mint = '#e8604c'
     plum = '#7b5cc4'
     hem = hip_y - 0.66 * (hip_y - knee_y)     # mid thigh
-    g = COAT = Loft('tunic', NT, hem, coat_keys(hem, 1.00, 1.14, 1.30, rzk=0.92), bvh=bv, na=72, folds=0.038, waves=(5, 8, 12), back_drop=0.010 * H, top_fn=neck_fn(), weights=thigh_w, hang=WAIST)
+    g = COAT = Loft('tunic', NT, hem, coat_keys(hem, 1.00, 1.12, 1.24, rzk=0.80), bvh=bv, na=72, folds=0.038, waves=(5, 8, 12), back_drop=0.010 * H, top_fn=neck_fn(), weights=thigh_w_back, hang=WAIST)
     P = g.paint(1024, 512, teal); P.cotton(0.0052, 0.0004); R = g.ref_r
     hh = P.T - P.g['HEM']
     P.put(P.cov(np.abs(hh - 0.034 * H) - 0.0075 * H), lilac)               # hem band

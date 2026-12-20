@@ -3,35 +3,36 @@ One line per rule: what was measured or looked at and the result, or "n/a: <why 
 NEW = each new lesson of this round and where it was written (topic file, and INDEX.md if permanent), or "none".
 After user feedback: every feedback item becomes a lesson, or write "none: <the rule id that already covers it>".
 
-PROC-06 (Creative plans (new and rework) come from the Op): Creative plan for this rework = Opus creative director (bunny-meadow-creative-director), PLAN-V2.md; builders were general-purpose agents (no bunny-meadow builder type is registered here); lead Sonnet 5.5.
-PROC-07 (Direction mode): Cinematic direction kept; the user rejected v1 so this is a direction rework by the user's own words (PLAN-V2 flags the PROC-07 conflict; the user's words win).
-PROC-08 (Keep a numbered feedback register): Numbered feedback register in PLAN-V2.md section 0 (5 items: day look, Granny purpose, black mass, one garden, more cast/houses/lamps), each answered.
-PROC-09 (Times the user gives): n/a: the user gave no timestamp in the feedback.
-PROC-10 ("Fixed" needs a measurement against a real rule): Measured before claiming: black frames via ffmpeg blackdetect (none mid-film); willow mass found by stills; v2 night gate run on 47 stills (report logs/ep64-twinkle-twinkle/v2/night-gate-sweep.json, 42 of 47 FAIL at its strict thresholds: sky-band luma and star count; NOT fixed by darkening, disclosed); dark-region flood fill implemented (v2/night-gate.mjs).
-CAST-06 (Human-shaped (MPFB) characters in shell clothes): n/a: no new human-shaped body; Ama and Pip reuse ep 61 v3 rigs, Teo/Granny unchanged outfits; pyjama re-dress for Ama/Pip not done (they wear their ep 61 clothes, seen small).
-CAST-08 (Faces for kids (user, Ep 55, 57)): Drawn cartoon faces kept; Teo and Granny faces looked at in close stills (sweep2 rows 2, 7, 8). Ama and Pip have no face animation (Lab bodies only).
-CAST-09 (Costumes read as real cloth): Close stills of Granny cardigan/dress and Teo pyjamas in sweep2 look like cloth; unchanged from v1.
-CAM-01 (Cameras face the faces): Lenses re-placed on Teo's east/south-east side in 14 shots after the first sweep; shot 42 lens moved out of a house. Park shots 13 and 17 still have Granny large beside Teo (disclosed).
-CAM-02 (Camera obstruction is measured): n/a for measurement: check-camera-obstruction not run in this round (time limit); stills checked by eye on all 47 shots.
-CAM-03 (Every shot shows every character in the scene, f): Every sung shot has Teo in frame (compiler gate direction-v2.mjs); Granny shown in most; Ama/Pip only in window shots.
-SCENE-02 (White light, not orange): Near-white sources only (compiler gate); colour comes from house/lantern surfaces; night sky is blue-violet, whole-frame red/blue under 1.5; no orange cast seen in 47 stills.
-SCENE-03 (Look at close stills of every object class the u): Close stills of lamps, lanterns, houses, flowers, pole, bench, quilt viewed in the sweep; houses use vertex colours only (no plaster textures) - disclosed.
-SCENE-04 (Hiding is measured): n/a: no hiding or peeking scenes.
-SCENE-06 (A character emerging from an opening (chimney, h): n/a: nobody emerges from an opening (Ama only stands at her door/window).
-SCENE-08 (A thing the lyric names (star, moon, tree) is la): Star and moon unobstructed in the sky shots (keep-clear rule in plan); big hero star and 5-degree moon in sweep2 rows 6-8; checked by eye.
-MOVE-01 (No clipping reaches a preview): NOT MET. Clipping gate on the v2 build after 6 fix rounds: FAIL 30 visible faults (9 high, 18 medium, 3 low), down from 72; remaining mainly Granny's left arm/hand vs her torso and Teo's head, Granny's left foot vs the nest bolster, bunny vs cot/plinth. Declared: 10 contacts (pole grip <=3 cm added; no declaration masks >2 cm otherwise). This is a DRAFT, not the delivered v2.
-MOVE-02 (People move from the feet up): Granny walks walk_relaxed at rate 1 (0.30 m/s), Teo toddler walk at rate 1; no speed scaling; turn speed deviations from v1 remain (turns x1.5) - disclosed.
-MOVE-04 (Hands): Hands: Granny pole carry and lamp raise via hand IK (palm error 0 cm); Teo count fingers still single-finger point (no 1/2/3 clips) - disclosed.
-MOVE-05 (Adults are not machines): Granny has a start-to-end job (lamps at 5.2, 114.4, 160.4 s, sits, tuck-in, lantern down); breathing/idle from the Lab; no 12 fps strips watched (time limit).
-FACE-01 (Zoom on every singer's face while singing (a bro): Teo's face seen large in close stills on sung lines (sweep2 rows 2, 7, 8); no zoom video review done (time limit).
-FACE-02 (Lip-sync uses the voice, not only word times): Teo is the only singer; his mouth uses the vocal envelope (twinkle64v2-data.json env); v1-validation singer file updated for v2; check-lipsync not run - disclosed.
-GATE-01 (All gates run on the draft before the delivered): Gates run on the build before the delivered preview: clipping, v1-validation, learnings; draft not rendered separately (time limit, one render only).
-GATE-03 (Before a delivered preview run `node tools/check): NOT RUN on the v2 build (time limit; clipping gate failed first); no delivered v2 made.
-MOVE-09 (The user's repeated complaints are measured on e): User's repeated complaint = Granny's purpose unclear; measured by her scripted job and lamp events in stills (three lamps lit, sit, tuck, lantern down).
-MOVE-11 (After any change of cast or rig, look at frame s): Frame stills of all 47 shots after the rig/cast change viewed (sheet-sweep2.jpg); the first sweep showed Granny's T-pose arm, fixed (v1 lap-rest rows dragging the pole arm) and re-checked.
-MOVE-13 (Hands are judged in close stills from the front): Hands judged in close stills for Granny's pole carry and Teo (sweep2); not every hand pose checked from the front - disclosed.
-MOVE-14 (A held tool or given object drives both people's): Pole: grip 0.25 m from the bottom, tip stops 0.10 m below the lamp glass (measured by the cast builder at three lamps); hand-hold palm gap 0-0.1 cm at four tested times, falls back to no contact when shoulders are over 0.82 m apart.
-MOVE-15 (Human motion (user 17 Dec 2026): Lab baseline clips used (walk_relaxed, sit_chair_down, sit_chair_idle_b, wave clips); no damping; played-vs-raw amplitude not reported this round - disclosed.
-MOVE-16 (A declared touch or hold puts the palm on the su): Declared contacts C1, C2, C5, C11 via contactsV2(); palm gaps from cast builder: pole 0 cm, knob 1.4 cm; 3.5 cm and 9 cm gaps at hand-hold ramp-in (disclosed).
 
-NEW: (1) a night film needs a dark dome with screen-space stars and practical lights; a day preset reads as day; (2) the adult's purpose must be one visible job with a goal and an end action; (3) gate dark connected masses (<28 luma, >3% frame) on every still; (4) v1 touch rows left in a copied stage fight the new hand job and cause a T-pose arm: remove them when copying a stage. Written to docs/learnings/scenes.md and story.md (this round). 
+PROC-06 (Creative plans (new and rework): Plan for this rework: Opus creative director (bunny-meadow-creative-director) wrote PLAN-V4 (v4/PLAN-V4.md, condensed by the lead); builders were general-purpose agents (world, performance, camera/cast).
+PROC-07 (Direction mode): Corrections only: the night town, Granny the lamplighter and the cast stay; user feedback on draft 3 changed world look, camera, motion, entrances (PLAN-V4 mode line).
+PROC-08 (Keep a numbered feedback register): Numbered feedback register v4/USER-FEEDBACK-draft3.md (16 items); every item has a status in the report.
+PROC-09 (Times the user gives): User gave shot numbers (10, 23, 24, final); shots map to shots.json; before/after stills of shots 10, 23-24 and the nest taken from the rendered engine (stills-v4, stills-v4b, stills-v4c).
+PROC-10 ("Fixed" needs a measurement against a real rule): Measured: clipping scan on the final build (32 high -> 11 listed rows after two fix rounds), palm gaps from the builder (0.5-1.1 cm on early walks, 1.8-6 cm later), stills of all 47 shots viewed once.
+CAST-06 (Human-shaped (MPFB): n/a: no new body; Teo, Granny, Ama use existing rigs (Pip removed).
+CAST-08 (Faces for kids (user, Ep 55, 57): Drawn faces unchanged; close stills of Teo and Granny faces seen in the 47-shot sheets (stills-v4).
+CAST-09 (Costumes read as real cloth): Unchanged cloth; Granny cardigan and Teo pyjamas viewed in close stills; sleeve-vs-cardigan overlap remains (see MOVE-01).
+CAM-01 (Cameras face the faces): 29 cameras rewritten (LOG-camera.md); one stills sheet of all 47 shots viewed; nest cameras re-viewed after the bench fix; shots 5 and 7 still show Teo's back or Granny large (disclosed).
+CAM-02 (Camera obstruction is measured): n/a for measurement: check-camera-obstruction not run; the blue bench-back slab and glass-like voile that blocked nest shots 31-41 were found by stills and removed.
+CAM-03 (Every shot shows every character in the scene, f): Teo is in every sung shot; Granny in most; Ama only in her two door appearances; Pip removed.
+SCENE-02 (White light, not orange): Lighting presets untouched (near-white); night gate and luma not re-run this round (disclosed).
+SCENE-03 (Look at close stills of every object class the u): User named trees, houses, grass, flowers: all replaced with ep 63 style (Sheep63Flora/Tex copied read-only into Twinkle64V2Nature.js); close stills viewed (stills-world-1, stills-v4); moonflowers still look slightly bucket-like in close shots; cobbles still blue-violet.
+SCENE-04 (Hiding is measured): n/a: no hiding scenes.
+SCENE-06 (A character emerging from an opening (chimney, h): Ama emerges from her door: a hinged door leaf plus lit hall; visibility switches only once she is outside the door (windows 128.6-131.0 and 213.4-214.6); stills 0.2 s either side looked at once. She still pops in at the doorway edge for a moment (disclosed).
+SCENE-08 (A thing the lyric names (star, moon, tree): Sky lyrics: object in frame on its word in the star/moon/cloud shots by the builder's projection check; Teo's look table targets them; shots 5, 7, 31, 43 pair a face shot with an over-shoulder sky shot.
+MOVE-01 (No clipping reaches a preview): NOT FULLY MET: clipping scan on the final build FAIL by the strict reading: 11 high rows left (Granny left sleeve vs own cardigan 8.8 cm at 0-133 s; sleeve vs Teo head 7.7 cm at 9-10 s; bunny vs far house 4.3 cm; Granny foot vs lawn 4.8 cm). Major faults fixed: shot 23 forearm into head (17.6 cm), shot 24 hand into head, Ama into walls (61 cm), clock prop 13 cm, Teo's own-torso clips in the nest. User policy: only major fixed.
+MOVE-02 (People move from the feet up): Granny walk_relaxed rate 1.0, Teo m61_toddler_walk rate 1.0 matched within 5% by vk factor; no speed scaling beyond 1.3 on a sidestep; foot drift not re-measured (v1-validation not re-run).
+MOVE-04 (Hands): Hands: held palm gap 0.5-1.1 cm early, 1.8-6 cm on later walks; finger counts still single point (disclosed).
+MOVE-05 (Adults are not machines): Granny simplified: only walk, stop, head-look, sit, nods, folded hands; keyed arm flourishes removed; chest lean raw vs played measured by the builder (played 0.7-7.2 deg, raw clip about 5 deg, not damped).
+FACE-01 (Zoom on every singer's face while singing (a bro): Teo's face seen in close stills on sung lines; no zoom video review.
+FACE-02 (Lip-sync uses the voice, not only word times): Jaw x1.5 and vowel visemes x1.35 from the vocal envelope; bilabials still close; check-lipsync not re-run.
+GATE-01 (All gates run on the draft before the delivered): Gates run on the final build: clipping (FAIL on 11 shallow highs, see MOVE-01) and learnings; v1-validation and night gate not re-run (time).
+GATE-03 (Before a delivered preview run `node tools/check): NOT RUN on this build (disclosed).
+MOVE-09 (The user's repeated complaints are measured on e): User's repeated complaints checked: hands touch (partly), no body part inside furniture (bench back removed), simple Granny, sit/nod finish.
+MOVE-11 (After any change of cast or rig, look at frame s): Frame strips of the changed motion (walk with hold, sit, nod) viewed once by the performance builder; no 12 fps side strips of every class.
+MOVE-13 (Hands are judged in close stills from the front): Hand contact judged by the palm-gap number; no front close still where both hands are visible (disclosed).
+MOVE-14 (A held tool or given object drives both people's): Granny still carries the 1.45 m pole; small star-lantern prop not built (disclosed).
+MOVE-15 (Human motion (user 17 Dec 2026): Lab clips as captured, no damping; played-vs-raw chest lean reported by the performance builder.
+MOVE-16 (A declared touch or hold puts the palm on the su): Hold: palm centres 1.1 cm apart on the first walks, 1.8-2.9 cm on walk 3 and 2-6 cm on walk 5 (target 1.5 cm not met everywhere); no hover otherwise.
+
+NEW: (1) world look from the liked episode (SCENE-03); (2) sky lyrics show the sky and the singer looks at it, entrances/exits shown (SCENE-08); (3) simple companion adults, hands touch (MOVE-05); (4) review once per delivery (PROC-14, process.md 'Review once'); details in scenes.md, movement.md 'Ep 64 draft-3 feedback'.

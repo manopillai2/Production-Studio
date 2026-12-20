@@ -78,7 +78,7 @@ export function solveHands(A, jobs, rest = 0.18, pen = null) { // pen(A, side) -
     const list = jobs.filter((j) => j.side === side && j.w > 1e-3); let g = rest;
     if (list.length) {
       let sum = 0, top = 0; const p = V(), n = V(), f = V(); let c = 0;
-      for (const x of list) { if (x.prop && /^(r1|b1|b2|y1|y2|y3)$/.test(x.prop)) x.p = clearPoint(A, side, x.p); /* ep 63 fix C: a hat gripped at the crown is gripped where the arm reaches, outside the head ball (the hat follows the palm: refit) */ const k = x.w * x.w; sum += k; top = max(top, x.w); p.addScaledVector(x.p, k); n.addScaledVector(x.n, k); f.addScaledVector(x.f, k); c += (x.curl ?? 0.3) * k; }
+      for (const x of list) { if (x.prop && /^(r1|r2|b1|b2|y1|y2|y3)$/.test(x.prop)) x.p = clearPoint(A, side, x.p); /* ep 63 fix C: a hat gripped at the crown is gripped where the arm reaches, outside the head ball (the hat follows the palm: refit) */ const k = x.w * x.w; sum += k; top = max(top, x.w); p.addScaledVector(x.p, k); n.addScaledVector(x.n, k); f.addScaledVector(x.f, k); c += (x.curl ?? 0.3) * k; }
       p.multiplyScalar(1 / sum); n.normalize(); f.normalize(); c /= sum;
       const out = max(list.reduce((a, x) => max(a, x.elbowOut || 0), 0), list.some((x) => x.prop) ? ((A.height || 1) > 1.3 ? 0.9 : 0.6) : 0); /* round 4: Granny's hat arm opens out, clear of her bowed head */ // ep 61 fix 2: a job may ask for the elbow out to the side (hands low in front of a robe)
       const pole = A.pos(`${side}ForeArm`).sub(A.pos(`${side}Arm`)).normalize().add(A.dir(m * (0.35 + out), -0.25, -0.1));

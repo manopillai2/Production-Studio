@@ -1,0 +1,5 @@
+(node:13768) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+window gate (24 fps + in-betweens): 319 frames in 206-232.5 in 109 s; pairs 2 (declared skipped)
+  1.6 cm  n    1  at 206.083  cc|ama (torso) / joseph (left hand)  @[1.136,0.736,-6.863]  206.083-206.083
+  1.5 cm  n    1  at 206.083  cc|ama (head) / joseph (left hand)  @[1.133,0.745,-6.868]  206.083-206.083

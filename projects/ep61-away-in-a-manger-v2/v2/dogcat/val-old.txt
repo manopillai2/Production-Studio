@@ -1,0 +1,8 @@
+(node:14788) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+v1 validation: episode 61, Manger61Stage (Motion Lab cast) (node), 3468 frames at 12 fps (0:00.0-4:48.9), advisory
+  posed 1200/3468
+  posed 2400/3468
+  animals: FAIL (0 critical, 1 high, 3 medium, 3 low); worst lamb paw-floating 0:00.0-3:06.2: FL hoof 7.6 cm above the floor while standing
+     high     0:00.0-3:06.2   lamb         paw-floating: FL hoof 7.6 cm above the floor while standing
+V1 VALIDATION episode 61: FAIL (partial: only animals, 12 fps) - 0 critical, 1 high, 3 medium, 3 low; advisory (projects\ep61-away-in-a-manger-v2\v2\dogcat\val-old\report.md). A watched 12 fps strip review is still required.

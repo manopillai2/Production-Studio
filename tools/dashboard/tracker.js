@@ -1,6 +1,6 @@
 /* Publish Tracker tab. Loaded by index.html after its own script; uses esc, $, stat, fu, curView. */
 let TRK = null, TRKSIG = '', TRKERR = '', TRKMSG = '';
-let TF = localStorage.getItem('bm-tf') || 'all', TFILM = localStorage.getItem('bm-tfilm') || '';
+let TF = 'all', TFILM = ''; // 19 Dec 2026: filters start at ALL on every load
 const TSEL = new Set();
 const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };

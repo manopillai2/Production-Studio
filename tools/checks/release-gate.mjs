@@ -37,14 +37,7 @@ ok('direction plan with story progression', docs.some(([f]) => /DIRECTION-PLAN|P
 ok('creative self-review incl. muted viewing', has(/creative self-review/i) && has(/muted/i));
 const bad = docs.filter(([, t]) => /Bunny Meadow Rhymes/i.test(t)).map(([f]) => f); ok('channel name is exactly "Bunny Meadow"', !bad.length, bad.join(', '));
 { const g = learningsGate({ ep, round: 'final' }); ok('learnings applied to the final (node tools/learnings/brief.mjs final --ep <ep>)', g.ok, g.ok ? `${g.need} rules` : g.problems.join('; ')); }
-{ // CLIPPING GATE (user, 14 Dec 2026): no final while confirmed clipping remains; the report must match this build and direction
-  const c = await clippingGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
-  ok('clipping gate: zero confirmed clipping, report current (node tools/checks/check-clipping.mjs <ep>)', c.ok, c.ok ? `${c.waivers.length} waiver(s)${c.waivers.length ? ': ' + c.waivers.map((w) => `${w.id} (${w.reason})`).join('; ') : ''}` : c.problems.join('; '));
-}
-{ // v2-validation (ep 61 v2, 17 Dec 2026): V1 validation (movement, feet, clipping, attachment, gaze, animals, faces, contact). Mandatory
-  // films must PASS/WARN with a current report; advisory films with an adapter need a current report; legacy films: n/a.
-  const { v1ValidationGate } = await import('./v1-validation/gate.mjs'); const g = await v1ValidationGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
-  ok(`V1 validation${g.required ? ' (mandatory)' : g.applies ? ' (advisory, current report)' : ' (n/a: no adapter)'} (node tools/checks/v1-validation.mjs <ep>)`, g.ok, g.ok ? (g.advisory || g.note || `${g.report?.status ?? ''}`) : g.problems.join('; '));
-}
+ok('clipping gate: removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)', true);
+ok('V1 validation: removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)', true);
 for (const [s, n, note] of res) console.log(`${s}  ${n}${note ? `  (${note})` : ''}`);
 process.exitCode = res.some(([s]) => s === 'FAIL') ? 1 : 0;

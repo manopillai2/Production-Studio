@@ -1,0 +1,619 @@
+(node:21408) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{
+ "frames": 157,
+ "from": 20,
+ "to": 33,
+ "fps": 12,
+ "Left": {
+  "supportFrames": 132,
+  "palmGapCm": {
+   "min": 1.1,
+   "max": 1.1,
+   "mean": 1.1
+  },
+  "hoverOver2cm": [],
+  "deepestHandCm": -0.75,
+  "deepestAt": 31.167,
+  "penOver1_5": [],
+  "withdraw": {
+   "from": 31,
+   "to": 31.917,
+   "deepestHandCm": -0.75
+  }
+ },
+ "Right": {
+  "supportFrames": 132,
+  "palmGapCm": {
+   "min": 0.35,
+   "max": 0.35,
+   "mean": 0.35
+  },
+  "hoverOver2cm": [],
+  "deepestHandCm": -0.54,
+  "deepestAt": 20,
+  "penOver1_5": [],
+  "withdraw": {
+   "from": 31,
+   "to": 31.917,
+   "deepestHandCm": -0.42
+  }
+ },
+ "headOverHipCm": {
+  "min": 7,
+  "minAt": 30.75,
+  "carryMin": 15.2,
+  "max": 19.2
+ },
+ "kneeFlexMax": 62.9,
+ "pelvisDropMaxCm": 5.5,
+ "trunkMaxDeg": 32.8,
+ "atPlacement": {
+  "t": 30.583,
+  "knee": [
+   62.7,
+   54.2
+  ],
+  "pelvisDropCm": 5.3,
+  "trunkDeg": 29.5,
+  "hipOverFeetCm": 3.4
+ },
+ "hay": [
+  {
+   "t": 33,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 37,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 41,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 45,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 49,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 53,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 57,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 61,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 65,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 69,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 73,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 77,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 81,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 85,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 89,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 93,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 97,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 101,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 105,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 109,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 113,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 117,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 121,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 125,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 129,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 133,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 137,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 141,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 145,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 149,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 153,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 157,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 161,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 165,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 169,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 173,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 177,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 181,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 185,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 189,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 193,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 197,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 201,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 205,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 209,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 213,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 217,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 221,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 225,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 229,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 233,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 237,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 241,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 245,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 249,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 253,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 257,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 261,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 265,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 269,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 273,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 277,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 281,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  },
+  {
+   "t": 285,
+   "points": 27722,
+   "inside": 0,
+   "deepestCm": 0,
+   "upperPoke": 0,
+   "where": null
+  }
+ ],
+ "hayWorst": {
+  "t": 33,
+  "points": 27722,
+  "inside": 0,
+  "deepestCm": 0,
+  "upperPoke": 0,
+  "where": null
+ },
+ "hayUpperPokeMax": 0,
+ "hayNest": {
+  "lumpMoved": 5,
+  "strandsLowered": 144,
+  "maxDrop": 0.1360000000000001,
+  "faceFix": 6
+ },
+ "breath": {
+  "ampMm": 1.66,
+  "perMin": 34,
+  "window": "60-120 s"
+ },
+ "eyes": {
+  "openings60s": 5
+ },
+ "late": {
+  "samples": 1454,
+  "babyDriftCmPlusRad": 0,
+  "driftAt": null,
+  "handsNearBabyMinCm": {
+   "mary Left": {
+    "min": -0.68,
+    "at": 229.07
+   },
+   "mary Right": {
+    "min": -1.81,
+    "at": 45.35
+   }
+  },
+  "strokeTuckPalmGapCm": {
+   "min": 0.22,
+   "max": 1.01,
+   "n": 112,
+   "minAt": "45.39 Right stroke"
+  }
+ }
+}

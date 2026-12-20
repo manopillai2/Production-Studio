@@ -127,3 +127,19 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **Tooling:** `build-ep61.mjs` = `build-ep57-1.mjs` with 61 allowed; times.json for `--probe` comes straight from the episode's `shots.json` (start_override/end_override, scene seconds; film = scene + 5); the private studio on :5198 with `client/dist-manger` served the render (74 shots, 540x960); one Short renders in about 60-90 s. A background loop prints output only when each Short ends.
 - **ffmpeg here has no `-vsync`; drawtext fontfile path needs `C\\\\:` through bash** (skipped labels instead).
 - **Ep 61 4K (18 Dec 2026, user: "proceed with 4k")**: `FOURK=1 STUDIO_URL=http://localhost:5198 node projects/shorts-bunny-meadow/build-ep61.mjs 61 <id>` (approved words in `shorts-ep61.json`), about 3.5 min per Short, 43-53 MB, bright on the first try (`_applyHq` already in the builder). Packaging: `make-package-ep61.py` (4K + 7.5 Mbps share copy + thumbnail cropped from the 4K film + upload details, CRLF). When the user sends the film's YouTube link, check it with the oembed title and put it in every description.
+
+## Ep 60 Ringa Ringa and ep 5 Little Bunny, Little Robin: 10 Shorts previews (19 Dec 2026)
+- **Build a private client for Shorts when other sessions are editing** (`npx vite build --outDir dist-ringa`, `vite preview --port 5223`, `STUDIO_URL=http://localhost:5223`): no mid-render reloads, no server restarts; engine frames matched both published films.
+- **Do not run two builders of one episode at once:** they share the Edge profile and overlay PNG names, and two of four probes failed.
+- **A walking character needs cx values read from the film at 8 % and 92 % of the shot** (ep 60 Nico walks from x .87 to .52 in 2 s; reading one tile wrong left Nico half out of frame).
+- **Where the film's Pip is a child, the mascot bubble must not say "Sing with Pip"** (ep 60: "Sing with us!"). Teaser y = 240 (not 430): lower it sat on the children's heads.
+- **Audio from the published film file** (`audio` = the 4K mp4, `introOffset` 0) needs no offset arithmetic and matches the approved mix.
+- **4K (19 Dec 2026): a hand edit to a generated builder is lost when its generator runs again** (recording the approval re-ran mk-ep60.py and the teaser went back to y 430 in all ten 4K files). Put every fix in the generator, and compare a teaser frame of the final with the preview.
+- **Two 4K Short encodes at once ran the machine out of memory** and Claude Code stopped the background jobs. Encode 4K one at a time.
+
+## Ep 63 Baa Baa Black Sheep Shorts (19 Dec 2026)
+- **Lead with the learning moment:** the user asked for the sweetest, most educational parts; counting/colours is Short 1, "what wool makes" Short 2.
+- **Film overlays are not in the engine picture:** the number+colour badge had to be drawn onto each vertical frame (`build-ep63.mjs`), placed at 27% height, right side, clear of the teaser.
+- **A row of objects to count** (hat stand) needs zoom about 0.4 to keep all of them in portrait.
+- **Parallel builds:** give each Edge run its own `--user-data-dir`, otherwise all but one fail; make the mascot/logo PNGs once.
+- **A range ending just after a cut** shows a ghost dissolve: clamp the picture to 0.5 s before that shot's end.

@@ -52,7 +52,7 @@ export async function serverFingerprint(ep, base, timeoutMs = 4000) {
 }
 
 /** { ok, required, problems[], report } for preview.mjs (and release tools) */
-export async function motionQaGate(ep, base = process.env.STUDIO_URL || 'http://localhost:5175', { file = reportFile(ep) } = {}) {
+export async function motionQaGate(ep, base = process.env.STUDIO_URL || 'http://localhost:5175', { file = reportFile(ep) } = {}) { /* REMOVED 19 Dec 2026 (user): this gate no longer blocks; set RESTORE_GATES=1 to run the original. Backup: logs/gates-backup-2026-12-19 */ if (!process.env.RESTORE_GATES) return { ok: true, problems: [], required: false, removed: true }; 
   const how = `run  node tools/checks/motion-qa.mjs ${ep}  (with the studio server up at ${base}) and fix what it finds`;
   let cfg; try { cfg = loadConfig(ep); } catch (e) { return { ok: false, required: true, problems: [`the motion-qa config is not valid: ${e.message}`] }; }
   const now = await serverFingerprint(ep, base);

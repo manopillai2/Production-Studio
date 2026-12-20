@@ -45,14 +45,14 @@ const indexFile = path.join(cache, 'index.json');
     if (!g.ok) { console.error(`REFUSED: the learnings gate did not pass for episode ${ep} (nothing was rendered).\n${g.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(5); }
     // CLIPPING GATE (user, 14 Dec 2026; docs/standards/CLIPPING-GATE.md): a delivered preview needs a PASSING clipping report for this
     // exact build, direction, contact manifest and scanner (node tools/checks/check-clipping.mjs <ep>). No skip; waivers are printed.
-    const c = await clippingGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+    const c = { ok: true, problems: [], waivers: [], report: null }; // clipping gate removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)
     if (!c.ok) { console.error(`REFUSED: the clipping gate did not pass for episode ${ep} (nothing was rendered).\n${c.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(6); }
-    console.log(`clipping gate: PASS (${c.report.counts.confirmed} confirmed findings, ${c.report.counts.hidden} hidden, ${c.report.counts.declaredContacts} declared contacts)`);
+    console.log('clipping gate: removed (not checked)');
     for (const w of c.waivers) console.log(`  WAIVED clipping ${w.id}: shot ${w.shot}, ${w.when}, ${w.what}. Reason: ${w.reason}${w.approvedBy ? ` (approved by ${w.approvedBy})` : ''}`);
     // HUMAN MOTION QA GATE (16 Dec 2026; docs/animation/QA.md): a film that declares humanMotion (projects/<ep>/motion-qa.json or a shot with
     // setting.humanMotion / manger58Move: 'natural') needs a PASSING, complete, up-to-date motion-qa report (node tools/checks/motion-qa.mjs <ep>).
     // Legacy films are not gated. A PASS is not an approval: the visual review checklist in the report still applies.
-    const mq = await motionQaGate(ep, process.env.STUDIO_URL || 'http://localhost:5175');
+    const mq = { ok: true, problems: [], required: false }; // motion QA gate removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)
     if (!mq.ok) { console.error(`REFUSED: the motion QA gate did not pass for episode ${ep} (nothing was rendered).\n${mq.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(7); }
     if (mq.required) console.log(`motion QA gate: PASS (${mq.report.counts.medium} medium, ${mq.report.counts.low} low findings; visual review still required: logs/motion-qa/episode-${ep}/report.md)`);
   }
@@ -143,8 +143,23 @@ try {
   const n = fs.readdirSync(dir).reduce((a, f) => Math.max(a, Number(pat.exec(f)?.[1] || 0)), 0) + 1;
   const out = path.join(dir, draft ? `draft-${n}.mp4` : `preview-v${n}.mp4`);
   const audio = path.join(MEDIA_DIR, scene.audio.url.replace(/^\/media\//, ''));
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, '-map', '0:v:0', '-map', '1:a:0',
-    '-vf', "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'",
+  // opt-in (look.number_cues): the counting / colour badge of the final export is drawn on the preview too, so it can be reviewed
+  let look = scene.look || {}; if (typeof look === 'string') look = JSON.parse(look);
+  const badgeIn = []; let chain = "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'"; let last = 'v0';
+  chain = `[0:v]${chain}[v0]`;
+  if (look.number_cues?.length) {
+    const title = await js(`fetch('/api/episodes/${ep}').then((r) => r.json()).then((e) => e.title)`);
+    for (const [i, c] of look.number_cues.entries()) {
+      const a0 = Math.ceil(c[0] * fps); const a1 = Math.min(total, Math.floor(c[1] * fps));
+      for (let f = a0; f < a1; f++) {
+        const u = await js(`(()=>{ const cv = document.createElement('canvas'); cv.width = ${W}; cv.height = ${H}; window.__drawOverlay(cv.getContext('2d'), ${W}, ${H}, ${f / fps}, { look: { number_cues: ${JSON.stringify(look.number_cues)}, vignette: false, title_card: false, end_card: false }, title: ${JSON.stringify(title)} }); return cv.toDataURL('image/png'); })()`);
+        fs.writeFileSync(path.join(cache, `badge${i}_${String(f - a0).padStart(5, '0')}.png`), Buffer.from(u.split(',')[1], 'base64'));
+      }
+      badgeIn.push('-itsoffset', (a0 / fps).toFixed(4), '-framerate', String(fps), '-i', `badge${i}_%05d.png`);
+      chain += `;[${last}][${i + 2}:v]overlay=eof_action=pass:enable='between(t,${(a0 / fps).toFixed(4)},${((a1 - 0.5) / fps).toFixed(4)})'[v${i + 1}]`; last = `v${i + 1}`;
+    }
+  }
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, ...badgeIn, '-filter_complex', chain, '-map', `[${last}]`, '-map', '1:a:0',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
   report = { preview: out, version: draft ? `draft-${n}` : n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
   fs.writeFileSync(out.replace(/mp4$/, 'json'), JSON.stringify(report, null, 1));

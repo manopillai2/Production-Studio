@@ -1,0 +1,2 @@
+- [PROC-05] always | process | Sessions share the server, the build and the GPU: message the other session before builds, previews and renders; a server start on shared storage fails every running render.
+- [PROC-12] always | process | Never start or restart a studio server while a render is running: its startup marks every running job failed and the frames are lost. Check for `export-segments.mjs` first, or use a `STORAGE_DIR` copy. More: export.md "Starting a server kills running renders".

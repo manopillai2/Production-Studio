@@ -866,6 +866,8 @@ export class SceneEngine {
         r.autoClear = false; r.render(ov.scene, ov.camera); r.autoClear = true;
       }
     }
+    // on-screen badges (ep 62 animal names): drawn after the lens blur so they stay sharp
+    if (this.glow?.hud) { r.autoClear = false; r.render(this.glow.hud, this.camera); r.autoClear = true; }
     // Fade in from / out to black at the very start and end of the video.
     if (lookOf(this.look).fade_in_out) {
       const end = this.times.at(-1)?.end || 0;

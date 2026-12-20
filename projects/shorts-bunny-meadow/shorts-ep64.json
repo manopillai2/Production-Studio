@@ -1,0 +1,232 @@
+{
+ "film": "twinkle-twinkle",
+ "episode": 64,
+ "introOffset": 0,
+ "source_srt": "storage/media/exports/episode-64/final/Twinkle-Twinkle-4K.srt",
+ "audio": "storage/media/exports/episode-64/final/Twinkle-Twinkle-4K.mp4",
+ "note": "segments are SCENE seconds (film = scene + 5); previews only, 540x960",
+ "framing": {
+  "2": [
+   0.469,
+   0.493,
+   0.978,
+   0.58
+  ],
+  "3": [
+   0.29,
+   0.31,
+   0.5,
+   0.55
+  ],
+  "4": [
+   0.52,
+   0.507,
+   1.05,
+   0.527
+  ],
+  "5": [
+   0.3,
+   0.4,
+   0.48,
+   0.52
+  ],
+  "14": [
+   0.29,
+   0.29,
+   0.47,
+   0.47
+  ],
+  "15": [
+   0.3,
+   0.3,
+   0.5,
+   0.47
+  ],
+  "16": [
+   0.417,
+   0.404,
+   0.48,
+   0.46
+  ],
+  "24": [
+   0.576,
+   0.605,
+   0.48,
+   0.49
+  ],
+  "25": [
+   0.497,
+   0.494,
+   0.661,
+   0.525
+  ],
+  "26": [
+   0.566,
+   0.413,
+   0.48,
+   0.46
+  ],
+  "30": [
+   0.367,
+   0.441,
+   0.873,
+   0.46
+  ],
+  "31": [
+   0.55,
+   0.55,
+   0.75,
+   0.52
+  ],
+  "32": [
+   0.607,
+   0.567,
+   0.836,
+   0.46
+  ],
+  "33": [
+   0.414,
+   0.408,
+   0.56,
+   0.553
+  ],
+  "34": [
+   0.66,
+   0.66,
+   0.95,
+   0.36
+  ],
+  "43": [
+   0.62,
+   0.62,
+   0.55,
+   0.45
+  ],
+  "45": [
+   0.45,
+   0.5,
+   0.5,
+   0.52
+  ],
+  "46": [
+   0.48,
+   0.48,
+   0.8,
+   0.55
+  ],
+  "48": [
+   0.35,
+   0.32,
+   0.718,
+   0.6
+  ],
+  "49": [
+   0.54,
+   0.553,
+   0.616,
+   0.46
+  ],
+  "50": [
+   0.684,
+   0.701,
+   0.767,
+   0.46
+  ],
+  "51": [
+   0.5,
+   0.504,
+   0.89,
+   0.46
+  ],
+  "52": [
+   0.749,
+   0.757,
+   0.48,
+   0.46
+  ],
+  "36": [
+   0.55,
+   0.55,
+   0.55,
+   0.48
+  ],
+  "37": [
+   0.6,
+   0.6,
+   0.55,
+   0.48
+  ]
+ },
+ "shorts": [
+  {
+   "id": 1,
+   "slug": "close-your-eyes",
+   "title": "Close Your Eyes, Little Dear",
+   "badge": "",
+   "segments": [
+    [
+     168.56,
+     185.94
+    ]
+   ],
+   "film_start": 173.56,
+   "film_end": 190.94
+  },
+  {
+   "id": 2,
+   "slug": "baby-bunny-cozy-bed",
+   "title": "Baby Bunny Cozy Bed",
+   "badge": "",
+   "segments": [
+    [
+     75.44,
+     87.16
+    ]
+   ],
+   "film_start": 80.44,
+   "film_end": 92.16
+  },
+  {
+   "id": 3,
+   "slug": "goodnight-happy-day",
+   "title": "A Happy Day Goodnight",
+   "badge": "",
+   "segments": [
+    [
+     224.1,
+     237.04
+    ]
+   ],
+   "film_start": 229.1,
+   "film_end": 242.04
+  },
+  {
+   "id": 4,
+   "slug": "twinkle-little-star",
+   "title": "Twinkle Twinkle Little Star",
+   "badge": "",
+   "segments": [
+    [
+     11.44,
+     29.44
+    ]
+   ],
+   "film_start": 16.44,
+   "film_end": 34.44
+  },
+  {
+   "id": 5,
+   "slug": "one-by-one-count",
+   "title": "One by One, Count the Lights",
+   "badge": "",
+   "segments": [
+    [
+     126.64,
+     144.42
+    ]
+   ],
+   "film_start": 131.64,
+   "film_end": 149.42
+  }
+ ]
+}

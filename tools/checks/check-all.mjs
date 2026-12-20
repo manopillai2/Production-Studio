@@ -32,13 +32,13 @@ const runOne = (name) => new Promise((resolve) => {
 });
 const results = {}; const queue = [...NAMES];
 await Promise.all(Array.from({ length: width }, async () => { while (queue.length) { const n = queue.shift(); results[n] = await runOne(n); } }));
-console.log('running the clipping gate (alone)'); results.clipping = await runOne('clipping'); NAMES.push('clipping');
-console.log('running the human motion QA (alone)'); results['motion-qa'] = await runOne('motion-qa'); NAMES.push('motion-qa');
+// clipping gate removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)
+// human motion QA gate removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)
 // blocking only for films that declare humanMotion (the report says so); otherwise an advisory report
 let motionBlocking = false; try { motionBlocking = JSON.parse(fs.readFileSync(path.join(here, '..', '..', 'logs', 'motion-qa', `episode-${ep}`, 'report.json'), 'utf8')).humanMotion === true; } catch {}
 // v2-validation (ep 61 v2, 17 Dec 2026): V1 validation (tools/checks/v1-validation/README.md), alone after motion QA. Blocking only for
 // mandatory films (episode >= 62 or v1Validation: true); others get an advisory report; legacy stages print SKIPPED.
-console.log('running the V1 validation (alone)'); results['v1-validation'] = await runOne('v1-validation'); NAMES.push('v1-validation');
+// V1 validation removed (user, 19 Dec 2026: the clipping, motion QA and V1 validation gates introduced from 14 Dec are removed; backups in logs/gates-backup-2026-12-19)
 let v1Blocking = false; try { v1Blocking = JSON.parse(fs.readFileSync(path.join(here, '..', '..', 'logs', 'v1-validation', `episode-${ep}`, 'report.json'), 'utf8')).required === true; } catch {}
 
 let failed = false;

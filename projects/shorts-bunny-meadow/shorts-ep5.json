@@ -1,0 +1,285 @@
+{
+ "film": "little-bunny-little-robin",
+ "episode": 5,
+ "introOffset": 0,
+ "source_srt": "storage/media/exports/episode-5/final/Little-Bunny-Little-Robin-4K-v3.srt",
+ "audio": "storage/media/exports/episode-5/final/Little-Bunny-Little-Robin-4K-v3.mp4",
+ "note": "segments are SCENE seconds (film = scene + 5); captions and audio: film time (audio from the 4K v3). framing=[cx_from,cx_to,zoom,cy,(cy_to),(zoom_to)] per shot index on the 16:9 film frame. No engine change.",
+ "framing": {
+  "5": [
+   0.45,
+   0.55,
+   0.8,
+   0.66
+  ],
+  "6": [
+   0.5,
+   0.56,
+   0.9,
+   0.6
+  ],
+  "7": [
+   0.49,
+   0.58,
+   0.85,
+   0.66
+  ],
+  "8": [
+   0.28,
+   0.58,
+   0.75,
+   0.64
+  ],
+  "9": [
+   0.47,
+   0.47,
+   0.85,
+   0.5
+  ],
+  "10": [
+   0.47,
+   0.49,
+   0.7,
+   0.55
+  ],
+  "11": [
+   0.48,
+   0.5,
+   0.65,
+   0.65
+  ],
+  "12": [
+   0.55,
+   0.5,
+   0.55,
+   0.6
+  ],
+  "13": [
+   0.58,
+   0.58,
+   0.58,
+   0.6
+  ],
+  "14": [
+   0.55,
+   0.56,
+   0.62,
+   0.6
+  ],
+  "15": [
+   0.57,
+   0.57,
+   0.58,
+   0.6
+  ],
+  "16": [
+   0.61,
+   0.61,
+   0.5,
+   0.6
+  ],
+  "17": [
+   0.48,
+   0.5,
+   0.8,
+   0.62
+  ],
+  "18": [
+   0.47,
+   0.47,
+   0.7,
+   0.58
+  ],
+  "19": [
+   0.53,
+   0.53,
+   0.46,
+   0.6
+  ],
+  "20": [
+   0.43,
+   0.45,
+   0.6,
+   0.6
+  ],
+  "21": [
+   0.42,
+   0.36,
+   0.75,
+   0.6
+  ],
+  "22": [
+   0.44,
+   0.48,
+   0.52,
+   0.6
+  ],
+  "23": [
+   0.52,
+   0.55,
+   0.58,
+   0.62
+  ],
+  "24": [
+   0.45,
+   0.45,
+   0.6,
+   0.62
+  ],
+  "25": [
+   0.46,
+   0.46,
+   0.45,
+   0.62
+  ],
+  "26": [
+   0.5,
+   0.5,
+   0.65,
+   0.64
+  ],
+  "27": [
+   0.45,
+   0.62,
+   0.55,
+   0.62
+  ],
+  "28": [
+   0.5,
+   0.5,
+   0.68,
+   0.58
+  ],
+  "29": [
+   0.5,
+   0.5,
+   0.85,
+   0.62
+  ],
+  "30": [
+   0.5,
+   0.5,
+   0.65,
+   0.55
+  ],
+  "31": [
+   0.51,
+   0.54,
+   0.8,
+   0.58,
+   0.58,
+   0.56
+  ],
+  "32": [
+   0.51,
+   0.51,
+   0.8,
+   0.5
+  ],
+  "33": [
+   0.63,
+   0.63,
+   0.6,
+   0.6
+  ],
+  "34": [
+   0.48,
+   0.48,
+   0.62,
+   0.6
+  ],
+  "35": [
+   0.64,
+   0.64,
+   0.52,
+   0.6
+  ],
+  "36": [
+   0.47,
+   0.47,
+   0.6,
+   0.6
+  ],
+  "37": [
+   0.56,
+   0.61,
+   0.54,
+   0.6
+  ]
+ },
+ "approved_words": "So episode 64 is now doing the 4K. Once that is done, keep monitor the session. Once that is done, you can start your 4K. (user, 19 Dec 2026)",
+ "approved_4k_words": "So episode 64 is now doing the 4K. Once that is done, keep monitor the session. Once that is done, you can start your 4K. (user, 19 Dec 2026)",
+ "shorts": [
+  {
+   "teaserY": 800,
+   "id": 1,
+   "slug": "someone-at-the-garden-gate",
+   "title": "Someone's at the Garden Gate",
+   "badge": "",
+   "segments": [
+    [
+     16.36,
+     31.8
+    ]
+   ],
+   "film_start": 21.36,
+   "film_end": 36.8
+  },
+  {
+   "id": 2,
+   "slug": "a-place-beside-the-tree",
+   "title": "A Place Beside the Tree",
+   "badge": "",
+   "segments": [
+    [
+     31.8,
+     48.56
+    ]
+   ],
+   "film_start": 36.8,
+   "film_end": 53.56
+  },
+  {
+   "id": 3,
+   "slug": "bunny-brings-a-ribbon",
+   "title": "Bunny Brings a Ribbon",
+   "badge": "",
+   "segments": [
+    [
+     48.56,
+     59.82
+    ]
+   ],
+   "film_start": 53.56,
+   "film_end": 64.82
+  },
+  {
+   "id": 4,
+   "slug": "little-robin-at-the-window",
+   "title": "Little Robin at the Window",
+   "badge": "",
+   "segments": [
+    [
+     59.82,
+     83.82
+    ]
+   ],
+   "film_start": 64.82,
+   "film_end": 88.82
+  },
+  {
+   "id": 5,
+   "slug": "join-our-christmas-song",
+   "title": "Join Our Christmas Song",
+   "badge": "",
+   "segments": [
+    [
+     83.82,
+     95.74
+    ]
+   ],
+   "film_start": 88.82,
+   "film_end": 100.74
+  }
+ ]
+}
