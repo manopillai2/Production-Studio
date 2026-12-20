@@ -1,4 +1,5 @@
-﻿**19 Dec 2026: motion package is now AUTOMATIC for new projects and reworks** (rules, creative director agent, skills, learnings, handoff). See `docs/animation/MOTION-WORKFLOW.md` and `MOTION-CATALOGUE.md`. v2 still awaits visual approval. No episode has used the package yet. Backups: `logs/motion-workflow-backup-2026-12-19/`.
+﻿**19 Dec 2026: ep 66 SILENT NIGHT started (In progress).** `projects/ep66-silent-night/` (BRIEF.md). Song 149.9 s, episode 66 created; Opus creative director passes A/B/C running. Priority: cute, expressive characters. No preview yet. Proposed register row: #24.
+**19 Dec 2026: motion package is now AUTOMATIC for new projects and reworks** (rules, creative director agent, skills, learnings, handoff). See `docs/animation/MOTION-WORKFLOW.md` and `MOTION-CATALOGUE.md`. v2 still awaits visual approval. No episode has used the package yet. Backups: `logs/motion-workflow-backup-2026-12-19/`.
 
 **19 Dec 2026: MOTION UPGRADE v2 (all phases) BUILT, awaiting the user's visual review.** Consolidated video `review/motion-lab/motion-lab-all.mp4`. Stable stays v1. No episode rendered or changed. Limits: `docs/animation/MOTION-SYSTEM.md`.
 

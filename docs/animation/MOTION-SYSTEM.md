@@ -53,7 +53,7 @@ Numbers do not prove the movement looks natural. Only the user's viewing does.
 
 ## Known limitations
 Walking
-- Elderly elbow swing is small (about 14 deg over the clip). Planted feet measure near zero slide.
+- Elderly elbow swing is small (about 14 deg over the clip). **Open defect (found 19 Dec, after delivery): v2 walking can put a toe under the floor (6 cm on a child test) and slides the toe about 0.5 to 0.6 cm per frame there (v1: 0.02). The "near zero slide" in the first report used the lock's own stance windows and missed it.** Fix before approving v2 walking.
 
 Dance, run, jump
 - At other tempos the twirl misses the beat by about 5 frames (100, 132 BPM), side-step by 2.5 frames (132), and wiggle needs a rate outside +-15 %. Verified beat timing is at 120 BPM.

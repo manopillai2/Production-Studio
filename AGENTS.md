@@ -3,6 +3,7 @@
 One source for both providers. `CLAUDE.md` imports this file; older text that says "CLAUDE.md rule N" means rule N here.
 
 ## Start of every session
+- **The project folder is `C:\Users\manop\OneDrive\Desktop\Projects\Bunny Meadow`.** A session opened in the old `C:\Users\manop\Desktop\Projects\Bunny Meadow` folder works on this one (that folder only holds pointers: CLAUDE.md, linked skills and agents, a copy of the hooks; if `.claude/settings.json` here changes its hooks or rules, update the copy there).
 - When the user says resume, continue or take over (or work may be left over): use the `take-over` skill, which starts with `node tools/handoff/handoff.mjs resume`.
 - Claim a task before changing files for it, and save the handoff after each milestone and before any long run. Never work on a task another provider owns.
 - Never reset, discard or overwrite uncommitted work you did not make. Never start a render that is already running.

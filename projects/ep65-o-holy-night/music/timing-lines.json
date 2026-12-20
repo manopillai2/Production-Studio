@@ -1,0 +1,1697 @@
+{
+ "duration": 310.0,
+ "lines": [
+  {
+   "i": 0,
+   "section": "Verse 1",
+   "text": "O holy night, the stars are brightly shining,",
+   "matched": 8,
+   "of": 8,
+   "start": 12.0,
+   "end": 20.28,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 12.0,
+     "end": 12.88,
+     "p": 0.002
+    },
+    {
+     "w": "holy",
+     "start": 12.88,
+     "end": 14.02,
+     "p": 0.706
+    },
+    {
+     "w": "night,",
+     "start": 14.02,
+     "end": 15.16,
+     "p": 0.989
+    },
+    {
+     "w": "the",
+     "start": 15.76,
+     "end": 15.9,
+     "p": 0.965
+    },
+    {
+     "w": "stars",
+     "start": 15.9,
+     "end": 16.66,
+     "p": 0.992
+    },
+    {
+     "w": "are",
+     "start": 16.66,
+     "end": 17.08,
+     "p": 0.99
+    },
+    {
+     "w": "brightly",
+     "start": 17.08,
+     "end": 17.86,
+     "p": 0.985
+    },
+    {
+     "w": "shining.",
+     "start": 17.86,
+     "end": 20.28,
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "section": "Verse 1",
+   "text": "It is the night of the dear Saviour's birth.",
+   "matched": 9,
+   "of": 9,
+   "start": 20.28,
+   "end": 28.18,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "It",
+     "start": 20.28,
+     "end": 21.18,
+     "p": 0.225
+    },
+    {
+     "w": "is",
+     "start": 21.18,
+     "end": 21.56,
+     "p": 0.978
+    },
+    {
+     "w": "the",
+     "start": 21.56,
+     "end": 21.98,
+     "p": 0.978
+    },
+    {
+     "w": "night",
+     "start": 21.98,
+     "end": 23.02,
+     "p": 0.719
+    },
+    {
+     "w": "of",
+     "start": 23.02,
+     "end": 23.56,
+     "p": 0.969
+    },
+    {
+     "w": "the",
+     "start": 23.56,
+     "end": 24.06,
+     "p": 0.978
+    },
+    {
+     "w": "dear",
+     "start": 24.06,
+     "end": 24.86,
+     "p": 0.751
+    },
+    {
+     "w": "Saviour's",
+     "start": 24.86,
+     "end": 28.18,
+     "p": 0.712
+    },
+    {
+     "w": "birth.",
+     "start": 28.18,
+     "end": 28.18,
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "section": "Verse 1",
+   "text": "Long lay the world in sin and error pining,",
+   "matched": 9,
+   "of": 9,
+   "start": 31.34,
+   "end": 39.98,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Long",
+     "start": 31.34,
+     "end": 32.74,
+     "p": 0.865
+    },
+    {
+     "w": "lay",
+     "start": 32.74,
+     "end": 33.42,
+     "p": 0.958
+    },
+    {
+     "w": "the",
+     "start": 33.42,
+     "end": 33.9,
+     "p": 0.993
+    },
+    {
+     "w": "world",
+     "start": 33.9,
+     "end": 34.98,
+     "p": 0.991
+    },
+    {
+     "w": "in",
+     "start": 34.98,
+     "end": 35.68,
+     "p": 0.912
+    },
+    {
+     "w": "sin",
+     "start": 35.68,
+     "end": 36.4,
+     "p": 0.988
+    },
+    {
+     "w": "and",
+     "start": 36.4,
+     "end": 37.04,
+     "p": 0.995
+    },
+    {
+     "w": "error",
+     "start": 37.04,
+     "end": 37.56,
+     "p": 0.991
+    },
+    {
+     "w": "pining",
+     "start": 37.56,
+     "end": 39.98,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "section": "Verse 1",
+   "text": "Till He appeared and the soul felt its worth.",
+   "matched": 9,
+   "of": 9,
+   "start": 39.98,
+   "end": 47.06,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "till",
+     "start": 39.98,
+     "end": 40.86,
+     "p": 0.418
+    },
+    {
+     "w": "He",
+     "start": 40.86,
+     "end": 41.44,
+     "p": 0.556
+    },
+    {
+     "w": "appeared",
+     "start": 41.44,
+     "end": 42.54,
+     "p": 0.997
+    },
+    {
+     "w": "and",
+     "start": 42.54,
+     "end": 43.46,
+     "p": 0.823
+    },
+    {
+     "w": "the",
+     "start": 43.46,
+     "end": 43.7,
+     "p": 0.99
+    },
+    {
+     "w": "soul",
+     "start": 43.7,
+     "end": 44.52,
+     "p": 0.984
+    },
+    {
+     "w": "felt",
+     "start": 44.52,
+     "end": 45.24,
+     "p": 0.992
+    },
+    {
+     "w": "its",
+     "start": 45.24,
+     "end": 45.84,
+     "p": 0.947
+    },
+    {
+     "w": "worth.",
+     "start": 45.84,
+     "end": 47.06,
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "section": "Verse 1",
+   "text": "A thrill of hope, the weary world rejoices,",
+   "matched": 8,
+   "of": 8,
+   "start": 47.06,
+   "end": 57.0,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "A",
+     "start": 47.06,
+     "end": 49.5,
+     "p": 0.017
+    },
+    {
+     "w": "thrill",
+     "start": 49.5,
+     "end": 50.66,
+     "p": 0.997
+    },
+    {
+     "w": "of",
+     "start": 50.66,
+     "end": 51.66,
+     "p": 0.997
+    },
+    {
+     "w": "hope,",
+     "start": 51.66,
+     "end": 52.72,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "start": 53.14,
+     "end": 53.6,
+     "p": 0.413
+    },
+    {
+     "w": "weary",
+     "start": 53.6,
+     "end": 54.28,
+     "p": 0.998
+    },
+    {
+     "w": "world",
+     "start": 54.28,
+     "end": 55.3,
+     "p": 0.988
+    },
+    {
+     "w": "rejoices",
+     "start": 55.3,
+     "end": 57.0,
+     "p": 0.987
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "section": "Verse 1",
+   "text": "For yonder breaks a new and glorious morn!",
+   "matched": 8,
+   "of": 8,
+   "start": 57.0,
+   "end": 64.88,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "For",
+     "start": 57.0,
+     "end": 57.66,
+     "p": 0.377
+    },
+    {
+     "w": "yonder",
+     "start": 57.66,
+     "end": 58.78,
+     "p": 0.929
+    },
+    {
+     "w": "breaks",
+     "start": 58.78,
+     "end": 60.52,
+     "p": 0.964
+    },
+    {
+     "w": "a",
+     "start": 60.52,
+     "end": 61.42,
+     "p": 0.247
+    },
+    {
+     "w": "new",
+     "start": 61.42,
+     "end": 62.0,
+     "p": 0.995
+    },
+    {
+     "w": "and",
+     "start": 62.0,
+     "end": 62.38,
+     "p": 0.99
+    },
+    {
+     "w": "glorious",
+     "start": 62.38,
+     "end": 63.32,
+     "p": 0.976
+    },
+    {
+     "w": "morn",
+     "start": 63.32,
+     "end": 64.88,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "section": "Chorus 1",
+   "text": "Fall on your knees!",
+   "matched": 4,
+   "of": 4,
+   "start": 64.88,
+   "end": 72.48,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Fall",
+     "start": 64.88,
+     "end": 66.88,
+     "p": 0.096
+    },
+    {
+     "w": "on",
+     "start": 66.88,
+     "end": 68.96,
+     "p": 0.964
+    },
+    {
+     "w": "your",
+     "start": 68.96,
+     "end": 69.42,
+     "p": 0.784
+    },
+    {
+     "w": "knees",
+     "start": 69.42,
+     "end": 72.48,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "section": "Chorus 1",
+   "text": "O hear the angel voices!",
+   "matched": 5,
+   "of": 5,
+   "start": 72.48,
+   "end": 79.7,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 72.48,
+     "end": 74.4,
+     "p": 0.038
+    },
+    {
+     "w": "hear",
+     "start": 74.4,
+     "end": 75.88,
+     "p": 0.879
+    },
+    {
+     "w": "the",
+     "start": 75.88,
+     "end": 76.46,
+     "p": 0.994
+    },
+    {
+     "w": "angel",
+     "start": 76.46,
+     "end": 77.2,
+     "p": 0.936
+    },
+    {
+     "w": "voices",
+     "start": 77.2,
+     "end": 79.7,
+     "p": 0.887
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "section": "Chorus 1",
+   "text": "O night divine!",
+   "matched": 3,
+   "of": 3,
+   "start": 79.7,
+   "end": 87.2,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 79.7,
+     "end": 81.14,
+     "p": 0.785
+    },
+    {
+     "w": "night,",
+     "start": 81.14,
+     "end": 84.36,
+     "p": 0.992
+    },
+    {
+     "w": "divine",
+     "start": 84.68,
+     "end": 87.2,
+     "p": 0.701
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "section": "Chorus 1",
+   "text": "O night when Christ was born!",
+   "matched": 6,
+   "of": 6,
+   "start": 87.2,
+   "end": 95.52,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 87.2,
+     "end": 88.82,
+     "p": 0.86
+    },
+    {
+     "w": "night",
+     "start": 88.82,
+     "end": 90.56,
+     "p": 0.995
+    },
+    {
+     "w": "when",
+     "start": 90.56,
+     "end": 91.76,
+     "p": 0.15
+    },
+    {
+     "w": "Christ",
+     "start": 91.76,
+     "end": 92.4,
+     "p": 0.988
+    },
+    {
+     "w": "was",
+     "start": 92.4,
+     "end": 92.94,
+     "p": 0.995
+    },
+    {
+     "w": "born.",
+     "start": 92.94,
+     "end": 95.52,
+     "p": 0.992
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "section": "Chorus 1",
+   "text": "O night divine!",
+   "matched": 3,
+   "of": 3,
+   "start": 96.68,
+   "end": 102.08,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 96.68,
+     "end": 96.82,
+     "p": 0.659
+    },
+    {
+     "w": "night",
+     "start": 96.82,
+     "end": 98.26,
+     "p": 0.914
+    },
+    {
+     "w": "divine,",
+     "start": 98.26,
+     "end": 102.08,
+     "p": 0.892
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "section": "Chorus 1",
+   "text": "O night, O night divine!",
+   "matched": 5,
+   "of": 5,
+   "start": 104.26,
+   "end": 110.44,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "O",
+     "start": 104.26,
+     "end": 104.34,
+     "p": 0.861
+    },
+    {
+     "w": "night,",
+     "start": 104.34,
+     "end": 107.24,
+     "p": 0.992
+    },
+    {
+     "w": "O",
+     "start": 107.62,
+     "end": 107.68,
+     "p": 0.951
+    },
+    {
+     "w": "night",
+     "start": 107.68,
+     "end": 108.34,
+     "p": 0.996
+    },
+    {
+     "w": "divine.",
+     "start": 108.34,
+     "end": 110.44,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "section": "Verse 2",
+   "text": "Led by the light of faith serenely beaming,",
+   "matched": 7,
+   "of": 8,
+   "start": 112.46,
+   "end": 120.86,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Led",
+     "start": 112.46,
+     "end": 113.46,
+     "p": 0.908
+    },
+    {
+     "w": "by",
+     "start": 113.46,
+     "end": 114.14,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "start": 114.14,
+     "end": 114.64,
+     "p": 0.995
+    },
+    {
+     "w": "light",
+     "start": 114.64,
+     "end": 115.7,
+     "p": 0.94
+    },
+    {
+     "w": "faith",
+     "start": 116.4,
+     "end": 117.04,
+     "p": 0.807
+    },
+    {
+     "w": "serenely",
+     "start": 117.04,
+     "end": 118.56,
+     "p": 0.889
+    },
+    {
+     "w": "beaming",
+     "start": 118.56,
+     "end": 120.86,
+     "p": 0.887
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "section": "Verse 2",
+   "text": "With glowing hearts by His cradle we stand.",
+   "matched": 8,
+   "of": 8,
+   "start": 120.86,
+   "end": 128.44,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "With",
+     "start": 120.86,
+     "end": 121.52,
+     "p": 0.715
+    },
+    {
+     "w": "glowing",
+     "start": 121.52,
+     "end": 122.34,
+     "p": 0.999
+    },
+    {
+     "w": "hearts",
+     "start": 122.34,
+     "end": 123.28,
+     "p": 0.999
+    },
+    {
+     "w": "by",
+     "start": 123.28,
+     "end": 123.96,
+     "p": 0.898
+    },
+    {
+     "w": "His",
+     "start": 123.96,
+     "end": 124.36,
+     "p": 0.52
+    },
+    {
+     "w": "cradle",
+     "start": 124.36,
+     "end": 125.68,
+     "p": 0.982
+    },
+    {
+     "w": "we",
+     "start": 125.68,
+     "end": 126.3,
+     "p": 0.96
+    },
+    {
+     "w": "stand",
+     "start": 126.3,
+     "end": 128.44,
+     "p": 0.988
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "section": "Verse 2",
+   "text": "So led by light of a star sweetly gleaming,",
+   "matched": 9,
+   "of": 9,
+   "start": 129.7,
+   "end": 138.54,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "So",
+     "start": 129.7,
+     "end": 131.1,
+     "p": 0.779
+    },
+    {
+     "w": "led",
+     "start": 131.1,
+     "end": 131.78,
+     "p": 0.937
+    },
+    {
+     "w": "by",
+     "start": 131.78,
+     "end": 132.34,
+     "p": 0.998
+    },
+    {
+     "w": "light",
+     "start": 132.34,
+     "end": 133.38,
+     "p": 0.953
+    },
+    {
+     "w": "of",
+     "start": 133.38,
+     "end": 134.34,
+     "p": 0.647
+    },
+    {
+     "w": "a",
+     "start": 134.34,
+     "end": 134.68,
+     "p": 0.967
+    },
+    {
+     "w": "star",
+     "start": 134.68,
+     "end": 135.22,
+     "p": 0.993
+    },
+    {
+     "w": "sweetly",
+     "start": 135.22,
+     "end": 136.18,
+     "p": 0.973
+    },
+    {
+     "w": "gleaming",
+     "start": 136.18,
+     "end": 138.54,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "section": "Verse 2",
+   "text": "There came the wise men from Orient land.",
+   "matched": 8,
+   "of": 8,
+   "start": 138.54,
+   "end": 145.58,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "There",
+     "start": 138.54,
+     "end": 139.24,
+     "p": 0.382
+    },
+    {
+     "w": "came",
+     "start": 139.24,
+     "end": 139.88,
+     "p": 0.97
+    },
+    {
+     "w": "the",
+     "start": 139.88,
+     "end": 140.24,
+     "p": 0.929
+    },
+    {
+     "w": "wise",
+     "start": 140.24,
+     "end": 141.04,
+     "p": 0.924
+    },
+    {
+     "w": "men",
+     "start": 141.04,
+     "end": 141.64,
+     "p": 0.831
+    },
+    {
+     "w": "from",
+     "start": 141.64,
+     "end": 142.28,
+     "p": 0.846
+    },
+    {
+     "w": "Orient",
+     "start": 142.28,
+     "end": 143.98,
+     "p": 0.146
+    },
+    {
+     "w": "land",
+     "start": 143.98,
+     "end": 145.58,
+     "p": 0.517
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "section": "Verse 2",
+   "text": "The King of kings lay thus in lowly manger,",
+   "matched": 6,
+   "of": 9,
+   "start": 147.28,
+   "end": 155.36,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "The",
+     "start": 147.28,
+     "end": 147.98,
+     "p": 0.561
+    },
+    {
+     "w": "King",
+     "start": 147.98,
+     "end": 148.72,
+     "p": 0.543
+    },
+    {
+     "w": "of",
+     "start": 148.72,
+     "end": 150.04,
+     "p": 0.987
+    },
+    {
+     "w": "Kings",
+     "start": 150.04,
+     "end": 151.06,
+     "p": 0.448
+    },
+    {
+     "w": "in",
+     "start": 152.36,
+     "end": 152.96,
+     "p": 0.99
+    },
+    {
+     "w": "manger",
+     "start": 153.86,
+     "end": 155.36,
+     "p": 0.555
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "section": "Verse 2",
+   "text": "In all our trials born to be our friend.",
+   "matched": 8,
+   "of": 9,
+   "start": 155.36,
+   "end": 163.46,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "In",
+     "start": 155.36,
+     "end": 156.06,
+     "p": 0.633
+    },
+    {
+     "w": "all",
+     "start": 156.06,
+     "end": 156.96,
+     "p": 0.995
+    },
+    {
+     "w": "our",
+     "start": 156.96,
+     "end": 157.8,
+     "p": 0.963
+    },
+    {
+     "w": "trials,",
+     "start": 157.8,
+     "end": 159.6,
+     "p": 0.996
+    },
+    {
+     "w": "born",
+     "start": 159.6,
+     "end": 160.32,
+     "p": 0.818
+    },
+    {
+     "w": "to",
+     "start": 160.32,
+     "end": 160.88,
+     "p": 0.996
+    },
+    {
+     "w": "be",
+     "start": 160.88,
+     "end": 161.42,
+     "p": 0.998
+    },
+    {
+     "w": "friend",
+     "start": 161.8,
+     "end": 163.46,
+     "p": 0.987
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "section": "Chorus 2",
+   "text": "He knows our need,",
+   "matched": 4,
+   "of": 4,
+   "start": 163.46,
+   "end": 170.78,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "He",
+     "start": 163.46,
+     "end": 164.72,
+     "p": 0.677
+    },
+    {
+     "w": "knows",
+     "start": 164.72,
+     "end": 167.38,
+     "p": 0.994
+    },
+    {
+     "w": "our",
+     "start": 167.38,
+     "end": 167.88,
+     "p": 0.938
+    },
+    {
+     "w": "need",
+     "start": 167.88,
+     "end": 170.78,
+     "p": 0.952
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "section": "Chorus 2",
+   "text": "To our weakness is no stranger.",
+   "matched": 6,
+   "of": 6,
+   "start": 171.46,
+   "end": 177.72,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "To",
+     "start": 171.46,
+     "end": 172.46,
+     "p": 0.446
+    },
+    {
+     "w": "our",
+     "start": 172.46,
+     "end": 173.78,
+     "p": 0.975
+    },
+    {
+     "w": "weakness",
+     "start": 173.78,
+     "end": 174.46,
+     "p": 0.603
+    },
+    {
+     "w": "is",
+     "start": 174.46,
+     "end": 175.14,
+     "p": 0.853
+    },
+    {
+     "w": "no",
+     "start": 175.14,
+     "end": 175.52,
+     "p": 0.985
+    },
+    {
+     "w": "stranger",
+     "start": 175.52,
+     "end": 177.72,
+     "p": 0.987
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "section": "Chorus 2",
+   "text": "Behold your King,",
+   "matched": 3,
+   "of": 3,
+   "start": 180.66,
+   "end": 185.2,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Behold",
+     "start": 180.66,
+     "end": 182.06,
+     "p": 0.537
+    },
+    {
+     "w": "your",
+     "start": 182.06,
+     "end": 183.46,
+     "p": 0.37
+    },
+    {
+     "w": "King",
+     "start": 183.46,
+     "end": 185.2,
+     "p": 0.797
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "section": "Chorus 2",
+   "text": "Before Him lowly bend!",
+   "matched": 4,
+   "of": 4,
+   "start": 187.58,
+   "end": 192.84,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Before",
+     "start": 187.58,
+     "end": 188.98,
+     "p": 0.343
+    },
+    {
+     "w": "Him",
+     "start": 188.98,
+     "end": 190.38,
+     "p": 0.866
+    },
+    {
+     "w": "lowly",
+     "start": 190.38,
+     "end": 191.48,
+     "p": 0.528
+    },
+    {
+     "w": "bend",
+     "start": 191.48,
+     "end": 192.84,
+     "p": 0.727
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "section": "Chorus 2",
+   "text": "Behold your King,",
+   "matched": 3,
+   "of": 3,
+   "start": 196.46,
+   "end": 201.0,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Behold",
+     "start": 196.46,
+     "end": 197.86,
+     "p": 0.853
+    },
+    {
+     "w": "your",
+     "start": 197.86,
+     "end": 199.26,
+     "p": 0.928
+    },
+    {
+     "w": "King",
+     "start": 199.26,
+     "end": 201.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "section": "Chorus 2",
+   "text": "Before Him lowly bend!",
+   "matched": 3,
+   "of": 4,
+   "start": 201.48,
+   "end": 207.16,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "before",
+     "start": 201.48,
+     "end": 204.24,
+     "p": 0.83
+    },
+    {
+     "w": "Him,",
+     "start": 204.24,
+     "end": 206.16,
+     "p": 0.535
+    },
+    {
+     "w": "lowly",
+     "start": 207.16,
+     "end": 207.16,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "section": "Verse 3",
+   "text": "Truly He taught us to love one another,",
+   "matched": 8,
+   "of": 8,
+   "start": 211.12,
+   "end": 219.22,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Truly",
+     "start": 211.12,
+     "end": 212.06,
+     "p": 0.908
+    },
+    {
+     "w": "He",
+     "start": 212.06,
+     "end": 213.14,
+     "p": 0.865
+    },
+    {
+     "w": "taught",
+     "start": 213.14,
+     "end": 214.02,
+     "p": 0.982
+    },
+    {
+     "w": "us",
+     "start": 214.02,
+     "end": 215.2,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "start": 215.2,
+     "end": 215.72,
+     "p": 0.988
+    },
+    {
+     "w": "love",
+     "start": 215.72,
+     "end": 216.2,
+     "p": 0.996
+    },
+    {
+     "w": "one",
+     "start": 216.2,
+     "end": 216.78,
+     "p": 0.951
+    },
+    {
+     "w": "another.",
+     "start": 216.78,
+     "end": 219.22,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "section": "Verse 3",
+   "text": "His law is love and His gospel is peace.",
+   "matched": 9,
+   "of": 9,
+   "start": 219.8,
+   "end": 226.56,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "His",
+     "start": 219.8,
+     "end": 220.16,
+     "p": 0.997
+    },
+    {
+     "w": "law",
+     "start": 220.16,
+     "end": 220.68,
+     "p": 0.918
+    },
+    {
+     "w": "is",
+     "start": 220.68,
+     "end": 221.0,
+     "p": 0.974
+    },
+    {
+     "w": "love,",
+     "start": 221.0,
+     "end": 221.72,
+     "p": 0.971
+    },
+    {
+     "w": "and",
+     "start": 222.4,
+     "end": 222.64,
+     "p": 0.983
+    },
+    {
+     "w": "His",
+     "start": 222.64,
+     "end": 223.04,
+     "p": 0.724
+    },
+    {
+     "w": "gospel",
+     "start": 223.04,
+     "end": 224.18,
+     "p": 0.757
+    },
+    {
+     "w": "is",
+     "start": 224.18,
+     "end": 224.98,
+     "p": 0.995
+    },
+    {
+     "w": "peace.",
+     "start": 224.98,
+     "end": 226.56,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "section": "Verse 3",
+   "text": "Chains shall He break, for the slave is our brother,",
+   "matched": 10,
+   "of": 10,
+   "start": 228.22,
+   "end": 237.08,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Chains",
+     "start": 228.22,
+     "end": 229.62,
+     "p": 0.13
+    },
+    {
+     "w": "shall",
+     "start": 229.62,
+     "end": 230.42,
+     "p": 0.886
+    },
+    {
+     "w": "he",
+     "start": 230.42,
+     "end": 230.9,
+     "p": 0.893
+    },
+    {
+     "w": "break,",
+     "start": 230.9,
+     "end": 231.6,
+     "p": 0.992
+    },
+    {
+     "w": "for",
+     "start": 232.3,
+     "end": 232.92,
+     "p": 0.881
+    },
+    {
+     "w": "the",
+     "start": 232.92,
+     "end": 233.3,
+     "p": 0.99
+    },
+    {
+     "w": "slave",
+     "start": 233.3,
+     "end": 233.98,
+     "p": 0.992
+    },
+    {
+     "w": "is",
+     "start": 233.98,
+     "end": 234.46,
+     "p": 0.992
+    },
+    {
+     "w": "our",
+     "start": 234.46,
+     "end": 234.88,
+     "p": 0.98
+    },
+    {
+     "w": "brother",
+     "start": 234.88,
+     "end": 237.08,
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "section": "Verse 3",
+   "text": "And in His name all oppression shall cease.",
+   "matched": 8,
+   "of": 8,
+   "start": 237.08,
+   "end": 244.26,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "And",
+     "start": 237.08,
+     "end": 238.0,
+     "p": 0.161
+    },
+    {
+     "w": "in",
+     "start": 238.0,
+     "end": 238.38,
+     "p": 0.984
+    },
+    {
+     "w": "his",
+     "start": 238.38,
+     "end": 238.8,
+     "p": 0.923
+    },
+    {
+     "w": "name",
+     "start": 238.8,
+     "end": 239.56,
+     "p": 0.995
+    },
+    {
+     "w": "all",
+     "start": 239.56,
+     "end": 240.54,
+     "p": 0.775
+    },
+    {
+     "w": "oppression",
+     "start": 240.54,
+     "end": 241.82,
+     "p": 0.999
+    },
+    {
+     "w": "shall",
+     "start": 241.82,
+     "end": 242.64,
+     "p": 0.991
+    },
+    {
+     "w": "cease",
+     "start": 242.64,
+     "end": 244.26,
+     "p": 0.988
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "section": "Verse 3",
+   "text": "Sweet hymns of joy in grateful chorus raise we,",
+   "matched": 9,
+   "of": 9,
+   "start": 245.56,
+   "end": 254.1,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Sweet",
+     "start": 245.56,
+     "end": 246.7,
+     "p": 0.816
+    },
+    {
+     "w": "hymns",
+     "start": 246.7,
+     "end": 247.8,
+     "p": 0.993
+    },
+    {
+     "w": "of",
+     "start": 247.8,
+     "end": 248.7,
+     "p": 0.998
+    },
+    {
+     "w": "joy",
+     "start": 248.7,
+     "end": 249.54,
+     "p": 0.993
+    },
+    {
+     "w": "in",
+     "start": 249.54,
+     "end": 250.6,
+     "p": 0.527
+    },
+    {
+     "w": "grateful",
+     "start": 250.6,
+     "end": 251.46,
+     "p": 0.98
+    },
+    {
+     "w": "chorus",
+     "start": 251.46,
+     "end": 252.5,
+     "p": 0.993
+    },
+    {
+     "w": "raise",
+     "start": 252.5,
+     "end": 253.54,
+     "p": 0.817
+    },
+    {
+     "w": "We",
+     "start": 253.54,
+     "end": 254.1,
+     "p": 0.137
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "section": "Verse 3",
+   "text": "Let all within us praise His holy name.",
+   "matched": 8,
+   "of": 8,
+   "start": 254.1,
+   "end": 262.4,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "let",
+     "start": 254.1,
+     "end": 254.74,
+     "p": 0.916
+    },
+    {
+     "w": "all",
+     "start": 254.74,
+     "end": 255.66,
+     "p": 0.976
+    },
+    {
+     "w": "within",
+     "start": 255.66,
+     "end": 257.76,
+     "p": 0.837
+    },
+    {
+     "w": "us",
+     "start": 257.76,
+     "end": 258.58,
+     "p": 0.962
+    },
+    {
+     "w": "praise",
+     "start": 258.58,
+     "end": 259.12,
+     "p": 0.891
+    },
+    {
+     "w": "His",
+     "start": 259.12,
+     "end": 259.58,
+     "p": 0.707
+    },
+    {
+     "w": "holy",
+     "start": 259.58,
+     "end": 260.6,
+     "p": 0.85
+    },
+    {
+     "w": "name.",
+     "start": 260.6,
+     "end": 262.4,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "section": "Chorus 3",
+   "text": "Christ is the Lord!",
+   "matched": 4,
+   "of": 4,
+   "start": 262.96,
+   "end": 269.72,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 262.96,
+     "end": 264.16,
+     "p": 0.99
+    },
+    {
+     "w": "is",
+     "start": 264.16,
+     "end": 266.08,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "start": 266.08,
+     "end": 266.62,
+     "p": 0.994
+    },
+    {
+     "w": "Lord.",
+     "start": 266.62,
+     "end": 269.72,
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "section": "Chorus 3",
+   "text": "O praise His name forever!",
+   "matched": 4,
+   "of": 5,
+   "start": 272.58,
+   "end": 276.3,
+   "first_word_missed": true,
+   "words": [
+    {
+     "w": "praise",
+     "start": 272.58,
+     "end": 273.08,
+     "p": 0.991
+    },
+    {
+     "w": "His",
+     "start": 273.08,
+     "end": 273.48,
+     "p": 0.95
+    },
+    {
+     "w": "name",
+     "start": 273.48,
+     "end": 273.9,
+     "p": 0.993
+    },
+    {
+     "w": "forever.",
+     "start": 273.9,
+     "end": 276.3,
+     "p": 0.959
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "section": "Chorus 3",
+   "text": "His power and glory evermore proclaim!",
+   "matched": 6,
+   "of": 6,
+   "start": 277.12,
+   "end": 291.04,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "His",
+     "start": 277.12,
+     "end": 278.38,
+     "p": 0.836
+    },
+    {
+     "w": "power",
+     "start": 278.38,
+     "end": 280.6,
+     "p": 0.978
+    },
+    {
+     "w": "and",
+     "start": 280.6,
+     "end": 282.38,
+     "p": 0.707
+    },
+    {
+     "w": "glory",
+     "start": 282.38,
+     "end": 285.78,
+     "p": 0.998
+    },
+    {
+     "w": "evermore",
+     "start": 285.78,
+     "end": 290.14,
+     "p": 0.579
+    },
+    {
+     "w": "proclaim",
+     "start": 290.14,
+     "end": 291.04,
+     "p": 0.985
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "section": "Chorus 3",
+   "text": "His power and glory evermore proclaim!",
+   "matched": 2,
+   "of": 6,
+   "start": 291.04,
+   "end": 295.36,
+   "first_word_missed": false,
+   "words": [
+    {
+     "w": "His",
+     "start": 291.04,
+     "end": 294.6,
+     "p": 0.952
+    },
+    {
+     "w": "power",
+     "start": 294.6,
+     "end": 295.36,
+     "p": 0.958
+    }
+   ]
+  }
+ ]
+}

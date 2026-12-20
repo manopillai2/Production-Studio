@@ -24,3 +24,9 @@ Read `MOTION-CATALOGUE.md`. The plan carries a **Movement table**, one row per c
 
 ## Reworks
 A rework is a new version of the film. Movement that the feedback changes, and any new movement, uses the package; untouched movement stays as delivered. A delivered film's own files are never migrated or edited. If a film's old stage cannot host the package for one action, say so in the report.
+
+## Known pitfalls (read before building)
+- An action that exists only in v2 needs `motionVersion: 'v2'` on every shot's setting and in `loadMotion`.
+- Run, jump, hop and dance clips get their own foot lock automatically in `MotionCast` (`v2/fullBody.js`); do not call `lockFeet` yourself.
+- **Open defect: v2 walking can push a toe under the floor (about 6 cm on the child test) and the toe slides more than in v1.** If a project needs no v2-only action, stay on v1. Otherwise check shots where walking feet are visible and say so in the delivery note. Levelling the toe afterwards breaks the ankle limits, so do not patch it per episode.
+- The package has not yet been wired into a real episode stage: check feet and contacts early.
