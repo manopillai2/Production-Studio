@@ -1,0 +1,95 @@
+{
+ "episode": 64,
+ "status": "FAIL",
+ "required": true,
+ "partial": null,
+ "at": "2026-12-19T06:25:20.825Z",
+ "counts": {
+  "critical": 35,
+  "high": 323,
+  "medium": 202,
+  "low": 144
+ },
+ "areas": {
+  "movement": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 28,
+    "medium": 17,
+    "low": 0
+   },
+   "line": "movement: FAIL (0 critical, 28 high, 17 medium, 0 low); worst teo stride-vs-leg 0:00.0-0:04.1: 15.9 cm steps at 0.26 m/s, leg 17.1 cm: 2.11x the Froude prediction (7.5 cm, 3.47 steps/s)"
+  },
+  "foot-sliding": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 33,
+    "high": 108,
+    "medium": 35,
+    "low": 79
+   },
+   "line": "foot-sliding: FAIL (33 critical, 108 high, 35 medium, 79 low); worst teo foot-slide 0:00.6-0:01.1: right foot drifts 6.7 cm from where it planted, in one stance of 0.54 s (peak 0.6 cm/frame)"
+  },
+  "clipping": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 69,
+    "medium": 33,
+    "low": 65
+   },
+   "line": "clipping: FAIL (0 critical, 69 high, 33 medium, 65 low); worst film clipping-gate 0:00.0-0:00.0: clipping gate FAIL: 52 visible clipping fault(s) that no contact declares (6 high, 18 medium, 28 low), in 100 time ranges"
+  },
+  "attachment": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 2,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+   },
+   "line": "attachment: FAIL (2 critical, 1 high, 2 medium, 0 low); worst clock teleport 3:32.3-3:32.3: clock jumps 50.29 m in one frame without a hand"
+  },
+  "gaze": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 117,
+    "medium": 114,
+    "low": 0
+   },
+   "line": "gaze: FAIL (0 critical, 117 high, 114 medium, 0 low); worst granny gaze-hit-rate 0:00.0-4:11.8: eyes on the declared target in 52% of settled frames (head within 20 deg: 34%)"
+  },
+  "animals": {
+   "status": "NOT-MEASURED",
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "line": "animals: NOT-MEASURED (0 critical, 0 high, 0 medium, 0 low)"
+  },
+  "faces": {
+   "status": "WARN",
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "line": "faces: WARN (0 critical, 0 high, 1 medium, 0 low); worst teo mouthing 3:18.3-3:19.5: mouth open outside the sung lines"
+  },
+  "contact": {
+   "status": "PASS",
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "line": "contact: PASS (0 critical, 0 high, 0 medium, 0 low)"
+  }
+ }
+}

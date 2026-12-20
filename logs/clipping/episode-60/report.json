@@ -1,0 +1,6850 @@
+{
+ "episode": 60,
+ "status": "FAIL",
+ "failures": [
+  "45 visible clipping fault(s) that no contact declares (0 high, 13 medium, 32 low), in 60 time ranges"
+ ],
+ "partial": null,
+ "at": "2026-12-18T03:15:38.063Z",
+ "server": "http://localhost:5198",
+ "runtimeS": 70,
+ "fingerprint": {
+  "build": "8e5e64377b24130ca2e3",
+  "direction": "b75bacab1879144946c0",
+  "tool": "48c68b42c2b4ba8527fa"
+ },
+ "manifest": {
+  "file": "projects/ep60-ringa-ringa-little-roses/clipping-contacts.json",
+  "sha": "8c25402c7ec8695460ca"
+ },
+ "coverage": {
+  "fps": 24,
+  "frames": 3120,
+  "subFrames": 1528992,
+  "duration": 129.96,
+  "deltaCm": 3,
+  "worstStepCm": 7.34,
+  "tauCm": {
+   "self": 1.5,
+   "handHand": 2.5,
+   "body": 1.5,
+   "prop": 1.5,
+   "set": 1.5,
+   "ground": 2,
+   "layer": 1.5
+  },
+  "workers": 13,
+  "workerCpuS": 48,
+  "runsOfFrames": 36,
+  "runsScanned": 5,
+  "runsReusedUnchanged": 82,
+  "peakMemoryGB": 1.85,
+  "phasesS": {
+   "pose": 34,
+   "waitForWorkers": 0,
+   "visibility": 9,
+   "stills": 3
+  }
+ },
+ "scene": {
+  "stage": "By0",
+  "owners": [
+   {
+    "name": "nico",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "pip",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "teo",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "ama",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "granny",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "bea",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "pup",
+    "kind": "animal",
+    "how": "stage.pets"
+   },
+   {
+    "name": "kitten",
+    "kind": "animal",
+    "how": "stage.pets"
+   }
+  ],
+  "meshes": 1003,
+  "skipped": {
+   "ghost": 6,
+   "sky": 3,
+   "sprites": 33,
+   "points": 2,
+   "lines": 0
+  },
+  "grabs": 0,
+  "hookContacts": 0
+ },
+ "groupGapS": 1,
+ "counts": {
+  "faults": 59,
+  "visibleFaults": 45,
+  "confirmedFaults": 45,
+  "findings": 91,
+  "visible": 60,
+  "confirmed": 60,
+  "waived": 0,
+  "hidden": 31,
+  "hiddenBehindEdge": 0,
+  "declaredContacts": 15
+ },
+ "faults": [
+  {
+   "id": "F:s7:cs:ama~set:rose60@20.75",
+   "key": "cs|ama~set:rose60",
+   "from": 20.833,
+   "to": 20.917,
+   "shots": [
+    7
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.6,0.5,-0.7)",
+   "parts": [
+    "right hand / rose60 @(-0.6,0.5,-0.7) 2.7 cm",
+    "right hand / rose60 @(-0.5,0.4,-0.7) 2.6 cm"
+   ],
+   "depthCm": 2.7,
+   "peakPx1080": 23.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/007-s7-20.88.jpg",
+   "stillT": 20.875,
+   "ranges": [
+    {
+     "id": "s7:cs:ama~set:rose60@20.75",
+     "shot": 7,
+     "from": 20.833,
+     "to": 20.917,
+     "depthCm": 2.7,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s8:cs:ama~set:rose60@22.00",
+   "key": "cs|ama~set:rose60",
+   "from": 21.958,
+   "to": 23.833,
+   "shots": [
+    8
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.5,0.8,-0.7)",
+   "parts": [
+    "right hand / rose60 @(-0.5,0.8,-0.7) 1.9 cm",
+    "right hand / rose60 @(-0.6,0.7,-0.7) 1.9 cm",
+    "right hand / rose60 @(-0.5,0.6,-0.7) 1.8 cm",
+    "right hand / rose60 @(-0.5,0.7,-0.7) 1.8 cm",
+    "right hand / rose60 @(-0.6,0.6,-0.7) 1.6 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 9.4,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/009-s8-23.38.jpg",
+   "stillT": 23.375,
+   "ranges": [
+    {
+     "id": "s8:cs:ama~set:rose60@22.00",
+     "shot": 8,
+     "from": 21.958,
+     "to": 23.833,
+     "depthCm": 1.9,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s8:cc:bea~nico@22.00",
+   "key": "cc|bea~nico",
+   "from": 22.083,
+   "to": 23.167,
+   "shots": [
+    8
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "head",
+   "b": "bea",
+   "bPart": "right forearm",
+   "parts": [
+    "nico head / bea right forearm 2.4 cm"
+   ],
+   "depthCm": 2.4,
+   "peakPx1080": 8.5,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/010-s8-22.46.jpg",
+   "stillT": 22.4583,
+   "ranges": [
+    {
+     "id": "s8:cc:bea~nico@22.00",
+     "shot": 8,
+     "from": 22.083,
+     "to": 23.167,
+     "depthCm": 2.4,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s11:cs:pip~set:rose60@32.75",
+   "key": "cs|pip~set:rose60",
+   "from": 31.292,
+   "to": 33.917,
+   "shots": [
+    10,
+    11
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-2.2,0.5,0.5)",
+   "parts": [
+    "right forearm / rose60 @(-2.6,0.4,0.7) 1.8 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.5) 1.8 cm",
+    "right forearm / rose60 @(-2.6,0.4,0.6) 1.7 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.6) 1.7 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.7) 1.7 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.4) 1.7 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 14.9,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/018-s11-33.50.jpg",
+   "stillT": 33.5,
+   "ranges": [
+    {
+     "id": "s10:cs:pip~set:rose60@31.25",
+     "shot": 10,
+     "from": 31.292,
+     "to": 31.708,
+     "depthCm": 1.8,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s11:cs:pip~set:rose60@32.75",
+     "shot": 11,
+     "from": 32.708,
+     "to": 33.917,
+     "depthCm": 1.8,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s11:self:pip~pip@31.75",
+   "key": "own|pip~pip",
+   "from": 31.625,
+   "to": 32.083,
+   "shots": [
+    10,
+    11
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.2 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 17.8,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/019-s11-31.88.jpg",
+   "stillT": 31.875,
+   "ranges": [
+    {
+     "id": "s10:self:pip~pip@31.75",
+     "shot": 10,
+     "from": 31.625,
+     "to": 31.833,
+     "depthCm": 2.1,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s11:self:pip~pip@31.75",
+     "shot": 11,
+     "from": 31.833,
+     "to": 32.083,
+     "depthCm": 2.2,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s11:self:pip~pip@33.50",
+   "key": "own|pip~pip",
+   "from": 33.5,
+   "to": 33.729,
+   "shots": [
+    11
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 5.2 cm",
+    "left hand / torso 4.9 cm",
+    "left hand / left thigh 2.5 cm"
+   ],
+   "depthCm": 5.2,
+   "peakPx1080": 19.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/020-s11-33.69.jpg",
+   "stillT": 33.6875,
+   "ranges": [
+    {
+     "id": "s11:self:pip~pip@33.50",
+     "shot": 11,
+     "from": 33.5,
+     "to": 33.729,
+     "depthCm": 5.2,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s15:cs:granny~set:rose60@47.50",
+   "key": "cs|granny~set:rose60",
+   "from": 47.417,
+   "to": 51.625,
+   "shots": [
+    15
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 8.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/027-s15-48.83.jpg",
+   "stillT": 48.8333,
+   "ranges": [
+    {
+     "id": "s15:cs:granny~set:rose60@47.50",
+     "shot": 15,
+     "from": 47.417,
+     "to": 51.625,
+     "depthCm": 2.9,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s16:self:ama~ama@51.75",
+   "key": "own|ama~ama",
+   "from": 51.667,
+   "to": 52.167,
+   "shots": [
+    16
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.6 cm",
+    "left forearm / torso 2.6 cm"
+   ],
+   "depthCm": 2.6,
+   "peakPx1080": 17,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/033-s16-51.88.jpg",
+   "stillT": 51.875,
+   "ranges": [
+    {
+     "id": "s16:self:ama~ama@51.75",
+     "shot": 16,
+     "from": 51.667,
+     "to": 52.167,
+     "depthCm": 2.6,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s16:self:nico~nico@52.50",
+   "key": "own|nico~nico",
+   "from": 52.444,
+   "to": 53.021,
+   "shots": [
+    16
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 3.6 cm",
+    "head / right hand 2.0 cm"
+   ],
+   "depthCm": 3.6,
+   "peakPx1080": 23,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/034-s16-52.50.jpg",
+   "stillT": 52.5,
+   "ranges": [
+    {
+     "id": "s16:self:nico~nico@52.50",
+     "shot": 16,
+     "from": 52.444,
+     "to": 53.021,
+     "depthCm": 3.6,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s19:cs:granny~set:rose60@62.00",
+   "key": "cs|granny~set:rose60",
+   "from": 54.417,
+   "to": 79,
+   "shots": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 10.9,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/035-s19-64.58.jpg",
+   "stillT": 64.5833,
+   "ranges": [
+    {
+     "id": "s17:cs:granny~set:rose60@54.50",
+     "shot": 17,
+     "from": 54.417,
+     "to": 57,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s18:cs:granny~set:rose60@57.00",
+     "shot": 18,
+     "from": 57,
+     "to": 62,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s19:cs:granny~set:rose60@62.00",
+     "shot": 19,
+     "from": 62,
+     "to": 64.625,
+     "depthCm": 2.9,
+     "severity": "medium",
+     "visible": true
+    },
+    {
+     "id": "s20:cs:granny~set:rose60@64.75",
+     "shot": 20,
+     "from": 64.625,
+     "to": 67.417,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s21:cs:granny~set:rose60@67.50",
+     "shot": 21,
+     "from": 67.417,
+     "to": 70.208,
+     "depthCm": 2.9,
+     "severity": "medium",
+     "visible": true
+    },
+    {
+     "id": "s22:cs:granny~set:rose60@70.25",
+     "shot": 22,
+     "from": 70.208,
+     "to": 74.833,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s23:cs:granny~set:rose60@74.75",
+     "shot": 23,
+     "from": 74.833,
+     "to": 79,
+     "depthCm": 2.9,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s24:self:teo~teo@79.00",
+   "key": "own|teo~teo",
+   "from": 78.5,
+   "to": 79.646,
+   "shots": [
+    23,
+    24
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "teo",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 3.3 cm",
+    "right hand / head 1.9 cm",
+    "head / left hand 1.7 cm",
+    "head / right hand 1.7 cm"
+   ],
+   "depthCm": 3.3,
+   "peakPx1080": 18.2,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/036-s24-79.13.jpg",
+   "stillT": 79.125,
+   "ranges": [
+    {
+     "id": "s23:self:teo~teo@78.50",
+     "shot": 23,
+     "from": 78.5,
+     "to": 79,
+     "depthCm": 3,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s24:self:teo~teo@79.00",
+     "shot": 24,
+     "from": 79,
+     "to": 79.646,
+     "depthCm": 3.3,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s24:self:nico~nico@79.50",
+   "key": "own|nico~nico",
+   "from": 78.625,
+   "to": 79.979,
+   "shots": [
+    23,
+    24
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 5.7 cm",
+    "left hand / head 1.9 cm",
+    "head / right hand 1.9 cm",
+    "head / left hand 1.6 cm"
+   ],
+   "depthCm": 5.7,
+   "peakPx1080": 29.7,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/037-s24-79.85.jpg",
+   "stillT": 79.8542,
+   "ranges": [
+    {
+     "id": "s23:self:nico~nico@78.75",
+     "shot": 23,
+     "from": 78.625,
+     "to": 78.75,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s24:self:nico~nico@79.50",
+     "shot": 24,
+     "from": 79.375,
+     "to": 79.979,
+     "depthCm": 5.7,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s33:self:pip~pip@117.00",
+   "key": "own|pip~pip",
+   "from": 116.958,
+   "to": 117.417,
+   "shots": [
+    33
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right foot",
+   "b": "pip",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 3.3 cm",
+    "left foot / right foot 3.2 cm",
+    "right shin / left foot 2.3 cm",
+    "left shin / right foot 1.9 cm",
+    "right forearm / torso 1.6 cm"
+   ],
+   "depthCm": 3.3,
+   "peakPx1080": 24.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/042-s33-117.29.jpg",
+   "stillT": 117.2917,
+   "ranges": [
+    {
+     "id": "s33:self:pip~pip@117.00",
+     "shot": 33,
+     "from": 116.958,
+     "to": 117.417,
+     "depthCm": 3.3,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:self:nico~nico@0.00",
+   "key": "own|nico~nico",
+   "from": 0,
+   "to": 0.542,
+   "shots": [
+    1
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "left forearm",
+   "b": "nico",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 5.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/001-s1-0.50.jpg",
+   "stillT": 0.5,
+   "ranges": [
+    {
+     "id": "s1:self:nico~nico@0.00",
+     "shot": 1,
+     "from": 0,
+     "to": 0.542,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s2:cs:granny~set:rose60@3.50",
+   "key": "cs|granny~set:rose60",
+   "from": 0,
+   "to": 7.208,
+   "shots": [
+    1,
+    2
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 5.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/002-s2-6.92.jpg",
+   "stillT": 6.9167,
+   "ranges": [
+    {
+     "id": "s1:cs:granny~set:rose60@0.00",
+     "shot": 1,
+     "from": 0,
+     "to": 3.417,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s2:cs:granny~set:rose60@3.50",
+     "shot": 2,
+     "from": 3.417,
+     "to": 7.208,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s2:acc:bea~bea:m_Leftarm@7.00",
+   "key": "own|bea~bea",
+   "from": 6.875,
+   "to": 6.958,
+   "shots": [
+    2
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 3.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/003-s2-6.88.jpg",
+   "stillT": 6.875,
+   "ranges": [
+    {
+     "id": "s2:acc:bea~bea:m_Leftarm@7.00",
+     "shot": 2,
+     "from": 6.875,
+     "to": 6.958,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cc:bea~nico@12.75",
+   "key": "cc|bea~nico",
+   "from": 12.792,
+   "to": 16,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [],
+   "a": "nico",
+   "aPart": "head",
+   "b": "bea",
+   "bPart": "right forearm",
+   "parts": [
+    "nico head / bea right forearm 2.7 cm",
+    "bea right forearm / nico head 1.8 cm"
+   ],
+   "depthCm": 2.7,
+   "peakPx1080": 7.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/004-s5-13.63.jpg",
+   "stillT": 13.625,
+   "ranges": [
+    {
+     "id": "s5:cc:bea~nico@12.75",
+     "shot": 5,
+     "from": 12.792,
+     "to": 16,
+     "depthCm": 2.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:granny~set:rose60@12.75",
+   "key": "cs|granny~set:rose60",
+   "from": 12.792,
+   "to": 16,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 4.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/005-s5-15.96.jpg",
+   "stillT": 15.9583,
+   "ranges": [
+    {
+     "id": "s5:cs:granny~set:rose60@12.75",
+     "shot": 5,
+     "from": 12.792,
+     "to": 16,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s6:cc:ama~pip@16.00",
+   "key": "cc|ama~pip",
+   "from": 15.958,
+   "to": 16.097,
+   "shots": [
+    5,
+    6
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "right hand",
+   "parts": [
+    "pip left forearm / ama right hand 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 14.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/006-s6-16.04.jpg",
+   "stillT": 16.0417,
+   "ranges": [
+    {
+     "id": "s5:cc:ama~pip@16.00",
+     "shot": 5,
+     "from": 15.958,
+     "to": 16,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s6:cc:ama~pip@16.00",
+     "shot": 6,
+     "from": 16,
+     "to": 16.097,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s7:cs:pip~set:rose60@21.25",
+   "key": "cs|pip~set:rose60",
+   "from": 21.292,
+   "to": 22.625,
+   "shots": [
+    7,
+    8
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.6,0.1,-0.7)",
+   "parts": [
+    "left hand / rose60 @(-0.6,0.1,-0.7) 2.2 cm",
+    "left hand / rose60 @(-0.6,0.2,-0.8) 1.8 cm",
+    "right hand / rose60 @(-0.7,0.6,-0.8) 1.6 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 14,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/008-s7-21.46.jpg",
+   "stillT": 21.4583,
+   "ranges": [
+    {
+     "id": "s7:cs:pip~set:rose60@21.25",
+     "shot": 7,
+     "from": 21.292,
+     "to": 21.875,
+     "depthCm": 1.8,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s8:cs:pip~set:rose60@22.00",
+     "shot": 8,
+     "from": 21.875,
+     "to": 22.625,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s8:acc:bea~bea:m_Leftarm@23.00",
+   "key": "own|bea~bea",
+   "from": 23.083,
+   "to": 25.5,
+   "shots": [
+    8,
+    9
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "right forearm / torso 7.9 cm",
+    "right hand / torso 7.9 cm",
+    "left forearm / m_Leftarm 1.8 cm"
+   ],
+   "depthCm": 7.9,
+   "peakPx1080": 5.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/011-s8-23.08.jpg",
+   "stillT": 23.0833,
+   "ranges": [
+    {
+     "id": "s8:acc:bea~bea:m_Leftarm@23.00",
+     "shot": 8,
+     "from": 23.083,
+     "to": 23.125,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s9:self:bea~bea@24.00",
+     "shot": 9,
+     "from": 24.069,
+     "to": 24.347,
+     "depthCm": 7.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s9:acc:bea~bea:m_Leftarm@24.75",
+     "shot": 9,
+     "from": 24.792,
+     "to": 25.5,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:ama~set:rose60@26.00",
+   "key": "cs|ama~set:rose60",
+   "from": 26,
+   "to": 31.833,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-1.2,0.5,-1.1)",
+   "parts": [
+    "right forearm / rose60 @(-1.2,0.5,-1.1) 2.0 cm",
+    "right forearm / rose60 @(-1.2,0.5,-1.0) 1.9 cm",
+    "right forearm / rose60 @(-1.1,0.5,-1.1) 1.6 cm",
+    "right forearm / rose60 @(-1.1,0.5,-1.2) 1.6 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 6.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/012-s10-29.58.jpg",
+   "stillT": 29.5833,
+   "ranges": [
+    {
+     "id": "s10:cs:ama~set:rose60@26.00",
+     "shot": 10,
+     "from": 26,
+     "to": 31.833,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:granny~set:rose60@26.00",
+   "key": "cs|granny~set:rose60",
+   "from": 26,
+   "to": 39,
+   "shots": [
+    10,
+    11,
+    12
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 6.3,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/013-s10-27.88.jpg",
+   "stillT": 27.875,
+   "ranges": [
+    {
+     "id": "s10:cs:granny~set:rose60@26.00",
+     "shot": 10,
+     "from": 26,
+     "to": 31.833,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s11:cs:granny~set:rose60@31.75",
+     "shot": 11,
+     "from": 31.833,
+     "to": 35.417,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s12:cs:granny~set:rose60@35.50",
+     "shot": 12,
+     "from": 35.417,
+     "to": 39,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:self:pip~pip@26.25",
+   "key": "own|pip~pip",
+   "from": 26.344,
+   "to": 26.448,
+   "shots": [
+    10
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left foot",
+   "b": "pip",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 3.1 cm",
+    "right shin / left foot 2.9 cm",
+    "right foot / left foot 2.6 cm"
+   ],
+   "depthCm": 3.1,
+   "peakPx1080": 12.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/014-s10-26.38.jpg",
+   "stillT": 26.375,
+   "ranges": [
+    {
+     "id": "s10:self:pip~pip@26.25",
+     "shot": 10,
+     "from": 26.344,
+     "to": 26.448,
+     "depthCm": 3.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:teo~set:rose60@26.75",
+   "key": "cs|teo~set:rose60",
+   "from": 26.625,
+   "to": 31.833,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-1.2,0.6,-0.5)",
+   "parts": [
+    "right hand / rose60 @(-1.2,0.6,-0.5) 1.7 cm",
+    "right hand / rose60 @(-1.3,0.6,-0.5) 1.7 cm",
+    "right hand / rose60 @(-1.1,0.6,-0.7) 1.7 cm",
+    "right hand / rose60 @(-1.2,0.6,-0.6) 1.7 cm",
+    "right hand / rose60 @(-0.9,0.6,-0.7) 1.7 cm",
+    "right hand / rose60 @(-0.9,0.5,-0.7) 1.6 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 5.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/015-s10-29.38.jpg",
+   "stillT": 29.375,
+   "ranges": [
+    {
+     "id": "s10:cs:teo~set:rose60@26.75",
+     "shot": 10,
+     "from": 26.625,
+     "to": 31.833,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:pip~set:rose60@27.25",
+   "key": "cs|pip~set:rose60",
+   "from": 27.125,
+   "to": 28.417,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.7,0.5,-0.2)",
+   "parts": [
+    "right forearm / rose60 @(-0.7,0.5,-0.2) 1.6 cm",
+    "right forearm / rose60 @(-1.1,0.5,-0.2) 1.6 cm",
+    "right forearm / rose60 @(-0.7,0.5,-0.3) 1.5 cm",
+    "right forearm / rose60 @(-0.6,0.5,-0.4) 1.5 cm",
+    "right forearm / rose60 @(-0.8,0.5,-0.1) 1.5 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 6.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/016-s10-27.54.jpg",
+   "stillT": 27.5417,
+   "ranges": [
+    {
+     "id": "s10:cs:pip~set:rose60@27.25",
+     "shot": 10,
+     "from": 27.125,
+     "to": 28.417,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:self:bea~bea@31.00",
+   "key": "own|bea~bea",
+   "from": 31,
+   "to": 31.208,
+   "shots": [
+    10
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "bea",
+   "aPart": "right forearm",
+   "b": "bea",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 4.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/017-s10-31.17.jpg",
+   "stillT": 31.1667,
+   "ranges": [
+    {
+     "id": "s10:self:bea~bea@31.00",
+     "shot": 10,
+     "from": 31,
+     "to": 31.208,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s13:cs:ama~set:rose60@39.00",
+   "key": "cs|ama~set:rose60",
+   "from": 35.417,
+   "to": 39.25,
+   "shots": [
+    12,
+    13
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.2,0.6,-0.7)",
+   "parts": [
+    "right forearm / rose60 @(-0.4,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(0.1,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.1,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.6,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.5,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(0.3,0.5,-0.7) 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 13.4,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/021-s13-39.00.jpg",
+   "stillT": 39,
+   "ranges": [
+    {
+     "id": "s12:cs:ama~set:rose60@35.50",
+     "shot": 12,
+     "from": 35.417,
+     "to": 39,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s13:cs:ama~set:rose60@39.00",
+     "shot": 13,
+     "from": 39,
+     "to": 39.25,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:acc:bea~bea:m_Leftarm@36.00",
+   "key": "own|bea~bea",
+   "from": 35.917,
+   "to": 36,
+   "shots": [
+    12
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 3.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/022-s12-35.96.jpg",
+   "stillT": 35.9583,
+   "ranges": [
+    {
+     "id": "s12:acc:bea~bea:m_Leftarm@36.00",
+     "shot": 12,
+     "from": 35.917,
+     "to": 36,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:cs:pip~set:rose60@36.25",
+   "key": "cs|pip~set:rose60",
+   "from": 36.167,
+   "to": 36.208,
+   "shots": [
+    12
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-1.1,0.5,-0.5)",
+   "parts": [
+    "right forearm / rose60 @(-1.1,0.5,-0.5) 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 4.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/023-s12-36.17.jpg",
+   "stillT": 36.1667,
+   "ranges": [
+    {
+     "id": "s12:cs:pip~set:rose60@36.25",
+     "shot": 12,
+     "from": 36.167,
+     "to": 36.208,
+     "depthCm": 1.5,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:self:ama~ama@38.50",
+   "key": "own|ama~ama",
+   "from": 38.391,
+   "to": 38.625,
+   "shots": [
+    12
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right foot",
+   "b": "ama",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 3.8 cm",
+    "left foot / right foot 3.4 cm",
+    "left thigh / right thigh 3.4 cm",
+    "right shin / left foot 3.4 cm",
+    "left shin / right thigh 3.3 cm",
+    "right thigh / left thigh 3.1 cm"
+   ],
+   "depthCm": 3.8,
+   "peakPx1080": 14.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/024-s12-38.40.jpg",
+   "stillT": 38.401,
+   "ranges": [
+    {
+     "id": "s12:self:ama~ama@38.50",
+     "shot": 12,
+     "from": 38.391,
+     "to": 38.625,
+     "depthCm": 3.8,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s12:acc:ama~ama@38.50",
+     "shot": 12,
+     "from": 38.396,
+     "to": 38.458,
+     "depthCm": 3.4,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:cs:pip~set:rose60@38.75",
+   "key": "cs|pip~set:rose60",
+   "from": 38.833,
+   "to": 39,
+   "shots": [
+    12
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.2,0.4,-1.3)",
+   "parts": [
+    "right forearm / rose60 @(-0.2,0.4,-1.3) 1.9 cm",
+    "right forearm / rose60 @(-0.1,0.5,-1.3) 1.8 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 6.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/025-s12-38.88.jpg",
+   "stillT": 38.875,
+   "ranges": [
+    {
+     "id": "s12:cs:pip~set:rose60@38.75",
+     "shot": 12,
+     "from": 38.833,
+     "to": 39,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s13:self:nico~nico@39.00",
+   "key": "own|nico~nico",
+   "from": 39,
+   "to": 39.125,
+   "shots": [
+    13
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "left thigh",
+   "b": "nico",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 1.8 cm",
+    "left shin / right thigh 1.8 cm",
+    "left foot / right foot 1.7 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 9.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/026-s13-39.08.jpg",
+   "stillT": 39.0833,
+   "ranges": [
+    {
+     "id": "s13:acc:nico~nico@39.00",
+     "shot": 13,
+     "from": 39,
+     "to": 39.083,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s13:self:nico~nico@39.00",
+     "shot": 13,
+     "from": 39.083,
+     "to": 39.125,
+     "depthCm": 1.8,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s15:acc:ama~ama:m_Leftshaft@47.50",
+   "key": "own|ama~ama",
+   "from": 47.5,
+   "to": 47.708,
+   "shots": [
+    15
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left foot",
+   "b": "ama",
+   "bPart": "m_Leftshaft",
+   "parts": [
+    "left foot / m_Leftshaft 3.3 cm",
+    "left forearm / torso 1.7 cm"
+   ],
+   "depthCm": 3.3,
+   "peakPx1080": 13.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/028-s15-47.50.jpg",
+   "stillT": 47.5,
+   "ranges": [
+    {
+     "id": "s15:self:ama~ama@47.50",
+     "shot": 15,
+     "from": 47.5,
+     "to": 47.542,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s15:acc:ama~ama:m_Leftshaft@47.50",
+     "shot": 15,
+     "from": 47.5,
+     "to": 47.708,
+     "depthCm": 3.3,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s15:acc:pip~pip:m_g_pina@49.25",
+   "key": "own|pip~pip",
+   "from": 49,
+   "to": 49.708,
+   "shots": [
+    15
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "pip",
+   "aPart": "right thigh",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "parts": [
+    "right thigh / m_g_pina 3.5 cm",
+    "torso / m_g_pina 3.5 cm",
+    "left foot / m_Leftleg 2.3 cm",
+    "right forearm / torso 2.1 cm",
+    "left forearm / torso 1.7 cm",
+    "left thigh / right foot 1.6 cm"
+   ],
+   "depthCm": 3.5,
+   "peakPx1080": 11.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/029-s15-49.33.jpg",
+   "stillT": 49.3333,
+   "ranges": [
+    {
+     "id": "s15:self:pip~pip@49.00",
+     "shot": 15,
+     "from": 49,
+     "to": 49.708,
+     "depthCm": 2.1,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s15:acc:pip~pip:m_g_pina@49.25",
+     "shot": 15,
+     "from": 49.333,
+     "to": 49.375,
+     "depthCm": 3.5,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s15:acc:pip~pip:m_Leftleg@49.50",
+     "shot": 15,
+     "from": 49.375,
+     "to": 49.5,
+     "depthCm": 2.3,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s15:self:ama~ama@49.00",
+   "key": "own|ama~ama",
+   "from": 49.063,
+   "to": 49.479,
+   "shots": [
+    15
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm",
+    "right forearm / torso 2.0 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 8.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/030-s15-49.17.jpg",
+   "stillT": 49.1667,
+   "ranges": [
+    {
+     "id": "s15:self:ama~ama@49.00",
+     "shot": 15,
+     "from": 49.063,
+     "to": 49.479,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s15:acc:teo~teo@49.50",
+   "key": "own|teo~teo",
+   "from": 49.083,
+   "to": 49.85,
+   "shots": [
+    15
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left thigh",
+   "b": "teo",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 2.9 cm",
+    "left shin / right thigh 2.9 cm",
+    "left foot / m_Leftleg 2.7 cm",
+    "right thigh / left thigh 2.0 cm",
+    "left foot / right thigh 1.8 cm",
+    "right forearm / torso 1.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 9.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/031-s15-49.79.jpg",
+   "stillT": 49.7917,
+   "ranges": [
+    {
+     "id": "s15:self:teo~teo@49.00",
+     "shot": 15,
+     "from": 49.083,
+     "to": 49.125,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s15:acc:teo~teo@49.50",
+     "shot": 15,
+     "from": 49.417,
+     "to": 49.85,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s15:acc:teo~teo:m_Leftleg@49.75",
+     "shot": 15,
+     "from": 49.667,
+     "to": 49.833,
+     "depthCm": 2.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s15:acc:nico~nico:m_Rightleg@49.50",
+   "key": "own|nico~nico",
+   "from": 49.417,
+   "to": 50.042,
+   "shots": [
+    15
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "right foot",
+   "b": "nico",
+   "bPart": "m_Rightleg",
+   "parts": [
+    "left thigh / right thigh 2.0 cm",
+    "right foot / m_Rightleg 1.9 cm",
+    "left shin / right thigh 1.9 cm",
+    "left shin / right foot 1.8 cm",
+    "left thigh / right foot 1.7 cm",
+    "left foot / m_Leftleg 1.6 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 6.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/032-s15-49.42.jpg",
+   "stillT": 49.4167,
+   "ranges": [
+    {
+     "id": "s15:acc:nico~nico:m_Rightleg@49.50",
+     "shot": 15,
+     "from": 49.417,
+     "to": 49.5,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s15:self:nico~nico@49.75",
+     "shot": 15,
+     "from": 49.667,
+     "to": 49.756,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s15:acc:nico~nico:m_Leftleg@50.00",
+     "shot": 15,
+     "from": 49.917,
+     "to": 50.042,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s25:self:nico~nico@86.75",
+   "key": "own|nico~nico",
+   "from": 86.75,
+   "to": 86.917,
+   "shots": [
+    25
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 1.7 cm",
+    "head / right hand 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 11,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/038-s25-86.83.jpg",
+   "stillT": 86.8333,
+   "ranges": [
+    {
+     "id": "s25:self:nico~nico@86.75",
+     "shot": 25,
+     "from": 86.75,
+     "to": 86.917,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s27:cs:granny~set:rose60@90.25",
+   "key": "cs|granny~set:rose60",
+   "from": 87.208,
+   "to": 95.333,
+   "shots": [
+    26,
+    27
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 7.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/039-s27-90.71.jpg",
+   "stillT": 90.7083,
+   "ranges": [
+    {
+     "id": "s26:cs:granny~set:rose60@87.25",
+     "shot": 26,
+     "from": 87.208,
+     "to": 90.208,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s27:cs:granny~set:rose60@90.25",
+     "shot": 27,
+     "from": 90.208,
+     "to": 95.333,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s27:cc:nico~teo@90.25",
+   "key": "cc|nico~teo",
+   "from": 90.271,
+   "to": 90.375,
+   "shots": [
+    27
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "nico",
+   "bPart": "right hand",
+   "parts": [
+    "teo head / nico right hand 2.0 cm",
+    "nico right hand / teo head 1.8 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 6.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/040-s27-90.33.jpg",
+   "stillT": 90.3333,
+   "ranges": [
+    {
+     "id": "s27:cc:nico~teo@90.25",
+     "shot": 27,
+     "from": 90.271,
+     "to": 90.375,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s32:cs:granny~set:rose60@110.25",
+   "key": "cs|granny~set:rose60",
+   "from": 110.208,
+   "to": 114.833,
+   "shots": [
+    32
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 3.0 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 3,
+   "peakPx1080": 6.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/041-s32-112.92.jpg",
+   "stillT": 112.9167,
+   "ranges": [
+    {
+     "id": "s32:cs:granny~set:rose60@110.25",
+     "shot": 32,
+     "from": 110.208,
+     "to": 114.833,
+     "depthCm": 3,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s34:cs:granny~set:rose60@118.00",
+   "key": "cs|granny~set:rose60",
+   "from": 118,
+   "to": 130,
+   "shots": [
+    34,
+    35
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 6.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/043-s34-119.96.jpg",
+   "stillT": 119.9583,
+   "ranges": [
+    {
+     "id": "s34:cs:granny~set:rose60@118.00",
+     "shot": 34,
+     "from": 118,
+     "to": 120,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s35:cs:granny~set:rose60@120.00",
+     "shot": 35,
+     "from": 120,
+     "to": 130,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s35:self:teo~teo@120.00",
+   "key": "own|teo~teo",
+   "from": 119.958,
+   "to": 120.562,
+   "shots": [
+    34,
+    35
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 7.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/044-s35-120.50.jpg",
+   "stillT": 120.5,
+   "ranges": [
+    {
+     "id": "s34:self:teo~teo@120.00",
+     "shot": 34,
+     "from": 119.958,
+     "to": 120,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s35:self:teo~teo@120.00",
+     "shot": 35,
+     "from": 120,
+     "to": 120.562,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s35:self:ama~ama@120.00",
+   "key": "own|ama~ama",
+   "from": 120,
+   "to": 120.25,
+   "shots": [
+    35
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.3 cm"
+   ],
+   "depthCm": 2.3,
+   "peakPx1080": 9.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/045-s35-120.13.jpg",
+   "stillT": 120.125,
+   "ranges": [
+    {
+     "id": "s35:self:ama~ama@120.00",
+     "shot": 35,
+     "from": 120,
+     "to": 120.25,
+     "depthCm": 2.3,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:self:bea~bea@2.25",
+   "key": "own|bea~bea",
+   "from": 2.229,
+   "to": 2.292,
+   "shots": [
+    1
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "right shin",
+   "b": "bea",
+   "bPart": "left shin",
+   "parts": [
+    "right shin / left shin 1.8 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 4.6,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/051-s1-2.24.jpg",
+   "stillT": 2.2396,
+   "ranges": [
+    {
+     "id": "s1:self:bea~bea@2.25",
+     "shot": 1,
+     "from": 2.229,
+     "to": 2.292,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s2:cs:bea~set:rose60@5.00",
+   "key": "cs|bea~set:rose60",
+   "from": 4.083,
+   "to": 4.917,
+   "shots": [
+    2
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "left foot / rose60 @(-3.1,0.0,0.1) 1.6 cm",
+    "left foot / rose60 @(-3.5,0.0,0.3) 1.5 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 3.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/054-s2-4.88.jpg",
+   "stillT": 4.875,
+   "ranges": [
+    {
+     "id": "s2:cs:bea~set:rose60@4.00",
+     "shot": 2,
+     "from": 4.083,
+     "to": 4.125,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s2:cs:bea~set:rose60@5.00",
+     "shot": 2,
+     "from": 4.875,
+     "to": 4.917,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s6:cc:ama~teo@16.00",
+   "key": "cc|ama~teo",
+   "from": 16.042,
+   "to": 16.139,
+   "shots": [
+    6
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "left hand",
+   "parts": [
+    "teo right forearm / ama left hand 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 13.5,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/052-s6-16.06.jpg",
+   "stillT": 16.0556,
+   "ranges": [
+    {
+     "id": "s6:cc:ama~teo@16.00",
+     "shot": 6,
+     "from": 16.042,
+     "to": 16.139,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s7:cs:teo~set:rose60@21.75",
+   "key": "cs|teo~set:rose60",
+   "from": 21.708,
+   "to": 21.75,
+   "shots": [
+    7
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.7,0.6,-0.4)",
+   "parts": [
+    "right hand / rose60 @(-0.7,0.6,-0.4) 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 15.3,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/057-s7-21.71.jpg",
+   "stillT": 21.7083,
+   "ranges": [
+    {
+     "id": "s7:cs:teo~set:rose60@21.75",
+     "shot": 7,
+     "from": 21.708,
+     "to": 21.75,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s8:cs:granny~set:rose60@22.00",
+   "key": "cs|granny~set:rose60",
+   "from": 21.875,
+   "to": 23.833,
+   "shots": [
+    8
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 6.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/049-s8-21.88.jpg",
+   "stillT": 21.875,
+   "ranges": [
+    {
+     "id": "s8:cs:granny~set:rose60@22.00",
+     "shot": 8,
+     "from": 21.875,
+     "to": 23.833,
+     "depthCm": 2.9,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s10:self:teo~teo@26.50",
+   "key": "own|teo~teo",
+   "from": 26.417,
+   "to": 26.5,
+   "shots": [
+    10
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 5.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/058-s10-26.42.jpg",
+   "stillT": 26.4167,
+   "ranges": [
+    {
+     "id": "s10:self:teo~teo@26.50",
+     "shot": 10,
+     "from": 26.417,
+     "to": 26.5,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:bea~set:rose60@27.50",
+   "key": "cs|bea~set:rose60",
+   "from": 27.375,
+   "to": 27.417,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "right foot / rose60 @(-3.1,0.0,0.1) 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 4.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/053-s10-27.38.jpg",
+   "stillT": 27.375,
+   "ranges": [
+    {
+     "id": "s10:cs:bea~set:rose60@27.50",
+     "shot": 10,
+     "from": 27.375,
+     "to": 27.417,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s11:cs:bea~set:rose60@34.75",
+   "key": "cs|bea~set:rose60",
+   "from": 34.833,
+   "to": 34.875,
+   "shots": [
+    11
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "left foot / rose60 @(-3.1,0.0,0.1) 1.9 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 11.3,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/050-s11-34.83.jpg",
+   "stillT": 34.8333,
+   "ranges": [
+    {
+     "id": "s11:cs:bea~set:rose60@34.75",
+     "shot": 11,
+     "from": 34.833,
+     "to": 34.875,
+     "depthCm": 1.9,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s12:self:pip~pip@38.75",
+   "key": "own|pip~pip",
+   "from": 38.758,
+   "to": 39.167,
+   "shots": [
+    12,
+    13
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left hand / torso 3.9 cm",
+    "left forearm / torso 3.2 cm",
+    "left hand / left thigh 2.5 cm",
+    "left thigh / right thigh 1.8 cm",
+    "left shin / right thigh 1.8 cm"
+   ],
+   "depthCm": 3.9,
+   "peakPx1080": 12.2,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/046-s12-38.78.jpg",
+   "stillT": 38.7833,
+   "ranges": [
+    {
+     "id": "s12:self:pip~pip@38.75",
+     "shot": 12,
+     "from": 38.758,
+     "to": 38.849,
+     "depthCm": 3.9,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s13:self:pip~pip@39.00",
+     "shot": 13,
+     "from": 39.073,
+     "to": 39.167,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s14:self:nico~nico@47.00",
+   "key": "own|nico~nico",
+   "from": 47.052,
+   "to": 47.167,
+   "shots": [
+    14
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "right forearm",
+   "b": "nico",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 3.8 cm"
+   ],
+   "depthCm": 3.8,
+   "peakPx1080": 26.2,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/047-s14-47.08.jpg",
+   "stillT": 47.0833,
+   "ranges": [
+    {
+     "id": "s14:self:nico~nico@47.00",
+     "shot": 14,
+     "from": 47.052,
+     "to": 47.167,
+     "depthCm": 3.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s16:acc:ama~ama@53.75",
+   "key": "own|ama~ama",
+   "from": 53.833,
+   "to": 53.875,
+   "shots": [
+    16
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right foot",
+   "b": "ama",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 1.5 cm",
+    "left foot / right foot 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 9.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/059-s16-53.83.jpg",
+   "stillT": 53.8333,
+   "ranges": [
+    {
+     "id": "s16:acc:ama~ama@53.75",
+     "shot": 16,
+     "from": 53.833,
+     "to": 53.875,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s25:self:teo~teo@83.50",
+   "key": "own|teo~teo",
+   "from": 83.542,
+   "to": 85.667,
+   "shots": [
+    25
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "teo",
+   "bPart": "left forearm",
+   "parts": [
+    "head / left forearm 3.0 cm",
+    "left forearm / head 2.0 cm",
+    "head / left hand 1.9 cm",
+    "left hand / head 1.8 cm"
+   ],
+   "depthCm": 3,
+   "peakPx1080": 20.5,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/048-s25-83.75.jpg",
+   "stillT": 83.75,
+   "ranges": [
+    {
+     "id": "s25:self:teo~teo@83.50",
+     "shot": 25,
+     "from": 83.542,
+     "to": 85.667,
+     "depthCm": 3,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s35:acc:teo~teo@122.25",
+   "key": "own|teo~teo",
+   "from": 122.208,
+   "to": 122.25,
+   "shots": [
+    35
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left shin",
+   "b": "teo",
+   "bPart": "right thigh",
+   "parts": [
+    "left shin / right thigh 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 5.2,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/055-s35-122.21.jpg",
+   "stillT": 122.2083,
+   "ranges": [
+    {
+     "id": "s35:acc:teo~teo@122.25",
+     "shot": 35,
+     "from": 122.208,
+     "to": 122.25,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s35:self:pip~pip@129.50",
+   "key": "own|pip~pip",
+   "from": 129.417,
+   "to": 129.958,
+   "shots": [
+    35
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 4.5,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/056-s35-129.63.jpg",
+   "stillT": 129.625,
+   "ranges": [
+    {
+     "id": "s35:self:pip~pip@129.50",
+     "shot": 35,
+     "from": 129.417,
+     "to": 129.958,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "s1:self:nico~nico@0.00",
+   "shot": 1,
+   "from": 0,
+   "to": 0.542,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "left forearm",
+   "b": "nico",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_shirt"
+   ],
+   "depthCm": 2.2,
+   "peakT": 0.5,
+   "peakPx1080": 5.6,
+   "frames": 13,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 0.5,
+   "stillP": [
+    -5.1832,
+    0.4675,
+    0.8626
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/001-s1-0.50.jpg"
+  },
+  {
+   "id": "s1:cs:granny~set:rose60@0.00",
+   "shot": 1,
+   "from": 0,
+   "to": 3.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 0.9583,
+   "peakPx1080": 4.7,
+   "frames": 246,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 2,
+   "checkedFrames": 7,
+   "stillT": 0.6667,
+   "stillP": [
+    -3.2892,
+    0.12,
+    -1.2292
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "low",
+   "stillOfFault": "stills/002-s2-6.92.jpg"
+  },
+  {
+   "id": "s2:cs:granny~set:rose60@3.50",
+   "shot": 2,
+   "from": 3.417,
+   "to": 7.208,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 6.9167,
+   "peakPx1080": 5.2,
+   "frames": 273,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 6.9167,
+   "stillP": [
+    -3.2617,
+    0.12,
+    -1.4101
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "still": "stills/002-s2-6.92.jpg"
+  },
+  {
+   "id": "s2:acc:bea~bea:m_Leftarm@7.00",
+   "shot": 2,
+   "from": 6.875,
+   "to": 6.958,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Leftarm"
+   ],
+   "depthCm": 1.7,
+   "peakT": 6.875,
+   "peakPx1080": 3.8,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 6.875,
+   "stillP": [
+    -2.3303,
+    0.7225,
+    -0.2249
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/003-s2-6.88.jpg"
+  },
+  {
+   "id": "s5:cc:bea~nico@12.75",
+   "shot": 5,
+   "from": 12.792,
+   "to": 16,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [],
+   "a": "nico",
+   "aPart": "head",
+   "b": "bea",
+   "bPart": "right forearm",
+   "parts": [
+    "nico head / bea right forearm 2.7 cm",
+    "bea right forearm / nico head 1.8 cm"
+   ],
+   "meshes": [
+    "m_Leftrim / m_Rightarm",
+    "m_nose / m_Rightarm",
+    "m_Rightarm / m_head",
+    "m_mouth_inside / m_Righthand",
+    "m_mouth_inside / m_Rightarm"
+   ],
+   "depthCm": 2.7,
+   "peakT": 13.625,
+   "peakPx1080": 7.5,
+   "frames": 115,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 13.625,
+   "stillP": [
+    -2.7197,
+    0.8394,
+    0.2412
+   ],
+   "peakVisibleCm": 2.7,
+   "severity": "low",
+   "still": "stills/004-s5-13.63.jpg"
+  },
+  {
+   "id": "s5:cs:granny~set:rose60@12.75",
+   "shot": 5,
+   "from": 12.792,
+   "to": 16,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 12.9167,
+   "peakPx1080": 4.7,
+   "frames": 231,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 15.9583,
+   "stillP": [
+    -3.2372,
+    0.12,
+    -1.4348
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "low",
+   "still": "stills/005-s5-15.96.jpg"
+  },
+  {
+   "id": "s6:cc:ama~pip@16.00",
+   "shot": 6,
+   "from": 16,
+   "to": 16.097,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "right hand",
+   "parts": [
+    "pip left forearm / ama right hand 2.0 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Righthand",
+    "m_Leftarm / m_Righthand"
+   ],
+   "depthCm": 2,
+   "peakT": 16.0417,
+   "peakPx1080": 14.7,
+   "frames": 2,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 16.0417,
+   "stillP": [
+    -0.6704,
+    0.5188,
+    -0.9296
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/006-s6-16.04.jpg"
+  },
+  {
+   "id": "s7:cs:ama~set:rose60@20.75",
+   "shot": 7,
+   "from": 20.833,
+   "to": 20.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.6,0.5,-0.7)",
+   "parts": [
+    "right hand / rose60 @(-0.6,0.5,-0.7) 2.7 cm",
+    "right hand / rose60 @(-0.5,0.4,-0.7) 2.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 2.7,
+   "peakT": 20.875,
+   "peakPx1080": 23.1,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 20.875,
+   "stillP": [
+    -0.5352,
+    0.4768,
+    -0.734
+   ],
+   "peakVisibleCm": 2.7,
+   "severity": "medium",
+   "still": "stills/007-s7-20.88.jpg"
+  },
+  {
+   "id": "s7:cs:pip~set:rose60@21.25",
+   "shot": 7,
+   "from": 21.292,
+   "to": 21.875,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.6,0.1,-0.7)",
+   "parts": [
+    "left hand / rose60 @(-0.6,0.1,-0.7) 1.8 cm",
+    "left hand / rose60 @(-0.6,0.2,-0.8) 1.8 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -"
+   ],
+   "depthCm": 1.8,
+   "peakT": 21.8333,
+   "peakPx1080": 14,
+   "frames": 14,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 6,
+   "stillT": 21.4583,
+   "stillP": [
+    -0.5569,
+    0.1659,
+    -0.8037
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/008-s7-21.46.jpg"
+  },
+  {
+   "id": "s8:cs:pip~set:rose60@22.00",
+   "shot": 8,
+   "from": 21.875,
+   "to": 22.625,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.6,0.1,-0.7)",
+   "parts": [
+    "left hand / rose60 @(-0.6,0.1,-0.7) 2.2 cm",
+    "right hand / rose60 @(-0.7,0.6,-0.8) 1.6 cm",
+    "left hand / rose60 @(-0.6,0.2,-0.8) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -",
+    "m_Righthand / -"
+   ],
+   "depthCm": 2.2,
+   "peakT": 21.875,
+   "peakPx1080": 6.9,
+   "frames": 8,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 2,
+   "stillT": 22.5833,
+   "stillP": [
+    -0.6857,
+    0.5441,
+    -0.8415
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "stillOfFault": "stills/008-s7-21.46.jpg"
+  },
+  {
+   "id": "s8:cs:ama~set:rose60@22.00",
+   "shot": 8,
+   "from": 21.958,
+   "to": 23.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.5,0.8,-0.7)",
+   "parts": [
+    "right hand / rose60 @(-0.5,0.8,-0.7) 1.9 cm",
+    "right hand / rose60 @(-0.6,0.7,-0.7) 1.9 cm",
+    "right hand / rose60 @(-0.5,0.6,-0.7) 1.8 cm",
+    "right hand / rose60 @(-0.5,0.7,-0.7) 1.8 cm",
+    "right hand / rose60 @(-0.6,0.6,-0.7) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.9,
+   "peakT": 23.375,
+   "peakPx1080": 9.4,
+   "frames": 45,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 23.375,
+   "stillP": [
+    -0.4705,
+    0.7011,
+    -0.7012
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "medium",
+   "still": "stills/009-s8-23.38.jpg"
+  },
+  {
+   "id": "s8:cc:bea~nico@22.00",
+   "shot": 8,
+   "from": 22.083,
+   "to": 23.167,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "head",
+   "b": "bea",
+   "bPart": "right forearm",
+   "parts": [
+    "nico head / bea right forearm 2.4 cm"
+   ],
+   "meshes": [
+    "m_Leftrim / m_Rightarm",
+    "m_Leftrim / m_Righthand",
+    "m_bridge / m_Righthand",
+    "m_bridge / m_Rightarm",
+    "m_mouth_inside / m_Rightarm"
+   ],
+   "depthCm": 2.4,
+   "peakT": 22.4583,
+   "peakPx1080": 8.5,
+   "frames": 15,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 22.4583,
+   "stillP": [
+    -2.7271,
+    0.7837,
+    0.221
+   ],
+   "peakVisibleCm": 2.4,
+   "severity": "medium",
+   "still": "stills/010-s8-22.46.jpg"
+  },
+  {
+   "id": "s8:acc:bea~bea:m_Leftarm@23.00",
+   "shot": 8,
+   "from": 23.083,
+   "to": 23.125,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.6 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Leftarm"
+   ],
+   "depthCm": 1.6,
+   "peakT": 23.0833,
+   "peakPx1080": 5.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 23.0833,
+   "stillP": [
+    -2.3485,
+    0.6917,
+    -0.1933
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/011-s8-23.08.jpg"
+  },
+  {
+   "id": "s10:cs:ama~set:rose60@26.00",
+   "shot": 10,
+   "from": 26,
+   "to": 31.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-1.2,0.5,-1.1)",
+   "parts": [
+    "right forearm / rose60 @(-1.2,0.5,-1.1) 2.0 cm",
+    "right forearm / rose60 @(-1.2,0.5,-1.0) 1.9 cm",
+    "right forearm / rose60 @(-1.1,0.5,-1.1) 1.6 cm",
+    "right forearm / rose60 @(-1.1,0.5,-1.2) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 2,
+   "peakT": 29.5833,
+   "peakPx1080": 6.1,
+   "frames": 140,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 29.5833,
+   "stillP": [
+    -1.1343,
+    0.4211,
+    -1.0672
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/012-s10-29.58.jpg"
+  },
+  {
+   "id": "s10:cs:granny~set:rose60@26.00",
+   "shot": 10,
+   "from": 26,
+   "to": 31.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 27.875,
+   "peakPx1080": 6.3,
+   "frames": 420,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 27.875,
+   "stillP": [
+    -3.2617,
+    0.12,
+    -1.4101
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "still": "stills/013-s10-27.88.jpg"
+  },
+  {
+   "id": "s10:self:pip~pip@26.25",
+   "shot": 10,
+   "from": 26.344,
+   "to": 26.448,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left foot",
+   "b": "pip",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 3.1 cm",
+    "right shin / left foot 2.9 cm",
+    "right foot / left foot 2.6 cm"
+   ],
+   "meshes": [
+    "m_Leftsole / m_Rightfoot",
+    "m_Leftfoot / m_Rightfoot",
+    "m_Rightfoot / m_Leftfoot",
+    "m_Rightleg / m_Leftfoot",
+    "m_Rightsandalbuckle / m_Leftfoot",
+    "m_Rightanklestrap / m_Leftfoot"
+   ],
+   "depthCm": 3.1,
+   "peakT": 26.375,
+   "peakPx1080": 12.2,
+   "frames": 3,
+   "subFrames": 18,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 26.375,
+   "stillP": [
+    -0.0912,
+    0.0491,
+    -0.7598
+   ],
+   "peakVisibleCm": 3.1,
+   "severity": "low",
+   "still": "stills/014-s10-26.38.jpg"
+  },
+  {
+   "id": "s10:cs:teo~set:rose60@26.75",
+   "shot": 10,
+   "from": 26.625,
+   "to": 31.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-1.2,0.6,-0.5)",
+   "parts": [
+    "right hand / rose60 @(-1.2,0.6,-0.5) 1.7 cm",
+    "right hand / rose60 @(-1.3,0.6,-0.5) 1.7 cm",
+    "right hand / rose60 @(-1.1,0.6,-0.7) 1.7 cm",
+    "right hand / rose60 @(-1.2,0.6,-0.6) 1.7 cm",
+    "right hand / rose60 @(-0.9,0.6,-0.7) 1.7 cm",
+    "right hand / rose60 @(-0.9,0.5,-0.7) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 29.375,
+   "peakPx1080": 5.9,
+   "frames": 111,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 29.375,
+   "stillP": [
+    -1.1959,
+    0.5208,
+    -0.5558
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/015-s10-29.38.jpg"
+  },
+  {
+   "id": "s10:cs:pip~set:rose60@27.25",
+   "shot": 10,
+   "from": 27.125,
+   "to": 28.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.7,0.5,-0.2)",
+   "parts": [
+    "right forearm / rose60 @(-0.7,0.5,-0.2) 1.6 cm",
+    "right forearm / rose60 @(-1.1,0.5,-0.2) 1.6 cm",
+    "right forearm / rose60 @(-0.7,0.5,-0.3) 1.5 cm",
+    "right forearm / rose60 @(-0.6,0.5,-0.4) 1.5 cm",
+    "right forearm / rose60 @(-0.8,0.5,-0.1) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.6,
+   "peakT": 27.5417,
+   "peakPx1080": 6.6,
+   "frames": 8,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 27.5417,
+   "stillP": [
+    -0.6663,
+    0.3537,
+    -0.2621
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/016-s10-27.54.jpg"
+  },
+  {
+   "id": "s10:self:bea~bea@31.00",
+   "shot": 10,
+   "from": 31,
+   "to": 31.208,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "bea",
+   "aPart": "right forearm",
+   "b": "bea",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.7 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_suit"
+   ],
+   "depthCm": 1.7,
+   "peakT": 31.1667,
+   "peakPx1080": 4.5,
+   "frames": 5,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 31.1667,
+   "stillP": [
+    -3.1449,
+    0.848,
+    0.5844
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/017-s10-31.17.jpg"
+  },
+  {
+   "id": "s10:cs:pip~set:rose60@31.25",
+   "shot": 10,
+   "from": 31.292,
+   "to": 31.708,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-2.6,0.4,0.7)",
+   "parts": [
+    "right forearm / rose60 @(-2.6,0.4,0.7) 1.8 cm",
+    "right forearm / rose60 @(-2.6,0.4,0.6) 1.7 cm",
+    "right forearm / rose60 @(-2.6,0.5,0.7) 1.5 cm",
+    "right forearm / rose60 @(-2.6,0.5,0.5) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.8,
+   "peakT": 31.5833,
+   "peakPx1080": 5.4,
+   "frames": 7,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 31.5833,
+   "stillP": [
+    -2.5874,
+    0.3459,
+    0.6045
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "low",
+   "stillOfFault": "stills/018-s11-33.50.jpg"
+  },
+  {
+   "id": "s11:self:pip~pip@31.75",
+   "shot": 11,
+   "from": 31.833,
+   "to": 32.083,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.2 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_tee"
+   ],
+   "depthCm": 2.2,
+   "peakT": 31.875,
+   "peakPx1080": 17.8,
+   "frames": 6,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 31.875,
+   "stillP": [
+    -2.538,
+    0.4314,
+    0.6115
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "medium",
+   "still": "stills/019-s11-31.88.jpg"
+  },
+  {
+   "id": "s11:cs:pip~set:rose60@32.75",
+   "shot": 11,
+   "from": 32.708,
+   "to": 33.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-2.2,0.5,0.5)",
+   "parts": [
+    "right forearm / rose60 @(-2.2,0.5,0.5) 1.8 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.6) 1.7 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.7) 1.7 cm",
+    "right forearm / rose60 @(-2.2,0.5,0.4) 1.7 cm",
+    "right forearm / rose60 @(-2.1,0.5,0.5) 1.6 cm",
+    "right forearm / rose60 @(-2.1,0.5,0.4) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.8,
+   "peakT": 33.5,
+   "peakPx1080": 14.9,
+   "frames": 29,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 33.5,
+   "stillP": [
+    -2.2425,
+    0.357,
+    0.5108
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "medium",
+   "still": "stills/018-s11-33.50.jpg"
+  },
+  {
+   "id": "s11:self:pip~pip@33.50",
+   "shot": 11,
+   "from": 33.5,
+   "to": 33.729,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 5.2 cm",
+    "left hand / torso 4.9 cm",
+    "left hand / left thigh 2.5 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_tee",
+    "m_Lefthand / m_g_pina",
+    "m_Leftarm / m_g_pina",
+    "m_Lefthand / m_hips",
+    "m_Lefthand / m_Leftleg",
+    "m_Lefthand / m_g_tee"
+   ],
+   "depthCm": 5.2,
+   "peakT": 33.5833,
+   "peakPx1080": 19.1,
+   "frames": 11,
+   "subFrames": 19,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 33.6875,
+   "stillP": [
+    -2.4881,
+    0.3659,
+    0.6052
+   ],
+   "peakVisibleCm": 2.3,
+   "severity": "medium",
+   "still": "stills/020-s11-33.69.jpg"
+  },
+  {
+   "id": "s12:cs:ama~set:rose60@35.50",
+   "shot": 12,
+   "from": 35.417,
+   "to": 39,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.4,0.5,-0.8)",
+   "parts": [
+    "right forearm / rose60 @(-0.4,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(0.1,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.1,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.6,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(-0.5,0.5,-0.8) 2.0 cm",
+    "right forearm / rose60 @(0.3,0.5,-0.7) 2.0 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 2,
+   "peakT": 36.2917,
+   "peakPx1080": 6.9,
+   "frames": 86,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 36.2917,
+   "stillP": [
+    -0.4351,
+    0.435,
+    -0.8238
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "stillOfFault": "stills/021-s13-39.00.jpg"
+  },
+  {
+   "id": "s12:cs:granny~set:rose60@35.50",
+   "shot": 12,
+   "from": 35.417,
+   "to": 39,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 36.8333,
+   "peakPx1080": 5.6,
+   "frames": 258,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 36.8333,
+   "stillP": [
+    -3.2617,
+    0.12,
+    -1.4101
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "stillOfFault": "stills/013-s10-27.88.jpg"
+  },
+  {
+   "id": "s12:acc:bea~bea:m_Leftarm@36.00",
+   "shot": 12,
+   "from": 35.917,
+   "to": 36,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Leftarm"
+   ],
+   "depthCm": 1.7,
+   "peakT": 35.9583,
+   "peakPx1080": 3.7,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 35.9583,
+   "stillP": [
+    -3.0358,
+    0.734,
+    -0.5524
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/022-s12-35.96.jpg"
+  },
+  {
+   "id": "s12:cs:pip~set:rose60@36.25",
+   "shot": 12,
+   "from": 36.167,
+   "to": 36.208,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-1.1,0.5,-0.5)",
+   "parts": [
+    "right forearm / rose60 @(-1.1,0.5,-0.5) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.5,
+   "peakT": 36.1667,
+   "peakPx1080": 4.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 36.1667,
+   "stillP": [
+    -1.1675,
+    0.3667,
+    -0.4363
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "low",
+   "still": "stills/023-s12-36.17.jpg"
+  },
+  {
+   "id": "s12:self:ama~ama@38.50",
+   "shot": 12,
+   "from": 38.391,
+   "to": 38.625,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right foot",
+   "b": "ama",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 3.8 cm",
+    "left foot / right foot 3.4 cm",
+    "left thigh / right thigh 3.4 cm",
+    "left shin / right thigh 3.3 cm",
+    "right thigh / left thigh 3.1 cm",
+    "left shin / right shin 2.2 cm"
+   ],
+   "meshes": [
+    "m_Rightfoot / m_Leftfoot",
+    "m_Leftfoot / m_Rightfoot",
+    "m_g_Rightleg57 / m_Leftfoot",
+    "m_Leftshaft / m_g_Rightleg57",
+    "m_g_Rightleg57 / m_g_Leftleg57",
+    "m_Leftwelt / m_Rightfoot"
+   ],
+   "depthCm": 3.8,
+   "peakT": 38.401,
+   "peakPx1080": 14.5,
+   "frames": 15,
+   "subFrames": 24,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 38.401,
+   "stillP": [
+    0.1756,
+    0.0892,
+    -0.9782
+   ],
+   "peakVisibleCm": 3.8,
+   "severity": "low",
+   "still": "stills/024-s12-38.40.jpg"
+  },
+  {
+   "id": "s12:acc:ama~ama@38.50",
+   "shot": 12,
+   "from": 38.396,
+   "to": 38.458,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right shin",
+   "b": "ama",
+   "bPart": "left foot",
+   "parts": [
+    "right shin / left foot 3.4 cm",
+    "left shin / right shin 2.1 cm",
+    "left foot / right foot 1.5 cm"
+   ],
+   "meshes": [
+    "m_Rightshoeroll / m_Leftfoot",
+    "m_Leftshoeroll / m_g_Rightleg57",
+    "m_Leftsole / m_Righttoecap"
+   ],
+   "depthCm": 3.4,
+   "peakT": 38.401,
+   "peakPx1080": 13,
+   "frames": 1,
+   "subFrames": 3,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "garment shell over own body: shoeroll drapes on the foot",
+    "maxDepthCm": 3,
+    "source": "manifest"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 38.401,
+   "stillP": [
+    0.154,
+    0.0876,
+    -1.0066
+   ],
+   "peakVisibleCm": 3.4,
+   "severity": "low",
+   "stillOfFault": "stills/024-s12-38.40.jpg"
+  },
+  {
+   "id": "s12:cs:pip~set:rose60@38.75",
+   "shot": 12,
+   "from": 38.833,
+   "to": 39,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.2,0.4,-1.3)",
+   "parts": [
+    "right forearm / rose60 @(-0.2,0.4,-1.3) 1.9 cm",
+    "right forearm / rose60 @(-0.1,0.5,-1.3) 1.8 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.9,
+   "peakT": 38.875,
+   "peakPx1080": 6.1,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 38.875,
+   "stillP": [
+    -0.2022,
+    0.3351,
+    -1.3062
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/025-s12-38.88.jpg"
+  },
+  {
+   "id": "s13:acc:nico~nico@39.00",
+   "shot": 13,
+   "from": 39,
+   "to": 39.083,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "nico",
+   "aPart": "left foot",
+   "b": "nico",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 1.7 cm"
+   ],
+   "meshes": [
+    "m_Leftsole / m_Righttoecap"
+   ],
+   "depthCm": 1.7,
+   "peakT": 39,
+   "peakPx1080": 9.1,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39,
+   "stillP": [
+    -0.9107,
+    0.0541,
+    -1.4735
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "stillOfFault": "stills/026-s13-39.08.jpg"
+  },
+  {
+   "id": "s13:cs:ama~set:rose60@39.00",
+   "shot": 13,
+   "from": 39,
+   "to": 39.25,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "set",
+   "bPart": "rose60 @(-0.2,0.6,-0.7)",
+   "parts": [
+    "right forearm / rose60 @(-0.2,0.6,-0.7) 1.9 cm",
+    "right forearm / rose60 @(-0.2,0.6,-0.6) 1.9 cm",
+    "right forearm / rose60 @(-0.2,0.5,-0.6) 1.8 cm",
+    "right forearm / rose60 @(-0.3,0.5,-0.6) 1.7 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.9,
+   "peakT": 39,
+   "peakPx1080": 13.4,
+   "frames": 6,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39,
+   "stillP": [
+    -0.1306,
+    0.4466,
+    -0.6919
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/021-s13-39.00.jpg"
+  },
+  {
+   "id": "s13:self:nico~nico@39.00",
+   "shot": 13,
+   "from": 39.083,
+   "to": 39.125,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "left thigh",
+   "b": "nico",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 1.8 cm",
+    "left shin / right thigh 1.8 cm"
+   ],
+   "meshes": [
+    "m_Leftleg / m_Rightleg"
+   ],
+   "depthCm": 1.8,
+   "peakT": 39.0833,
+   "peakPx1080": 9.9,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39.0833,
+   "stillP": [
+    -0.8916,
+    0.116,
+    -1.4698
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "low",
+   "still": "stills/026-s13-39.08.jpg"
+  },
+  {
+   "id": "s15:cs:granny~set:rose60@47.50",
+   "shot": 15,
+   "from": 47.417,
+   "to": 51.625,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 48.8333,
+   "peakPx1080": 8.1,
+   "frames": 303,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 48.8333,
+   "stillP": [
+    -3.2749,
+    0.12,
+    -1.3279
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "medium",
+   "still": "stills/027-s15-48.83.jpg"
+  },
+  {
+   "id": "s15:acc:ama~ama:m_Leftshaft@47.50",
+   "shot": 15,
+   "from": 47.5,
+   "to": 47.708,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left foot",
+   "b": "ama",
+   "bPart": "m_Leftshaft",
+   "parts": [
+    "left foot / m_Leftshaft 3.3 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / m_Leftshaft"
+   ],
+   "depthCm": 3.3,
+   "peakT": 47.625,
+   "peakPx1080": 13.1,
+   "frames": 5,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "garment shell over own body: shaft drapes on the foot",
+    "maxDepthCm": 3,
+    "source": "manifest"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 47.5,
+   "stillP": [
+    -0.1857,
+    0.1563,
+    -0.5972
+   ],
+   "peakVisibleCm": 3,
+   "severity": "low",
+   "still": "stills/028-s15-47.50.jpg"
+  },
+  {
+   "id": "s15:self:pip~pip@49.00",
+   "shot": 15,
+   "from": 49,
+   "to": 49.708,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.1 cm",
+    "left forearm / torso 1.7 cm",
+    "left thigh / right foot 1.6 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_tee",
+    "m_Leftarm / m_g_tee",
+    "m_g_pina / m_Rightfoot"
+   ],
+   "depthCm": 2.1,
+   "peakT": 49.5417,
+   "peakPx1080": 6.9,
+   "frames": 9,
+   "subFrames": 4,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.5417,
+   "stillP": [
+    -0.3416,
+    0.1432,
+    -1.4916
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "low",
+   "stillOfFault": "stills/029-s15-49.33.jpg"
+  },
+  {
+   "id": "s15:self:ama~ama@49.00",
+   "shot": 15,
+   "from": 49.063,
+   "to": 49.479,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm",
+    "right forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_tunic",
+    "m_Rightarm / m_g_tunic"
+   ],
+   "depthCm": 2.2,
+   "peakT": 49.1667,
+   "peakPx1080": 8.8,
+   "frames": 7,
+   "subFrames": 9,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.1667,
+   "stillP": [
+    0.3233,
+    0.4658,
+    -1.0113
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/030-s15-49.17.jpg"
+  },
+  {
+   "id": "s15:acc:pip~pip:m_g_pina@49.25",
+   "shot": 15,
+   "from": 49.333,
+   "to": 49.375,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right thigh",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "parts": [
+    "right thigh / m_g_pina 3.5 cm",
+    "torso / m_g_pina 3.5 cm"
+   ],
+   "meshes": [
+    "m_hips / m_g_pina"
+   ],
+   "depthCm": 3.5,
+   "peakT": 49.3333,
+   "peakPx1080": 11.6,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "garment shell over own body: m_g_pina drapes on the torso",
+    "maxDepthCm": 3.5,
+    "source": "manifest"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 2,
+   "stillT": 49.3333,
+   "stillP": [
+    -0.2877,
+    0.0728,
+    -1.4753
+   ],
+   "peakVisibleCm": 3.5,
+   "severity": "low",
+   "still": "stills/029-s15-49.33.jpg"
+  },
+  {
+   "id": "s15:acc:pip~pip:m_Leftleg@49.50",
+   "shot": 15,
+   "from": 49.375,
+   "to": 49.5,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left foot",
+   "b": "pip",
+   "bPart": "m_Leftleg",
+   "parts": [
+    "left foot / m_Leftleg 2.3 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / m_Leftleg"
+   ],
+   "depthCm": 2.3,
+   "peakT": 49.4583,
+   "peakPx1080": 7.7,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.4583,
+   "stillP": [
+    -0.2416,
+    0.0474,
+    -1.4232
+   ],
+   "peakVisibleCm": 2.3,
+   "severity": "low",
+   "stillOfFault": "stills/029-s15-49.33.jpg"
+  },
+  {
+   "id": "s15:acc:nico~nico:m_Rightleg@49.50",
+   "shot": 15,
+   "from": 49.417,
+   "to": 49.5,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "nico",
+   "aPart": "right foot",
+   "b": "nico",
+   "bPart": "m_Rightleg",
+   "parts": [
+    "right foot / m_Rightleg 1.9 cm"
+   ],
+   "meshes": [
+    "m_Rightfoot / m_Rightleg"
+   ],
+   "depthCm": 1.9,
+   "peakT": 49.4167,
+   "peakPx1080": 6.2,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.4167,
+   "stillP": [
+    -0.9669,
+    0.0743,
+    -1.4166
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/032-s15-49.42.jpg"
+  },
+  {
+   "id": "s15:acc:teo~teo@49.50",
+   "shot": 15,
+   "from": 49.417,
+   "to": 49.85,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left thigh",
+   "b": "teo",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 2.9 cm",
+    "left shin / right thigh 2.9 cm",
+    "right thigh / left thigh 2.0 cm",
+    "left foot / right thigh 1.8 cm"
+   ],
+   "meshes": [
+    "m_Leftleg / m_g_Rightshort60",
+    "m_g_Leftshort60 / m_g_Rightshort60",
+    "m_g_Rightshort60 / m_g_Leftshort60",
+    "m_Leftshaft / m_g_Rightshort60",
+    "m_Leftshoeroll / m_g_Rightshort60",
+    "m_g_Leftshort60 / m_Rightleg"
+   ],
+   "depthCm": 2.9,
+   "peakT": 49.7917,
+   "peakPx1080": 9.9,
+   "frames": 25,
+   "subFrames": 14,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.7917,
+   "stillP": [
+    -1.3244,
+    0.0489,
+    -1.0294
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "still": "stills/031-s15-49.79.jpg"
+  },
+  {
+   "id": "s15:self:nico~nico@49.75",
+   "shot": 15,
+   "from": 49.667,
+   "to": 49.756,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "left thigh",
+   "b": "nico",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 2.0 cm",
+    "left shin / right thigh 1.9 cm",
+    "left shin / right foot 1.8 cm",
+    "left thigh / right foot 1.7 cm"
+   ],
+   "meshes": [
+    "m_Leftleg / m_hips",
+    "m_Leftleg / m_Rightfoot"
+   ],
+   "depthCm": 2,
+   "peakT": 49.7083,
+   "peakPx1080": 6.1,
+   "frames": 8,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 49.7083,
+   "stillP": [
+    -0.9356,
+    0.062,
+    -1.495
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "stillOfFault": "stills/032-s15-49.42.jpg"
+  },
+  {
+   "id": "s16:self:ama~ama@51.75",
+   "shot": 16,
+   "from": 51.667,
+   "to": 52.167,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.6 cm",
+    "left forearm / torso 2.6 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_tunic",
+    "m_Leftarm / m_g_tunic"
+   ],
+   "depthCm": 2.6,
+   "peakT": 51.875,
+   "peakPx1080": 17,
+   "frames": 21,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 51.875,
+   "stillP": [
+    0.1094,
+    0.4664,
+    -0.9958
+   ],
+   "peakVisibleCm": 2.6,
+   "severity": "medium",
+   "still": "stills/033-s16-51.88.jpg"
+  },
+  {
+   "id": "s16:self:nico~nico@52.50",
+   "shot": 16,
+   "from": 52.444,
+   "to": 53.021,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 3.6 cm",
+    "head / right hand 2.0 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_head",
+    "m_RightCheek / m_Righthand",
+    "m_head / m_Righthand",
+    "m_Righttemple / m_Righthand",
+    "m_lock0 / m_Righthand"
+   ],
+   "depthCm": 3.6,
+   "peakT": 52.5,
+   "peakPx1080": 23,
+   "frames": 22,
+   "subFrames": 13,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 52.5,
+   "stillP": [
+    -1.0553,
+    0.8689,
+    -1.3168
+   ],
+   "peakVisibleCm": 3.6,
+   "severity": "medium",
+   "still": "stills/034-s16-52.50.jpg"
+  },
+  {
+   "id": "s19:cs:granny~set:rose60@62.00",
+   "shot": 19,
+   "from": 62,
+   "to": 64.625,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 63.7917,
+   "peakPx1080": 10.9,
+   "frames": 189,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 64.5833,
+   "stillP": [
+    -3.1734,
+    0.12,
+    -1.487
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "medium",
+   "still": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s21:cs:granny~set:rose60@67.50",
+   "shot": 21,
+   "from": 67.417,
+   "to": 70.208,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 69.75,
+   "peakPx1080": 8.6,
+   "frames": 201,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 70.1667,
+   "stillP": [
+    -3.2031,
+    0.12,
+    -1.467
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "medium",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s22:cs:granny~set:rose60@70.25",
+   "shot": 22,
+   "from": 70.208,
+   "to": 74.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 72.75,
+   "peakPx1080": 6.7,
+   "frames": 333,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 72.75,
+   "stillP": [
+    -3.2811,
+    0.12,
+    -1.2967
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s23:cs:granny~set:rose60@74.75",
+   "shot": 23,
+   "from": 74.833,
+   "to": 79,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 75.75,
+   "peakPx1080": 9.8,
+   "frames": 300,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 74.8333,
+   "stillP": [
+    -3.0046,
+    0.12,
+    -1.5188
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "medium",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s23:self:teo~teo@78.50",
+   "shot": 23,
+   "from": 78.5,
+   "to": 79,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "teo",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 3.0 cm",
+    "right hand / head 1.9 cm",
+    "head / left hand 1.7 cm",
+    "head / right hand 1.6 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_head",
+    "m_curl1 / m_Righthand",
+    "m_Righthand / m_curl1",
+    "m_head / m_Lefthand",
+    "m_LeftCheek / m_Lefthand"
+   ],
+   "depthCm": 3,
+   "peakT": 78.7083,
+   "peakPx1080": 12.2,
+   "frames": 26,
+   "subFrames": 4,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 78.7083,
+   "stillP": [
+    -1.2128,
+    0.6716,
+    -1.1662
+   ],
+   "peakVisibleCm": 3,
+   "severity": "low",
+   "stillOfFault": "stills/036-s24-79.13.jpg"
+  },
+  {
+   "id": "s23:self:nico~nico@78.75",
+   "shot": 23,
+   "from": 78.625,
+   "to": 78.75,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "nico",
+   "aPart": "left hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 1.9 cm",
+    "right hand / head 1.6 cm",
+    "head / left hand 1.6 cm",
+    "head / right hand 1.5 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_head",
+    "m_Righthand / m_head",
+    "m_lock1 / m_Righthand",
+    "m_head / m_Lefthand"
+   ],
+   "depthCm": 1.9,
+   "peakT": 78.7083,
+   "peakPx1080": 7.2,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 78.7083,
+   "stillP": [
+    -0.8365,
+    0.8174,
+    -1.3914
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "stillOfFault": "stills/037-s24-79.85.jpg"
+  },
+  {
+   "id": "s24:self:teo~teo@79.00",
+   "shot": 24,
+   "from": 79,
+   "to": 79.646,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "teo",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 3.3 cm",
+    "right hand / head 1.9 cm",
+    "head / left hand 1.7 cm",
+    "head / right hand 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_head",
+    "m_curl1 / m_Righthand",
+    "m_head / m_Lefthand",
+    "m_Righthand / m_curl1",
+    "m_LeftEye_white / m_Lefthand",
+    "m_LeftEye_iris / m_Lefthand"
+   ],
+   "depthCm": 3.3,
+   "peakT": 79.125,
+   "peakPx1080": 18.2,
+   "frames": 38,
+   "subFrames": 12,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 79.125,
+   "stillP": [
+    -1.1944,
+    0.6726,
+    -1.1691
+   ],
+   "peakVisibleCm": 3.3,
+   "severity": "medium",
+   "still": "stills/036-s24-79.13.jpg"
+  },
+  {
+   "id": "s24:self:nico~nico@79.50",
+   "shot": 24,
+   "from": 79.375,
+   "to": 79.979,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 5.7 cm",
+    "head / right hand 1.9 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_head",
+    "m_lock0 / m_Righthand",
+    "m_head / m_Righthand",
+    "m_Righttemple / m_Righthand",
+    "m_RightCheek / m_Righthand"
+   ],
+   "depthCm": 5.7,
+   "peakT": 79.8542,
+   "peakPx1080": 29.7,
+   "frames": 11,
+   "subFrames": 17,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 79.8542,
+   "stillP": [
+    -1.1696,
+    0.7762,
+    -1.3994
+   ],
+   "peakVisibleCm": 5.7,
+   "severity": "medium",
+   "still": "stills/037-s24-79.85.jpg"
+  },
+  {
+   "id": "s25:self:nico~nico@86.75",
+   "shot": 25,
+   "from": 86.75,
+   "to": 86.917,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "right hand",
+   "b": "nico",
+   "bPart": "head",
+   "parts": [
+    "right hand / head 1.7 cm",
+    "head / right hand 1.7 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_lock1",
+    "m_lock1 / m_Righthand"
+   ],
+   "depthCm": 1.7,
+   "peakT": 86.8333,
+   "peakPx1080": 11,
+   "frames": 8,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 86.8333,
+   "stillP": [
+    -1.0964,
+    1.0212,
+    -1.3426
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/038-s25-86.83.jpg"
+  },
+  {
+   "id": "s27:cs:granny~set:rose60@90.25",
+   "shot": 27,
+   "from": 90.208,
+   "to": 95.333,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 90.7083,
+   "peakPx1080": 7.2,
+   "frames": 369,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 90.7083,
+   "stillP": [
+    -3.2617,
+    0.12,
+    -1.4101
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "still": "stills/039-s27-90.71.jpg"
+  },
+  {
+   "id": "s27:cc:nico~teo@90.25",
+   "shot": 27,
+   "from": 90.271,
+   "to": 90.375,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "nico",
+   "bPart": "right hand",
+   "parts": [
+    "teo head / nico right hand 2.0 cm",
+    "nico right hand / teo head 1.8 cm"
+   ],
+   "meshes": [
+    "m_curl1 / m_Righthand",
+    "m_Righthand / m_curl1"
+   ],
+   "depthCm": 2,
+   "peakT": 90.3333,
+   "peakPx1080": 6.7,
+   "frames": 4,
+   "subFrames": 6,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 90.3333,
+   "stillP": [
+    -1.1492,
+    0.6034,
+    -1.2311
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/040-s27-90.33.jpg"
+  },
+  {
+   "id": "s32:cs:granny~set:rose60@110.25",
+   "shot": 32,
+   "from": 110.208,
+   "to": 114.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 3.0 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 3,
+   "peakT": 112.9167,
+   "peakPx1080": 6.8,
+   "frames": 333,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 112.9167,
+   "stillP": [
+    -3.264,
+    0.12,
+    -1.4103
+   ],
+   "peakVisibleCm": 3,
+   "severity": "low",
+   "still": "stills/041-s32-112.92.jpg"
+  },
+  {
+   "id": "s33:self:pip~pip@117.00",
+   "shot": 33,
+   "from": 116.958,
+   "to": 117.417,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right foot",
+   "b": "pip",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 3.3 cm",
+    "left foot / right foot 3.2 cm",
+    "right shin / left foot 2.3 cm",
+    "left shin / right foot 1.9 cm",
+    "right forearm / torso 1.6 cm"
+   ],
+   "meshes": [
+    "m_Rightfoot / m_Leftfoot",
+    "m_Rightarm / m_g_tee",
+    "m_Leftfoot / m_Rightfoot",
+    "m_Rightsole / m_Leftfoot",
+    "m_Leftleg / m_Rightfoot",
+    "m_Rightleg / m_Leftfoot"
+   ],
+   "depthCm": 3.3,
+   "peakT": 117.2917,
+   "peakPx1080": 24.3,
+   "frames": 10,
+   "subFrames": 13,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 117.2917,
+   "stillP": [
+    -0.3701,
+    0.0121,
+    -1.4371
+   ],
+   "peakVisibleCm": 3.3,
+   "severity": "medium",
+   "still": "stills/042-s33-117.29.jpg"
+  },
+  {
+   "id": "s34:cs:granny~set:rose60@118.00",
+   "shot": 34,
+   "from": 118,
+   "to": 120,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 118,
+   "peakPx1080": 6.8,
+   "frames": 144,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 2,
+   "stillT": 119.9583,
+   "stillP": [
+    -3.236,
+    0.12,
+    -1.4347
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "low",
+   "still": "stills/043-s34-119.96.jpg"
+  },
+  {
+   "id": "s35:self:teo~teo@120.00",
+   "shot": 35,
+   "from": 120,
+   "to": 120.562,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_jumper"
+   ],
+   "depthCm": 2,
+   "peakT": 120.5,
+   "peakPx1080": 7.6,
+   "frames": 8,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 120.5,
+   "stillP": [
+    -0.8292,
+    0.3578,
+    -0.477
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/044-s35-120.50.jpg"
+  },
+  {
+   "id": "s35:self:ama~ama@120.00",
+   "shot": 35,
+   "from": 120,
+   "to": 120.25,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.3 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_tunic"
+   ],
+   "depthCm": 2.3,
+   "peakT": 120.125,
+   "peakPx1080": 9.1,
+   "frames": 5,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 120.125,
+   "stillP": [
+    -0.4216,
+    0.4385,
+    -0.4641
+   ],
+   "peakVisibleCm": 2.3,
+   "severity": "low",
+   "still": "stills/045-s35-120.13.jpg"
+  },
+  {
+   "id": "s1:self:bea~bea@2.25",
+   "shot": 1,
+   "from": 2.229,
+   "to": 2.292,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "right shin",
+   "b": "bea",
+   "bPart": "left shin",
+   "parts": [
+    "right shin / left shin 1.8 cm"
+   ],
+   "meshes": [
+    "m_g_Rightleg57 / m_g_Leftleg57"
+   ],
+   "depthCm": 1.8,
+   "peakT": 2.2396,
+   "peakPx1080": 4.6,
+   "frames": 1,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 3,
+   "severity": "hidden",
+   "still": "stills/051-s1-2.24.jpg"
+  },
+  {
+   "id": "s2:cs:bea~set:rose60@4.00",
+   "shot": 2,
+   "from": 4.083,
+   "to": 4.125,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.0,0.3)",
+   "parts": [
+    "left foot / rose60 @(-3.5,0.0,0.3) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / -"
+   ],
+   "depthCm": 1.5,
+   "peakT": 4.0833,
+   "peakPx1080": 3.2,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/054-s2-4.88.jpg"
+  },
+  {
+   "id": "s2:cs:bea~set:rose60@5.00",
+   "shot": 2,
+   "from": 4.875,
+   "to": 4.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "left foot / rose60 @(-3.1,0.0,0.1) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / -"
+   ],
+   "depthCm": 1.6,
+   "peakT": 4.875,
+   "peakPx1080": 3.4,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/054-s2-4.88.jpg"
+  },
+  {
+   "id": "s5:cc:ama~pip@16.00",
+   "shot": 5,
+   "from": 15.958,
+   "to": 16,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "right hand",
+   "parts": [
+    "pip left forearm / ama right hand 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Righthand"
+   ],
+   "depthCm": 1.7,
+   "peakT": 15.9583,
+   "peakPx1080": 4.9,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/006-s6-16.04.jpg"
+  },
+  {
+   "id": "s6:cc:ama~teo@16.00",
+   "shot": 6,
+   "from": 16.042,
+   "to": 16.139,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "left hand",
+   "parts": [
+    "teo right forearm / ama left hand 1.7 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_Lefthand"
+   ],
+   "depthCm": 1.7,
+   "peakT": 16.0556,
+   "peakPx1080": 13.5,
+   "frames": 2,
+   "subFrames": 3,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/052-s6-16.06.jpg"
+  },
+  {
+   "id": "s7:cs:teo~set:rose60@21.75",
+   "shot": 7,
+   "from": 21.708,
+   "to": 21.75,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "rose60 @(-0.7,0.6,-0.4)",
+   "parts": [
+    "right hand / rose60 @(-0.7,0.6,-0.4) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.5,
+   "peakT": 21.7083,
+   "peakPx1080": 15.3,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/057-s7-21.71.jpg"
+  },
+  {
+   "id": "s8:cs:granny~set:rose60@22.00",
+   "shot": 8,
+   "from": 21.875,
+   "to": 23.833,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 21.875,
+   "peakPx1080": 6.7,
+   "frames": 141,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "still": "stills/049-s8-21.88.jpg"
+  },
+  {
+   "id": "s9:self:bea~bea@24.00",
+   "shot": 9,
+   "from": 24.069,
+   "to": 24.347,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "bea",
+   "aPart": "right forearm",
+   "b": "bea",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 7.9 cm",
+    "right hand / torso 7.9 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_suit",
+    "m_Rightarm / m_g_belt",
+    "m_Righthand / m_g_suit"
+   ],
+   "depthCm": 7.9,
+   "peakT": 24.1806,
+   "peakPx1080": 114.4,
+   "frames": 11,
+   "subFrames": 22,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden",
+   "stillOfFault": "stills/011-s8-23.08.jpg"
+  },
+  {
+   "id": "s9:acc:bea~bea:m_Leftarm@24.75",
+   "shot": 9,
+   "from": 24.792,
+   "to": 25.5,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left forearm",
+   "b": "bea",
+   "bPart": "m_Leftarm",
+   "parts": [
+    "left forearm / m_Leftarm 1.8 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_Leftarm"
+   ],
+   "depthCm": 1.8,
+   "peakT": 25.4167,
+   "peakPx1080": 28.9,
+   "frames": 17,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden",
+   "stillOfFault": "stills/011-s8-23.08.jpg"
+  },
+  {
+   "id": "s10:self:teo~teo@26.50",
+   "shot": 10,
+   "from": 26.417,
+   "to": 26.5,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_jumper"
+   ],
+   "depthCm": 1.5,
+   "peakT": 26.4167,
+   "peakPx1080": 5.4,
+   "frames": 2,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "still": "stills/058-s10-26.42.jpg"
+  },
+  {
+   "id": "s10:cs:bea~set:rose60@27.50",
+   "shot": 10,
+   "from": 27.375,
+   "to": 27.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "right foot / rose60 @(-3.1,0.0,0.1) 1.7 cm"
+   ],
+   "meshes": [
+    "m_Rightfoot / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 27.375,
+   "peakPx1080": 4.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/053-s10-27.38.jpg"
+  },
+  {
+   "id": "s10:self:pip~pip@31.75",
+   "shot": 10,
+   "from": 31.625,
+   "to": 31.833,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.1 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_tee"
+   ],
+   "depthCm": 2.1,
+   "peakT": 31.7917,
+   "peakPx1080": 6.5,
+   "frames": 5,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "stillOfFault": "stills/019-s11-31.88.jpg"
+  },
+  {
+   "id": "s11:cs:granny~set:rose60@31.75",
+   "shot": 11,
+   "from": 31.833,
+   "to": 35.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 33.875,
+   "peakPx1080": 12.5,
+   "frames": 258,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/013-s10-27.88.jpg"
+  },
+  {
+   "id": "s11:cs:bea~set:rose60@34.75",
+   "shot": 11,
+   "from": 34.833,
+   "to": 34.875,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "bea",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "rose60 @(-3.1,0.0,0.1)",
+   "parts": [
+    "left foot / rose60 @(-3.1,0.0,0.1) 1.9 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / -"
+   ],
+   "depthCm": 1.9,
+   "peakT": 34.8333,
+   "peakPx1080": 11.3,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/050-s11-34.83.jpg"
+  },
+  {
+   "id": "s12:self:pip~pip@38.75",
+   "shot": 12,
+   "from": 38.758,
+   "to": 38.849,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left hand / torso 3.9 cm",
+    "left forearm / torso 3.2 cm",
+    "left hand / left thigh 2.5 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_g_pina",
+    "m_Lefthand / m_hips"
+   ],
+   "depthCm": 3.9,
+   "peakT": 38.7833,
+   "peakPx1080": 12.2,
+   "frames": 3,
+   "subFrames": 13,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/046-s12-38.78.jpg"
+  },
+  {
+   "id": "s13:self:pip~pip@39.00",
+   "shot": 13,
+   "from": 39.073,
+   "to": 39.167,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "pip",
+   "aPart": "left thigh",
+   "b": "pip",
+   "bPart": "right thigh",
+   "parts": [
+    "left thigh / right thigh 1.8 cm",
+    "left shin / right thigh 1.8 cm"
+   ],
+   "meshes": [
+    "m_Leftleg / m_Rightleg"
+   ],
+   "depthCm": 1.8,
+   "peakT": 39.0833,
+   "peakPx1080": 9.9,
+   "frames": 3,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 5,
+   "severity": "hidden",
+   "stillOfFault": "stills/046-s12-38.78.jpg"
+  },
+  {
+   "id": "s14:self:nico~nico@47.00",
+   "shot": 14,
+   "from": 47.052,
+   "to": 47.167,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "nico",
+   "aPart": "right forearm",
+   "b": "nico",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 3.8 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_shirt"
+   ],
+   "depthCm": 3.8,
+   "peakT": 47.0833,
+   "peakPx1080": 26.2,
+   "frames": 2,
+   "subFrames": 6,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/047-s14-47.08.jpg"
+  },
+  {
+   "id": "s15:self:ama~ama@47.50",
+   "shot": 15,
+   "from": 47.5,
+   "to": 47.542,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "ama",
+   "aPart": "left forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.7 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_tunic"
+   ],
+   "depthCm": 1.7,
+   "peakT": 47.5,
+   "peakPx1080": 7.5,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/028-s15-47.50.jpg"
+  },
+  {
+   "id": "s15:self:teo~teo@49.00",
+   "shot": 15,
+   "from": 49.083,
+   "to": 49.125,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_Rightarm / m_g_jumper"
+   ],
+   "depthCm": 1.5,
+   "peakT": 49.0833,
+   "peakPx1080": 5.2,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/031-s15-49.79.jpg"
+  },
+  {
+   "id": "s15:acc:teo~teo:m_Leftleg@49.75",
+   "shot": 15,
+   "from": 49.667,
+   "to": 49.833,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "teo",
+   "aPart": "left foot",
+   "b": "teo",
+   "bPart": "m_Leftleg",
+   "parts": [
+    "left foot / m_Leftleg 2.7 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / m_Leftleg"
+   ],
+   "depthCm": 2.7,
+   "peakT": 49.7917,
+   "peakPx1080": 9,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 5,
+   "severity": "hidden",
+   "stillOfFault": "stills/031-s15-49.79.jpg"
+  },
+  {
+   "id": "s15:acc:nico~nico:m_Leftleg@50.00",
+   "shot": 15,
+   "from": 49.917,
+   "to": 50.042,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "nico",
+   "aPart": "left foot",
+   "b": "nico",
+   "bPart": "m_Leftleg",
+   "parts": [
+    "left foot / m_Leftleg 1.6 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / m_Leftleg"
+   ],
+   "depthCm": 1.6,
+   "peakT": 50,
+   "peakPx1080": 5.1,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "stillOfFault": "stills/032-s15-49.42.jpg"
+  },
+  {
+   "id": "s16:acc:ama~ama@53.75",
+   "shot": 16,
+   "from": 53.833,
+   "to": 53.875,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right foot",
+   "b": "ama",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 1.5 cm",
+    "left foot / right foot 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righttoecap / m_Lefttoecap",
+    "m_Lefttoecap / m_Righttoecap"
+   ],
+   "depthCm": 1.5,
+   "peakT": 53.8333,
+   "peakPx1080": 9.7,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "still": "stills/059-s16-53.83.jpg"
+  },
+  {
+   "id": "s17:cs:granny~set:rose60@54.50",
+   "shot": 17,
+   "from": 54.417,
+   "to": 57,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 54.7917,
+   "peakPx1080": 17.3,
+   "frames": 186,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s18:cs:granny~set:rose60@57.00",
+   "shot": 18,
+   "from": 57,
+   "to": 62,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 60.7917,
+   "peakPx1080": 7.6,
+   "frames": 360,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s20:cs:granny~set:rose60@64.75",
+   "shot": 20,
+   "from": 64.625,
+   "to": 67.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 66.75,
+   "peakPx1080": 8.6,
+   "frames": 201,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/035-s19-64.58.jpg"
+  },
+  {
+   "id": "s25:self:teo~teo@83.50",
+   "shot": 25,
+   "from": 83.542,
+   "to": 85.667,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "teo",
+   "bPart": "left forearm",
+   "parts": [
+    "head / left forearm 3.0 cm",
+    "left forearm / head 2.0 cm",
+    "head / left hand 1.9 cm",
+    "left hand / head 1.8 cm"
+   ],
+   "meshes": [
+    "m_hair / m_Leftarm",
+    "m_curl101 / m_Leftarm",
+    "m_Leftarm / m_curl101",
+    "m_Leftarm / m_curl1",
+    "m_Lefthand / m_curl1",
+    "m_curl1 / m_Lefthand"
+   ],
+   "depthCm": 3,
+   "peakT": 83.75,
+   "peakPx1080": 20.5,
+   "frames": 151,
+   "subFrames": 16,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/048-s25-83.75.jpg"
+  },
+  {
+   "id": "s26:cs:granny~set:rose60@87.25",
+   "shot": 26,
+   "from": 87.208,
+   "to": 90.208,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 87.7083,
+   "peakPx1080": 6.7,
+   "frames": 216,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/039-s27-90.71.jpg"
+  },
+  {
+   "id": "s34:self:teo~teo@120.00",
+   "shot": 34,
+   "from": 119.958,
+   "to": 120,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_jumper"
+   ],
+   "depthCm": 1.5,
+   "peakT": 119.9583,
+   "peakPx1080": 6.9,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/044-s35-120.50.jpg"
+  },
+  {
+   "id": "s35:cs:granny~set:rose60@120.00",
+   "shot": 35,
+   "from": 120,
+   "to": 130,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "granny",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "rose60 @(-3.5,0.1,-0.9)",
+   "parts": [
+    "torso / rose60 @(-3.5,0.1,-0.9) 2.9 cm",
+    "left thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm",
+    "right thigh / rose60 @(-3.5,0.1,-0.9) 2.5 cm"
+   ],
+   "meshes": [
+    "m_g_skirt / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 123.625,
+   "peakPx1080": 8.5,
+   "frames": 720,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/043-s34-119.96.jpg"
+  },
+  {
+   "id": "s35:acc:teo~teo@122.25",
+   "shot": 35,
+   "from": 122.208,
+   "to": 122.25,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left shin",
+   "b": "teo",
+   "bPart": "right thigh",
+   "parts": [
+    "left shin / right thigh 1.6 cm"
+   ],
+   "meshes": [
+    "m_Leftshoeroll / m_g_Rightshort60"
+   ],
+   "depthCm": 1.6,
+   "peakT": 122.2083,
+   "peakPx1080": 5.2,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/055-s35-122.21.jpg"
+  },
+  {
+   "id": "s35:self:pip~pip@129.50",
+   "shot": 35,
+   "from": 129.417,
+   "to": 129.958,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "meshes": [
+    "m_Leftarm / m_g_tee"
+   ],
+   "depthCm": 1.6,
+   "peakT": 129.625,
+   "peakPx1080": 4.5,
+   "frames": 13,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/056-s35-129.63.jpg"
+  }
+ ],
+ "declared": [
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: short60 drapes on the thigh",
+   "a": "nico",
+   "aPart": "thigh",
+   "b": "nico",
+   "bPart": "short60",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3.5,
+   "frames": 98,
+   "deepestCm": 2.8,
+   "pairs": [
+    "nico right thigh / nico m_g_Rightshort60",
+    "nico left thigh / nico m_g_Leftshort60"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: shaft drapes on the foot",
+   "a": "teo",
+   "aPart": "foot",
+   "b": "teo",
+   "bPart": "shaft",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3,
+   "frames": 66,
+   "deepestCm": 2.8,
+   "pairs": [
+    "teo right foot / teo m_Rightshaft",
+    "teo left foot / teo m_Leftshaft"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: shoeroll drapes on the foot",
+   "a": "ama",
+   "aPart": "foot",
+   "b": "ama",
+   "bPart": "shoeroll",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3,
+   "frames": 28,
+   "deepestCm": 3,
+   "pairs": [
+    "ama right shin / ama left foot",
+    "ama left foot / ama m_Leftshoeroll",
+    "ama right foot / ama m_Rightshoeroll"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: shaft drapes on the foot",
+   "a": "ama",
+   "aPart": "foot",
+   "b": "ama",
+   "bPart": "shaft",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3,
+   "frames": 4,
+   "deepestCm": 3,
+   "pairs": [
+    "ama left foot / ama m_Leftshaft"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: shoe shaft over the foot",
+   "a": "nico",
+   "aPart": "foot",
+   "b": "nico",
+   "bPart": "shaft",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3.2,
+   "frames": 15,
+   "deepestCm": 2.8,
+   "pairs": [
+    "nico left foot / nico m_Leftshaft",
+    "nico right foot / nico m_Rightshaft"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: apron drapes on the thigh",
+   "a": "pip",
+   "aPart": "thigh",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3.5,
+   "frames": 3,
+   "deepestCm": 1.9,
+   "pairs": [
+    "pip left thigh / pip right thigh",
+    "pip left thigh / pip m_g_pina"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: m_g_pina drapes on the torso",
+   "a": "pip",
+   "aPart": "torso",
+   "b": "pip",
+   "bPart": "m_g_pina",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 3.5,
+   "frames": 1,
+   "deepestCm": 2,
+   "pairs": [
+    "pip torso / pip m_g_pina"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Nico and Teo hold hands (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "teo",
+   "bPart": "hand|forearm",
+   "from": 80.16,
+   "to": 83.2,
+   "maxDepthCm": 3,
+   "frames": 22,
+   "deepestCm": 2.7,
+   "pairs": [
+    "teo left forearm / nico right hand",
+    "nico right hand / teo left forearm"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 82.7,
+   "to": 86.3,
+   "maxDepthCm": 3,
+   "frames": 45,
+   "deepestCm": 2.8,
+   "pairs": [
+    "pip right forearm / nico left forearm",
+    "nico left forearm / pip right hand",
+    "pip right hand / nico left forearm",
+    "pip right forearm / nico left hand",
+    "nico left hand / pip right forearm"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 82.7,
+   "to": 86.3,
+   "maxDepthCm": 3,
+   "frames": 26,
+   "deepestCm": 2.1,
+   "pairs": [
+    "pip left forearm / ama right hand",
+    "ama right forearm / pip left hand",
+    "ama right forearm / pip left forearm",
+    "pip left forearm / ama right forearm"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "garment shell over own body: m_bib drapes on the torso",
+   "a": "kitten",
+   "aPart": "torso",
+   "b": "kitten",
+   "bPart": "m_bib",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 2,
+   "frames": 24,
+   "deepestCm": 1.8,
+   "pairs": [
+    "kitten torso / kitten m_bib"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Pip and Nico hold hands (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "nico",
+   "bPart": "hand|forearm",
+   "from": 115,
+   "to": 117.3,
+   "maxDepthCm": 3,
+   "frames": 65,
+   "deepestCm": 2.5,
+   "pairs": [
+    "nico left forearm / pip right hand",
+    "pip right forearm / nico left forearm",
+    "pip right forearm / nico left hand",
+    "nico left forearm / pip right forearm",
+    "nico left hand / pip right forearm"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Nico and Teo hold hands (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "teo",
+   "bPart": "hand|forearm",
+   "from": 116.3,
+   "to": 118.5,
+   "maxDepthCm": 3,
+   "frames": 3,
+   "deepestCm": 2.7,
+   "pairs": [
+    "nico right hand / teo left forearm"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Nico and Pip hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "nico",
+   "aPart": "hand|forearm",
+   "b": "pip",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "frames": 15,
+   "deepestCm": 2.1,
+   "pairs": [
+    "pip right forearm / nico left hand"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "Pip and Ama hold hands in the ring (joined hands, the palms meet and the forearms touch at the clasp)",
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "ama",
+   "bPart": "hand|forearm",
+   "from": 120.2,
+   "to": 124.3,
+   "maxDepthCm": 3,
+   "frames": 6,
+   "deepestCm": 1.6,
+   "pairs": [
+    "pip left forearm / ama right hand",
+    "ama right forearm / pip left forearm"
+   ]
+  }
+ ],
+ "blindSpots": [
+  "Morph targets (face shapes, mouth, blinks) are not applied: a finger in a cheek is measured against the neutral face.",
+  "Particles, sprites, lines and see-through effect meshes are not solid (6 ghost, 3 sky, 33 sprites, 2 points, 0 lines).",
+  "A penetration thinner than the sample spacing (vertices 0.6 cm apart, triangle samples 1.2 cm on bodies, 1.5 cm on props and set) that has no sample inside can be missed.",
+  "During a dissolve only the incoming shot is scanned; the outgoing shot is checked in its own frames before the dissolve.",
+  "Visibility uses a depth buffer from the shot camera at 480x270: a clip smaller than about two pixels there can be marked visible or hidden wrongly; stills decide. Hidden findings whose points lie within one pixel of an occluding edge are flagged \"hiddenBehindEdge\".",
+  "Owners outside the camera frustum are not scanned in that frame (they cannot be seen).",
+  "Prop-to-prop pairs and floor contact do not get in-between samples; their depth is checked at every frame only.",
+  "Some fast moments needed more than 8 in-between samples: there the largest step is 7.3 cm, so a penetration up to about 8.8 cm deep could fall between samples."
+ ],
+ "unusedWaivers": []
+}

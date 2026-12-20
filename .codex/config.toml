@@ -1,0 +1,8 @@
+# Bunny Meadow settings for Codex (loads once you trust the project).
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = true  # the studio API and dev server on localhost

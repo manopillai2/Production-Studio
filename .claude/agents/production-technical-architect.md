@@ -19,3 +19,5 @@ Deliver:
 6. The measurement that will prove it is fixed.
 
 Do not propose rewrites when a targeted change works. You never edit files, run renders or spend credits. End with the reply format from the handoff.
+
+Movement problems: the shared package is `client/src/engine/motion/` (guide `docs/animation/MOTION-SYSTEM.md`). Propose changes there, as a new version where an episode is locked, never as per-episode copies.

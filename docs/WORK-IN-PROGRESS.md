@@ -1,4 +1,8 @@
-﻿**19 Dec 2026: MOTION UPGRADE PHASE 0 built** (user approved the roadmap). Shared motion package `client/src/engine/motion/v1/`, parity with ep 64 v2 exact; version locks, local diagnostics, rule 14. No renders, no delivered episode changed. Phase 1 (walking and feet) waits for the user’s approval. Guide: `docs/animation/MOTION-SYSTEM.md`.
+﻿**19 Dec 2026: motion package is now AUTOMATIC for new projects and reworks** (rules, creative director agent, skills, learnings, handoff). See `docs/animation/MOTION-WORKFLOW.md` and `MOTION-CATALOGUE.md`. v2 still awaits visual approval. No episode has used the package yet. Backups: `logs/motion-workflow-backup-2026-12-19/`.
+
+**19 Dec 2026: MOTION UPGRADE v2 (all phases) BUILT, awaiting the user's visual review.** Consolidated video `review/motion-lab/motion-lab-all.mp4`. Stable stays v1. No episode rendered or changed. Limits: `docs/animation/MOTION-SYSTEM.md`.
+
+**19 Dec 2026: MOTION UPGRADE PHASE 0 built** (user approved the roadmap). Shared motion package `client/src/engine/motion/v1/`, parity with ep 64 v2 exact; version locks, local diagnostics, rule 14. No renders, no delivered episode changed. Phase 1 (walking and feet) waits for the user’s approval. Guide: `docs/animation/MOTION-SYSTEM.md`.
 
 **19 Dec 2026: 4K (2160x3840) MADE for the 5 Old MacDonald (ep 62) Shorts** (user: 'Proceed with 4K of those shorts'). `storage/media/shorts/final/Old MacDonald Had a Farm/`; previews in `preview/...-superseded/`. -13.9 to -14.2 LUFS. Not watched in real time. Not published.
 

@@ -49,3 +49,4 @@
 - 19 Dec 2026: user feedback on v5 saved (v4/USER-FEEDBACK-v5.md, 12 items). Builder (spacing, natural hands, gaze, Ama, props 80%, bolsters) + Opus camera redesign running; learnings recorded.
 - 19 Dec 2026: preview-v6 delivered.
 - 19 Dec 2026: 4K made and channel package written; release gate: only self-review/muted viewing open.
+- 19 Dec 2026: 5 Shorts rendered 4K (2160x3840).

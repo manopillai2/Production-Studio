@@ -1,0 +1,299 @@
+{
+ "episode": 61,
+ "status": "FAIL",
+ "partial": "only animals",
+ "required": false,
+ "declaration": {
+  "required": false,
+  "declared": null,
+  "reason": null,
+  "file": null,
+  "newFilm": false
+ },
+ "version": 1,
+ "at": "2026-12-18T00:25:15.448Z",
+ "runtimeS": 79,
+ "adapter": "manger61",
+ "runtime": "node",
+ "stage": "Manger61Stage (Motion Lab cast)",
+ "range": [
+  0,
+  288.91667
+ ],
+ "frames": 6935,
+ "fps": 24,
+ "server": null,
+ "fingerprint": {
+  "tool": "5862912ae0779d8a52e3",
+  "sources": "848074647aa430713170",
+  "shots": "cbffdb7237d085c6e480",
+  "direction": null,
+  "build": null
+ },
+ "counts": {
+  "critical": 0,
+  "high": 1,
+  "medium": 3,
+  "low": 1
+ },
+ "summary": {
+  "status": "FAIL",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 3,
+   "low": 1
+  },
+  "areas": {
+   "animals": {
+    "status": "FAIL",
+    "counts": {
+     "critical": 0,
+     "high": 1,
+     "medium": 3,
+     "low": 1
+    },
+    "line": "animals: FAIL (0 critical, 1 high, 3 medium, 1 low); worst lamb paw-floating 3:05.0-3:06.2: BL hoof 5.1 cm above the floor while standing"
+   }
+  }
+ },
+ "areas": [
+  {
+   "area": "animals",
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 3,
+    "low": 1
+   },
+   "numbers": {
+    "biscuit": {
+     "species": "dog",
+     "footHeightCm": {
+      "FL": {
+       "min": 0,
+       "max": 3
+      },
+      "FR": {
+       "min": 0,
+       "max": 2.3
+      },
+      "BL": {
+       "min": 0,
+       "max": 2.2
+      },
+      "BR": {
+       "min": 0,
+       "max": 3.1
+      }
+     },
+     "breathsPerMin": [
+      24,
+      24,
+      24,
+      26.7,
+      23.2,
+      22.5,
+      22.2,
+      21.8,
+      21.8,
+      21.8,
+      22.2,
+      17.1,
+      16,
+      16
+     ],
+     "silentWindows": 0,
+     "headSpeedMax": 233.7,
+     "reactionsPerMin": 10.12
+    },
+    "pepper": {
+     "species": "cat",
+     "footHeightCm": {
+      "FL": null,
+      "FR": null,
+      "BL": null,
+      "BR": null
+     },
+     "breathsPerMin": [
+      22.2,
+      22.2,
+      21.8,
+      22.2,
+      22.2,
+      25.7,
+      22.2,
+      22.2,
+      21.8,
+      21.8,
+      22.2,
+      22.2,
+      21.8,
+      22.2,
+      21.8
+     ],
+     "silentWindows": 0,
+     "headSpeedMax": 121.8,
+     "reactionsPerMin": 37.4
+    },
+    "cow": {
+     "species": "cow",
+     "footHeightCm": {
+      "FL": {
+       "min": -1.5,
+       "max": -1.4
+      },
+      "FR": {
+       "min": -1.5,
+       "max": -1.4
+      },
+      "BL": {
+       "min": -1.6,
+       "max": -1.6
+      },
+      "BR": {
+       "min": -1.6,
+       "max": -1.6
+      }
+     },
+     "breathsPerMin": [],
+     "silentWindows": 15,
+     "headSpeedMax": 60.8,
+     "reactionsPerMin": 9.38
+    },
+    "lamb": {
+     "species": "sheep",
+     "footHeightCm": {
+      "FL": {
+       "min": -1,
+       "max": 5.1
+      },
+      "FR": {
+       "min": -1,
+       "max": 5.1
+      },
+      "BL": {
+       "min": -0.8,
+       "max": 5.1
+      },
+      "BR": {
+       "min": -0.8,
+       "max": 5.1
+      }
+     },
+     "breathsPerMin": [
+      28.2,
+      28.8,
+      28.8,
+      29.4,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30.6,
+      30.6,
+      28.8,
+      27.7,
+      22.2,
+      22.2
+     ],
+     "silentWindows": 0,
+     "headSpeedMax": 161.7,
+     "reactionsPerMin": 13.56
+    },
+    "baby": {
+     "species": "baby",
+     "breathsPerMin": [
+      32.7,
+      34.3,
+      34.3,
+      34.3,
+      35.1,
+      35.1,
+      34.3,
+      33.5,
+      34.3,
+      34.3,
+      34.3,
+      35.1,
+      34.3
+     ],
+     "silentWindows": 0,
+     "headSpeedMax": 0
+    }
+   },
+   "findings": [
+    {
+     "from": 0,
+     "to": 288.92,
+     "at": "0:00.0-4:48.9",
+     "shot": 0,
+     "who": "cow",
+     "issue": "no-breathing",
+     "severity": "medium",
+     "value": 0,
+     "measured": "no breathing motion (chest/body signal p-p 3.4e-9)",
+     "threshold": "visible breathing at 26-50 breaths/min (cow)",
+     "count": 15
+    },
+    {
+     "from": 35,
+     "to": 41.96,
+     "at": "0:35.0-0:42.0",
+     "shot": 8,
+     "who": "baby",
+     "issue": "doll-still",
+     "severity": "medium",
+     "value": 7,
+     "measured": "no head, face or hand movement for 7 s (breathing only)",
+     "threshold": "small sleeping movements at least every 6 s"
+    },
+    {
+     "from": 100,
+     "to": 120,
+     "at": "1:40.0-2:00.0",
+     "shot": 26,
+     "who": "pepper",
+     "issue": "breath-irregular",
+     "severity": "low",
+     "value": 0.263,
+     "measured": "no steady breathing rhythm (autocorrelation 0.26)",
+     "threshold": "a regular rhythm (autocorrelation >= 0.5)"
+    },
+    {
+     "from": 185.04,
+     "to": 186.21,
+     "at": "3:05.0-3:06.2",
+     "shot": 47,
+     "who": "lamb",
+     "issue": "paw-floating",
+     "severity": "high",
+     "value": 0.0513,
+     "measured": "BL hoof 5.1 cm above the floor while standing",
+     "threshold": "planted feet within 2 cm of the floor",
+     "count": 4
+    },
+    {
+     "from": 186.25,
+     "to": 187.38,
+     "at": "3:06.3-3:07.4",
+     "shot": 47,
+     "who": "lamb",
+     "issue": "walk-support",
+     "severity": "medium",
+     "value": 0,
+     "measured": "fewer than 2 feet on the floor while walking",
+     "threshold": ">= 2 feet down in a walk (duty factor > 0.5, Hildebrand 1965)"
+    }
+   ],
+   "notMeasured": [
+    "Species-typical gait (diagonal-pair walk, hoof placement order) beyond foot support; ear and tail expressiveness quality: strips.",
+    "Birds (doves) are not measured."
+   ],
+   "summary": "animals: FAIL (0 critical, 1 high, 3 medium, 1 low); worst lamb paw-floating 3:05.0-3:06.2: BL hoof 5.1 cm above the floor while standing",
+   "ms": 103
+  }
+ ]
+}

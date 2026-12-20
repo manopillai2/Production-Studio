@@ -7,15 +7,15 @@ const args = process.argv.slice(2); const opt = (k, d) => { const i = args.index
 const still = opt('--still', null); const outDir = path.resolve(ROOT, opt('--out', 'review/motion-lab')); const join = opt('--join', null);
 fs.mkdirSync(outDir, { recursive: true });
 const { createServer } = await import(pathToFileURL(path.join(ROOT, 'client/node_modules/vite/dist/node/index.js')).href);
-const port = 5300 + Math.floor(Math.random() * 200);
 const serve = (dir, type) => (req, res, next) => { const f = path.join(dir, decodeURIComponent(req.url.split('?')[0])); if (!f.startsWith(dir) || !fs.existsSync(f) || !fs.statSync(f).isFile()) return next(); if (type(f)) res.setHeader('Content-Type', type(f)); fs.createReadStream(f).pipe(res); };
-const vite = await createServer({ configFile: false, root: path.join(ROOT, 'client'), logLevel: 'error', server: { port, strictPort: true, hmr: false, watch: null }, plugins: [{ name: 'lab-media', configureServer(s) {
+const vite = await createServer({ configFile: false, root: path.join(ROOT, 'client'), logLevel: 'error', server: { port: 0, hmr: false, watch: null }, plugins: [{ name: 'lab-media', configureServer(s) {
   s.middlewares.use('/media', serve(path.join(ROOT, 'storage/media'), (f) => (f.endsWith('.glb') ? 'model/gltf-binary' : null)));
   s.middlewares.use('/motionlib', serve(path.join(ROOT, 'tools/motion/library'), (f) => (f.endsWith('.json') ? 'application/json' : null))); } }] });
 await vite.listen();
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); const dport = 9400 + Math.floor(Math.random() * 300); const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'mlab-'));
-const chrome = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${dport}`, `--user-data-dir=${profile}`, '--window-size=1280,800', ...GL_ARGS, `http://localhost:${port}/motion-lab.html`], { stdio: 'ignore' });
-let tab; for (let i = 0; i < 100 && !tab; i++) { await sleep(300); try { tab = (await (await fetch(`http://127.0.0.1:${dport}/json`)).json()).find((x) => x.type === 'page'); } catch { /* starting */ } }
+const port = vite.httpServer.address().port; // a free port: clips render side by side
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'mlab-'));
+const chrome = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--window-size=1280,800', ...GL_ARGS, `http://localhost:${port}/motion-lab.html`], { stdio: 'ignore' });
+let tab; for (let i = 0; i < 100 && !tab; i++) { await sleep(300); try { const dport = fs.readFileSync(path.join(profile, 'DevToolsActivePort'), 'utf8').split('\n')[0]; tab = (await (await fetch(`http://127.0.0.1:${dport}/json`)).json()).find((x) => x.type === 'page'); } catch { /* starting */ } }
 const ws = new WebSocket(tab.webSocketDebuggerUrl); await new Promise((r) => ws.addEventListener('open', r)); let id = 0; const pend = new Map(); const errors = [];
 ws.addEventListener('message', (e) => { const m = JSON.parse(e.data); if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description?.slice(0, 300)); if (pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } });
 const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });

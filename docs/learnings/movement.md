@@ -553,3 +553,7 @@ Cattle, sheep, pigs and dogs walk in the lateral sequence: left hind, left fore,
 ## Shared motion package (19 Dec 2026)
 - Extracting code: prove it with numbers, not renders. `tools/motion/parity.mjs` bakes and poses both versions in node in about 10 s; it caught a lost variable and one wrong breathing period that looked identical in the baked foot tables. Compare posed bones, not only baked tables.
 - Ankle twist: measure foot heading against shin heading. A quaternion twist about the shin axis overstated it (93 deg where geometry showed 13 deg).
+- Rolling a bent thigh to fix an ankle swings the shin and drags the planted foot: re-aim the shin at the same ankle point after every leg rotation (19 Dec, slide 3.2 cm to about 0).
+- Clamp the ankle in anatomical joint angles (swing and twist of foot against shin), always, even when the leg alignment step is skipped.
+- Passing numeric checks did not catch cut-off framing, floating pram wheels or an unreadable gesture: say what was not looked at (rule 0c: no AI picture review unless asked).
+- A version that reuses an older version's code must fingerprint both in the lock.

@@ -17,48 +17,64 @@ cast.pose(t);   // bodies; then hands (motion.solveHands), looks (motion.Gaze), 
 - A stage still needs its one registration line in `SceneEngine.js`. No film uses the package yet.
 
 ## Versions
-- `motion/stable.json` names the latest approved stable version (now `v1`). New episodes get it automatically.
-- `motion/locks.json` pins delivered episodes, with fingerprints of the version's files, shared dependencies and clip library. `node tools/motion/lock.mjs --check`.
-- The first delivered preview locks the episode (`preview.mjs`), so the 4K matches what was approved. `lock.mjs --relock <key>` moves a film to a newer version only when the user asks.
-- A Motion Lab clip tries a candidate with `loadMotion(key, { version: 'v2' })`. v2 imports the frozen v1 modules it does not change; only changed modules are new files. Never edit the fingerprinted shared files (`human/*`, `Manger58Hands.js`, `Joy6Hands.js`) for new behaviour.
-- Once any episode is locked, a change in behaviour goes into `v2/`, not into `v1/`.
-- Delivered films before 19 Dec 2026 do not use the package and are unchanged.
+- `motion/stable.json` names the latest approved stable version: **v1**. New episodes get it automatically.
+- **v2 is a candidate** (all capabilities below), not approved. It becomes stable only when the user approves the consolidated Motion Lab video: change `stable.json` to `v2`, nothing else.
+- A lock (`motion/locks.json`) has a state: `preview` (each delivered preview refreshes the file fingerprints, so corrections are allowed), `approved` (set by `approve.mjs`; a 4K render is refused if the motion files changed since), `delivered` (set by `finish.mjs`; never moves). `lock.mjs --relock <key>` changes version only when the user asks.
+- v2 reuses v1 code, so a v2 lock fingerprints both. Once an episode is locked on a version, behaviour changes go into a new version. Never edit the fingerprinted shared files (`human/*`, `Manger58Hands.js`, `Joy6Hands.js`) for new behaviour.
+- The approve and finish hooks have not yet run in a real episode render.
 
-## Capabilities (phase 0: same behaviour as ep 64 v2)
-Timeline from events, route walking, turns, upper-body layers, seated pose, foot lock, age cadence and stride, weight transfer, counter-rotation, breathing, arm clearance, hand contacts, gaze, blinks, face, singing mouth.
+## Capabilities in v2 (candidate; numbers checked, look not approved)
+"Captured" = mocap clip. "Mixed" = captured trunk or arms with built layers. "Hand-built" = procedural.
+| Area | Code | Lab scenes | Source |
+|---|---|---|---|
+| Walking by age | `v2/Lab.js`, `v2/Legs.js` | `lab/scenes/walk.js` | captured |
+| Dance, run, jump | `v2/skills/dance.js`, `jump.js` | `dance-run-jump.js` | mostly mixed; run, jump, side-step captured |
+| Hold, carry, eat, drink, hand-over, throw, push, pull | `skills/contact.js`, `props.js` | `objects.js` | mixed |
+| Sit, stand, bend, kneel, stairs, hug, hand-holding | `skills/posture.js` | `posture.js` | mixed; stairs hand-built |
+| Cycling, swing, slide, seesaw | `skills/rides.js` | `rides.js` | hand-built |
+| Ten emotions, toys, petting | `skills/emotion.js`, `emotions.json` | `emotions.js` | mostly mixed |
+
+Skills are exported from the package (`motion.contact`, `motion.props`, `motion.posture`, `motion.dance`, `motion.jump`, `motion.rides`, `motion.emotion`). Each scene file is the usage example.
 
 ## Movement profiles
-| Profile | Source of walking values | Approved in Motion Lab |
-|---|---|---|
-| toddler | ep 64 v2 toddler | no |
-| child | between the ep 64 v2 children | no |
-| adult | ep 61 calm adult | no |
-| elderly | library elderly walk as captured (provisional) | no |
-
-The `mechanics` block (balance, posture, timing) is declared but **not applied yet**: task AM1.
+`v2/profiles/{toddler,child,adult,elderly}.json`: gait timing, leg clearance and turn-out limit, elbow swing, trunk posture, sway, start and stop. None is approved yet.
 
 ## Checks (local, no LLM, advisory)
 | Command | Does |
 |---|---|
-| `node tools/motion/parity.mjs` | package vs delivered ep 64 v2 code, every number (about 10 s) |
+| `node tools/motion/scene-check.mjs [area]` | numeric checks for every Lab scene (contacts, ankle limits, repeatability) |
+| `node tools/motion/walk-metrics.mjs` | v1 vs v2 walking numbers |
+| `node tools/motion/lab-all.mjs [--reuse]` | the whole Motion Lab video, 1280x720, three views |
+| `node tools/motion/parity.mjs` | v1 vs delivered ep 64 v2 code |
 | `node tools/motion/test-new-episode.mjs` | a new episode works from the package alone |
-| `node tools/motion/diag.mjs ep64v2 [--from --to]` | one row per character, defect and shot; known rows marked (about 20 s) |
-| `node tools/motion/guard.mjs` | warns about copied motion code or changed locked files (also runs in `preview.mjs`) |
+| `node tools/motion/guard.mjs` | warns about copied motion code or changed locked files |
 
-Nothing here blocks a preview or a final. Diagnostics detectors so far: feet, gaze, contacts, movement (v1-validation), ankle twist, stiff elbow. Swing shape, amplitude, beat, seat and pedal checks are added with their phases. Numbers are not yet matched against what is visible on screen.
+Numbers do not prove the movement looks natural. Only the user's viewing does.
 
-## Known limitations and when they are handled
-| Limitation | Handled in |
-|---|---|
-| Static elbows, marching swing, twisted ankles, start/stop sliding | Phase 1 (W1-W5) |
-| Age mechanics for children and elderly (adult capture adapted, not merely scaled) | Phase 1, task AM1; then each capability |
-| No real dance capture, no beat sync | Phase 2 |
-| Mitten hands on the drawn cast (no finger bones) | Phase 3: decide on Blender before grip work starts |
-| No twist bones; elbow, knee and shoulder skin bending | Phase 1 review (shin), Phase 4 (knees, hips): rig decision with Blender |
-| Eye range about 3 mm | Phase 7 |
-| Hugs need Mixamo clips or hand-keying | Phase 9 |
-| No child or toddler mocap with a usable licence found | ongoing; state it on each child clip |
-| `MotionCast` covers bodies; contacts, looks and faces are wired by the stage | Phases 3 and 7 fold them into the cast |
+## Known limitations
+Walking
+- Elderly elbow swing is small (about 14 deg over the clip). Planted feet measure near zero slide.
+
+Dance, run, jump
+- At other tempos the twirl misses the beat by about 5 frames (100, 132 BPM), side-step by 2.5 frames (132), and wiggle needs a rate outside +-15 %. Verified beat timing is at 120 BPM.
+- No real dance capture: Mixamo needs the user's account to download.
+- Not done: elderly run and jump, toddler run, adult jump.
+- The core foot lock slides feet on full-body acts; dance and jump correct it with `jump.lockFeet`. Other stages using full-body clips need the same call (not yet in the core).
+
+Objects and posture
+- Mitten hands: one curl bone, no separate fingers. `flat` grip untested.
+- No chewing or mouth opening, no one-handed overarm throw, no turning while carrying. The toddler lifts from a stool, not the floor.
+- No toddler sit; no elderly or toddler bend or kneel. No trunk-against-thigh or arm-against-body check.
+- Hug collision uses capsule shapes; the adult's hand is 3.9 cm from its target.
+
+Rides
+- Garments are not checked and do not drape: a tunic may pass through a seat. No slide stand-off, mounting or dismounting; no adult or elderly riders.
+
+Emotions
+- Eight of ten are hand-built over a captured idle. Fear and calmness are subtle. The adult model has no eye-look or eye-droop shapes. No toddler or elderly emotion scenes.
+
+Rig
+- No finger or twist bones (needs Blender rig work). No child or toddler mocap with a usable licence found.
 
 ## References and licences
 See roadmap section 4. Not verified first-hand. NumPy 2.4.6 installed 19 Dec 2026 (for the Phase 2 retarget). No motion data downloaded yet.

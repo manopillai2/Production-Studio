@@ -1,6 +1,6 @@
 # Human motion upgrade: architecture and roadmap
 
-Status: **APPROVED by the user 19 Dec 2026, one phase at a time. Phase 0 built; Phase 1 needs their approval.** (Written by an Opus architect pass.)
+Status: **19 Dec 2026: the user approved all phases to run without per-phase stops, with one review at the end. Candidate v2 is built; stable stays v1 until that review. What is not done or blocked is listed in `MOTION-SYSTEM.md` under Known limitations (not every "done when" line below is met).** (Written by an Opus architect pass.)
 
 User conditions: (1) package is the default for every future project, no motion code copied into episodes; (2) delivered episodes locked, new ones use the latest approved stable version; (3) validate by numbers and short clips, not full renders; (4) light local diagnostics, no AI gate or fix loop; (5) child motion models balance, posture and timing, not scaled adult motion; (6) rig limits documented and handled with their capability; (7) Sonnet implements, Opus only for architecture and hard problems; (8) delivered episodes untouched.
 

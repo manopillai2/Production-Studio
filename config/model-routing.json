@@ -271,6 +271,8 @@
       "docs/standards/MODEL-ORCHESTRATION.md"
     ],
     "creative_director": [
+      "docs/animation/MOTION-WORKFLOW.md",
+      "docs/animation/MOTION-CATALOGUE.md",
       "docs/learnings/story.md",
       "docs/learnings/scenes.md",
       "docs/learnings/movement.md",
@@ -285,6 +287,8 @@
       "docs/standards/STUDIO-STANDARDS.md#Professional studio quality"
     ],
     "technical_architect": [
+      "docs/animation/MOTION-WORKFLOW.md",
+      "docs/animation/MOTION-CATALOGUE.md",
       "docs/learnings/movement.md",
       "docs/learnings/faces.md",
       "docs/learnings/export.md",

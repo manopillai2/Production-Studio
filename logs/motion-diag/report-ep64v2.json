@@ -1,0 +1,6779 @@
+{
+ "target": "ep64v2",
+ "from": 0,
+ "to": 252,
+ "fps": 10,
+ "errors": [],
+ "rows": [
+  {
+   "key": "ama|ankle twist (Right foot)|01 MWS Walk in hand in hand",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 21,
+   "worst": "34 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|01 MWS Walk in hand in hand",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 25,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|01 MWS Walk in hand in hand",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 30,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|stiff elbow in a walk (Left)|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "stiff elbow in a walk (Left)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "8 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|stiff elbow in a walk (Right)|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "10 deg range",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|01 MWS Walk in hand in hand",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "21.2 cm steps at 0.37 m/s, leg 17.1 cm: 2.28x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "1.75 steps/s (105/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "route / captured distance k = 2.262: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "grandpa|stretched-stride|01 MWS Walk in hand in hand",
+   "who": "grandpa",
+   "defect": "stretched-stride",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 1,
+   "worst": "route / captured distance k = 0.672: every stride squeezed 3",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|01 MWS Walk in hand in hand",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 4,
+   "worst": "left foot drifts 4.3 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|01 MWS Walk in hand in hand",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0,
+   "count": 4,
+   "worst": "left foot drifts 3.9 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|01 MWS Walk in hand in hand",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0.1,
+   "count": 29,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|01 MWS Walk in hand in hand",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0.5,
+   "count": 2,
+   "worst": "head turns at 371 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 0.7,
+   "count": 7,
+   "worst": "75 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|01 MWS Walk in hand in hand",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "01 MWS Walk in hand in hand",
+   "first": 1.0999999999999999,
+   "count": 8,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|02 LOW Granny lights lamp L1",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.0000000000000013,
+   "count": 5,
+   "worst": "41 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|02 LOW Granny lights lamp L1",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.0000000000000013,
+   "count": 54,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|02 LOW Granny lights lamp L1",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.0000000000000013,
+   "count": 58,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.1,
+   "count": 4,
+   "worst": "left foot drifts 27.9 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.1,
+   "count": 2,
+   "worst": "left foot turns 98.2 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.2,
+   "count": 3,
+   "worst": "left foot drifts 13.9 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.2,
+   "count": 2,
+   "worst": "left foot turns 78.6 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|02 LOW Granny lights lamp L1",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.2000000000000015,
+   "count": 32,
+   "worst": "110 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|02 LOW Granny lights lamp L1",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.4000000000000017,
+   "count": 55,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|02 LOW Granny lights lamp L1",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.600000000000002,
+   "count": 20,
+   "worst": "84 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.600000000000002,
+   "count": 13,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 3.800000000000002,
+   "count": 14,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 4.200000000000001,
+   "count": 14,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 4.4,
+   "count": 13,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 5.1,
+   "count": 1,
+   "worst": "takes 3 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 5.3,
+   "count": 1,
+   "worst": "takes 1.6 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 7.57,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "granny|stride-vs-leg|02 LOW Granny lights lamp L1",
+   "who": "granny",
+   "defect": "stride-vs-leg",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 7.8,
+   "count": 1,
+   "worst": "22.3 cm steps at 0.28 m/s, leg 38.4 cm: 1.62x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "grandpa|stride-vs-leg|02 LOW Granny lights lamp L1",
+   "who": "grandpa",
+   "defect": "stride-vs-leg",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 7.8,
+   "count": 1,
+   "worst": "27.6 cm steps at 0.36 m/s, leg 41.1 cm: 1.64x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|02 LOW Granny lights lamp L1",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 8,
+   "count": 1,
+   "worst": "route / captured distance k = 2.162: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|02 LOW Granny lights lamp L1",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 8.5,
+   "count": 1,
+   "worst": "19 cm steps at 0.35 m/s, leg 17.1 cm: 2.12x the Froude predi",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|02 LOW Granny lights lamp L1",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "02 LOW Granny lights lamp L1",
+   "first": 8.5,
+   "count": 1,
+   "worst": "1.84 steps/s (111/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|03 MS2 Look back at the faint star",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 8.899999999999984,
+   "count": 31,
+   "worst": "149 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|03 MS2 Look back at the faint star",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 8.899999999999984,
+   "count": 34,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|03 MS2 Look back at the faint star",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 8.899999999999984,
+   "count": 44,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|03 MS2 Look back at the faint star",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 8.899999999999984,
+   "count": 56,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|03 MS2 Look back at the faint star",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 8.899999999999984,
+   "count": 56,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|03 MS2 Look back at the faint star",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 9,
+   "count": 6,
+   "worst": "left foot drifts 5.3 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|03 MS2 Look back at the faint star",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 9,
+   "count": 5,
+   "worst": "left foot drifts 4 cm from where it planted, in one stance o",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|03 MS2 Look back at the faint star",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 9.099999999999984,
+   "count": 27,
+   "worst": "126 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|03 MS2 Look back at the faint star",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 9.3,
+   "count": 2,
+   "worst": "head turns at 385 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|03 MS2 Look back at the faint star",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 11.4,
+   "count": 2,
+   "worst": "right foot turns 100 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|03 MS2 Look back at the faint star",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 12.3,
+   "count": 2,
+   "worst": "left foot turns 123.8 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|03 MS2 Look back at the faint star",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 12.399999999999972,
+   "count": 13,
+   "worst": "27 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|03 MS2 Look back at the faint star",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 12.599999999999971,
+   "count": 5,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|03 MS2 Look back at the faint star",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 13.199999999999969,
+   "count": 7,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|03 MS2 Look back at the faint star",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "03 MS2 Look back at the faint star",
+   "first": 13.399999999999968,
+   "count": 5,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 17,
+   "worst": "104 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 27,
+   "worst": "50 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 17,
+   "worst": "27 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 33,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 29,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.499999999999964,
+   "count": 33,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.6,
+   "count": 1,
+   "worst": "looks 112.7 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 14.899999999999963,
+   "count": 5,
+   "worst": "48 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 15.1,
+   "count": 2,
+   "worst": "looks 84 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 15.299999999999962,
+   "count": 12,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 15.59999999999996,
+   "count": 5,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 16.1,
+   "count": 1,
+   "worst": "takes 2 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 16.9,
+   "count": 1,
+   "worst": "takes 2.5 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|04 TRK front 3/4: Teo leads, the couple follow",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "04 TRK front 3/4: Teo leads, the couple follow",
+   "first": 17.69999999999998,
+   "count": 2,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|05 MS Shining where the angels are",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 47,
+   "worst": "62 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|05 MS Shining where the angels are",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 2,
+   "worst": "18 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|05 MS Shining where the angels are",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 54,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|05 MS Shining where the angels are",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 32,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|05 MS Shining where the angels are",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 49,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|05 MS Shining where the angels are",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 17.899999999999984,
+   "count": 53,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|05 MS Shining where the angels are",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "05 MS Shining where the angels are",
+   "first": 18.1,
+   "count": 2,
+   "worst": "head turns at 387 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|05 MS Shining where the angels are",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 18.29999999999999,
+   "count": 3,
+   "worst": "19 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|05 MS Shining where the angels are",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 18.29999999999999,
+   "count": 50,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|05 MS Shining where the angels are",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 18.39999999999999,
+   "count": 43,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|05 MS Shining where the angels are",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "05 MS Shining where the angels are",
+   "first": 21.20000000000003,
+   "count": 21,
+   "worst": "104 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|06 CRANE Paint the night with gold",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 20,
+   "worst": "103 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|06 CRANE Paint the night with gold",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 55,
+   "worst": "52 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|06 CRANE Paint the night with gold",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 42,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|06 CRANE Paint the night with gold",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 41,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|06 CRANE Paint the night with gold",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 52,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|06 CRANE Paint the night with gold",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 63,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|06 CRANE Paint the night with gold",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.30000000000006,
+   "count": 63,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|06 CRANE Paint the night with gold",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 23.500000000000064,
+   "count": 9,
+   "worst": "45 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|06 CRANE Paint the night with gold",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 24.00000000000007,
+   "count": 9,
+   "worst": "45 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|06 CRANE Paint the night with gold",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 24.6,
+   "count": 1,
+   "worst": "looks 49.9 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|06 CRANE Paint the night with gold",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 26.400000000000105,
+   "count": 32,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|06 CRANE Paint the night with gold",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 26.8,
+   "count": 2,
+   "worst": "head turns at 384 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|06 CRANE Paint the night with gold",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 28.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|06 CRANE Paint the night with gold",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "06 CRANE Paint the night with gold",
+   "first": 29.1,
+   "count": 1,
+   "worst": "looks 94.1 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|gaze-latency|07 MS Tell a tale that dreams unfold",
+   "who": "teo",
+   "defect": "gaze-latency",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.6,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|07 MS Tell a tale that dreams unfold",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 40,
+   "worst": "63 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 43,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|07 MS Tell a tale that dreams unfold",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 41,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|07 MS Tell a tale that dreams unfold",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 3,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|07 MS Tell a tale that dreams unfold",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 45,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|07 MS Tell a tale that dreams unfold",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.60000000000015,
+   "count": 54,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|07 MS Tell a tale that dreams unfold",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 29.700000000000152,
+   "count": 54,
+   "worst": "60 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|07 MS Tell a tale that dreams unfold",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 30.30000000000016,
+   "count": 41,
+   "worst": "103 deg",
+   "known": true
+  },
+  {
+   "key": "teo|head-snap|07 MS Tell a tale that dreams unfold",
+   "who": "teo",
+   "defect": "head-snap",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 30.9,
+   "count": 2,
+   "worst": "head turns at 370 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|07 MS Tell a tale that dreams unfold",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 32.60000000000019,
+   "count": 6,
+   "worst": "46 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 33,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 33.1000000000002,
+   "count": 5,
+   "worst": "48 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 33.8,
+   "count": 1,
+   "worst": "looks 58.8 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|07 MS Tell a tale that dreams unfold",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 34.5,
+   "count": 1,
+   "worst": "right foot drifts 19.7 cm from where it planted, in one stan",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|07 MS Tell a tale that dreams unfold",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 34.5,
+   "count": 1,
+   "worst": "right foot turns 140 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 35,
+   "count": 1,
+   "worst": "right foot drifts 13.1 cm from where it planted, in one stan",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|07 MS Tell a tale that dreams unfold",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "07 MS Tell a tale that dreams unfold",
+   "first": 35,
+   "count": 1,
+   "worst": "right foot turns 125.3 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|08 MCU Sparkle softly over me",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 50,
+   "worst": "50 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|08 MCU Sparkle softly over me",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 3,
+   "worst": "44 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|08 MCU Sparkle softly over me",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 51,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|08 MCU Sparkle softly over me",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 46,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|08 MCU Sparkle softly over me",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 58,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|08 MCU Sparkle softly over me",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.10000000000023,
+   "count": 57,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|08 MCU Sparkle softly over me",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.20000000000023,
+   "count": 35,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|08 MCU Sparkle softly over me",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.3,
+   "count": 1,
+   "worst": "takes 2.1 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|08 MCU Sparkle softly over me",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.30000000000023,
+   "count": 49,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|08 MCU Sparkle softly over me",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.500000000000234,
+   "count": 4,
+   "worst": "42 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|08 MCU Sparkle softly over me",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 35.6,
+   "count": 2,
+   "worst": "head turns at 377 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|08 MCU Sparkle softly over me",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "08 MCU Sparkle softly over me",
+   "first": 39.40000000000029,
+   "count": 15,
+   "worst": "101 deg",
+   "known": true
+  },
+  {
+   "key": "teo|gaze-latency|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "gaze-latency",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.9,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 33,
+   "worst": "121 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 47,
+   "worst": "60 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|09 MS Fill my heart with melody",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 35,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|09 MS Fill my heart with melody",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 35,
+   "worst": "31 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|09 MS Fill my heart with melody",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 52,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|09 MS Fill my heart with melody",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 57,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|09 MS Fill my heart with melody",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 40.90000000000031,
+   "count": 61,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|09 MS Fill my heart with melody",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 41.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|09 MS Fill my heart with melody",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 41.800000000000324,
+   "count": 13,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|09 MS Fill my heart with melody",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 42.30000000000033,
+   "count": 11,
+   "worst": "49 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|09 MS Fill my heart with melody",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 42.5,
+   "count": 1,
+   "worst": "looks 52.5 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|head-snap|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "head-snap",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 42.6,
+   "count": 1,
+   "worst": "head turns at 379 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|09 MS Fill my heart with melody",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 42.9,
+   "count": 1,
+   "worst": "looks 45.7 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|09 MS Fill my heart with melody",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 44.000000000000355,
+   "count": 31,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|09 MS Fill my heart with melody",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 44.4,
+   "count": 2,
+   "worst": "head turns at 361 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 45.8,
+   "count": 1,
+   "worst": "route / captured distance k = 1.817: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 46.4,
+   "count": 1,
+   "worst": "17.6 cm steps at 0.31 m/s, leg 17.1 cm: 2.13x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|09 MS Fill my heart with melody",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 46.4,
+   "count": 1,
+   "worst": "1.74 steps/s (104/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|09 MS Fill my heart with melody",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "09 MS Fill my heart with melody",
+   "first": 47,
+   "count": 1,
+   "worst": "left foot drifts 11.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|10 TRK Walk along the wall",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 19,
+   "worst": "93 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|10 TRK Walk along the wall",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 2,
+   "worst": "17 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|10 TRK Walk along the wall",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 2,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|10 TRK Walk along the wall",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 2,
+   "worst": "17 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|10 TRK Walk along the wall",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 2,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|10 TRK Walk along the wall",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 6,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|10 TRK Walk along the wall",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 55,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|10 TRK Walk along the wall",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.1000000000004,
+   "count": 59,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|10 TRK Walk along the wall",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.3000000000004,
+   "count": 57,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|10 TRK Walk along the wall",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.600000000000406,
+   "count": 24,
+   "worst": "82 deg",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|10 TRK Walk along the wall",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "10 TRK Walk along the wall",
+   "first": 47.87,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|10 TRK Walk along the wall",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "10 TRK Walk along the wall",
+   "first": 48.5,
+   "count": 6,
+   "worst": "right foot drifts 3.3 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|10 TRK Walk along the wall",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "10 TRK Walk along the wall",
+   "first": 48.5,
+   "count": 6,
+   "worst": "right foot drifts 3.5 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|10 TRK Walk along the wall",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "10 TRK Walk along the wall",
+   "first": 52.1,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|10 TRK Walk along the wall",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "10 TRK Walk along the wall",
+   "first": 52.9,
+   "count": 1,
+   "worst": "looks 81 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.100000000000485,
+   "count": 18,
+   "worst": "93 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.100000000000485,
+   "count": 31,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.100000000000485,
+   "count": 59,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.100000000000485,
+   "count": 59,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|11 HIGH Park reveal, the moon cloud",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.2,
+   "count": 2,
+   "worst": "head turns at 379 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.200000000000486,
+   "count": 25,
+   "worst": "136 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|11 HIGH Park reveal, the moon cloud",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.4,
+   "count": 7,
+   "worst": "right foot drifts 4.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|11 HIGH Park reveal, the moon cloud",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.4,
+   "count": 7,
+   "worst": "right foot drifts 4.1 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|11 HIGH Park reveal, the moon cloud",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.4,
+   "count": 3,
+   "worst": "right foot turns 21.6 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 53.60000000000049,
+   "count": 48,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|11 HIGH Park reveal, the moon cloud",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 56.1,
+   "count": 1,
+   "worst": "looks 81.2 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|11 HIGH Park reveal, the moon cloud",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 57.9,
+   "count": 2,
+   "worst": "left foot turns 61.3 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 58.60000000000056,
+   "count": 3,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 58.700000000000564,
+   "count": 3,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 58.800000000000566,
+   "count": 2,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|11 HIGH Park reveal, the moon cloud",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "11 HIGH Park reveal, the moon cloud",
+   "first": 58.90000000000057,
+   "count": 1,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 44,
+   "worst": "34 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 43,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 42,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 42,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 46,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 47,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.00000000000057,
+   "count": 51,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.10000000000057,
+   "count": 4,
+   "worst": "29 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 59.60000000000058,
+   "count": 26,
+   "worst": "104 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|12 MS couple hand in hand, Teo ahead",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 61.600000000000605,
+   "count": 26,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|12 MS couple hand in hand, Teo ahead",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 62,
+   "count": 1,
+   "worst": "head turns at 386 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|gaze-latency|12 MS couple hand in hand, Teo ahead",
+   "who": "teo",
+   "defect": "gaze-latency",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 63.4,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|12 MS couple hand in hand, Teo ahead",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 63.8,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|12 MS couple hand in hand, Teo ahead",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "12 MS couple hand in hand, Teo ahead",
+   "first": 64.1,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|13 MWS Little moon with silver light",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 54,
+   "worst": "134 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|13 MWS Little moon with silver light",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 44,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|13 MWS Little moon with silver light",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 54,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|13 MWS Little moon with silver light",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 54,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|13 MWS Little moon with silver light",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 8,
+   "worst": "67 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|13 MWS Little moon with silver light",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 49,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|13 MWS Little moon with silver light",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.20000000000063,
+   "count": 53,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|13 MWS Little moon with silver light",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.3,
+   "count": 1,
+   "worst": "head turns at 373 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|13 MWS Little moon with silver light",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.40000000000062,
+   "count": 48,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|13 MWS Little moon with silver light",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.6000000000006,
+   "count": 33,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|13 MWS Little moon with silver light",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 64.8000000000006,
+   "count": 48,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|13 MWS Little moon with silver light",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "13 MWS Little moon with silver light",
+   "first": 68.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|14 MCU Guide the clouds",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.6,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|14 MCU Guide the clouds",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 54,
+   "worst": "108 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|14 MCU Guide the clouds",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 57,
+   "worst": "122 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|14 MCU Guide the clouds",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|14 MCU Guide the clouds",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|14 MCU Guide the clouds",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|14 MCU Guide the clouds",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|14 MCU Guide the clouds",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 48,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|14 MCU Guide the clouds",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|14 MCU Guide the clouds",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 69.60000000000032,
+   "count": 60,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|14 MCU Guide the clouds",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "14 MCU Guide the clouds",
+   "first": 70.30000000000028,
+   "count": 35,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|14 MCU Guide the clouds",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "14 MCU Guide the clouds",
+   "first": 70.4,
+   "count": 1,
+   "worst": "looks 76.1 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|14 MCU Guide the clouds",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "14 MCU Guide the clouds",
+   "first": 70.7,
+   "count": 1,
+   "worst": "looks 133 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|14 MCU Guide the clouds",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "14 MCU Guide the clouds",
+   "first": 70.8,
+   "count": 2,
+   "worst": "head turns at 388 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|15 MS Baby bunny rests its head",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 52,
+   "worst": "56 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|15 MS Baby bunny rests its head",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 51,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|15 MS Baby bunny rests its head",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 56,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|15 MS Baby bunny rests its head",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 51,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|15 MS Baby bunny rests its head",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 56,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|15 MS Baby bunny rests its head",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 50,
+   "worst": "60 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|15 MS Baby bunny rests its head",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 46,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|15 MS Baby bunny rests its head",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 75.59999999999998,
+   "count": 55,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|15 MS Baby bunny rests its head",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 76.09999999999995,
+   "count": 51,
+   "worst": "177 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|15 MS Baby bunny rests its head",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 79.09999999999978,
+   "count": 21,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|15 MS Baby bunny rests its head",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 79.5,
+   "count": 1,
+   "worst": "head turns at 381 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|15 MS Baby bunny rests its head",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "15 MS Baby bunny rests its head",
+   "first": 80,
+   "count": 1,
+   "worst": "takes 1.6 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|16 CU Snuggled in a cozy bed",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 60,
+   "worst": "76 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|16 CU Snuggled in a cozy bed",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 60,
+   "worst": "62 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|16 CU Snuggled in a cozy bed",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 56,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|16 CU Snuggled in a cozy bed",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 60,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|16 CU Snuggled in a cozy bed",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 55,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|16 CU Snuggled in a cozy bed",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 60,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|16 CU Snuggled in a cozy bed",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 14,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|16 CU Snuggled in a cozy bed",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 54,
+   "worst": "60 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|16 CU Snuggled in a cozy bed",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 60,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|16 CU Snuggled in a cozy bed",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.19999999999966,
+   "count": 59,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|16 CU Snuggled in a cozy bed",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "16 CU Snuggled in a cozy bed",
+   "first": 81.9,
+   "count": 1,
+   "worst": "head turns at 379 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|17 MWS Flowers close their petals",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 25,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|17 MWS Flowers close their petals",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 30,
+   "worst": "111 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|17 MWS Flowers close their petals",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 53,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|17 MWS Flowers close their petals",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 53,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|17 MWS Flowers close their petals",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 53,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|17 MWS Flowers close their petals",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 53,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|17 MWS Flowers close their petals",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 41,
+   "worst": "54 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|17 MWS Flowers close their petals",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 53,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|17 MWS Flowers close their petals",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.19999999999932,
+   "count": 52,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|17 MWS Flowers close their petals",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 87.89999999999928,
+   "count": 35,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|17 MWS Flowers close their petals",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 88.3,
+   "count": 2,
+   "worst": "head turns at 369 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|17 MWS Flowers close their petals",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 88.84,
+   "count": 1,
+   "worst": "route / captured distance k = 1.756: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|17 MWS Flowers close their petals",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "17 MWS Flowers close their petals",
+   "first": 91.3,
+   "count": 1,
+   "worst": "takes 2.9 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 28,
+   "worst": "165 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|18 MS Waiting for the morning light",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 22,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|18 MS Waiting for the morning light",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 28,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|18 MS Waiting for the morning light",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 21,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|18 MS Waiting for the morning light",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 27,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|18 MS Waiting for the morning light",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 58,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|18 MS Waiting for the morning light",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 54,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|18 MS Waiting for the morning light",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.49999999999902,
+   "count": 62,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 92.69999999999901,
+   "count": 29,
+   "worst": "116 deg",
+   "known": true
+  },
+  {
+   "key": "teo|foot-slide|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "foot-slide",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 94.5,
+   "count": 1,
+   "worst": "left foot drifts 8.2 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "teo|foot-spin|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "foot-spin",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 94.5,
+   "count": 1,
+   "worst": "left foot turns 22.6 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|18 MS Waiting for the morning light",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95,
+   "count": 1,
+   "worst": "route / captured distance k = 1.717: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95.6,
+   "count": 1,
+   "worst": "17.2 cm steps at 0.29 m/s, leg 17.1 cm: 2.14x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|18 MS Waiting for the morning light",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95.6,
+   "count": 1,
+   "worst": "1.7 steps/s (102/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|18 MS Waiting for the morning light",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95.6,
+   "count": 4,
+   "worst": "right foot drifts 4.3 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|18 MS Waiting for the morning light",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 95.6,
+   "count": 4,
+   "worst": "right foot drifts 4.3 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|18 MS Waiting for the morning light",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 96.69999999999878,
+   "count": 22,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|18 MS Waiting for the morning light",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "18 MS Waiting for the morning light",
+   "first": 97.1,
+   "count": 1,
+   "worst": "head turns at 369 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|19 TRK front 3/4 leading track",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.89999999999866,
+   "count": 12,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|19 TRK front 3/4 leading track",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.89999999999866,
+   "count": 36,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|19 TRK front 3/4 leading track",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.89999999999866,
+   "count": 43,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|19 TRK front 3/4 leading track",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.89999999999866,
+   "count": 43,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|19 TRK front 3/4 leading track",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.9,
+   "count": 6,
+   "worst": "right foot drifts 2.3 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|19 TRK front 3/4 leading track",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.9,
+   "count": 6,
+   "worst": "right foot drifts 2.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|19 TRK front 3/4 leading track",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 98.99999999999865,
+   "count": 14,
+   "worst": "87 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|19 TRK front 3/4 leading track",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 99.19999999999864,
+   "count": 17,
+   "worst": "80 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|19 TRK front 3/4 leading track",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 99.4,
+   "count": 1,
+   "worst": "head turns at 386 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|19 TRK front 3/4 leading track",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "19 TRK front 3/4 leading track",
+   "first": 102.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|20 CUB Bunny wakes and hops out",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.19999999999841,
+   "count": 39,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|20 CUB Bunny wakes and hops out",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.19999999999841,
+   "count": 45,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|20 CUB Bunny wakes and hops out",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.19999999999841,
+   "count": 44,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|20 CUB Bunny wakes and hops out",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.3,
+   "count": 1,
+   "worst": "takes 3 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|20 CUB Bunny wakes and hops out",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.3999999999984,
+   "count": 16,
+   "worst": "100 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|20 CUB Bunny wakes and hops out",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.3999999999984,
+   "count": 18,
+   "worst": "85 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|20 CUB Bunny wakes and hops out",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.7,
+   "count": 5,
+   "worst": "right foot drifts 3.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|20 CUB Bunny wakes and hops out",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 103.7,
+   "count": 5,
+   "worst": "right foot drifts 3.1 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|20 CUB Bunny wakes and hops out",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 104.1,
+   "count": 1,
+   "worst": "looks 76 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|20 CUB Bunny wakes and hops out",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 105.49999999999828,
+   "count": 22,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|20 CUB Bunny wakes and hops out",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "20 CUB Bunny wakes and hops out",
+   "first": 105.9,
+   "count": 1,
+   "worst": "head turns at 384 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|21 TRK The bunny follows",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.69999999999816,
+   "count": 12,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|21 TRK The bunny follows",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.69999999999816,
+   "count": 38,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|21 TRK The bunny follows",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.69999999999816,
+   "count": 34,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|21 TRK The bunny follows",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.69999999999816,
+   "count": 44,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|21 TRK The bunny follows",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.79999999999815,
+   "count": 14,
+   "worst": "152 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|21 TRK The bunny follows",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.8,
+   "count": 6,
+   "worst": "left foot drifts 3.7 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|21 TRK The bunny follows",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "21 TRK The bunny follows",
+   "first": 107.8,
+   "count": 6,
+   "worst": "left foot drifts 3.9 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|21 TRK The bunny follows",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "21 TRK The bunny follows",
+   "first": 108.2,
+   "count": 1,
+   "worst": "head turns at 382 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|21 TRK The bunny follows",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 108.29999999999812,
+   "count": 11,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|21 TRK The bunny follows",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "21 TRK The bunny follows",
+   "first": 111.1,
+   "count": 2,
+   "worst": "left foot turns 65.4 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|21 TRK The bunny follows",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "21 TRK The bunny follows",
+   "first": 111.1,
+   "count": 2,
+   "worst": "left foot turns 99.6 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|21 TRK The bunny follows",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 111.89999999999792,
+   "count": 2,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|21 TRK The bunny follows",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 111.89999999999792,
+   "count": 1,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|21 TRK The bunny follows",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "21 TRK The bunny follows",
+   "first": 111.99999999999791,
+   "count": 1,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|22 LOW Granny lights the first lane lamp",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 12,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|22 LOW Granny lights the first lane lamp",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 13,
+   "worst": "31 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|22 LOW Granny lights the first lane lamp",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 16,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|22 LOW Granny lights the first lane lamp",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 14,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|22 LOW Granny lights the first lane lamp",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 28,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|22 LOW Granny lights the first lane lamp",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 34,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|22 LOW Granny lights the first lane lamp",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.0999999999979,
+   "count": 33,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|22 LOW Granny lights the first lane lamp",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 112.1999999999979,
+   "count": 16,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|22 LOW Granny lights the first lane lamp",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 114.1,
+   "count": 1,
+   "worst": "looks 101.9 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|22 LOW Granny lights the first lane lamp",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 114.29999999999778,
+   "count": 12,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|22 LOW Granny lights the first lane lamp",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 114.7,
+   "count": 1,
+   "worst": "head turns at 387 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|22 LOW Granny lights the first lane lamp",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "22 LOW Granny lights the first lane lamp",
+   "first": 114.8,
+   "count": 1,
+   "worst": "looks 50.7 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.4,
+   "count": 7,
+   "worst": "left foot drifts 6.3 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|23 TRKW Little lights begin to glow",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 23,
+   "worst": "132 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 2,
+   "worst": "17 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 2,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|23 TRKW Little lights begin to glow",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 4,
+   "worst": "28 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|23 TRKW Little lights begin to glow",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 4,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|23 TRKW Little lights begin to glow",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 22,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|23 TRKW Little lights begin to glow",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 49,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|23 TRKW Little lights begin to glow",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 55,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|23 TRKW Little lights begin to glow",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.49999999999771,
+   "count": 55,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|23 TRKW Little lights begin to glow",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 115.5,
+   "count": 6,
+   "worst": "left foot drifts 10.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.27,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|23 TRKW Little lights begin to glow",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.27,
+   "count": 1,
+   "worst": "route / captured distance k = 1.424: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "granny|stride-vs-leg|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "stride-vs-leg",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.5,
+   "count": 1,
+   "worst": "22.1 cm steps at 0.28 m/s, leg 38.4 cm: 1.61x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|23 TRKW Little lights begin to glow",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.89999999999763,
+   "count": 14,
+   "worst": "74 deg",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|23 TRKW Little lights begin to glow",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.9,
+   "count": 1,
+   "worst": "13.7 cm steps at 0.25 m/s, leg 17.1 cm: 1.87x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|23 TRKW Little lights begin to glow",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 116.9,
+   "count": 1,
+   "worst": "1.82 steps/s (109/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|23 TRKW Little lights begin to glow",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 117,
+   "count": 1,
+   "worst": "head turns at 364 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|23 TRKW Little lights begin to glow",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 120.1,
+   "count": 2,
+   "worst": "right foot turns 96.9 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|23 TRKW Little lights begin to glow",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "23 TRKW Little lights begin to glow",
+   "first": 120.3,
+   "count": 1,
+   "worst": "right foot turns 111.4 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|24 MS Dancing where the breezes blow",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 120.9999999999974,
+   "count": 29,
+   "worst": "95 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|24 MS Dancing where the breezes blow",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 120.9999999999974,
+   "count": 45,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|24 MS Dancing where the breezes blow",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 120.9999999999974,
+   "count": 50,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|24 MS Dancing where the breezes blow",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 120.9999999999974,
+   "count": 55,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|24 MS Dancing where the breezes blow",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.0999999999974,
+   "count": 48,
+   "worst": "63 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.2,
+   "count": 2,
+   "worst": "left foot drifts 37.9 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.2,
+   "count": 2,
+   "worst": "left foot turns 141.4 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|24 MS Dancing where the breezes blow",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.29999999999738,
+   "count": 24,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|24 MS Dancing where the breezes blow",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.39999999999738,
+   "count": 14,
+   "worst": "46 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.49999999999737,
+   "count": 29,
+   "worst": "33 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|24 MS Dancing where the breezes blow",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.6,
+   "count": 2,
+   "worst": "takes 1.8 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.69999999999736,
+   "count": 10,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 121.8,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|24 MS Dancing where the breezes blow",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 122.5,
+   "count": 1,
+   "worst": "head turned 82.1 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|24 MS Dancing where the breezes blow",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 122.6,
+   "count": 2,
+   "worst": "looks 82.9 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|24 MS Dancing where the breezes blow",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 122.99999999999729,
+   "count": 35,
+   "worst": "94 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|24 MS Dancing where the breezes blow",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 123.4,
+   "count": 2,
+   "worst": "head turns at 385 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|foot-slide|24 MS Dancing where the breezes blow",
+   "who": "ama",
+   "defect": "foot-slide",
+   "shot": "24 MS Dancing where the breezes blow",
+   "first": 124.8,
+   "count": 1,
+   "worst": "right foot drifts 8.1 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|25 MS One by one, Ama waves",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.69999999999708,
+   "count": 40,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|25 MS One by one, Ama waves",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.69999999999708,
+   "count": 37,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|25 MS One by one, Ama waves",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.69999999999708,
+   "count": 30,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|25 MS One by one, Ama waves",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.69999999999708,
+   "count": 29,
+   "worst": "96 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|25 MS One by one, Ama waves",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.69999999999708,
+   "count": 59,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|25 MS One by one, Ama waves",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.79999999999707,
+   "count": 11,
+   "worst": "43 deg",
+   "known": true
+  },
+  {
+   "key": "ama|speed-scaled-capture|25 MS One by one, Ama waves",
+   "who": "ama",
+   "defect": "speed-scaled-capture",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.9,
+   "count": 2,
+   "worst": "walk clip walk_happy (adult capture) played x1.28 in time: a",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|25 MS One by one, Ama waves",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 126.99999999999706,
+   "count": 58,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "ama|stride-vs-leg|25 MS One by one, Ama waves",
+   "who": "ama",
+   "defect": "stride-vs-leg",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 127.1,
+   "count": 1,
+   "worst": "19.4 cm steps at 0.42 m/s, leg 21.9 cm: 1.64x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|25 MS One by one, Ama waves",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 127.29999999999704,
+   "count": 21,
+   "worst": "61 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|25 MS One by one, Ama waves",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 129.29999999999694,
+   "count": 27,
+   "worst": "174 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|25 MS One by one, Ama waves",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 130.1999999999969,
+   "count": 7,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|25 MS One by one, Ama waves",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 130.2,
+   "count": 1,
+   "worst": "head turns at 306 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|25 MS One by one, Ama waves",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 131.47,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|25 MS One by one, Ama waves",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 131.47,
+   "count": 1,
+   "worst": "route / captured distance k = 2.125: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|25 MS One by one, Ama waves",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 131.8,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|25 MS One by one, Ama waves",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 132,
+   "count": 1,
+   "worst": "20.1 cm steps at 0.35 m/s, leg 17.1 cm: 2.23x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|25 MS One by one, Ama waves",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 132,
+   "count": 1,
+   "worst": "1.75 steps/s (105/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|25 MS One by one, Ama waves",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 132.1,
+   "count": 1,
+   "worst": "right foot drifts 3.6 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|25 MS One by one, Ama waves",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 132.1,
+   "count": 1,
+   "worst": "right foot drifts 3.7 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|25 MS One by one, Ama waves",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "25 MS One by one, Ama waves",
+   "first": 132.6,
+   "count": 1,
+   "worst": "looks 126.1 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|26 HIGH Making pretty patterns",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.79999999999674,
+   "count": 18,
+   "worst": "92 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|26 HIGH Making pretty patterns",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.79999999999674,
+   "count": 55,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|26 HIGH Making pretty patterns",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.79999999999674,
+   "count": 54,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|26 HIGH Making pretty patterns",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.89999999999674,
+   "count": 28,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|26 HIGH Making pretty patterns",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.9,
+   "count": 7,
+   "worst": "left foot drifts 4 cm from where it planted, in one stance o",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|26 HIGH Making pretty patterns",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 132.9,
+   "count": 7,
+   "worst": "left foot drifts 4.3 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|26 HIGH Making pretty patterns",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 133.19999999999672,
+   "count": 17,
+   "worst": "92 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|26 HIGH Making pretty patterns",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 134.09999999999667,
+   "count": 28,
+   "worst": "59 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|26 HIGH Making pretty patterns",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 136.4,
+   "count": 1,
+   "worst": "head turns at 363 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|26 HIGH Making pretty patterns",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "26 HIGH Making pretty patterns",
+   "first": 137.9,
+   "count": 1,
+   "worst": "head turned 83.2 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|27 MCU The count 1 2 3",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.29999999999643,
+   "count": 56,
+   "worst": "65 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|27 MCU The count 1 2 3",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.29999999999643,
+   "count": 54,
+   "worst": "44 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|27 MCU The count 1 2 3",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.29999999999643,
+   "count": 52,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|27 MCU The count 1 2 3",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.29999999999643,
+   "count": 61,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|27 MCU The count 1 2 3",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.39999999999642,
+   "count": 29,
+   "worst": "150 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|27 MCU The count 1 2 3",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.5999999999964,
+   "count": 22,
+   "worst": "171 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.6,
+   "count": 3,
+   "worst": "right foot drifts 5.8 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.6,
+   "count": 3,
+   "worst": "right foot drifts 4.2 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|27 MCU The count 1 2 3",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 138.8,
+   "count": 1,
+   "worst": "head turns at 387 deg/s",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 139.4,
+   "count": 2,
+   "worst": "left foot turns 82.4 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 139.4,
+   "count": 2,
+   "worst": "left foot turns 113.1 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 140.3999999999963,
+   "count": 17,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 140.3999999999963,
+   "count": 24,
+   "worst": "33 deg",
+   "known": true
+  },
+  {
+   "key": "teo|stretched-stride|27 MCU The count 1 2 3",
+   "who": "teo",
+   "defect": "stretched-stride",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 140.5,
+   "count": 1,
+   "worst": "route / captured distance k = 1.808: every stride stretched ",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 140.5999999999963,
+   "count": 10,
+   "worst": "42 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 140.5999999999963,
+   "count": 7,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "teo|stride-vs-leg|27 MCU The count 1 2 3",
+   "who": "teo",
+   "defect": "stride-vs-leg",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 141.1,
+   "count": 1,
+   "worst": "18.2 cm steps at 0.31 m/s, leg 17.1 cm: 2.2x the Froude pred",
+   "known": true
+  },
+  {
+   "key": "teo|cadence-for-age|27 MCU The count 1 2 3",
+   "who": "teo",
+   "defect": "cadence-for-age",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 141.1,
+   "count": 1,
+   "worst": "1.68 steps/s (101/min) for a toddler",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 141.9,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 142.1,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|27 MCU The count 1 2 3",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 142.7,
+   "count": 1,
+   "worst": "looks 97.4 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 142.9,
+   "count": 1,
+   "worst": "looks 59.2 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "grandpa|neck-rotation|27 MCU The count 1 2 3",
+   "who": "grandpa",
+   "defect": "neck-rotation",
+   "shot": "27 MCU The count 1 2 3",
+   "first": 144.3,
+   "count": 1,
+   "worst": "head turned 90.7 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|28 WIDE What a lovely sight to see",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 22,
+   "worst": "137 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|28 WIDE What a lovely sight to see",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 8,
+   "worst": "38 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|28 WIDE What a lovely sight to see",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 6,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|28 WIDE What a lovely sight to see",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 8,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|28 WIDE What a lovely sight to see",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 6,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|28 WIDE What a lovely sight to see",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 48,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|28 WIDE What a lovely sight to see",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 60,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|28 WIDE What a lovely sight to see",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.49999999999608,
+   "count": 60,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|28 WIDE What a lovely sight to see",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 144.69999999999607,
+   "count": 24,
+   "worst": "88 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|28 WIDE What a lovely sight to see",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 145.19999999999604,
+   "count": 46,
+   "worst": "53 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|28 WIDE What a lovely sight to see",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 145.2,
+   "count": 2,
+   "worst": "head turns at 382 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|28 WIDE What a lovely sight to see",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 146.27,
+   "count": 1,
+   "worst": "0 deg range",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|28 WIDE What a lovely sight to see",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 146.9,
+   "count": 5,
+   "worst": "right foot drifts 3.7 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|28 WIDE What a lovely sight to see",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 146.9,
+   "count": 5,
+   "worst": "right foot drifts 4 cm from where it planted, in one stance ",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|28 WIDE What a lovely sight to see",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 147,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|28 WIDE What a lovely sight to see",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 147.8,
+   "count": 1,
+   "worst": "looks 122.8 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|gaze-latency|28 WIDE What a lovely sight to see",
+   "who": "teo",
+   "defect": "gaze-latency",
+   "shot": "28 WIDE What a lovely sight to see",
+   "first": 150.1,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|29 MS Through the rose arch",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.49999999999574,
+   "count": 5,
+   "worst": "80 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|29 MS Through the rose arch",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.49999999999574,
+   "count": 54,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|29 MS Through the rose arch",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.49999999999574,
+   "count": 52,
+   "worst": "54 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|29 MS Through the rose arch",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.49999999999574,
+   "count": 55,
+   "worst": "28 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|29 MS Through the rose arch",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.49999999999574,
+   "count": 58,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|29 MS Through the rose arch",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "29 MS Through the rose arch",
+   "first": 150.8999999999957,
+   "count": 46,
+   "worst": "135 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|29 MS Through the rose arch",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "29 MS Through the rose arch",
+   "first": 151,
+   "count": 7,
+   "worst": "left foot drifts 3 cm from where it planted, in one stance o",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|29 MS Through the rose arch",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "29 MS Through the rose arch",
+   "first": 151,
+   "count": 7,
+   "worst": "left foot drifts 4.8 cm from where it planted, in one stance",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|29 MS Through the rose arch",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "29 MS Through the rose arch",
+   "first": 154,
+   "count": 2,
+   "worst": "head turns at 386 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|30 MS Granny lights her last lamp",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.4999999999954,
+   "count": 45,
+   "worst": "178 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|30 MS Granny lights her last lamp",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.4999999999954,
+   "count": 48,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|30 MS Granny lights her last lamp",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.4999999999954,
+   "count": 54,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|30 MS Granny lights her last lamp",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.4999999999954,
+   "count": 57,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.6,
+   "count": 7,
+   "worst": "right foot drifts 3.3 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 156.6,
+   "count": 6,
+   "worst": "right foot drifts 4 cm from where it planted, in one stance ",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|30 MS Granny lights her last lamp",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 157.09999999999536,
+   "count": 52,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|30 MS Granny lights her last lamp",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 158.89999999999526,
+   "count": 23,
+   "worst": "169 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 159.8,
+   "count": 2,
+   "worst": "right foot turns 117.5 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 160,
+   "count": 1,
+   "worst": "takes 2.5 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 160.2,
+   "count": 1,
+   "worst": "takes 2.8 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 160.6,
+   "count": 1,
+   "worst": "left foot turns 85.1 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 160.89999999999515,
+   "count": 8,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 160.89999999999515,
+   "count": 7,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 161,
+   "count": 1,
+   "worst": "looks 45.5 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 161.09999999999513,
+   "count": 6,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|30 MS Granny lights her last lamp",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 161.09999999999513,
+   "count": 6,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "granny|stiff elbow in a walk (Right)|30 MS Granny lights her last lamp",
+   "who": "granny",
+   "defect": "stiff elbow in a walk (Right)",
+   "shot": "30 MS Granny lights her last lamp",
+   "first": 162.24,
+   "count": 1,
+   "worst": "15 deg range",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|31 MCU Close your eyes, my little dear",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.39999999999506,
+   "count": 26,
+   "worst": "108 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|31 MCU Close your eyes, my little dear",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.39999999999506,
+   "count": 27,
+   "worst": "160 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|31 MCU Close your eyes, my little dear",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.39999999999506,
+   "count": 27,
+   "worst": "29 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|31 MCU Close your eyes, my little dear",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.39999999999506,
+   "count": 27,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|31 MCU Close your eyes, my little dear",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.79999999999504,
+   "count": 23,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|31 MCU Close your eyes, my little dear",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.79999999999504,
+   "count": 23,
+   "worst": "56 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|31 MCU Close your eyes, my little dear",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.8,
+   "count": 1,
+   "worst": "head turns at 388 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|31 MCU Close your eyes, my little dear",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.9,
+   "count": 3,
+   "worst": "right foot drifts 4.8 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|31 MCU Close your eyes, my little dear",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 162.9,
+   "count": 3,
+   "worst": "right foot drifts 3.9 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|31 MCU Close your eyes, my little dear",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 164.5,
+   "count": 1,
+   "worst": "right foot turns 105.7 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|31 MCU Close your eyes, my little dear",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 164.7,
+   "count": 1,
+   "worst": "looks 90.5 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|31 MCU Close your eyes, my little dear",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 164.79999999999492,
+   "count": 1,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-off-target|31 MCU Close your eyes, my little dear",
+   "who": "grandpa",
+   "defect": "gaze-off-target",
+   "shot": "31 MCU Close your eyes, my little dear",
+   "first": 164.9,
+   "count": 1,
+   "worst": "looks 84.3 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|31b CU Teo strokes the bunny",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 28,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|31b CU Teo strokes the bunny",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 10,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|31b CU Teo strokes the bunny",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 22,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|31b CU Teo strokes the bunny",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 21,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|31b CU Teo strokes the bunny",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 28,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|31b CU Teo strokes the bunny",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.0999999999949,
+   "count": 28,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|31b CU Teo strokes the bunny",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.1,
+   "count": 1,
+   "worst": "head turns at 368 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|31b CU Teo strokes the bunny",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.2999999999949,
+   "count": 14,
+   "worst": "28 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|31b CU Teo strokes the bunny",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.4,
+   "count": 4,
+   "worst": "left foot drifts 7 cm from where it planted, in one stance o",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|31b CU Teo strokes the bunny",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.49999999999488,
+   "count": 10,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|31b CU Teo strokes the bunny",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.5,
+   "count": 1,
+   "worst": "left foot drifts 34.9 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "granny|foot-spin|31b CU Teo strokes the bunny",
+   "who": "granny",
+   "defect": "foot-spin",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 165.5,
+   "count": 1,
+   "worst": "left foot turns 151.8 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|31b CU Teo strokes the bunny",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 167.4,
+   "count": 1,
+   "worst": "takes 2.6 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|31b CU Teo strokes the bunny",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "31b CU Teo strokes the bunny",
+   "first": 167.7,
+   "count": 1,
+   "worst": "right foot turns 67.9 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|32 MS Happy dreams are waiting near",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 167.89999999999475,
+   "count": 31,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|32 MS Happy dreams are waiting near",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 167.89999999999475,
+   "count": 31,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|32 MS Happy dreams are waiting near",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 167.89999999999475,
+   "count": 29,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|32 MS Happy dreams are waiting near",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 167.89999999999475,
+   "count": 26,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|32 MS Happy dreams are waiting near",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 167.89999999999475,
+   "count": 30,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Right foot)|32 MS Happy dreams are waiting near",
+   "who": "granny",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.09999999999474,
+   "count": 6,
+   "worst": "24 deg",
+   "known": true
+  },
+  {
+   "key": "granny|foot-slide|32 MS Happy dreams are waiting near",
+   "who": "granny",
+   "defect": "foot-slide",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.1,
+   "count": 1,
+   "worst": "right foot drifts 31.9 cm from where it planted, in one stan",
+   "known": true
+  },
+  {
+   "key": "granny|ankle twist (Left foot)|32 MS Happy dreams are waiting near",
+   "who": "granny",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.19999999999473,
+   "count": 2,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-slide|32 MS Happy dreams are waiting near",
+   "who": "grandpa",
+   "defect": "foot-slide",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.2,
+   "count": 2,
+   "worst": "left foot drifts 37.4 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "grandpa|foot-spin|32 MS Happy dreams are waiting near",
+   "who": "grandpa",
+   "defect": "foot-spin",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.2,
+   "count": 2,
+   "worst": "left foot turns 108.5 deg flat on the floor",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|32 MS Happy dreams are waiting near",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.39999999999472,
+   "count": 26,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Right foot)|32 MS Happy dreams are waiting near",
+   "who": "grandpa",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.39999999999472,
+   "count": 11,
+   "worst": "26 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|ankle twist (Left foot)|32 MS Happy dreams are waiting near",
+   "who": "grandpa",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 168.5999999999947,
+   "count": 7,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|32 MS Happy dreams are waiting near",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "32 MS Happy dreams are waiting near",
+   "first": 169.5,
+   "count": 1,
+   "worst": "takes 2.7 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|32b CU couple smile at each other",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 170.99999999999457,
+   "count": 30,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|32b CU couple smile at each other",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 170.99999999999457,
+   "count": 18,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|32b CU couple smile at each other",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 170.99999999999457,
+   "count": 25,
+   "worst": "68 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|32b CU couple smile at each other",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 170.99999999999457,
+   "count": 25,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|32b CU couple smile at each other",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 170.99999999999457,
+   "count": 29,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|32b CU couple smile at each other",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "32b CU couple smile at each other",
+   "first": 171.5,
+   "count": 1,
+   "worst": "head turns at 380 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|32b CU couple smile at each other",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "32b CU couple smile at each other",
+   "first": 171.59999999999454,
+   "count": 24,
+   "worst": "58 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|32b CU couple smile at each other",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "32b CU couple smile at each other",
+   "first": 172.1,
+   "count": 1,
+   "worst": "takes 1.6 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|33 MWSUP Sail upon a cloud of white",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9,
+   "count": 1,
+   "worst": "head turns at 380 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9999999999944,
+   "count": 30,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9999999999944,
+   "count": 25,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9999999999944,
+   "count": 22,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9999999999944,
+   "count": 30,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 173.9999999999944,
+   "count": 30,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|33 MWSUP Sail upon a cloud of white",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33 MWSUP Sail upon a cloud of white",
+   "first": 175.19999999999433,
+   "count": 18,
+   "worst": "38 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|33b CU Teo points to the cloud",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 29,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|33b CU Teo points to the cloud",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 25,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|33b CU Teo points to the cloud",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 28,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|33b CU Teo points to the cloud",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 26,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|33b CU Teo points to the cloud",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 29,
+   "worst": "29 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|33b CU Teo points to the cloud",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "33b CU Teo points to the cloud",
+   "first": 176.99999999999423,
+   "count": 29,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|34 WIDE Through the peaceful gentle night",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 179.89999999999407,
+   "count": 31,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|34 WIDE Through the peaceful gentle night",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 179.89999999999407,
+   "count": 31,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|34 WIDE Through the peaceful gentle night",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 179.89999999999407,
+   "count": 31,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|34 WIDE Through the peaceful gentle night",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 180.29999999999404,
+   "count": 26,
+   "worst": "56 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|34 WIDE Through the peaceful gentle night",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 180.3,
+   "count": 2,
+   "worst": "head turns at 366 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|34 WIDE Through the peaceful gentle night",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 180.39999999999404,
+   "count": 25,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|34 WIDE Through the peaceful gentle night",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 181.3,
+   "count": 1,
+   "worst": "head turned 86.3 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|34 WIDE Through the peaceful gentle night",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34 WIDE Through the peaceful gentle night",
+   "first": 181.89999999999395,
+   "count": 11,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|34b CU Teo looks up",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 182.9999999999939,
+   "count": 30,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|34b CU Teo looks up",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 182.9999999999939,
+   "count": 30,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|34b CU Teo looks up",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 182.9999999999939,
+   "count": 25,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|34b CU Teo looks up",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 182.9999999999939,
+   "count": 28,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|34b CU Teo looks up",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 183.39999999999387,
+   "count": 26,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|34b CU Teo looks up",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "34b CU Teo looks up",
+   "first": 183.69999999999385,
+   "count": 23,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|34b CU Teo looks up",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "34b CU Teo looks up",
+   "first": 183.8,
+   "count": 1,
+   "worst": "head turned 98.3 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|35 MCU Let the moonlight softly gleam",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 30,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|35 MCU Let the moonlight softly gleam",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 7,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|35 MCU Let the moonlight softly gleam",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 26,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|35 MCU Let the moonlight softly gleam",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 24,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|35 MCU Let the moonlight softly gleam",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 25,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|35 MCU Let the moonlight softly gleam",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35 MCU Let the moonlight softly gleam",
+   "first": 185.99999999999372,
+   "count": 30,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|35b CU moonlit face",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35b CU moonlit face",
+   "first": 188.99999999999355,
+   "count": 30,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|35b CU moonlit face",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35b CU moonlit face",
+   "first": 188.99999999999355,
+   "count": 30,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|35b CU moonlit face",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35b CU moonlit face",
+   "first": 188.99999999999355,
+   "count": 30,
+   "worst": "29 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|35b CU moonlit face",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35b CU moonlit face",
+   "first": 188.99999999999355,
+   "count": 29,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|35b CU moonlit face",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "35b CU moonlit face",
+   "first": 189.09999999999354,
+   "count": 26,
+   "worst": "54 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|35b CU moonlit face",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "35b CU moonlit face",
+   "first": 189.1,
+   "count": 2,
+   "worst": "head turns at 371 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|35b CU moonlit face",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "35b CU moonlit face",
+   "first": 189.19999999999354,
+   "count": 24,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|36 MS As you find a lovely dream",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 191.99999999999338,
+   "count": 31,
+   "worst": "56 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|36 MS As you find a lovely dream",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 191.99999999999338,
+   "count": 10,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|36 MS As you find a lovely dream",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 191.99999999999338,
+   "count": 31,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|36 MS As you find a lovely dream",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 191.99999999999338,
+   "count": 31,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|36 MS As you find a lovely dream",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 192.1,
+   "count": 1,
+   "worst": "takes 1.8 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|36 MS As you find a lovely dream",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 192.19999999999337,
+   "count": 29,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|36 MS As you find a lovely dream",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36 MS As you find a lovely dream",
+   "first": 192.49999999999335,
+   "count": 26,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|36b CU the bunny dreams",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.0999999999932,
+   "count": 30,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|36b CU the bunny dreams",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.0999999999932,
+   "count": 24,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|36b CU the bunny dreams",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.0999999999932,
+   "count": 23,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|36b CU the bunny dreams",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.0999999999932,
+   "count": 30,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|36b CU the bunny dreams",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.0999999999932,
+   "count": 30,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|36b CU the bunny dreams",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.39999999999318,
+   "count": 27,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|36b CU the bunny dreams",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "36b CU the bunny dreams",
+   "first": 195.5,
+   "count": 1,
+   "worst": "takes 1.6 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|36b CU the bunny dreams",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "36b CU the bunny dreams",
+   "first": 197.9,
+   "count": 1,
+   "worst": "head turns at 385 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|37 MS Silent yawn, the quilt",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 31,
+   "worst": "70 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|37 MS Silent yawn, the quilt",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 16,
+   "worst": "34 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|37 MS Silent yawn, the quilt",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 25,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|37 MS Silent yawn, the quilt",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 24,
+   "worst": "53 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|37 MS Silent yawn, the quilt",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 26,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|37 MS Silent yawn, the quilt",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.09999999999303,
+   "count": 30,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|37 MS Silent yawn, the quilt",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.1,
+   "count": 1,
+   "worst": "takes 2 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|37 MS Silent yawn, the quilt",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-off-target|37 MS Silent yawn, the quilt",
+   "who": "granny",
+   "defect": "gaze-off-target",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 198.9,
+   "count": 1,
+   "worst": "looks 92.3 deg away from the target (eyes)",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|37 MS Silent yawn, the quilt",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "37 MS Silent yawn, the quilt",
+   "first": 200.2,
+   "count": 1,
+   "worst": "head turns at 381 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|38 MCU Twinkle twinkle little star",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 201.19999999999285,
+   "count": 52,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|38 MCU Twinkle twinkle little star",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 201.19999999999285,
+   "count": 50,
+   "worst": "37 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|38 MCU Twinkle twinkle little star",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 201.19999999999285,
+   "count": 47,
+   "worst": "40 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|38 MCU Twinkle twinkle little star",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 201.19999999999285,
+   "count": 47,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|38 MCU Twinkle twinkle little star",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 201.19999999999285,
+   "count": 51,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|38 MCU Twinkle twinkle little star",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 202.0999999999928,
+   "count": 43,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|38 MCU Twinkle twinkle little star",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "38 MCU Twinkle twinkle little star",
+   "first": 202.1,
+   "count": 1,
+   "worst": "head turned 101.2 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|39 WIDE Send your wishes near and far",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.39999999999256,
+   "count": 30,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|39 WIDE Send your wishes near and far",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.39999999999256,
+   "count": 7,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|39 WIDE Send your wishes near and far",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.39999999999256,
+   "count": 30,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|39 WIDE Send your wishes near and far",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.39999999999256,
+   "count": 30,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|39 WIDE Send your wishes near and far",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.69999999999254,
+   "count": 26,
+   "worst": "55 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|39 WIDE Send your wishes near and far",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.7,
+   "count": 2,
+   "worst": "head turns at 388 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|39 WIDE Send your wishes near and far",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 206.79999999999254,
+   "count": 24,
+   "worst": "69 deg",
+   "known": true
+  },
+  {
+   "key": "ama|foot-slide|39 WIDE Send your wishes near and far",
+   "who": "ama",
+   "defect": "foot-slide",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 208.1,
+   "count": 1,
+   "worst": "right foot drifts 7.6 cm from where it planted, in one stanc",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|39 WIDE Send your wishes near and far",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "39 WIDE Send your wishes near and far",
+   "first": 208.2,
+   "count": 1,
+   "worst": "head turned 100.6 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|39b CU couple look up at the wish lights",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.3999999999924,
+   "count": 31,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|39b CU couple look up at the wish lights",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.3999999999924,
+   "count": 31,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|39b CU couple look up at the wish lights",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.3999999999924,
+   "count": 31,
+   "worst": "30 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|39b CU couple look up at the wish lights",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.3999999999924,
+   "count": 31,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|39b CU couple look up at the wish lights",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.79999999999237,
+   "count": 15,
+   "worst": "52 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|39b CU couple look up at the wish lights",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 209.99999999999235,
+   "count": 14,
+   "worst": "88 deg",
+   "known": true
+  },
+  {
+   "key": "ama|speed-scaled-capture|39b CU couple look up at the wish lights",
+   "who": "ama",
+   "defect": "speed-scaled-capture",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 211,
+   "count": 1,
+   "worst": "walk clip walk_happy (adult capture) played x1.28 in time: a",
+   "known": true
+  },
+  {
+   "key": "ama|stride-vs-leg|39b CU couple look up at the wish lights",
+   "who": "ama",
+   "defect": "stride-vs-leg",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 211.2,
+   "count": 1,
+   "worst": "20.7 cm steps at 0.48 m/s, leg 21.9 cm: 1.61x the Froude pre",
+   "known": true
+  },
+  {
+   "key": "clock|teleport|39b CU couple look up at the wish lights",
+   "who": "clock",
+   "defect": "teleport",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 212.3,
+   "count": 1,
+   "worst": "clock jumps 50.27 m in one frame without a hand",
+   "known": true
+  },
+  {
+   "key": "clock|floating-object|39b CU couple look up at the wish lights",
+   "who": "clock",
+   "defect": "floating-object",
+   "shot": "39b CU couple look up at the wish lights",
+   "first": 212.4,
+   "count": 1,
+   "worst": "clock rests 22.3 cm above the surface below it, not held",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 212.4999999999922,
+   "count": 30,
+   "worst": "56 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 212.4999999999922,
+   "count": 7,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 212.4999999999922,
+   "count": 28,
+   "worst": "23 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 212.4999999999922,
+   "count": 29,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 212.7999999999922,
+   "count": 14,
+   "worst": "62 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|40 MWS Keep the sleeping meadow bright",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 213.09999999999218,
+   "count": 16,
+   "worst": "39 deg",
+   "known": true
+  },
+  {
+   "key": "clock|teleport|40 MWS Keep the sleeping meadow bright",
+   "who": "clock",
+   "defect": "teleport",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 213.1,
+   "count": 1,
+   "worst": "clock jumps 23.31 m in one frame without a hand",
+   "known": true
+  },
+  {
+   "key": "ama|foot-slide|40 MWS Keep the sleeping meadow bright",
+   "who": "ama",
+   "defect": "foot-slide",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 215,
+   "count": 1,
+   "worst": "right foot drifts 13.1 cm from where it planted, in one stan",
+   "known": true
+  },
+  {
+   "key": "ama|speed-scaled-capture|40 MWS Keep the sleeping meadow bright",
+   "who": "ama",
+   "defect": "speed-scaled-capture",
+   "shot": "40 MWS Keep the sleeping meadow bright",
+   "first": 215.37,
+   "count": 1,
+   "worst": "walk clip walk_happy (adult capture) played x1.28 in time: a",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 215.49999999999204,
+   "count": 26,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 215.49999999999204,
+   "count": 26,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 215.59999999999204,
+   "count": 25,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 215.69999999999203,
+   "count": 7,
+   "worst": "53 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 215.999999999992,
+   "count": 9,
+   "worst": "24 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|41 MS Meadow bright, the lane sleeps",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 216.199999999992,
+   "count": 5,
+   "worst": "144 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|41 MS Meadow bright, the lane sleeps",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 216.6,
+   "count": 1,
+   "worst": "takes 2.1 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|41 MS Meadow bright, the lane sleeps",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "41 MS Meadow bright, the lane sleeps",
+   "first": 217.8,
+   "count": 1,
+   "worst": "head turns at 362 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|42 CRANE Wrap the world in tender light",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.0999999999919,
+   "count": 61,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|42 CRANE Wrap the world in tender light",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.0999999999919,
+   "count": 37,
+   "worst": "46 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|42 CRANE Wrap the world in tender light",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.0999999999919,
+   "count": 46,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|42 CRANE Wrap the world in tender light",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.0999999999919,
+   "count": 53,
+   "worst": "49 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|42 CRANE Wrap the world in tender light",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.0999999999919,
+   "count": 60,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|42 CRANE Wrap the world in tender light",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 218.79999999999185,
+   "count": 2,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|42 CRANE Wrap the world in tender light",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 220.1,
+   "count": 2,
+   "worst": "head turned 86.7 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|42 CRANE Wrap the world in tender light",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 220.2,
+   "count": 1,
+   "worst": "head turns at 388 deg/s",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|42 CRANE Wrap the world in tender light",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "42 CRANE Wrap the world in tender light",
+   "first": 224.1,
+   "count": 1,
+   "worst": "takes 2.2 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|43 MCU When the morning comes to play",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.19999999999155,
+   "count": 30,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|43 MCU When the morning comes to play",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.19999999999155,
+   "count": 25,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|43 MCU When the morning comes to play",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.19999999999155,
+   "count": 15,
+   "worst": "74 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|43 MCU When the morning comes to play",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.19999999999155,
+   "count": 21,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|43 MCU When the morning comes to play",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.19999999999155,
+   "count": 30,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|43 MCU When the morning comes to play",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 224.3,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|43 MCU When the morning comes to play",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "43 MCU When the morning comes to play",
+   "first": 226.6,
+   "count": 1,
+   "worst": "head turns at 375 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|43b CU palm on the bunny",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 227.19999999999138,
+   "count": 31,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|43b CU palm on the bunny",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 227.19999999999138,
+   "count": 21,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|43b CU palm on the bunny",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 227.19999999999138,
+   "count": 23,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|43b CU palm on the bunny",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 227.19999999999138,
+   "count": 30,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|43b CU palm on the bunny",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "43b CU palm on the bunny",
+   "first": 228.9,
+   "count": 1,
+   "worst": "head turns at 385 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|43b CU palm on the bunny",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 228.99999999999127,
+   "count": 13,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|43b CU palm on the bunny",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "43b CU palm on the bunny",
+   "first": 229.99999999999122,
+   "count": 3,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|44 MS We will greet a happy day",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "44 MS We will greet a happy day",
+   "first": 230.2999999999912,
+   "count": 34,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|44 MS We will greet a happy day",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44 MS We will greet a happy day",
+   "first": 230.2999999999912,
+   "count": 31,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|44 MS We will greet a happy day",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44 MS We will greet a happy day",
+   "first": 230.2999999999912,
+   "count": 34,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|44 MS We will greet a happy day",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44 MS We will greet a happy day",
+   "first": 230.2999999999912,
+   "count": 34,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|44 MS We will greet a happy day",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "44 MS We will greet a happy day",
+   "first": 230.79999999999117,
+   "count": 29,
+   "worst": "19 deg",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|44 MS We will greet a happy day",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "44 MS We will greet a happy day",
+   "first": 232.2,
+   "count": 1,
+   "worst": "head turned 90.9 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|neck-rotation|44b CU eyes close",
+   "who": "teo",
+   "defect": "neck-rotation",
+   "shot": "44b CU eyes close",
+   "first": 233.6,
+   "count": 1,
+   "worst": "head turned 86.2 deg from the chest",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|44b CU eyes close",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "44b CU eyes close",
+   "first": 233.699999999991,
+   "count": 34,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|44b CU eyes close",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "44b CU eyes close",
+   "first": 233.699999999991,
+   "count": 19,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|44b CU eyes close",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44b CU eyes close",
+   "first": 233.699999999991,
+   "count": 26,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|44b CU eyes close",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44b CU eyes close",
+   "first": 233.699999999991,
+   "count": 33,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|44b CU eyes close",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "44b CU eyes close",
+   "first": 234.09999999999098,
+   "count": 3,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|44b CU eyes close",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "44b CU eyes close",
+   "first": 235.4,
+   "count": 1,
+   "worst": "head turns at 385 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|44b CU eyes close",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "44b CU eyes close",
+   "first": 235.7999999999909,
+   "count": 13,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|45 MS Granny rests her hand on his shoulder",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.0999999999908,
+   "count": 33,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|45 MS Granny rests her hand on his shoulder",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.0999999999908,
+   "count": 30,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|45 MS Granny rests her hand on his shoulder",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.0999999999908,
+   "count": 18,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|45 MS Granny rests her hand on his shoulder",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.0999999999908,
+   "count": 24,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|45 MS Granny rests her hand on his shoulder",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.1,
+   "count": 1,
+   "worst": "takes 2.1 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|45 MS Granny rests her hand on his shoulder",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.1999999999908,
+   "count": 32,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|45 MS Granny rests her hand on his shoulder",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "45 MS Granny rests her hand on his shoulder",
+   "first": 237.7,
+   "count": 1,
+   "worst": "head turns at 376 deg/s",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|45b CU couple nod goodnight",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "45b CU couple nod goodnight",
+   "first": 240.39999999999063,
+   "count": 32,
+   "worst": "57 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|45b CU couple nod goodnight",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "45b CU couple nod goodnight",
+   "first": 240.39999999999063,
+   "count": 22,
+   "worst": "19 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|45b CU couple nod goodnight",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45b CU couple nod goodnight",
+   "first": 240.39999999999063,
+   "count": 31,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|45b CU couple nod goodnight",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45b CU couple nod goodnight",
+   "first": 240.39999999999063,
+   "count": 31,
+   "worst": "22 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|45b CU couple nod goodnight",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "45b CU couple nod goodnight",
+   "first": 242.4999999999905,
+   "count": 11,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 243.59999999999044,
+   "count": 33,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 243.59999999999044,
+   "count": 33,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 243.59999999999044,
+   "count": 33,
+   "worst": "20 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 244.09999999999042,
+   "count": 28,
+   "worst": "86 deg",
+   "known": true
+  },
+  {
+   "key": "ama|head-snap|46 MCU The lamplighter turns her lantern down",
+   "who": "ama",
+   "defect": "head-snap",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 244.2,
+   "count": 2,
+   "worst": "head turns at 388 deg/s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 244.2999999999904,
+   "count": 23,
+   "worst": "49 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|46 MCU The lamplighter turns her lantern down",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "46 MCU The lamplighter turns her lantern down",
+   "first": 245.39999999999034,
+   "count": 2,
+   "worst": "15 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 246.89999999999026,
+   "count": 49,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 246.89999999999026,
+   "count": 49,
+   "worst": "21 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 247.39999999999023,
+   "count": 44,
+   "worst": "47 deg",
+   "known": true
+  },
+  {
+   "key": "granny|gaze-latency|47 RISE Rise over the sleeping town to the star",
+   "who": "granny",
+   "defect": "gaze-latency",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 247.6,
+   "count": 2,
+   "worst": "takes 2 s to look at the new target",
+   "known": true
+  },
+  {
+   "key": "grandpa|gaze-latency|47 RISE Rise over the sleeping town to the star",
+   "who": "grandpa",
+   "defect": "gaze-latency",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 247.8,
+   "count": 1,
+   "worst": "never reaches the new target within 3 s",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Left foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "ama",
+   "defect": "ankle twist (Left foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 248.39999999999017,
+   "count": 29,
+   "worst": "19 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 249.19999999999013,
+   "count": 26,
+   "worst": "78 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Left foot)|47 RISE Rise over the sleeping town to the star",
+   "who": "pip",
+   "defect": "ankle twist (Left foot)",
+   "shot": "47 RISE Rise over the sleeping town to the star",
+   "first": 249.4999999999901,
+   "count": 2,
+   "worst": "16 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Left foot)|250-260 s",
+   "who": "teo",
+   "defect": "ankle twist (Left foot)",
+   "shot": "250-260 s",
+   "first": 251.79999999998998,
+   "count": 3,
+   "worst": "79 deg",
+   "known": true
+  },
+  {
+   "key": "teo|ankle twist (Right foot)|250-260 s",
+   "who": "teo",
+   "defect": "ankle twist (Right foot)",
+   "shot": "250-260 s",
+   "first": 251.79999999998998,
+   "count": 3,
+   "worst": "36 deg",
+   "known": true
+  },
+  {
+   "key": "ama|ankle twist (Right foot)|250-260 s",
+   "who": "ama",
+   "defect": "ankle twist (Right foot)",
+   "shot": "250-260 s",
+   "first": 251.79999999998998,
+   "count": 3,
+   "worst": "35 deg",
+   "known": true
+  },
+  {
+   "key": "pip|ankle twist (Right foot)|250-260 s",
+   "who": "pip",
+   "defect": "ankle twist (Right foot)",
+   "shot": "250-260 s",
+   "first": 251.79999999998998,
+   "count": 3,
+   "worst": "17 deg",
+   "known": true
+  }
+ ]
+}

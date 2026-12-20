@@ -1,0 +1,95 @@
+{
+ "episode": 62,
+ "status": "FAIL",
+ "required": true,
+ "partial": null,
+ "at": "2026-12-19T05:31:36.944Z",
+ "counts": {
+  "critical": 206,
+  "high": 1299,
+  "medium": 385,
+  "low": 610
+ },
+ "areas": {
+  "movement": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 58,
+    "medium": 77,
+    "low": 0
+   },
+   "line": "movement: FAIL (0 critical, 58 high, 77 medium, 0 low); worst ama stride-vs-leg 0:04.8-0:18.0: 20 cm steps at 0.37 m/s, leg 21.9 cm: 1.81x the Froude prediction (11.1 cm, 3.37 steps/s)"
+  },
+  "foot-sliding": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 203,
+    "high": 913,
+    "medium": 189,
+    "low": 432
+   },
+   "line": "foot-sliding: FAIL (203 critical, 913 high, 189 medium, 432 low); worst macdonald foot-slide 0:00.0-0:08.6: left foot drifts 101.9 cm from where it planted, in one stance of 8.67 s (peak 26.1 cm/frame)"
+  },
+  "clipping": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 243,
+    "medium": 0,
+    "low": 178
+   },
+   "line": "clipping: FAIL (0 critical, 243 high, 0 medium, 178 low); worst film clipping-gate 0:00.0-0:00.0: clipping gate FAIL: 241 visible clipping fault(s) that no contact declares (102 high, 77 medium, 62 low), in 387 time ranges"
+  },
+  "attachment": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+   },
+   "line": "attachment: FAIL (0 critical, 1 high, 2 medium, 0 low); worst ball floating-object 2:42.9-2:43.3: ball rests 16.1 cm above the surface below it, not held"
+  },
+  "gaze": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 3,
+    "high": 80,
+    "medium": 115,
+    "low": 0
+   },
+   "line": "gaze: FAIL (3 critical, 80 high, 115 medium, 0 low); worst teo head-snap 1:21.3-1:21.6: head turns at 2614 deg/s"
+  },
+  "animals": {
+   "status": "NOT-MEASURED",
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "line": "animals: NOT-MEASURED (0 critical, 0 high, 0 medium, 0 low)"
+  },
+  "faces": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "line": "faces: FAIL (0 critical, 1 high, 1 medium, 0 low); worst macdonald mouthing 1:24.7-1:26.2: mouth open 0.12 without a sung line"
+  },
+  "contact": {
+   "status": "FAIL",
+   "counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+   },
+   "line": "contact: FAIL (0 critical, 3 high, 1 medium, 0 low); worst pip contact-hover 2:38.5-2:38.8: left palm 9 cm above the ball during a declared touch"
+  }
+ }
+}

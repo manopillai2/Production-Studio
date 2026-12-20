@@ -1,0 +1,558 @@
+{
+ "episode": 58,
+ "status": "PASS",
+ "failures": [],
+ "partial": null,
+ "at": "2026-12-17T04:35:13.427Z",
+ "server": "http://localhost:5198",
+ "runtimeS": 77,
+ "fingerprint": {
+  "build": "ffc1be4dcc946e9b1d11",
+  "direction": "0e0a1af0c10621dad7b0",
+  "tool": "48c68b42c2b4ba8527fa"
+ },
+ "manifest": {
+  "file": "projects/ep58-away-in-a-manger/clipping-contacts.json",
+  "sha": "271e9f628e317aa8b7b1"
+ },
+ "coverage": {
+  "fps": 24,
+  "frames": 6935,
+  "subFrames": 580430,
+  "duration": 288.92,
+  "deltaCm": 3,
+  "worstStepCm": 4.68,
+  "tauCm": {
+   "self": 1.5,
+   "handHand": 2.5,
+   "body": 1.5,
+   "prop": 1.5,
+   "set": 1.5,
+   "ground": 2,
+   "layer": 1.5
+  },
+  "workers": 13,
+  "workerCpuS": 0,
+  "runsOfFrames": 36,
+  "runsScanned": 0,
+  "runsReusedUnchanged": 193,
+  "peakMemoryGB": 0.45,
+  "phasesS": {
+   "pose": 20,
+   "waitForWorkers": 0,
+   "visibility": 0,
+   "stills": 0
+  }
+ },
+ "scene": {
+  "stage": "rC0",
+  "owners": [
+   {
+    "name": "mary",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "joseph",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "manger58-lamb",
+    "kind": "person",
+    "how": "unclaimed skinned model"
+   },
+   {
+    "name": "manger58-cow",
+    "kind": "person",
+    "how": "unclaimed skinned model"
+   }
+  ],
+  "meshes": 495,
+  "skipped": {
+   "ghost": 9,
+   "sky": 3,
+   "sprites": 29,
+   "points": 1,
+   "lines": 0
+  },
+  "grabs": 0,
+  "hookContacts": 35
+ },
+ "groupGapS": 1,
+ "counts": {
+  "faults": 3,
+  "visibleFaults": 0,
+  "confirmedFaults": 0,
+  "findings": 3,
+  "visible": 0,
+  "confirmed": 0,
+  "waived": 0,
+  "hidden": 3,
+  "hiddenBehindEdge": 0,
+  "declaredContacts": 11
+ },
+ "faults": [
+  {
+   "id": "F:s4:cs:mary~set:manger58@17.75",
+   "key": "cs|mary~set:manger58",
+   "from": 17.625,
+   "to": 18.042,
+   "shots": [
+    4
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "manger58 @(-1.1,0.0,-0.5)",
+   "parts": [
+    "left foot / manger58 @(-1.1,0.0,-0.5) 2.4 cm"
+   ],
+   "depthCm": 2.4,
+   "peakPx1080": 10.5,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 17.8333,
+   "ranges": [
+    {
+     "id": "s4:cs:mary~set:manger58@17.75",
+     "shot": 4,
+     "from": 17.625,
+     "to": 18.042,
+     "depthCm": 2.4,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s7:self:joseph~joseph@26.25",
+   "key": "own|joseph~joseph",
+   "from": 26.361,
+   "to": 26.472,
+   "shots": [
+    7
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "joseph",
+   "aPart": "right forearm",
+   "b": "joseph",
+   "bPart": "head",
+   "parts": [
+    "right forearm / head 3.8 cm",
+    "head / right forearm 2.8 cm"
+   ],
+   "depthCm": 3.8,
+   "peakPx1080": 10.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/001-s7-26.42.jpg",
+   "stillT": 26.4167,
+   "ranges": [
+    {
+     "id": "s7:self:joseph~joseph@26.25",
+     "shot": 7,
+     "from": 26.361,
+     "to": 26.472,
+     "depthCm": 3.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s14:cs:mary~set:manger58@68.50",
+   "key": "cs|mary~set:manger58",
+   "from": 68.375,
+   "to": 68.417,
+   "shots": [
+    14
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger58 @(0.0,0.6,-6.0)",
+   "parts": [
+    "right hand / manger58 @(0.0,0.6,-6.0) 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 12,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/002-s14-68.38.jpg",
+   "stillT": 68.375,
+   "ranges": [
+    {
+     "id": "s14:cs:mary~set:manger58@68.50",
+     "shot": 14,
+     "from": 68.375,
+     "to": 68.417,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "s4:cs:mary~set:manger58@17.75",
+   "shot": 4,
+   "from": 17.625,
+   "to": 18.042,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "manger58 @(-1.1,0.0,-0.5)",
+   "parts": [
+    "left foot / manger58 @(-1.1,0.0,-0.5) 2.4 cm"
+   ],
+   "meshes": [
+    "m_Leftfoot / -"
+   ],
+   "depthCm": 2.4,
+   "peakT": 17.8333,
+   "peakPx1080": 10.5,
+   "frames": 10,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s7:self:joseph~joseph@26.25",
+   "shot": 7,
+   "from": 26.361,
+   "to": 26.472,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "joseph",
+   "aPart": "right forearm",
+   "b": "joseph",
+   "bPart": "head",
+   "parts": [
+    "right forearm / head 3.8 cm",
+    "head / right forearm 2.8 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_head",
+    "m_RightEye_glint / m_g_Rightsleeve57"
+   ],
+   "depthCm": 3.8,
+   "peakT": 26.4167,
+   "peakPx1080": 10.7,
+   "frames": 4,
+   "subFrames": 6,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/001-s7-26.42.jpg"
+  },
+  {
+   "id": "s14:cs:mary~set:manger58@68.50",
+   "shot": 14,
+   "from": 68.375,
+   "to": 68.417,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger58 @(0.0,0.6,-6.0)",
+   "parts": [
+    "right hand / manger58 @(0.0,0.6,-6.0) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.6,
+   "peakT": 68.375,
+   "peakPx1080": 12,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/002-s14-68.38.jpg"
+  }
+ ],
+ "declared": [
+  {
+   "source": "stage",
+   "reason": "Joseph carries and hangs his lantern (natural stage)",
+   "a": "joseph",
+   "aPart": "hand|forearm",
+   "b": "set:lanternJoseph",
+   "bPart": "",
+   "from": -5,
+   "to": 28.45,
+   "maxDepthCm": 4,
+   "frames": 791,
+   "deepestCm": 3.3,
+   "pairs": [
+    "joseph right hand / set manger58_lanternJoseph @(-1.8,1.0,5.1)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.8,0.9,5.1)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.7,1.0,5.1)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.7,0.9,5.1)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.7,1.0,5.0)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.6,1.0,5.0)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.5,1.0,5.0)",
+    "joseph right hand / set manger58_lanternJoseph @(-1.5,1.0,4.9)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Joseph's hand holds the iron hook while he hangs the lantern on it and lets go (natural stage)",
+   "a": "joseph",
+   "aPart": "hand|forearm",
+   "b": "set:manger58",
+   "bPart": "",
+   "from": 24.7,
+   "to": 26.55,
+   "maxDepthCm": 3,
+   "frames": 2,
+   "deepestCm": 2.5,
+   "pairs": [
+    "joseph right hand / set manger58 @(1.6,1.8,-3.5)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary baby: lays, lifts, strokes or steadies the baby over the hay (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:hayManger",
+   "bPart": "",
+   "from": 27.7,
+   "to": 31.95,
+   "maxDepthCm": 4,
+   "frames": 924,
+   "deepestCm": 4,
+   "pairs": [
+    "mary right hand / set manger58_hayManger @(-0.0,0.6,-6.2)",
+    "mary right hand / set manger58_hayManger @(0.0,0.6,-6.2)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.1)",
+    "mary left hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.2)",
+    "mary left hand / set manger58_hayManger @(-0.3,0.6,-6.2)",
+    "mary left forearm / set manger58_hayManger @(-0.2,0.6,-6.1)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "soft straw gives way under the sliding hands (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:hay",
+   "bPart": "",
+   "from": 27.7,
+   "to": 31.95,
+   "maxDepthCm": 10,
+   "frames": 290,
+   "deepestCm": 7.9,
+   "pairs": [
+    "mary right hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left forearm / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left forearm / set manger58_hayManger @(-0.2,0.6,-6.1)",
+    "mary right forearm / set manger58_hayManger @(0.1,0.6,-6.1)"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "soft straw gives way: first lay-down: Mary slides her hands out from under the baby through the loose straw",
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "bPart": "",
+   "from": 29.4,
+   "to": 31.6,
+   "maxDepthCm": 10,
+   "frames": 192,
+   "deepestCm": 7.9,
+   "pairs": [
+    "mary left forearm / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right forearm / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.3)",
+    "mary left hand / set manger58_hayManger @(-0.1,0.7,-6.3)",
+    "mary right hand / set manger58_hayManger @(0.1,0.7,-6.2)",
+    "mary right hand / set manger58_hayManger @(0.1,0.7,-6.3)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary stroke: lays, lifts, strokes or steadies the baby over the hay (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:manger58",
+   "bPart": "",
+   "from": 44.2,
+   "to": 47.9,
+   "maxDepthCm": 4,
+   "frames": 6,
+   "deepestCm": 2.7,
+   "pairs": [
+    "mary left hand / set manger58 @(0.0,0.5,-6.0)",
+    "mary right hand / set manger58Baby @(-0.0,0.8,-6.3)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary rimRock: lays, lifts, strokes or steadies the baby over the hay (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:manger58",
+   "bPart": "",
+   "from": 142.6,
+   "to": 147.6,
+   "maxDepthCm": 4,
+   "frames": 49,
+   "deepestCm": 2.6,
+   "pairs": [
+    "mary right hand / set manger58 @(0.0,0.6,-6.0)",
+    "mary right hand / set manger58 @(0.0,0.5,-6.0)",
+    "mary right hand / set manger58 @(-0.5,0.6,-6.3)",
+    "mary right forearm / set manger58 @(0.0,0.6,-6.0)",
+    "mary right forearm / set manger58 @(-0.5,0.6,-6.3)",
+    "mary right hand / set manger58 @(-0.5,0.5,-6.3)",
+    "mary right forearm / set manger58 @(0.0,0.5,-6.0)"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "soft straw gives way: the lift: Mary slides her hands under the baby through the loose straw",
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "bPart": "",
+   "from": 150.2,
+   "to": 152.2,
+   "maxDepthCm": 10,
+   "frames": 9,
+   "deepestCm": 2.3,
+   "pairs": [
+    "mary right hand / set manger58_hayManger @(0.1,0.6,-6.1)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.1)",
+    "mary left hand / set manger58_hayManger @(-0.1,0.6,-6.1)",
+    "mary right hand / set manger58_hayManger @(0.1,0.6,-6.2)",
+    "mary left hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.2)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary carries the baby in both arms (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:manger58Baby",
+   "bPart": "",
+   "from": 151.20000000000002,
+   "to": 214.85,
+   "maxDepthCm": 4,
+   "frames": 1,
+   "deepestCm": 1.7,
+   "pairs": [
+    "mary left hand / set manger58Baby @(-0.4,0.8,-6.0)"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "soft straw gives way: second lay-down: Mary slides her hands out from under the baby through the loose straw",
+   "a": "mary",
+   "aPart": "hand",
+   "b": "set:hay",
+   "bPart": "",
+   "from": 212.8,
+   "to": 214.4,
+   "maxDepthCm": 10,
+   "frames": 114,
+   "deepestCm": 7.8,
+   "pairs": [
+    "mary left forearm / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right hand / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right forearm / set manger58_hayManger @(0.0,0.5,-6.3)",
+    "mary right forearm / set manger58_hayManger @(0.0,0.7,-6.2)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.3)",
+    "mary left hand / set manger58_hayManger @(-0.1,0.7,-6.3)",
+    "mary right hand / set manger58_hayManger @(0.1,0.7,-6.2)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary tuck: lays, lifts, strokes or steadies the baby over the hay (natural stage)",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:manger58",
+   "bPart": "",
+   "from": 229.79999999999998,
+   "to": 233,
+   "maxDepthCm": 4,
+   "frames": 52,
+   "deepestCm": 2.6,
+   "pairs": [
+    "mary left hand / set manger58 @(0.0,0.6,-6.0)",
+    "mary left hand / set manger58 @(0.0,0.5,-6.0)",
+    "mary left hand / set manger58 @(-0.3,0.6,-6.0)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.5,-6.1)",
+    "mary left hand / set manger58_hayManger @(-0.3,0.6,-6.2)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.1)",
+    "mary left hand / set manger58_hayManger @(-0.2,0.6,-6.2)",
+    "mary left hand / set manger58_hayManger @(-0.0,0.7,-6.2)"
+   ]
+  }
+ ],
+ "blindSpots": [
+  "Morph targets (face shapes, mouth, blinks) are not applied: a finger in a cheek is measured against the neutral face.",
+  "Particles, sprites, lines and see-through effect meshes are not solid (9 ghost, 3 sky, 29 sprites, 1 points, 0 lines).",
+  "A penetration thinner than the sample spacing (vertices 0.6 cm apart, triangle samples 1.2 cm on bodies, 1.5 cm on props and set) that has no sample inside can be missed.",
+  "During a dissolve only the incoming shot is scanned; the outgoing shot is checked in its own frames before the dissolve.",
+  "Visibility uses a depth buffer from the shot camera at 480x270: a clip smaller than about two pixels there can be marked visible or hidden wrongly; stills decide. Hidden findings whose points lie within one pixel of an occluding edge are flagged \"hiddenBehindEdge\".",
+  "Owners outside the camera frustum are not scanned in that frame (they cannot be seen).",
+  "Prop-to-prop pairs and floor contact do not get in-between samples; their depth is checked at every frame only.",
+  "Some fast moments needed more than 8 in-between samples: there the largest step is 4.7 cm, so a penetration up to about 6.2 cm deep could fall between samples."
+ ],
+ "unusedWaivers": []
+}

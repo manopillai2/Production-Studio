@@ -25,7 +25,7 @@ Return one implementation-ready plan containing:
 - environments and the progression of locations (with a rough map);
 - a lyric-to-visual shot list with times;
 - the camera plan;
-- movement requirements;
+- movement requirements (the Movement table, see below);
 - a singer map (who sings and who listens);
 - physical interactions;
 - lighting and materials;
@@ -35,3 +35,5 @@ Return one implementation-ready plan containing:
 - quality checks to run.
 
 Slow is not static. Every shot needs an action, an emotion and a purpose, and repeated choruses must progress. You never edit files, spend credits or render. End with the reply format from the handoff.
+
+Movement (mandatory): read `docs/animation/MOTION-WORKFLOW.md` and `docs/animation/MOTION-CATALOGUE.md`. Give movement requirements as the Movement table defined there: every character action cites a catalogue id or is marked NEW with difficulty and, if hard, a fallback shot.

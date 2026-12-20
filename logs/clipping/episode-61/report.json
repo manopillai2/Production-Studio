@@ -1,0 +1,6896 @@
+{
+ "episode": 61,
+ "status": "FAIL",
+ "failures": [
+  "50 visible clipping fault(s) that no contact declares (1 high, 15 medium, 34 low), in 53 time ranges"
+ ],
+ "partial": null,
+ "at": "2026-12-18T00:41:48.186Z",
+ "server": "http://localhost:5198",
+ "runtimeS": 678,
+ "fingerprint": {
+  "build": "860009425f4b59d625fd",
+  "direction": "198d574cb9c447a8be69",
+  "tool": "48c68b42c2b4ba8527fa"
+ },
+ "manifest": {
+  "file": "projects/ep61-away-in-a-manger-v2/clipping-contacts.json",
+  "sha": "3d43edef7eccddc8044a"
+ },
+ "coverage": {
+  "fps": 24,
+  "frames": 6935,
+  "subFrames": 543091,
+  "duration": 288.92,
+  "deltaCm": 3,
+  "worstStepCm": 4.28,
+  "tauCm": {
+   "self": 1.5,
+   "handHand": 2.5,
+   "body": 1.5,
+   "prop": 1.5,
+   "set": 1.5,
+   "ground": 2,
+   "layer": 1.5
+  },
+  "workers": 13,
+  "workerCpuS": 7461,
+  "runsOfFrames": 36,
+  "runsScanned": 193,
+  "runsReusedUnchanged": 0,
+  "peakMemoryGB": 4.2,
+  "phasesS": {
+   "pose": 484,
+   "waitForWorkers": 146,
+   "visibility": 9,
+   "stills": 3
+  }
+ },
+ "scene": {
+  "stage": "J2t",
+  "owners": [
+   {
+    "name": "mary",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "joseph",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "ama",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "pip",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "teo",
+    "kind": "person",
+    "how": "stage.actors"
+   },
+   {
+    "name": "dog",
+    "kind": "animal",
+    "how": "stage.dog"
+   },
+   {
+    "name": "manger61-lamb",
+    "kind": "person",
+    "how": "unclaimed skinned model"
+   },
+   {
+    "name": "manger61-cow",
+    "kind": "person",
+    "how": "unclaimed skinned model"
+   },
+   {
+    "name": "pepper",
+    "kind": "person",
+    "how": "unclaimed skinned model"
+   }
+  ],
+  "meshes": 733,
+  "skipped": {
+   "ghost": 17,
+   "sky": 6,
+   "sprites": 30,
+   "points": 2,
+   "lines": 0
+  },
+  "grabs": 0,
+  "hookContacts": 25
+ },
+ "groupGapS": 1,
+ "counts": {
+  "faults": 77,
+  "visibleFaults": 50,
+  "confirmedFaults": 50,
+  "findings": 89,
+  "visible": 53,
+  "confirmed": 53,
+  "waived": 0,
+  "hidden": 36,
+  "hiddenBehindEdge": 2,
+  "declaredContacts": 5
+ },
+ "faults": [
+  {
+   "id": "F:s7:cs:mary~set:Swaddle@26.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 25.938,
+   "to": 27.667,
+   "shots": [
+    7
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.4 cm",
+    "head / Swaddle @(-0.2,1.0,-6.5) 1.7 cm",
+    "left hand / Swaddle @(-0.2,1.1,-6.6) 1.6 cm",
+    "head / Swaddle @(-0.2,1.1,-6.6) 1.6 cm",
+    "head / Swaddle @(-0.2,1.1,-6.5) 1.5 cm"
+   ],
+   "depthCm": 2.4,
+   "peakPx1080": 33,
+   "severity": "high",
+   "visible": true,
+   "waived": false,
+   "still": "stills/016-s7-27.54.jpg",
+   "stillT": 27.5417,
+   "ranges": [
+    {
+     "id": "s7:cs:mary~set:Swaddle@26.00",
+     "shot": 7,
+     "from": 25.938,
+     "to": 25.979,
+     "depthCm": 1.5,
+     "severity": "medium",
+     "visible": true
+    },
+    {
+     "id": "s7:cs:mary~set:Swaddle@26.75",
+     "shot": 7,
+     "from": 26.75,
+     "to": 27.667,
+     "depthCm": 2.4,
+     "severity": "high",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s4:cs:teo~set:manger61_toy@13.75",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 13.667,
+   "to": 13.792,
+   "shots": [
+    4
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.4,0.3,3.7)",
+   "parts": [
+    "right hand / manger61_toy @(-9.4,0.3,3.7) 2.9 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 17.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/006-s4-13.71.jpg",
+   "stillT": 13.7083,
+   "ranges": [
+    {
+     "id": "s4:cs:teo~set:manger61_toy@13.75",
+     "shot": 4,
+     "from": 13.667,
+     "to": 13.792,
+     "depthCm": 2.9,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s7:cs:mary~set:HemUnder@26.50",
+   "key": "cs|mary~set:HemUnder",
+   "from": 26.542,
+   "to": 27.625,
+   "shots": [
+    7
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.2,-6.7)",
+   "parts": [
+    "head / HemUnder @(-0.3,1.0,-6.6) 2.1 cm",
+    "head / HemUnder @(-0.2,1.2,-6.7) 1.7 cm",
+    "head / HemUnder @(-0.3,1.2,-6.7) 1.7 cm",
+    "head / HemUnder @(-0.3,1.1,-6.7) 1.5 cm",
+    "head / HemUnder @(-0.2,1.1,-6.7) 1.5 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 23.8,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/017-s7-26.79.jpg",
+   "stillT": 26.7917,
+   "ranges": [
+    {
+     "id": "s7:cs:mary~set:HemUnder@26.50",
+     "shot": 7,
+     "from": 26.542,
+     "to": 26.958,
+     "depthCm": 1.7,
+     "severity": "medium",
+     "visible": true
+    },
+    {
+     "id": "s7:cs:mary~set:HemUnder@27.50",
+     "shot": 7,
+     "from": 27.5,
+     "to": 27.625,
+     "depthCm": 2.1,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s7:cs:mary~set:WrapUnder@27.50",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 27.5,
+   "to": 27.667,
+   "shots": [
+    7
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.3,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.3,1.0,-6.6) 2.1 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 30.2,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/018-s7-27.54.jpg",
+   "stillT": 27.5417,
+   "ranges": [
+    {
+     "id": "s7:cs:mary~set:WrapUnder@27.50",
+     "shot": 7,
+     "from": 27.5,
+     "to": 27.667,
+     "depthCm": 2.1,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:teo~set:manger61_toy@36.00",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 35.917,
+   "to": 36.333,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.5,0.3,3.0)",
+   "parts": [
+    "left hand / manger61_toy @(-9.5,0.3,3.0) 3.5 cm",
+    "left hand / manger61_toy @(-9.5,0.2,3.0) 3.0 cm",
+    "left forearm / manger61_toy @(-9.5,0.3,3.0) 3.0 cm",
+    "left forearm / manger61_toy @(-9.5,0.2,3.0) 2.4 cm",
+    "left hand / manger61_toy @(-9.4,0.2,3.0) 2.2 cm"
+   ],
+   "depthCm": 3.5,
+   "peakPx1080": 22.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/019-s10-36.17.jpg",
+   "stillT": 36.1667,
+   "ranges": [
+    {
+     "id": "s10:cs:teo~set:manger61_toy@36.00",
+     "shot": 10,
+     "from": 35.917,
+     "to": 36.333,
+     "depthCm": 3.5,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:cs:teo~set:manger61_toy@39.00",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 39.042,
+   "to": 40,
+   "shots": [
+    10
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.3,0.4,3.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-9.3,0.4,3.1) 3.2 cm",
+    "left forearm / manger61_toy @(-9.2,0.4,3.1) 2.9 cm"
+   ],
+   "depthCm": 3.2,
+   "peakPx1080": 20.4,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/020-s10-39.83.jpg",
+   "stillT": 39.8333,
+   "ranges": [
+    {
+     "id": "s10:cs:teo~set:manger61_toy@39.00",
+     "shot": 10,
+     "from": 39.042,
+     "to": 40,
+     "depthCm": 3.2,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:self:teo~teo@39.00",
+   "key": "own|teo~teo",
+   "from": 39.083,
+   "to": 40,
+   "shots": [
+    10
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 3.4 cm"
+   ],
+   "depthCm": 3.4,
+   "peakPx1080": 19.4,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/021-s10-39.42.jpg",
+   "stillT": 39.4167,
+   "ranges": [
+    {
+     "id": "s10:self:teo~teo@39.00",
+     "shot": 10,
+     "from": 39.083,
+     "to": 40,
+     "depthCm": 3.4,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:cs:mary~set:Swaddle@45.25",
+   "key": "cs|mary~set:Swaddle",
+   "from": 45.333,
+   "to": 45.375,
+   "shots": [
+    12
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "Swaddle @(-0.0,0.8,-6.3)",
+   "parts": [
+    "right hand / Swaddle @(-0.0,0.8,-6.3) 1.8 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 22.6,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/023-s12-45.33.jpg",
+   "stillT": 45.3333,
+   "ranges": [
+    {
+     "id": "s12:cs:mary~set:Swaddle@45.25",
+     "shot": 12,
+     "from": 45.333,
+     "to": 45.375,
+     "depthCm": 1.8,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s12:cs:mary~set:Swaddle@46.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 46.625,
+   "to": 46.667,
+   "shots": [
+    12
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "Swaddle @(-0.0,0.8,-6.3)",
+   "parts": [
+    "right hand / Swaddle @(-0.0,0.8,-6.3) 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 20.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/024-s12-46.63.jpg",
+   "stillT": 46.625,
+   "ranges": [
+    {
+     "id": "s12:cs:mary~set:Swaddle@46.75",
+     "shot": 12,
+     "from": 46.625,
+     "to": 46.667,
+     "depthCm": 1.6,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s33:self:pip~pip@122.75",
+   "key": "own|pip~pip",
+   "from": 122.833,
+   "to": 124.625,
+   "shots": [
+    33
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.7 cm"
+   ],
+   "depthCm": 2.7,
+   "peakPx1080": 14.4,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/033-s33-123.25.jpg",
+   "stillT": 123.25,
+   "ranges": [
+    {
+     "id": "s33:self:pip~pip@122.75",
+     "shot": 33,
+     "from": 122.833,
+     "to": 124.625,
+     "depthCm": 2.7,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s43:cc:ama~joseph@162.25",
+   "key": "cc|ama~joseph",
+   "from": 162.167,
+   "to": 162.5,
+   "shots": [
+    43
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "ama",
+   "aPart": "head",
+   "b": "joseph",
+   "bPart": "left hand",
+   "parts": [
+    "ama head / joseph left hand 3.5 cm",
+    "ama torso / joseph left hand 3.5 cm",
+    "joseph left forearm / ama head 2.2 cm",
+    "joseph left hand / ama head 2.1 cm"
+   ],
+   "depthCm": 3.5,
+   "peakPx1080": 20.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/036-s43-162.33.jpg",
+   "stillT": 162.3333,
+   "ranges": [
+    {
+     "id": "s43:cc:ama~joseph@162.25",
+     "shot": 43,
+     "from": 162.167,
+     "to": 162.5,
+     "depthCm": 3.5,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s43:cc:joseph~mary@166.00",
+   "key": "cc|joseph~mary",
+   "from": 166.042,
+   "to": 166.292,
+   "shots": [
+    43,
+    44
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "joseph",
+   "bPart": "right hand",
+   "parts": [
+    "mary left forearm / joseph right hand 3.4 cm",
+    "joseph right hand / mary left forearm 2.9 cm",
+    "joseph right forearm / mary left forearm 2.6 cm"
+   ],
+   "depthCm": 3.4,
+   "peakPx1080": 21.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/038-s43-166.08.jpg",
+   "stillT": 166.0833,
+   "ranges": [
+    {
+     "id": "s43:cc:joseph~mary@166.00",
+     "shot": 43,
+     "from": 166.042,
+     "to": 166.208,
+     "depthCm": 3.4,
+     "severity": "medium",
+     "visible": true
+    },
+    {
+     "id": "s44:cc:joseph~mary@166.25",
+     "shot": 44,
+     "from": 166.208,
+     "to": 166.292,
+     "depthCm": 2.1,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s51:self:teo~teo@195.25",
+   "key": "own|teo~teo",
+   "from": 194.292,
+   "to": 195.319,
+   "shots": [
+    50,
+    51
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right foot",
+   "b": "teo",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 2.8 cm",
+    "left foot / right foot 2.6 cm",
+    "left foot / right shin 2.1 cm",
+    "left forearm / torso 2.0 cm",
+    "right shin / left foot 2.0 cm",
+    "right foot / left shin 1.8 cm"
+   ],
+   "depthCm": 2.8,
+   "peakPx1080": 17.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/043-s51-195.25.jpg",
+   "stillT": 195.25,
+   "ranges": [
+    {
+     "id": "s50:self:teo~teo@194.25",
+     "shot": 50,
+     "from": 194.292,
+     "to": 194.833,
+     "depthCm": 2,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s51:self:teo~teo@195.25",
+     "shot": 51,
+     "from": 195.167,
+     "to": 195.319,
+     "depthCm": 2.8,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s51:cs:teo~set:manger61_toy@197.00",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 196.896,
+   "to": 196.937,
+   "shots": [
+    51
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-0.9,0.4,-6.2)",
+   "parts": [
+    "left hand / manger61_toy @(-0.9,0.4,-6.2) 2.1 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 15,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/045-s51-196.90.jpg",
+   "stillT": 196.8958,
+   "ranges": [
+    {
+     "id": "s51:cs:teo~set:manger61_toy@197.00",
+     "shot": 51,
+     "from": 196.896,
+     "to": 196.937,
+     "depthCm": 2.1,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s51:self:teo~teo@199.00",
+   "key": "own|teo~teo",
+   "from": 198.958,
+   "to": 199.417,
+   "shots": [
+    51
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "teo",
+   "bPart": "left forearm",
+   "parts": [
+    "head / left forearm 3.3 cm",
+    "left forearm / head 2.9 cm"
+   ],
+   "depthCm": 3.3,
+   "peakPx1080": 25.3,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/046-s51-199.08.jpg",
+   "stillT": 199.0833,
+   "ranges": [
+    {
+     "id": "s51:self:teo~teo@199.00",
+     "shot": 51,
+     "from": 198.958,
+     "to": 199.417,
+     "depthCm": 3.3,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s53:cc:joseph~mary@206.75",
+   "key": "cc|joseph~mary",
+   "from": 206.75,
+   "to": 206.931,
+   "shots": [
+    53
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left upperarm",
+   "parts": [
+    "joseph right hand / mary left upperarm 6.7 cm",
+    "joseph right hand / mary left forearm 6.0 cm",
+    "mary left upperarm / joseph right hand 3.1 cm",
+    "mary left forearm / joseph right hand 3.1 cm",
+    "mary torso / joseph right hand 2.1 cm"
+   ],
+   "depthCm": 6.7,
+   "peakPx1080": 27.1,
+   "severity": "medium",
+   "visible": true,
+   "waived": false,
+   "still": "stills/048-s53-206.79.jpg",
+   "stillT": 206.7857,
+   "ranges": [
+    {
+     "id": "s53:cc:joseph~mary@206.75",
+     "shot": 53,
+     "from": 206.75,
+     "to": 206.931,
+     "depthCm": 6.7,
+     "severity": "medium",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:cs:mary~set:Swaddle@0.00",
+   "key": "cs|mary~set:Swaddle",
+   "from": 0,
+   "to": 0.25,
+   "shots": [
+    1
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.6)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.6) 2.4 cm",
+    "left forearm / Swaddle @(-0.1,0.8,-6.6) 2.1 cm"
+   ],
+   "depthCm": 2.4,
+   "peakPx1080": 2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/001-s1-0.00.jpg",
+   "stillT": 0,
+   "ranges": [
+    {
+     "id": "s1:cs:mary~set:Swaddle@0.00",
+     "shot": 1,
+     "from": 0,
+     "to": 0.25,
+     "depthCm": 2.4,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:cs:mary~set:WrapUnder@0.00",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 0,
+   "to": 0.083,
+   "shots": [
+    1
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / WrapUnder @(-0.2,0.8,-6.7) 1.9 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 1.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/002-s1-0.00.jpg",
+   "stillT": 0,
+   "ranges": [
+    {
+     "id": "s1:cs:mary~set:WrapUnder@0.00",
+     "shot": 1,
+     "from": 0,
+     "to": 0.083,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:cs:mary~set:Swaddle@3.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 3.625,
+   "to": 3.708,
+   "shots": [
+    1
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.3 cm"
+   ],
+   "depthCm": 2.3,
+   "peakPx1080": 1.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/003-s1-3.67.jpg",
+   "stillT": 3.6667,
+   "ranges": [
+    {
+     "id": "s1:cs:mary~set:Swaddle@3.75",
+     "shot": 1,
+     "from": 3.625,
+     "to": 3.708,
+     "depthCm": 2.3,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:cs:mary~set:WrapUnder@3.75",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 3.625,
+   "to": 3.708,
+   "shots": [
+    1
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.2,1.0,-6.6) 2.1 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 1.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/004-s1-3.67.jpg",
+   "stillT": 3.6667,
+   "ranges": [
+    {
+     "id": "s1:cs:mary~set:WrapUnder@3.75",
+     "shot": 1,
+     "from": 3.625,
+     "to": 3.708,
+     "depthCm": 2.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s1:cs:mary~set:HemUnder@3.75",
+   "key": "cs|mary~set:HemUnder",
+   "from": 3.625,
+   "to": 3.708,
+   "shots": [
+    1
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / HemUnder @(-0.2,1.0,-6.6) 2.2 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 1.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/005-s1-3.67.jpg",
+   "stillT": 3.6667,
+   "ranges": [
+    {
+     "id": "s1:cs:mary~set:HemUnder@3.75",
+     "shot": 1,
+     "from": 3.625,
+     "to": 3.708,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:Swaddle@16.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 16.667,
+   "to": 16.75,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.9,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,0.9,-6.5) 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/007-s5-16.71.jpg",
+   "stillT": 16.7083,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:Swaddle@16.75",
+     "shot": 5,
+     "from": 16.667,
+     "to": 16.75,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:Collar@17.25",
+   "key": "cs|mary~set:Collar",
+   "from": 17.125,
+   "to": 17.167,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Collar @(-0.4,1.0,-6.5)",
+   "parts": [
+    "head / Collar @(-0.4,1.0,-6.5) 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/008-s5-17.13.jpg",
+   "stillT": 17.125,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:Collar@17.25",
+     "shot": 5,
+     "from": 17.125,
+     "to": 17.167,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:Swaddle@17.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 17.806,
+   "to": 17.958,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.7) 2.2 cm",
+    "left hand / Swaddle @(-0.2,0.9,-6.7) 1.8 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 6.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/009-s5-17.85.jpg",
+   "stillT": 17.8542,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:Swaddle@17.75",
+     "shot": 5,
+     "from": 17.806,
+     "to": 17.958,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:WrapUnder@20.00",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 19.875,
+   "to": 20.875,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.2,1.0,-6.6) 2.5 cm",
+    "head / WrapUnder @(-0.3,1.0,-6.6) 1.5 cm",
+    "head / WrapUnder @(-0.3,1.2,-6.7) 1.5 cm"
+   ],
+   "depthCm": 2.5,
+   "peakPx1080": 8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/010-s5-20.17.jpg",
+   "stillT": 20.1667,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:WrapUnder@20.00",
+     "shot": 5,
+     "from": 19.875,
+     "to": 20.292,
+     "depthCm": 2.5,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s5:cs:mary~set:WrapUnder@20.75",
+     "shot": 5,
+     "from": 20.833,
+     "to": 20.875,
+     "depthCm": 1.5,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:Swaddle@20.00",
+   "key": "cs|mary~set:Swaddle",
+   "from": 19.875,
+   "to": 20.917,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.5) 2.6 cm",
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.0 cm",
+    "head / Swaddle @(-0.2,1.1,-6.6) 1.6 cm"
+   ],
+   "depthCm": 2.6,
+   "peakPx1080": 8.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/011-s5-20.17.jpg",
+   "stillT": 20.1667,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:Swaddle@20.00",
+     "shot": 5,
+     "from": 19.875,
+     "to": 20.292,
+     "depthCm": 2.6,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s5:cs:mary~set:Swaddle@20.75",
+     "shot": 5,
+     "from": 20.833,
+     "to": 20.917,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:HemUnder@20.00",
+   "key": "cs|mary~set:HemUnder",
+   "from": 19.875,
+   "to": 20.917,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / HemUnder @(-0.2,1.0,-6.6) 2.3 cm",
+    "head / HemUnder @(-0.3,1.2,-6.7) 1.8 cm",
+    "head / HemUnder @(-0.3,1.0,-6.6) 1.6 cm"
+   ],
+   "depthCm": 2.3,
+   "peakPx1080": 7.3,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/012-s5-20.17.jpg",
+   "stillT": 20.1667,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:HemUnder@20.00",
+     "shot": 5,
+     "from": 19.875,
+     "to": 20.292,
+     "depthCm": 2.3,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s5:cs:mary~set:HemUnder@20.75",
+     "shot": 5,
+     "from": 20.792,
+     "to": 20.917,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s6:cs:mary~set:Swaddle@23.75",
+   "key": "cs|mary~set:Swaddle",
+   "from": 23.681,
+   "to": 23.917,
+   "shots": [
+    6
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.6)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.6) 2.1 cm",
+    "left forearm / Swaddle @(-0.1,0.8,-6.6) 2.0 cm",
+    "left hand / Swaddle @(-0.2,0.9,-6.6) 1.8 cm",
+    "left forearm / Swaddle @(-0.2,0.9,-6.6) 1.8 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 13.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/013-s6-23.81.jpg",
+   "stillT": 23.8056,
+   "ranges": [
+    {
+     "id": "s6:cs:mary~set:Swaddle@23.75",
+     "shot": 6,
+     "from": 23.681,
+     "to": 23.917,
+     "depthCm": 2.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s6:cs:mary~set:WrapUnder@23.75",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 23.833,
+   "to": 23.917,
+   "shots": [
+    6
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / WrapUnder @(-0.2,0.8,-6.7) 2.1 cm",
+    "left forearm / WrapUnder @(-0.2,0.9,-6.7) 1.6 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 13.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/014-s6-23.88.jpg",
+   "stillT": 23.875,
+   "ranges": [
+    {
+     "id": "s6:cs:mary~set:WrapUnder@23.75",
+     "shot": 6,
+     "from": 23.833,
+     "to": 23.917,
+     "depthCm": 2.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s6:cs:mary~set:HemUnder@23.75",
+   "key": "cs|mary~set:HemUnder",
+   "from": 23.833,
+   "to": 23.958,
+   "shots": [
+    6
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,0.9,-6.7)",
+   "parts": [
+    "left forearm / HemUnder @(-0.2,0.9,-6.7) 2.1 cm",
+    "left forearm / HemUnder @(-0.2,0.8,-6.7) 2.0 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 10.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/015-s6-23.92.jpg",
+   "stillT": 23.9167,
+   "ranges": [
+    {
+     "id": "s6:cs:mary~set:HemUnder@23.75",
+     "shot": 6,
+     "from": 23.833,
+     "to": 23.958,
+     "depthCm": 2.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s10:self:pip~pip@39.50",
+   "key": "own|pip~pip",
+   "from": 39.583,
+   "to": 39.667,
+   "shots": [
+    10
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.9 cm",
+    "left hand / torso 1.7 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 10.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/022-s10-39.58.jpg",
+   "stillT": 39.5833,
+   "ranges": [
+    {
+     "id": "s10:self:pip~pip@39.50",
+     "shot": 10,
+     "from": 39.583,
+     "to": 39.667,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s13:cs:teo~set:manger61_toy@48.00",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 47.875,
+   "to": 48.458,
+   "shots": [
+    13
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.3,0.4,3.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-9.3,0.4,3.1) 3.1 cm",
+    "left forearm / manger61_toy @(-9.2,0.4,3.1) 2.1 cm"
+   ],
+   "depthCm": 3.1,
+   "peakPx1080": 13.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/025-s13-47.88.jpg",
+   "stillT": 47.875,
+   "ranges": [
+    {
+     "id": "s13:cs:teo~set:manger61_toy@48.00",
+     "shot": 13,
+     "from": 47.875,
+     "to": 48.458,
+     "depthCm": 3.1,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s19:cc:ama~pip@69.00",
+   "key": "cc|ama~pip",
+   "from": 69,
+   "to": 69.208,
+   "shots": [
+    19
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "pip",
+   "aPart": "head",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "pip head / ama head 2.2 cm",
+    "ama head / pip head 1.5 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 8.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/026-s19-69.08.jpg",
+   "stillT": 69.0833,
+   "ranges": [
+    {
+     "id": "s19:cc:ama~pip@69.00",
+     "shot": 19,
+     "from": 69,
+     "to": 69.208,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s19:self:teo~teo@70.00",
+   "key": "own|teo~teo",
+   "from": 70.042,
+   "to": 70.542,
+   "shots": [
+    19
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 7.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/027-s19-70.13.jpg",
+   "stillT": 70.125,
+   "ranges": [
+    {
+     "id": "s19:self:teo~teo@70.00",
+     "shot": 19,
+     "from": 70.042,
+     "to": 70.542,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s19:cs:teo~set:manger61@71.25",
+   "key": "cs|teo~set:manger61",
+   "from": 71.167,
+   "to": 71.75,
+   "shots": [
+    19
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "manger61 @(-4.4,0.6,-1.3)",
+   "parts": [
+    "head / manger61 @(-4.4,0.6,-1.3) 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 8.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/028-s19-71.71.jpg",
+   "stillT": 71.7083,
+   "ranges": [
+    {
+     "id": "s19:cs:teo~set:manger61@71.25",
+     "shot": 19,
+     "from": 71.167,
+     "to": 71.75,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s23:self:teo~teo@85.50",
+   "key": "own|teo~teo",
+   "from": 85.5,
+   "to": 86,
+   "shots": [
+    23
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.8 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 9.9,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/029-s23-85.67.jpg",
+   "stillT": 85.6667,
+   "ranges": [
+    {
+     "id": "s23:self:teo~teo@85.50",
+     "shot": 23,
+     "from": 85.5,
+     "to": 86,
+     "depthCm": 1.8,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s28:cs:teo~set:manger61_toy@102.75",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 102.75,
+   "to": 103.792,
+   "shots": [
+    28
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.0,0.4,-6.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-1.0,0.4,-6.1) 2.9 cm",
+    "left forearm / manger61_toy @(-1.0,0.4,-6.0) 2.2 cm"
+   ],
+   "depthCm": 2.9,
+   "peakPx1080": 2.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/030-s28-103.00.jpg",
+   "stillT": 103,
+   "ranges": [
+    {
+     "id": "s28:cs:teo~set:manger61_toy@102.75",
+     "shot": 28,
+     "from": 102.75,
+     "to": 103.792,
+     "depthCm": 2.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s29:self:teo~teo@108.50",
+   "key": "own|teo~teo",
+   "from": 107.167,
+   "to": 108.792,
+   "shots": [
+    29
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 9.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/031-s29-108.63.jpg",
+   "stillT": 108.625,
+   "ranges": [
+    {
+     "id": "s29:self:teo~teo@107.25",
+     "shot": 29,
+     "from": 107.167,
+     "to": 107.542,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    },
+    {
+     "id": "s29:self:teo~teo@108.50",
+     "shot": 29,
+     "from": 108.417,
+     "to": 108.792,
+     "depthCm": 2.2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s31:self:ama~ama@116.00",
+   "key": "own|ama~ama",
+   "from": 115.917,
+   "to": 116.708,
+   "shots": [
+    31
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "ama",
+   "aPart": "left hand",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 4.3,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/032-s31-115.96.jpg",
+   "stillT": 115.9583,
+   "ranges": [
+    {
+     "id": "s31:self:ama~ama@116.00",
+     "shot": 31,
+     "from": 115.917,
+     "to": 116.708,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s36:self:teo~teo@135.25",
+   "key": "own|teo~teo",
+   "from": 135.333,
+   "to": 135.917,
+   "shots": [
+    36
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 3.5,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/034-s36-135.83.jpg",
+   "stillT": 135.8333,
+   "ranges": [
+    {
+     "id": "s36:self:teo~teo@135.25",
+     "shot": 36,
+     "from": 135.333,
+     "to": 135.917,
+     "depthCm": 1.5,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s42:self:teo~teo@158.50",
+   "key": "own|teo~teo",
+   "from": 158.542,
+   "to": 159.583,
+   "shots": [
+    42
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.9 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 6.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/035-s42-159.21.jpg",
+   "stillT": 159.2083,
+   "ranges": [
+    {
+     "id": "s42:self:teo~teo@158.50",
+     "shot": 42,
+     "from": 158.542,
+     "to": 159.583,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s43:cc:ama~pip@164.00",
+   "key": "cc|ama~pip",
+   "from": 163.875,
+   "to": 164.25,
+   "shots": [
+    43
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "ama",
+   "aPart": "head",
+   "b": "pip",
+   "bPart": "head",
+   "parts": [
+    "ama head / pip head 1.9 cm",
+    "pip head / ama head 1.8 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 12.1,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/037-s43-164.04.jpg",
+   "stillT": 164.0417,
+   "ranges": [
+    {
+     "id": "s43:cc:ama~pip@164.00",
+     "shot": 43,
+     "from": 163.875,
+     "to": 164.25,
+     "depthCm": 1.9,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s48:self:teo~teo@184.25",
+   "key": "own|teo~teo",
+   "from": 184.25,
+   "to": 184.292,
+   "shots": [
+    48
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/039-s48-184.25.jpg",
+   "stillT": 184.25,
+   "ranges": [
+    {
+     "id": "s48:self:teo~teo@184.25",
+     "shot": 48,
+     "from": 184.25,
+     "to": 184.292,
+     "depthCm": 1.5,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s48:cs:manger61-lamb~set:manger61@185.25",
+   "key": "cs|manger61-lamb~set:manger61",
+   "from": 185.125,
+   "to": 185.458,
+   "shots": [
+    48
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "manger61-lamb",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "manger61 @(-2.5,0.0,-6.9)",
+   "parts": [
+    "right foot / manger61 @(-2.5,0.0,-6.9) 1.7 cm",
+    "left foot / manger61 @(-2.5,0.0,-6.9) 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 6.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/040-s48-185.29.jpg",
+   "stillT": 185.2917,
+   "ranges": [
+    {
+     "id": "s48:cs:manger61-lamb~set:manger61@185.25",
+     "shot": 48,
+     "from": 185.125,
+     "to": 185.458,
+     "depthCm": 1.7,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s48:cs:manger61-lamb~set:manger61@187.50",
+   "key": "cs|manger61-lamb~set:manger61",
+   "from": 187.569,
+   "to": 187.639,
+   "shots": [
+    48
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "manger61-lamb",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "manger61 @(-2.5,0.0,-6.9)",
+   "parts": [
+    "right foot / manger61 @(-2.5,0.0,-6.9) 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 7.8,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/041-s48-187.58.jpg",
+   "stillT": 187.5833,
+   "ranges": [
+    {
+     "id": "s48:cs:manger61-lamb~set:manger61@187.50",
+     "shot": 48,
+     "from": 187.569,
+     "to": 187.639,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s48:self:teo~teo@188.00",
+   "key": "own|teo~teo",
+   "from": 187.875,
+   "to": 188.417,
+   "shots": [
+    48
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 9.2,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/042-s48-188.17.jpg",
+   "stillT": 188.1667,
+   "ranges": [
+    {
+     "id": "s48:self:teo~teo@188.00",
+     "shot": 48,
+     "from": 187.875,
+     "to": 188.417,
+     "depthCm": 2,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s51:self:teo~teo@196.50",
+   "key": "own|teo~teo",
+   "from": 196.601,
+   "to": 196.649,
+   "shots": [
+    51
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 11.6,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/044-s51-196.61.jpg",
+   "stillT": 196.6071,
+   "ranges": [
+    {
+     "id": "s51:self:teo~teo@196.50",
+     "shot": 51,
+     "from": 196.601,
+     "to": 196.649,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s53:cc:ama~joseph@206.00",
+   "key": "cc|ama~joseph",
+   "from": 206.042,
+   "to": 206.208,
+   "shots": [
+    53
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "ama",
+   "aPart": "torso",
+   "b": "joseph",
+   "bPart": "left hand",
+   "parts": [
+    "ama torso / joseph left hand 2.4 cm",
+    "ama head / joseph left hand 1.9 cm"
+   ],
+   "depthCm": 2.4,
+   "peakPx1080": 9.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/047-s53-206.08.jpg",
+   "stillT": 206.0833,
+   "ranges": [
+    {
+     "id": "s53:cc:ama~joseph@206.00",
+     "shot": 53,
+     "from": 206.042,
+     "to": 206.208,
+     "depthCm": 2.4,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s57:cc:manger61-lamb~teo@223.00",
+   "key": "cc|manger61-lamb~teo",
+   "from": 223.042,
+   "to": 223.583,
+   "shots": [
+    57
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "manger61-lamb",
+   "bPart": "head",
+   "parts": [
+    "teo right hand / manger61-lamb head 1.6 cm",
+    "manger61-lamb head / teo right hand 1.5 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 9.3,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/049-s57-223.54.jpg",
+   "stillT": 223.5417,
+   "ranges": [
+    {
+     "id": "s57:cc:manger61-lamb~teo@223.00",
+     "shot": 57,
+     "from": 223.042,
+     "to": 223.583,
+     "depthCm": 1.6,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s65:acc:manger61-cow~manger61-cow:Mesh@253.00",
+   "key": "own|manger61-cow~manger61-cow",
+   "from": 253.083,
+   "to": 253.125,
+   "shots": [
+    65
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "manger61-cow",
+   "aPart": "head",
+   "b": "manger61-cow",
+   "bPart": "Mesh",
+   "parts": [
+    "head / Mesh 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 5.7,
+   "severity": "low",
+   "visible": true,
+   "waived": false,
+   "still": "stills/050-s65-253.08.jpg",
+   "stillT": 253.0833,
+   "ranges": [
+    {
+     "id": "s65:acc:manger61-cow~manger61-cow:Mesh@253.00",
+     "shot": 65,
+     "from": 253.083,
+     "to": 253.125,
+     "depthCm": 1.5,
+     "severity": "low",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "F:s2:acc:ama~ama:m_g_tunic@5.25",
+   "key": "own|ama~ama",
+   "from": 5.333,
+   "to": 5.375,
+   "shots": [
+    2
+   ],
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right thigh",
+   "b": "ama",
+   "bPart": "m_g_tunic",
+   "parts": [
+    "right thigh / m_g_tunic 2.0 cm"
+   ],
+   "depthCm": 2,
+   "peakPx1080": 10.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/056-s2-5.33.jpg",
+   "stillT": 5.3333,
+   "ranges": [
+    {
+     "id": "s2:acc:ama~ama:m_g_tunic@5.25",
+     "shot": 2,
+     "from": 5.333,
+     "to": 5.375,
+     "depthCm": 2,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:WrapUnder@16.25",
+   "key": "cs|mary~set:WrapUnder",
+   "from": 16.333,
+   "to": 16.75,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.3,0.9,-6.5)",
+   "parts": [
+    "head / WrapUnder @(-0.3,0.9,-6.5) 1.7 cm",
+    "head / WrapUnder @(-0.3,0.9,-6.6) 1.5 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 5.3,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/060-s5-16.67.jpg",
+   "stillT": 16.6667,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:WrapUnder@16.25",
+     "shot": 5,
+     "from": 16.333,
+     "to": 16.75,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s5:cs:mary~set:HemUnder@18.00",
+   "key": "cs|mary~set:HemUnder",
+   "from": 17.917,
+   "to": 17.958,
+   "shots": [
+    5
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "HemUnder @(-0.3,0.8,-6.7)",
+   "parts": [
+    "left forearm / HemUnder @(-0.3,0.8,-6.7) 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 4.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/066-s5-17.92.jpg",
+   "stillT": 17.9167,
+   "ranges": [
+    {
+     "id": "s5:cs:mary~set:HemUnder@18.00",
+     "shot": 5,
+     "from": 17.917,
+     "to": 17.958,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s8:cs:mary~set:Swaddle@29.00",
+   "key": "cs|mary~set:Swaddle",
+   "from": 29.021,
+   "to": 29.125,
+   "shots": [
+    8
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.9,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,0.9,-6.5) 1.8 cm",
+    "head / Swaddle @(-0.2,0.9,-6.6) 1.8 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 11.5,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/058-s8-29.06.jpg",
+   "stillT": 29.0625,
+   "ranges": [
+    {
+     "id": "s8:cs:mary~set:Swaddle@29.00",
+     "shot": 8,
+     "from": 29.021,
+     "to": 29.125,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s16:self:dog~dog@58.00",
+   "key": "own|dog~dog",
+   "from": 58.042,
+   "to": 58.125,
+   "shots": [
+    16
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "dog",
+   "aPart": "left foot",
+   "b": "dog",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 4.3,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/067-s16-58.08.jpg",
+   "stillT": 58.0833,
+   "ranges": [
+    {
+     "id": "s16:self:dog~dog@58.00",
+     "shot": 16,
+     "from": 58.042,
+     "to": 58.125,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s16:cs:ama~set:manger61@59.25",
+   "key": "cs|ama~set:manger61",
+   "from": 59.333,
+   "to": 59.375,
+   "shots": [
+    16
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "manger61 @(-7.3,-0.1,1.2)",
+   "parts": [
+    "left foot / manger61 @(-7.3,-0.1,1.2) 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 5.6,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/068-s16-59.33.jpg",
+   "stillT": 59.3333,
+   "ranges": [
+    {
+     "id": "s16:cs:ama~set:manger61@59.25",
+     "shot": 16,
+     "from": 59.333,
+     "to": 59.375,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s23:cc:ama~pip@83.50",
+   "key": "cc|ama~pip",
+   "from": 83.5,
+   "to": 83.639,
+   "shots": [
+    23
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths",
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "right forearm",
+   "parts": [
+    "ama left forearm / pip right forearm 1.9 cm",
+    "pip right upperarm / ama left forearm 1.8 cm",
+    "pip right forearm / ama left forearm 1.8 cm",
+    "ama head / pip head 1.6 cm"
+   ],
+   "depthCm": 1.9,
+   "peakPx1080": 7.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/057-s23-83.58.jpg",
+   "stillT": 83.5833,
+   "ranges": [
+    {
+     "id": "s23:cc:ama~pip@83.50",
+     "shot": 23,
+     "from": 83.5,
+     "to": 83.639,
+     "depthCm": 1.9,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s27:cc:joseph~mary@101.75",
+   "key": "cc|joseph~mary",
+   "from": 101.75,
+   "to": 102.083,
+   "shots": [
+    27,
+    28
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left hand",
+   "parts": [
+    "joseph right hand / mary left hand 2.8 cm",
+    "joseph right hand / mary left forearm 2.7 cm",
+    "mary left forearm / joseph right hand 2.4 cm"
+   ],
+   "depthCm": 2.8,
+   "peakPx1080": 10.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/051-s27-101.75.jpg",
+   "stillT": 101.75,
+   "ranges": [
+    {
+     "id": "s27:cc:joseph~mary@101.75",
+     "shot": 27,
+     "from": 101.75,
+     "to": 101.958,
+     "depthCm": 2.8,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s28:cc:joseph~mary@102.00",
+     "shot": 28,
+     "from": 101.958,
+     "to": 102.083,
+     "depthCm": 2.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s27:cs:mary~set:manger61@101.75",
+   "key": "cs|mary~set:manger61",
+   "from": 101.75,
+   "to": 102,
+   "shots": [
+    27,
+    28
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61 @(0.0,0.6,-6.6)",
+   "parts": [
+    "right hand / manger61 @(0.0,0.6,-6.6) 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 7.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/061-s27-101.88.jpg",
+   "stillT": 101.875,
+   "ranges": [
+    {
+     "id": "s27:cs:mary~set:manger61@101.75",
+     "shot": 27,
+     "from": 101.75,
+     "to": 101.958,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s28:cs:mary~set:manger61@102.00",
+     "shot": 28,
+     "from": 101.958,
+     "to": 102,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s30:cc:ama~joseph@109.25",
+   "key": "cc|ama~joseph",
+   "from": 108.531,
+   "to": 109.292,
+   "shots": [
+    29,
+    30
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "joseph",
+   "aPart": "left hand",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "joseph left hand / ama head 2.2 cm",
+    "ama head / joseph left hand 2.1 cm"
+   ],
+   "depthCm": 2.2,
+   "peakPx1080": 21.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/054-s30-109.21.jpg",
+   "stillT": 109.2083,
+   "ranges": [
+    {
+     "id": "s29:cc:ama~joseph@108.50",
+     "shot": 29,
+     "from": 108.531,
+     "to": 108.573,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s30:cc:ama~joseph@109.25",
+     "shot": 30,
+     "from": 109.188,
+     "to": 109.292,
+     "depthCm": 2.2,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s30:cs:teo~set:manger61_toy@109.00",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 109.063,
+   "to": 109.75,
+   "shots": [
+    30
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Incorrect character spacing and movement paths",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.0,0.2,-6.1)",
+   "parts": [
+    "torso / manger61_toy @(-1.0,0.2,-6.1) 2.3 cm",
+    "torso / manger61_toy @(-1.1,0.2,-6.1) 2.2 cm",
+    "torso / manger61_toy @(-1.1,0.2,-6.0) 1.5 cm"
+   ],
+   "depthCm": 2.3,
+   "peakPx1080": 29.2,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 109.0833,
+   "ranges": [
+    {
+     "id": "s30:cs:teo~set:manger61_toy@109.00",
+     "shot": 30,
+     "from": 109.063,
+     "to": 109.125,
+     "depthCm": 2.3,
+     "severity": "hidden",
+     "visible": false
+    },
+    {
+     "id": "s30:cs:teo~set:manger61_toy@109.75",
+     "shot": 30,
+     "from": 109.688,
+     "to": 109.75,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s31:self:teo~teo@114.00",
+   "key": "own|teo~teo",
+   "from": 114.083,
+   "to": 114.458,
+   "shots": [
+    31
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.8 cm"
+   ],
+   "depthCm": 1.8,
+   "peakPx1080": 7.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/059-s31-114.29.jpg",
+   "stillT": 114.2917,
+   "ranges": [
+    {
+     "id": "s31:self:teo~teo@114.00",
+     "shot": 31,
+     "from": 114.083,
+     "to": 114.458,
+     "depthCm": 1.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s36:cc:joseph~mary@136.00",
+   "key": "cc|joseph~mary",
+   "from": 135.979,
+   "to": 136.958,
+   "shots": [
+    36
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left forearm",
+   "parts": [
+    "joseph right hand / mary left forearm 2.7 cm",
+    "mary left forearm / joseph right hand 2.5 cm"
+   ],
+   "depthCm": 2.7,
+   "peakPx1080": 5.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/053-s36-136.17.jpg",
+   "stillT": 136.1667,
+   "ranges": [
+    {
+     "id": "s36:cc:joseph~mary@136.00",
+     "shot": 36,
+     "from": 135.979,
+     "to": 136.958,
+     "depthCm": 2.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s36:self:teo~teo@137.25",
+   "key": "own|teo~teo",
+   "from": 137.167,
+   "to": 137.292,
+   "shots": [
+    36
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 3.8,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/062-s36-137.21.jpg",
+   "stillT": 137.2083,
+   "ranges": [
+    {
+     "id": "s36:self:teo~teo@137.25",
+     "shot": 36,
+     "from": 137.167,
+     "to": 137.292,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s39:self:teo~teo@147.50",
+   "key": "own|teo~teo",
+   "from": 147.5,
+   "to": 147.583,
+   "shots": [
+    39
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 22.4,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 147.5,
+   "ranges": [
+    {
+     "id": "s39:self:teo~teo@147.50",
+     "shot": 39,
+     "from": 147.5,
+     "to": 147.583,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s39:self:teo~teo@148.75",
+   "key": "own|teo~teo",
+   "from": 148.708,
+   "to": 148.875,
+   "shots": [
+    39
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 24.3,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 148.7917,
+   "ranges": [
+    {
+     "id": "s39:self:teo~teo@148.75",
+     "shot": 39,
+     "from": 148.708,
+     "to": 148.875,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s41:cs:pip~set:manger61@156.00",
+   "key": "cs|pip~set:manger61",
+   "from": 155.917,
+   "to": 156.208,
+   "shots": [
+    41
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61 @(0.7,0.5,-6.3)",
+   "parts": [
+    "left hand / manger61 @(0.7,0.5,-6.3) 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 11,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/063-s41-156.13.jpg",
+   "stillT": 156.125,
+   "ranges": [
+    {
+     "id": "s41:cs:pip~set:manger61@156.00",
+     "shot": 41,
+     "from": 155.917,
+     "to": 156.208,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s42:cs:mary~set:manger61@157.75",
+   "key": "cs|mary~set:manger61",
+   "from": 157.833,
+   "to": 157.875,
+   "shots": [
+    42
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61 @(0.0,0.6,-6.6)",
+   "parts": [
+    "right hand / manger61 @(0.0,0.6,-6.6) 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 4.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/069-s42-157.83.jpg",
+   "stillT": 157.8333,
+   "ranges": [
+    {
+     "id": "s42:cs:mary~set:manger61@157.75",
+     "shot": 42,
+     "from": 157.833,
+     "to": 157.875,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s43:self:teo~teo@161.75",
+   "key": "own|teo~teo",
+   "from": 161.667,
+   "to": 161.708,
+   "shots": [
+    43
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 16.9,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 161.6667,
+   "ranges": [
+    {
+     "id": "s43:self:teo~teo@161.75",
+     "shot": 43,
+     "from": 161.667,
+     "to": 161.708,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s43:self:ama~ama@163.00",
+   "key": "own|ama~ama",
+   "from": 163.063,
+   "to": 163.104,
+   "shots": [
+    43
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 9.1,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/070-s43-163.06.jpg",
+   "stillT": 163.0625,
+   "ranges": [
+    {
+     "id": "s43:self:ama~ama@163.00",
+     "shot": 43,
+     "from": 163.063,
+     "to": 163.104,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s45:self:teo~teo@174.00",
+   "key": "own|teo~teo",
+   "from": 173.917,
+   "to": 174,
+   "shots": [
+    45
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "depthCm": 1.6,
+   "peakPx1080": 2.9,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/065-s45-173.92.jpg",
+   "stillT": 173.9167,
+   "ranges": [
+    {
+     "id": "s45:self:teo~teo@174.00",
+     "shot": 45,
+     "from": 173.917,
+     "to": 174,
+     "depthCm": 1.6,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s49:cs:teo~set:manger61_toy@190.50",
+   "key": "cs|teo~set:manger61_toy",
+   "from": 190.417,
+   "to": 190.583,
+   "shots": [
+    49
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.5,0.4,-6.2)",
+   "parts": [
+    "left forearm / manger61_toy @(-1.5,0.4,-6.2) 2.7 cm"
+   ],
+   "depthCm": 2.7,
+   "peakPx1080": 23.1,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 190.5,
+   "ranges": [
+    {
+     "id": "s49:cs:teo~set:manger61_toy@190.50",
+     "shot": 49,
+     "from": 190.417,
+     "to": 190.583,
+     "depthCm": 2.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s51:cs:teo~set:manger61@198.00",
+   "key": "cs|teo~set:manger61",
+   "from": 197.875,
+   "to": 197.917,
+   "shots": [
+    51
+   ],
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61 @(-0.7,0.5,-6.3)",
+   "parts": [
+    "left hand / manger61 @(-0.7,0.5,-6.3) 1.7 cm"
+   ],
+   "depthCm": 1.7,
+   "peakPx1080": 12.7,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/064-s51-197.88.jpg",
+   "stillT": 197.875,
+   "ranges": [
+    {
+     "id": "s51:cs:teo~set:manger61@198.00",
+     "shot": 51,
+     "from": 197.875,
+     "to": 197.917,
+     "depthCm": 1.7,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s53:near:camera~set:manger61@203.00",
+   "key": "near|camera~set:manger61",
+   "from": 203,
+   "to": 207.083,
+   "shots": [
+    53
+   ],
+   "category": "Camera near-plane intersections",
+   "cat": "near",
+   "tags": [],
+   "a": "camera",
+   "aPart": "near plane",
+   "b": "set",
+   "bPart": "manger61 @(0.0,2.3,-5.6)",
+   "parts": [
+    "near plane / manger61 @(0.0,2.3,-5.6) 11.8 cm"
+   ],
+   "depthCm": 11.8,
+   "peakPx1080": 2852.2,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 203,
+   "ranges": [
+    {
+     "id": "s53:near:camera~set:manger61@203.00",
+     "shot": 53,
+     "from": 203,
+     "to": 207.083,
+     "depthCm": 11.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s55:self:teo~teo@212.75",
+   "key": "own|teo~teo",
+   "from": 212.833,
+   "to": 212.875,
+   "shots": [
+    55
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "teo",
+   "aPart": "left foot",
+   "b": "teo",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 1.5 cm"
+   ],
+   "depthCm": 1.5,
+   "peakPx1080": 27.6,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": null,
+   "stillT": 212.8333,
+   "ranges": [
+    {
+     "id": "s55:self:teo~teo@212.75",
+     "shot": 55,
+     "from": 212.833,
+     "to": 212.875,
+     "depthCm": 1.5,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s61:cc:joseph~mary@236.50",
+   "key": "cc|joseph~mary",
+   "from": 236.542,
+   "to": 237.292,
+   "shots": [
+    61
+   ],
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left forearm",
+   "parts": [
+    "joseph right hand / mary left forearm 2.8 cm",
+    "mary left forearm / joseph right hand 2.4 cm"
+   ],
+   "depthCm": 2.8,
+   "peakPx1080": 5.1,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/052-s61-236.79.jpg",
+   "stillT": 236.7917,
+   "ranges": [
+    {
+     "id": "s61:cc:joseph~mary@236.50",
+     "shot": 61,
+     "from": 236.542,
+     "to": 237.292,
+     "depthCm": 2.8,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  },
+  {
+   "id": "F:s62:self:teo~teo@244.25",
+   "key": "own|teo~teo",
+   "from": 244.208,
+   "to": 244.437,
+   "shots": [
+    62
+   ],
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "head",
+   "parts": [
+    "right forearm / head 2.1 cm"
+   ],
+   "depthCm": 2.1,
+   "peakPx1080": 12.6,
+   "severity": "hidden",
+   "visible": false,
+   "waived": false,
+   "still": "stills/055-s62-244.25.jpg",
+   "stillT": 244.25,
+   "ranges": [
+    {
+     "id": "s62:self:teo~teo@244.25",
+     "shot": 62,
+     "from": 244.208,
+     "to": 244.437,
+     "depthCm": 2.1,
+     "severity": "hidden",
+     "visible": false
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "s1:cs:mary~set:Swaddle@0.00",
+   "shot": 1,
+   "from": 0,
+   "to": 0.25,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.6)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.6) 2.4 cm",
+    "left forearm / Swaddle @(-0.1,0.8,-6.6) 2.1 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / Swaddle"
+   ],
+   "depthCm": 2.4,
+   "peakT": 0,
+   "peakPx1080": 2,
+   "frames": 6,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 0,
+   "stillP": [
+    -0.0789,
+    0.7404,
+    -6.7408
+   ],
+   "peakVisibleCm": 2.4,
+   "severity": "low",
+   "still": "stills/001-s1-0.00.jpg"
+  },
+  {
+   "id": "s1:cs:mary~set:WrapUnder@0.00",
+   "shot": 1,
+   "from": 0,
+   "to": 0.083,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / WrapUnder @(-0.2,0.8,-6.7) 1.9 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / WrapUnder"
+   ],
+   "depthCm": 1.9,
+   "peakT": 0,
+   "peakPx1080": 1.5,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 0,
+   "stillP": [
+    -0.0843,
+    0.748,
+    -6.7329
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/002-s1-0.00.jpg"
+  },
+  {
+   "id": "s1:cs:mary~set:Swaddle@3.75",
+   "shot": 1,
+   "from": 3.625,
+   "to": 3.708,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.3 cm"
+   ],
+   "meshes": [
+    "m_mouth_inside / Swaddle"
+   ],
+   "depthCm": 2.3,
+   "peakT": 3.6667,
+   "peakPx1080": 1.9,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 3.6667,
+   "stillP": [
+    -0.2903,
+    1.1267,
+    -6.595
+   ],
+   "peakVisibleCm": 2.3,
+   "severity": "low",
+   "still": "stills/003-s1-3.67.jpg"
+  },
+  {
+   "id": "s1:cs:mary~set:WrapUnder@3.75",
+   "shot": 1,
+   "from": 3.625,
+   "to": 3.708,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.2,1.0,-6.6) 2.1 cm"
+   ],
+   "meshes": [
+    "m_head / WrapUnder"
+   ],
+   "depthCm": 2.1,
+   "peakT": 3.6667,
+   "peakPx1080": 1.8,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 3.6667,
+   "stillP": [
+    -0.3278,
+    1.1224,
+    -6.5798
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "low",
+   "still": "stills/004-s1-3.67.jpg"
+  },
+  {
+   "id": "s1:cs:mary~set:HemUnder@3.75",
+   "shot": 1,
+   "from": 3.625,
+   "to": 3.708,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / HemUnder @(-0.2,1.0,-6.6) 2.2 cm"
+   ],
+   "meshes": [
+    "m_head / HemUnder"
+   ],
+   "depthCm": 2.2,
+   "peakT": 3.6667,
+   "peakPx1080": 1.8,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 3.6667,
+   "stillP": [
+    -0.3455,
+    1.1178,
+    -6.5899
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/005-s1-3.67.jpg"
+  },
+  {
+   "id": "s4:cs:teo~set:manger61_toy@13.75",
+   "shot": 4,
+   "from": 13.667,
+   "to": 13.792,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.4,0.3,3.7)",
+   "parts": [
+    "right hand / manger61_toy @(-9.4,0.3,3.7) 2.9 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 13.7083,
+   "peakPx1080": 17.3,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 13.7083,
+   "stillP": [
+    -9.4186,
+    0.3065,
+    3.7237
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "medium",
+   "still": "stills/006-s4-13.71.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:Swaddle@16.75",
+   "shot": 5,
+   "from": 16.667,
+   "to": 16.75,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.9,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,0.9,-6.5) 1.6 cm"
+   ],
+   "meshes": [
+    "m_mouth_lips / Swaddle"
+   ],
+   "depthCm": 1.6,
+   "peakT": 16.7083,
+   "peakPx1080": 5,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 16.7083,
+   "stillP": [
+    -0.3465,
+    1.0335,
+    -6.5206
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/007-s5-16.71.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:Collar@17.25",
+   "shot": 5,
+   "from": 17.125,
+   "to": 17.167,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Collar @(-0.4,1.0,-6.5)",
+   "parts": [
+    "head / Collar @(-0.4,1.0,-6.5) 1.6 cm"
+   ],
+   "meshes": [
+    "m_head / Collar"
+   ],
+   "depthCm": 1.6,
+   "peakT": 17.125,
+   "peakPx1080": 5,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 17.125,
+   "stillP": [
+    -0.4071,
+    1.0192,
+    -6.531
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/008-s5-17.13.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:Swaddle@17.75",
+   "shot": 5,
+   "from": 17.806,
+   "to": 17.958,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.7) 2.2 cm",
+    "left hand / Swaddle @(-0.2,0.9,-6.7) 1.8 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / Swaddle",
+    "m_Lefthand / Swaddle"
+   ],
+   "depthCm": 2.2,
+   "peakT": 17.8542,
+   "peakPx1080": 6.9,
+   "frames": 2,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 17.8542,
+   "stillP": [
+    -0.1005,
+    0.7791,
+    -6.7637
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/009-s5-17.85.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:WrapUnder@20.00",
+   "shot": 5,
+   "from": 19.875,
+   "to": 20.292,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.2,1.0,-6.6) 2.5 cm",
+    "head / WrapUnder @(-0.3,1.0,-6.6) 1.5 cm"
+   ],
+   "meshes": [
+    "m_head / WrapUnder"
+   ],
+   "depthCm": 2.5,
+   "peakT": 20.1667,
+   "peakPx1080": 8,
+   "frames": 7,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 20.1667,
+   "stillP": [
+    -0.3062,
+    1.1076,
+    -6.5497
+   ],
+   "peakVisibleCm": 2.5,
+   "severity": "low",
+   "still": "stills/010-s5-20.17.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:Swaddle@20.00",
+   "shot": 5,
+   "from": 19.875,
+   "to": 20.292,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.5) 2.6 cm",
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.0 cm"
+   ],
+   "meshes": [
+    "m_mouth_inside / Swaddle",
+    "m_head / Swaddle"
+   ],
+   "depthCm": 2.6,
+   "peakT": 20.1667,
+   "peakPx1080": 8.1,
+   "frames": 10,
+   "subFrames": 3,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 20.1667,
+   "stillP": [
+    -0.2513,
+    1.1028,
+    -6.5769
+   ],
+   "peakVisibleCm": 2.6,
+   "severity": "low",
+   "still": "stills/011-s5-20.17.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:HemUnder@20.00",
+   "shot": 5,
+   "from": 19.875,
+   "to": 20.292,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / HemUnder @(-0.2,1.0,-6.6) 2.3 cm",
+    "head / HemUnder @(-0.3,1.0,-6.6) 1.6 cm"
+   ],
+   "meshes": [
+    "m_head / HemUnder"
+   ],
+   "depthCm": 2.3,
+   "peakT": 20.2083,
+   "peakPx1080": 7.3,
+   "frames": 5,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 7,
+   "stillT": 20.1667,
+   "stillP": [
+    -0.338,
+    1.1005,
+    -6.5758
+   ],
+   "peakVisibleCm": 2.3,
+   "severity": "low",
+   "still": "stills/012-s5-20.17.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:WrapUnder@20.75",
+   "shot": 5,
+   "from": 20.833,
+   "to": 20.875,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.3,1.2,-6.7)",
+   "parts": [
+    "head / WrapUnder @(-0.3,1.2,-6.7) 1.5 cm"
+   ],
+   "meshes": [
+    "m_head / WrapUnder"
+   ],
+   "depthCm": 1.5,
+   "peakT": 20.8333,
+   "peakPx1080": 4.8,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 20.8333,
+   "stillP": [
+    -0.3496,
+    1.2002,
+    -6.668
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "low",
+   "stillOfFault": "stills/010-s5-20.17.jpg"
+  },
+  {
+   "id": "s6:cs:mary~set:Swaddle@23.75",
+   "shot": 6,
+   "from": 23.681,
+   "to": 23.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.8,-6.6)",
+   "parts": [
+    "left forearm / Swaddle @(-0.2,0.8,-6.6) 2.1 cm",
+    "left forearm / Swaddle @(-0.1,0.8,-6.6) 2.0 cm",
+    "left hand / Swaddle @(-0.2,0.9,-6.6) 1.8 cm",
+    "left forearm / Swaddle @(-0.2,0.9,-6.6) 1.8 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / Swaddle",
+    "m_Lefthand / Swaddle"
+   ],
+   "depthCm": 2.1,
+   "peakT": 23.8056,
+   "peakPx1080": 13.1,
+   "frames": 2,
+   "subFrames": 5,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 23.8056,
+   "stillP": [
+    -0.0873,
+    0.789,
+    -6.7407
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "low",
+   "still": "stills/013-s6-23.81.jpg"
+  },
+  {
+   "id": "s6:cs:mary~set:WrapUnder@23.75",
+   "shot": 6,
+   "from": 23.833,
+   "to": 23.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.2,0.8,-6.7)",
+   "parts": [
+    "left forearm / WrapUnder @(-0.2,0.8,-6.7) 2.1 cm",
+    "left forearm / WrapUnder @(-0.2,0.9,-6.7) 1.6 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / WrapUnder"
+   ],
+   "depthCm": 2.1,
+   "peakT": 23.875,
+   "peakPx1080": 13.2,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 23.875,
+   "stillP": [
+    -0.0974,
+    0.8037,
+    -6.7376
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "low",
+   "still": "stills/014-s6-23.88.jpg"
+  },
+  {
+   "id": "s6:cs:mary~set:HemUnder@23.75",
+   "shot": 6,
+   "from": 23.833,
+   "to": 23.958,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,0.9,-6.7)",
+   "parts": [
+    "left forearm / HemUnder @(-0.2,0.9,-6.7) 2.1 cm",
+    "left forearm / HemUnder @(-0.2,0.8,-6.7) 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / HemUnder"
+   ],
+   "depthCm": 2.1,
+   "peakT": 23.8333,
+   "peakPx1080": 10.9,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 2,
+   "stillT": 23.9167,
+   "stillP": [
+    -0.0931,
+    0.7911,
+    -6.7266
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "low",
+   "still": "stills/015-s6-23.92.jpg"
+  },
+  {
+   "id": "s7:cs:mary~set:Swaddle@26.00",
+   "shot": 7,
+   "from": 25.938,
+   "to": 25.979,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.1,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.1,-6.5) 1.5 cm"
+   ],
+   "meshes": [
+    "m_head / Swaddle"
+   ],
+   "depthCm": 1.5,
+   "peakT": 25.9375,
+   "peakPx1080": 21.9,
+   "frames": 0,
+   "subFrames": 1,
+   "subOnly": true,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 25.9375,
+   "stillP": [
+    -0.3092,
+    1.1579,
+    -6.595
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "medium",
+   "stillOfFault": "stills/016-s7-27.54.jpg"
+  },
+  {
+   "id": "s7:cs:mary~set:HemUnder@26.50",
+   "shot": 7,
+   "from": 26.542,
+   "to": 26.958,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.2,1.2,-6.7)",
+   "parts": [
+    "head / HemUnder @(-0.2,1.2,-6.7) 1.7 cm",
+    "head / HemUnder @(-0.3,1.2,-6.7) 1.7 cm",
+    "head / HemUnder @(-0.3,1.1,-6.7) 1.5 cm",
+    "head / HemUnder @(-0.2,1.1,-6.7) 1.5 cm"
+   ],
+   "meshes": [
+    "m_head / HemUnder"
+   ],
+   "depthCm": 1.7,
+   "peakT": 26.7917,
+   "peakPx1080": 23.8,
+   "frames": 7,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 26.7917,
+   "stillP": [
+    -0.322,
+    1.2213,
+    -6.6462
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "medium",
+   "still": "stills/017-s7-26.79.jpg"
+  },
+  {
+   "id": "s7:cs:mary~set:Swaddle@26.75",
+   "shot": 7,
+   "from": 26.75,
+   "to": 27.667,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.0,-6.6)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.0,-6.6) 2.4 cm",
+    "head / Swaddle @(-0.2,1.0,-6.5) 1.7 cm",
+    "left hand / Swaddle @(-0.2,1.1,-6.6) 1.6 cm",
+    "head / Swaddle @(-0.2,1.1,-6.6) 1.6 cm"
+   ],
+   "meshes": [
+    "m_mouth_inside / Swaddle",
+    "m_LeftEye_iris / Swaddle",
+    "m_Lefthand / Swaddle"
+   ],
+   "depthCm": 2.4,
+   "peakT": 27.5417,
+   "peakPx1080": 33,
+   "frames": 7,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 27.5417,
+   "stillP": [
+    -0.3401,
+    1.1221,
+    -6.6124
+   ],
+   "peakVisibleCm": 2.4,
+   "severity": "high",
+   "still": "stills/016-s7-27.54.jpg"
+  },
+  {
+   "id": "s7:cs:mary~set:WrapUnder@27.50",
+   "shot": 7,
+   "from": 27.5,
+   "to": 27.667,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.3,1.0,-6.6)",
+   "parts": [
+    "head / WrapUnder @(-0.3,1.0,-6.6) 2.1 cm"
+   ],
+   "meshes": [
+    "m_head / WrapUnder"
+   ],
+   "depthCm": 2.1,
+   "peakT": 27.5417,
+   "peakPx1080": 30.2,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 27.5417,
+   "stillP": [
+    -0.354,
+    1.1198,
+    -6.593
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "medium",
+   "still": "stills/018-s7-27.54.jpg"
+  },
+  {
+   "id": "s10:cs:teo~set:manger61_toy@36.00",
+   "shot": 10,
+   "from": 35.917,
+   "to": 36.333,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.5,0.3,3.0)",
+   "parts": [
+    "left hand / manger61_toy @(-9.5,0.3,3.0) 3.5 cm",
+    "left hand / manger61_toy @(-9.5,0.2,3.0) 3.0 cm",
+    "left forearm / manger61_toy @(-9.5,0.3,3.0) 3.0 cm",
+    "left forearm / manger61_toy @(-9.5,0.2,3.0) 2.4 cm",
+    "left hand / manger61_toy @(-9.4,0.2,3.0) 2.2 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -",
+    "m_g_Leftsleeve57 / -"
+   ],
+   "depthCm": 3.5,
+   "peakT": 36.1667,
+   "peakPx1080": 22.1,
+   "frames": 18,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 36.1667,
+   "stillP": [
+    -9.5498,
+    0.297,
+    2.9901
+   ],
+   "peakVisibleCm": 3.5,
+   "severity": "medium",
+   "still": "stills/019-s10-36.17.jpg"
+  },
+  {
+   "id": "s10:cs:teo~set:manger61_toy@39.00",
+   "shot": 10,
+   "from": 39.042,
+   "to": 40,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.3,0.4,3.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-9.3,0.4,3.1) 3.2 cm",
+    "left forearm / manger61_toy @(-9.2,0.4,3.1) 2.9 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / -"
+   ],
+   "depthCm": 3.2,
+   "peakT": 39.8333,
+   "peakPx1080": 20.4,
+   "frames": 23,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39.8333,
+   "stillP": [
+    -9.2613,
+    0.4089,
+    3.0856
+   ],
+   "peakVisibleCm": 3.2,
+   "severity": "medium",
+   "still": "stills/020-s10-39.83.jpg"
+  },
+  {
+   "id": "s10:self:teo~teo@39.00",
+   "shot": 10,
+   "from": 39.083,
+   "to": 40,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 3.4 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 3.4,
+   "peakT": 39.4167,
+   "peakPx1080": 19.4,
+   "frames": 22,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39.4167,
+   "stillP": [
+    -9.3072,
+    0.448,
+    3.2706
+   ],
+   "peakVisibleCm": 3.4,
+   "severity": "medium",
+   "still": "stills/021-s10-39.42.jpg"
+  },
+  {
+   "id": "s10:self:pip~pip@39.50",
+   "shot": 10,
+   "from": 39.583,
+   "to": 39.667,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "pip",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.9 cm",
+    "left hand / torso 1.7 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_vest",
+    "m_Lefthand / m_g_vest"
+   ],
+   "depthCm": 1.9,
+   "peakT": 39.5833,
+   "peakPx1080": 10.6,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 39.5833,
+   "stillP": [
+    -10.3989,
+    0.4442,
+    2.8612
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/022-s10-39.58.jpg"
+  },
+  {
+   "id": "s12:cs:mary~set:Swaddle@45.25",
+   "shot": 12,
+   "from": 45.333,
+   "to": 45.375,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "Swaddle @(-0.0,0.8,-6.3)",
+   "parts": [
+    "right hand / Swaddle @(-0.0,0.8,-6.3) 1.8 cm"
+   ],
+   "meshes": [
+    "m_Righthand / Swaddle"
+   ],
+   "depthCm": 1.8,
+   "peakT": 45.3333,
+   "peakPx1080": 22.6,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 45.3333,
+   "stillP": [
+    -0.1366,
+    0.8744,
+    -6.3982
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "medium",
+   "still": "stills/023-s12-45.33.jpg"
+  },
+  {
+   "id": "s12:cs:mary~set:Swaddle@46.75",
+   "shot": 12,
+   "from": 46.625,
+   "to": 46.667,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "Swaddle @(-0.0,0.8,-6.3)",
+   "parts": [
+    "right hand / Swaddle @(-0.0,0.8,-6.3) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / Swaddle"
+   ],
+   "depthCm": 1.6,
+   "peakT": 46.625,
+   "peakPx1080": 20.3,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 46.625,
+   "stillP": [
+    -0.1255,
+    0.8848,
+    -6.3784
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "medium",
+   "still": "stills/024-s12-46.63.jpg"
+  },
+  {
+   "id": "s13:cs:teo~set:manger61_toy@48.00",
+   "shot": 13,
+   "from": 47.875,
+   "to": 48.458,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-9.3,0.4,3.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-9.3,0.4,3.1) 3.1 cm",
+    "left forearm / manger61_toy @(-9.2,0.4,3.1) 2.1 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / -"
+   ],
+   "depthCm": 3.1,
+   "peakT": 47.875,
+   "peakPx1080": 13.7,
+   "frames": 11,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 47.875,
+   "stillP": [
+    -9.2468,
+    0.4049,
+    3.1031
+   ],
+   "peakVisibleCm": 3.1,
+   "severity": "low",
+   "still": "stills/025-s13-47.88.jpg"
+  },
+  {
+   "id": "s19:cc:ama~pip@69.00",
+   "shot": 19,
+   "from": 69,
+   "to": 69.208,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "pip",
+   "aPart": "head",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "pip head / ama head 2.2 cm",
+    "ama head / pip head 1.5 cm"
+   ],
+   "meshes": [
+    "m_bun-1 / m_head",
+    "m_head / m_bun-1_11"
+   ],
+   "depthCm": 2.2,
+   "peakT": 69.0833,
+   "peakPx1080": 8.6,
+   "frames": 6,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 69.0833,
+   "stillP": [
+    -5.0518,
+    1.0022,
+    -0.2169
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/026-s19-69.08.jpg"
+  },
+  {
+   "id": "s19:self:teo~teo@70.00",
+   "shot": 19,
+   "from": 70.042,
+   "to": 70.542,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 2,
+   "peakT": 70.2917,
+   "peakPx1080": 7.7,
+   "frames": 12,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 2,
+   "checkedFrames": 7,
+   "stillT": 70.125,
+   "stillP": [
+    -4.561,
+    0.428,
+    -0.9775
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/027-s19-70.13.jpg"
+  },
+  {
+   "id": "s19:cs:teo~set:manger61@71.25",
+   "shot": 19,
+   "from": 71.167,
+   "to": 71.75,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "manger61 @(-4.4,0.6,-1.3)",
+   "parts": [
+    "head / manger61 @(-4.4,0.6,-1.3) 2.0 cm"
+   ],
+   "meshes": [
+    "m_curl1 / -",
+    "m_head / -"
+   ],
+   "depthCm": 2,
+   "peakT": 71.7083,
+   "peakPx1080": 8.8,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 71.7083,
+   "stillP": [
+    -4.4543,
+    0.7266,
+    -1.22
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/028-s19-71.71.jpg"
+  },
+  {
+   "id": "s23:self:teo~teo@85.50",
+   "shot": 23,
+   "from": 85.5,
+   "to": 86,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.8 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.8,
+   "peakT": 85.6667,
+   "peakPx1080": 9.9,
+   "frames": 12,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 85.6667,
+   "stillP": [
+    -1.1532,
+    0.4327,
+    -2.8979
+   ],
+   "peakVisibleCm": 1.8,
+   "severity": "low",
+   "still": "stills/029-s23-85.67.jpg"
+  },
+  {
+   "id": "s28:cs:teo~set:manger61_toy@102.75",
+   "shot": 28,
+   "from": 102.75,
+   "to": 103.792,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.0,0.4,-6.1)",
+   "parts": [
+    "left forearm / manger61_toy @(-1.0,0.4,-6.1) 2.9 cm",
+    "left forearm / manger61_toy @(-1.0,0.4,-6.0) 2.2 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / -"
+   ],
+   "depthCm": 2.9,
+   "peakT": 103,
+   "peakPx1080": 2.7,
+   "frames": 14,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 103,
+   "stillP": [
+    -1.0126,
+    0.4191,
+    -6.0495
+   ],
+   "peakVisibleCm": 2.9,
+   "severity": "low",
+   "still": "stills/030-s28-103.00.jpg"
+  },
+  {
+   "id": "s29:self:teo~teo@107.25",
+   "shot": 29,
+   "from": 107.167,
+   "to": 107.542,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 2,
+   "peakT": 107.3333,
+   "peakPx1080": 6.7,
+   "frames": 9,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 3,
+   "stillT": 107.5,
+   "stillP": [
+    -1.1477,
+    0.4342,
+    -6.2617
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "stillOfFault": "stills/031-s29-108.63.jpg"
+  },
+  {
+   "id": "s29:self:teo~teo@108.50",
+   "shot": 29,
+   "from": 108.417,
+   "to": 108.792,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.2 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 2.2,
+   "peakT": 108.625,
+   "peakPx1080": 9.5,
+   "frames": 9,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 108.625,
+   "stillP": [
+    -1.105,
+    0.4208,
+    -6.1779
+   ],
+   "peakVisibleCm": 2.2,
+   "severity": "low",
+   "still": "stills/031-s29-108.63.jpg"
+  },
+  {
+   "id": "s31:self:ama~ama@116.00",
+   "shot": 31,
+   "from": 115.917,
+   "to": 116.708,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "ama",
+   "aPart": "left hand",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "left hand / head 1.6 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_head"
+   ],
+   "depthCm": 1.6,
+   "peakT": 115.9583,
+   "peakPx1080": 4.3,
+   "frames": 8,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 115.9583,
+   "stillP": [
+    1.1852,
+    0.8963,
+    -6.5188
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/032-s31-115.96.jpg"
+  },
+  {
+   "id": "s33:self:pip~pip@122.75",
+   "shot": 33,
+   "from": 122.833,
+   "to": 124.625,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "pip",
+   "aPart": "right forearm",
+   "b": "pip",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.7 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_vest"
+   ],
+   "depthCm": 2.7,
+   "peakT": 123.25,
+   "peakPx1080": 14.4,
+   "frames": 43,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 123.25,
+   "stillP": [
+    1.264,
+    0.5174,
+    -6.1602
+   ],
+   "peakVisibleCm": 2.7,
+   "severity": "medium",
+   "still": "stills/033-s33-123.25.jpg"
+  },
+  {
+   "id": "s36:self:teo~teo@135.25",
+   "shot": 36,
+   "from": 135.333,
+   "to": 135.917,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.5,
+   "peakT": 135.8333,
+   "peakPx1080": 3.5,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 135.8333,
+   "stillP": [
+    -1.1361,
+    0.4357,
+    -6.1984
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "low",
+   "still": "stills/034-s36-135.83.jpg"
+  },
+  {
+   "id": "s42:self:teo~teo@158.50",
+   "shot": 42,
+   "from": 158.542,
+   "to": 159.583,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.9 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.9,
+   "peakT": 159.125,
+   "peakPx1080": 6.1,
+   "frames": 21,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 3,
+   "checkedFrames": 7,
+   "stillT": 159.2083,
+   "stillP": [
+    -1.1377,
+    0.4426,
+    -6.1887
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/035-s42-159.21.jpg"
+  },
+  {
+   "id": "s43:cc:ama~joseph@162.25",
+   "shot": 43,
+   "from": 162.167,
+   "to": 162.5,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "ama",
+   "aPart": "head",
+   "b": "joseph",
+   "bPart": "left hand",
+   "parts": [
+    "ama head / joseph left hand 3.5 cm",
+    "ama torso / joseph left hand 3.5 cm",
+    "joseph left forearm / ama head 2.2 cm",
+    "joseph left hand / ama head 2.1 cm"
+   ],
+   "meshes": [
+    "m_braid-1_0 / m_Lefthand",
+    "m_Lefthand / m_braid-1_0"
+   ],
+   "depthCm": 3.5,
+   "peakT": 162.3333,
+   "peakPx1080": 20.1,
+   "frames": 28,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 162.3333,
+   "stillP": [
+    1.0221,
+    0.7875,
+    -6.7593
+   ],
+   "peakVisibleCm": 3.5,
+   "severity": "medium",
+   "still": "stills/036-s43-162.33.jpg"
+  },
+  {
+   "id": "s43:cc:ama~pip@164.00",
+   "shot": 43,
+   "from": 163.875,
+   "to": 164.25,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths"
+   ],
+   "a": "ama",
+   "aPart": "head",
+   "b": "pip",
+   "bPart": "head",
+   "parts": [
+    "ama head / pip head 1.9 cm",
+    "pip head / ama head 1.8 cm"
+   ],
+   "meshes": [
+    "m_scarf / m_bun-1_1",
+    "m_hair / m_bun-1_11",
+    "m_bun-1_1 / m_head",
+    "m_scarf / m_bun-1_11"
+   ],
+   "depthCm": 1.9,
+   "peakT": 164.0417,
+   "peakPx1080": 12.1,
+   "frames": 11,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 164.0417,
+   "stillP": [
+    1.2345,
+    0.9859,
+    -6.3365
+   ],
+   "peakVisibleCm": 1.9,
+   "severity": "low",
+   "still": "stills/037-s43-164.04.jpg"
+  },
+  {
+   "id": "s43:cc:joseph~mary@166.00",
+   "shot": 43,
+   "from": 166.042,
+   "to": 166.208,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "joseph",
+   "bPart": "right hand",
+   "parts": [
+    "mary left forearm / joseph right hand 3.4 cm",
+    "joseph right hand / mary left forearm 2.9 cm",
+    "joseph right forearm / mary left forearm 2.6 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_Righthand",
+    "m_g_Rightsleeve57 / m_g_Leftsleeve57",
+    "m_Righthand / m_g_Leftsleeve57",
+    "m_Lefthand / m_Righthand",
+    "m_Righthand / m_Lefthand"
+   ],
+   "depthCm": 3.4,
+   "peakT": 166.0833,
+   "peakPx1080": 21.3,
+   "frames": 8,
+   "subFrames": 17,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 166.0833,
+   "stillP": [
+    0.0771,
+    0.7316,
+    -6.9219
+   ],
+   "peakVisibleCm": 3.4,
+   "severity": "medium",
+   "still": "stills/038-s43-166.08.jpg"
+  },
+  {
+   "id": "s48:self:teo~teo@184.25",
+   "shot": 48,
+   "from": 184.25,
+   "to": 184.292,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.5,
+   "peakT": 184.25,
+   "peakPx1080": 7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 184.25,
+   "stillP": [
+    -1.1453,
+    0.4323,
+    -6.1728
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "low",
+   "still": "stills/039-s48-184.25.jpg"
+  },
+  {
+   "id": "s48:cs:manger61-lamb~set:manger61@185.25",
+   "shot": 48,
+   "from": 185.125,
+   "to": 185.458,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "manger61-lamb",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "manger61 @(-2.5,0.0,-6.9)",
+   "parts": [
+    "right foot / manger61 @(-2.5,0.0,-6.9) 1.7 cm",
+    "left foot / manger61 @(-2.5,0.0,-6.9) 1.7 cm"
+   ],
+   "meshes": [
+    "Mesh / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 185.2917,
+   "peakPx1080": 6.2,
+   "frames": 15,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 185.2917,
+   "stillP": [
+    -2.4133,
+    0.06,
+    -6.8322
+   ],
+   "peakVisibleCm": 1.7,
+   "severity": "low",
+   "still": "stills/040-s48-185.29.jpg"
+  },
+  {
+   "id": "s48:cs:manger61-lamb~set:manger61@187.50",
+   "shot": 48,
+   "from": 187.569,
+   "to": 187.639,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "manger61-lamb",
+   "aPart": "right foot",
+   "b": "set",
+   "bPart": "manger61 @(-2.5,0.0,-6.9)",
+   "parts": [
+    "right foot / manger61 @(-2.5,0.0,-6.9) 2.0 cm"
+   ],
+   "meshes": [
+    "Mesh / -"
+   ],
+   "depthCm": 2,
+   "peakT": 187.5833,
+   "peakPx1080": 7.8,
+   "frames": 1,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 187.5833,
+   "stillP": [
+    -2.3736,
+    0.02,
+    -6.5529
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/041-s48-187.58.jpg"
+  },
+  {
+   "id": "s48:self:teo~teo@188.00",
+   "shot": 48,
+   "from": 187.875,
+   "to": 188.417,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 2,
+   "peakT": 188.1667,
+   "peakPx1080": 9.2,
+   "frames": 13,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 188.1667,
+   "stillP": [
+    -1.325,
+    0.4426,
+    -6.095
+   ],
+   "peakVisibleCm": 2,
+   "severity": "low",
+   "still": "stills/042-s48-188.17.jpg"
+  },
+  {
+   "id": "s51:self:teo~teo@195.25",
+   "shot": 51,
+   "from": 195.167,
+   "to": 195.319,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right foot",
+   "b": "teo",
+   "bPart": "left foot",
+   "parts": [
+    "right foot / left foot 2.8 cm",
+    "left foot / right foot 2.6 cm",
+    "left foot / right shin 2.1 cm",
+    "right shin / left foot 2.0 cm",
+    "right foot / left shin 1.8 cm"
+   ],
+   "meshes": [
+    "m_Rightstrap0 / m_Leftfoot",
+    "m_Leftsole / m_Rightfoot",
+    "m_Leftfoot / m_Rightleg",
+    "m_Rightleg / m_Leftfoot",
+    "m_Rightstrap0 / m_Leftleg",
+    "m_Leftfoot / m_Rightfoot"
+   ],
+   "depthCm": 2.8,
+   "peakT": 195.25,
+   "peakPx1080": 17.3,
+   "frames": 11,
+   "subFrames": 10,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 195.25,
+   "stillP": [
+    -1.3371,
+    0.0359,
+    -6.2196
+   ],
+   "peakVisibleCm": 2.8,
+   "severity": "medium",
+   "still": "stills/043-s51-195.25.jpg"
+  },
+  {
+   "id": "s51:self:teo~teo@196.50",
+   "shot": 51,
+   "from": 196.601,
+   "to": 196.649,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.6 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.6,
+   "peakT": 196.6071,
+   "peakPx1080": 11.6,
+   "frames": 0,
+   "subFrames": 2,
+   "subOnly": true,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 196.6071,
+   "stillP": [
+    -1.1335,
+    0.4148,
+    -6.1218
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/044-s51-196.61.jpg"
+  },
+  {
+   "id": "s51:cs:teo~set:manger61_toy@197.00",
+   "shot": 51,
+   "from": 196.896,
+   "to": 196.937,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61_toy @(-0.9,0.4,-6.2)",
+   "parts": [
+    "left hand / manger61_toy @(-0.9,0.4,-6.2) 2.1 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -"
+   ],
+   "depthCm": 2.1,
+   "peakT": 196.8958,
+   "peakPx1080": 15,
+   "frames": 0,
+   "subFrames": 1,
+   "subOnly": true,
+   "inFrame": true,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 196.8958,
+   "stillP": [
+    -0.8237,
+    0.3728,
+    -6.2446
+   ],
+   "peakVisibleCm": 2.1,
+   "severity": "medium",
+   "still": "stills/045-s51-196.90.jpg"
+  },
+  {
+   "id": "s51:self:teo~teo@199.00",
+   "shot": 51,
+   "from": 198.958,
+   "to": 199.417,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "head",
+   "b": "teo",
+   "bPart": "left forearm",
+   "parts": [
+    "head / left forearm 3.3 cm",
+    "left forearm / head 2.9 cm"
+   ],
+   "meshes": [
+    "m_curl101 / m_g_Leftsleeve57",
+    "m_g_Leftsleeve57 / m_head",
+    "m_hair / m_g_Leftsleeve57",
+    "m_curl1 / m_g_Leftsleeve57",
+    "m_g_Leftsleeve57 / m_curl1"
+   ],
+   "depthCm": 3.3,
+   "peakT": 199.0833,
+   "peakPx1080": 25.3,
+   "frames": 21,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 199.0833,
+   "stillP": [
+    -0.8461,
+    0.6262,
+    -6.1899
+   ],
+   "peakVisibleCm": 3.3,
+   "severity": "medium",
+   "still": "stills/046-s51-199.08.jpg"
+  },
+  {
+   "id": "s53:cc:ama~joseph@206.00",
+   "shot": 53,
+   "from": 206.042,
+   "to": 206.208,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "ama",
+   "aPart": "torso",
+   "b": "joseph",
+   "bPart": "left hand",
+   "parts": [
+    "ama torso / joseph left hand 2.4 cm",
+    "ama head / joseph left hand 1.9 cm"
+   ],
+   "meshes": [
+    "m_braid-1_0 / m_Lefthand"
+   ],
+   "depthCm": 2.4,
+   "peakT": 206.0833,
+   "peakPx1080": 9.7,
+   "frames": 7,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 206.0833,
+   "stillP": [
+    1.1634,
+    0.7389,
+    -6.8599
+   ],
+   "peakVisibleCm": 2.4,
+   "severity": "low",
+   "still": "stills/047-s53-206.08.jpg"
+  },
+  {
+   "id": "s53:cc:joseph~mary@206.75",
+   "shot": 53,
+   "from": 206.75,
+   "to": 206.931,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left upperarm",
+   "parts": [
+    "joseph right hand / mary left upperarm 6.7 cm",
+    "joseph right hand / mary left forearm 6.0 cm",
+    "mary left upperarm / joseph right hand 3.1 cm",
+    "mary left forearm / joseph right hand 3.1 cm",
+    "mary torso / joseph right hand 2.1 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_g_Leftsleeve57",
+    "m_g_Leftsleeve57 / m_Righthand",
+    "m_veil / m_Righthand"
+   ],
+   "depthCm": 6.7,
+   "peakT": 206.7857,
+   "peakPx1080": 27.1,
+   "frames": 11,
+   "subFrames": 39,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 206.7857,
+   "stillP": [
+    -0.1061,
+    0.9675,
+    -6.9834
+   ],
+   "peakVisibleCm": 6.7,
+   "severity": "medium",
+   "still": "stills/048-s53-206.79.jpg"
+  },
+  {
+   "id": "s57:cc:manger61-lamb~teo@223.00",
+   "shot": 57,
+   "from": 223.042,
+   "to": 223.583,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right hand",
+   "b": "manger61-lamb",
+   "bPart": "head",
+   "parts": [
+    "teo right hand / manger61-lamb head 1.6 cm",
+    "manger61-lamb head / teo right hand 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / Mesh",
+    "Mesh / m_Righthand"
+   ],
+   "depthCm": 1.6,
+   "peakT": 223.5417,
+   "peakPx1080": 9.3,
+   "frames": 6,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 223.5417,
+   "stillP": [
+    -1.8334,
+    0.2871,
+    -6.1249
+   ],
+   "peakVisibleCm": 1.6,
+   "severity": "low",
+   "still": "stills/049-s57-223.54.jpg"
+  },
+  {
+   "id": "s65:acc:manger61-cow~manger61-cow:Mesh@253.00",
+   "shot": 65,
+   "from": 253.083,
+   "to": 253.125,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "manger61-cow",
+   "aPart": "head",
+   "b": "manger61-cow",
+   "bPart": "Mesh",
+   "parts": [
+    "head / Mesh 1.5 cm"
+   ],
+   "meshes": [
+    "Mesh_7 / Mesh"
+   ],
+   "depthCm": 1.5,
+   "peakT": 253.0833,
+   "peakPx1080": 5.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": true,
+   "visibleFrames": 1,
+   "checkedFrames": 1,
+   "stillT": 253.0833,
+   "stillP": [
+    1.9532,
+    0.9289,
+    -7.0219
+   ],
+   "peakVisibleCm": 1.5,
+   "severity": "low",
+   "still": "stills/050-s65-253.08.jpg"
+  },
+  {
+   "id": "s2:acc:ama~ama:m_g_tunic@5.25",
+   "shot": 2,
+   "from": 5.333,
+   "to": 5.375,
+   "category": "Hair, hats, braids, clothing and accessory intersections",
+   "cat": "acc",
+   "tags": [],
+   "a": "ama",
+   "aPart": "right thigh",
+   "b": "ama",
+   "bPart": "m_g_tunic",
+   "parts": [
+    "right thigh / m_g_tunic 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Rightleg57 / m_g_tunic"
+   ],
+   "depthCm": 2,
+   "peakT": 5.3333,
+   "peakPx1080": 10.8,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/056-s2-5.33.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:WrapUnder@16.25",
+   "shot": 5,
+   "from": 16.333,
+   "to": 16.75,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "WrapUnder @(-0.3,0.9,-6.5)",
+   "parts": [
+    "head / WrapUnder @(-0.3,0.9,-6.5) 1.7 cm",
+    "head / WrapUnder @(-0.3,0.9,-6.6) 1.5 cm"
+   ],
+   "meshes": [
+    "m_head / WrapUnder"
+   ],
+   "depthCm": 1.7,
+   "peakT": 16.6667,
+   "peakPx1080": 5.3,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "still": "stills/060-s5-16.67.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:HemUnder@18.00",
+   "shot": 5,
+   "from": 17.917,
+   "to": 17.958,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "HemUnder @(-0.3,0.8,-6.7)",
+   "parts": [
+    "left forearm / HemUnder @(-0.3,0.8,-6.7) 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / HemUnder"
+   ],
+   "depthCm": 1.5,
+   "peakT": 17.9167,
+   "peakPx1080": 4.8,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/066-s5-17.92.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:HemUnder@20.75",
+   "shot": 5,
+   "from": 20.792,
+   "to": 20.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.3,1.2,-6.7)",
+   "parts": [
+    "head / HemUnder @(-0.3,1.2,-6.7) 1.8 cm"
+   ],
+   "meshes": [
+    "m_head / HemUnder"
+   ],
+   "depthCm": 1.8,
+   "peakT": 20.8333,
+   "peakPx1080": 5.6,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 3,
+   "severity": "hidden",
+   "stillOfFault": "stills/012-s5-20.17.jpg"
+  },
+  {
+   "id": "s5:cs:mary~set:Swaddle@20.75",
+   "shot": 5,
+   "from": 20.833,
+   "to": 20.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,1.1,-6.6)",
+   "parts": [
+    "head / Swaddle @(-0.2,1.1,-6.6) 1.6 cm"
+   ],
+   "meshes": [
+    "m_LeftEye_iris / Swaddle"
+   ],
+   "depthCm": 1.6,
+   "peakT": 20.8333,
+   "peakPx1080": 5.1,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "stillOfFault": "stills/011-s5-20.17.jpg"
+  },
+  {
+   "id": "s7:cs:mary~set:HemUnder@27.50",
+   "shot": 7,
+   "from": 27.5,
+   "to": 27.625,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "HemUnder @(-0.3,1.0,-6.6)",
+   "parts": [
+    "head / HemUnder @(-0.3,1.0,-6.6) 2.1 cm"
+   ],
+   "meshes": [
+    "m_head / HemUnder"
+   ],
+   "depthCm": 2.1,
+   "peakT": 27.5417,
+   "peakPx1080": 29.7,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 3,
+   "severity": "hidden",
+   "stillOfFault": "stills/017-s7-26.79.jpg"
+  },
+  {
+   "id": "s8:cs:mary~set:Swaddle@29.00",
+   "shot": 8,
+   "from": 29.021,
+   "to": 29.125,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "mary",
+   "aPart": "head",
+   "b": "set",
+   "bPart": "Swaddle @(-0.2,0.9,-6.5)",
+   "parts": [
+    "head / Swaddle @(-0.2,0.9,-6.5) 1.8 cm",
+    "head / Swaddle @(-0.2,0.9,-6.6) 1.8 cm"
+   ],
+   "meshes": [
+    "m_mouth_inside / Swaddle",
+    "m_mouth_tongue / Swaddle"
+   ],
+   "depthCm": 1.8,
+   "peakT": 29.0625,
+   "peakPx1080": 11.5,
+   "frames": 2,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "still": "stills/058-s8-29.06.jpg"
+  },
+  {
+   "id": "s16:self:dog~dog@58.00",
+   "shot": 16,
+   "from": 58.042,
+   "to": 58.125,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "dog",
+   "aPart": "left foot",
+   "b": "dog",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftfrontpaw / m_Rightfrontpaw"
+   ],
+   "depthCm": 1.5,
+   "peakT": 58.0833,
+   "peakPx1080": 4.3,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "still": "stills/067-s16-58.08.jpg"
+  },
+  {
+   "id": "s16:cs:ama~set:manger61@59.25",
+   "shot": 16,
+   "from": 59.333,
+   "to": 59.375,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "ama",
+   "aPart": "left foot",
+   "b": "set",
+   "bPart": "manger61 @(-7.3,-0.1,1.2)",
+   "parts": [
+    "left foot / manger61 @(-7.3,-0.1,1.2) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftsole / -"
+   ],
+   "depthCm": 1.5,
+   "peakT": 59.3333,
+   "peakPx1080": 5.6,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/068-s16-59.33.jpg"
+  },
+  {
+   "id": "s23:cc:ama~pip@83.50",
+   "shot": 23,
+   "from": 83.5,
+   "to": 83.639,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Incorrect character spacing and movement paths",
+    "Walking, dancing, sitting and turning animation collisions",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "left forearm",
+   "b": "pip",
+   "bPart": "right forearm",
+   "parts": [
+    "ama left forearm / pip right forearm 1.9 cm",
+    "pip right upperarm / ama left forearm 1.8 cm",
+    "pip right forearm / ama left forearm 1.8 cm",
+    "ama head / pip head 1.6 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_Rightsleeve57",
+    "m_hair / m_bun-1_11",
+    "m_g_Rightsleeve57 / m_g_Leftsleeve57"
+   ],
+   "depthCm": 1.9,
+   "peakT": 83.5833,
+   "peakPx1080": 7.4,
+   "frames": 4,
+   "subFrames": 7,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "still": "stills/057-s23-83.58.jpg"
+  },
+  {
+   "id": "s27:cc:joseph~mary@101.75",
+   "shot": 27,
+   "from": 101.75,
+   "to": 101.958,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left hand",
+   "parts": [
+    "joseph right hand / mary left hand 2.8 cm",
+    "joseph right hand / mary left forearm 2.7 cm",
+    "mary left forearm / joseph right hand 2.4 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_Lefthand",
+    "m_Lefthand / m_Righthand",
+    "m_g_Leftsleeve57 / m_Righthand"
+   ],
+   "depthCm": 2.8,
+   "peakT": 101.75,
+   "peakPx1080": 10.8,
+   "frames": 7,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 4,
+   "severity": "hidden",
+   "still": "stills/051-s27-101.75.jpg"
+  },
+  {
+   "id": "s27:cs:mary~set:manger61@101.75",
+   "shot": 27,
+   "from": 101.75,
+   "to": 101.958,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61 @(0.0,0.6,-6.6)",
+   "parts": [
+    "right hand / manger61 @(0.0,0.6,-6.6) 1.7 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 101.875,
+   "peakPx1080": 7.8,
+   "frames": 5,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/061-s27-101.88.jpg"
+  },
+  {
+   "id": "s28:cc:joseph~mary@102.00",
+   "shot": 28,
+   "from": 101.958,
+   "to": 102.083,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left forearm",
+   "parts": [
+    "joseph right hand / mary left forearm 2.6 cm",
+    "mary left forearm / joseph right hand 2.4 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_Lefthand",
+    "m_g_Leftsleeve57 / m_Righthand"
+   ],
+   "depthCm": 2.6,
+   "peakT": 101.9583,
+   "peakPx1080": 2.2,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "hiddenBehindEdge": true,
+   "severity": "hidden",
+   "stillOfFault": "stills/051-s27-101.75.jpg"
+  },
+  {
+   "id": "s28:cs:mary~set:manger61@102.00",
+   "shot": 28,
+   "from": 101.958,
+   "to": 102,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61 @(0.0,0.6,-6.6)",
+   "parts": [
+    "right hand / manger61 @(0.0,0.6,-6.6) 1.6 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.6,
+   "peakT": 101.9583,
+   "peakPx1080": 1.4,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/061-s27-101.88.jpg"
+  },
+  {
+   "id": "s29:cc:ama~joseph@108.50",
+   "shot": 29,
+   "from": 108.531,
+   "to": 108.573,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "head",
+   "b": "joseph",
+   "bPart": "left hand",
+   "parts": [
+    "ama head / joseph left hand 1.5 cm"
+   ],
+   "meshes": [
+    "m_scarf / m_Lefthand"
+   ],
+   "depthCm": 1.5,
+   "peakT": 108.5312,
+   "peakPx1080": 5.1,
+   "frames": 0,
+   "subFrames": 1,
+   "subOnly": true,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "stillOfFault": "stills/054-s30-109.21.jpg"
+  },
+  {
+   "id": "s30:cs:teo~set:manger61_toy@109.00",
+   "shot": 30,
+   "from": 109.063,
+   "to": 109.125,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Incorrect character spacing and movement paths",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.0,0.2,-6.1)",
+   "parts": [
+    "torso / manger61_toy @(-1.0,0.2,-6.1) 2.3 cm",
+    "torso / manger61_toy @(-1.1,0.2,-6.1) 2.2 cm"
+   ],
+   "meshes": [
+    "m_g_tunic / -"
+   ],
+   "depthCm": 2.3,
+   "peakT": 109.0833,
+   "peakPx1080": 29.2,
+   "frames": 2,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s30:cc:ama~joseph@109.25",
+   "shot": 30,
+   "from": 109.188,
+   "to": 109.292,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "joseph",
+   "aPart": "left hand",
+   "b": "ama",
+   "bPart": "head",
+   "parts": [
+    "joseph left hand / ama head 2.2 cm",
+    "ama head / joseph left hand 2.1 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / m_head",
+    "m_scarf / m_Lefthand",
+    "m_hair / m_Lefthand"
+   ],
+   "depthCm": 2.2,
+   "peakT": 109.2083,
+   "peakPx1080": 21.8,
+   "frames": 3,
+   "subFrames": 11,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "hiddenBehindEdge": true,
+   "severity": "hidden",
+   "still": "stills/054-s30-109.21.jpg"
+  },
+  {
+   "id": "s30:cs:teo~set:manger61_toy@109.75",
+   "shot": 30,
+   "from": 109.688,
+   "to": 109.75,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Incorrect character spacing and movement paths",
+    "Collisions occurring during intermediate animation frames",
+    "Walking, dancing, sitting and turning animation collisions"
+   ],
+   "a": "teo",
+   "aPart": "torso",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.0,0.2,-6.1)",
+   "parts": [
+    "torso / manger61_toy @(-1.0,0.2,-6.1) 1.8 cm",
+    "torso / manger61_toy @(-1.1,0.2,-6.1) 1.8 cm",
+    "torso / manger61_toy @(-1.1,0.2,-6.0) 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_tunic / -"
+   ],
+   "depthCm": 1.8,
+   "peakT": 109.6875,
+   "peakPx1080": 23,
+   "frames": 1,
+   "subFrames": 3,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s31:self:teo~teo@114.00",
+   "shot": 31,
+   "from": 114.083,
+   "to": 114.458,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.8 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.8,
+   "peakT": 114.2917,
+   "peakPx1080": 7.4,
+   "frames": 9,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/059-s31-114.29.jpg"
+  },
+  {
+   "id": "s36:cc:joseph~mary@136.00",
+   "shot": 36,
+   "from": 135.979,
+   "to": 136.958,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Collisions occurring during intermediate animation frames",
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left forearm",
+   "parts": [
+    "joseph right hand / mary left forearm 2.7 cm",
+    "mary left forearm / joseph right hand 2.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_Lefthand",
+    "m_Lefthand / m_Righthand",
+    "m_g_Leftsleeve57 / m_Righthand"
+   ],
+   "depthCm": 2.7,
+   "peakT": 136.1667,
+   "peakPx1080": 5.4,
+   "frames": 15,
+   "subFrames": 1,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/053-s36-136.17.jpg"
+  },
+  {
+   "id": "s36:self:teo~teo@137.25",
+   "shot": 36,
+   "from": 137.167,
+   "to": 137.292,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.7 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.7,
+   "peakT": 137.2083,
+   "peakPx1080": 3.8,
+   "frames": 3,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 3,
+   "severity": "hidden",
+   "still": "stills/062-s36-137.21.jpg"
+  },
+  {
+   "id": "s39:self:teo~teo@147.50",
+   "shot": 39,
+   "from": 147.5,
+   "to": 147.583,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.6,
+   "peakT": 147.5,
+   "peakPx1080": 22.4,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s39:self:teo~teo@148.75",
+   "shot": 39,
+   "from": 148.708,
+   "to": 148.875,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.7 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.7,
+   "peakT": 148.7917,
+   "peakPx1080": 24.3,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s41:cs:pip~set:manger61@156.00",
+   "shot": 41,
+   "from": 155.917,
+   "to": 156.208,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "pip",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61 @(0.7,0.5,-6.3)",
+   "parts": [
+    "left hand / manger61 @(0.7,0.5,-6.3) 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 156.125,
+   "peakPx1080": 11,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 6,
+   "severity": "hidden",
+   "still": "stills/063-s41-156.13.jpg"
+  },
+  {
+   "id": "s42:cs:mary~set:manger61@157.75",
+   "shot": 42,
+   "from": 157.833,
+   "to": 157.875,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "mary",
+   "aPart": "right hand",
+   "b": "set",
+   "bPart": "manger61 @(0.0,0.6,-6.6)",
+   "parts": [
+    "right hand / manger61 @(0.0,0.6,-6.6) 1.5 cm"
+   ],
+   "meshes": [
+    "m_Righthand / -"
+   ],
+   "depthCm": 1.5,
+   "peakT": 157.8333,
+   "peakPx1080": 4.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/069-s42-157.83.jpg"
+  },
+  {
+   "id": "s43:self:teo~teo@161.75",
+   "shot": 43,
+   "from": 161.667,
+   "to": 161.708,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.5,
+   "peakT": 161.6667,
+   "peakPx1080": 16.9,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s43:self:ama~ama@163.00",
+   "shot": 43,
+   "from": 163.063,
+   "to": 163.104,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "ama",
+   "aPart": "right forearm",
+   "b": "ama",
+   "bPart": "torso",
+   "parts": [
+    "right forearm / torso 1.5 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_braid-1_11"
+   ],
+   "depthCm": 1.5,
+   "peakT": 163.0625,
+   "peakPx1080": 9.1,
+   "frames": 0,
+   "subFrames": 1,
+   "subOnly": true,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/070-s43-163.06.jpg"
+  },
+  {
+   "id": "s44:cc:joseph~mary@166.25",
+   "shot": 44,
+   "from": 166.208,
+   "to": 166.292,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "mary",
+   "aPart": "left forearm",
+   "b": "joseph",
+   "bPart": "right hand",
+   "parts": [
+    "mary left forearm / joseph right hand 2.1 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_Righthand"
+   ],
+   "depthCm": 2.1,
+   "peakT": 166.2083,
+   "peakPx1080": 2,
+   "frames": 2,
+   "subFrames": 2,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "stillOfFault": "stills/038-s43-166.08.jpg"
+  },
+  {
+   "id": "s45:self:teo~teo@174.00",
+   "shot": 45,
+   "from": 173.917,
+   "to": 174,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 1.6 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 1.6,
+   "peakT": 173.9167,
+   "peakPx1080": 2.9,
+   "frames": 2,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 2,
+   "severity": "hidden",
+   "still": "stills/065-s45-173.92.jpg"
+  },
+  {
+   "id": "s49:cs:teo~set:manger61_toy@190.50",
+   "shot": 49,
+   "from": 190.417,
+   "to": 190.583,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "set",
+   "bPart": "manger61_toy @(-1.5,0.4,-6.2)",
+   "parts": [
+    "left forearm / manger61_toy @(-1.5,0.4,-6.2) 2.7 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / -"
+   ],
+   "depthCm": 2.7,
+   "peakT": 190.5,
+   "peakPx1080": 23.1,
+   "frames": 4,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": {
+    "reason": "teo holds the toy",
+    "maxDepthCm": 2,
+    "source": "stage"
+   },
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s50:self:teo~teo@194.25",
+   "shot": 50,
+   "from": 194.292,
+   "to": 194.833,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "teo",
+   "aPart": "left forearm",
+   "b": "teo",
+   "bPart": "torso",
+   "parts": [
+    "left forearm / torso 2.0 cm"
+   ],
+   "meshes": [
+    "m_g_Leftsleeve57 / m_g_tunic"
+   ],
+   "depthCm": 2,
+   "peakT": 194.5833,
+   "peakPx1080": 15,
+   "frames": 13,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "stillOfFault": "stills/043-s51-195.25.jpg"
+  },
+  {
+   "id": "s51:cs:teo~set:manger61@198.00",
+   "shot": 51,
+   "from": 197.875,
+   "to": 197.917,
+   "category": "Character-to-environment intersections",
+   "cat": "cs",
+   "tags": [],
+   "a": "teo",
+   "aPart": "left hand",
+   "b": "set",
+   "bPart": "manger61 @(-0.7,0.5,-6.3)",
+   "parts": [
+    "left hand / manger61 @(-0.7,0.5,-6.3) 1.7 cm"
+   ],
+   "meshes": [
+    "m_Lefthand / -"
+   ],
+   "depthCm": 1.7,
+   "peakT": 197.875,
+   "peakPx1080": 12.7,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 1,
+   "severity": "hidden",
+   "still": "stills/064-s51-197.88.jpg"
+  },
+  {
+   "id": "s53:near:camera~set:manger61@203.00",
+   "shot": 53,
+   "from": 203,
+   "to": 207.083,
+   "category": "Camera near-plane intersections",
+   "cat": "near",
+   "tags": [],
+   "a": "camera",
+   "aPart": "near plane",
+   "b": "set",
+   "bPart": "manger61 @(0.0,2.3,-5.6)",
+   "parts": [
+    "near plane / manger61 @(0.0,2.3,-5.6) 11.8 cm"
+   ],
+   "meshes": [
+    "- / -"
+   ],
+   "depthCm": 11.8,
+   "peakT": 203,
+   "peakPx1080": 2852.2,
+   "frames": 98,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s55:self:teo~teo@212.75",
+   "shot": 55,
+   "from": 212.833,
+   "to": 212.875,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [],
+   "a": "teo",
+   "aPart": "left foot",
+   "b": "teo",
+   "bPart": "right foot",
+   "parts": [
+    "left foot / right foot 1.5 cm"
+   ],
+   "meshes": [
+    "m_Leftstrap0 / m_Rightfoot"
+   ],
+   "depthCm": 1.5,
+   "peakT": 212.8333,
+   "peakPx1080": 27.6,
+   "frames": 1,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": false,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 0,
+   "severity": "hidden"
+  },
+  {
+   "id": "s61:cc:joseph~mary@236.50",
+   "shot": 61,
+   "from": 236.542,
+   "to": 237.292,
+   "category": "Character-to-character intersections",
+   "cat": "cc",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections"
+   ],
+   "a": "joseph",
+   "aPart": "right hand",
+   "b": "mary",
+   "bPart": "left forearm",
+   "parts": [
+    "joseph right hand / mary left forearm 2.8 cm",
+    "mary left forearm / joseph right hand 2.4 cm"
+   ],
+   "meshes": [
+    "m_Righthand / m_g_Leftsleeve57",
+    "m_g_Leftsleeve57 / m_Righthand"
+   ],
+   "depthCm": 2.8,
+   "peakT": 236.7917,
+   "peakPx1080": 5.1,
+   "frames": 21,
+   "subFrames": 0,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/052-s61-236.79.jpg"
+  },
+  {
+   "id": "s62:self:teo~teo@244.25",
+   "shot": 62,
+   "from": 244.208,
+   "to": 244.437,
+   "category": "Character self-intersections",
+   "cat": "self",
+   "tags": [
+    "Hair, hats, braids, clothing and accessory intersections",
+    "Collisions occurring during intermediate animation frames"
+   ],
+   "a": "teo",
+   "aPart": "right forearm",
+   "b": "teo",
+   "bPart": "head",
+   "parts": [
+    "right forearm / head 2.1 cm"
+   ],
+   "meshes": [
+    "m_g_Rightsleeve57 / m_head"
+   ],
+   "depthCm": 2.1,
+   "peakT": 244.25,
+   "peakPx1080": 12.6,
+   "frames": 5,
+   "subFrames": 3,
+   "subOnly": false,
+   "inFrame": true,
+   "exceeds": null,
+   "visible": false,
+   "visibleFrames": 0,
+   "checkedFrames": 7,
+   "severity": "hidden",
+   "still": "stills/055-s62-244.25.jpg"
+  }
+ ],
+ "declared": [
+  {
+   "source": "stage",
+   "reason": "ama holds the posy",
+   "a": "ama",
+   "aPart": "hand|forearm",
+   "b": "set:manger61_posy",
+   "bPart": "",
+   "from": 4.6,
+   "to": 165.3,
+   "maxDepthCm": 2,
+   "frames": 391,
+   "deepestCm": 1.8,
+   "pairs": [
+    "ama right hand / set manger61_posy @(-8.4,0.2,4.5)",
+    "ama right hand / set manger61_posy @(-8.8,0.3,4.4)",
+    "ama right hand / set manger61_posy @(-8.3,0.3,4.2)",
+    "ama right hand / set manger61_posy @(-8.3,0.3,4.3)",
+    "ama right hand / set manger61_posy @(-8.2,0.4,3.5)",
+    "ama right hand / set manger61_posy @(-8.2,0.4,3.4)",
+    "ama right hand / set manger61_posy @(-8.1,0.4,3.4)",
+    "ama right hand / set manger61_posy @(-8.1,0.4,3.0)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "teo holds the toy",
+   "a": "teo",
+   "aPart": "hand|forearm",
+   "b": "set:manger61_toy",
+   "bPart": "",
+   "from": 12.600000000000001,
+   "to": 34.199999999999996,
+   "maxDepthCm": 2,
+   "frames": 174,
+   "deepestCm": 2,
+   "pairs": [
+    "teo right hand / set manger61_toy @(-9.4,0.2,3.8)",
+    "teo right hand / set manger61_toy @(-9.4,0.3,3.7)",
+    "teo left forearm / set manger61_toy @(-9.4,0.2,3.0)",
+    "teo left forearm / set manger61_toy @(-9.5,0.3,3.0)",
+    "teo left hand / set manger61_toy @(-9.5,0.3,2.9)",
+    "teo left forearm / set manger61_toy @(-9.6,0.3,3.0)",
+    "teo left hand / set manger61_toy @(-9.6,0.3,3.0)",
+    "teo left forearm / set manger61_toy @(-9.2,0.4,3.1)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "Mary lays, strokes, tucks the baby or rests on the rim",
+   "a": "mary",
+   "aPart": "hand|forearm",
+   "b": "set:hayManger",
+   "bPart": "",
+   "from": 28.3,
+   "to": 33.6,
+   "maxDepthCm": 4,
+   "frames": 323,
+   "deepestCm": 3,
+   "pairs": [
+    "mary left forearm / set manger61_hayManger @(0.0,0.7,-6.4)",
+    "mary left forearm / set manger61_hayManger @(0.0,0.6,-6.4)",
+    "mary left forearm / set manger61_hayManger @(0.1,0.6,-6.4)",
+    "mary left forearm / set manger61_hayManger @(0.1,0.7,-6.4)",
+    "mary left forearm / set manger61_hayManger @(0.1,0.6,-6.5)",
+    "mary left hand / set manger61_hayManger @(0.0,0.5,-6.3)",
+    "mary left hand / set manger61_hayManger @(0.1,0.6,-6.4)",
+    "mary left hand / set manger61_hayManger @(0.1,0.6,-6.3)"
+   ]
+  },
+  {
+   "source": "manifest",
+   "reason": "KB: Pepper lies in the hay bed of her wicker basket (thin hay gives way)",
+   "a": "pepper",
+   "aPart": "",
+   "b": "set",
+   "bPart": "",
+   "from": null,
+   "to": null,
+   "maxDepthCm": 4,
+   "frames": 16,
+   "deepestCm": 1.7,
+   "pairs": [
+    "pepper left foot / set manger61 @(-2.4,0.1,-4.6)",
+    "pepper right foot / set manger61 @(-2.4,0.1,-4.6)"
+   ]
+  },
+  {
+   "source": "stage",
+   "reason": "pip holds the loaf",
+   "a": "pip",
+   "aPart": "hand|forearm",
+   "b": "set:manger61_loaf",
+   "bPart": "",
+   "from": 8.8,
+   "to": 156,
+   "maxDepthCm": 2,
+   "frames": 9,
+   "deepestCm": 1.8,
+   "pairs": [
+    "pip left forearm / set manger61_loaf @(1.1,0.4,-6.0)",
+    "pip left forearm / set manger61_loaf @(1.2,0.4,-6.0)"
+   ]
+  }
+ ],
+ "blindSpots": [
+  "Morph targets (face shapes, mouth, blinks) are not applied: a finger in a cheek is measured against the neutral face.",
+  "Particles, sprites, lines and see-through effect meshes are not solid (17 ghost, 6 sky, 30 sprites, 2 points, 0 lines).",
+  "A penetration thinner than the sample spacing (vertices 0.6 cm apart, triangle samples 1.2 cm on bodies, 1.5 cm on props and set) that has no sample inside can be missed.",
+  "During a dissolve only the incoming shot is scanned; the outgoing shot is checked in its own frames before the dissolve.",
+  "Visibility uses a depth buffer from the shot camera at 480x270: a clip smaller than about two pixels there can be marked visible or hidden wrongly; stills decide. Hidden findings whose points lie within one pixel of an occluding edge are flagged \"hiddenBehindEdge\".",
+  "Owners outside the camera frustum are not scanned in that frame (they cannot be seen).",
+  "Prop-to-prop pairs and floor contact do not get in-between samples; their depth is checked at every frame only.",
+  "Some fast moments needed more than 8 in-between samples: there the largest step is 4.3 cm, so a penetration up to about 5.8 cm deep could fall between samples."
+ ],
+ "unusedWaivers": []
+}

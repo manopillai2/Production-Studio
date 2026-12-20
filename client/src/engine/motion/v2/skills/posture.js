@@ -30,10 +30,10 @@ export function setBone(A, name, world) { const b = A.b[name]; b.position.copy(b
 export function setWorldQ(bone, q) { bone.quaternion.copy(bone.parent.getWorldQuaternion(Q()).invert().multiply(q)); bone.updateMatrixWorld(true); }
 const yawQ = (h) => Q().setFromAxisAngle(V(0, 1, 0), h);
 
-/** give thigh and shin the roll of a hinge knee: both bones turn so their side axis is the knee's own axis */
+/** give thigh and shin the roll of a hinge knee: both bones turn so their side axis lies across the body */
 export function squareLeg(A, side, h) {
   const hip = A.pos(`${side}UpLeg`), knee = A.pos(`${side}Leg`), ank = A.pos(`${side}Foot`);
-  const lat = V(Math.cos(h), 0, -Math.sin(h)); const n = knee.clone().sub(hip).normalize().cross(ank.clone().sub(knee).normalize()).addScaledVector(lat, 0.12).normalize();
+  const n = V(Math.cos(h), 0, -Math.sin(h)); // the knee's axis: straight across the body
   const frame = (dir, x) => { const d = dir.clone().normalize(); const s = x.clone().addScaledVector(d, -x.dot(d)).normalize(); return Q().setFromRotationMatrix(new THREE.Matrix4().makeBasis(s, d, s.clone().cross(d))); };
   for (const [bone, child, to] of [[`${side}UpLeg`, `${side}Leg`, knee.clone().sub(hip)], [`${side}Leg`, `${side}Foot`, ank.clone().sub(knee)]]) {
     const rest = A.restPos[child].clone().sub(A.restPos[bone]);

@@ -44,8 +44,8 @@ function sitScene(id, c) {
       };
       const make = (t, seatY) => {
         const s = state(t);
-        P.seated(A, { lib, S, feet, clips: clips(t), lean: 10 * s.lean, hips: { y: P.lerp(P.standHips(S), seatY, s.down), z: P.lerp(0, sitZ, s.back) } });
-        if (c.push) { const [d0, d1] = c.down, [u0, u1] = c.up; const w = P.keys(t, [[d0, 0], [d0 + 0.6, 1], [d1, 1], [d1 + 0.5, 0.85], [u0, 1], [u1 - 0.5, 1], [u1, 0]]); if (w > 0.001) motion.solveHands(A, P.onThighs(A, S, w)); }
+        P.seated(A, { lib, S, feet, clips: clips(t), lean: (c.push ? 34 : 10) * s.lean, hips: { y: P.lerp(P.standHips(S), seatY, s.down), z: P.lerp(0, sitZ, s.back) } });
+        if (c.push) { const [d0, d1] = c.down, [u0, u1] = c.up; const w = P.keys(t, [[d0 + 0.35, 0], [d0 + 1.05, 1], [d1, 1], [d1 + 0.5, 0.85], [u0, 1], [u1 - 1.2, 1], [u1 - 0.6, 0]]); if (w > 0.001) motion.solveHands(A, P.onThighs(A, S, w, 0.55)); }
         return s;
       };
       // seat height from the actor: hips at knee height, seat top = the lowest point of the seated pelvis and thighs there
@@ -68,6 +68,7 @@ function sitScene(id, c) {
             { name: 'foot drift', value: cm(Math.max(...['Left', 'Right'].map((s, i) => A.pos(`${s}Foot`).distanceTo(V(i ? -feet.x : feet.x, S.ankleY, feet.z))))), limit: 0.6, unit: 'cm' },
             { name: 'sole under floor', value: cm(over(soles(), (p) => -p.y)), limit: 1, unit: 'cm' },
           ];
+          if (c.push && ((t >= c.down[0] + 1.05 && t <= c.down[1]) || (t >= c.up[0] && t <= c.up[1] - 1.2))) out.push({ name: 'push hand off thigh', value: cm(Math.max(...P.onThighs(A, S, 1, 0.55).map((j) => motionPalm(A, j.side).distanceTo(j.p)))), limit: 2.5, unit: 'cm' });
           if (seated) out.push({ name: 'hips on seat', value: cm(Math.abs(low - seatTop)), limit: 1.5, unit: 'cm' });
           return out;
         },
@@ -102,7 +103,7 @@ function floorScene(who) {
       };
       const leanAt = (t) => (t < d1 ? P.keys((t - d0) / (d1 - d0), [[0, 0], [0.5, 22], [1, 4]]) : P.keys((t - u0) / (u1 - u0), [[0, 4], [0.25, slow ? 68 : 30], [0.48, slow ? 68 : 25], [0.72, 22], [1, 0]]));
       // palms on the floor in front while the weight comes over the feet (elderly)
-      const handW = (t) => (slow ? P.keys((t - u0) / (u1 - u0), [[0.05, 0], [0.25, 1], [0.44, 1], [0.6, 0]]) : 0);
+      const handW = (t) => (slow ? P.keys((t - u0) / (u1 - u0), [[0.05, 0], [0.25, 1], [0.4, 1], [0.57, 0]]) : 0);
       let handZ = 0;
       const make = (t, floorY) => {
         const h = hipsAt(t, floorY); P.seated(A, { lib, S, feet, clips: clips(t), lean: leanAt(t), hips: h, out: 0.3, levelHips: true });
@@ -381,6 +382,8 @@ function holdScene(small, dist) {
         const p = meet(); const n = V(1, -0.45, 0).normalize(); // small hand lies under, palm up and in; adult palm down and out
         motion.solveHands(A, [{ side: 'Right', p: p.clone().addScaledVector(n, -0.003), n: n.clone(), f: V(0, -1, 0.25).normalize(), w: 1, curl: 0.55, kind: 'hold' }]);
         motion.solveHands(C, [{ side: 'Left', p: motionPalm(A, 'Right'), n: n.clone().negate(), f: V(-0.3, -0.5, 0.8).normalize(), w: 1, curl: 0.55, kind: 'hold' }]);
+        // the taller hand comes the last bit to where the small one could get to
+        motion.solveHands(A, [{ side: 'Right', p: motionPalm(C, 'Left'), n: n.clone(), f: V(0, -1, 0.25).normalize(), w: 1, curl: 0.55, kind: 'hold' }]);
       };
       const stances = [];
       for (const [name, B] of [['adult', A], [small, C]]) { const T = cast.lab.B[name]; for (const s of ['Left', 'Right']) T.stances[s].forEach(([a, b], i) => { if (!T.stancePiv?.[s]?.[i] && b - a >= 6) stances.push({ B, s, a: (a + 2) / motion.FPS, b: (b - 2) / motion.FPS }); }); }

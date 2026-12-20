@@ -13,10 +13,10 @@ const read = () => JSON.parse(fs.readFileSync(LOCKS, 'utf8'));
 
 /** state: 'preview' (each delivered preview refreshes the fingerprints, so corrections are allowed), 'approved' (frozen for the
  *  4K) or 'delivered' (frozen for good). The version itself never moves without --relock. */
-export function lockEpisode(key, state = 'preview') {
+export function lockEpisode(key, state = 'preview', version) {
   const locks = read(); const old = locks[key];
   if (old?.state === 'delivered' || (old?.state === 'approved' && state === 'approved')) return old;
-  const motion = old?.motion || JSON.parse(fs.readFileSync(path.join(ROOT, E, 'motion/stable.json'), 'utf8')).stable;
+  const motion = old?.motion || version || JSON.parse(fs.readFileSync(path.join(ROOT, E, 'motion/stable.json'), 'utf8')).stable;
   if (old?.state === 'approved' && state === 'delivered') { old.state = state; fs.writeFileSync(LOCKS, `${JSON.stringify(locks, null, 1)}\n`); return old; } // keep the approved fingerprints
   locks[key] = { motion, state, lockedAt: new Date().toISOString(), three: JSON.parse(fs.readFileSync(path.join(ROOT, 'client/node_modules/three/package.json'), 'utf8')).version, files: Object.fromEntries(filesOf(motion).map((f) => [f, hash(f)])) };
   fs.writeFileSync(LOCKS, `${JSON.stringify(locks, null, 1)}\n`); return locks[key];
@@ -25,7 +25,9 @@ export function lockEpisode(key, state = 'preview') {
 export function lockFromScene(scene, state = 'preview') {
   const keys = new Set([...JSON.stringify(scene).matchAll(/"motionKey":"([^"]+)"/g)].map((m) => m[1]));
   if (!keys.size) console.log('motion: no motionKey on any shot, nothing to lock');
-  for (const key of keys) { const l = lockEpisode(key, state); console.log(`motion: ${key} is locked to ${l.motion} (${l.state})`); }
+  // a shot's setting may name a candidate version (motionVersion): lock the one the episode really runs
+  const settings = scene.shots?.map((s) => s.setting || {}) || [];
+  for (const key of keys) { const l = lockEpisode(key, state, settings.find((s) => s.motionKey === key && s.motionVersion)?.motionVersion); console.log(`motion: ${key} is locked to ${l.motion} (${l.state})`); }
   return [...keys];
 }
 /** move a film to the current stable version: only on the user's explicit request */

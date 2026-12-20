@@ -1,0 +1,827 @@
+[
+ {
+  "file": "t0005.9.jpg",
+  "pass": false,
+  "fails": [
+   "starBlobs>=80 53",
+   "darkRegion<28<=3% 0.207"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 60.380000324636505,
+   "skyBandLuma22-70": 43.39097972219761,
+   "skyBandB>R+20": 71.96851851851852,
+   "starBlobs>=80": 53,
+   "luma<20<=8%": 0.0035069444444444445,
+   "darkRegion<28<=3%": 0.20708333333333334,
+   "frameR/B<1.5": 0.41318145961258085
+  }
+ },
+ {
+  "file": "t001.47.jpg",
+  "pass": true,
+  "fails": [],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 77.10679827167432,
+   "skyBandLuma22-70": 56.27914731770317,
+   "skyBandB>R+20": 79.59526909722223,
+   "starBlobs>=80": 105,
+   "luma<20<=8%": 0.0031727430555555554,
+   "darkRegion<28<=3%": 0.025069444444444443,
+   "frameR/B<1.5": 0.49328374169467865
+  }
+ },
+ {
+  "file": "t0026.4.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.053"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 88.13555678300598,
+   "skyBandLuma22-70": 43.62752616318416,
+   "skyBandB>R+20": 95.55315393518518,
+   "starBlobs>=80": 162,
+   "luma<20<=8%": 0.0006814236111111112,
+   "darkRegion<28<=3%": 0.05263888888888889,
+   "frameR/B<1.5": 0.560693476751067
+  }
+ },
+ {
+  "file": "t011.63.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.055"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 92.88896224047878,
+   "skyBandLuma22-70": 60.82364237268208,
+   "skyBandB>R+20": 81.46440972222223,
+   "starBlobs>=80": 208,
+   "luma<20<=8%": 0.002248263888888889,
+   "darkRegion<28<=3%": 0.05548611111111111,
+   "frameR/B<1.5": 0.6598726959807962
+  }
+ },
+ {
+  "file": "t0123.8.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 105.423"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 101.03884740795826,
+   "skyBandLuma22-70": 105.42315355613452,
+   "skyBandB>R+20": 47.32622974537037,
+   "starBlobs>=80": 183,
+   "luma<20<=8%": 0.0040494791666666665,
+   "darkRegion<28<=3%": 0.017569444444444443,
+   "frameR/B<1.5": 0.7417941585304045
+  }
+ },
+ {
+  "file": "t016.13.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 78.059",
+   "skyBandB>R+20 16.674",
+   "darkRegion<28<=3% 0.05"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 86.5784028784561,
+   "skyBandLuma22-70": 78.05886907406638,
+   "skyBandB>R+20": 16.673726851851853,
+   "starBlobs>=80": 898,
+   "luma<20<=8%": 0.014479166666666666,
+   "darkRegion<28<=3%": 0.049652777777777775,
+   "frameR/B<1.5": 0.835891155697814
+  }
+ },
+ {
+  "file": "t020.56.jpg",
+  "pass": true,
+  "fails": [],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 92.34412279429738,
+   "skyBandLuma22-70": 64.06985747974426,
+   "skyBandB>R+20": 81.03994502314815,
+   "starBlobs>=80": 183,
+   "luma<20<=8%": 0.0027430555555555554,
+   "darkRegion<28<=3%": 0.02048611111111111,
+   "frameR/B<1.5": 0.6452117130478586
+  }
+ },
+ {
+  "file": "t0245.2.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 122.968",
+   "skyBandLuma22-70 124.398",
+   "skyBandB>R+20 18.616"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 122.96832409635795,
+   "skyBandLuma22-70": 124.3983158362367,
+   "skyBandB>R+20": 18.61644965277779,
+   "starBlobs>=80": 484,
+   "luma<20<=8%": 0.014748263888888889,
+   "darkRegion<28<=3%": 0.013888888888888888,
+   "frameR/B<1.5": 0.8757366544172657
+  }
+ },
+ {
+  "file": "t032.28.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 105.775"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 100.084829946181,
+   "skyBandLuma22-70": 105.77481965565615,
+   "skyBandB>R+20": 35.26494502314816,
+   "starBlobs>=80": 161,
+   "luma<20<=8%": 0.00004774305555555556,
+   "darkRegion<28<=3%": 0.0001388888888888889,
+   "frameR/B<1.5": 0.7295471241559266
+  }
+ },
+ {
+  "file": "t037.97.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 106.788",
+   "skyBandLuma22-70 100.017",
+   "skyBandB>R+20 14.015"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 106.7877642309379,
+   "skyBandLuma22-70": 100.01719130496566,
+   "skyBandB>R+20": 14.014973958333329,
+   "starBlobs>=80": 612,
+   "luma<20<=8%": 0.0030859375,
+   "darkRegion<28<=3%": 0.0015277777777777779,
+   "frameR/B<1.5": 0.9110645323509701
+  }
+ },
+ {
+  "file": "t043.97.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 73.255"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 91.06286584286964,
+   "skyBandLuma22-70": 73.25487904224373,
+   "skyBandB>R+20": 75.87310474537038,
+   "starBlobs>=80": 219,
+   "luma<20<=8%": 0.0013715277777777777,
+   "darkRegion<28<=3%": 0.0010416666666666667,
+   "frameR/B<1.5": 0.620941536142802
+  }
+ },
+ {
+  "file": "t050.05.jpg",
+  "pass": true,
+  "fails": [],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 83.32286776217147,
+   "skyBandLuma22-70": 60.40489450810282,
+   "skyBandB>R+20": 88.76964699074075,
+   "starBlobs>=80": 154,
+   "luma<20<=8%": 0.008684895833333333,
+   "darkRegion<28<=3%": 0.012638888888888889,
+   "frameR/B<1.5": 0.5464806391789883
+  }
+ },
+ {
+  "file": "t056.01.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 114.516",
+   "skyBandLuma22-70 122.088"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 114.51597953295851,
+   "skyBandLuma22-70": 122.0875311400505,
+   "skyBandB>R+20": 53.20732060185185,
+   "starBlobs>=80": 104,
+   "luma<20<=8%": 0.000390625,
+   "darkRegion<28<=3%": 0.0005555555555555556,
+   "frameR/B<1.5": 0.6577152195401121
+  }
+ },
+ {
+  "file": "t061.56.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 90.832"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 96.57482624998106,
+   "skyBandLuma22-70": 90.83217001446349,
+   "skyBandB>R+20": 40.01338252314815,
+   "starBlobs>=80": 771,
+   "luma<20<=8%": 0.0014713541666666666,
+   "darkRegion<28<=3%": 0.006527777777777778,
+   "frameR/B<1.5": 0.7363657038769655
+  }
+ },
+ {
+  "file": "t066.87.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 71.771",
+   "darkRegion<28<=3% 0.063"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 94.77485169011076,
+   "skyBandLuma22-70": 71.77062113136658,
+   "skyBandB>R+20": 65.9443142361111,
+   "starBlobs>=80": 101,
+   "luma<20<=8%": 0.0019097222222222222,
+   "darkRegion<28<=3%": 0.06319444444444444,
+   "frameR/B<1.5": 0.7358402120947765
+  }
+ },
+ {
+  "file": "t072.55.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 96.989"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 96.99827247741376,
+   "skyBandLuma22-70": 96.98928463833113,
+   "skyBandB>R+20": 25.905251736111126,
+   "starBlobs>=80": 382,
+   "luma<20<=8%": 0.0036197916666666666,
+   "darkRegion<28<=3%": 0.0011805555555555556,
+   "frameR/B<1.5": 0.7956521061835659
+  }
+ },
+ {
+  "file": "t078.34.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 117.086",
+   "skyBandLuma22-70 90.598"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 117.08647817269805,
+   "skyBandLuma22-70": 90.5979470341481,
+   "skyBandB>R+20": 35.25438368055556,
+   "starBlobs>=80": 353,
+   "luma<20<=8%": 0.004379340277777778,
+   "darkRegion<28<=3%": 0.0022222222222222222,
+   "frameR/B<1.5": 0.7780845502174629
+  }
+ },
+ {
+  "file": "t084.16.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 72.086"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 102.12824510502858,
+   "skyBandLuma22-70": 72.08607773726712,
+   "skyBandB>R+20": 37.88359375,
+   "starBlobs>=80": 154,
+   "luma<20<=8%": 0.012170138888888888,
+   "darkRegion<28<=3%": 0.01173611111111111,
+   "frameR/B<1.5": 0.7486873253698274
+  }
+ },
+ {
+  "file": "t089.79.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 115.456",
+   "skyBandLuma22-70 114.801"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 115.45602615800297,
+   "skyBandLuma22-70": 114.80102120371278,
+   "skyBandB>R+20": 26.560995370370364,
+   "starBlobs>=80": 233,
+   "luma<20<=8%": 0.0013020833333333333,
+   "darkRegion<28<=3%": 0.0007638888888888889,
+   "frameR/B<1.5": 0.7876011983463819
+  }
+ },
+ {
+  "file": "t095.61.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 86.431"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 97.53372375084354,
+   "skyBandLuma22-70": 86.43069157696874,
+   "skyBandB>R+20": 37.4568431712963,
+   "starBlobs>=80": 499,
+   "luma<20<=8%": 0.0031336805555555554,
+   "darkRegion<28<=3%": 0.0011111111111111111,
+   "frameR/B<1.5": 0.7280827405070474
+  }
+ },
+ {
+  "file": "t100.99.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 90.282"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 97.69024483941905,
+   "skyBandLuma22-70": 90.28197575519742,
+   "skyBandB>R+20": 66.55713252314814,
+   "starBlobs>=80": 166,
+   "luma<20<=8%": 0.0010286458333333332,
+   "darkRegion<28<=3%": 0.006805555555555555,
+   "frameR/B<1.5": 0.643572390921339
+  }
+ },
+ {
+  "file": "t105.39.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 126.74",
+   "skyBandLuma22-70 117.987",
+   "skyBandB>R+20 14.499"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 126.73994890879032,
+   "skyBandLuma22-70": 117.98696236976926,
+   "skyBandB>R+20": 14.498885995370372,
+   "starBlobs>=80": 100,
+   "luma<20<=8%": 0.0025868055555555557,
+   "darkRegion<28<=3%": 0.003125,
+   "frameR/B<1.5": 0.8608260365142282
+  }
+ },
+ {
+  "file": "t109.81.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 89.947"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 92.73155068228934,
+   "skyBandLuma22-70": 89.94738228876813,
+   "skyBandB>R+20": 50.88065682870372,
+   "starBlobs>=80": 182,
+   "luma<20<=8%": 0.010785590277777778,
+   "darkRegion<28<=3%": 0.0125,
+   "frameR/B<1.5": 0.6380433748735566
+  }
+ },
+ {
+  "file": "t113.71.jpg",
+  "pass": true,
+  "fails": [],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 85.05251760328166,
+   "skyBandLuma22-70": 63.5674497309015,
+   "skyBandB>R+20": 71.25432581018518,
+   "starBlobs>=80": 166,
+   "luma<20<=8%": 0.0051171875,
+   "darkRegion<28<=3%": 0.019444444444444445,
+   "frameR/B<1.5": 0.6520097121854371
+  }
+ },
+ {
+  "file": "t118.18.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 90.625"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 97.16118546352206,
+   "skyBandLuma22-70": 90.62505609952484,
+   "skyBandB>R+20": 46.90653935185186,
+   "starBlobs>=80": 133,
+   "luma<20<=8%": 0.0026215277777777777,
+   "darkRegion<28<=3%": 0.002777777777777778,
+   "frameR/B<1.5": 0.7358183181566329
+  }
+ },
+ {
+  "file": "t129.67.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 112.575",
+   "skyBandLuma22-70 128.726",
+   "skyBandB>R+20 5.957"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 112.57501940280464,
+   "skyBandLuma22-70": 128.72625961226157,
+   "skyBandB>R+20": 5.956857638888891,
+   "starBlobs>=80": 194,
+   "luma<20<=8%": 0.0026432291666666666,
+   "darkRegion<28<=3%": 0.0029861111111111113,
+   "frameR/B<1.5": 1.0700513330663
+  }
+ },
+ {
+  "file": "t135.47.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 105.525",
+   "skyBandLuma22-70 120.253",
+   "skyBandB>R+20 14.428"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 105.52487524644343,
+   "skyBandLuma22-70": 120.2531432378463,
+   "skyBandB>R+20": 14.427763310185185,
+   "starBlobs>=80": 113,
+   "luma<20<=8%": 0.0010850694444444445,
+   "darkRegion<28<=3%": 0.0015972222222222223,
+   "frameR/B<1.5": 0.6480610881929669
+  }
+ },
+ {
+  "file": "t141.33.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 91.109"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 87.31321588543562,
+   "skyBandLuma22-70": 91.10915411458063,
+   "skyBandB>R+20": 49.97277199074075,
+   "starBlobs>=80": 173,
+   "luma<20<=8%": 0.007621527777777777,
+   "darkRegion<28<=3%": 0.024027777777777776,
+   "frameR/B<1.5": 0.6791217554270365
+  }
+ },
+ {
+  "file": "t147.45.jpg",
+  "pass": true,
+  "fails": [],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 100.26399736631458,
+   "skyBandLuma22-70": 53.791320190974794,
+   "skyBandB>R+20": 94.7318576388889,
+   "starBlobs>=80": 173,
+   "luma<20<=8%": 0.00029947916666666664,
+   "darkRegion<28<=3%": 0.0025,
+   "frameR/B<1.5": 0.6927079411805218
+  }
+ },
+ {
+  "file": "t153.44.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 106.844",
+   "skyBandLuma22-70 94.51"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 106.84381972044218,
+   "skyBandLuma22-70": 94.50964237847106,
+   "skyBandB>R+20": 51.06663773148149,
+   "starBlobs>=80": 149,
+   "luma<20<=8%": 0.0026605902777777778,
+   "darkRegion<28<=3%": 0.002638888888888889,
+   "frameR/B<1.5": 0.6772871133942443
+  }
+ },
+ {
+  "file": "t159.38.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 108.74",
+   "skyBandLuma22-70 78.086"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 108.7403233689274,
+   "skyBandLuma22-70": 78.0856695891251,
+   "skyBandB>R+20": 82.79794560185185,
+   "starBlobs>=80": 350,
+   "luma<20<=8%": 0.005846354166666666,
+   "darkRegion<28<=3%": 0.007916666666666667,
+   "frameR/B<1.5": 0.6828628109577648
+  }
+ },
+ {
+  "file": "t165.11.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 85.48",
+   "darkRegion<28<=3% 0.081"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 88.60348109375043,
+   "skyBandLuma22-70": 85.47974518229593,
+   "skyBandB>R+20": 42.0900318287037,
+   "starBlobs>=80": 83,
+   "luma<20<=8%": 0.06862847222222222,
+   "darkRegion<28<=3%": 0.08069444444444444,
+   "frameR/B<1.5": 0.7764900346910708
+  }
+ },
+ {
+  "file": "t170.88.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 122.191",
+   "skyBandLuma22-70 113.349",
+   "darkRegion<28<=3% 0.036"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 122.19140125432983,
+   "skyBandLuma22-70": 113.34939943866571,
+   "skyBandB>R+20": 52.65147569444443,
+   "starBlobs>=80": 195,
+   "luma<20<=8%": 0.031414930555555554,
+   "darkRegion<28<=3%": 0.036458333333333336,
+   "frameR/B<1.5": 0.7620586128537915
+  }
+ },
+ {
+  "file": "t176.89.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 73.534",
+   "darkRegion<28<=3% 0.037"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 91.09520717968425,
+   "skyBandLuma22-70": 73.53448467882262,
+   "skyBandB>R+20": 64.63438946759261,
+   "starBlobs>=80": 187,
+   "luma<20<=8%": 0.014292534722222222,
+   "darkRegion<28<=3%": 0.037083333333333336,
+   "frameR/B<1.5": 0.5940155003700552
+  }
+ },
+ {
+  "file": "t182.91.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.094"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 90.98983494878932,
+   "skyBandLuma22-70": 44.95918690103995,
+   "skyBandB>R+20": 93.58126446759259,
+   "starBlobs>=80": 172,
+   "luma<20<=8%": 0.0028993055555555556,
+   "darkRegion<28<=3%": 0.09354166666666666,
+   "frameR/B<1.5": 0.5687809204997054
+  }
+ },
+ {
+  "file": "t188.95.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 118.632",
+   "skyBandLuma22-70 113.519",
+   "skyBandB>R+20 14.805"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 118.6316516996373,
+   "skyBandLuma22-70": 113.51914688656461,
+   "skyBandB>R+20": 14.805497685185202,
+   "starBlobs>=80": 212,
+   "luma<20<=8%": 0.026805555555555555,
+   "darkRegion<28<=3%": 0.01611111111111111,
+   "frameR/B<1.5": 0.9299571773854649
+  }
+ },
+ {
+  "file": "t195.02.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 122.05",
+   "skyBandLuma22-70 110.27",
+   "skyBandB>R+20 8.973",
+   "starBlobs>=80 33"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 122.05038648263667,
+   "skyBandLuma22-70": 110.27036502891016,
+   "skyBandB>R+20": 8.972945601851848,
+   "starBlobs>=80": 33,
+   "luma<20<=8%": 0.011957465277777777,
+   "darkRegion<28<=3%": 0.00951388888888889,
+   "frameR/B<1.5": 0.8889331710342586
+  }
+ },
+ {
+  "file": "t199.63.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 134.93",
+   "skyBandLuma22-70 124.486"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 134.93000739494164,
+   "skyBandLuma22-70": 124.48584201678038,
+   "skyBandB>R+20": 27.8162181712963,
+   "starBlobs>=80": 324,
+   "luma<20<=8%": 0.007447916666666667,
+   "darkRegion<28<=3%": 0.002777777777777778,
+   "frameR/B<1.5": 0.8318612138859544
+  }
+ },
+ {
+  "file": "t203.75.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.067"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 83.63396209545198,
+   "skyBandLuma22-70": 66.18763208623339,
+   "skyBandB>R+20": 68.63068576388889,
+   "starBlobs>=80": 97,
+   "luma<20<=8%": 0.037621527777777775,
+   "darkRegion<28<=3%": 0.06659722222222222,
+   "frameR/B<1.5": 0.7583730619891891
+  }
+ },
+ {
+  "file": "t209.38.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.059"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 99.2588710121432,
+   "skyBandLuma22-70": 60.25438236399964,
+   "skyBandB>R+20": 68.31783854166667,
+   "starBlobs>=80": 238,
+   "luma<20<=8%": 0.004427083333333333,
+   "darkRegion<28<=3%": 0.058819444444444445,
+   "frameR/B<1.5": 0.6479979398174358
+  }
+ },
+ {
+  "file": "t213.92.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 109.824",
+   "skyBandLuma22-70 85.86"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 109.82376358947138,
+   "skyBandLuma22-70": 85.86041736979303,
+   "skyBandB>R+20": 59.22434895833334,
+   "starBlobs>=80": 112,
+   "luma<20<=8%": 0.0007682291666666666,
+   "darkRegion<28<=3%": 0.009444444444444445,
+   "frameR/B<1.5": 0.7087322256667213
+  }
+ },
+ {
+  "file": "t216.74.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 109.275"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 101.50379319441979,
+   "skyBandLuma22-70": 109.27510209491516,
+   "skyBandB>R+20": 21.682118055555563,
+   "starBlobs>=80": 84,
+   "luma<20<=8%": 0.0033159722222222223,
+   "darkRegion<28<=3%": 0.0008333333333333334,
+   "frameR/B<1.5": 0.8812600348149643
+  }
+ },
+ {
+  "file": "t221.11.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 46.909",
+   "skyBandB>R+20 -24.628",
+   "starBlobs>=80 0"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 46.90895484734605,
+   "skyBandLuma22-70": 45.43795333333656,
+   "skyBandB>R+20": -24.627546296296302,
+   "starBlobs>=80": 0,
+   "luma<20<=8%": 0,
+   "darkRegion<28<=3%": 0,
+   "frameR/B<1.5": 1.2937173979048726
+  }
+ },
+ {
+  "file": "t227.18.jpg",
+  "pass": false,
+  "fails": [
+   "skyBandLuma22-70 96.974",
+   "darkRegion<28<=3% 0.077"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 103.41114003037657,
+   "skyBandLuma22-70": 96.97418212385035,
+   "skyBandB>R+20": 23.989438657407405,
+   "starBlobs>=80": 169,
+   "luma<20<=8%": 0.057703993055555555,
+   "darkRegion<28<=3%": 0.07680555555555556,
+   "frameR/B<1.5": 0.8164124817365648
+  }
+ },
+ {
+  "file": "t233.63.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 130.522",
+   "skyBandLuma22-70 120.916"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 130.52167536545144,
+   "skyBandLuma22-70": 120.91624452546533,
+   "skyBandB>R+20": 36.358275462962965,
+   "starBlobs>=80": 237,
+   "luma<20<=8%": 0.012964409722222223,
+   "darkRegion<28<=3%": 0.007430555555555556,
+   "frameR/B<1.5": 0.7966842350827902
+  }
+ },
+ {
+  "file": "t240.27.jpg",
+  "pass": false,
+  "fails": [
+   "frameLuma55-105 126.748",
+   "skyBandLuma22-70 129.225",
+   "skyBandB>R+20 17.16"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 126.74763397567845,
+   "skyBandLuma22-70": 129.2245680410893,
+   "skyBandB>R+20": 17.160228587962948,
+   "starBlobs>=80": 381,
+   "luma<20<=8%": 0.012109375,
+   "darkRegion<28<=3%": 0.0035416666666666665,
+   "frameR/B<1.5": 0.8576047030815759
+  }
+ },
+ {
+  "file": "t249.33.jpg",
+  "pass": false,
+  "fails": [
+   "darkRegion<28<=3% 0.18"
+  ],
+  "unchecked": [],
+  "values": {
+   "frameLuma55-105": 66.38663838454208,
+   "skyBandLuma22-70": 49.20325544849533,
+   "skyBandB>R+20": 74.84703414351851,
+   "starBlobs>=80": 281,
+   "luma<20<=8%": 0.004709201388888889,
+   "darkRegion<28<=3%": 0.1795138888888889,
+   "frameR/B<1.5": 0.4338673757084058
+  }
+ }
+]

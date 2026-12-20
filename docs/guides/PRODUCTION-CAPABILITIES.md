@@ -28,3 +28,6 @@ A prompt or a written rule never counts as implemented.
 | Music creation, audio mixing, sound effects | Not supported | the user's finished song is used unchanged |
 | Five-view review and artificial-appearance table | Manual | written per project; scores are never automatic |
 | Approval and archive | Implemented | Release & Archive; only the user approves |
+
+## Character movement (19 Dec 2026)
+Sitting, carrying, eating, cycling, playground, emotions and more exist in the shared motion package: see `docs/animation/MOTION-CATALOGUE.md` (actions) and `MOTION-SYSTEM.md` (limits). This supersedes older rows above about walk and interaction support for projects that use the package. No episode has used the package yet.
