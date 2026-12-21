@@ -65,3 +65,13 @@
 ## Ep 64 4K (19 Dec 2026)
 - Run one 4K export at a time: two sessions' exports ran the PC out of memory and the harness stopped the job.
 - Resume with `export-segments.mjs <ep> 4k 600 <job> <first missing frame>` and set MAX_WORKERS (WORKERS alone only sets the starting count); check storage/tmp/render-<job> for gaps first.
+
+## Budgets, one Opus plan and the render lock (21 Dec 2026; user; CREATE-01, PROC-01, PROC-06)
+- **Measured cause of cost:** nothing capped full-length drafts, reviews, corrections or Opus calls (three parallel Opus passes per film). Instructions alone were not enough: the architecture check found the efficiency limits existed only as text.
+- **Fix, in code:** `tools/budget/budget.mjs` keeps persistent per-project counters (1 planning round, 1 automated review, 1 correction pass, 1 full preview, 15 s of diagnostic clips, 0 full drafts). Episodes from 67 on are budgeted automatically (`config/budget-scope.json`); 65, 66 and older never are. The user's own feedback starts a new round. An interrupted render is a recovery, not a new attempt.
+- **Correction pass is registered automatically** by the first targeted `preview.mjs --draft --shots` (or `context.mjs --correction`) after the review. Not detected: edits made by running other scripts directly.
+- **One focused Opus planning call** (`passes.mjs ... --ep`); `--multi` only for a complex production the user asks for. `plan-check.mjs` checks plan fields, three thumbnail concepts, catalogue ids and shot coverage, deterministically; it cannot judge quality.
+- **Render lock:** `preview.mjs` takes `with-lock.mjs`; waiters now run in arrival order, dead waiters and dead holders are dropped, and `paid-guard.mjs` blocks a server restart during a render. Tested with `node tools/budget/selftest.mjs` and `selftest2.mjs` (31 checks, isolated temp folders).
+- **Analytics baseline** (Baa Baa 3.6% CTR, 26.6% still watching at 0:30; Twinkle 2.9%, 41.5%): cause unconfirmed; see `analytics.md`. Targets are hypotheses; compare the next five rhymes over equal days.
+- **Rule 0c kept:** no frame-judging unless the user asks. The motion package and Motion Lab (rule 14) are unchanged and still required by plan-check.
+- Open: the budget tool is untested on a real production; check `budget.mjs <ep> metrics` at the end of Ep 67.
