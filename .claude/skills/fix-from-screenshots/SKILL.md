@@ -3,6 +3,7 @@ name: fix-from-screenshots
 description: Only when the USER gives feedback on preview v1 (their own words or screenshots): turn it into a numbered register, fix it in one round, then make the next preview with --feedback.
 ---
 0. Learnings (enforced): run `node tools/learnings/brief.mjs rework,build --ep <ep>` (give the episode you are building, also when it is a new duplicated version: this marks the round as a rework) and follow every rule it prints. Detail on a rule: `node tools/learnings/find.mjs <words>` (never read a topic file whole).
+0b. A budgeted production: start the new round from the user's own words: `node tools/budget/budget.mjs <ep> feedback "<their exact words>"` (counters restart, history kept; `preview.mjs --feedback` does this too).
 1. Look in `assets/screenshots/` (new files only). Number every item and classify it (story, character, movement, scene, music, render).
 2. For each, find the shot and time, then search for an earlier lesson: `node tools/learnings/find.mjs <words>` and read only the matching section (`--show file.md:line`). Use `log-searcher` only if that finds nothing and the logs are needed.
 3. Find the real cause by measurement. Check the whole film for the same kind of problem.

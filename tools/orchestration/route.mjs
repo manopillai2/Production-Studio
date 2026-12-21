@@ -16,10 +16,11 @@ const role = cfg.roles[r.role] || {};
 const model = role.agent ? aliasOf(agentDef(role.agent)?.model || role.model) : role.model;
 const who = role.agent ? `agent ${role.agent} (${model})` : `${role.label?.split(' (')[0] || r.role} (${model})`;
 const active = role.active !== false;
-const lines = [
+// Inactive agent (switched off): no suggestion at all (21 Dec 2026: stops keyword-triggered noise); the main session just does the task.
+const lines = !active ? [] : [
   `[Model routing] ${r.category}${r.hits?.length ? ` (matched: ${r.hits.slice(0, 3).join(', ')})` : ''} -> ${active ? who : `${who} is switched OFF in settings; do it in the main session`}.`,
   `  ${r.route}`,
-  ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  MULTITASK (standing rule): do NOT send one big director call. Run `node tools/orchestration/passes.mjs <projectDir> "<job>"`: it writes one handoff per specialist pass (concept+shots / performance / camera+light) and says how many to launch in parallel by free memory.'] : []),
+  ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  PLANNING: ONE focused Opus call per project: `node tools/orchestration/passes.mjs <projectDir> "<job>" --ep <ep>` writes ONE handoff (parallel specialist passes only when the user explicitly asks for a complex production: --multi).'] : []),
   '  Rules: docs/standards/MODEL-ORCHESTRATION.md. Delegate with a handoff from tools/orchestration/context.mjs; the routing is advice, judge the real complexity. Paid Meshy calls only within a budget the user approved.',
 ];
 // Learnings are enforced by tools (10 Dec 2026): name the stage brief on every production request, so it is loaded even after /clear.

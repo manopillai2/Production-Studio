@@ -15,8 +15,12 @@ import { fileURLToPath } from 'node:url';
 import { plan } from '../resources.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const [ep, out = path.join(os.tmpdir(), 'studio-checks', `episode-${ep}`)] = process.argv.slice(2);
-if (!ep) { console.error('usage: node tools/checks/check-all.mjs <episodeId> [outDir]'); process.exit(2); }
+const posArgs = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const [ep, out = path.join(os.tmpdir(), 'studio-checks', `episode-${ep}`)] = posArgs;
+if (!ep) { console.error('usage: node tools/checks/check-all.mjs <episodeId> [outDir] [--verify]'); process.exit(2); }
+// BUDGET (new productions, tools/budget): ONE automated quality review per project. --verify = a narrow check of a correction (recorded, not counted).
+import * as budget from '../budget/budget.mjs';
+if (budget.ensure(ep)) { const b = budget.use(ep, 'review', { verify: process.argv.includes('--verify') }); console.log(`budget: ${b.msg}`); if (!b.ok) { console.error(b.msg); process.exit(3); } }
 
 const env = { ...process.env, GPU: process.env.GPU === '0' ? '0' : '' };
 const NAMES = ['quality', 'clearance', 'motion'];

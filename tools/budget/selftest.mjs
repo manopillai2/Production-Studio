@@ -1,0 +1,28 @@
+// Lightweight self-test of the budget and plan checks (no rendering, no GPU, temp folder). node tools/budget/selftest.mjs
+import { fileURLToPath } from 'node:url';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+process.env.BUDGET_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'budget-test-'));
+const b = await import('./budget.mjs'); const { checkPlan } = await import('../checks/plan-check.mjs');
+let fail = 0; const t = (name, ok) => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`); if (!ok) fail++; };
+t('episode without a budget file is not enforced', !b.isEnforced(1) && b.use(1, 'review').ok);
+b.init(7001);
+t('planning 1/1 then refused', b.use(7001, 'planning').ok && !b.use(7001, 'planning').ok);
+t('review 1/1 then refused, --verify never counted', b.use(7001, 'review').ok && !b.use(7001, 'review').ok && b.use(7001, 'review', { verify: true }).ok);
+t('correction 1/1 then refused', b.use(7001, 'correction').ok && !b.use(7001, 'correction').ok);
+t('diagnostic 15 s cap: 10 ok, then 6 refused, 5 ok', b.diagnostic(7001, 10).ok && (b.addDiagnostic(7001, 10, 20), !b.diagnostic(7001, 6).ok) && b.diagnostic(7001, 5).ok);
+t('full preview: first attempt is not a recovery', b.beginFull(7001).recovery === false);
+t('re-run after an interruption is a recovery, not a new attempt', b.beginFull(7001).recovery === true && b.read(7001).counters.renderAttempts === 1 && b.read(7001).counters.recoveries === 1);
+b.endFull(7001, 90);
+t('second full preview refused', !b.beginFull(7001).ok);
+const before = b.read(7001).round; b.feedback(7001, 'make the lamb bigger'); const r = b.read(7001);
+t('user feedback opens a new round, counters reset, history kept', r.round === before + 1 && r.counters.review === 0 && r.history.length === 1);
+b.feedback(7001, 'make the lamb bigger'); t('same feedback twice does not reset again', b.read(7001).round === before + 1);
+t('counters persist on disk (fresh read)', JSON.parse(fs.readFileSync(path.join(process.env.BUDGET_DIR, 'episode-7001.json'), 'utf8')).round === before + 1);
+const fx = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixture');
+t('plan check passes on a complete fixture', checkPlan(fx).ok);
+fs.mkdirSync(path.join(process.env.BUDGET_DIR, 'bad'), { recursive: true }); fs.writeFileSync(path.join(process.env.BUDGET_DIR, 'bad/PLAN.md'), '# Plan\nonly a title\n');
+t('plan check fails on an empty plan', !checkPlan(path.join(process.env.BUDGET_DIR, 'bad')).ok);
+fs.writeFileSync(path.join(process.env.BUDGET_DIR, 'bad/PLAN.md'), fs.readFileSync(path.join(fx, 'PLAN.md'))); fs.writeFileSync(path.join(process.env.BUDGET_DIR, 'bad/shots.json'), JSON.stringify([{ title: 'x', start_override: 50, end_override: 60 }, { title: 'y', start_override: 60, end_override: 70 }]));
+t('plan check fails when shots are outside the plan shot list', !checkPlan(path.join(process.env.BUDGET_DIR, 'bad')).ok);
+fs.rmSync(process.env.BUDGET_DIR, { recursive: true, force: true });
+console.log(fail ? `${fail} FAILED` : 'ALL PASSED'); process.exit(fail ? 1 : 0);

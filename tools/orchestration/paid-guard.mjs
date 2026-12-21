@@ -7,6 +7,7 @@
 // server/src/meshy.js refuses any paid call that does not fit the approved calls and credits.
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { pathToFileURL } from 'node:url';
 import { readStdin, append, LOG_DIR, ROOT } from './lib.mjs';
 
@@ -43,6 +44,20 @@ export function runScripts(cmd, cwd) {
   return out;
 }
 
+/** A render holding the shared GPU/build lock (tools/render/with-lock.mjs; dead or 3-hour-old locks are ignored). Null when none. */
+export function renderActive(tmp = os.tmpdir()) {
+  for (const n of ['studio-gpu-build.lock', 'studio-gpu-build.lock.1', 'studio-gpu-build.lock.2']) {
+    try { const i = JSON.parse(fs.readFileSync(path.join(tmp, n, 'info.json'), 'utf8')); process.kill(i.pid, 0); if (Date.now() - i.at < 180 * 60000 && /preview|export|render|segments|check/i.test(i.cmd || '')) return i; } catch {}
+  }
+  return null;
+}
+const SERVER_RESTART = /\bnpm(?:\.cmd)?\s+(?:run\s+)?(?:start|dev)\b|\bnode\s+(?:--watch\S*\s+)?(?:\S*server[\\/])?src[\\/]index\.js|(?:Stop-Process|taskkill|pkill|killall)\b[^\n]*\bnode\b/i;
+/** Why this command would restart the shared studio server while another session renders; null when it does not (a copy with STORAGE_DIR and PORT is fine). */
+export function serverRestartWhileRendering(cmd, tmp) {
+  if (!SERVER_RESTART.test(cmd) || (/STORAGE_DIR/.test(cmd) && /\bPORT\b/.test(cmd))) return null;
+  const r = renderActive(tmp); return r ? `restarts or stops the shared studio server while a render is running (${String(r.cmd).slice(0, 80)}, pid ${r.pid}): startup marks running jobs failed and loses frames. Wait for it to finish, or test on a copy with STORAGE_DIR and another PORT.` : null;
+}
+
 export function check(cmd, cwd = ROOT) {
   const direct = beyondBudget(cmd);
   if (direct) return { why: direct, where: 'command' };
@@ -55,6 +70,9 @@ export function check(cmd, cwd = ROOT) {
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const input = readStdin();
   const cmd = String(input.tool_input?.command || '');
+  const busy = serverRestartWhileRendering(cmd);
+  if (busy) { append(path.join(LOG_DIR, 'paid-actions.jsonl'), { ts: new Date().toISOString(), match: 'server-restart-during-render', command: cmd.slice(0, 300), session: input.session_id || null });
+    process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: 'PreToolUse', permissionDecision: 'deny', permissionDecisionReason: `Blocked: this command ${busy}` } })); process.exit(0); }
   const hit = check(cmd, input.cwd || ROOT);
   if (hit) {
     append(path.join(LOG_DIR, 'paid-actions.jsonl'), { ts: new Date().toISOString(), match: hit.why, where: hit.where, command: cmd.slice(0, 300), session: input.session_id || null });

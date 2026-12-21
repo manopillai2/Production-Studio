@@ -4,7 +4,9 @@
 // prints the path of the handoff file; pass that path to the helper and ask it to read it first.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { ROOT, config } from './lib.mjs';
+import * as budget from '../budget/budget.mjs';
 
 const [role, projectDir, objective, ...rest] = process.argv.slice(2);
 if (!role || !projectDir || !objective) { console.error('usage: context.mjs <role> <projectDir> "<objective>" [--version v] [--accept "..."] [--inputs a,b]'); process.exit(2); }
@@ -12,14 +14,25 @@ const opt = (k) => { const i = rest.indexOf(`--${k}`); return i >= 0 ? rest[i + 
 const cfg = config(); const R = cfg.roles[role]; if (!R) { console.error(`unknown role ${role}; roles: ${Object.keys(cfg.roles).join(', ')}`); process.exit(2); }
 const read = (f) => { try { return fs.readFileSync(path.join(ROOT, f), 'utf8'); } catch { return ''; } };
 // Only the rules of the stages this role works in (docs/learnings/INDEX.md is tagged by stage), with their ids so the helper can cite them.
-const ROLE_STAGES = { creative_director: ['always', 'plan', 'assets', 'build', 'rework'], artistic_reviewer: ['always', 'build', 'check'], technical_architect: ['always', 'build', 'check'], qa_runner: ['check'], assistant: ['always'], log_searcher: ['always'] };
+// (21 Dec 2026) the director gets plan rules only (+rework with --rework); the builder loads the build rules itself
+const ROLE_STAGES = { creative_director: ['always', 'plan', 'assets'], artistic_reviewer: ['always', 'build', 'check'], technical_architect: ['always', 'build', 'check'], qa_runner: ['check'], assistant: ['always'], log_searcher: ['always'] };
 const { load: loadRules, pick: pickRules, fmt: fmtRule } = await import('../learnings/lib.mjs');
 const allRules = loadRules().rules;
-const always = (ROLE_STAGES[role] ? pickRules(allRules, ROLE_STAGES[role]) : allRules).map((r) => `- ${fmtRule(r)}`).join('\n');
-const standardsHeads = read('docs/standards/STUDIO-STANDARDS.md').split('\n').filter((l) => l.startsWith('## ')).join('\n');
+if (role === 'creative_director' && rest.includes('--rework')) ROLE_STAGES.creative_director.push('rework');
+const alwaysText = (ROLE_STAGES[role] ? pickRules(allRules, ROLE_STAGES[role]) : allRules).map((r) => `- ${fmtRule(r)}`).join('\n');
 const proj = path.isAbsolute(projectDir) ? projectDir : path.join(ROOT, projectDir);
-const projFiles = fs.existsSync(proj) ? fs.readdirSync(proj, { recursive: true }).filter((f) => /\.(md|json|mjs|js)$/.test(f) && !/node_modules|handoffs/.test(f)).slice(0, 60) : [];
+const hand = path.join(proj, 'handoffs'); fs.mkdirSync(hand, { recursive: true });
+// unchanged rules are written ONCE per project and referenced afterwards (no repeated injection of the same rule text)
+const rulesId = crypto.createHash('sha256').update(alwaysText).digest('hex').slice(0, 8);
+const rulesFile = path.join(hand, `RULES-${role}-${rulesId}.md`);
+const rulesSeen = fs.existsSync(rulesFile); if (!rulesSeen) fs.writeFileSync(rulesFile, `# Mandatory rules for ${role} (stages ${(ROLE_STAGES[role] || ['all']).join(', ')}; hash ${rulesId})\n${alwaysText}\n`);
+const always = rulesSeen ? `UNCHANGED since an earlier handoff of this project: the same ${alwaysText.split('\n').length} rules are in \`${path.relative(ROOT, rulesFile).split(path.sep).join('/')}\` (read it once if you have not; it overrides anything below). Safety, approval, Meshy-budget and 4K rules are always among them (PROC-01..05).` : alwaysText;
+const projFiles = fs.existsSync(proj) ? fs.readdirSync(proj, { recursive: true }).filter((f) => /\.(md|json|mjs|js)$/.test(f) && !/node_modules|handoffs|\.bak-/.test(f)).slice(0, 30) : [];
 let state = {}; try { state = JSON.parse(fs.readFileSync(path.join(proj, opt('version') ? `${opt('version')}/state.json` : 'state.json'), 'utf8')); } catch {}
+// BUDGET (new productions only): ONE creative planning round per project; --no-count = a later pass of the same --multi plan; a new round needs the user's feedback.
+{ const bep = opt('ep') || (state.episode ? String(state.episode) : '');
+  if (rest.includes('--correction') && bep && budget.ensure(bep)) { const c = budget.openCorrection(bep); if (!c.ok) { console.error(c.msg); process.exit(3); } }
+  if (role === 'creative_director' && bep && budget.ensure(bep) && !rest.includes('--no-count')) { const u = budget.use(bep, 'planning'); if (!u.ok) { console.error(u.msg); process.exit(3); } } }
 let meshy = 'No paid Meshy calls are approved for this task. If an asset is needed, list it with the exact call count and credits and stop; the user decides.';
 try { const ap = JSON.parse(fs.readFileSync(path.join(ROOT, 'logs/orchestration/meshy-approvals.json'), 'utf8')); const a = ap[String(state.episode)]; if (a) meshy = `Meshy budget approved by the user for episode ${state.episode}: ${a.calls} calls / ${a.credits} credits (${a.note || ''}). Work inside it without asking; ask only if more is needed.`; } catch {}
 // Direction mode (user rule, 2 Dec 2026). A rework of a production the Opus creative director ALREADY directed needs only the
@@ -46,8 +59,9 @@ ${mode ? `| Direction mode | ${mode} |
 In your reply, under Evidence, list the rule ids you applied and how. Detail on a rule: Grep in docs/learnings/ (or: node tools/learnings/find.mjs <words>).
 ${always}
 
-## Studio standards (docs/standards/STUDIO-STANDARDS.md; open the sections you need)
-${standardsHeads}
+## Standards (open only what you need; do not read whole files)
+- docs/standards/STUDIO-STANDARDS.md (grep its "## " headings)
+- docs/standards/CREATIVE-PERFORMANCE.md (opening, retention plan, thumbnails, duration, limits)
 
 ## Files for this role
 ${[...(cfg.context.always || []), ...(cfg.context[role] || [])].map((f) => `- ${f}`).join('\n')}
@@ -66,6 +80,13 @@ ${opt('accept') || 'Actionable, specific, buildable on this engine; every claim 
 1. Completed work  2. Recommendations or results  3. Evidence (files, times, measurements)  4. Assumptions
 5. Unresolved issues  6. Technical dependencies  7. Next actions  8. Validation status (what you inspected, what you could not)
 `;
-const dir = path.join(proj, 'handoffs'); fs.mkdirSync(dir, { recursive: true });
+const dir = hand;
 const file = path.join(dir, `${id}.md`); fs.writeFileSync(file, md);
 console.log(path.relative(ROOT, file).split(path.sep).join('/'));
+// BUDGET bookkeeping (new productions only): one planning round per project; metrics count handoffs (an Opus handoff = one Opus call).
+try {
+  const bep = opt('ep') || (state.episode ? String(state.episode) : '');
+  if (bep && budget.ensure(bep)) {
+    budget.bump(bep, 'agentHandoffs'); if (R.model === 'opus') budget.bump(bep, 'opusHandoffs');
+  }
+} catch {}

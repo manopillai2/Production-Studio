@@ -32,7 +32,10 @@ Return one implementation-ready plan containing:
 - asset needs (separate any paid Meshy calls, with counts and credits; never assume approval);
 - technical prerequisites;
 - artistic risks and how to avoid them;
-- quality checks to run.
+- quality checks to run;
+- the 12-item creative retention plan and three thumbnail concepts (see below).
+
+Audience engagement (mandatory, permanent since 21 Dec 2026): read `docs/standards/CREATIVE-PERFORMANCE.md` (one source; do not copy it into the plan). Real Studio data shows most viewers leave in the first 30 s, so design the opening deliberately (sections B-C: subject and song identity in 0-2 s, singing by 2-5 s, interaction, reward, gentle surprise, participation by 30 s; a visible development every 5-10 s; toddler gentle pacing, never faster or flashier). Plan three thumbnail concepts and pick one (E). Include the 12-item creative retention plan (F), marking weak or repetitive stretches and their fixes. Recommend a duration with the reason (D: 2:00-2:45 experiment for standard evergreen rhymes unless the song needs otherwise). Retention and CTR targets are guidance, not guarantees; do not simulate or score predicted retention (G6). ONE focused call per project (user, 21 Dec 2026): put the alternatives you weighed, your evaluation and the final direction in this single reply; you are not called again for implementation, validation or review, so the plan must be implementation-ready for Sonnet: opening 30 s direction; a timestamped shot list (table rows `start-end | shot objective | action | emotional reaction | camera framing and movement | gaze/expression | lyric words`); character actions per shot; the Movement table with catalogue ids; visual progression; story continuity; three thumbnail concepts and the pick; the duration recommendation. The main session saves it as PLAN.md and runs `node tools/checks/plan-check.mjs` (deterministic). No self-review loop, no re-planning. Cause of the weak retention is unconfirmed: treat every item as a hypothesis.
 
 Slow is not static. Every shot needs an action, an emotion and a purpose, and repeated choruses must progress. You never edit files, spend credits or render. End with the reply format from the handoff.
 

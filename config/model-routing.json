@@ -63,8 +63,9 @@
     "retry_limit": 1
   },
   "parallel": {
-    "note": "User rule 6 Dec 2026: ALWAYS multitask by free memory. tools/orchestration/capacity.mjs counts free slots; passes.mjs writes one handoff per specialist pass; agent-guard.mjs refuses a helper when memory is below the reserve or the slots are full. mode: auto | off. opus_calls_per_day was raised from 6 to 12 by the user on 6 Dec 2026 (three passes per production).",
+    "note": "UPDATED 21 Dec 2026: standard projects use ONE focused Opus planning call (passes.mjs without --multi); the parallel passes below run only with --multi for an explicitly requested complex production. User rule 6 Dec 2026: multitask by free memory. tools/orchestration/capacity.mjs counts free slots; passes.mjs writes one handoff per specialist pass; agent-guard.mjs refuses a helper when memory is below the reserve or the slots are full. mode: auto | off. opus_calls_per_day was raised from 6 to 12 by the user on 6 Dec 2026 (three passes per production).",
     "mode": "auto",
+    "standard_planning": "single",
     "reserve_gb": 6,
     "per_agent_gb": 1.5,
     "running_window_minutes": 45,

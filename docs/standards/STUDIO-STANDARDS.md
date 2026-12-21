@@ -83,6 +83,7 @@ The benchmark: the finished film withstands detailed scrutiny by 3D artists and 
 15. **Learning:** classify validated feedback (project, character, environment, animation, direction, material, rendering, permanent standard); keep all earlier instructions, assets and learnings, with no duplicates or conflicts; commercial rights and platform rules still apply.
 
 ## Engagement, emotion, stories
+Audience engagement and retention design (opening, pacing, thumbnails, duration, efficiency limits): `CREATIVE-PERFORMANCE.md` (user, 21 Dec 2026; permanent). Analytics record: `docs/learnings/analytics.md`.
 Calm moments, a real beginning and a natural goodbye. No cliffhangers, endless loops, surprise bait, pressure to keep watching or buy. No fear, bullying, humiliation or unsafe imitation; tantrums never earn rewards. Screens never replace real play or family time.
 
 ## Originality, rights, publishing

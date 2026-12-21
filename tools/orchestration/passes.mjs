@@ -11,6 +11,15 @@ const [projectDir, what, ...rest] = process.argv.slice(2);
 if (!projectDir || !what) { console.error('usage: passes.mjs <projectDir> "<job>" [--version v] [--inputs a,b] [--accept "..."] [--role creative_director] [--only B,C] [--stage 2 --ranges 0-46,46-83,...]'); process.exit(2); }
 const opt = (k, d = '') => { const i = rest.indexOf(`--${k}`); return i >= 0 ? rest[i + 1] : d; };
 const cfg = config(); const role = opt('role', 'creative_director');
+// STANDARD PROJECTS = ONE focused Opus planning call (user, 21 Dec 2026): alternatives, evaluation and final direction in one reply.
+// Parallel specialist passes only for an explicitly requested complex production: add --multi (it still counts as ONE planning round).
+if (!rest.includes('--multi') && Number(opt('stage', '1')) === 1) {
+  const args = ['tools/orchestration/context.mjs', role, projectDir, `ONE FOCUSED PLANNING CALL for: ${what}. Consolidate the alternatives you considered, your evaluation and the final direction in this one reply; deliver the implementation-ready plan (docs/standards/CREATIVE-PERFORMANCE.md F; Movement table with catalogue ids; timestamped shot objectives; three thumbnail concepts; duration). Do not ask the main session to call you again.`];
+  for (const k of ['version', 'inputs', 'accept', 'ep']) if (opt(k)) args.push(`--${k}`, opt(k));
+  const file = execFileSync('node', args, { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').pop();
+  console.log(`ONE Opus call (subagent_type ${cfg.roles[role]?.agent || role}): read ${file} first. Save the reply as PLAN.md in the project folder, then: node tools/checks/plan-check.mjs <ep>.\nFor an explicitly requested complex production add --multi (specialist passes A/B/C).`);
+  process.exit(0);
+}
 const stage = Number(opt('stage', '1'));
 const ranges = opt('ranges') ? opt('ranges').split(',') : [];
 const only = opt('only') ? opt('only').split(',') : null; // --only B,C: the other passes already ran
@@ -24,7 +33,8 @@ if (stage === 2 && !ranges.length) { console.error('stage 2 needs --ranges a-b,c
 const slots = cap.mode === 'off' ? 1 : Math.max(1, Math.min(passes.length, cap.slots));
 const made = passes.map((p) => {
   const args = ['tools/orchestration/context.mjs', role, projectDir, `PARALLEL SPECIALIST PASS ${p.id} (${p.name}) for: ${what}. ${p.objective}`, '--tag', p.id];
-  for (const k of ['version', 'inputs', 'accept']) if (opt(k)) args.push(`--${k}`, opt(k));
+  for (const k of ['version', 'inputs', 'accept', 'ep']) if (opt(k)) args.push(`--${k}`, opt(k));
+  if (p !== passes[0]) args.push('--no-count'); // the whole multi-pass plan is ONE planning round
   const file = execFileSync('node', args, { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').pop();
   return { ...p, file };
 });

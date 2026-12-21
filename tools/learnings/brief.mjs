@@ -17,7 +17,11 @@ const { rules, problems } = load();
 let list = pick(rules, [...new Set(['always', ...stages])]);
 const topic = opt('--topic'); if (topic) list = list.filter((r) => r.topic === topic || r.stages.includes('always'));
 console.log(`LEARNINGS BRIEF (${stages.join(', ')}): ${list.length} rules. Follow each one. Detail on a rule: node tools/learnings/find.mjs <words>`);
-for (const r of list) console.log(fmt(r));
+// Token saving (21 Dec 2026): the "always" rules were already printed for this episode in this round -> ids and titles only; stage rules stay in full.
+let repeat = false;
+try { const epq = opt('--ep'); if (epq) { let dirq = path.join(ROOT, 'storage/media/previews', `episode-${epq}`); try { dirq = path.join((await import('../../server/src/paths.js')).MEDIA_DIR, 'previews', `episode-${epq}`); } catch {}
+  const since = previews(dirq).last || 0; repeat = fs.readFileSync(BRIEFS, 'utf8').split('\n').filter(Boolean).some((l) => { try { const b = JSON.parse(l); return b.ep === Number(epq) && Date.parse(b.at) > since; } catch { return false; } }); } } catch {}
+for (const r of list) console.log(repeat && r.stages.includes('always') ? `${r.id} (${r.title}) [unchanged: printed earlier in this round]` : fmt(r));
 for (const p of problems) console.log(`INDEX FORMAT PROBLEM (fix it, the gate fails on it): ${p}`);
 
 const ep = opt('--ep');

@@ -5,12 +5,15 @@
 //   --draft = a working preview for the build and its internal review before v1 is delivered (draft-N.mp4, not counted, not shown to the user).
 //   The first DELIVERED preview of an episode needs no flag. Every later one needs the user's recorded feedback (see the guard below).
 //   --shots: render these again; every other shot is taken from the cache WITHOUT checking it.
-import { spawn, execFileSync } from 'node:child_process';
+import { spawn, spawnSync, execFileSync } from 'node:child_process';
+import * as budget from '../budget/budget.mjs';
+import { checkPlan, projectDir } from '../checks/plan-check.mjs';
 import { CHROME } from '../browser-path.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { MEDIA_DIR } from '../../server/src/paths.js';
 import { fingerprint, isPreviewSize } from '../../server/src/render-gate.js';
 import { gate as learningsGate, previews as deliveredPreviews } from '../learnings/lib.mjs';
@@ -21,6 +24,14 @@ const args = process.argv.slice(2); const ep = args[0];
 try { (await import('../motion/guard.mjs')).report(); } catch (e) { console.warn(`motion guard skipped: ${e.message}`); } // warning only, never blocks
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]');
+// ONE HEAVY RENDER AT A TIME (user, 21 Dec 2026): previews take the shared GPU/build lock (with-lock.mjs; stale or dead locks are reclaimed,
+// so a blocked or failed project never holds the others). Under with-lock already (STUDIO_LOCKED) nothing changes.
+if (!process.env.STUDIO_LOCKED && !process.env.STUDIO_NO_LOCK) {
+  const wl = fileURLToPath(new URL('./with-lock.mjs', import.meta.url));
+  const r = spawnSync('node', [wl, '--max-wait', '1800', '--', 'node', ...process.argv.slice(1).map((a) => (/\s/.test(a) ? `"${a}"` : a))], { stdio: 'inherit', shell: false, env: { ...process.env, STUDIO_LOCKED: '1' } });
+  process.exit(r.status ?? 1);
+}
+const BUDGETED = budget.ensure(ep); // new productions (config/budget-scope.json) are budgeted even if new-rhyme's init step was skipped const T_START = Date.now();
 const [W, H] = opt('--size', '640x360').split('x').map(Number); const fps = Number(opt('--fps', 24));
 // --review-size (user, 10 Dec 2026): a mid-size review render up to 1280x720 on the user's explicit request; still far below 4K, final-render gate unchanged.
 if (!isPreviewSize(W, H) && !(args.includes('--review-size') && W <= 1280 && H <= 720)) throw new Error('A preview is at most 960x540 (1280x720 only with --review-size when the user asked for it).');
@@ -35,6 +46,23 @@ const indexFile = path.join(cache, 'index.json');
 {
   const prior = fs.readdirSync(dir).filter((f) => /^preview-v[0-9]+.mp4$/.test(f)).length;
   const fb = opt('--feedback', null), nd = opt('--new-direction', null);
+  // BUDGET (new productions only, tools/budget): the user's own words open a new round; no full-length draft before v1 unless the user asked (--user-draft).
+  if (BUDGETED) {
+    if (fb || nd) budget.feedback(ep, fb || nd);
+    if (process.argv.includes('--draft') && !process.argv.includes('--user-draft') && !only) { console.error(`REFUSED: episode ${ep} is budgeted: no full-length draft before preview v1. Use --draft --shots 3,7 for a short diagnostic (15 s combined), or deliver v1: node tools/render/preview.mjs ${ep}. A draft the user asked for: add --user-draft.`); process.exit(8); }
+    if (process.argv.includes('--draft') && only) { // targeted diagnostic = the correction pass (registered automatically after the review) and counted in seconds BEFORE any browser starts
+      const oc = budget.openCorrection(ep); if (!oc.ok) { console.error(`REFUSED: ${oc.msg}`); process.exit(11); }
+      if (!process.argv.includes('--user-draft')) { try { const pd = projectDir(ep); const shots = JSON.parse(fs.readFileSync(path.join(pd, 'shots.json'), 'utf8'));
+        const sec = only.reduce((a, n) => a + Math.max(0, (shots[n - 1]?.end_override ?? 0) - (shots[n - 1]?.start_override ?? 0)), 0); const d = budget.diagnostic(ep, sec);
+        if (!d.ok) { console.error(`REFUSED: ${d.msg}`); process.exit(10); } } catch (e) { if (e?.code !== 'ENOENT' && !(e instanceof TypeError)) console.warn(`diagnostic pre-check skipped: ${e.message}`); } }
+    }
+    if (!process.argv.includes('--draft')) {
+      const pc = checkPlan(ep); for (const w of pc.warnings) console.log(`plan check note: ${w}`);
+      if (!pc.ok) { console.error(`REFUSED: the plan check failed for episode ${ep} (nothing was rendered). Fix PLAN.md / shots.json (deterministic, no review):\n${pc.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(9); }
+      const bf = budget.beginFull(ep); if (!bf.ok) { console.error(`REFUSED: ${bf.msg}`); process.exit(4); }
+      console.log(bf.recovery ? 'budget: recovery of an interrupted render (not a new attempt)' : 'budget: full-length preview attempt recorded');
+    }
+  }
   if (!process.argv.includes('--draft') && prior > 0 && !fb && !nd) {
     console.error(`REFUSED: episode ${ep} already has ${prior} preview(s). One preview per round: deliver it and wait for the user's feedback. A new version needs --feedback "<the user's own words>" (or --new-direction "<reason>" for a direction the user ordered).`);
     process.exit(4);
@@ -97,6 +125,12 @@ try {
   const size = await js(`[window.__sceneEngine.renderer.domElement.width, window.__sceneEngine.renderer.domElement.height]`);
   if (size[0] !== W || size[1] !== H) throw new Error(`the engine canvas is ${size.join('x')}, expected ${W}x${H}`);
 
+  let diagSec = 0;
+  if (BUDGETED && process.argv.includes('--draft') && !process.argv.includes('--user-draft')) {
+    diagSec = only.reduce((a, n) => a + Math.max(0, (times[n - 1]?.end ?? 0) - (times[n - 1]?.start ?? 0)), 0);
+    const d = budget.diagnostic(ep, diagSec); if (!d.ok) throw new Error(d.msg);
+    console.log(`budget: diagnostic clip ${diagSec.toFixed(1)} s of ${d.left.toFixed(1)} s left`);
+  }
   const duration = Math.max(times.at(-1).end, scene.audio.duration || 0); const total = Math.ceil(duration * fps);
   const first = times.map((x, k) => (k ? Math.ceil(x.start * fps - 1e-6) : 0));
   const global = sha(JSON.stringify([W, H, fps, scene.timing, scene.look, scene.audio.url, scene.assets]));
@@ -166,6 +200,7 @@ try {
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
   report = { preview: out, version: draft ? `draft-${n}` : n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
   fs.writeFileSync(out.replace(/mp4$/, 'json'), JSON.stringify(report, null, 1));
+  if (BUDGETED) { const secs = (Date.now() - T_START) / 1000; if (draft && !process.argv.includes('--user-draft')) budget.addDiagnostic(ep, diagSec, secs); else if (draft) budget.noteFullDraft(ep); else budget.endFull(ep, secs); }
 } finally { try { ws?.close(); } catch {} proc.kill(); await sleep(1500); try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }
 console.log(JSON.stringify(report));
 process.exit(0);
