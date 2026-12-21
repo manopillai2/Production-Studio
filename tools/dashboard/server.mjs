@@ -345,7 +345,7 @@ function shortsRegister() {
   const out = [];
   for (const line of rt(REG).split(/\r?\n/)) {
     const m = line.match(/^\|\s*S(\d+)\s*\|/); if (!m) continue;
-    const c = cells(line); out.push({ id: +m[1], rhyme: (c[1] || '').split(':')[0].trim().toLowerCase(), version: c[3] || '', status: c[5] || '', remarks: c[6] || '' });
+    const c = cells(line); const sn = (c[1] || '').match(/:\s*Short\s+(\d+)/i); out.push({ id: +m[1], short: sn ? +sn[1] : null, rhyme: (c[1] || '').split(':')[0].trim().toLowerCase().replace(/[^a-z0-9]/g, ''), version: c[3] || '', status: c[5] || '', remarks: c[6] || '' });
   }
   return out;
 }
@@ -386,7 +386,7 @@ function shortsData() {
       const cover = [...keys].reverse().map((k) => per[k].cover).find(Boolean) || null;
       const k2 = keys.filter((k) => k !== 'v1'), lk = k2[k2.length - 1] || null;
       const stage = lk ? (((per[lk].w || 0) >= 1080 && !per[lk].partial) ? 3 : 2) : 1;
-      const pack = uploadPack(film, s.id), rg = shortsRegister().find((r) => r.id === s.id && (r.rhyme === film.replace(/-/g, ' ').toLowerCase()));
+      const pack = uploadPack(film, s.id), rg = shortsRegister().find((r) => r.short === s.id && (r.rhyme === film.toLowerCase().replace(/[^a-z0-9]/g, '') || r.rhyme.startsWith(film.toLowerCase().replace(/[^a-z0-9]/g, '')))); // 21 Dec 2026: match by the 'Short k' in the register title (the S number is global, not 1-5)
       return { id: s.id, slug: s.slug, title: s.title, from: s.film_start, to: s.film_end, len: +(s.film_end - s.film_start).toFixed(1), per, cover: pack?.thumb || cover, stage, latestKey: lk || keys[keys.length - 1] || null, pack, status: rg?.status || '', regVersion: rg?.version || '', remarks: rg?.remarks || '' };
     });
     const meta = rt(path.join(wd, 'METADATA.md')), seo = {};
