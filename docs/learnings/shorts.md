@@ -150,3 +150,28 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **A film's 16:9 screen overlays (ep 62 letters and animal badges) must be hidden and redrawn for Shorts** (`window.__E.glow.hud=null`, then ffmpeg overlays). Check the shot title against the actual frames before picking a moment: two 'sweet' shots did not show the action.
 - **Start a segment a few frames inside its first shot**, or one frame of the previous shot opens the Short and the loop.
 - **Ep 63 4K (19 Dec 2026, user: "Proceed with 4K of those shorts")**: `FOURK=1 ... build-ep63.mjs 63 <id>` one at a time, about 3.5 min each, 35-99 MB, no failures. Words recorded in `shorts-ep63.json`.
+
+## Ep 65 O Holy Night Shorts (20 Dec 2026)
+- Vertical framing without looking at pictures: `projects/ep65-o-holy-night/v4/shorts-framing.mjs` projects every head through the shot camera and picks, per shot, the largest zoom (1.0 to 0.7) whose 9:16 window (0.316 of the frame width at zoom 1) keeps the heads fully inside; heads half inside are penalised, so crowds drop their edge people instead of cutting them. Numbers (heads in / heads in frame) are printed per shot.
+- A Short that starts a fraction of a second before a shot change shows a flash of the old shot (frame difference > 25 at 0.27 s). Fix in the cut: `clamp: [shotStart, 1e9]` holds the next shot's first frame under the audio. Check: list the frame-difference spikes and keep none in the first 1 s.
+- Run `shorts-vertical` builds for two Shorts at a time; each build uses its own browser and takes about 90 s.
+
+## Ep 66 Silent Night Shorts (21 Dec 2026)
+- Vertical framing again from numbers: `projects/ep66-silent-night/shorts-frame.mjs` projects every actor box (wings and halo included) through the film camera, keeps the singer plus the neighbours that fit, and then zooms out step by step until every member stays inside the 9:16 window at 9 times of the shot (same easing as the builder). Result: every shot margin >= 0.013. A first pass at a fixed minimum zoom 0.52 cut the hovering angel in 5 shots; the fit loop (down to 0.3) fixed them.
+- Do NOT run two `build-epNN.mjs` at once: the caption and logo PNGs are made with one shared Edge profile, so parallel builds fail with exit 21. Render one Short per call (about 1 min each at 540x960).
+- The dev server's proxy in `client/vite.config.js` points at :5175; with the studio on :5200 use a copy of the config (`client/vite.shorts66.config.js`) with the proxy changed, started on :5173.
+
+## Ep 69 (22 Dec 2026): vertical framing measured, not looked at
+- With visual review off (rule 0c), the per-shot framing for build-ep69.mjs came from projecting the three children's heads and hips in each shot's own camera at 15% and 85% of the shot (projects/shorts-bunny-meadow/autoframe-ep69.mjs): aim = centre of their extent, zoom = 0.316 / (spread + 0.09), clamped 0.42-1. Shots without a child (sign and bloom close-ups) stay centred at zoom 1. Wide three-child shots (bathroom mirror, 0.77-0.85 of the film width) hit the 0.42 floor: the children read small there.
+
+## Ep 67 Five Little Stars Shorts (22 Dec 2026)
+- Same method as ep 66 (`build-ep67.mjs` = copy of `build-ep66.mjs`, `shorts-ep67.json`), framing from `projects/ep67-five-little-stars/shorts-frame.mjs`. New: the projected boxes are CLIPPED to the film frame before the fit. A close-up child is cut by the film frame itself; with the unclipped box the zoom fell to 0.23 and 5 shots reported CUT. Clipped, no shot is CUT and zoom is 0.3-0.7 (0.3 only for sky-only countdown shots).
+- Groups here are children plus visible stars plus the toy (roof, base) while it is built; a sky-only shot (countdown, colour list) frames only the five stars at zoom about 0.3.
+- Shot indices in `E.times` equal the 0-based index in `shots.json` for this stage (no title-card offset).
+- The learnings gate must pass BEFORE the first Shorts render (`gate.mjs 67 --shorts`); the render command fails with an unreadable crash dump otherwise.
+- Five ranges chosen: opening hello (27 s), red clap, blue wave, pink sharing (toy house), counting 5-4-3-2-1 plus the colour list (18 s each). The yellow smile, the green thank-you and the last New Year verse are free for more Shorts.
+- Preview size 540x960; each Short rendered in about 1.5 minutes through the private preview server on :5231 (no studio restart).
+- Open point for the user: the film's corner number and colour labels are burned into the 16:9 picture; the portrait window can cut them. Not measured.
+- **Length follows the interesting part (user, 22 Dec 2026):** no fixed 15-30 s; Shorts differ in length and keep the whole interesting portion (a verse, a build, a countdown). Ep 67 Short 4 was extended at the front by 2.2 s (129.7-149.96, 20.3 s) so the toy-house walk and build is in; the old cut is in `ep67-preview/superseded/`. SHORTS-STANDARDS section 1 changed.
+
+- **Ep 69 Short 4 v2 (user: "Thursday shorts need rework as the board not visible").** Cause: autoframe aimed every shot at the children; in the THURSDAY sign close-up a child's head at the film's left edge (x 0.16) became the aim, so the 9:16 window (0.316 of the width at zoom 1) missed the sign. Rule: a shot whose subject is an object (day sign, bloom, payoff) frames that object, projected from its real position (sign: edges ±0.6 width, bottom and top; bloom: ±0.12 m), never the people in it. autoframe-ep69.mjs now does this; the Thursday sign is centred at zoom 0.81.

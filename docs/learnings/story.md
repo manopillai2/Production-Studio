@@ -226,3 +226,11 @@ User (item 5): "Reduce repetitive staging after 1:30. Introduce meaningful, gent
 
 ## Ep 64 v2 (18 Dec 2026)
 - The adult's purpose must be one visible job with a goal and an end action (Granny Rose = lamplighter: three lamps, walks Teo home, tucks him in, turns her lantern down). "Who is she and what is she doing" must be answerable from the stills alone.
+
+## Ep 69 permanent learnings: story and teaching (user, 22 Dec 2026, permanent learning update after ep 69 V4 "Perfect"; canonical text: other files point here)
+Tags: plan, build, check. Fable plans these; Opus builds and measures them.
+- **EP69-L01 Storytelling objects are visible.** Every object the lyric or action needs is in the picture and doing its job: a watering can with a stream reaching the soil, a real toothbrush, a recognisable cup, food reaching the mouth, toys visibly collected and placed. An empty-hand mime is not enough when the object carries the lesson. Plan: the Props column names it per shot. Check: the object is in frame (projected) on its lyric word.
+- **EP69-L03 Teaching actions are demonstrated in full, on the lyric.** "Reach your fingers to the sky": both arms fully above the head, fingers open. "Touch your toes": bend and reach to the feet. Hand-washing: water, soap, rub, scrub, rinse. Toys away: pick up, carry, place, release. Looking at the destination does not complete the action. Plan: each teaching line lists its steps; build: each step is timed to its word.
+- **EP69-L11 Shared stations are sequenced.** Where several children share a small area (toy chest, sink, table, food), one performs, the others watch or help, the first steps back, the next steps in. No crowding at one spot. Plan: name the order per station.
+- **EP69-L12 Learning pictures read without reading.** Boards and signs for toddlers use one simple, recognisable picture each, high contrast, a clear subject, the same framing every time, and only short labels (day name, number, colour, shape) where they teach something. Few words.
+- **EP69-L13 The payoff is shown.** A film that builds to an achievement shows it complete and prominent in the finale (ep 69: seven blooms for seven days, all visible above the children). Every new film names its own visual payoff in the plan and plans the shot that shows it.

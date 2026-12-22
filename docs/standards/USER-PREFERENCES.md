@@ -3,7 +3,7 @@
 Standing instructions from the user that are not rules in AGENTS.md. Add new ones here, not in a provider's private memory.
 
 ## Working method
-- A new rhyme runs through to preview v1 without asking for plan or cast approval. Still ask for 4K, publishing, register marks and paid generation. Report caveats at the end.
+- A new rhyme runs without asking for plan or cast approval; from ep 70 it stops once, for the user's yes to the ~30 s sample clip, then runs through to preview v1. Still ask for 4K, publishing, register marks and paid generation. Report caveats at the end.
 - Run agents in parallel when a job is large, with separate files per agent, with no loss of quality. Use the named studio agents, never a general stand-in for them.
 - Dashboard and register stay current after every production change. Only the user marks Completed, Uploaded or Published. Never upload or publish.
 - When one film is built by reference to another, record the lessons for both; never change the source film.
@@ -12,7 +12,7 @@ Standing instructions from the user that are not rules in AGENTS.md. Add new one
 ## Look
 - Near-white light and neutral grade in every scene, including dusk and indoors.
 - Clearly drawn, friendly faces for every human character; do not move towards realism.
-- Natural trees, houses, grass and flowers (the ep 63 world), never flat or blocky.
+- Natural trees, houses, grass and flowers (the ep 63 world), never flat or blocky; the world about 40-50% naturalistic with the bright Bunny Meadow colours, the children stay cartoon and cute; flowers grow from soil (ep 69).
 - Adults move simply (walk, sit, nod). Held hands touch. Characters enter and leave by a planned route.
 - The camera shows what the lyric names (sky, star, moon) and the singer looks at it.
 

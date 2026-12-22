@@ -924,3 +924,148 @@ Ep 62 v6: E-I-E-I-O in capitals across the top, colourful blink, the sung letter
 
 ## Ep 62: water wakes
 Longer continuous swimming made the wake planes fan into thin white lines. Keep wakes small (mother duck only) and check water effects on 4K-size frames after any speed change.
+
+## Ep 65 camera solving, 20 Dec 2026
+
+- Star sightlines must be tested against the real roof and tree meshes, not the crest line.
+- A stage adds its actors inside the set group, so a camera ray test must skip actor, baby and animal meshes or every head reads as blocked. Re-posing the stage per camera candidate made the solver take over 9 minutes; pose once per sample and ray-test only the best candidates.
+
+## Ep 65 v1 feedback, 20 Dec 2026
+
+What went wrong (user): the donkey stood between lens and family in many shots; 0:00 to 1:27 was three people in one spot singing; characters did not look to the camera; the puppy did nothing; shots 41-42 and 64 were from behind; the cave bed looked artificial and hay was in blocks.
+Why our checks passed: the camera solver ray-tested only the set and skipped every skinned and animal mesh, the facing score covered only the singer, and no check asked whether a shot shows any action.
+What the user liked: shots 24-25 (walking, doing something, a wide composed frame).
+Fix: animals and people are occluders; every shot has a visible action; natural loose hay and soft haze; a designed cradle.
+
+## Ep 66: the ground that was never drawn (20 Dec 2026)
+
+Preview v1 looked like blue water with grass in it. Cause: the terrain grid was wound face-down and drawn front-side only, so it was invisible and the sky showed through. 42/42 rules, setcheck and check-all all passed. Measure: cast a ray straight down at several open points and require a hit on the terrain mesh with its normal pointing up. Run it on every new set before the first draft.
+
+## Ep 65 v2 plan stations vs lenses and paths, 20 Dec 2026
+
+Before building, check every planned animal station, tree and bench in node against every planned lens, walking lane and standing mark: several PLAN marks sat on a lens, on a face line, on a path or out of reach. For a kept shot, keep its walkers on the old path in the old distance coordinate so planted feet stay identical after a changed lead-in.
+
+## Ep 65 v2 staging before cameras, 20 Dec 2026
+
+Run the camera solver against the staging before the performance is frozen: with the v2 staging it passed 3 of 69 shots, because faces turned away, heads 0.4 m apart or one person behind another cannot be fixed by any lens. Performance checks (gaps, soles, lean) do not see this; facing and sight lines belong in the stage check.
+
+## Ep 66 rework framing (20 Dec 2026)
+
+Fixed lenses at fov 44-50 left people small against empty floor and wall. A short tool that aims and zooms from the named subjects' head positions (projects/ep66-silent-night/frame.mjs) gave real close-ups in one pass.
+
+## Ep 66 v3: night, colour, angels, cave (user, 20 Dec 2026)
+
+User: it must look like night, with 10-15% more colour; angels need an introduction from a beautiful other world and colours besides white; a cave must look like natural rock with farm hay; lullaby mood. v2 mean luma 0.47 read as day; v3 0.31.
+
+## Ep 65 v2 feedback: cut away to what the lyric says (user, 20 Dec 2026)
+
+The walking opening was liked but stayed on the same three people. Rule: films are edited like cinema, not as one followed timeline. In the opening especially, about every 3rd or 4th shot cuts to the other thread (here mother, father and baby), and a lyric that names something (a birth, a child, a star, angels) shows that thing. Plan this in the shot list from v1. Check: no run of more than 3 shots on the same people in the first 100 s; every named thing on screen on its words.
+
+Cutaways to a second place need that place lit and alive at those times (ep 65 v3: cradle fill was 0, baby face-up and no rocking before 118 s).
+
+## Ep 65 v3 build: making a second story thread cuttable, 20 Dec 2026
+
+- A thread that will be cut to must be alive from 0 s. In v2 the cradle light ramped from 118 s, rocking from 100 s, Mary's rim hand from 100 s and the baby rolled to the lens side from 123 s, so an early cutaway would have shown a dark still corner. Measured in v3: rim palm gap 0.30 cm worst, baby face 7-9 of 9 points clear in every cutaway.
+- Lane actions the song thread did during a cutaway slot are unseen: move them into the next lane shot (wave, yawns, share looks).
+- Check planned cutaway slots against the real shot table and every lens: 6 of 9 planned lenses needed a small change (rim over the face, a parent cut by the edge), and the walk-in shots after 239.56 had no clean lens in their new slot.
+
+## Ep 65 v3 feedback: no long stretch of one all-in-frame camera (user, 20 Dec 2026)
+- Problem: the last 50 s (256-297 s) were 7 wide/group shots of 3-7 s each, all the same everyone-in-frame view while they sing; the user said kids get bored and asked for close-ups of the kings and the baby slowly falling asleep, ending on the sleeping baby.
+- Rule: a wide/group shot of the whole cast holds at most about 3.5 s; between wides cut to a king close-up or a baby cutaway (the baby gets drowsier each time: lids heavy, longer blinks). Measure: list shot lengths per family; no two wides in a row and no wide over 3.6 s outside the opening and ending.
+- How: v4/direction.mjs retimed six wides and added six cutaways (solver rules as before); the baby's drowsiness starts at 262 s (opt-in setting.holy65v4). When children stand near the lens, use a tight baby lens or a Mary/Joseph two-shot.
+
+## Ep 66 4K: staging the angel so children follow her (20 Dec 2026)
+A lead angel who only walks is easy to lose among nine characters. Float her (wings open) for the song moments, keep her on the lens side of the crowd on a slow arc round the cradle, never between the lens and the baby, and walk her the rest of the film. Check both: baby visibility (all bodies as blockers) and her own presence in frame.
+
+## Ep 68 v2 (user feedback on preview v1, 21 Dec 2026)
+- Opening 10 s: character interaction (star, bunny), readable reactions, a sparkle payoff; the board lights are the second payoff.
+- Star chart: children stand 3/4 to the lens, presser at arm reach of the square (toddler arm 0.24 m: board centre at 0.64 m, not 0.92), the others in a row going away from the lens, never on the sightline to filled squares; vary camera side, distance, and the press action (tiptoe, hop, squat) so repeats differ.
+- Dining: measure the cast first (Teo hips 0.23 m, knee 0.11 m): seat top 0.15, table top 0.32, plates and cups at the near table edge; a 0.26 m seat sank the hips to 0.05 m. Apples start on a plate (not 1 m away), go to the mouth on the bite words, back to the plate.
+- Foreground flowers on the action lawn are capped at 0.17 m so they never cover feet or hands.
+
+## Ep 68 v3 (user: "a small box of house", unreadable board, bathroom reach)
+- A home reads as a home only with rooms, not one box: bedroom, bathroom, kitchen/dining, living room with fireplace, porch, then brick compound wall, picket fence with gate, path, flower and vegetable beds, tree, swing. Build them as grouped boxes/cylinders from one Layout file; the south side stays open (dollhouse) and a per-shot hide list removes a wall that blocks the lens.
+- A star board or chart the story reads from faces the lens, carries day names, icons, tasks and star slots on one canvas texture, and each sung day word gets its own close-up cut on the board (seven in this film). Sunrise and sunset get their own light presets when days are named (Mon-Thu).
+- A "mirror" shot is a see-through point of view (hideBox removes walls/decor between lens and children), not a reflection; say so in the report.
+- Fences and walls: add a canvas draw-path check (dbg8: fake 2D context that throws on unknown methods) because the node stage has no canvas and texture code otherwise never runs before the render.
+
+## Ep 67 v3 framing (21 Dec 2026, the user's external review of preview v2)
+- Auto-framing by a bounding box with a pad factor (v2) gave inconsistent results: crops of faces, too much grass and sky, children too small in the wide shots. Frame by target instead: close-up = whole head with forehead and chin; medium = character 65-80% of the frame height; group = children 55-75%; every shot keeps 5-10% margins. Compute the real height share from the projected points and adjust the distance until it lands in the band; stars or props that must be in the frame can lower the share, say so in the report.
+- Foreground decoration is placed AFTER the cameras: project every lamp pole, gate post, trunk and basket handle through each shot's start and end camera and move any object whose screen position lies within about 10% of the frame width of a face, hand or star. A latch post standing in front of the gate handle (z in front of the hand) hid Ama's hand; front-row lanterns stood in front of the children: delete or move to the back row.
+- A yellow star in front of yellow sunflowers vanishes: shoot it from slightly below so its background is the dark sky, and give each star a halo in its own colour (separation from the scenery, not only brightness).
+- Counted stars need an individual response on each number: glow up, 15-20% scale pulse, small tip, settle to a soft glow, one star per word time (not one block of events).
+- A sunrise that is only a colour mix is not read as a sunrise: the sun disc must clear the horizon line of the dome at the planned time (181.25 s) and the horizon needs an orange band before it; keep the disc at least 4 degrees above the horizon in the shot that names it.
+- Held objects follow the hand, not a fixed anchor: during a carry set the object position from the palm joint(s) holding it and blend to the rest point only at put-down; two-hand hand-offs average the two palms.
+- The last shot is a hold, not a pullback: kids together, stars as an arc just above the heads, sunrise village, flowers in both lower corners placed from the final camera, nothing between lens and faces, the callback blink (Red, Teo) inside the hold.
+
+## Ep 67 v4 camera visibility (21 Dec 2026, user review of preview v3): the check must see ALL decor
+- Root cause: the v3 obstruction check projected only a hand-listed set (lamps, gate posts, trunks) and framed by bounding boxes; the dense decorative layers (instanced tulips and daisies, grass, hedges, sunflowers, reeds, willow, planter flowers, gazebo rail) were never tested, so they covered faces, hands and stars in about a dozen shots, and the countdown shot showed pergola, trees and flowers behind the stars.
+- Rule of work: every decorative object is REGISTERED when it is built (position, radius). Per shot, once (five camera samples), project every registered item against the subjects (head, chest, waist/hands, active stars, held toys) and hide the items that overlap a subject or sit in the foreground (< 1.1 m from the lens); the set is fixed for the whole shot, so nothing pops. A pure module (Stars67RVis.js) plus a report script (vis-report.mjs) give the deterministic check: hidden count per shot.
+- A counting/sky shot is sky-only: hide ALL scenery (terrain, trees, flowers, structures) and keep dome, stars, moon.
+- Subjects turned away from the lens (a "pt" facing key toward a flower) give back-of-head shots: set the facing to 3/4 toward the lens for close-ups; a star placed at hand height beside a face overlaps it: put it 0.5 m to the side and above the head.
+- Overlapping children in a close shot come from lane spacing: keep >= 0.45 m of x between faces in a frontal shot.
+
+## Ep 67 v5 (21 Dec 2026): a crowded set competes with the performers; assets must read as real objects
+- Density: V4 hid items per shot but the set itself was still crowded (flowers in the foreground, round hedges, many lamps, tall sunflowers). Thin the SET first (about 20% fewer decor items overall, 60-75% fewer foreground flowers, clusters instead of rows, hedges as 2-3 irregular smaller blobs, lamps every second position, sunflowers behind the children and fewer), then hide what still overlaps a subject. Count registered decor before and after (ep 67: 1768 -> 1203).
+- Primitive flowers read as sticks with balls: bend the stem (vertex shear), add leaves, give tulips a lathe cup, sunflowers a seed disc and two petal rings with random head tilt and curved multi-segment stems.
+- A toy that is two boxes and a cone does not read as a toy: build a house (rounded base, door, two windows, extruded pink roof with trim and chimney), keep the basket low with a side handle, and make it the only toy of the scene.
+- Held objects must also clear the body: push the object centre out horizontally to torso radius + toy half size every frame (continuous); camera changes cannot fix a roof inside a torso.
+- Stars are screen-space citizens: move any star whose disc overlaps a head disc away on the screen by the overlap only (continuous, up-biased); a countdown with outer stars needs the radius at the largest pulse inside 5-8% margins.
+- Counting pulses must end before the next event (no abrupt multiplier cut) and follow the user's onset times, not the aligner's, when the aligner has two words 0.08 s apart.
+- A shared client folder may fail to build because another session is mid-edit: build a private copy of client/src (node_modules junction, the other stage's import removed in the copy only) instead of waiting or touching their files.
+
+## Ep 67 v6 (21 Dec 2026): shared geometry first, then cameras
+- Blinking blanket: root cause = the blanket sheet and the path ribbon were both exactly 0.012 above the terrain (coincident surfaces, z-fighting that changes with the camera). Never put two surfaces at the same height: one opaque sheet 3.5 cm above the path (polygon offset as a safety), fixed UVs, stitched edge painted in the texture, stones removed under it, and the floor function (knees, feet, toys) includes the sheet height.
+- Broken bridge: root cause = the floor function carried a bump of the bridge height, so the TERRAIN rose under the deck (planks z-fought with soil) and the rails were registered as per-shot hideable decor (rails/posts vanished). Keep terrain, deck and blanket as separate functions; the terrain gets a channel under the span; structural parts are never in the hide list; build planks, beams, uprights and rails from ONE deck function so every joint is shared.
+- A hand-off must have exactly one owner per frame: blend the object's position between the two palms only while BOTH hand jobs are active (the giver's job must outlast the blend), then trace every frame (max one-frame jump 0.345 -> 0.035 m).
+- Arms "swept behind": a hand goal that is not in front of the body's facing is reached through the back. Face the person toward the target first (or choose goals in the facing frame); trace the hand/elbow dot facing for the shot (0 frames behind after the fix).
+- Learning labels as cues: the server keeps look.number_cues as [t0, t1, n] only; add the label table client-side keyed by title (n = table entry) and decide the corner (top-right / top-left) per cue by projecting faces, hands and stars into both corner boxes (label-check.mjs).
+
+## Ep 67 v7 (22 Dec 2026): one wrong line order hid nothing
+- **Shot 57 yellow shape and pink strip:** cause measured with a 24x14 ray grid from the shot camera (`projects/ep67-five-little-stars/probe-v7.mjs`): 185 cells hit one white vertex-coloured sphere (a hedge blob) 0.25 m from the lens, although the per-shot hide list contained it. `applyVis` hid the listed items and THEN ran `for (o of scenery) o.visible = !skyOnly`, which made every hidden direct child of the set visible again. Rule: apply the blanket switch first, the per-shot hide list last; and a hidden instance gets a full zero matrix (zeroing only the diagonal leaves a rotated instance as a long sliver).
+- **Ray grid over the shot, any object, not only registered decor** (`probe-v7b.mjs`): lists what is nearer than 2.5-2.8 m. A shot where the camera sits low among flowers (62) gets `near: 2.8` in the hide pass and a higher camera.
+- **Backward arms between hand jobs:** when one job fades out while the next fades in, both weights are low together and the arm drops to the clip pose (behind the body when kneeling). Overlap the jobs so the next is in before the last is out, and give kneeling children a lap-rest default job. Measured: Teo hand/elbow behind the hips 27 -> 0 of 65 frames in shot 54.
+- **Star off faces after the gaze:** the push ran before the heads turned, so it used the old head position (red star -0.27 face radii over Teo at 196 s). Run it after gaze, twice, with the halo core (0.75 x scale): worst gap +0.43 face radii at the four user times.
+- **A carried piece stays in the frame it is shown in:** lift only just over what it goes onto (roof 0.36 m over the base, was 0.62).
+
+## Ep 67 director playbook (22 Dec 2026): what the Creative Director plans so v1 passes (ep 67 needed 7 versions)
+Read at the PLAN stage for every counting, colour or learning song with a toy, a bridge or a walk. Write each item into PLAN.md as a line the builder can check.
+1. **Ground features are separate height functions at least 3 cm apart** (terrain, path, blanket, bridge deck). Two surfaces at the same height flicker; a deck that raises the terrain under it breaks the bridge. Plan: stream channel under the span, landings flush, rails and posts never in the hide list.
+2. **Scenery budget, foreground first.** About 80% of the usual decor, foreground flowers and hedges cut by 70-80%, small natural clusters, no oversized sunflowers, a clear lane for the performers, softer scenery colour but vibrant subjects. Plan the clear lane before the set.
+3. **Learning pattern per verse, the same every verse:** introduce the star or object, discover (child notices and reacts), demonstrate, others imitate with small timing offsets, repeat as the lyric repeats, the star rewards (glow, bounce, blink), transition. One gesture per learning item (clap, wave, smile, thank, share) and no unrelated gestures for variety.
+4. **Counting:** every counted star pulses on the sung word's start time (take times from the user's label file when given, not from the aligner), 0.45 s, finished before the cut; the countdown shots are their own sky-only composition (no scenery, no wood, no flowers). Corner labels (numeral plus word, colour swatch plus name), about 15% larger for phones, placed per cue in the clear corner, away from stars, faces and lyrics.
+5. **Cameras for learning actions:** medium or medium-close, full face and both hands in frame, stable during the action; no aerial pullbacks or distant landscapes during lyrics; never behind a head; a bridge shot is raised or offset so rails sit low; the final shot is static, all three faces clear, the star arc above them, flowers framing the lower corners, nothing between lens and faces, one callback blink.
+6. **Stars never cross faces:** plan star positions beside or above the child with a margin of face radius + star radius + halo (about 1.25 x the star body); the stage pushes stars off faces after the head turns, so plan the gaze too.
+7. **Hand-offs are written as a chain:** look, reach, contact, grip, lift, transfer, release, react, with who gives and who takes; the piece is lifted only as high as it must go and stays in the frame it is shown in; kneeling children rest hands on their laps between gestures (no arm may fall behind the body); one child faces the object, then the audience for the reaction.
+8. **Toys read as toys:** a rounded base, door, windows, thick roof, ridge and chimney, a woven basket; never bare boxes. Plan the toy's size against the children's hands before the build.
+
+## Ep 69 director playbook (22 Dec 2026): what the Fable Creative Director plans so v1 passes (ep 69 needed v1 -> v4; the user called v4 "Perfect")
+- Permanent learnings EP69-L01..L15 (user, 22 Dec 2026), one home each: story.md "Ep 69 permanent learnings" (L01 objects visible, L03 full demonstrations, L11 sequenced stations, L12 learning pictures, L13 payoff), scenes.md below (L05 camera first, L06 natural world, L07 hero assets), movement.md (L02 lips and palm targets, L04 performance areas, L08 object owner, L09 furniture from the cast, L10 sleeping), export.md (L14), Motion Lab backlog MOTION-NEEDS.md (L15).
+Read at the PLAN stage for every daily-routine, habit or learning song with children, furniture and held objects. Write each item into PLAN.md as a line the builder can check; the user's V1, V2 and V4 feedback is in projects/ep69-a-little-better-every-day-fable/.
+1. **Size the world from the MEASURED cast, not from "child height".** The toon children have big heads and short bodies (standing Teo: hips 0.21, elbow 0.44, shoulder 0.53, chin 0.48, lips 0.55 m; Ama elbow 0.58; Nico 0.54). Plan every surface from these: basin rim = elbow - 0.08, table top under the seated elbow, bed and footboard low (footboard at most 6 cm over the mattress), seats per child with a footrest for the smallest. Ask the builder for the numbers before the plan fixes heights.
+2. **Every face action names its target as the real lips.** Brushing, eating, drinking: the object reaches the lips (brush head within 2 cm, cup rim within 4 cm, food touching), the hand is at mouth height, never at the chest; small strokes top to bottom; the brusher does not sing; a proud smile after. Plan "grip, bend elbow, raise to lips, contact, strokes, withdraw, smile" per child.
+3. **Every held object has a chain and a support:** rest -> approach -> look -> reach -> contact -> grip -> lift -> carry -> place -> release -> withdraw, with who and when; it never moves before a hand reaches it, never opens or moves by itself (a lid has an opener standing there from the first frame), and rests on something when let go (teddy ON the comforter, toys inside the chest). Deposits happen one child at a time; the others wait, watch or fetch.
+4. **Nothing stands between the lens and a face:** taps, levers, water, signs, butterflies, flowers, lamps. Taps go BESIDE the basin with a low spout (water falls into the basin onto the hands, faces stay above the washing area); flying things pass under or beside a sign, never across it; flower heads stay below the sign's lower edge.
+5. **Children face the camera side of the object.** A child facing a chest, table or board shows the back to a camera on the room side: plan the camera on the far side of the object or have the child stand beside it reaching sideways (front-side angle, three-quarter faces); "showing" shots turn the bodies toward the lens and only the heads toward the thing shown.
+6. **Spacing from measured reach:** performers about 1.05 m apart (arm reach 0.34-0.45 m each); walking groups in a shallow diagonal, never single file toward the lens; routes that cross get staggered starts.
+7. **Payoff shots over a low row (flowers, boards) are raised:** lens height h so the sight line to the row clears the heads (y = h - (h - row)(D - d)/D over a child d m in front of the row), or tall children stand in the gaps between items; gentle push in; all seven items in order and in frame. No sky-filled framings: children are in the middle third, not at the bottom edge.
+8. **Demonstrations are complete and full-body:** a stretch is arms rising from the sides to straight overhead with open fingers, held, then lowered, feet to fingertips in frame; washing is wet -> soap -> rub palms -> scrub fingers -> rinse -> show clean palms; a ball rolls with rotation and bounces lower each time, hands touching it before it moves.
+9. **Bedtime is built for the camera:** low rounded footboard, visible mattress and pillow, a soft comforter that follows the legs and hips (no tent, edge below the shoulders, hands and teddy visible), the child sits against the pillow then reclines with shoulders, torso and head together; helpers stand clear at the sides and leave by their own paths; no camera behind the footboard.
+10. **The hero asset of the song (here the seven-day flower bed) is built like a real garden bed:** plants grow from soil inside stone or terracotta edging, curved stems, attached leaves, layered petals, centres, contact shadows; the mature heads read at group distance (about 30% larger than a first guess); the last item of the series gets extra contrast (the white bloom glows against a pale board). Protect the bloom animation the user liked once it exists.
+11. **Plan the checks with the plan:** the builder measures lens-in-geometry (6-ray probe), child-child and child-furniture clearance over the whole song, hand-to-object gaps at every grab and release, projected prop-over-face overlap in the real shot cameras, lips distances, blank frames; a full preview after any engine change is rendered with --force (never from a cache stamped by a diagnostic clip).
+
+## Ep 69 v2 (22 Dec 2026, user consolidated feedback on Fable v1): blank shot, flower bed, cameras
+- Blank shot 13: the lens sat inside the kitchen partition. A 6-ray probe (3+ rays hit within 0.25 m, or a mesh within 0.3 m straight ahead) on every shot at start, middle and end now runs before render (v2check.mjs check 1); then an ffmpeg signalstats luma-range scan of the rendered clip (blank = range < 20).
+- Flowers on a wooden plank read as fake: plants need soil (domed, varied browns), stone or terracotta edging, leaves at the base, curved stems and layered petals; keep the user-liked bloom timing untouched when rebuilding the bed around it.
+- A camera on the far side of the performers or level with a head shows backs of heads: put group cameras on the lawn side at 0.75-1.2 m, az within 15 deg of the line the children face, and payoff shots slightly elevated (1.4-1.75 m) so the boards and flowers read above the children.
+
+## Ep 69 v4 (22 Dec 2026, user V4 corrections): heights from the measured cast, things between lens and face, payoff framing
+- Measure the cast before sizing furniture: these toon children have big heads and short bodies (standing Teo: hips 0.21, elbow 0.44, shoulder 0.53, chin ~0.48 m). The v3 wash basins (0.40-0.52) were at their shoulders and the goose-neck taps rose between the lens and the faces (2-9% of every face box in shots 17-19). Basin rim = elbow - 0.08; taps beside the basin, spout 7.5 cm over the rim; check the projected overlap of every prop with every face box in the real shot camera (0 now).
+- A child at a chest or table facing it shows the back to any camera on the room side: put the camera on the far side of the object, or let the child stand beside it reaching sideways; the opener stands at the chest from the first frame (a lid never opens on its own); one deposit at a time (Nico 119.7-120.5, Teo 120.95-121.25).
+- Children in front of a low row (flowers 0.52 m, boards 0.62-0.96 m): from a lens at height h and distance D from the row, the sight line to the row passes y = h - (h - 0.52)(D - d)/D over a child d metres in front; raise h until that clears the heads, or stand the tall children in the gaps between blooms (shot 49: h 2.7, Ama and Nico in the gaps, Teo under the line).
+
+## Ep 69 permanent learnings: camera, world and hero assets (user, 22 Dec 2026, permanent learning update after ep 69 V4 "Perfect"; canonical text: other files point here)
+Tags: plan, assets, build, check.
+- **EP69-L05 Camera first, then scenery.** Fix the performance positions and camera paths before placing decor. Check visibility over the WHOLE shot (not the first frame) against other characters, flowers, bushes, trees, furniture, railings, doors, foreground decor and held objects. Faces, hands and the teaching action come first. No large empty sky or ground, no backs to the lens, no accidental extreme close-ups. Tool: the sightline check and CAM-04.
+- **EP69-L06 Natural world, Bunny Meadow colours.** About 40-50% naturalistic environment styling where it fits, with the bright palette kept: flowers grow out of soil, plants have stems, leaves, petals that are attached; no spheres for trees or bushes, no repeated primitive shapes; decor density controlled, the performance area clear. The ep 69 flower bloom (bud to layered bloom, timed to the habit) is the reusable reference for growth moments.
+- **EP69-L07 Hero assets get hero quality.** Rank assets by story role. Hero assets (teddy, toys, balls, flowers, toothbrushes, watering cans, food, cups, learning boards) need a recognisable silhouette, detail, right proportions, believable material and stable interaction; distant decor can stay simple. Plan: list the hero assets; assets: build and check them before animating (CAST-05).

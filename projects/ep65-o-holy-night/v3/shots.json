@@ -1,0 +1,6324 @@
+[
+ {
+  "title": "01 walk Walk out of the farmhouse lane",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 4,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -10.649,
+     0.9,
+     2.539
+    ],
+    "look": [
+     -13.649,
+     0.999,
+     1.139
+    ],
+    "fov": 44,
+    "to": [
+     -9.733,
+     0.9,
+     2.528
+    ],
+    "look2": [
+     -12.734,
+     1.002,
+     1.128
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#454A62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.1,
+     "pos": [
+      1,
+      0.45,
+      0
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.05,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#151B34",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.4,
+    "threshold": 0.82
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6A72A4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "02 portrait Mira lifts her straw star",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 4,
+  "end_override": 7,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9.511,
+     0.8,
+     1.456
+    ],
+    "look": [
+     -12.014,
+     0.728,
+     0.758
+    ],
+    "fov": 46,
+    "to": [
+     -8.458,
+     0.8,
+     1.56
+    ],
+    "look2": [
+     -10.96,
+     0.662,
+     0.863
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#454A62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.1,
+     "pos": [
+      0.987,
+      0.45,
+      -0.164
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.05,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#151B34",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.4,
+    "threshold": 0.82
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6A72A4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "03 two Kai yawns, Mama smiles",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 7,
+  "end_override": 9.4,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9.47,
+     1.05,
+     2.893
+    ],
+    "look": [
+     -12.049,
+     1.003,
+     1.147
+    ],
+    "fov": 52,
+    "to": [
+     -8.583,
+     1.05,
+     2.894
+    ],
+    "look2": [
+     -11.162,
+     1.006,
+     1.148
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#454A62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.1,
+     "pos": [
+      0.987,
+      0.45,
+      0.158
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.05,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#151B34",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.4,
+    "threshold": 0.82
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6A72A4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "C1 group Meanwhile: the family by the cradle",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.95,
+     1.45,
+     -2.35
+    ],
+    "look": [
+     2.75,
+     0.95,
+     -5.45
+    ],
+    "fov": 46,
+    "to": [
+     2.95,
+     1.4,
+     -2.75
+    ],
+    "look2": [
+     2.75,
+     0.95,
+     -5.45
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 9.4,
+  "end_override": 12
+ },
+ {
+  "title": "04 portrait O holy night: Mama to the lens",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 12,
+  "end_override": 15.9,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -10.412,
+     0.85,
+     4.218
+    ],
+    "look": [
+     -10.712,
+     1.119,
+     0.917
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.503,
+      0.45,
+      0.864
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "05 group The stars are shining",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 15.9,
+  "end_override": 18.1,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9.497,
+     1.2,
+     4.118
+    ],
+    "look": [
+     -11.062,
+     2,
+     1.153
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.797,
+      0.45,
+      0.604
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "05i long The firefly on Mama palm",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 18.1,
+  "end_override": 20.28,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -10.698,
+     1.2,
+     4.104
+    ],
+    "look": [
+     -10.56,
+     1.156,
+     1.008
+    ],
+    "fov": 30
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.382,
+      0.45,
+      0.924
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "06 group Mira points, Kai waves at the lamb",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 20.28,
+  "end_override": 24.06,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -9.19,
+     0.8,
+     3.582
+    ],
+    "look": [
+     -10.777,
+     0.708,
+     1.085
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.843,
+      0.45,
+      0.538
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "07 portrait The dear birth: hand on heart",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 24.06,
+  "end_override": 28.18,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -10.112,
+     1.3,
+     3.876
+    ],
+    "look": [
+     -10.712,
+     1.12,
+     0.926
+    ],
+    "fov": 30
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.595,
+      0.45,
+      0.804
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "C2 baby The birth: the baby waves",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.9,
+     1.1,
+     -2.95
+    ],
+    "look": [
+     2.95,
+     0.42,
+     -4.98
+    ],
+    "fov": 26
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 28.18,
+  "end_override": 30.7
+ },
+ {
+  "title": "08 group Mira waves goodnight",
+  "line_from": 1,
+  "line_to": 2,
+  "start_override": 30.7,
+  "end_override": 33.42,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -7.363,
+     0.8,
+     2.085
+    ],
+    "look": [
+     -10.246,
+     0.707,
+     1.016
+    ],
+    "fov": 48,
+    "to": [
+     -6.568,
+     0.8,
+     1.977
+    ],
+    "look2": [
+     -9.451,
+     0.706,
+     0.908
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.911,
+      0.45,
+      0.412
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "09 walk Long lay the world: three in a chain",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 33.42,
+  "end_override": 37.04,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.295,
+     1.2,
+     4.339
+    ],
+    "look": [
+     -10.029,
+     0.995,
+     0.984
+    ],
+    "fov": 44,
+    "to": [
+     -3.861,
+     1.2,
+     4.294
+    ],
+    "look2": [
+     -8.595,
+     1,
+     0.939
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.984,
+      0.45,
+      0.179
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "10 walk Pining: sleepy walk to the well",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 37.04,
+  "end_override": 39.98,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.846,
+     1.1,
+     2.801
+    ],
+    "look": [
+     -8.492,
+     0.998,
+     0.959
+    ],
+    "fov": 48,
+    "to": [
+     -4.459,
+     1.1,
+     2.866
+    ],
+    "look2": [
+     -7.105,
+     0.998,
+     1.025
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.2,
+     "pos": [
+      0.985,
+      0.45,
+      0.171
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.85
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "11 group He appeared: the star blazes",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 39.98,
+  "end_override": 43.46,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.413,
+     0.6,
+     3.393
+    ],
+    "look": [
+     -6.913,
+     1.373,
+     1.042
+    ],
+    "fov": 50
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d1d9f3",
+     "ground": "#454a62",
+     "i": 0.594
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.331,
+     "pos": [
+      0.636,
+      0.45,
+      0.771
+     ]
+    },
+    "rim": {
+     "color": "#dce5ff",
+     "i": 0.894
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.077,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.171,
+    "bloom": 0.476,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.25,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#767eb0",
+    "near": 11.745824305871645,
+    "far": 63.729121529358224
+   }
+  }
+ },
+ {
+  "title": "12 two Mama crouches by Mira",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 43.46,
+  "end_override": 47.06,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.138,
+     0.75,
+     3.537
+    ],
+    "look": [
+     -6.443,
+     0.944,
+     0.927
+    ],
+    "fov": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#454a62",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.5,
+     "pos": [
+      0.783,
+      0.45,
+      0.622
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.48,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.25,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#7880b2",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "C3 two A thrill of hope: the baby reaches up",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.75,
+     1.15,
+     -2.75
+    ],
+    "look": [
+     3.15,
+     0.8,
+     -5.25
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.3,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 47.06,
+  "end_override": 49.3
+ },
+ {
+  "title": "13 group A thrill of hope",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 49.3,
+  "end_override": 53.14,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.965,
+     0.45,
+     4.177
+    ],
+    "look": [
+     -6.841,
+     0.785,
+     1.052
+    ],
+    "fov": 52
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#454a62",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.652,
+      0.45,
+      0.759
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.48,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#7880b2",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "14 group The weary world rejoices",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 53.14,
+  "end_override": 57,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.539,
+     0.7,
+     3.648
+    ],
+    "look": [
+     -6.844,
+     1.007,
+     1.025
+    ],
+    "fov": 52
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#454a62",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.782,
+      0.45,
+      0.623
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.48,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#7880b2",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "15 group Yonder breaks: Mama points east",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 57,
+  "end_override": 61.42,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.279,
+     0.9,
+     5.4
+    ],
+    "look": [
+     -6.819,
+     1.007,
+     1.023
+    ],
+    "fov": 48,
+    "to": [
+     -5.194,
+     0.9,
+     5.071
+    ],
+    "look2": [
+     -5.734,
+     0.999,
+     0.694
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#454a62",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.53,
+      0.45,
+      0.848
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.48,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#7880b2",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "C4 two Joseph looks out to the morn",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.75,
+     1.3,
+     -2.65
+    ],
+    "look": [
+     2.15,
+     1.5,
+     -5.7
+    ],
+    "fov": 37,
+    "to": [
+     1.8,
+     1.3,
+     -2.95
+    ],
+    "look2": [
+     2.15,
+     1.5,
+     -5.7
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.4,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 61.42,
+  "end_override": 64.88
+ },
+ {
+  "title": "17 group Fall on your knees",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 64.88,
+  "end_override": 69.42,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.833,
+     0.8,
+     4.011
+    ],
+    "look": [
+     -4.382,
+     0.726,
+     0.859
+    ],
+    "fov": 48
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dbe1f7",
+     "ground": "#484c62",
+     "i": 0.643
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.393,
+     "pos": [
+      0.572,
+      0.45,
+      0.82
+     ]
+    },
+    "rim": {
+     "color": "#edf1ff",
+     "i": 1.07
+    },
+    "env": 0.343,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.089,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.153,
+    "bloom": 0.514,
+    "threshold": 0.783
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#868ebc",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "18 portrait Kai kneels, Mira giggles",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 69.42,
+  "end_override": 72.48,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.129,
+     0.6,
+     4.105
+    ],
+    "look": [
+     -4.402,
+     0.637,
+     0.546
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.491,
+      0.45,
+      0.871
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "19 group Angel voices",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 72.48,
+  "end_override": 79.7,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.768,
+     0.9,
+     4.679
+    ],
+    "look": [
+     -4.405,
+     1.066,
+     0.661
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.559,
+      0.45,
+      0.829
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "C5 group Joseph bows by the cradle",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.45,
+     1.2,
+     -2.75
+    ],
+    "look": [
+     2.6,
+     1.15,
+     -5.6
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.4,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 79.7,
+  "end_override": 82
+ },
+ {
+  "title": "20 two O night divine: stroking the lamb",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 82,
+  "end_override": 87.2,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.189,
+     0.75,
+     4.147
+    ],
+    "look": [
+     -4.642,
+     0.721,
+     1.296
+    ],
+    "fov": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.56,
+      0.45,
+      0.829
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "21 portrait Christ: the lamb yawns",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 87.2,
+  "end_override": 91.76,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.899,
+     0.5,
+     3.951
+    ],
+    "look": [
+     -4.404,
+     0.843,
+     0.798
+    ],
+    "fov": 36
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.561,
+      0.45,
+      0.828
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "C6 baby Christ is born: the baby smiles",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.2,
+     1.2,
+     -2.9
+    ],
+    "look": [
+     2.98,
+     0.5,
+     -4.98
+    ],
+    "fov": 30,
+    "to": [
+     3.15,
+     1.18,
+     -3.05
+    ],
+    "look2": [
+     2.98,
+     0.5,
+     -4.98
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 91.76,
+  "end_override": 94.4
+ },
+ {
+  "title": "22 portrait Born: Kai shows the flower",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 94.4,
+  "end_override": 96.68,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.358,
+     0.6,
+     3.823
+    ],
+    "look": [
+     -5.075,
+     0.506,
+     1.085
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.638,
+      0.45,
+      0.77
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.4
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "23 group Divine: star and flower held high",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 96.68,
+  "end_override": 102.08,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.045,
+     0.9,
+     5.152
+    ],
+    "look": [
+     -4.377,
+     1.798,
+     0.751
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.49,
+      0.45,
+      0.872
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "24 walk Hand in hand onto the path",
+  "line_from": 10,
+  "line_to": 11,
+  "start_override": 102.08,
+  "end_override": 104.34,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.802,
+     0.95,
+     2.194
+    ],
+    "look": [
+     -4.353,
+     0.998,
+     0.989
+    ],
+    "fov": 46,
+    "to": [
+     0.04,
+     0.95,
+     1.879
+    ],
+    "look2": [
+     -3.511,
+     1.005,
+     0.674
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#484c62",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.994,
+      0.45,
+      -0.109
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.1
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.09,
+    "sat": 1.05,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.52,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12,
+    "far": 65
+   }
+  }
+ },
+ {
+  "title": "C7 group Mary smiles toward the cave mouth",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.95,
+     1.3,
+     -2.35
+    ],
+    "look": [
+     2.75,
+     0.95,
+     -5.45
+    ],
+    "fov": 46,
+    "to": [
+     2.95,
+     1.25,
+     -2.75
+    ],
+    "look2": [
+     2.75,
+     0.95,
+     -5.45
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.35,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 104.34,
+  "end_override": 107.6
+ },
+ {
+  "title": "25 walk The glowing path (v1 24 kept)",
+  "line_from": 11,
+  "line_to": 12,
+  "start_override": 107.6,
+  "end_override": 114.6,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.137,
+     0.65,
+     -0.831
+    ],
+    "look": [
+     -3.849,
+     0.953,
+     0.672
+    ],
+    "fov": 54,
+    "to": [
+     1.194,
+     0.65,
+     -0.656
+    ],
+    "look2": [
+     -1.517,
+     0.951,
+     0.847
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d6def6",
+     "ground": "#464a60",
+     "i": 0.625
+    },
+    "sun": {
+     "color": "#f6f7ff",
+     "i": 2.349,
+     "pos": [
+      0.588,
+      0.45,
+      -0.809
+     ]
+    },
+    "rim": {
+     "color": "#e8edff",
+     "i": 1.036
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.058,
+    "contrast": 1.043,
+    "temp": 0,
+    "shadows": "#161c35",
+    "highlights": "#ffffff",
+    "vignette": 0.158,
+    "bloom": 0.502,
+    "threshold": 0.785
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 12.509651999999996,
+    "far": 67.54825999999997
+   }
+  }
+ },
+ {
+  "title": "26 walk Led by the light (v1 25 kept)",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 114.6,
+  "end_override": 120.86,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.712,
+     0.8,
+     2.509
+    ],
+    "look": [
+     -1.406,
+     0.953,
+     0.78
+    ],
+    "fov": 50,
+    "to": [
+     3.983,
+     0.8,
+     1.964
+    ],
+    "look2": [
+     0.865,
+     0.944,
+     0.235
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.998,
+      0.45,
+      0.07
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "27 group Joseph welcomes them",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 120.86,
+  "end_override": 121.75,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7,
+     1.2,
+     0.2
+    ],
+    "look": [
+     1.8,
+     1,
+     -0.6
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.96,
+      0.45,
+      -0.28
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "27b group Joseph welcomes them",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 121.75,
+  "end_override": 124.36,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.016,
+     1,
+     -3.058
+    ],
+    "look": [
+     1.917,
+     1.145,
+     -1.459
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.691,
+      0.45,
+      -0.723
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "28 two Cradle: the baby waves",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 124.36,
+  "end_override": 126.3,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.421,
+     1.35,
+     -2.742
+    ],
+    "look": [
+     3.144,
+     0.756,
+     -5.215
+    ],
+    "fov": 40
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "29 group We stand: hands to hearts",
+  "line_from": 13,
+  "line_to": 14,
+  "start_override": 126.3,
+  "end_override": 129.95,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.16,
+     1,
+     -1.298
+    ],
+    "look": [
+     1.396,
+     1.008,
+     -0.149
+    ],
+    "fov": 46,
+    "to": [
+     5.542,
+     1,
+     -2.223
+    ],
+    "look2": [
+     1.778,
+     0.995,
+     -1.074
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.743,
+      0.45,
+      -0.669
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "30 two Kai tugs and points east",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 129.95,
+  "end_override": 134.9,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.2,
+     0.9,
+     -1.8
+    ],
+    "look": [
+     2.25,
+     1,
+     -0.1
+    ],
+    "fov": 52
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.574,
+      0.45,
+      -0.819
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "31 group Light of a star",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 134.9,
+  "end_override": 137.6,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.9,
+     2,
+     2.3
+    ],
+    "look": [
+     1.6,
+     2.4,
+     -2
+    ],
+    "fov": 62
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.485,
+      0.45,
+      0.875
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "32 walk Tobi comes along the path",
+  "line_from": 14,
+  "line_to": 15,
+  "start_override": 137.6,
+  "end_override": 142.4,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.2,
+     1.05,
+     0.6
+    ],
+    "look": [
+     2.15,
+     0.65,
+     0.4
+    ],
+    "fov": 26
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.88,
+      0.45,
+      0.476
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "32b wide Kings and camels arrive",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 142.4,
+  "end_override": 147.28,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.817,
+     1.3,
+     -1.51
+    ],
+    "look": [
+     7.552,
+     1.353,
+     -1.275
+    ],
+    "fov": 48,
+    "to": [
+     2.34,
+     1.3,
+     -2.363
+    ],
+    "look2": [
+     6.074,
+     1.362,
+     -2.128
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.958,
+      0.45,
+      0.286
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "C8 baby The baby smiles at the coming king",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     1.9,
+     -3.8
+    ],
+    "look": [
+     3.05,
+     0.48,
+     -5
+    ],
+    "fov": 12
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 147.28,
+  "end_override": 150.5
+ },
+ {
+  "title": "33 group Into the grotto",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 150.5,
+  "end_override": 152.4,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.364,
+     1.55,
+     -1.412
+    ],
+    "look": [
+     2.548,
+     1.103,
+     -5.143
+    ],
+    "fov": 46
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.606,
+      0.45,
+      0.795
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "34 wide The lowly manger",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 152.4,
+  "end_override": 155.36,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.032,
+     1.7,
+     -1.495
+    ],
+    "look": [
+     3.144,
+     1.308,
+     -4.918
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.122,
+      0.45,
+      0.993
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "35 two Myrrh: Mary thanks",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 155.36,
+  "end_override": 157.8,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     1.55,
+     -1.8
+    ],
+    "look": [
+     3.3,
+     1.2,
+     -5.4
+    ],
+    "fov": 34
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.496,
+      0.45,
+      0.868
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "36 group Frankincense and gold",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 157.8,
+  "end_override": 161.2,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.4,
+     1.25,
+     -2
+    ],
+    "look": [
+     4.8,
+     0.95,
+     -4.6
+    ],
+    "fov": 38
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.304,
+      0.45,
+      0.953
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "36b wide Gifts laid: Mary and the baby",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 161.2,
+  "end_override": 163.2,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.6,
+     1.6,
+     -1.8
+    ],
+    "look": [
+     3.1,
+     1.35,
+     -5.2
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.286,
+      0.45,
+      0.958
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "37 two Mira lays her straw star",
+  "line_from": 17,
+  "line_to": 18,
+  "start_override": 163.2,
+  "end_override": 164.72,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     1.85,
+     -2
+    ],
+    "look": [
+     3.2,
+     0.85,
+     -4.9
+    ],
+    "fov": 36
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c7d3f0",
+     "ground": "#3f4359",
+     "i": 0.57
+    },
+    "sun": {
+     "color": "#f3f6ff",
+     "i": 2.239,
+     "pos": [
+      0.104,
+      0.45,
+      0.995
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.889
+    },
+    "env": 0.355,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.055,
+    "sat": 1.08,
+    "contrast": 1.048,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.175,
+    "bloom": 0.458,
+    "threshold": 0.797
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "38 long Baby reaches to Kai",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 164.72,
+  "end_override": 168,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.586,
+     0.95,
+     -3.005
+    ],
+    "look": [
+     2.451,
+     0.507,
+     -5.053
+    ],
+    "fov": 26
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.809,
+      0.45,
+      0.588
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "39 group The kings look on",
+  "line_from": 18,
+  "line_to": 19,
+  "start_override": 168,
+  "end_override": 172.6,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.8,
+     1,
+     -1.8
+    ],
+    "look": [
+     5.5,
+     0.85,
+     -4.4
+    ],
+    "fov": 24
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      -0.36,
+      0.45,
+      0.933
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "40 two Mira brings Kai to the cradle",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 172.6,
+  "end_override": 177.72,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5,
+     1.15,
+     -1
+    ],
+    "look": [
+     2.4,
+     0.75,
+     -4.36
+    ],
+    "fov": 30
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.889,
+      0.45,
+      0.458
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "41 baby Baby blinks and coos",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 177.72,
+  "end_override": 180.66,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4,
+     1.75,
+     -3.8
+    ],
+    "look": [
+     3.15,
+     0.36,
+     -5.05
+    ],
+    "fov": 13
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.859,
+      0.45,
+      0.512
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "42 two Behold your King: wave and wave back",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 180.66,
+  "end_override": 185.2,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.879,
+     0.95,
+     -2.952
+    ],
+    "look": [
+     2.829,
+     0.887,
+     -4.761
+    ],
+    "fov": 36
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.959,
+      0.45,
+      0.283
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "43 two Mary and Joseph smile at Kai",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 185.2,
+  "end_override": 187.58,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.656,
+     1.55,
+     -2.617
+    ],
+    "look": [
+     2.707,
+     1.761,
+     -5.594
+    ],
+    "fov": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.407,
+      0.45,
+      0.913
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "44 wide Lowly bend: everyone bows",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 187.58,
+  "end_override": 192.84,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.513,
+     1.45,
+     -1.359
+    ],
+    "look": [
+     3.047,
+     1.105,
+     -4.778
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.541,
+      0.45,
+      0.841
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "45 baby Baby kicks and coos",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 192.84,
+  "end_override": 196.46,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.6,
+     1.75,
+     -3.8
+    ],
+    "look": [
+     3.05,
+     0.38,
+     -5
+    ],
+    "fov": 12
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.762,
+      0.45,
+      0.648
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "46 long Behold: the flower shown",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 196.46,
+  "end_override": 201.48,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.525,
+     1.2,
+     -2.325
+    ],
+    "look": [
+     2.83,
+     0.281,
+     -4.698
+    ],
+    "fov": 26
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.871,
+      0.45,
+      0.492
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "47 long Fingertips on the petals",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 201.48,
+  "end_override": 205.6,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.418,
+     0.95,
+     -2.469
+    ],
+    "look": [
+     2.834,
+     0.286,
+     -4.757
+    ],
+    "fov": 28
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.863,
+      0.45,
+      0.505
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "48 two Mama crouches beside Kai",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 205.6,
+  "end_override": 209,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.759,
+     1.2,
+     -2.574
+    ],
+    "look": [
+     2.515,
+     0.882,
+     -4.548
+    ],
+    "fov": 44
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.68
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.45,
+     "pos": [
+      0.96,
+      0.45,
+      0.281
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.1
+    },
+    "env": 0.38,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.5,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "49 portrait Mira sees Tobi, alone outside",
+  "line_from": 23,
+  "line_to": 24,
+  "start_override": 209,
+  "end_override": 211.4,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.599,
+     1,
+     -0.399
+    ],
+    "look": [
+     -0.201,
+     0.742,
+     -1.749
+    ],
+    "fov": 26
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d3dbf5",
+     "ground": "#43475c",
+     "i": 0.624
+    },
+    "sun": {
+     "color": "#f6f8ff",
+     "i": 2.344,
+     "pos": [
+      1,
+      0.45,
+      0.013
+     ]
+    },
+    "rim": {
+     "color": "#eaefff",
+     "i": 0.977
+    },
+    "env": 0.352,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.069,
+    "sat": 1.073,
+    "contrast": 1.036,
+    "temp": 0,
+    "shadows": "#151b35",
+    "highlights": "#ffffff",
+    "vignette": 0.164,
+    "bloom": 0.465,
+    "threshold": 0.787
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8189b8",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "50 walk Truly: the children walk out",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 211.4,
+  "end_override": 215.7,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.613,
+     1.55,
+     -1.073
+    ],
+    "look": [
+     2.019,
+     0.485,
+     -4.114
+    ],
+    "fov": 24,
+    "to": [
+     2.506,
+     1.55,
+     -0.044
+    ],
+    "look2": [
+     1.912,
+     0.486,
+     -3.085
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.589,
+      0.45,
+      0.808
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "51 group Love one another",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 215.7,
+  "end_override": 219.8,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.923,
+     1.2,
+     0.032
+    ],
+    "look": [
+     2.058,
+     0.779,
+     -3.727
+    ],
+    "fov": 28,
+    "to": [
+     2.355,
+     1.2,
+     1.206
+    ],
+    "look2": [
+     1.49,
+     0.775,
+     -2.553
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.615,
+      0.45,
+      0.788
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "52 two Mira offers her hand",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 219.8,
+  "end_override": 224.98,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.917,
+     0.75,
+     1.492
+    ],
+    "look": [
+     0.07,
+     0.742,
+     -1.906
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.629,
+      0.45,
+      0.777
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "53 two Peace: Pip nuzzles, Tobi smiles",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 224.98,
+  "end_override": 228.22,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.605,
+     0.9,
+     1.031
+    ],
+    "look": [
+     -0.114,
+     0.313,
+     -1.589
+    ],
+    "fov": 30
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.647,
+      0.45,
+      0.762
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "54 group Chains: the bundle onto Pita",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 228.22,
+  "end_override": 232.3,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.146,
+     0.9,
+     1.228
+    ],
+    "look": [
+     -0.844,
+     0.853,
+     -1.644
+    ],
+    "fov": 38
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.695,
+      0.45,
+      0.719
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "55 group Brother: side by side",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 232.3,
+  "end_override": 236.6,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.232,
+     1,
+     1.636
+    ],
+    "look": [
+     0.526,
+     0.718,
+     -1.803
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      -0.036,
+      0.45,
+      0.999
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "56 group Melchior beckons them in",
+  "line_from": 26,
+  "line_to": 27,
+  "start_override": 236.6,
+  "end_override": 239.56,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.803,
+     1.2,
+     -2.325
+    ],
+    "look": [
+     4.643,
+     1.231,
+     -4.912
+    ],
+    "fov": 36
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      -0.385,
+      0.45,
+      0.923
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "C9 long Cradle: the baby turns to the mouth",
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.2,
+     1.1,
+     -2.85
+    ],
+    "look": [
+     3,
+     0.48,
+     -4.98
+    ],
+    "fov": 30
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.521,
+      0.45,
+      0.854
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.08,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#8890be",
+    "near": 14,
+    "far": 75
+   }
+  },
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 239.56,
+  "end_override": 242.64
+ },
+ {
+  "title": "57 two Mary and Joseph welcome them",
+  "line_from": 27,
+  "line_to": 28,
+  "start_override": 242.64,
+  "end_override": 248.7,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.357,
+     1.4,
+     -2.591
+    ],
+    "look": [
+     2.709,
+     1.758,
+     -5.583
+    ],
+    "fov": 36
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.314,
+      0.45,
+      0.949
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "58 long Joy: Tobi and the baby",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 248.7,
+  "end_override": 252.5,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.26,
+     1.45,
+     -1.879
+    ],
+    "look": [
+     3.524,
+     0.357,
+     -4.651
+    ],
+    "fov": 26
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.335,
+      0.45,
+      0.942
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "59 group Raise we: open palms",
+  "line_from": 28,
+  "line_to": 29,
+  "start_override": 252.5,
+  "end_override": 256,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.821,
+     0.95,
+     -1.484
+    ],
+    "look": [
+     1.784,
+     1.007,
+     -4.396
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.866,
+      0.45,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "60 wide Praise His holy name",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 256,
+  "end_override": 262.96,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.619,
+     1.1,
+     1.343
+    ],
+    "look": [
+     3.609,
+     1.38,
+     -4.907
+    ],
+    "fov": 56
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.52
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.15,
+     "pos": [
+      0.276,
+      0.45,
+      0.961
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.75
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.06,
+    "contrast": 1.03,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.19,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#747cac",
+    "near": 14,
+    "far": 75
+   }
+  }
+ },
+ {
+  "title": "61 wide Christ is the Lord: glory",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 262.96,
+  "end_override": 269.72,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.169,
+     0.75,
+     -0.701
+    ],
+    "look": [
+     2.669,
+     0.969,
+     -4.801
+    ],
+    "fov": 58
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.708,
+      0.45,
+      0.706
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "62 group The children giggle",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 269.72,
+  "end_override": 272.58,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.444,
+     0.8,
+     -1.244
+    ],
+    "look": [
+     2.84,
+     0.577,
+     -4.432
+    ],
+    "fov": 44
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.308,
+      0.45,
+      0.951
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "63 wide O praise His name: cheer",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 272.58,
+  "end_override": 277.12,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.3,
+     0.9,
+     -1.4
+    ],
+    "look": [
+     2.675,
+     1.007,
+     -4.391
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.599,
+      0.45,
+      0.801
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "64 wide Power and glory",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 277.12,
+  "end_override": 284,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.549,
+     1.1,
+     -0.984
+    ],
+    "look": [
+     2.649,
+     1.108,
+     -4.784
+    ],
+    "fov": 48
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.399,
+      0.45,
+      0.917
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "65 group Evermore: wind down",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 284,
+  "end_override": 291.04,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.968,
+     0.75,
+     -1.338
+    ],
+    "look": [
+     2.584,
+     0.951,
+     -4.026
+    ],
+    "fov": 54
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.547,
+      0.45,
+      0.837
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "66a wide The lullaby tableau",
+  "line_from": 33,
+  "line_to": 33,
+  "start_override": 291.04,
+  "end_override": 297,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.09,
+     0.6,
+     -1.319
+    ],
+    "look": [
+     2.56,
+     0.806,
+     -4.667
+    ],
+    "fov": 50
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#e6ecff",
+     "ground": "#555a70",
+     "i": 0.85
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.6,
+     "pos": [
+      0.559,
+      0.45,
+      0.829
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.2
+    },
+    "env": 0.45,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.08,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#1a2038",
+    "highlights": "#ffffff",
+    "vignette": 0.13,
+    "bloom": 0.55,
+    "threshold": 0.78
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#98a0cc",
+    "near": 18,
+    "far": 90
+   }
+  }
+ },
+ {
+  "title": "66b baby The baby sleeps (push in)",
+  "line_from": 33,
+  "line_to": 33,
+  "start_override": 297,
+  "end_override": 302,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.903,
+     0.95,
+     -3.098
+    ],
+    "look": [
+     2.95,
+     0.389,
+     -4.998
+    ],
+    "fov": 28,
+    "to": [
+     2.906,
+     0.95,
+     -3.212
+    ],
+    "look2": [
+     2.95,
+     0.389,
+     -4.998
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2,
+     "pos": [
+      0.4,
+      0.45,
+      0.916
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.28,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.01,
+    "sat": 1.04,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.24,
+    "bloom": 0.35,
+    "threshold": 0.82
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ },
+ {
+  "title": "66c wide Out through the mouth to the star",
+  "line_from": 33,
+  "line_to": 33,
+  "start_override": 302,
+  "end_override": 310,
+  "setting": {
+   "holy65v2": true,
+   "motionKey": "ep65-o-holy-night",
+   "holy65v3": true
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.95,
+     1.15,
+     -0.199
+    ],
+    "look": [
+     2.95,
+     0.769,
+     -4.999
+    ],
+    "fov": 58,
+    "to": [
+     2.95,
+     1.4,
+     1.401
+    ],
+    "look2": [
+     2.95,
+     2.969,
+     -4.999
+    ],
+    "linear": true
+   },
+   "dof": 0.4,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d2f0",
+     "ground": "#454a62",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2,
+     "pos": [
+      0.423,
+      0.45,
+      0.906
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.28,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 0.969,
+    "sat": 1.04,
+    "contrast": 1.02,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.24,
+    "bloom": 0.35,
+    "threshold": 0.82
+   },
+   "hq": {
+    "env": false
+   },
+   "fog": {
+    "color": "#6a72a4",
+    "near": 10,
+    "far": 55
+   }
+  }
+ }
+]

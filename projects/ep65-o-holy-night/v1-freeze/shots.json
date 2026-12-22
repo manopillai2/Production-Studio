@@ -1,0 +1,4679 @@
+[
+ {
+  "title": "01 F5 Camp under the star",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 4,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.764,
+     0.75,
+     4.509
+    ],
+    "look": [
+     -4.165,
+     2.169,
+     -0.073
+    ],
+    "fov": 54,
+    "to": [
+     -3.788,
+     0.835,
+     4.234
+    ],
+    "look2": [
+     -4.165,
+     2.169,
+     -0.073
+    ]
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.5,
+      0.45,
+      0.866
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "02 F4 Mama strokes Kai",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 4,
+  "end_override": 8,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.534,
+     0.8,
+     2.543
+    ],
+    "look": [
+     -3.984,
+     0.843,
+     -0.142
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      -0.087,
+      0.45,
+      0.996
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "03 F5 Mira and her straw star",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 8,
+  "end_override": 12,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.633,
+     0.85,
+     2.618
+    ],
+    "look": [
+     -4.183,
+     0.841,
+     -0.066
+    ],
+    "fov": 50
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "04 F1 O holy night",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 12,
+  "end_override": 15.6,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.929,
+     0.8,
+     2.943
+    ],
+    "look": [
+     -4.091,
+     1.904,
+     -0.152
+    ],
+    "fov": 54
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.469,
+      0.45,
+      0.883
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "05 F1 The stars are shining",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 15.6,
+  "end_override": 20.3,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.016,
+     0.75,
+     2.921
+    ],
+    "look": [
+     -4.127,
+     1.892,
+     -0.102
+    ],
+    "fov": 56
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      -0.122,
+      0.45,
+      0.993
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "06 F3 It is the night",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 20.3,
+  "end_override": 24,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.284,
+     0.9,
+     2.392
+    ],
+    "look": [
+     -4.062,
+     1.054,
+     -0.147
+    ],
+    "fov": 46,
+    "to": [
+     -2.408,
+     0.911,
+     2.214
+    ],
+    "look2": [
+     -4.062,
+     1.054,
+     -0.147
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.866,
+      0.45,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "07 F5 The dear birth, look east",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 24,
+  "end_override": 28.2,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.917,
+     0.7,
+     2.427
+    ],
+    "look": [
+     -4.139,
+     0.844,
+     -0.113
+    ],
+    "fov": 50
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      -0.174,
+      0.45,
+      0.985
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "08 F8 Children wait",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 28.2,
+  "end_override": 31.34,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.072,
+     0.7,
+     2.808
+    ],
+    "look": [
+     -4.133,
+     0.654,
+     -0.105
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.707,
+      0.45,
+      0.707
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "09 F5 Long lay the world",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 31.34,
+  "end_override": 36,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.739,
+     0.8,
+     1.827
+    ],
+    "look": [
+     -4.181,
+     0.811,
+     -0.081
+    ],
+    "fov": 50
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.495
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.974,
+      0.45,
+      0.225
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.22,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 F3 Pining",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 36,
+  "end_override": 39.98,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.718,
+     0.8,
+     2.848
+    ],
+    "look": [
+     -3.916,
+     0.837,
+     -0.147
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#C8D2F0",
+     "ground": "#3E4258",
+     "i": 0.495
+    },
+    "sun": {
+     "color": "#F2F5FF",
+     "i": 2.2,
+     "pos": [
+      0.174,
+      0.45,
+      0.985
+     ]
+    },
+    "rim": {
+     "color": "#D6E0FF",
+     "i": 0.8
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.06,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141A33",
+    "highlights": "#FFFFFF",
+    "vignette": 0.22,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "11 F1 He appeared",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 39.98,
+  "end_override": 43.5,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.616,
+     0.55,
+     2.968
+    ],
+    "look": [
+     -4.155,
+     1.652,
+     -0.085
+    ],
+    "fov": 56
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d0d8f3",
+     "ground": "#3e4258",
+     "i": 0.588
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.313,
+     "pos": [
+      0.574,
+      0.45,
+      0.819
+     ]
+    },
+    "rim": {
+     "color": "#dbe5ff",
+     "i": 0.875
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.075,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.172,
+    "bloom": 0.488,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.25,
+     "color": "#F6F4FF"
+    }
+   }
+  }
+ },
+ {
+  "title": "12 F4 The soul felt its worth",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 43.5,
+  "end_override": 47.06,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.549,
+     0.85,
+     2.466
+    ],
+    "look": [
+     -4.327,
+     0.814,
+     -0.073
+    ],
+    "fov": 46,
+    "to": [
+     -2.656,
+     0.848,
+     2.314
+    ],
+    "look2": [
+     -4.327,
+     0.814,
+     -0.073
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#3e4258",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.5,
+     "pos": [
+      0.866,
+      0.45,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "13 F5 A thrill of hope",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 47.06,
+  "end_override": 53.1,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.406,
+     0.8,
+     2.761
+    ],
+    "look": [
+     -4.095,
+     0.811,
+     -0.049
+    ],
+    "fov": 52
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#3e4258",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0,
+      0.45,
+      1
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 F5 The weary world rejoices",
+  "line_from": 4,
+  "line_to": 5,
+  "start_override": 53.1,
+  "end_override": 57.66,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.856,
+     1,
+     2.685
+    ],
+    "look": [
+     -4.166,
+     0.84,
+     -0.124
+    ],
+    "fov": 54
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#3e4258",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.766,
+      0.45,
+      0.643
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 F1 Yonder breaks",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 57.66,
+  "end_override": 62,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.335,
+     0.85,
+     2.902
+    ],
+    "look": [
+     -4.281,
+     0.986,
+     -0.198
+    ],
+    "fov": 54
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#3e4258",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.407,
+      0.45,
+      0.914
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 F3 Glorious morn",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 62,
+  "end_override": 64.88,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.085,
+     0.9,
+     2.472
+    ],
+    "look": [
+     -3.728,
+     0.951,
+     -0.157
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d2daf4",
+     "ground": "#3e4258",
+     "i": 0.6
+    },
+    "sun": {
+     "color": "#f4f6ff",
+     "i": 2.35,
+     "pos": [
+      0.839,
+      0.45,
+      0.545
+     ]
+    },
+    "rim": {
+     "color": "#dde6ff",
+     "i": 0.9
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.08,
+    "sat": 1.06,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.17,
+    "bloom": 0.55,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "17 F6 Fall on your knees",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 64.88,
+  "end_override": 72.48,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.902,
+     0.8,
+     3.982
+    ],
+    "look": [
+     -3.902,
+     0.893,
+     0.182
+    ],
+    "fov": 50
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.423,
+      0.45,
+      0.906
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 F1 Angel voices",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 72.48,
+  "end_override": 79.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.654,
+     0.65,
+     2.995
+    ],
+    "look": [
+     -3.964,
+     1.651,
+     0.185
+    ],
+    "fov": 56
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.766,
+      0.45,
+      0.643
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "shaft": {
+     "pos": [
+      3,
+      53,
+      -80
+     ],
+     "k": 0.45,
+     "color": "#F6F4FF"
+    }
+   }
+  }
+ },
+ {
+  "title": "19 F4 Night divine embrace",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 79.7,
+  "end_override": 87.2,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.278,
+     0.75,
+     2.994
+    ],
+    "look": [
+     -3.967,
+     0.728,
+     0.185
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0,
+      0.45,
+      1
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "20 F3 When Christ was born",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 87.2,
+  "end_override": 92.9,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.104,
+     0.8,
+     2.864
+    ],
+    "look": [
+     -3.654,
+     0.726,
+     0.18
+    ],
+    "fov": 48,
+    "to": [
+     -2.197,
+     0.796,
+     2.703
+    ],
+    "look2": [
+     -3.654,
+     0.726,
+     0.18
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "21 F8 The flowers open",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 92.9,
+  "end_override": 96.68,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.378,
+     0.6,
+     3.296
+    ],
+    "look": [
+     -3.535,
+     0.625,
+     0.3
+    ],
+    "fov": 50,
+    "to": [
+     -3.462,
+     0.6,
+     4.389
+    ],
+    "look2": [
+     -3.619,
+     0.621,
+     1.393
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.469,
+      0.45,
+      0.883
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.5
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.7,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "22 F5 Star held high",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 96.68,
+  "end_override": 102.1,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -5.337,
+     0.6,
+     4
+    ],
+    "look": [
+     -4.002,
+     1.868,
+     0.695
+    ],
+    "fov": 56
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.052,
+      0.45,
+      0.999
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 F5 Hand in hand",
+  "line_from": 10,
+  "line_to": 11,
+  "start_override": 102.1,
+  "end_override": 107.6,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.467,
+     0.95,
+     3.296
+    ],
+    "look": [
+     -3.852,
+     0.951,
+     0.646
+    ],
+    "fov": 52
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#dce2f8",
+     "ground": "#44485e",
+     "i": 0.65
+    },
+    "sun": {
+     "color": "#f7f8ff",
+     "i": 2.4,
+     "pos": [
+      0.921,
+      0.45,
+      0.391
+     ]
+    },
+    "rim": {
+     "color": "#f0f3ff",
+     "i": 1.2
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.05,
+    "contrast": 1.05,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.15,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 F7 The glowing path",
+  "line_from": 11,
+  "line_to": 12,
+  "start_override": 107.6,
+  "end_override": 114.6,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.137,
+     0.65,
+     -0.831
+    ],
+    "look": [
+     -3.849,
+     0.953,
+     0.672
+    ],
+    "fov": 54,
+    "to": [
+     1.194,
+     0.65,
+     -0.656
+    ],
+    "look2": [
+     -1.517,
+     0.951,
+     0.847
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d6def5",
+     "ground": "#43475c",
+     "i": 0.624
+    },
+    "sun": {
+     "color": "#f6f7ff",
+     "i": 2.348,
+     "pos": [
+      0.588,
+      0.45,
+      -0.809
+     ]
+    },
+    "rim": {
+     "color": "#e8edff",
+     "i": 1.109
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.087,
+    "sat": 1.063,
+    "contrast": 1.055,
+    "temp": 0,
+    "shadows": "#151b35",
+    "highlights": "#ffffff",
+    "vignette": 0.158,
+    "bloom": 0.561,
+    "threshold": 0.77
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 F7 Led by the light",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 114.6,
+  "end_override": 120.86,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.712,
+     0.8,
+     2.509
+    ],
+    "look": [
+     -1.406,
+     0.953,
+     0.78
+    ],
+    "fov": 50,
+    "to": [
+     3.983,
+     0.8,
+     1.964
+    ],
+    "look2": [
+     0.865,
+     0.944,
+     0.235
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.998,
+      0.45,
+      0.07
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 F5 By His cradle we stand",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 120.86,
+  "end_override": 124.36,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.805,
+     0.9,
+     -1.848
+    ],
+    "look": [
+     2.007,
+     0.921,
+     -2.1
+    ],
+    "fov": 54
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.927,
+      0.45,
+      -0.375
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 F5 First look",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 124.36,
+  "end_override": 129.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.33,
+     0.95,
+     -2.705
+    ],
+    "look": [
+     2.88,
+     0.993,
+     -5.39
+    ],
+    "fov": 50
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.087,
+      0.45,
+      0.996
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 F4 Kai sees lanterns",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 129.7,
+  "end_override": 134,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.188,
+     0.85,
+     0.783
+    ],
+    "look": [
+     2.118,
+     0.953,
+     0.352
+    ],
+    "fov": 50
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.956,
+      0.45,
+      -0.292
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "29 F1 Light of a star",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 134,
+  "end_override": 138.54,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.831,
+     0.7,
+     3.05
+    ],
+    "look": [
+     1.686,
+     1.934,
+     0.203
+    ],
+    "fov": 58
+   },
+   "dof": 0.3,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.883,
+      0.45,
+      0.469
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 F7 The wise men come",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 138.54,
+  "end_override": 145.6,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.326,
+     1,
+     0.554
+    ],
+    "look": [
+     5.822,
+     1.045,
+     -0.415
+    ],
+    "fov": 54,
+    "to": [
+     -2.214,
+     1,
+     -1.062
+    ],
+    "look2": [
+     3.281,
+     1.023,
+     -2.031
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 F5 Into the grotto",
+  "line_from": 15,
+  "line_to": 16,
+  "start_override": 145.6,
+  "end_override": 152,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.545,
+     1.05,
+     -4.286
+    ],
+    "look": [
+     4.236,
+     1.306,
+     -1.947
+    ],
+    "fov": 56,
+    "to": [
+     0.788,
+     1.05,
+     -6.821
+    ],
+    "look2": [
+     3.478,
+     1.308,
+     -4.482
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.961,
+      0.45,
+      -0.276
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "32 F6 The lowly manger",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 152,
+  "end_override": 155.36,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.794,
+     0.9,
+     -2.66
+    ],
+    "look": [
+     4.237,
+     0.951,
+     -4.569
+    ],
+    "fov": 52
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.454,
+      0.45,
+      0.891
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "33 F4 Myrrh",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 155.36,
+  "end_override": 157.8,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.141,
+     0.95,
+     -2.243
+    ],
+    "look": [
+     3.943,
+     0.628,
+     -5.238
+    ],
+    "fov": 50
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.174,
+      0.45,
+      0.985
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "34 F4 Frankincense and gold",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 157.8,
+  "end_override": 161.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.672,
+     1,
+     -2.171
+    ],
+    "look": [
+     4.031,
+     0.633,
+     -4.958
+    ],
+    "fov": 52
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      -0.017,
+      0.45,
+      1
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "35 F4 Born to be our friend",
+  "line_from": 17,
+  "line_to": 18,
+  "start_override": 161.7,
+  "end_override": 164.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.916,
+     0.95,
+     -1.718
+    ],
+    "look": [
+     2.916,
+     0.627,
+     -4.818
+    ],
+    "fov": 48
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c4d0ee",
+     "ground": "#3e4258",
+     "i": 0.55
+    },
+    "sun": {
+     "color": "#f2f6ff",
+     "i": 2.2,
+     "pos": [
+      0.423,
+      0.45,
+      0.906
+     ]
+    },
+    "rim": {
+     "color": "#d0dcff",
+     "i": 0.85
+    },
+    "env": 0.35,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.05,
+    "sat": 1.1,
+    "contrast": 1.07,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.18,
+    "bloom": 0.45,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "36 F8 He knows our need",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 164.7,
+  "end_override": 168,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.022,
+     0.75,
+     -1.637
+    ],
+    "look": [
+     2.472,
+     0.667,
+     -4.322
+    ],
+    "fov": 46,
+    "to": [
+     3.929,
+     0.745,
+     -1.798
+    ],
+    "look2": [
+     2.472,
+     0.667,
+     -4.322
+    ]
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "37 F3 Mama sings our need",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 168,
+  "end_override": 171.46,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.751,
+     1,
+     -3.39
+    ],
+    "look": [
+     1.771,
+     1.287,
+     -4.245
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.988,
+      0.45,
+      -0.156
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "38 F4 To our weakness",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 171.46,
+  "end_override": 177.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.424,
+     0.8,
+     -1.397
+    ],
+    "look": [
+     2.469,
+     0.653,
+     -4.318
+    ],
+    "fov": 50,
+    "to": [
+     0.101,
+     0.8,
+     -2.086
+    ],
+    "look2": [
+     2.145,
+     0.639,
+     -5.006
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      -0.174,
+      0.45,
+      0.985
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "39 F4 Kai climbs",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 177.7,
+  "end_override": 180.66,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.725,
+     0.85,
+     -6.605
+    ],
+    "look": [
+     2.385,
+     0.931,
+     -4.571
+    ],
+    "fov": 50
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.407,
+      0.45,
+      -0.914
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "40 F4 Behold your King",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 180.66,
+  "end_override": 184,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.048,
+     0.95,
+     -1.834
+    ],
+    "look": [
+     2.902,
+     0.597,
+     -4.814
+    ],
+    "fov": 48
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.156,
+      0.45,
+      0.988
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "41 F5 King under the star",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 184,
+  "end_override": 187.58,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.5,
+     0.8,
+     -4.097
+    ],
+    "look": [
+     2.587,
+     1.059,
+     -5.157
+    ],
+    "fov": 56
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.996,
+      0.45,
+      -0.087
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 F6 Lowly bend",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 187.58,
+  "end_override": 192.84,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.084,
+     0.85,
+     -6.276
+    ],
+    "look": [
+     3.29,
+     0.956,
+     -4.743
+    ],
+    "fov": 56
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.682,
+      0.45,
+      -0.731
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 F4 The baby coos",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 192.84,
+  "end_override": 196.46,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.661,
+     0.95,
+     -2.405
+    ],
+    "look": [
+     2.601,
+     0.797,
+     -5.318
+    ],
+    "fov": 48
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.707,
+      0.45,
+      0.707
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "44 F5 Behold",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 196.46,
+  "end_override": 201.48,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.279,
+     1.25,
+     -5.265
+    ],
+    "look": [
+     2.717,
+     0.993,
+     -5.141
+    ],
+    "fov": 52
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.891,
+      0.45,
+      -0.454
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 F4 Flower for the baby",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 201.48,
+  "end_override": 205.6,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.095,
+     0.95,
+     -1.961
+    ],
+    "look": [
+     2.785,
+     0.598,
+     -4.771
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.766,
+      0.45,
+      0.643
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "46 F4 Into her arms",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 205.6,
+  "end_override": 209,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.874,
+     0.8,
+     -5.996
+    ],
+    "look": [
+     2.112,
+     0.943,
+     -4.588
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d8e0f8",
+     "ground": "#46495e",
+     "i": 0.7
+    },
+    "sun": {
+     "color": "#f8f9ff",
+     "i": 2.5,
+     "pos": [
+      0.616,
+      0.45,
+      -0.788
+     ]
+    },
+    "rim": {
+     "color": "#f4f6ff",
+     "i": 1.2
+    },
+    "env": 0.4,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.12,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#161c36",
+    "highlights": "#ffffff",
+    "vignette": 0.14,
+    "bloom": 0.6,
+    "threshold": 0.76
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "47 F8 Mira sees Tobi",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 209,
+  "end_override": 211.12,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.417,
+     0.85,
+     -2.553
+    ],
+    "look": [
+     1.867,
+     0.689,
+     -5.238
+    ],
+    "fov": 46
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#d4dcf5",
+     "ground": "#44475c",
+     "i": 0.643
+    },
+    "sun": {
+     "color": "#f6f8ff",
+     "i": 2.385,
+     "pos": [
+      0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#ecf0ff",
+     "i": 1.057
+    },
+    "env": 0.371,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.083,
+    "sat": 1.103,
+    "contrast": 1.054,
+    "temp": 0,
+    "shadows": "#151b35",
+    "highlights": "#ffffff",
+    "vignette": 0.157,
+    "bloom": 0.543,
+    "threshold": 0.771
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "48 F7 Truly He taught us",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 211.12,
+  "end_override": 215.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.556,
+     0.9,
+     -3.268
+    ],
+    "look": [
+     1.871,
+     0.973,
+     -4.818
+    ],
+    "fov": 52,
+    "to": [
+     4.287,
+     0.9,
+     -2.463
+    ],
+    "look2": [
+     1.603,
+     0.988,
+     -4.013
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.996,
+      0.45,
+      0.087
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "49 F3 To love one another",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 215.7,
+  "end_override": 219.8,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.478,
+     0.95,
+     -0.562
+    ],
+    "look": [
+     1.915,
+     0.951,
+     -3.766
+    ],
+    "fov": 48,
+    "to": [
+     2.884,
+     0.95,
+     0.334
+    ],
+    "look2": [
+     1.321,
+     0.934,
+     -2.87
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.777,
+      0.45,
+      0.629
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "50 F4 His law is love",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 219.8,
+  "end_override": 224.9,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.472,
+     0.75,
+     1.186
+    ],
+    "look": [
+     0.202,
+     0.655,
+     -1.902
+    ],
+    "fov": 50
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.5,
+      0.45,
+      0.866
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "51 F4 His gospel is peace",
+  "line_from": 25,
+  "line_to": 25,
+  "start_override": 224.9,
+  "end_override": 228.22,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.812,
+     0.7,
+     1.366
+    ],
+    "look": [
+     0.248,
+     0.654,
+     -1.547
+    ],
+    "fov": 48
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.087,
+      0.45,
+      0.996
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "52 F4 Chains shall He break",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 228.22,
+  "end_override": 232.3,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.886,
+     0.95,
+     -1.311
+    ],
+    "look": [
+     -0.625,
+     0.953,
+     -1.93
+    ],
+    "fov": 52
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.966,
+      0.45,
+      -0.259
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "53 F5 The slave is our brother",
+  "line_from": 26,
+  "line_to": 26,
+  "start_override": 232.3,
+  "end_override": 237.08,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.747,
+     1.15,
+     -1.365
+    ],
+    "look": [
+     -0.329,
+     0.95,
+     -1.722
+    ],
+    "fov": 54
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.5
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.1,
+     "pos": [
+      0.94,
+      0.45,
+      -0.342
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "54 F7 In His name",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 237.08,
+  "end_override": 245.56,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.078,
+     0.95,
+     -1.436
+    ],
+    "look": [
+     -0.008,
+     0.831,
+     -1.65
+    ],
+    "fov": 54,
+    "to": [
+     5.236,
+     0.95,
+     -4.003
+    ],
+    "look2": [
+     1.15,
+     0.945,
+     -4.217
+    ],
+    "linear": true
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.512
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.124,
+     "pos": [
+      0.927,
+      0.45,
+      -0.375
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "55 F4 Sweet hymns of joy",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 245.56,
+  "end_override": 248.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.021,
+     0.85,
+     -2.815
+    ],
+    "look": [
+     2.336,
+     0.618,
+     -4.365
+    ],
+    "fov": 50,
+    "to": [
+     5.211,
+     0.85,
+     -3.29
+    ],
+    "look2": [
+     2.526,
+     0.627,
+     -4.84
+    ],
+    "linear": true
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.554
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.208,
+     "pos": [
+      0.996,
+      0.45,
+      0.087
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "56 F8 Tobi sees the baby",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 248.7,
+  "end_override": 252.5,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.411,
+     0.9,
+     -1.757
+    ],
+    "look": [
+     2.896,
+     0.642,
+     -4.819
+    ],
+    "fov": 48
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.585
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.27,
+     "pos": [
+      0.276,
+      0.45,
+      0.961
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "57 F5 Grateful chorus raise we",
+  "line_from": 28,
+  "line_to": 29,
+  "start_override": 252.5,
+  "end_override": 256,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.402,
+     0.9,
+     -1.37
+    ],
+    "look": [
+     1.62,
+     0.952,
+     -4.457
+    ],
+    "fov": 52,
+    "to": [
+     3.402,
+     1.2,
+     -1.37
+    ],
+    "look2": [
+     1.62,
+     0.952,
+     -4.457
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.616
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.331,
+     "pos": [
+      0.819,
+      0.45,
+      0.574
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "58 F5 Praise His holy name",
+  "line_from": 29,
+  "line_to": 29,
+  "start_override": 256,
+  "end_override": 262.96,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.949,
+     1,
+     -2.449
+    ],
+    "look": [
+     3.771,
+     1.186,
+     -4.957
+    ],
+    "fov": 56
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#c8d0ee",
+     "ground": "#3e4258",
+     "i": 0.646
+    },
+    "sun": {
+     "color": "#f2f5ff",
+     "i": 2.391,
+     "pos": [
+      -0.191,
+      0.45,
+      0.982
+     ]
+    },
+    "rim": {
+     "color": "#d6e0ff",
+     "i": 0.7
+    },
+    "env": 0.3,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.04,
+    "sat": 1.06,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#141a33",
+    "highlights": "#ffffff",
+    "vignette": 0.2,
+    "bloom": 0.4,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "59 F5 Christ is the Lord",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 262.96,
+  "end_override": 269.7,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.729,
+     0.75,
+     -0.172
+    ],
+    "look": [
+     2.305,
+     0.953,
+     -4.545
+    ],
+    "fov": 58,
+    "to": [
+     4.729,
+     1,
+     -0.172
+    ],
+    "look2": [
+     2.305,
+     0.953,
+     -4.545
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.809,
+      0.45,
+      0.588
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "60 F8 Children laugh",
+  "line_from": 30,
+  "line_to": 30,
+  "start_override": 269.7,
+  "end_override": 272.58,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.702,
+     0.75,
+     -1.77
+    ],
+    "look": [
+     2.196,
+     0.669,
+     -5.001
+    ],
+    "fov": 50
+   },
+   "dof": 1,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.766,
+      0.45,
+      0.643
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false,
+    "ao": 0.3
+   }
+  }
+ },
+ {
+  "title": "61 F5 O praise His name",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 272.58,
+  "end_override": 277.12,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.733,
+     0.7,
+     -1.891
+    ],
+    "look": [
+     1.955,
+     0.954,
+     -4.431
+    ],
+    "fov": 54
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.866,
+      0.45,
+      0.5
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "62 F5 Power and glory",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 277.12,
+  "end_override": 284,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.091,
+     0.8,
+     -0.626
+    ],
+    "look": [
+     2.295,
+     1.021,
+     -4.771
+    ],
+    "fov": 56,
+    "to": [
+     5.315,
+     0.782,
+     -0.294
+    ],
+    "look2": [
+     2.295,
+     1.021,
+     -4.771
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.857,
+      0.45,
+      0.515
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "63 F5 Evermore proclaim",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 284,
+  "end_override": 291,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.451,
+     1.1,
+     -1.048
+    ],
+    "look": [
+     3.192,
+     1.195,
+     -4.535
+    ],
+    "fov": 56,
+    "to": [
+     2.451,
+     1.4,
+     -1.048
+    ],
+    "look2": [
+     3.192,
+     1.195,
+     -4.535
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.225,
+      0.45,
+      0.974
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "64 F5 Glory tableau",
+  "line_from": 32,
+  "line_to": 33,
+  "start_override": 291,
+  "end_override": 297,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.79,
+     0.9,
+     -5.959
+    ],
+    "look": [
+     2.503,
+     1.003,
+     -4.97
+    ],
+    "fov": 56,
+    "to": [
+     6.619,
+     0.904,
+     -5.919
+    ],
+    "look2": [
+     2.503,
+     1.003,
+     -4.97
+    ]
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.788,
+      0.45,
+      -0.616
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "65 F5 Under the star",
+  "line_from": 33,
+  "line_to": 33,
+  "start_override": 297,
+  "end_override": 310,
+  "setting": {
+   "holy65": true,
+   "motionKey": "ep65-o-holy-night"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.925,
+     1,
+     0.139
+    ],
+    "look": [
+     3.38,
+     1.003,
+     -4.937
+    ],
+    "fov": 58
+   },
+   "dof": 0.5,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#eef2ff",
+     "ground": "#6a6e7e",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#ffffff",
+     "i": 2.7,
+     "pos": [
+      0.156,
+      0.45,
+      0.988
+     ]
+    },
+    "rim": {
+     "color": "#ffffff",
+     "i": 1.1
+    },
+    "env": 0.55,
+    "bg": "#232A5C"
+   },
+   "grade": {
+    "exposure": 1.1,
+    "sat": 1.1,
+    "contrast": 1.06,
+    "temp": 0,
+    "shadows": "#1e2438",
+    "highlights": "#ffffff",
+    "vignette": 0.12,
+    "bloom": 0.5,
+    "threshold": 0.8
+   },
+   "hq": {
+    "env": false
+   }
+  }
+ }
+]

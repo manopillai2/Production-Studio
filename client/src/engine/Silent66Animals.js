@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { Actor } from './Roof45Rig.js';
 import { Sheep63Animal } from './Sheep63Animal.js';
 import { posePet, PetPath, Doves61 } from './Manger61Pets.js';
+import { hayMound, HAY_BED } from './Silent66Tex.js';
 
 const { max, min, sin, cos, PI, atan2, hypot } = Math;
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
@@ -16,26 +17,38 @@ const D = PI / 180;
 // ------------------------------------------------------------------ Hazel
 const DONKEY = [-3.0, -1.9, 100];
 /** joint pitch (rad, + = the limb below swings back) of the lying donkey: forelegs folded under the chest, hind legs under the hips */
-const LIE = { FrontUp: -0.75, FrontLo: -0.55, FrontCan: 2.55, FrontHoof: 0.15, RearThigh: -1.15, RearShin: 1.85, RearCan: -1.7, RearHoof: 0.5 };
+const LIE = { FrontUp: -1.05, FrontLo: -0.74, FrontCan: 2.55, FrontHoof: 0.15, RearThigh: -1.11, RearShin: 2.75, RearCan: -0.87, RearHoof: 0.5 };
 class Donkey {
-  constructor(scene, ground) {
+  constructor(scene, ground, bedRoot) {
     this.A = new Actor(scene, 'hazel'); this.holder = this.A.holder; this.ground = ground; this.holder.scale.setScalar(0.92);
-    this.pose(0); // the body is set down on the floor: lowest point of the folded pose
-    let low = 9; const p = V(); this.holder.updateMatrixWorld(true);
-    this.holder.traverse((o) => { if (!o.isSkinnedMesh) return; o.skeleton.update(); const n = o.geometry.attributes.position.count; const step = max(1, Math.floor(n / 1500)); for (let i = 0; i < n; i += step) { o.getVertexPosition(i, p).applyMatrix4(o.matrixWorld); low = min(low, p.y); } });
-    this.drop = low < 9 ? low - ground(DONKEY[0], DONKEY[1]) : 0; this.pose(0);
+    // she rests on the hay bed: seated by the underside of her barrel (not by a hoof or the tail), 2 cm into the hay
+    this.drop = 0; this.pose(0); const skin = this.skin();
+    let belly = 9; for (const q of skin) if (q.body) belly = min(belly, q.y);
+    this.drop = belly - ground(DONKEY[0], DONKEY[1]) - (HAY_BED.h - 0.02); this.pose(0);
+    // the bed is shaped round her: pressed under the body, bunched up against it
+    const C = 0.025, under = new Map(); const key = (x, z) => `${Math.floor(x / C)},${Math.floor(z / C)}`;
+    for (const q of this.skin()) { const k = key(q.x, q.z); if (!under.has(k) || q.y < under.get(k)) under.set(k, q.y); }
+    const over = (x, z) => { let y = under.get(key(x, z)) ?? null; if (y != null) return y; for (const dx of [-C, 0, C]) for (const dz of [-C, 0, C]) { const v = under.get(key(x + dx, z + dz)); if (v != null && (y == null || v < y)) y = v; } return y; };
+    this.bed = hayMound({ ...HAY_BED, seed: 6741, n: 1100, over, name: 'silent66_hayBed' }); bedRoot.add(this.bed.group);
+  }
+  /** posed skin points in the world; body = the barrel (hips, spine, chest) */
+  skin() {
+    const out = []; const p = V(); this.holder.updateMatrixWorld(true);
+    this.holder.traverse((o) => { if (!o.isSkinnedMesh) return; o.skeleton.update(); const si = o.geometry.attributes.skinIndex, sw = o.geometry.attributes.skinWeight;
+      for (let i = 0; i < o.geometry.attributes.position.count; i++) { let k = 0; for (let j = 1; j < 4; j++) if (sw.getComponent(i, j) > sw.getComponent(i, k)) k = j; o.getVertexPosition(i, p).applyMatrix4(o.matrixWorld); out.push({ x: p.x, y: p.y, z: p.z, body: /^(Hips|Spine|Chest)/.test(o.skeleton.bones[si.getComponent(i, k)].name) }); } });
+    return out;
   }
   pose(t) {
     const [x, z, h] = DONKEY; const A = this.A; A.place(V(x, this.ground(x, z) - (this.drop || 0), z), h * D, 0, 0.92);
     for (const [bone, a] of Object.entries(LIE)) for (const [s, m] of [['L', 1], ['R', -1]]) if (A.b[bone + s]) A.turn(bone + s, a + (bone.startsWith('Front') ? 0.04 * m : 0.06 * m), 0, /Thigh|Up/.test(bone) ? m * 0.1 : 0);
     // head: up and watching; lifts toward Glory 20.5; head down to sleep at 44; a nose-down look at the baby 123-126
-    const look = win(t, 20.5, 24.5, 1.0, 1.5); const down = mj((t - 44) / 2.2) * (1 - mj((t - 99) / 0.1));
-    const sleepy = win(t, 147, 200, 2, 1); const nose = win(t, 123.2, 126.8, 1.2, 1.4);
+    const look = win(t, 26.6, 30.6, 1.0, 1.2); const down = mj((t - 40.6) / 2.2) * (1 - mj((t - 99) / 0.1));
+    const sleepy = win(t, 147, 200, 2, 1); const nose = win(t, 119.2, 122.6, 1.0, 1.2);
     A.turn('Neck', 0.1 + 0.55 * down - 0.12 * look + 0.22 * nose + 0.3 * sleepy + 0.015 * sin(t * 1.1), 0.3 * look + 0.12 * sin(t * 0.21), 0);
     A.turn('Head', 0.05 + 0.35 * down + 0.15 * nose, 0.18 * look, 0.05 * sin(t * 0.33));
     const flick = (c) => win(t, c, c + 0.1, 0.08, 0.25);
     A.turn('EarL', 0, 0, 0.35 * (flick(3.1) + flick(30.6) + flick(66) + flick(101) + flick(133.9)) + 0.04 * sin(t * 0.7)); A.turn('EarR', 0, 0, -0.3 * (flick(18.7) + flick(33.4) + flick(117.4) + flick(139)) - 0.04 * sin(t * 0.9));
-    A.turn('Tail1', 0, 0.18 * sin(t * 0.8) * win(t, 30, 37, 1, 1), 0);
+    A.turn('Tail1', 0.6, 0.18 * sin(t * 0.8) * win(t, 30, 37, 1, 1), 0); A.turn('Tail4', 0.35, 0, 0); // the tail lies curled on the hay
     const blink = (((t + 1.3) % 4.7) < 0.22 ? 1 : 0); const shut = max(blink, down * 0.95, sleepy * 0.7, 0.55 * win(t, 30.5, 36, 0.6, 0.6));
     for (const m of A.morphs) { const d = m.morphTargetDictionary, I = m.morphTargetInfluences; if ('blinkL' in d) I[d.blinkL] = shut; if ('blinkR' in d) I[d.blinkR] = shut; if ('breathe' in d) I[d.breathe] = 0.5 - 0.5 * cos(2 * PI * t / 3.6); }
     this.holder.updateMatrixWorld(true);
@@ -73,9 +86,9 @@ class Doves66 extends Doves61 {
 export class Silent66Animals {
   static async create({ load, ground }) {
     const s = new Silent66Animals(); s.ground = ground; s.group = new THREE.Group(); s.group.name = 'silent66_animals';
-    s.donkey = new Donkey(await load('episode-66-cast/j/hazel'), ground); s.group.add(s.donkey.holder);
+    const bedRoot = new THREE.Group(); s.donkey = new Donkey(await load('episode-66-cast/j/hazel'), ground, bedRoot); s.group.add(s.donkey.holder, bedRoot);
     s.lamb = await Sheep63Animal.create('lamb', load, { seedOff: 3 }); s.group.add(s.lamb.group);
-    s.ewes = []; for (const [x, z, h] of [[16.6, -20.5, -80], [17.3, -21.7, -40], [11.0, -20.6, 70]]) { const e = await Sheep63Animal.create('flock', load, { seedOff: s.ewes.length * 11 + 5 }); e.at = [x, z, h]; s.ewes.push(e); s.group.add(e.group); }
+    s.ewes = []; for (const [x, z, h] of [[16.6, -20.5, -80], [17.3, -21.7, -40], [9.2, -24.2, 70]]) { const e = await Sheep63Animal.create('flock', load, { seedOff: s.ewes.length * 11 + 5 }); e.at = [x, z, h]; s.ewes.push(e); s.group.add(e.group); }
     s.dog = new Actor(await load('episode-61-cast/pup2'), 'biscuit'); s.group.add(s.dog.holder);
     s.doves = new Doves66(); s.group.add(s.doves.group);
     return s;
@@ -88,7 +101,7 @@ export class Silent66Animals {
     const L = track(LAMB.start, LAMB.segs, t); const lambDown = max(1 - mj((t - 80.6) / 1.4), mj((t - 110.6) / 2.0));
     this.lamb.setState({ x: L.x, z: L.z, heading: L.heading, speed: L.speed, walk: L.dist, gait: 'walk', ground: under(L.x, L.z), look: null, rest: lambDown, eyes: t < 80 ? win(t, 53.5, 80, 0.8, 1) * 0.9 : t > 126 && t < 133 ? 0.3 : t > 112 ? 0.6 : 1, flickAt: t > 3.1 && t < 6 ? 3.1 : 66.5 });
     this.lamb.pose63(t, {});
-    this.ewes.forEach((e, i) => { const [x, z, h] = e.at; const up = i === 2 ? win(t, 88, 91.5, 0.8, 1) : 0; e.setState({ x, z, heading: h * D, speed: 0, walk: 0, ground: under(x, z), rest: 1, eyes: max(up, win(t, 59.5, 76, 0.6, 2) * 0.8), headDip: null }); e.pose63(t, {}); });
+    this.ewes.forEach((e, i) => { const [x, z, h] = e.at; const up = i === 2 ? win(t, 88, 91.5, 0.8, 1) : 0; e.setState({ x, z, heading: h * D, speed: 0, walk: 0, ground: under(x, z), look: t > 59.3 && t < 63.6 ? V(13.9, 3.9, -19.7) : null, rest: 1, eyes: max(up, win(t, 59.5, 76, 0.6, 2) * 0.8), headDip: null }); e.pose63(t, {}); });
     const B = track(BISCUIT.start, BISCUIT.segs, t); const lie = max(1 - mj((t - 80.6) / 0.9), mj((t - 110.8) / 1.8));
     const sky = V(-30, 18, 4); const k = clamp(B.speed / 0.15);
     let walk = null;

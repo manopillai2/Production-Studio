@@ -312,10 +312,10 @@ export function lump(r, detail, sc, seed, colorFn, amp = 0.16) {
   g.setAttribute('color', new THREE.BufferAttribute(a, 3)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(P.count * 2), 2)); return g;
 }
 /** thin straw/hay strands scattered by `place(R) -> [x,y,z,len,ax,ay,az]`, pale golden, vertex-coloured */
-export function strands(n, seed, place, r = 0.0045) {
+export function strands(n, seed, place, r = 0.0045, pal = ['#c2b488', '#e4dab8', '#9a8e68']) {
   const R = rnd(seed); const list = []; const base = new THREE.CylinderGeometry(r, r * 0.6, 1, 3, 1); const q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), e = new THREE.Euler(); const m = new THREE.Matrix4();
   for (let i = 0; i < n; i++) {
-    const [x, y, z, len, rx, ry, rz] = place(R); const g = base.clone(); const t = R(); const c = col('#c2b488').lerp(col('#e4dab8'), t).lerp(col('#9a8e68'), R() * 0.3);
+    const [x, y, z, len, rx, ry, rz] = place(R); const g = base.clone(); const t = R(); const c = col(pal[0]).lerp(col(pal[1]), t).lerp(col(pal[2]), R() * 0.3);
     e.set(rx, ry, rz); q.setFromEuler(e); s.set(1, len * (0.7 + R() * 0.6), 1); p.set(x, y, z); m.compose(p, q, s); g.applyMatrix4(m);
     const cnt = g.attributes.position.count; const a = new Float32Array(cnt * 3); for (let k = 0; k < cnt; k++) a.set([c.r, c.g, c.b], k * 3); g.setAttribute('color', new THREE.BufferAttribute(a, 3)); list.push(g.toNonIndexed());
   }
@@ -430,4 +430,51 @@ export function limestoneTex(seed = 661) {
     for (let i = 0; i < 34; i++) { let x = R() * w, y = R() * h; c.strokeStyle = `rgba(96,88,78,${0.14 + R() * 0.2})`; c.lineWidth = 0.8 + R() * 1.2; const pts = [[x, y]]; for (let k = 0; k < 6; k++) { x += 6 + R() * 16; y += (R() - 0.5) * 12; pts.push([x, y]); } wrap(c, w, h, () => { c.beginPath(); pts.forEach(([a, b], n) => (n ? c.lineTo(a, b) : c.moveTo(a, b))); c.stroke(); }); }
     speckle(c, w, h, R, 3600, 'rgba(80,74,66,0.16)', 'rgba(255,255,250,0.2)');
   });
+}
+
+/** natural cave rock: noise blotches, pores and cracks running every way, no bedding bands; near white, the vertex colour gives the stone its hue. One tile = 1 m, tileable. */
+export function caveRockTex(seed = 667) {
+  return make(512, 512, (c, w, h) => {
+    const R = rnd(seed); c.fillStyle = '#dedad2'; c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 240; i++) { const x = R() * w, y = R() * h, r = 10 + R() ** 2 * 70; const g = c.createRadialGradient(x, y, 1, x, y, r); g.addColorStop(0, R() < 0.55 ? `rgba(88,76,62,${0.12 + R() * 0.2})` : `rgba(255,250,238,${0.16 + R() * 0.24})`); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; wrap(c, w, h, () => c.fillRect(x - r, y - r, r * 2, r * 2)); }
+    for (let i = 0; i < 46; i++) { let x = R() * w, y = R() * h, a = R() * PI * 2; const pts = [[x, y]]; for (let k = 0; k < 5; k++) { a += (R() - 0.5) * 1.5; x += cos(a) * (6 + R() * 14); y += sin(a) * (6 + R() * 14); pts.push([x, y]); } c.strokeStyle = `rgba(66,56,46,${0.2 + R() * 0.3})`; c.lineWidth = 0.7 + R() * 1.6; wrap(c, w, h, () => { c.beginPath(); pts.forEach(([p, q], n) => (n ? c.lineTo(p, q) : c.moveTo(p, q))); c.stroke(); }); }
+    speckle(c, w, h, R, 6500, 'rgba(60,50,40,0.22)', 'rgba(255,252,242,0.22)');
+  });
+}
+
+// ---------------------------------------------------------------- farm hay: soft lumpy mounds covered with strands lying along the surface
+export const HAY_BED = { x: -3.05, z: -1.9, rx: 0.8, rz: 0.55, h: 0.2 };
+export const HAY_PAL = ['#C9A963', '#E2CB8A', '#A88A52'];
+const HAY_M = new THREE.MeshStandardMaterial({ color: '#F2D795', roughness: 1, side: THREE.DoubleSide });
+/**
+ * one mound on the floor (y 0): centre (x, z), half sizes rx / rz, height h, n strands of length len.
+ * over(x, z) (optional) = underside height of a body lying on it: the hay is pressed down under it and bunches up against it.
+ * returns { group, top(x, z) }
+ */
+export function hayMound({ x, z, rx, rz, h, seed, n = 500, len = 0.14, over = null, name = 'silent66_haymound' }) {
+  HAY_M.map ||= hayTex();
+  const R = rnd(seed); const ph = [R() * 6, R() * 6, R() * 6];
+  const rim = (a) => 1 + 0.07 * sin(a * 3 + ph[0]) + 0.05 * sin(a * 7 + ph[1]);
+  const top = (px, pz) => {
+    const u = (px - x) / rx, v = (pz - z) / rz; const d = hypot(u, v) / rim(Math.atan2(v, u));
+    let y = d < 1 ? h * (1 - d * d) ** 0.6 * (1 + 0.1 * sin(px * 13 + ph[2]) * sin(pz * 11 + ph[0])) : 0;
+    if (over) { const b = over(px, pz); if (b != null && b - y < 0.2) y = max(0.012, min(b + 0.012, h + 0.16)); }
+    return y;
+  };
+  const group = new THREE.Group(); group.name = name;
+  const NR = 18, NA = 64, pos = [], uv = [], idx = [];
+  for (let i = 0; i <= NR; i++) for (let k = 0; k <= NA; k++) { const a = k / NA * PI * 2, d = i / NR * rim(a); const px = x + cos(a) * d * rx, pz = z + sin(a) * d * rz; pos.push(px, i === NR ? 0.002 : max(0.004, top(px, pz)), pz); uv.push(px / 0.7, pz / 0.7); }
+  for (let i = 0; i < NR; i++) for (let k = 0; k < NA; k++) { const a = i * (NA + 1) + k, b = a + NA + 1; idx.push(a, a + 1, b, a + 1, b + 1, b); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
+  const core = new THREE.Mesh(g, HAY_M); core.receiveShadow = true; core.name = name + '_core'; group.add(core);
+  const q = new THREE.Quaternion(), e = new THREE.Euler(), UP = new THREE.Vector3(0, 1, 0), dir = new THREE.Vector3();
+  const st = new THREE.Mesh(strands(n, seed + 1, (r) => {
+    const a = r() * PI * 2, edge = r() < 0.22, d = edge ? 0.85 + r() * 0.3 : Math.sqrt(r()) * 0.95; const px = x + cos(a) * d * rx, pz = z + sin(a) * d * rz;
+    const az = edge ? Math.atan2(sin(a) * rz, cos(a) * rx) + (r() - 0.5) * 0.9 : r() * PI * 2; const l = len * (edge ? 1.25 : 1);
+    const dx = cos(az) * l / 2, dz = sin(az) * l / 2; const y0 = top(px - dx, pz - dz), y1 = top(px + dx, pz + dz);
+    dir.set(dx * 2, y1 - y0 + (r() - 0.5) * 0.03, dz * 2).normalize(); e.setFromQuaternion(q.setFromUnitVectors(UP, dir));
+    return [px, max(0.008, max(top(px, pz), (y0 + y1) / 2) + 0.003 + r() * 0.012), pz, l, e.x, e.y, e.z];
+  }, 0.0038, HAY_PAL), STRAW_M);
+  st.receiveShadow = true; st.name = name + '_straw'; group.add(st);
+  return { group, top };
 }

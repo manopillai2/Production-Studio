@@ -206,3 +206,12 @@ Stream FACE-GAZE (`client/src/engine/Manger61Gaze.js`, `Manger61Face.js`; log `p
 - **Cap the summed smile softly and add the drift AFTER the cap.** Story-mood peaks (0.85-1.0) plus a joyful preset reached 0.96-1.0. With a soft cap of 0.84 at 0.7 and the drift applied inside the cap, the drift was flattened and the face froze for 19-21 s (v1-validation frozen-face).
 - **Lip-sync:** keep closed lips on m/b/p: scale the jaw and vowels by 1 - 0.8 x (PP/0.42). Before, the jaw was open on 21 of 33 PP frames; after, on 6 of 136. Mouth-to-vocal lag stayed 33-50 ms early on every line (inside ITU 45 ms early / 125 ms late). No vocal stem exists, so the envelope is from the mix.
 - **Hair hidden under a covering is skinned to the Head bone only.** Ama's spring hair chain (Hair1-3, up to 50 % weight) is a candidate for pushing through her scarf. The 18-20 mm "through the scarf" readings were a measurement artefact (a far covering vertex at the edge). Test only against a covering vertex within 1.5 cm.
+
+
+## Ep 65 layered eyes, 20 Dec 2026
+
+A bigger iris on layered eyes can swallow the pupil; check the layer order with a ray test.
+
+## Ep 65 v2 layered eye decals, 20 Dec 2026
+
+Layered eye decals on a curved head need a per-layer order check (a ray from each upper-layer vertex must miss the layers below). The domes let the white cover 37% of the iris while the face-coverage check passed, because it excluded the eye parts.

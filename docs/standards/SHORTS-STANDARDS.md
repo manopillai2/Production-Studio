@@ -8,7 +8,7 @@ Rule order of the studio still holds: low-quality PREVIEW first (the v-numbered 
 - 3-5 unique Shorts per film (fewer if the film has less good material). Quality over quantity.
 - Pick: the catchiest chorus, the most-known lyrics, funny moments, cute character reactions, story beats. Each Short is a different experience (e.g. classic opening verse / chorus anthem / funny incident / energy / cosy finale).
 - Do not repeat the same lines or the same shots in two Shorts.
-- Length 15-30 s, chosen by content (a chorus that repeats = about 25 s; a one-liner gag may be 12-15 s).
+- Length follows the interesting portion (user, 22 Dec 2026, overrides the old 15-30 s): as long as the best moment needs, whole verses and whole actions, never cut a build, a countdown or a reaction short; Shorts need not match in length. Practical limit 60 s. Start on a phrase boundary; an instrumental lead-in is fine when it shows the action.
 
 ## 2. Video quality and framing
 - Native 9:16, minimum 1080x1920 for final. Previews are 540x960 (preview size cap in `shorts-vertical.mjs`).

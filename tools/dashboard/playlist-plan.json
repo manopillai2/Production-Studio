@@ -1,0 +1,88 @@
+{
+  "_note": "Playlist strategy from the user, 20 Dec 2026. Silent Night, Ringa Ringa Little Roses and the 'Christmas Shorts for Kids' playlist are intentionally left out (user instruction). Video IDs are the verified IDs from the dashboard YouTube sync; O Holy Night Pp3uu6UQYVs was confirmed by the user.",
+  "songs": {
+    "Jingle Bells": "tbrOY0pQV8U",
+    "The Twelve Days of Christmas": "jG0Q5Ouh-V0",
+    "We Wish You a Merry Christmas": "6GJZHdky94E",
+    "O Holy Night": "Pp3uu6UQYVs",
+    "Up on the Housetop": "3r7wR8LEtoE",
+    "Away in a Manger": "8SkwKNXcI0Q",
+    "Joy to the World": "WPQyki9NEjg",
+    "Deck the Halls": "wnlB-GzF17E",
+    "Jolly Old Saint Nicholas": "tVM07dHvR6w",
+    "We Three Kings": "PxMx5c6hjwM",
+    "Where Is Santa?": "c6FCUOhA7Hk",
+    "Little Bunny, Little Robin": "EgsnXXgiPak",
+    "What's Beneath the Christmas Tree?": "AEv7Hs11TqE",
+    "Ring Your Little Bells": "QVcPRwqEQIg",
+    "Little by Little, Watch It Glow": "zxtrUafYUX4",
+    "Old MacDonald Had a Farm": "l_NHUy-J2zA",
+    "Baa Baa Black Sheep": "GmRZPIQ24nA",
+    "Twinkle Twinkle Little Star": "UxswBP9O1Tk",
+    "My Little Home": "zqtjbJJt2kw"
+  },
+  "playlists": [
+    {
+      "key": "christmas-songs",
+      "mode": "update",
+      "playlistId": "PLSGv6YOSuefg",
+      "findTitles": ["Christmas Songs for Kids 🎄 | Christmas in the Meadow | Bunny Meadow", "Christmas in the Meadow"],
+      "title": "Christmas Songs for Kids 🎄 | Christmas in the Meadow | Bunny Meadow",
+      "description": null,
+      "songs": ["Jingle Bells", "The Twelve Days of Christmas", "We Wish You a Merry Christmas", "O Holy Night", "Up on the Housetop", "Away in a Manger", "Joy to the World", "Deck the Halls", "Jolly Old Saint Nicholas", "We Three Kings", "Where Is Santa?", "Little Bunny, Little Robin", "What's Beneath the Christmas Tree?", "Ring Your Little Bells", "Little by Little, Watch It Glow"]
+    },
+    {
+      "key": "educational",
+      "mode": "update",
+      "playlistId": "PLay_mCDdq0Ig",
+      "findTitles": ["Kids Learning", "Educational Songs for Toddlers | Learn Animals, Colours, Numbers & More"],
+      "title": "Educational Songs for Toddlers | Learn Animals, Colours, Numbers & More",
+      "description": "Make learning fun with Bunny Meadow! Discover farm animals and their sounds, colours, numbers, everyday objects and early vocabulary through colourful 3D animated educational songs. Enjoy engaging nursery rhymes and sing-along learning adventures for babies, toddlers and preschoolers.\n\nSubscribe to Bunny Meadow for more educational songs, nursery rhymes and fun learning adventures!\n\n#EducationalSongs #LearningSongsForToddlers #NurseryRhymes #BunnyMeadow",
+      "songs": ["Old MacDonald Had a Farm", "Baa Baa Black Sheep", "The Twelve Days of Christmas", "My Little Home"]
+    },
+    {
+      "key": "christian",
+      "mode": "create",
+      "findTitles": ["Christian Christmas Songs for Kids ✨ | Baby Jesus, Nativity & Christmas Carols"],
+      "title": "Christian Christmas Songs for Kids ✨ | Baby Jesus, Nativity & Christmas Carols",
+      "description": "Celebrate the birth of Jesus with beautiful Christian Christmas songs and traditional nativity carols for babies, toddlers and preschoolers. Enjoy peaceful music, colourful 3D animation and heartwarming Christmas stories featuring Mary, Joseph, baby Jesus, shepherds and the three wise men.\n\nPerfect for Christian families, Sunday school, Advent and family Christmas celebrations.\n\n#ChristianChristmasSongs #NativitySongs #ChristmasCarols #BunnyMeadow",
+      "songs": ["Away in a Manger", "O Holy Night", "We Three Kings", "Joy to the World"],
+      "omitted": ["Silent Night (not published; user said ignore for now)"]
+    },
+    {
+      "key": "christmas-lullabies",
+      "mode": "create",
+      "findTitles": ["Christmas Lullabies for Babies & Kids 🌙 | Peaceful Bedtime Christmas Songs"],
+      "title": "Christmas Lullabies for Babies & Kids 🌙 | Peaceful Bedtime Christmas Songs",
+      "description": "Enjoy peaceful Christmas lullabies from Bunny Meadow, featuring gentle melodies, comforting nativity stories and cosy animated nighttime scenes. Relax together with Away in a Manger, O Holy Night and Silent Night during bedtime and quiet family moments.\n\n#ChristmasLullaby #BedtimeLullabies #ChristmasSongsForKids #BunnyMeadow",
+      "songs": ["Away in a Manger", "O Holy Night"],
+      "omitted": ["Silent Night (not published; user said ignore for now). The description still names Silent Night exactly as supplied; edit it when Silent Night is added."]
+    },
+    {
+      "key": "santa",
+      "mode": "create",
+      "findTitles": ["Santa Claus Songs for Kids 🎅 | Jingle Bells & Fun Christmas Songs"],
+      "title": "Santa Claus Songs for Kids 🎅 | Jingle Bells & Fun Christmas Songs",
+      "description": "Join Santa Claus and the Bunny Meadow friends for magical Christmas adventures! Sing along with Santa's sleigh, reindeer, Christmas presents and snowy winter fun in cheerful animated Christmas songs for babies, toddlers and preschoolers.\n\n#SantaClausSongs #JingleBells #ChristmasSongsForKids #BunnyMeadow",
+      "songs": ["Jingle Bells", "Where Is Santa?", "Up on the Housetop", "We Wish You a Merry Christmas", "Jolly Old Saint Nicholas"]
+    },
+    {
+      "key": "nursery",
+      "mode": "create",
+      "findTitles": ["Classic Nursery Rhymes & Kids Songs 🐰 | Baby & Toddler Sing-Along | Bunny Meadow"],
+      "title": "Classic Nursery Rhymes & Kids Songs 🐰 | Baby & Toddler Sing-Along | Bunny Meadow",
+      "description": "Sing, play and learn with Bunny Meadow's timeless nursery rhymes and children's songs! Enjoy colourful 3D animated adventures featuring adorable animals, friendly characters, memorable melodies and fun learning activities for babies, toddlers and preschoolers.\n\n#NurseryRhymes #KidsSongs #ToddlerSongs #BunnyMeadow",
+      "songs": ["Baa Baa Black Sheep", "Twinkle Twinkle Little Star", "Old MacDonald Had a Farm"],
+      "omitted": ["Ringa Ringa Little Roses (pending quality review; user said ignore)"]
+    },
+    {
+      "key": "bedtime",
+      "mode": "create",
+      "findTitles": ["Bedtime Lullabies for Babies & Toddlers 🌙 | Twinkle Twinkle & Gentle Sleep Songs"],
+      "title": "Bedtime Lullabies for Babies & Toddlers 🌙 | Twinkle Twinkle & Gentle Sleep Songs",
+      "description": "Wind down with Bunny Meadow's collection of gentle bedtime lullabies, comforting melodies and peaceful animated stories. Enjoy Twinkle Twinkle Little Star and beautiful Christmas lullabies for babies, toddlers and quiet family moments.\n\nDiscover cosy nighttime adventures, shining stars and soothing songs to enjoy together.\n\n#BedtimeLullabies #BabyLullabies #TwinkleTwinkleLittleStar #BunnyMeadow",
+      "songs": ["Twinkle Twinkle Little Star", "Away in a Manger", "O Holy Night"],
+      "omitted": ["Silent Night (not published; user said ignore for now)"]
+    }
+  ]
+}

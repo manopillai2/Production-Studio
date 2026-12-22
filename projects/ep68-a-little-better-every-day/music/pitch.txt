@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\manop\OneDrive\Desktop\Projects\Bunny Meadow\projects\ep67-a-little-better-every-day\music\pitch.py", line 4, in <module>
+    import numpy as np, librosa
+ModuleNotFoundError: No module named 'librosa'

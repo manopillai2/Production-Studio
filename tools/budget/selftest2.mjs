@@ -3,7 +3,7 @@ import { spawn, spawnSync, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'); const HERE = path.dirname(fileURLToPath(import.meta.url));
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'st2-')); const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const env = { ...process.env, TEMP: T, TMP: T, BUDGET_DIR: path.join(T, 'budget'), STORAGE_DIR: path.join(T, 'storage'), PROJECTS_DIR: path.join(T, 'projects'), BUDGET_FIRST_EP: '9000', LOCK_POLL_MS: '120', STUDIO_URL: 'http://127.0.0.1:9', STUDIO_NO_LOCK: '1' };
+const env = { ...process.env, TEMP: T, TMP: T, BUDGET_DIR: path.join(T, 'budget'), ORCH_LOG_DIR: path.join(T, 'orch'), STORAGE_DIR: path.join(T, 'storage'), PROJECTS_DIR: path.join(T, 'projects'), BUDGET_FIRST_EP: '9000', START_FIRST_EP: '999999', LOCK_POLL_MS: '120', STUDIO_URL: 'http://127.0.0.1:9', STUDIO_NO_LOCK: '1' };
 const node = (args, extra = {}) => spawnSync('node', args, { cwd: ROOT, env: { ...env, ...extra }, encoding: 'utf8' });
 const bud = (...a) => node(['tools/budget/budget.mjs', ...a]); const J = (ep) => JSON.parse(fs.readFileSync(path.join(env.BUDGET_DIR, `episode-${ep}.json`), 'utf8'));
 let fail = 0; const t = (n, ok, extra = '') => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${n}${ok ? '' : `  ${extra}`}`); if (!ok) fail++; };
@@ -17,7 +17,7 @@ t('episode >= scope is budgeted automatically (init skipped)', bud('verify', '90
 t('episodes 65 and 66 are never budgeted', bud('verify', '65').status === 1 && bud('verify', '66').status === 1 && !fs.existsSync(path.join(env.BUDGET_DIR, 'episode-65.json')) && !fs.existsSync(path.join(env.BUDGET_DIR, 'episode-66.json')));
 // single Opus handoff counting
 const d3 = mk('ep9003-x'); const c1 = node(['tools/orchestration/context.mjs', 'creative_director', d3, 'plan it', '--ep', '9003']); const c2 = node(['tools/orchestration/context.mjs', 'creative_director', d3, 'plan it again', '--ep', '9003']);
-t('first Opus handoff ok, second refused', c1.status === 0 && c2.status === 3 && J(9003).metrics.opusHandoffs === 1 && J(9003).counters.planning === 1, c2.stderr?.slice(0, 80));
+t('first Fable planning handoff ok, second refused (counted as Fable, not Opus)', c1.status === 0 && c2.status === 3 && J(9003).metrics.fableHandoffsPrepared === 1 && !J(9003).metrics.opusHandoffs && J(9003).counters.planning === 1, c2.stderr?.slice(0, 80));
 t('--no-count (later pass of a --multi plan) is not counted again', node(['tools/orchestration/context.mjs', 'creative_director', d3, 'pass B', '--ep', '9003', '--no-count']).status === 0 && J(9003).counters.planning === 1);
 // plan-check integration inside preview.mjs (fails before any browser; nothing consumed)
 mk('ep9004-bad', false); const p4 = node(['tools/render/preview.mjs', '9004']);

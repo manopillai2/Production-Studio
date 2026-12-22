@@ -36,6 +36,7 @@ Gentle, memorable, comfortable tempo, clear vocal above the backing, predictable
 - Recurring characters keep the same look, proportions, clothes and personality (Character Bible). Friendly, never uncanny; no stereotypes or appearance jokes; safe, kind behaviour.
 - Slow, readable gestures, one action at a time, timed to the word, with stillness; characters don't move in unison unless the song asks.
 - Nothing goes through anything: no floating, sliding or clipping; check whole shots including transitions and last frames.
+- Objects have an owner from grab to release, contact targets are anatomical (lips, palm), furniture is sized from the measured cast, and hero assets (teddy, toys, food, cups, brushes, flowers, boards) get hero quality: rules MOVE-01, MOVE-14, SCENE-03; detail in docs/learnings "Ep 69 permanent learnings" (movement.md, scenes.md).
 
 ## Pictures and camera
 One clear focus, few props, vibrant but not over-saturated, no flashing. Camera gentle and purposeful; still when the subject spins; clean cuts; hands and feet in frame. The thing being sung about is shown exactly (three means three).

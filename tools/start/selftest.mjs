@@ -1,0 +1,28 @@
+// Self-test of the start-project gates: isolated temp folders, no render, no Chrome, no model call.   node tools/start/selftest.mjs
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'); const T = fs.mkdtempSync(path.join(os.tmpdir(), 'st-start-'));
+Object.assign(process.env, { START_DIR: path.join(T, 'start'), START_FIRST_EP: '9200', BUDGET_DIR: path.join(T, 'budget'), BUDGET_FIRST_EP: '9200', ORCH_LOG_DIR: path.join(T, 'orch'), STORAGE_DIR: path.join(T, 'storage'), PROJECTS_DIR: path.join(T, 'projects'), STUDIO_NO_LOCK: '1', STUDIO_URL: 'http://127.0.0.1:9' });
+const s = await import('./start.mjs'); let fail = 0; const t = (n, ok, x = '') => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${n}${ok ? '' : `  ${x}`}`); if (!ok) fail++; };
+const pv = (...a) => { const r = spawnSync('node', ['tools/render/preview.mjs', ...a], { cwd: ROOT, encoding: 'utf8' }); return { code: r.status, out: r.stdout + r.stderr }; };
+const E = 9200;
+t('older episodes are untouched', s.deliverGate(9199, 0).ok && !s.required(9199));
+let r = pv(String(E)); t('v1 refused without an approved sample', r.code === 13 && /sample clip/.test(r.out), r.out);
+r = pv(String(E), '--candidate'); t('candidate refused without an approved sample', r.code === 13, r.out);
+r = pv(String(E), '--sample'); t('--sample needs --shots', r.code === 2, r.out);
+r = pv('9199', '--sample', '--shots', '1'); t('--sample refused on an older episode', r.code === 13, r.out);
+r = pv('9199'); t('an older episode passes the start gate (stops later, for another reason)', r.code !== 13, r.out);
+t('a sample over 36 s is refused, 30 s is fine', !s.sampleGate(E, 36.5).ok && s.sampleGate(E, 30).ok);
+t('approval before any sample is refused', !s.approve(E, 'yes').ok);
+s.sampleDone(E, 'a.mp4', [1]); s.sampleDone(E, 'b.mp4', [1]); t('third render of one sample round is refused', !s.sampleGate(E, 30).ok);
+t('empty words are refused', !s.correct(E, ' ').ok && !s.approve(E, '').ok);
+t('the user\'s correction opens one more sample, the same words only once', s.correct(E, 'make it night').ok && s.sampleGate(E, 30).ok && !s.correct(E, 'make it night').ok);
+s.sampleDone(E, 'c.mp4', [1]); t('approval is recorded with the words', s.approve(E, 'yes good').ok && s.read(E).sample.approved.words === 'yes good');
+t('no sample after approval, candidate open, v1 still closed', !s.sampleGate(E, 30).ok && s.candidateGate(E).ok && !s.deliverGate(E, 0).ok);
+s.candidateStart(E); t('an interrupted candidate can continue', s.candidateGate(E).ok);
+s.candidateDone(E, 'd.mp4', 3); t('second candidate refused, v1 closed without the look', !s.candidateGate(E).ok && !s.deliverGate(E, 0).ok);
+const L = path.join(T, 'LOOK.md'); fs.writeFileSync(L, '| shot | seen |\n|---|---|\n| 1 | ok |\n| 3 | ok |\n');
+t('a look that skips a shot is refused', /shot 2/.test(s.recordLook(E, L).msg)); fs.appendFileSync(L, '| 2 | ok |\n');
+t('a complete look opens v1, and only one look', s.recordLook(E, L).ok && s.deliverGate(E, 0).ok && !s.recordLook(E, L).ok);
+t('later versions (user feedback) are not gated here', s.deliverGate(9201, 1).ok);
+fs.rmSync(T, { recursive: true, force: true }); console.log(fail ? `${fail} FAILED` : 'ALL PASS'); process.exit(fail ? 1 : 0);

@@ -15,7 +15,7 @@ export const DIR = process.env.BUDGET_DIR || path.join(ROOT, 'logs/budget');
 export const DEFAULTS = { planning: 1, review: 1, correction: 1, fullPreviews: 1, diagnosticSeconds: 15, fullDrafts: 0 };
 const file = (ep) => path.join(DIR, `episode-${ep}.json`);
 const now = () => new Date().toISOString();
-const blank = () => ({ planning: 0, review: 0, verify: 0, correction: 0, fullPreviews: 0, diagnosticSeconds: 0, fullDrafts: 0, renderAttempts: 0, recoveries: 0 });
+const blank = () => ({ fableCalls: 0, planning: 0, review: 0, verify: 0, correction: 0, fullPreviews: 0, diagnosticSeconds: 0, fullDrafts: 0, renderAttempts: 0, recoveries: 0 });
 
 export const isEnforced = (ep) => fs.existsSync(file(ep));
 // Episodes from config/budget-scope.json "firstBudgetedEpisode" on are budgeted AUTOMATICALLY: a missing file (new-rhyme step skipped) is created, never silently unbudgeted.
@@ -36,10 +36,15 @@ export function use(ep, key, { verify = false } = {}) {
   const b = read(ep); if (!b) return { ok: true, msg: 'no budget file: not enforced' };
   if (verify) { update(ep, (x) => { x.counters.verify++; }); return { ok: true, msg: 'verification of a correction recorded (not counted against the review budget)' }; }
   const used = b.counters[key], max = b.limits[key];
+  if (max === undefined) return { ok: true, msg: `${key}: no limit` };
   if (used >= max) return { ok: false, msg: `BUDGET REACHED: ${key} ${used}/${max} for episode ${ep}. Stop here: deliver the best usable preview and list the open issues (Critical/Major/Minor). A new round starts only with the user's own feedback (budget.mjs ${ep} feedback "<their words>"). A narrow check of a correction: add --verify.` };
   update(ep, (x) => { x.counters[key]++; x.times[`${key}${x.counters[key]}`] = now(); if (key === 'correction') x.correctionOpen = true; });
   return { ok: true, msg: `${key} ${used + 1}/${max}` };
 }
+/** Fable planning handoff started (agent-guard, new productions only). Counted separately from Opus: Opus implementation is never limited here. */
+export function recordFableCall(ep) { return update(ep, (x) => { x.counters.fableCalls = (x.counters.fableCalls || 0) + 1; x.metrics.fableHandoffs = (x.metrics.fableHandoffs || 0) + 1; x.times.fableStart = x.times.fableStart || now(); }); }
+/** A Fable call that never produced a plan (model unavailable, error): give the one planning handoff back. Only on the user's say-so. */
+export function refundFable(ep) { return update(ep, (x) => { x.counters.fableCalls = Math.max(0, (x.counters.fableCalls || 0) - 1); x.counters.planning = Math.max(0, x.counters.planning - 1); }); }
 export function mark(ep, key) { return update(ep, (x) => { x.times[key] = now(); }); }
 export function bump(ep, metric, n = 1) { return update(ep, (x) => { x.metrics[metric] = (x.metrics[metric] || 0) + n; }); }
 /** Opens THE correction pass automatically at the first targeted correction after the review; later targeted work in the same pass is free (bounded by the diagnostic seconds). */
@@ -73,15 +78,21 @@ export function beginFull(ep) {
 export const endFull = (ep, renderSeconds) => update(ep, (x) => { x.counters.fullPreviews++; x.inProgress = null; x.correctionOpen = false; x.times.previewEnd = now(); x.times.v1Delivered = now(); x.metrics.previewRenderSeconds = +((x.metrics.previewRenderSeconds || 0) + renderSeconds).toFixed(1); });
 export const noteFullDraft = (ep) => update(ep, (x) => { x.counters.fullDrafts++; });
 
+import { mainTokens } from '../orchestration/lib.mjs';
 function metrics(ep) {
   const b = read(ep); if (!b) return null; const t = b.times; const sec = (a, z) => (t[a] && t[z] ? Math.round((Date.parse(t[z]) - Date.parse(t[a])) / 1000) : null);
-  let tokens = { helpers: 0, input: 0, output: 0, cache: 0 };
+  // MEASURED: helper ledger (by the model that really ran) and main-session transcripts. Not measured: dollar cost (no price table; never invented).
+  const byModel = {}; let mainByModel = {};
   try { const from = Date.parse(t.init), to = t.v1Delivered ? Date.parse(t.v1Delivered) : Date.now();
-    for (const l of fs.readFileSync(path.join(ROOT, 'logs/orchestration/agent-usage.jsonl'), 'utf8').split('\n').filter(Boolean)) { const r = JSON.parse(l); const ts = Date.parse(r.ts); if (ts >= from && ts <= to) { tokens.helpers++; tokens.input += r.input_tokens || 0; tokens.output += r.output_tokens || 0; tokens.cache += r.cache_tokens || 0; } } } catch {}
+    for (const l of fs.readFileSync(path.join(ROOT, 'logs/orchestration/agent-usage.jsonl'), 'utf8').split('\n').filter(Boolean)) { const r = JSON.parse(l); const ts = Date.parse(r.ts); if (ts >= from && ts <= to) { const k = Object.keys(r.actual_models || {}).map((m) => (/fable/i.test(m) ? 'fable' : /opus/i.test(m) ? 'opus' : /haiku/i.test(m) ? 'haiku' : 'sonnet'))[0] || 'unknown'; const o = (byModel[k] ||= { helpers: 0, seconds: 0, input: 0, output: 0, cache: 0 }); o.helpers++; o.seconds += r.seconds || 0; o.input += r.input_tokens || 0; o.output += r.output_tokens || 0; o.cache += r.cache_tokens || 0; } }
+    mainByModel = mainTokens(from, to); } catch {}
   return { episode: b.ep, round: b.round, counters: b.counters, limits: b.limits, opusHandoffs: b.metrics.opusHandoffs, agentHandoffs: b.metrics.agentHandoffs,
     planningSeconds: sec('init', 'implStart') ?? sec('init', 'planning1'), implementationSeconds: sec('implStart', 'previewStart'), diagnosticRenderSeconds: b.metrics.diagnosticRenderSeconds, previewRenderSeconds: b.metrics.previewRenderSeconds,
     totalSecondsToV1: sec('init', 'v1Delivered'), correctionCount: b.counters.correction,
-    helperTokensInWindow: { ...tokens, note: 'from the helper ledger between init and v1; the window is shared with other sessions, so treat as an upper bound. Main-session tokens: node tools/orchestration/ledger.mjs report' } };
+    fablePlanning: { handoffs: b.metrics.fableHandoffs || 0, ...(byModel.fable || { note: 'no Fable helper recorded in the window' }), measured: true },
+    implementationMainSession: { byModel: mainByModel, measured: true, note: 'tokens of the main session(s) in the init..v1 window (shared with any other session in the project, so an upper bound)' },
+    otherHelpersByModel: { ...byModel, fable: undefined }, optionalSonnet: byModel.sonnet || mainByModel.sonnet || 'none recorded',
+    estimated: { productionCost: 'unavailable: no price table is configured, so no dollar figure is invented' } };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
@@ -93,8 +104,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     case 'verify': console.log(ensure(ep) ? `budget active for episode ${ep}: ${JSON.stringify(read(ep).limits)}` : `episode ${ep} is below the budget scope (not budgeted)`); process.exit(ensure(ep) ? 0 : 1);
     case 'status': console.log(JSON.stringify(read(ep) || 'not enforced for this episode', null, 1)); break;
     case 'plan': case 'review': case 'correction': r = use(ep, cmd, { verify }); console.log(r.msg); process.exit(r.ok ? 0 : 3);
+    case 'refund-fable': refundFable(ep); console.log('Fable planning handoff given back (use only when the call produced no plan)'); break;
     case 'mark': mark(ep, rest[0] || 'mark'); break;
-    case 'feedback': feedback(ep, rest.join(' ')); console.log('new round started from the user feedback; counters reset'); break;
+    case 'feedback': { const r = (await import('../orchestration/rounds.mjs')).feedback(ep, rest.join(' ')); console.log(r.opened ? 'new round started from the user feedback; counters reset' : r.msg); process.exit(r.opened ? 0 : 3); }
     case 'metrics': console.log(JSON.stringify(metrics(ep), null, 1)); break;
     default: console.error(`unknown command ${cmd}`); process.exit(2);
   }

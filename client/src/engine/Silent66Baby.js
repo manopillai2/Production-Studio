@@ -11,22 +11,33 @@ const win = (t, a, b, i = 0.4, o = 0.5) => mj((t - a) / i) * (1 - mj((t - b) / o
 const LID_OPEN = -1.45; // rad about the eye's x (as baby61c): 0 = shut
 
 /** eye opening 0..1 [time, value] */
-const EYES = [[0, 0], [31.5, 0], [32.5, 0.5], [34.0, 0.6], [36.4, 0.45], [38.4, 0.25], [39.6, 0], [113.5, 0], [114.3, 0.35], [115.0, 0.92], [138.6, 0.88], [139.2, 0.7], [140.4, 0.5], [143.2, 0.45], [144.0, 0.25], [145.4, 0], [160, 0]];
+// v3 (PLAN-V3 8, expressive baby close-ups): awake for shot 2 (looks at the lantern, a tiny wave), half open at 31.8, a wave 33.6-35.0,
+// a yawn at 37.4, sleepy-half into sleep at 39.18; eyes open at 114.3, a coo at 117.3, a two-hand wave at Teo at 121, the first smile at
+// 123.0; slow blinks at 143.5 and 145.2 and asleep at 146.5. Whenever he is awake he blinks every 3-4 s.
+const EYES = [[0, 0], [5.3, 0], [5.9, 0.7], [8.3, 0.65], [9.4, 0], [31.0, 0], [31.8, 0.5], [33.4, 0.62], [36.4, 0.5], [38.0, 0.42], [39.18, 0], [113.5, 0], [114.3, 0.6], [115.0, 0.92], [138.6, 0.88], [139.2, 0.7], [140.4, 0.6], [142.5, 0.6], [144.6, 0.5], [145.9, 0.35], [146.5, 0], [160, 0]];
 const BLINKS = [33.2, 115.45, 116.1, 120.4, 127.2, 132.6, 138.9];
+/** slow sleepy blinks [time, seconds] */
+const SLOW = [[143.5, 0.6], [145.2, 0.8]];
+/** the regular blink while awake: every 3-4 s (a fixed pseudo-random spacing, pure in t) */
+const AUTO = (() => { const out = []; let t = 5.9, k = 0; while (t < 150) { out.push(t); k++; t += 3.0 + ((k * 0.618) % 1); } return out; })();
 const SMILE = [[0, 0.3], [5.6, 0.3], [6.6, 0.55], [8.8, 0.3], [22.8, 0.3], [23.8, 0.5], [25.4, 0.3], [34.7, 0.3], [35.6, 0.6], [37.2, 0.35], [43, 0.3], [44, 0.55], [47, 0.3], [122.4, 0.25], [123.1, 0.95], [126.2, 0.85], [127.5, 0.5], [131, 0.6], [137, 0.75], [140, 0.5], [147, 0.55]];
 const BROW = [[0, 0], [113.6, 0.2], [115.2, 0.7], [118.0, 0.35], [122.6, 0.7], [126.5, 0.3], [143, 0]];
 const key = (K, t) => { if (t <= K[0][0]) return K[0][1]; for (let i = 1; i < K.length; i++) if (t <= K[i][0]) return K[i - 1][1] + (K[i][1] - K[i - 1][1]) * mj((t - K[i - 1][0]) / (K[i][0] - K[i - 1][0])); return K.at(-1)[1]; };
 export const babyAwake = (t) => key(EYES, t);
-export const babyHandOut = (t) => win(t, 137.2, 138.6, 0.6, 0.6);
+export const babyHandOut = (t) => max(win(t, 6.3, 7.7, 0.4, 0.5) * 0.8, win(t, 33.6, 35.0, 0.4, 0.5) * 0.8, win(t, 120.6, 122.4, 0.4, 0.5), win(t, 137.2, 138.6, 0.6, 0.6));
+/** both hands up (the two-hand wave at Teo) */
+export const babyBothHands = (t) => win(t, 120.6, 122.4, 0.4, 0.5);
 export function babyState(t) {
-  let blink = 0; for (const b of BLINKS) blink = max(blink, win(t, b, b + 0.08, 0.1, 0.18));
-  const eyes = key(EYES, t) * (1 - blink);
-  const yawn = max(win(t, 36.6, 37.6, 0.7, 0.8), win(t, 143.0, 144.2, 0.8, 0.9));
+  const open = key(EYES, t); let blink = 0; for (const b of BLINKS) blink = max(blink, win(t, b, b + 0.08, 0.1, 0.18));
+  if (open > 0.3) for (const b of AUTO) { if (b > t + 0.5) break; if (!BLINKS.some((x) => Math.abs(x - b) < 1.2)) blink = max(blink, win(t, b, b + 0.08, 0.1, 0.18)); }
+  for (const [b, d] of SLOW) blink = max(blink, win(t, b, b + d * 0.4, d * 0.3, d * 0.4));
+  const eyes = open * (1 - blink);
+  const yawn = win(t, 36.9, 37.9, 0.55, 0.8);
   return {
     eyes: eyes * (1 - yawn), smile: key(SMILE, t), brow: key(BROW, t), yawn: 0.85 * yawn,
-    coo: max(win(t, 33.5, 34.0, 0.3, 0.4) * 0.6, win(t, 119.0, 120.0, 0.35, 0.5) * 0.6), pout: max(win(t, 4.1, 5.0, 0.3, 0.6) * 0.5, win(t, 27.9, 28.8, 0.3, 0.6) * 0.5, win(t, 112.4, 113.4, 0.3, 0.6) * 0.5),
+    coo: max(win(t, 33.5, 34.0, 0.3, 0.4) * 0.6, win(t, 117.0, 117.8, 0.3, 0.45) * 0.7, win(t, 119.0, 120.0, 0.35, 0.5) * 0.6), pout: max(win(t, 4.1, 5.0, 0.3, 0.6) * 0.5, win(t, 27.9, 28.8, 0.3, 0.6) * 0.5, win(t, 112.4, 113.4, 0.3, 0.6) * 0.5),
     breathe: 0.5 - 0.5 * Math.cos(2 * PI * t * 34 / 60), kick: max(win(t, 4.4, 4.9, 0.25, 0.5), win(t, 28.1, 28.6, 0.3, 0.5), win(t, 112.5, 113.2, 0.3, 0.5), win(t, 119.2, 119.8, 0.3, 0.5)),
-    hand: babyHandOut(t), turn: 0.1 * win(t, 4.3, 5.8, 0.8, 1.0) + 0.14 * win(t, 27.9, 29.6, 0.9, 1.2) + 0.12 * win(t, 112.6, 114.2, 0.9, 1.0),
+    hand: babyHandOut(t), hand2: babyBothHands(t), turn: 0.1 * win(t, 4.3, 5.8, 0.8, 1.0) + 0.14 * win(t, 27.9, 29.6, 0.9, 1.2) + 0.12 * win(t, 112.6, 114.2, 0.9, 1.0),
   };
 }
 

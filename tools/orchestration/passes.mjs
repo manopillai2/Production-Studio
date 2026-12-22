@@ -14,10 +14,10 @@ const cfg = config(); const role = opt('role', 'creative_director');
 // STANDARD PROJECTS = ONE focused Opus planning call (user, 21 Dec 2026): alternatives, evaluation and final direction in one reply.
 // Parallel specialist passes only for an explicitly requested complex production: add --multi (it still counts as ONE planning round).
 if (!rest.includes('--multi') && Number(opt('stage', '1')) === 1) {
-  const args = ['tools/orchestration/context.mjs', role, projectDir, `ONE FOCUSED PLANNING CALL for: ${what}. Consolidate the alternatives you considered, your evaluation and the final direction in this one reply; deliver the implementation-ready plan (docs/standards/CREATIVE-PERFORMANCE.md F; Movement table with catalogue ids; timestamped shot objectives; three thumbnail concepts; duration). Do not ask the main session to call you again.`];
+  const args = ['tools/orchestration/context.mjs', role, projectDir, `ONE FOCUSED FABLE PLANNING CALL (the only Fable handoff of this production round; Opus implements your plan, nobody reviews it) for: ${what}. Consolidate the alternatives you considered, your evaluation and the final direction in this one reply; deliver the implementation-ready plan (docs/standards/CREATIVE-PERFORMANCE.md F; Movement table with catalogue ids; timestamped shot objectives; three thumbnail concepts; duration). You are not called again; the Opus main session implements the plan. Do not ask the main session to call you again.`];
   for (const k of ['version', 'inputs', 'accept', 'ep']) if (opt(k)) args.push(`--${k}`, opt(k));
   const file = execFileSync('node', args, { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').pop();
-  console.log(`ONE Opus call (subagent_type ${cfg.roles[role]?.agent || role}): read ${file} first. Save the reply as PLAN.md in the project folder, then: node tools/checks/plan-check.mjs <ep>.\nFor an explicitly requested complex production add --multi (specialist passes A/B/C).`);
+  console.log(`ONE Fable planning call (Agent subagent_type ${cfg.roles[role]?.agent || role}, model "${cfg.roles[role]?.model || ''}"; the guard refuses a second one): read ${file} first. Save the reply as PLAN.md in the project folder, then: node tools/checks/plan-check.mjs <ep>.\nFor an explicitly requested complex production add --multi (specialist passes A/B/C).`);
   process.exit(0);
 }
 const stage = Number(opt('stage', '1'));

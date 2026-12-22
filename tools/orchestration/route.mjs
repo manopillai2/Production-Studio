@@ -20,7 +20,7 @@ const active = role.active !== false;
 const lines = !active ? [] : [
   `[Model routing] ${r.category}${r.hits?.length ? ` (matched: ${r.hits.slice(0, 3).join(', ')})` : ''} -> ${active ? who : `${who} is switched OFF in settings; do it in the main session`}.`,
   `  ${r.route}`,
-  ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  PLANNING: ONE focused Opus call per project: `node tools/orchestration/passes.mjs <projectDir> "<job>" --ep <ep>` writes ONE handoff (parallel specialist passes only when the user explicitly asks for a complex production: --multi).'] : []),
+  ...(r.role === 'creative_director' && active && cfg.parallel?.mode !== 'off' ? ['  PLANNING: ONE Fable planning call per project (Agent model "fable"), then Opus (this main session) implements: `node tools/orchestration/passes.mjs <projectDir> "<job>" --ep <ep>` writes ONE handoff (parallel specialist passes only when the user explicitly asks for a complex production: --multi).'] : []),
   '  Rules: docs/standards/MODEL-ORCHESTRATION.md. Delegate with a handoff from tools/orchestration/context.mjs; the routing is advice, judge the real complexity. Paid Meshy calls only within a budget the user approved.',
 ];
 // Learnings are enforced by tools (10 Dec 2026): name the stage brief on every production request, so it is loaded even after /clear.

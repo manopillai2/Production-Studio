@@ -351,3 +351,44 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 ## Ep 63 4K (19 Dec 2026)
 - The shared server on :5175 runs with --watch and restarts when server/src changes, which marks running render jobs failed (job lost at 12%: 'Only 0 of 5388 frames arrived'). Render 4K from an own server with its own database: STORAGE_DIR=<copy of studio.sqlite + a junction 'media' -> storage/media>, PORT, CLIENT_DIST=<private build>; remove the junction with a non-recursive delete afterwards.
 - 5388 frames took 27 min with auto workers. Check the peek-size of an animal against its burrow before the final.
+
+## Ep 65 4K (20 Dec 2026): check look.watermark and look.lettering BEFORE the 4K render
+- My direction script's `PUT /api/episodes/<ep>/look` and the episode's older look had `watermark:false` and no `lettering:'brand'`. The 4K rendered for 31 min without the channel watermark and brand lettering; only the release gate caught it, so the render had to be redone.
+- Rule: before `export-segments`, read `/api/episodes/<ep>/scene` and confirm `look.watermark === true && look.lettering === 'brand'` (the release-gate line "channel look"); changing the look afterwards flags the project "Needs review" in the Export tab (the Export MP4 button waits for the user's "Mark as reviewed").
+
+## Compilations from finished 4K films (20 Dec 2026)
+- Strip each film's 5 s intro and 5 s end card (verify by PSNR against assets/brand intro/end card), keep the body, add ONE intro and ONE end card. Decode each body and pipe raw frames into a single NVENC encoder: no intermediate video files.
+- The channel intro and end card are full-range yuvj420p: scale with out_range=tv (as add-intro.mjs does), or the picture gets stretched contrast (PSNR 27 dB instead of 56 dB).
+- ffmpeg alimiter defaults to level=on (auto-normalises, raised a -15.8 LUFS mix to -13.9): use alimiter=...:level=disabled. h264_nvenc with -cq and -b:v 0 ignored maxrate (~100 Mbps at 4K): use -rc vbr -b:v 28M -maxrate 42M -multipass fullres (~2.2x real time, 28 Mbps).
+- Measure loudness per song before joining; match all to the same LUFS with gain (plus a gentle compressor only for wide dynamics).
+
+## Compilation assembly by stream copy (20 Dec 2026, Ultimate Christmas, 16 films)
+- Cutting a stream copy with `-ss` plus `-t` pulls in extra B-frames (the cut follows decode time). Cut keyframe to keyframe with `-frames:v N`; re-encode the short head and tail only when a fade is needed (same x264 settings; films with other settings, e.g. ref 2 / CRF 17, must be re-encoded whole).
+- Plan offsets in frames (frames/30), not in rounded milliseconds, or captions and chapters drift by up to a frame.
+- To check a join, extract frames to PNG separately and compare them; the psnr filter on two seeked inputs pairs neighbouring frames when pts differ by a few ms and gives false alarms. Delete the old PNGs first or a failed extract gives a false "inf".
+- Add a 0.005 s bias to probe seeks: concatenated pts sit about 3 ms below nominal.
+
+## Ep 68 A Little Better Every Day: number badge with names (21 Dec 2026)
+- The server stores only 3-element `number_cues` ([t0, t1, n]); the badge text for names/colours (ONE · MONDAY) is added in `captions.js` by title (`DAYS67`), opt-in, so earlier films render the same.
+- A parallel session can take the next episode id while you build: read `/api/episodes` and `logs/budget/` before `setup-episode*.mjs`; ep 67 became Five Little Stars, this film is ep 68 (folders renamed before the first render).
+
+## Budgeted diagnostic render and an empty cache (21 Dec 2026, ep 67)
+`preview.mjs <ep> --draft --shots 1,8` on a new episode (no shot cache) rendered ALL 61 shots (full-length draft, 4929 frames), because only cached shots were skipped. Fixed: for a budgeted `--draft` with `--shots`, uncached shots outside the list are skipped. The clip then holds only the listed shots; the counted diagnostic seconds stay correct.
+
+## Ep 69 v2 (22 Dec 2026): a diagnostic clip after an engine change poisoned the preview cache
+- Measured: after the v2 engine rewrite, `preview.mjs 69 --draft --shots 13,31,41,45` rendered those 4 shots and wrote the cache index with the NEW build and direction hashes while the other 53 cached shots were still v1 renders (files dated 22:31-22:35). The full `preview.mjs 69 --feedback ...` then saw "unchanged" and reused all 57 (shots_rendered 0, took 31 s): preview-v2.mp4 was 53 shots of v1.
+- Rule: after any engine, asset or direction change, the full delivered preview runs with `--force` (or the cache is cleared first); a `shots_rendered: 0` or a took_s far under the last full render is a failed preview, never a delivery. Tool fix to make: a `--shots` diagnostic must not stamp the index build/direction for shots it did not render.
+
+## Ep 67 4K (22 Dec 2026)
+- 4K of a directed 70-shot film, 6161 frames, took about 14 minutes on the GPU PC (12-15 frames/s with 3-4 browsers, 7 near the end), encode 3 minutes, `finish.mjs` 2 minutes.
+- First run (job 211) turned not-running at 28% and every later piece was refused ("This export is not running"), so the whole job and its frames were discarded; cause not found (server not restarted). Check `curl /api/episodes/<ep>` renders while it runs and restart the whole export; do not wait for the log to end.
+- The private preview server (`vite preview` on its own build) can drive the export: `STUDIO_URL=http://localhost:5231 node tools/render/export-segments.mjs 67 4k 600`; it proxies the API to the studio.
+- `thumbnail-style.mjs` defaults to a 4K source crop: for a 1920x1080 frame pass `--crop 1920:1080:0:0`.
+- PUBLISHING.txt tags: count with YouTube's rule (+2 per multi-word tag, +1 per comma) and trim to 500; 36 tags counted 695.
+
+## Ep 69 permanent learnings: render integrity (user, 22 Dec 2026, permanent learning update after ep 69 V4 "Perfect"; canonical text: other files point here)
+- **EP69-L14 Keep the light integrity checks.** Blank frames (fades excluded), lens inside geometry, missing required assets, wrong visibility flags, ground or fabric flicker (coincident surfaces), lost attachments, severe body intersections and broken framing are found with the existing deterministic tools (check-all.mjs, the per-episode lens and clearance probes such as projects/ep69-*/v2check.mjs, finish.mjs dark-second scan). A passing box test is not proof that meshes never touch; say so in the report.
+
+## Old build behind a working server, and stale shots (22 Dec 2026, start-project tests)
+- The shared server on :5175 ran a build of 13 Dec: ep 69 rendered as an empty field, exit 0, no error, no blank frame. `tools/start/look-sheet.mjs` now reports SAME PICTURE when different shots look alike. Use `STUDIO_URL=http://localhost:5173` or a fresh build.
+- `preview.mjs --shots` stamped the whole cache as current, so unchecked old shots were reused in the next full preview (ep 69 preview-v2, 53 shots). A partial run now keeps the old stamps and the next full run compares every shot.

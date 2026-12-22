@@ -1,0 +1,39 @@
+[
+ {
+  "shot": 7,
+  "inFrame": [
+   3,
+   3,
+   3
+  ],
+  "block": {},
+  "board": []
+ },
+ {
+  "shot": 41,
+  "inFrame": [
+   2,
+   3,
+   3
+  ],
+  "block": {
+   "footL": 5,
+   "footR": 5
+  },
+  "board": []
+ },
+ {
+  "shot": 42,
+  "inFrame": [
+   3,
+   3,
+   3
+  ],
+  "block": {
+   "footR": 5,
+   "footL": 3,
+   "hips": 3
+  },
+  "board": []
+ }
+]

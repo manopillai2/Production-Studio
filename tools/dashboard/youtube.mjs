@@ -11,7 +11,8 @@ import { reconcile } from './yt-sync.mjs';
 const HOME = path.join(os.homedir(), '.bunny-meadow');
 const CLIENT = path.join(HOME, 'youtube-client.json');
 const TOKEN = path.join(HOME, 'youtube-token.json');
-const SCOPES = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly';
+// 'youtube' (manage playlists) added 20 Dec 2026 for tools/dashboard/playlists.mjs; upload and read permissions are unchanged.
+const SCOPES = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube';
 
 const readJson = (f, fallback = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fallback; } };
 const writeJson = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 1), { mode: 0o600 }); };

@@ -99,3 +99,11 @@ User on v2: "Perfect, but the faces looks scary. Change it". v1 faces were frien
 
 ## Ep 66 (19 Dec 2026): merged small meshes swallow named chain parts
 The builder merges small meshes that share a material; the sash tails were swallowed and lost their SashTail bones. Give every chain part (sash tail, veil, ear) its own material and check the chain bones in the exported GLB.
+
+## Ep 65 v1 feedback, 20 Dec 2026
+
+The user asked for new father, mother and baby for the cave scenes (seen many times, so they must hold close-ups); the rest of the cast is good. The baby must be very expressive (waves, blinks) and cute, and lie in a place that looks made for a baby. A character who is on screen often and close needs a higher bar than the walking cast.
+
+## Ep 66 v3: a recast shows new seated faults (20 Dec 2026)
+
+The new mother's gown hangs on hem bones that nothing drove: seated knees and shin covers showed through. Swing the front and side hem bones with the thigh pitch and hide the shin covers while seated. Check every new garment seated, not only standing.

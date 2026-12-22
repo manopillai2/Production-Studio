@@ -1,0 +1,97 @@
+[
+ {
+  "file": "short-1-happy-new-year-hello-hello-ep67-",
+  "size": "540x960",
+  "fps": "30/1",
+  "sec": 27.1,
+  "LUFS": "-14.0",
+  "truePeak": "-2.1",
+  "medianDiff": 1.57,
+  "phases": [
+   1.86,
+   2.24,
+   2.57
+  ],
+  "maxDiff": 50.2,
+  "firstMean": 102,
+  "lastMean": 107,
+  "loopDiff": 11.5,
+  "flatFrames": 0
+ },
+ {
+  "file": "short-2-red-star-clap-your-hands-ep67-pr",
+  "size": "540x960",
+  "fps": "30/1",
+  "sec": 17.87,
+  "LUFS": "-14.0",
+  "truePeak": "-1.6",
+  "medianDiff": 1.45,
+  "phases": [
+   1.69,
+   2.59,
+   1.98
+  ],
+  "maxDiff": 48,
+  "firstMean": 95,
+  "lastMean": 102,
+  "loopDiff": 10.8,
+  "flatFrames": 0
+ },
+ {
+  "file": "short-3-blue-star-wave-hello-ep67-previe",
+  "size": "540x960",
+  "fps": "30/1",
+  "sec": 18,
+  "LUFS": "-14.0",
+  "truePeak": "-2.1",
+  "medianDiff": 1.83,
+  "phases": [
+   1.73,
+   2.18,
+   2.57
+  ],
+  "maxDiff": 47.3,
+  "firstMean": 84,
+  "lastMean": 93,
+  "loopDiff": 16.6,
+  "flatFrames": 0
+ },
+ {
+  "file": "short-4-pink-star-sharing-toys-ep67-prev",
+  "size": "540x960",
+  "fps": "30/1",
+  "sec": 20.27,
+  "LUFS": "-13.9",
+  "truePeak": "-2.6",
+  "medianDiff": 2.37,
+  "phases": [
+   2.89,
+   3.85,
+   3.56
+  ],
+  "maxDiff": 59.7,
+  "firstMean": 107,
+  "lastMean": 110,
+  "loopDiff": 7.9,
+  "flatFrames": 0
+ },
+ {
+  "file": "short-5-count-the-stars-five-to-one-ep67",
+  "size": "540x960",
+  "fps": "30/1",
+  "sec": 18.44,
+  "LUFS": "-14.0",
+  "truePeak": "-2.0",
+  "medianDiff": 0.49,
+  "phases": [
+   1.38,
+   1.71,
+   2.47
+  ],
+  "maxDiff": 53.6,
+  "firstMean": 80,
+  "lastMean": 92,
+  "loopDiff": 18.9,
+  "flatFrames": 0
+ }
+]

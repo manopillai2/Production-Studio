@@ -557,3 +557,82 @@ Cattle, sheep, pigs and dogs walk in the lateral sequence: left hind, left fore,
 - Clamp the ankle in anatomical joint angles (swing and twist of foot against shin), always, even when the leg alignment step is skipped.
 - Passing numeric checks did not catch cut-off framing, floating pram wheels or an unreadable gesture: say what was not looked at (rule 0c: no AI picture review unless asked).
 - A version that reuses an older version's code must fingerprint both in the lock.
+
+
+## Ep 66 Silent Night: loops, end turns and Lab focus (20 Dec 2026)
+- A captured idle played as `(t * rate) % length` pops at every wrap (head 1.84 m/s every 6.9 s). Play it forwards then back (ping-pong); after the change the worst head step was 1.27 m/s.
+- A walk's `face` turn only starts after arrival, and a 150-180 deg turn clip takes about 3-4 s. A sit or kneel that starts sooner snaps round and swaps the feet (planted slide 1.4 m/s). Dump `lab.compile()` walk and turn times per track and compare them with the next track switch; also a late turn pushes the next walk and squeezes it to about 1 m/s.
+- A Lab scene `focus()` must return `{x, z, height}`; a bare Vector3 leaves the camera distance undefined.
+
+## Ep 65 package motion on large-headed cast, 20 Dec 2026
+
+- v2 idle and walk sink soles 4-7 cm on these bodies (v1 1-2 cm): use v1 for walks and idles.
+- idle_stand_a swings the body through 99 deg: stand with talk_listen_idle or idle_stand_b. Turns and walk ends can leave both feet up to 9 cm off the floor.
+- A look aimed at a held prop must not read the prop position from the previous frame.
+
+## Ep 65 v1 feedback, 20 Dec 2026
+
+Standing Mama and one child looked bent; at 1:23 Mama's hand was tilted backwards; a standing man's back looked bent at shot 50; children passed through their mother (3:31, 4:57) and near the baby (2:45, 4:09, 4:33-4:44). Our checks measured soles, turns, mouths, palm gaps and head spheres only: nothing measured spine lean, wrist angle or body-against-body overlap below the head. Measure all three before the next preview.
+
+## Ep 65 v2: causes measured on the v1 stage, 20 Dec 2026
+
+- Bent backs came from the captures, not only the idle: half kneel held at 45-46 deg forward, seats 29-30 deg, floor sit 28 deg; reachLean added up to 45 deg. Level the pelvis and the spine after every held sit or kneel (`holy65bposture.upright`) and cap reach lean at 12 deg.
+- Backward hand (1:23): a palm-down target on a child's shoulder gave wrist twist 82-116 deg, bent back 14-22 deg; almost every v1 hand-job frame was outside wrist limits. Measure the wrist against the bind-pose forearm and limit it with a forearm roll (`holy65bwrist`).
+- Walk-through (3:31): exit routes crossed a kneeling or rising adult (child-to-adult root distance 0.19 m, 21 cm body overlap). Check capsules on every exit walk.
+- On these rigs a standing adult shoulder is 1.09 m and the arm 0.52 m: a kneeling adult cannot reach a lamb back below 0.32 m, and a seated adult cannot reach a cradle rim 0.57 m ahead (0.24-0.40 m is reachable).
+
+## Ep 65 v2 late walk starts, 20 Dec 2026
+
+In the package cast, a walk that needs a turn of 2.6 s or more before it starts is not moved earlier: it starts late by the turn. Check the realised walk times against every posture and pick-up time (a sheepskin grip was 10.7 cm off).
+
+## Ep 66 rework (20 Dec 2026)
+
+Moving marks and walks left two hand jobs running: Joseph stroked a donkey 3.4 m away and held an awning loop 4 m away. check.mjs showed it. After any re-staging, check every scheduled hand and prop job against the new positions.
+
+## Ep 66 v3: lying animals and flights (20 Dec 2026)
+
+Seating a lying donkey by its lowest vertex (a hoof) left the belly in the air (user: flying). Seat by belly and chest skin on a visible bed. For flying characters, check the ground along the whole path; the first host path went under the ridge.
+
+## Ep 66 4K: an angel that hovers a hand's breadth over the ground (20 Dec 2026)
+
+User (straight to 4K): the angel floats "a small inch from the floor" with her wings open while she sings, in 2-3 shots, walks and sings in the rest, and circles the cradle when the crowd fills the cave. Done as three more flights of the same `fly-glide-child` (hover: a looping spline 10-30 cm up that starts and ends on her mark and heading, so the cut to the walk plan is a short blend, not a slide).
+- A flying pose that trails its legs puts toes 5-6 cm under the floor when the lift is under about 8 cm (measured at take-off and landing): after the pose, lift the whole body by the lowest foot/toe vertex under the ground (`feetOnGround` in Silent66Lab.js; skinned `getVertexPosition` on the foot meshes). Result: lowest vertex 0.0 cm.
+- Measure a hover like any new movement class (MOVE-11): lift, hip speed (<= 0.7 m/s), clearance of every body, wing and crown vertex to people, baby, animals and set (`check-angel.mjs`), and baby visibility with all bodies as blockers (`probe-baby-vis.mjs`). The baby was 100% visible in every cave shot before and after.
+- Lifting a character moves her head: re-run `frame.mjs` (it measures the real heads) or the close shot cuts her head off (shot 4 did at 19 cm of lift; four shots reframed, nothing else moved).
+- Hand jobs (clasp, open arms) keep working in the flying pose; wing keys and the fast wingbeat come from the flight list, so every new flight needs its own wing key pair.
+
+## Ep 68 v2: seated children and held food (21 Dec 2026)
+- `sitPose` with a seat taller than the leg length makes `reachHips` sink the hips toward the floor: check the sitting hip height (world y) against the seat top after any new chair; seat ~ knee height of the SMALLEST child.
+- Reach a held object by a hand goal that follows the lyric (plate, chest, mouth twice, plate; cup, mouth, cup) and measure palm-to-object gap and object-to-head distance (check-dine.mjs).
+
+## Ep 68 v3 (user: "only hands moving", short child lifted to the basin, half heads at shot 9)
+- Toddlers at a basin: every child gets a stool whose height equals the missing reach (STOOL[kid]) and stands on it with a smooth rise before the brush; nobody is lifted by an invisible support. Measure head heights against the mirror and brush at the mouth.
+- When one child shows and the others listen, the presser stands beside the target facing along it so the arm is visible (Left hand when facing east), listeners stand 0.75-1.4 m behind in 3/4 to the lens, with small nods/lifts; a hand-only gesture is not a performance.
+- Back-of-head is measured: head forward vs lens cos < -0.2 flags a shot (check-faces.mjs). Fix with side angles, turning the child toward the lens on the line, or a see-through mirror view, not by hiding the heads.
+- Adults beside toddlers: Mom kneels at table height and sits on the bed edge so her hand reaches (jug 0.03 m, hair 0.16 m); a standing adult cannot touch a floor-sitting child.
+
+## Ep 67 v2 (21 Dec 2026): a travelled route needs lane planning, not only speed limits
+- Walking three children along one route on the posture skill: the speed (<= 0.6 m/s) and turn (<= 95 deg/s) limits are easy (widen the walk windows); what failed first was OVERLAP: three tracks that each looked fine overlapped at 0.01 m when one child overtook another or passed a child who was holding a gate. Measure the closest pair over the whole film (smoke-v2.mjs: min child distance >= 0.38 m) and give each child a lane (z) and an order before writing any waypoint.
+- A held gate or door fixes a standing child within arm reach of the handle (child arm ~0.45 m, hand target 0.2 m lower than the shoulder: horizontal reach <= 0.4 m). Plan the free lane past the holder first (pergola posts widened to +-1.25 m), then the passers.
+- Kneeling (halfKneel) pairs facing each other need >= 0.64 m between hips; the object between them must be <= 0.35 m from each kneeler.
+- Star/prop events chained 0.1 s apart can jump: an option that lasts longer than the next event's start (lean 0.7 s vs next event at +0.5 s) cuts off non-zero (1.5 m in one frame). Make option windows end before the next event, and never start a "group" event while a member is still mid-flight (Pink 452 m/s jump).
+
+## Ep 69 v2 (22 Dec 2026, user consolidated feedback on Fable v1): objects, seats, spacing
+- Flying teddy and toys: the v1 hold table lerped each object from a fixed REST point to the hand over the whole hold window, so it travelled through the air before the hand arrived. Fix: per-object tracks `[from, to, mode, args]` (rest, palm, both, handles, hug, fn) with grab/release easing in world space (position and quaternion) only once the hand job has reached the grip; reach goals start 0.3-0.5 s before the grab. Measured: 22 grab/release events, worst palm gap 2 cm (v2check.mjs).
+- Captured sit clips lean the trunk 30+ deg forward once the hips are placed: `sit_chair_idle` put the neck 21-31 cm ahead of the hips and every child's chest inside the table edge (36 of 40 samples). `sit_stool_idle` with lean -25 sits them upright (neck 8-12 cm ahead). Measure trunk capsules against the table edge, not just thighs against the underside.
+- Children 0.45 m apart crossed arms during claps; at 1.05 m (arm reach 0.34-0.45 m each) nothing intersects outside the hug; closest 6.8 cm. Walk routes that cross (door entry at 35.8 s) need staggered starts and separate lanes: re-check after any route edit.
+- Teddy: eyes buried inside the head sphere read as "missing eyes"; place facial features on the surface (radius + half the feature size).
+
+## Ep 69 v4 (22 Dec 2026, user V4 corrections): face targets, the stretch, the comforter
+- Brushes "at chest height": the mouth point came from head-bone ratios (Head + 0.095 H forward, -0.07 H down) and sat 13-16 cm BELOW the real lips (Teo 0.81 vs lips 0.97 on the stool), i.e. at the chest, for the big-headed toon children; brush, apple and cup all aimed there. Fix: `lipsOf(A)` in Fable69Hands = the centre of the m_mouth_lips mesh stored once in the Head bone frame. Measured after: brush head 1.7-1.8 cm from the lips for all three, apple 4.5 cm, cup rim 1.6-3.9 cm.
+- Singing while brushing: the face timeline let Ama mouth the lyric with the brush at her lips; nobody mouths during the brushing window now.
+- "Reach your fingers to the sky": armsUp put the hands at 0.89 arm length forward and out (elbows bent). A stretch goal rises from the sides over 1.2 s to 0.97 arm length straight above the shoulder with curl 0 (open fingers), holds, then lowers.
+- The comforter tent: the height field fell off at a straight 1.3 slope from every bone capsule including Spine2-Neck, so an upright sleeper made a cone. Now: legs and hips only, height capped 17 cm over the mattress, a smooth falloff, the top edge 5 cm in front of Spine2 (8-12 cm under the shoulders), and the cover dips under Teddy (he sits on it).
+
+## Ep 69 permanent learnings: bodies, objects and furniture (user, 22 Dec 2026, permanent learning update after ep 69 V4 "Perfect"; canonical text: other files point here)
+Tags: build, check, rework (plan for spacing and furniture sizes).
+- **EP69-L02 Contact targets are anatomical.** Eating, drinking and brushing aim at the animated lips surface (lipsOf in Fable69Hands.js: the lips mesh, cached in the head frame), never a head-centre or head-ratio point; grips use the palm and finger points, the wrist turned to the object; subtract the object's radius. Ep 69: the apple first reached Teo's nose and eye. Check: target-to-lips distance in cm over the action.
+- **EP69-L04 Each child has a performance area.** Set the areas before the choreography, from each child's MAXIMUM animated reach over the shot (open arms, clap, dance, turn, stretch, jump, walk, the Grow move, waving). Use the frame's width; adjust camera distance and staging together; never shrink the children to fix it. Hugs, hand-holding and high-fives may touch; nothing else intersects. Check: closest body-to-body distance over the shot.
+- **EP69-L08 Objects always have an owner.** Approach, contact, grip, lift, carry, place, release, withdraw. No teleporting, unsupported floating, wrong parent, sudden rotation or passing through a body; the world pose is kept when the owner changes. Check: hand-to-object gap at grab and release, object height over its support.
+- **EP69-L09 Furniture is sized from the measured cast.** Measure the children first (hips, knees, elbows, reach), then build seats, tables, basins, beds, pillows and blankets: seat height, knee room, table top under the elbows, reach distance, basin rim under the elbow, mattress and pillow contact, blanket clearance. Never let a body pass into furniture to hide a wrong size.
+- **EP69-L10 Sleeping is a supported pose.** Head on the pillow, shoulders and torso reclined, the comforter following the body (no triangle or tent shapes), teddy resting on something, hands relaxed. Never sleep upright or inside the bedding.

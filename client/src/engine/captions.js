@@ -211,10 +211,29 @@ function sparkle(ctx, x, y, r, rot, color) {
   for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * 0.28 : r; ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); }
   ctx.closePath(); ctx.fill(); ctx.restore();
 }
+const DAYS67 = { 1: ['Monday', '#E8454E'], 2: ['Tuesday', '#F29A3C'], 3: ['Wednesday', '#E0B422'], 4: ['Thursday', '#3FA85B'], 5: ['Friday', '#22A5A0'], 6: ['Saturday', '#4F7FE0'], 7: ['Sunday', '#9A6BD6'] }; // ep 67 (opt-in by title): number n = the day the lyric names, badge reads ONE · MONDAY
 const HAT_COLORS63 = { 1: ['red', '#e5383b'], 2: ['blue', '#2f6fe0'], 3: ['yellow', '#f5c518'] }; // 'One little red hat, two little blue, three little yellow ones'
+/** ep 67 Five Little Stars (opt-in by title): small corner learning labels, cue n = an entry of this table; the server keeps the cue as [t0, t1, n]. kind: count (numeral + word), colour (swatch + name), digit (numeral only). pos: tr | tl, locked for the cue. */
+const STARS67 = {
+  1: ['count', 5, 'Five', 'tr'], 2: ['colour', '#FF6363', 'Red', 'tl'], 3: ['colour', '#FF6363', 'Red', 'tr'], 4: ['count', 4, 'Four', 'tr'], 5: ['colour', '#60A9FF', 'Blue', 'tl'], 6: ['count', 3, 'Three', 'tr'], 7: ['colour', '#FFE649', 'Yellow', 'tr'],
+  8: ['count', 2, 'Two', 'tr'], 9: ['colour', '#59EF82', 'Green', 'tr'], 10: ['count', 1, 'One', 'tr'], 11: ['colour', '#FF95DB', 'Pink', 'tl'],
+  12: ['digit', 5, '', 'tr'], 13: ['digit', 4, '', 'tr'], 14: ['digit', 3, '', 'tr'], 15: ['digit', 2, '', 'tr'], 16: ['digit', 1, '', 'tr'],
+  17: ['colour', '#FF6363', 'Red', 'tr'], 18: ['colour', '#60A9FF', 'Blue', 'tr'], 19: ['colour', '#FFE649', 'Yellow', 'tr'], 20: ['colour', '#59EF82', 'Green', 'tr'], 21: ['colour', '#FF95DB', 'Pink', 'tr'],
+};
+function drawLabel67(ctx, w, h, k, left, spec) {
+  const [kind, v, word, pos] = spec; const a = Math.min(1, k / 0.15, left / 0.15); if (a <= 0) return; const u = h / 360 * 1.15; const H = 28 * u, pad = 8 * u, gap = 7 * u, m = 12 * h / 360; // v7: 15% larger, same margins
+  ctx.save(); ctx.globalAlpha = a; ctx.font = `800 ${Math.round(17 * u)}px ${BRAND_FONT}`; const tw = word ? ctx.measureText(word).width : 0; const ic = H - 8 * u; const W = pad * 2 + ic + (word ? gap + tw : 0);
+  const x = pos === 'tl' ? m : w - m - W, y = m;
+  ctx.fillStyle = 'rgba(24,18,48,0.82)'; ctx.beginPath(); ctx.roundRect(x, y, W, H, H / 2); ctx.fill(); ctx.lineWidth = 2 * u; ctx.strokeStyle = '#ffffff'; ctx.stroke();
+  const cx = x + pad + ic / 2, cy = y + H / 2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  if (kind === 'colour') { ctx.fillStyle = v; ctx.beginPath(); ctx.arc(cx, cy, ic / 2, 0, Math.PI * 2); ctx.fill(); ctx.lineWidth = 1.5 * u; ctx.strokeStyle = '#ffffff'; ctx.stroke(); }
+  else { ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(cx, cy, ic / 2, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#2b2140'; ctx.font = `800 ${Math.round(17 * u)}px ${BRAND_FONT}`; ctx.fillText(String(v), cx, cy + 1 * u); }
+  if (word) { ctx.textAlign = 'left'; ctx.fillStyle = '#ffffff'; ctx.font = `800 ${Math.round(17 * u)}px ${BRAND_FONT}`; ctx.fillText(word, x + pad + ic + gap, cy + 1 * u); }
+  ctx.restore();
+}
 export function drawNumberBadge(ctx, w, h, t, cues, o = {}) { // o: { cx, cy, r } in px (Shorts place it in the portrait safe zone)
   const c = (cues || []).find((q) => t >= q[0] && t < q[1]); if (!c) return;
-  const [t0, t1, n, cname, chex] = c; const k = t - t0, left = t1 - t; const col = chex || NUM_COLORS[n] || '#ff7a59'; // c[3], c[4] (opt-in, ep 63): the colour name + hex the lyric is saying, so the badge teaches number AND colour
+  const [t0, t1, n, cname, chex] = c; const k = t - t0, left = t1 - t; if (o.stars67 && STARS67[n]) return drawLabel67(ctx, w, h, k, left, STARS67[n]); const col = chex || NUM_COLORS[n] || '#ff7a59'; // c[3], c[4] (opt-in, ep 63): the colour name + hex the lyric is saying, so the badge teaches number AND colour
   const pop = k < 0.32 ? easeOutBack(clamp01(k / 0.32)) : 1;
   const out = left < 0.4 ? clamp01(left / 0.4) : 1; // the last 0.4 s: it sparkles, swells and fades
   const bob = 1 + 0.035 * Math.sin(k * 7);
@@ -273,6 +292,6 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });
-  if (look.number_cues) drawNumberBadge(ctx, w, h, t, look.number_cues.map((q) => (/baa baa black sheep/i.test(`${title} ${look.title_text || ''}`) && HAT_COLORS63[q[2]]) ? [q[0], q[1], q[2], ...HAT_COLORS63[q[2]]] : q)); // ep 63: number n = the hat colour the lyric names (server cues stay [t0, t1, n])
+  if (look.number_cues) { const s67 = /five little stars/i.test(`${title} ${look.title_text || ''}`); drawNumberBadge(ctx, w, h, t, s67 ? look.number_cues : look.number_cues.map((q) => (/baa baa black sheep/i.test(`${title} ${look.title_text || ''}`) && HAT_COLORS63[q[2]]) ? [q[0], q[1], q[2], ...HAT_COLORS63[q[2]]] : (/a little better every day/i.test(`${title} ${look.title_text || ''}`) && DAYS67[q[2]]) ? [q[0], q[1], q[2], ...DAYS67[q[2]]] : q), s67 ? { stars67: true } : {}); } // ep 63: number n = the hat colour the lyric names (server cues stay [t0, t1, n])
   if (look.watermark) drawWatermark(ctx, w, h);
 }

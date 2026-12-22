@@ -11,7 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const CONFIG = path.join(ROOT, 'config/model-routing.json');
 const LEDGER = path.join(ROOT, 'logs/orchestration/agent-usage.jsonl');
 const MIRROR = path.join(ROOT, 'logs/orchestration/meshy-approvals.json');
-export const MODELS = { opus: 'claude-opus-5-5', sonnet: 'claude-sonnet-5-5', haiku: 'claude-haiku-5-5' };
+export const MODELS = { fable: 'claude-fable-5-2', opus: 'claude-opus-5-5', sonnet: 'claude-sonnet-5-5', haiku: 'claude-haiku-5-5' };
 const ALIASES = Object.keys(MODELS);
 const EFFORTS = ['low', 'medium', 'high'];
 

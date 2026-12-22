@@ -1,0 +1,92 @@
+[
+ {
+  "f": "short-1-silent-night-holy-night-ep66-final.mp4",
+  "size": "2160x3840",
+  "fps": "30/1",
+  "dur": 17.63,
+  "audio": true,
+  "LUFS": -13.8,
+  "TP": -4.3,
+  "phases": [
+   2.77,
+   2.75,
+   3.33
+  ],
+  "median": 2.53,
+  "frame0luma": 78,
+  "loopDiff": 14.1,
+  "jumps": 3
+ },
+ {
+  "f": "short-2-sleep-in-heavenly-peace-ep66-final.mp4",
+  "size": "2160x3840",
+  "fps": "30/1",
+  "dur": 18.5,
+  "audio": true,
+  "LUFS": -13.6,
+  "TP": -3.2,
+  "phases": [
+   1.78,
+   2.29,
+   1.8
+  ],
+  "median": 1.11,
+  "frame0luma": 66,
+  "loopDiff": 15.9,
+  "jumps": 5
+ },
+ {
+  "f": "short-3-shepherds-quake-ep66-final.mp4",
+  "size": "2160x3840",
+  "fps": "30/1",
+  "dur": 17.63,
+  "audio": true,
+  "LUFS": -13.8,
+  "TP": -2.6,
+  "phases": [
+   2.04,
+   2.81,
+   2.05
+  ],
+  "median": 1.84,
+  "frame0luma": 71,
+  "loopDiff": 16.2,
+  "jumps": 3
+ },
+ {
+  "f": "short-4-sing-alleluia-ep66-final.mp4",
+  "size": "2160x3840",
+  "fps": "30/1",
+  "dur": 16.87,
+  "audio": true,
+  "LUFS": -13.7,
+  "TP": -3.1,
+  "phases": [
+   1.25,
+   1.21,
+   1.47
+  ],
+  "median": 0.96,
+  "frame0luma": 112,
+  "loopDiff": 5.8,
+  "jumps": 4
+ },
+ {
+  "f": "short-5-radiant-beams-ep66-final.mp4",
+  "size": "2160x3840",
+  "fps": "30/1",
+  "dur": 17.43,
+  "audio": true,
+  "LUFS": -14,
+  "TP": -3,
+  "phases": [
+   1.99,
+   2.27,
+   2.44
+  ],
+  "median": 1.68,
+  "frame0luma": 50,
+  "loopDiff": 17.2,
+  "jumps": 4
+ }
+]

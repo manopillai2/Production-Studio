@@ -1,0 +1,4540 @@
+[
+ {
+  "title": "1 Hook: the gold star, the bunny hops in",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 3.4,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.311,
+     0.85,
+     0.443
+    ],
+    "look": [
+     -1.2,
+     0.8,
+     -2
+    ],
+    "fov": 42,
+    "to": [
+     -0.396,
+     0.85,
+     0.208
+    ],
+    "look2": [
+     -1.2,
+     0.8,
+     -2
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "2 Teo offers the star to Baby Bunny",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 3.4,
+  "end_override": 6.6,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.15,
+     0.5,
+     0.145
+    ],
+    "look": [
+     -0.8,
+     0.45,
+     -1.5
+    ],
+    "fov": 40,
+    "to": [
+     -0.546,
+     0.5,
+     0.306
+    ],
+    "look2": [
+     -0.8,
+     0.45,
+     -1.5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "3 Nico lights the seven days",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 6.6,
+  "end_override": 10.2,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.7,
+     1,
+     -1.448
+    ],
+    "look": [
+     -1.2,
+     0.9,
+     -2.8
+    ],
+    "fov": 42,
+    "to": [
+     0.775,
+     1,
+     -0.447
+    ],
+    "look2": [
+     -1.2,
+     0.9,
+     -2.8
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "4 Happy New Year, learn today",
+  "line_from": 0,
+  "line_to": 1,
+  "start_override": 10.2,
+  "end_override": 16,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.32,
+     0.8,
+     1.784
+    ],
+    "look": [
+     -1.2,
+     0.65,
+     -1.5
+    ],
+    "fov": 44,
+    "to": [
+     -0.398,
+     0.8,
+     1.494
+    ],
+    "look2": [
+     -1.2,
+     0.65,
+     -1.5
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "5 Little feet and little hands",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 16,
+  "end_override": 18.2,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.079,
+     0.5,
+     2.054
+    ],
+    "look": [
+     -0.6,
+     0.5,
+     -0.9
+    ],
+    "fov": 44,
+    "to": [
+     -0.1,
+     0.5,
+     1.936
+    ],
+    "look2": [
+     -0.6,
+     0.5,
+     -0.9
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "6 Explore our happy land",
+  "line_from": 2,
+  "line_to": 3,
+  "start_override": 18.2,
+  "end_override": 22.9,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.7,
+     0.8,
+     0.5
+    ],
+    "look": [
+     3.3,
+     0.6,
+     0.5
+    ],
+    "fov": 46,
+    "to": [
+     7.2,
+     0.8,
+     0.5
+    ],
+    "look2": [
+     3.3,
+     0.6,
+     0.5
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "7 Every day: the clap",
+  "line_from": 4,
+  "line_to": 5,
+  "start_override": 22.9,
+  "end_override": 27.98,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.337,
+     0.85,
+     4.195
+    ],
+    "look": [
+     7.5,
+     0.55,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     6.821,
+     0.85,
+     4.193
+    ],
+    "look2": [
+     7.5,
+     0.55,
+     1
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "8 Sing and smile and laugh and play",
+  "line_from": 6,
+  "line_to": 7,
+  "start_override": 27.98,
+  "end_override": 33.8,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.276,
+     0.7,
+     3.898
+    ],
+    "look": [
+     7.5,
+     0.5,
+     1
+    ],
+    "fov": 40,
+    "to": [
+     8.238,
+     0.7,
+     3.753
+    ],
+    "look2": [
+     7.5,
+     0.5,
+     1
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "9 Monday sunrise: the house wakes",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 33.8,
+  "end_override": 36.22,
+  "setting": {
+   "better67": true,
+   "better67v": {
+    "roof": true,
+    "facade": true
+   },
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     14,
+     1.3,
+     7.5
+    ],
+    "look": [
+     -6,
+     1.8,
+     -1
+    ],
+    "fov": 55,
+    "to": [
+     12,
+     1.3,
+     7
+    ],
+    "look2": [
+     -3.5,
+     1.8,
+     -1
+    ],
+    "fov2": 55
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 MONDAY on the star board",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 36.22,
+  "end_override": 38.4,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.647,
+     1,
+     -1.637
+    ],
+    "look": [
+     -2,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     -1.688,
+     1,
+     -1.833
+    ],
+    "look2": [
+     -2,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 Bathroom: Ama shows, they copy (side view)",
+  "line_from": 8,
+  "line_to": 9,
+  "start_override": 38.4,
+  "end_override": 41.3,
+  "setting": {
+   "better67": true,
+   "better67v": {
+    "hide": [
+     "part_BA_KI"
+    ]
+   },
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.159,
+     0.9,
+     -2.35
+    ],
+    "look": [
+     -8.45,
+     0.95,
+     -2.55
+    ],
+    "fov": 38,
+    "to": [
+     -6.317,
+     0.9,
+     -1.979
+    ],
+    "look2": [
+     -8.45,
+     0.95,
+     -2.55
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 Brush top to low (the mirror point of view)",
+  "line_from": 9,
+  "line_to": 10,
+  "start_override": 41.3,
+  "end_override": 44.22,
+  "setting": {
+   "better67": true,
+   "better67v": {
+    "hideBox": [
+     [
+      -10.1,
+      0,
+      -3.5,
+      -6.9,
+      2.7,
+      -2.8
+     ]
+    ]
+   },
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -8.45,
+     1.05,
+     -4.3
+    ],
+    "look": [
+     -8.45,
+     1,
+     -2.55
+    ],
+    "fov": 38,
+    "to": [
+     -8.45,
+     1.05,
+     -4.15
+    ],
+    "look2": [
+     -8.45,
+     1,
+     -2.55
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "13 Smiles so bright, sunset at the window",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 44.22,
+  "end_override": 46.96,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -10.19,
+     1.1,
+     0.748
+    ],
+    "look": [
+     -9.6,
+     1.2,
+     -2.6
+    ],
+    "fov": 44,
+    "to": [
+     -9.146,
+     1.1,
+     0.632
+    ],
+    "look2": [
+     -9.6,
+     1.2,
+     -2.6
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 Star one on Monday",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 46.96,
+  "end_override": 49.32,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.479,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     -1.7,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     -0.573,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     -1.7,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 TUESDAY on the star board",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 49.32,
+  "end_override": 51.4,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.505,
+     1,
+     -1.626
+    ],
+    "look": [
+     -1.8,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     -1.54,
+     1,
+     -1.823
+    ],
+    "look2": [
+     -1.8,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 Tuesday sunrise on the patio: wash our hands",
+  "line_from": 12,
+  "line_to": 13,
+  "start_override": 51.4,
+  "end_override": 54.52,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.2,
+     0.8,
+     1.521
+    ],
+    "look": [
+     4.6,
+     0.6,
+     -1.25
+    ],
+    "fov": 44,
+    "to": [
+     5.239,
+     0.8,
+     1.755
+    ],
+    "look2": [
+     4.6,
+     0.6,
+     -1.25
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 Soap, scrub and the bubble",
+  "line_from": 14,
+  "line_to": 15,
+  "start_override": 54.52,
+  "end_override": 57.6,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.848,
+     0.6,
+     0.767
+    ],
+    "look": [
+     4.6,
+     0.7,
+     -1.3
+    ],
+    "fov": 34,
+    "to": [
+     4.416,
+     0.6,
+     0.804
+    ],
+    "look2": [
+     4.6,
+     0.7,
+     -1.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 Tuesday sunset, shiny and clean",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 57.6,
+  "end_override": 59.82,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.145,
+     0.8,
+     -0.675
+    ],
+    "look": [
+     4.6,
+     0.9,
+     -1.3
+    ],
+    "fov": 44,
+    "to": [
+     7.848,
+     0.8,
+     -0.118
+    ],
+    "look2": [
+     4.6,
+     0.9,
+     -1.3
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "19 Star two on Tuesday",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 59.82,
+  "end_override": 62.24,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.179,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     -1.4,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     -0.273,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     -1.4,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 WEDNESDAY on the star board",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 62.24,
+  "end_override": 64.3,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.205,
+     1,
+     -1.626
+    ],
+    "look": [
+     -1.5,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     -1.24,
+     1,
+     -1.823
+    ],
+    "look2": [
+     -1.5,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 Wednesday sunrise: stretch to the sky",
+  "line_from": 16,
+  "line_to": 17,
+  "start_override": 64.3,
+  "end_override": 67.56,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.023,
+     0.7,
+     1.932
+    ],
+    "look": [
+     7.5,
+     0.7,
+     1
+    ],
+    "fov": 50,
+    "to": [
+     4.162,
+     0.7,
+     1.894
+    ],
+    "look2": [
+     7.5,
+     2.4,
+     1
+    ],
+    "fov2": 50
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 Bend down low",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 67.56,
+  "end_override": 70.16,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.285,
+     0.7,
+     2.95
+    ],
+    "look": [
+     7.5,
+     0.5,
+     1
+    ],
+    "fov": 46,
+    "to": [
+     10.174,
+     0.7,
+     2.872
+    ],
+    "look2": [
+     7.5,
+     0.5,
+     1
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 Up and down at sunset",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 70.16,
+  "end_override": 72.7,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.887,
+     0.7,
+     1.296
+    ],
+    "look": [
+     7.5,
+     0.8,
+     1
+    ],
+    "fov": 44,
+    "to": [
+     10.567,
+     0.7,
+     2.116
+    ],
+    "look2": [
+     7.5,
+     0.8,
+     1
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 Star three on Wednesday",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 72.7,
+  "end_override": 74.68,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.121,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     -1.1,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     0.027,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     -1.1,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 Count the stars together",
+  "line_from": 20,
+  "line_to": 21,
+  "start_override": 74.68,
+  "end_override": 79.84,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.9,
+     1.15,
+     -0.9
+    ],
+    "look": [
+     -1.3,
+     0.9,
+     -2.7
+    ],
+    "fov": 46,
+    "to": [
+     0.5,
+     1.1,
+     -0.7
+    ],
+    "look2": [
+     -1.3,
+     0.9,
+     -2.7
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 Teo leads, a hug",
+  "line_from": 22,
+  "line_to": 23,
+  "start_override": 79.84,
+  "end_override": 85.48,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.495,
+     0.8,
+     1.591
+    ],
+    "look": [
+     -0.9,
+     0.5,
+     -1.4
+    ],
+    "fov": 44,
+    "to": [
+     0.41,
+     0.8,
+     1.41
+    ],
+    "look2": [
+     -0.9,
+     0.5,
+     -1.4
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 Thursday sunrise in the kitchen",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 85.48,
+  "end_override": 88.16,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.8,
+     1.3,
+     4.7
+    ],
+    "look": [
+     -4.8,
+     0.9,
+     -0.1
+    ],
+    "fov": 50,
+    "to": [
+     -4.8,
+     1.3,
+     4.3
+    ],
+    "look2": [
+     -4.8,
+     0.9,
+     -0.1
+    ],
+    "fov2": 50
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 THURSDAY on the star board",
+  "line_from": 24,
+  "line_to": 24,
+  "start_override": 88.16,
+  "end_override": 90.2,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.547,
+     1,
+     -1.637
+    ],
+    "look": [
+     -0.9,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     -0.588,
+     1,
+     -1.833
+    ],
+    "look2": [
+     -0.9,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "29 Mom pours the water",
+  "line_from": 24,
+  "line_to": 25,
+  "start_override": 90.2,
+  "end_override": 92.8,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.079,
+     0.8,
+     1.855
+    ],
+    "look": [
+     -3.9,
+     0.6,
+     -0.4
+    ],
+    "fov": 38,
+    "to": [
+     -3.659,
+     0.8,
+     1.891
+    ],
+    "look2": [
+     -3.9,
+     0.6,
+     -0.4
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 Crunch an apple, take a bite",
+  "line_from": 25,
+  "line_to": 26,
+  "start_override": 92.8,
+  "end_override": 95.96,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.901,
+     0.7,
+     1.325
+    ],
+    "look": [
+     -4.8,
+     0.6,
+     -0.9
+    ],
+    "fov": 38,
+    "to": [
+     -4.409,
+     0.7,
+     1.316
+    ],
+    "look2": [
+     -4.8,
+     0.6,
+     -0.9
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 Drink some water at sunset",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 95.96,
+  "end_override": 98.7,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -6.237,
+     0.9,
+     2.181
+    ],
+    "look": [
+     -4.8,
+     0.8,
+     -0.9
+    ],
+    "fov": 40,
+    "to": [
+     -5.367,
+     0.9,
+     2.314
+    ],
+    "look2": [
+     -4.8,
+     0.8,
+     -0.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "32 Star four on Thursday",
+  "line_from": 27,
+  "line_to": 27,
+  "start_override": 98.7,
+  "end_override": 101.06,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.621,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     -0.6,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     0.527,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     -0.6,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "33 FRIDAY on the star board",
+  "line_from": 28,
+  "line_to": 28,
+  "start_override": 101.06,
+  "end_override": 103.1,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.247,
+     1,
+     -1.637
+    ],
+    "look": [
+     -0.6,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     -0.288,
+     1,
+     -1.833
+    ],
+    "look2": [
+     -0.6,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 Look and see: big and small round the tree",
+  "line_from": 28,
+  "line_to": 29,
+  "start_override": 103.1,
+  "end_override": 106.34,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.6,
+     0.9,
+     -1.6
+    ],
+    "look": [
+     8.1,
+     0.9,
+     0.5
+    ],
+    "fov": 46,
+    "to": [
+     10.3,
+     1,
+     -1.2
+    ],
+    "look2": [
+     8.4,
+     1.2,
+     0.4
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 Big ball and little ball",
+  "line_from": 30,
+  "line_to": 31,
+  "start_override": 106.34,
+  "end_override": 111.4,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.624,
+     0.6,
+     3.798
+    ],
+    "look": [
+     8.4,
+     0.4,
+     0.9
+    ],
+    "fov": 42,
+    "to": [
+     8.651,
+     0.6,
+     3.769
+    ],
+    "look2": [
+     8.4,
+     0.4,
+     0.9
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "36 Star five on Friday",
+  "line_from": 31,
+  "line_to": 31,
+  "start_override": 111.4,
+  "end_override": 113.44,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.921,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     -0.3,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     0.827,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     -0.3,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "37 SATURDAY on the star board",
+  "line_from": 32,
+  "line_to": 32,
+  "start_override": 113.44,
+  "end_override": 115.5,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.053,
+     1,
+     -1.637
+    ],
+    "look": [
+     -0.3,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     0.012,
+     1,
+     -1.833
+    ],
+    "look2": [
+     -0.3,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "38 Teddy is safe, toys away",
+  "line_from": 32,
+  "line_to": 33,
+  "start_override": 115.5,
+  "end_override": 118.58,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.021,
+     0.8,
+     3.857
+    ],
+    "look": [
+     -0.3,
+     0.5,
+     1.4
+    ],
+    "fov": 42,
+    "to": [
+     -1.379,
+     0.8,
+     4.07
+    ],
+    "look2": [
+     -0.3,
+     0.5,
+     1.4
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "39 Pick them up, put them there",
+  "line_from": 34,
+  "line_to": 35,
+  "start_override": 118.58,
+  "end_override": 121.9,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.751,
+     0.75,
+     3.457
+    ],
+    "look": [
+     -0.3,
+     0.5,
+     1.4
+    ],
+    "fov": 44,
+    "to": [
+     -2.981,
+     0.75,
+     3.65
+    ],
+    "look2": [
+     -0.3,
+     0.5,
+     1.4
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "40 Star six on Saturday",
+  "line_from": 35,
+  "line_to": 35,
+  "start_override": 121.9,
+  "end_override": 123.86,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.221,
+     0.85,
+     -0.604
+    ],
+    "look": [
+     0,
+     0.85,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     1.127,
+     0.85,
+     -0.781
+    ],
+    "look2": [
+     0,
+     0.85,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "41 SUNDAY on the star board",
+  "line_from": 36,
+  "line_to": 36,
+  "start_override": 123.86,
+  "end_override": 125.9,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.353,
+     1,
+     -1.637
+    ],
+    "look": [
+     0,
+     1,
+     -3.3
+    ],
+    "fov": 34,
+    "to": [
+     0.312,
+     1,
+     -1.833
+    ],
+    "look2": [
+     0,
+     1,
+     -3.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 Sunday night: the big bed, the moon",
+  "line_from": 36,
+  "line_to": 37,
+  "start_override": 125.9,
+  "end_override": 129.62,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -14.2,
+     1,
+     1.4
+    ],
+    "look": [
+     -14.2,
+     0.7,
+     -2.4
+    ],
+    "fov": 44,
+    "to": [
+     -14.2,
+     1,
+     1.1
+    ],
+    "look2": [
+     -14.2,
+     0.7,
+     -2.4
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 Close your eyes and rest, Mom tucks them in",
+  "line_from": 38,
+  "line_to": 39,
+  "start_override": 129.62,
+  "end_override": 134.68,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -15.55,
+     0.9,
+     0.038
+    ],
+    "look": [
+     -14.2,
+     0.8,
+     -2.3
+    ],
+    "fov": 36,
+    "to": [
+     -15.8,
+     0.9,
+     0.471
+    ],
+    "look2": [
+     -14.2,
+     0.8,
+     -2.3
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "44 Morning comes to the window",
+  "line_from": 39,
+  "line_to": 39,
+  "start_override": 134.68,
+  "end_override": 137.14,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -13.7,
+     0.9,
+     0.6
+    ],
+    "look": [
+     -13.7,
+     1.5,
+     -2.8
+    ],
+    "fov": 44,
+    "to": [
+     -13.7,
+     0.9,
+     0.464
+    ],
+    "look2": [
+     -13.7,
+     1.5,
+     -2.8
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 Each child, their own day",
+  "line_from": 40,
+  "line_to": 41,
+  "start_override": 137.14,
+  "end_override": 142.42,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.9,
+     1.15,
+     -0.9
+    ],
+    "look": [
+     -1,
+     0.9,
+     -2.6
+    ],
+    "fov": 46,
+    "to": [
+     0.4,
+     1.1,
+     -0.6
+    ],
+    "look2": [
+     -1,
+     0.9,
+     -2.6
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "46 Seven days, the big star",
+  "line_from": 42,
+  "line_to": 43,
+  "start_override": 142.42,
+  "end_override": 147.54,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.606,
+     1,
+     0.844
+    ],
+    "look": [
+     -1,
+     0.95,
+     -2.6
+    ],
+    "fov": 48,
+    "to": [
+     0.86,
+     1,
+     1.388
+    ],
+    "look2": [
+     -1,
+     0.95,
+     -2.6
+    ],
+    "fov2": 48
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "47 Up and down, big and small",
+  "line_from": 44,
+  "line_to": 44,
+  "start_override": 147.54,
+  "end_override": 150.26,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.274,
+     0.7,
+     1.652
+    ],
+    "look": [
+     -1,
+     0.55,
+     -1.5
+    ],
+    "fov": 46,
+    "to": [
+     0.223,
+     0.7,
+     1.526
+    ],
+    "look2": [
+     -1,
+     0.55,
+     -1.5
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "48 We can learn and love them all",
+  "line_from": 45,
+  "line_to": 45,
+  "start_override": 150.26,
+  "end_override": 152.94,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.98,
+     0.75,
+     0.48
+    ],
+    "look": [
+     -1,
+     0.5,
+     -1.5
+    ],
+    "fov": 40,
+    "to": [
+     0.874,
+     0.75,
+     0.374
+    ],
+    "look2": [
+     -1,
+     0.5,
+     -1.5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "49 New Year morning: Mom waves from the porch",
+  "line_from": 45,
+  "line_to": 47,
+  "start_override": 152.94,
+  "end_override": 157.3,
+  "setting": {
+   "better67": true,
+   "better67v": {
+    "roof": true
+   },
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.845,
+     0.8,
+     1.325
+    ],
+    "look": [
+     3.3,
+     0.8,
+     0.7
+    ],
+    "fov": 46,
+    "to": [
+     7.239,
+     0.8,
+     1.395
+    ],
+    "look2": [
+     3.3,
+     0.8,
+     0.7
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "50 The sapling blooms",
+  "line_from": 47,
+  "line_to": 47,
+  "start_override": 157.3,
+  "end_override": 159.78,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.2,
+     0.65,
+     -3
+    ],
+    "look": [
+     8.4,
+     0.55,
+     -0.9
+    ],
+    "fov": 40,
+    "to": [
+     10.2,
+     0.65,
+     -3
+    ],
+    "look2": [
+     8.4,
+     0.55,
+     -0.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "51 Final chorus: the jump",
+  "line_from": 48,
+  "line_to": 49,
+  "start_override": 159.78,
+  "end_override": 165.26,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.5,
+     0.55,
+     4.4
+    ],
+    "look": [
+     7.5,
+     0.7,
+     1
+    ],
+    "fov": 48,
+    "to": [
+     7.5,
+     0.55,
+     4.25
+    ],
+    "look2": [
+     7.5,
+     0.7,
+     1
+    ],
+    "fov2": 48
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "52 Happy New Year, hip hooray",
+  "line_from": 49,
+  "line_to": 51,
+  "start_override": 165.26,
+  "end_override": 170.86,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     9.544,
+     0.75,
+     2.051
+    ],
+    "look": [
+     10.1,
+     0.6,
+     -1.1
+    ],
+    "fov": 44,
+    "to": [
+     9.718,
+     0.75,
+     1.067
+    ],
+    "look2": [
+     10.1,
+     0.6,
+     -1.1
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "53 Dreams and skies of blue",
+  "line_from": 52,
+  "line_to": 53,
+  "start_override": 170.86,
+  "end_override": 174.9,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.6,
+     0.6,
+     4.5
+    ],
+    "look": [
+     7.6,
+     0.5,
+     0.9
+    ],
+    "fov": 54,
+    "to": [
+     7.6,
+     0.6,
+     4.356
+    ],
+    "look2": [
+     7.6,
+     1.9,
+     0.9
+    ],
+    "fov2": 54
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "54 Happy days for me and you",
+  "line_from": 53,
+  "line_to": 53,
+  "start_override": 174.9,
+  "end_override": 179.3,
+  "setting": {
+   "better67": true,
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.6,
+     0.6,
+     3.9
+    ],
+    "look": [
+     7.6,
+     0.5,
+     0.9
+    ],
+    "fov": 40,
+    "to": [
+     7.6,
+     0.6,
+     3.78
+    ],
+    "look2": [
+     7.6,
+     0.5,
+     0.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "55 Goodbye, garden and home",
+  "line_from": 53,
+  "line_to": 54,
+  "start_override": 179.3,
+  "end_override": 185.2,
+  "setting": {
+   "better67": true,
+   "better67v": {
+    "roof": true,
+    "facade": true
+   },
+   "motionVersion": "v2",
+   "motionKey": "ep68-a-little-better-every-day"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.2,
+     0.9,
+     6.3
+    ],
+    "look": [
+     6.2,
+     0.9,
+     1.8
+    ],
+    "fov": 50,
+    "to": [
+     6.2,
+     1.6,
+     8.3
+    ],
+    "look2": [
+     6.2,
+     0.9,
+     1.8
+    ],
+    "fov2": 50
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      0.3,
+      0.45,
+      0.8
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ }
+]

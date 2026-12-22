@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-22",
   "note": "Single source of truth for model routing. Edit it in the studio (Connections > AI Intelligence and Model Orchestration) or here; saving in the studio rewrites the model lines of .claude/agents/*.md (tools/orchestration/sync-agents.mjs). Git keeps the history for rollback.",
   "auto_select": true,
   "roles": {
     "orchestrator": {
-      "label": "Main orchestrator (the Claude Code session)",
-      "model": "sonnet",
+      "label": "Main session = lead implementation engineer (Opus; set in .claude/settings.json \"model\" or --model opus)",
+      "model": "opus",
       "active": true
     },
     "implementation": {
-      "label": "Production implementation (code, assets, animation, lip-sync, Blender, Meshy integration)",
-      "model": "sonnet",
+      "label": "Lead implementation engineer: Opus, MAIN session only (scene, assets, animation, camera, faces, lip-sync, lighting, technical corrections, preview delivery)",
+      "model": "opus",
       "active": true
     },
     "creative_director": {
-      "label": "Creative Director",
+      "label": "Creative Director: Fable (one planning handoff per production round)",
       "agent": "bunny-meadow-creative-director",
-      "model": "opus",
+      "model": "fable",
       "effort": "high",
       "active": true
     },
@@ -53,6 +53,11 @@
       "agent": "log-searcher",
       "model": "haiku",
       "active": true
+    },
+    "support": {
+      "label": "Optional Sonnet support (admin docs, metadata, file organisation, routine reports); never automatic, never for work Fable or Opus already did",
+      "model": "sonnet",
+      "active": true
     }
   },
   "limits": {
@@ -60,10 +65,13 @@
     "duplicate_window_minutes": 30,
     "max_delegation_depth": 1,
     "max_concurrent_agents": 4,
-    "retry_limit": 1
+    "retry_limit": 1,
+    "fable_handoffs_per_round": 1,
+    "allow_opus_subagents": false,
+    "max_helper_handoffs_per_round": 2
   },
   "parallel": {
-    "note": "UPDATED 21 Dec 2026: standard projects use ONE focused Opus planning call (passes.mjs without --multi); the parallel passes below run only with --multi for an explicitly requested complex production. User rule 6 Dec 2026: multitask by free memory. tools/orchestration/capacity.mjs counts free slots; passes.mjs writes one handoff per specialist pass; agent-guard.mjs refuses a helper when memory is below the reserve or the slots are full. mode: auto | off. opus_calls_per_day was raised from 6 to 12 by the user on 6 Dec 2026 (three passes per production).",
+    "note": "UPDATED 21 Dec 2026: standard projects use ONE focused Fable planning call (22 Dec 2026) (passes.mjs without --multi); the parallel passes below run only with --multi for an explicitly requested complex production. User rule 6 Dec 2026: multitask by free memory. tools/orchestration/capacity.mjs counts free slots; passes.mjs writes one handoff per specialist pass; agent-guard.mjs refuses a helper when memory is below the reserve or the slots are full. mode: auto | off. opus_calls_per_day was raised from 6 to 12 by the user on 6 Dec 2026 (three passes per production).",
     "mode": "auto",
     "standard_planning": "single",
     "reserve_gb": 6,
@@ -73,16 +81,30 @@
     "shot_pass_objective": "Write the complete SHOT LIST for the song time range {range} ONLY, strictly inside the locked concept file (do not change the set, clue positions or story): every shot numbered with start-end seconds on lyric words, camera as explicit eye/look/fov keys in set coordinates, who is in frame, the one action, props, the clue fully in frame, light key from pass C. Respect passes B (performance gates) and C (camera and light grammar). Shots >= 1.6 s, cuts within +-0.1 s of a line start or beat, no runs of similar shots. Continue numbering from the shot number given in the handoff.",
     "passes": {
       "creative_director": [
-        { "id": "A", "stage": 1, "name": "concept, story and set (the locked concept)", "objective": "You are the CONCEPT OWNER. Deliver ONLY the locked concept, as short as quality allows: evaluate at least five really different concepts and choose one (why it beats earlier versions), story map with times per act, set map with real dimensions and coordinates (every place, prop and clue object with x/y/z, facing and size), where each character starts and ends each act, how and when each reveal happens, the code-built asset list (Meshy only with exact calls and credits), risks and what to cut first, and a split of the song into 3-5 acts at natural section boundaries. Do NOT write the shot list: parallel shot-list passes will do it from your locked concept. Pass A wins conflicts with B and C." },
-        { "id": "B", "name": "performance", "objective": "Per-character arcs and habits, singer map check, chorus choreography with a distinct purpose per chorus pass, the teaching or clue actions with numeric measurable gates (reach in arm lengths, walking speed, hand and face clearance, heads visible on screen). World-agnostic: key everything to lyric lines and times, not to a set. Do NOT design the set or the shot list." },
-        { "id": "C", "name": "camera, light and render tier", "objective": "Camera families and move vocabulary, light story per song section, colour script, and exactly where the high-quality render tier (look.hq: AO, live reflections, light shafts, instanced particles, supersampling) is used, with a preview-size budget for the GPU. World-agnostic: key everything to song sections and lyric lines. Do NOT design the set or write the shot list." }
+        {
+          "id": "A",
+          "stage": 1,
+          "name": "concept, story and set (the locked concept)",
+          "objective": "You are the CONCEPT OWNER. Deliver ONLY the locked concept, as short as quality allows: evaluate at least five really different concepts and choose one (why it beats earlier versions), story map with times per act, set map with real dimensions and coordinates (every place, prop and clue object with x/y/z, facing and size), where each character starts and ends each act, how and when each reveal happens, the code-built asset list (Meshy only with exact calls and credits), risks and what to cut first, and a split of the song into 3-5 acts at natural section boundaries. Do NOT write the shot list: parallel shot-list passes will do it from your locked concept. Pass A wins conflicts with B and C."
+        },
+        {
+          "id": "B",
+          "name": "performance",
+          "objective": "Per-character arcs and habits, singer map check, chorus choreography with a distinct purpose per chorus pass, the teaching or clue actions with numeric measurable gates (reach in arm lengths, walking speed, hand and face clearance, heads visible on screen). World-agnostic: key everything to lyric lines and times, not to a set. Do NOT design the set or the shot list."
+        },
+        {
+          "id": "C",
+          "name": "camera, light and render tier",
+          "objective": "Camera families and move vocabulary, light story per song section, colour script, and exactly where the high-quality render tier (look.hq: AO, live reflections, light shafts, instanced particles, supersampling) is used, with a preview-size budget for the GPU. World-agnostic: key everything to song sections and lyric lines. Do NOT design the set or write the shot list."
+        }
       ]
     }
   },
   "fallback": {
     "opus": "sonnet",
     "haiku": "sonnet",
-    "policy": "report-never-silent"
+    "policy": "report-never-silent; Fable is never substituted: if unavailable, stop and tell the user",
+    "fable": "none"
   },
   "app_tasks": {
     "lyrics": "sonnet",
@@ -162,9 +184,11 @@
     },
     {
       "category": "new-production",
-      "route": "New rhyme: skill new-rhyme. One Creative Director call (Opus) for the plan, then Sonnet builds. No artistic review unless the user asks (CLAUDE.md rule 0c).",
+      "route": "New rhyme: skill start-project (it calls new-rhyme). ONE Fable planning handoff (Creative Director, model fable) for the complete plan, then Opus (main session) implements it. No artistic review unless the user asks (CLAUDE.md rule 0c).",
       "role": "creative_director",
       "keywords": [
+        "start project",
+        "start-project",
         "new rhyme",
         "new song",
         "new production",
@@ -181,7 +205,7 @@
     },
     {
       "category": "major-creative-rework",
-      "route": "Major creative rework: new version (never edit the delivered one). First check direction mode: if Opus already directed this production, send only the corrections; if never, it is a COMPLETE NEW WORK for the director. One Creative Director call (Opus) with the user's feedback, then Sonnet builds; no artistic review unless the user asks (CLAUDE.md rule 0c).",
+      "route": "Major creative rework: new version (never edit the delivered one). Only with the user feedback: at most ONE Fable planning handoff per feedback round (corrections only if Fable/Opus already directed this production, else a complete new work), then Opus implements in the main session; no artistic review unless the user asks (CLAUDE.md rule 0c).",
       "role": "creative_director",
       "keywords": [
         "redesign",
@@ -204,7 +228,7 @@
     },
     {
       "category": "technical-escalation",
-      "route": "Complex or recurring technical defect: Sonnet investigates first; escalate to the Technical Architect (Opus) only if it is architectural, recurring, or a fix attempt has already failed.",
+      "route": "Complex or recurring technical defect: the Opus main session investigates first; escalate to the Technical Architect (Opus helper, analysis only) only if it is architectural, recurring, or a fix attempt has already failed.",
       "role": "technical_architect",
       "keywords": [
         "still wrong",
@@ -228,7 +252,7 @@
     },
     {
       "category": "metadata",
-      "route": "Lightweight organising: deterministic tools first (tools/assets/*, ffprobe); the Production Assistant (Haiku) for classification or summaries; validate its output.",
+      "route": "Lightweight organising: deterministic tools first (tools/assets/*, ffprobe); the Production Assistant (Haiku) for classification or summaries; validate its output. Sonnet only for admin documentation, file organisation and routine reports.",
       "role": "assistant",
       "keywords": [
         "categorize",
@@ -244,7 +268,7 @@
     },
     {
       "category": "minor-revision",
-      "route": "Minor revision: Sonnet and existing tools, no helper. Make a new version if the project is delivered.",
+      "route": "Minor revision: Opus main session and existing tools, no helper (Sonnet only for admin/metadata). Make a new version if the project is delivered.",
       "role": "implementation",
       "keywords": [
         "change the colour",
@@ -262,7 +286,7 @@
   ],
   "default_route": {
     "category": "implementation",
-    "route": "Sonnet handles it directly with the existing skills and tools; no helper unless the task grows.",
+    "route": "The Opus main session implements directly with the existing skills and tools; no helper unless the task grows. Sonnet only for light admin/metadata work.",
     "role": "implementation"
   },
   "context": {
@@ -297,5 +321,15 @@
     ],
     "assistant": []
   },
-  "project_overrides": {}
+  "project_overrides": {},
+  "architecture": {
+    "note": "PERMANENT (user, 22 Dec 2026): Fable plans (ONE handoff per production round), Opus implements in the MAIN session (no Opus subagents), Sonnet only for light support, Haiku for tiny jobs. Fable is invoked as Agent subagent_type bunny-meadow-creative-director with model \"fable\" (verified in ep 69: ran as claude-fable-5-2). Main-session model is set by .claude/settings.json \"model\" (applies from the next session start) or `claude --model opus` / /model; no hook can switch a running session.",
+    "verified_ids": {
+      "fable": "claude-fable-5-2",
+      "opus": "claude-opus-5-5",
+      "sonnet": "claude-sonnet-5-5",
+      "haiku": "claude-haiku-5-5"
+    },
+    "enforcement": "22 Dec 2026: tools/orchestration/rounds.mjs (registered handoffs with structured episode/round, one Fable handoff per round, helper cap, PLAN.md lock, hard stop after the delivered preview), agent-guard.mjs (unidentified Fable refused, no helpers during a heavy render), preview.mjs (hard stop, DEVIATIONS.md). Tests: node tools/budget/selftest3.mjs."
+  }
 }

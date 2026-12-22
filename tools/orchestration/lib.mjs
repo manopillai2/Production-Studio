@@ -6,11 +6,11 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const CONFIG = path.join(ROOT, 'config/model-routing.json');
-export const LOG_DIR = path.join(ROOT, 'logs/orchestration');
+export const CONFIG = process.env.ORCH_CONFIG || path.join(ROOT, 'config/model-routing.json'); // env overrides: isolated self-tests only
+export const LOG_DIR = process.env.ORCH_LOG_DIR || path.join(ROOT, 'logs/orchestration');
 export const LEDGER = path.join(LOG_DIR, 'agent-usage.jsonl');
 export const GUARD_LOG = path.join(LOG_DIR, 'agent-requests.jsonl');
-export const MODEL_ID = { opus: 'claude-opus-5-5', sonnet: 'claude-sonnet-5-5', haiku: 'claude-haiku-5-5' };
+export const MODEL_ID = { fable: 'claude-fable-5-2', opus: 'claude-opus-5-5', sonnet: 'claude-sonnet-5-5', haiku: 'claude-haiku-5-5' };
 export const aliasOf = (m) => { const s = String(m || '').toLowerCase(); return s.includes('opus') ? 'opus' : s.includes('haiku') ? 'haiku' : s.includes('sonnet') ? 'sonnet' : s.includes('fable') ? 'fable' : s || 'unknown'; };
 
 export function config() { return JSON.parse(fs.readFileSync(CONFIG, 'utf8')); }
@@ -34,6 +34,18 @@ export function projectTranscriptDir() {
   const base = path.join(os.homedir(), '.claude', 'projects');
   const exact = path.join(base, slug); if (fs.existsSync(exact)) return exact;
   const hit = fs.existsSync(base) && fs.readdirSync(base).find((d) => d.toLowerCase() === slug.toLowerCase()); return hit ? path.join(base, hit) : exact;
+}
+
+/** Measured tokens of the MAIN sessions (transcripts) between two timestamps, by model family. Subagent transcripts are in subagents/ and not counted here. */
+export function mainTokens(fromMs, toMs) {
+  const dir = projectTranscriptDir(); const out = {}; if (!fs.existsSync(dir)) return out;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.jsonl'))) {
+    const p = path.join(dir, f); if (fs.statSync(p).mtimeMs < fromMs) continue; const seen = new Set();
+    for (const l of fs.readFileSync(p, 'utf8').split('\n')) { if (!l) continue; let r; try { r = JSON.parse(l); } catch { continue; }
+      const m = r.message; const ts = Date.parse(r.timestamp || ''); if (r.type !== 'assistant' || !m?.model || seen.has(m.id) || !(ts >= fromMs && ts <= toMs)) continue; seen.add(m.id);
+      const k = aliasOf(m.model); const o = (out[k] ||= { replies: 0, input: 0, output: 0, cache: 0 }); const u = m.usage || {};
+      o.replies++; o.input += u.input_tokens || 0; o.output += u.output_tokens || 0; o.cache += (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0); } }
+  return out;
 }
 
 /** Classify a task description with the routing table (keywords, first match by table order).

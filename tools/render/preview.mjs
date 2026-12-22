@@ -4,9 +4,12 @@
 // usage: node tools/render/preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force] [--feedback "<user words>" | --new-direction "<reason>"]
 //   --draft = a working preview for the build and its internal review before v1 is delivered (draft-N.mp4, not counted, not shown to the user).
 //   The first DELIVERED preview of an episode needs no flag. Every later one needs the user's recorded feedback (see the guard below).
+//   --sample --shots 2,9,...: the ~30 s clip for the user's yes (sample-N.mp4); --candidate: the full render for the one look (candidate-N.mp4).
 //   --shots: render these again; every other shot is taken from the cache WITHOUT checking it.
 import { spawn, spawnSync, execFileSync } from 'node:child_process';
 import * as budget from '../budget/budget.mjs';
+import * as start from '../start/start.mjs';
+import * as rounds from '../orchestration/rounds.mjs';
 import { checkPlan, projectDir } from '../checks/plan-check.mjs';
 import { CHROME } from '../browser-path.mjs';
 import crypto from 'node:crypto';
@@ -24,6 +27,18 @@ const args = process.argv.slice(2); const ep = args[0];
 try { (await import('../motion/guard.mjs')).report(); } catch (e) { console.warn(`motion guard skipped: ${e.message}`); } // warning only, never blocks
 const opt = (n, d) => { const i = args.indexOf(n); return i < 0 ? d : args[i + 1]; };
 if (!/^\d+$/.test(ep || '')) throw new Error('usage: preview.mjs <episodeId> [--size 640x360] [--fps 24] [--shots 3,7] [--force]');
+// HARD STOP AFTER PREVIEW V1 (22 Dec 2026, code-enforced for every episode with a recorded round): once the round's preview is delivered,
+// nothing renders for the episode (no second preview, no diagnostic, no draft) until the user's own words open the next round.
+{ const fbw = args.includes('--feedback') ? args[args.indexOf('--feedback') + 1] : args.includes('--new-direction') ? args[args.indexOf('--new-direction') + 1] : null;
+  const g = rounds.previewGate(ep, { feedbackWords: fbw }); if (!g.ok) { console.error(`REFUSED: ${g.msg}`); process.exit(4); } if (g.msg) console.log(g.msg); }
+// START-PROJECT FLOW (user, 22 Dec 2026; episodes from config/budget-scope.json firstStartProjectEpisode): --sample --shots N,M = the ~30 s clip the
+// user approves before the full film; --candidate = the full render the main session looks at once; neither is a delivered preview.
+const SAMPLE = args.includes('--sample'), CANDIDATE = args.includes('--candidate'); const DELIVER = !SAMPLE && !CANDIDATE && !args.includes('--draft');
+{ if ([SAMPLE, CANDIDATE, args.includes('--draft')].filter(Boolean).length > 1) { console.error('REFUSED: use only one of --sample, --candidate, --draft'); process.exit(2); }
+  if (SAMPLE && !args.includes('--shots')) { console.error('REFUSED: --sample needs --shots N,M,...'); process.exit(2); }
+  const pd = path.join(MEDIA_DIR, 'previews', `episode-${ep}`); const prior = fs.existsSync(pd) ? fs.readdirSync(pd).filter((f) => /^preview-v[0-9]+.mp4$/.test(f)).length : 0;
+  const g = SAMPLE ? start.sampleGate(ep) : CANDIDATE ? start.candidateGate(ep) : DELIVER ? start.deliverGate(ep, prior) : { ok: true };
+  if (!g.ok) { console.error(`REFUSED: ${g.msg}`); process.exit(13); } }
 // ONE HEAVY RENDER AT A TIME (user, 21 Dec 2026): previews take the shared GPU/build lock (with-lock.mjs; stale or dead locks are reclaimed,
 // so a blocked or failed project never holds the others). Under with-lock already (STUDIO_LOCKED) nothing changes.
 if (!process.env.STUDIO_LOCKED && !process.env.STUDIO_NO_LOCK) {
@@ -31,7 +46,8 @@ if (!process.env.STUDIO_LOCKED && !process.env.STUDIO_NO_LOCK) {
   const r = spawnSync('node', [wl, '--max-wait', '1800', '--', 'node', ...process.argv.slice(1).map((a) => (/\s/.test(a) ? `"${a}"` : a))], { stdio: 'inherit', shell: false, env: { ...process.env, STUDIO_LOCKED: '1' } });
   process.exit(r.status ?? 1);
 }
-const BUDGETED = budget.ensure(ep); // new productions (config/budget-scope.json) are budgeted even if new-rhyme's init step was skipped const T_START = Date.now();
+const BUDGETED = budget.ensure(ep); // new productions (config/budget-scope.json) are budgeted even if new-rhyme's init step was skipped
+const T_START = Date.now();
 const [W, H] = opt('--size', '640x360').split('x').map(Number); const fps = Number(opt('--fps', 24));
 // --review-size (user, 10 Dec 2026): a mid-size review render up to 1280x720 on the user's explicit request; still far below 4K, final-render gate unchanged.
 if (!isPreviewSize(W, H) && !(args.includes('--review-size') && W <= 1280 && H <= 720)) throw new Error('A preview is at most 960x540 (1280x720 only with --review-size when the user asked for it).');
@@ -56,20 +72,22 @@ const indexFile = path.join(cache, 'index.json');
         const sec = only.reduce((a, n) => a + Math.max(0, (shots[n - 1]?.end_override ?? 0) - (shots[n - 1]?.start_override ?? 0)), 0); const d = budget.diagnostic(ep, sec);
         if (!d.ok) { console.error(`REFUSED: ${d.msg}`); process.exit(10); } } catch (e) { if (e?.code !== 'ENOENT' && !(e instanceof TypeError)) console.warn(`diagnostic pre-check skipped: ${e.message}`); } }
     }
-    if (!process.argv.includes('--draft')) {
+    if (DELIVER || CANDIDATE) {
       const pc = checkPlan(ep); for (const w of pc.warnings) console.log(`plan check note: ${w}`);
       if (!pc.ok) { console.error(`REFUSED: the plan check failed for episode ${ep} (nothing was rendered). Fix PLAN.md / shots.json (deterministic, no review):\n${pc.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(9); }
-      const bf = budget.beginFull(ep); if (!bf.ok) { console.error(`REFUSED: ${bf.msg}`); process.exit(4); }
-      console.log(bf.recovery ? 'budget: recovery of an interrupted render (not a new attempt)' : 'budget: full-length preview attempt recorded');
+      try { const pd = projectDir(ep); const dv = pd && path.join(pd, 'DEVIATIONS.md'); if (dv && rounds.status(ep)?.fableArch && !fs.existsSync(dv)) { console.error(`REFUSED: ${path.relative(process.cwd(), dv)} is missing (nothing was rendered). Opus lists every technically unavoidable deviation from the Fable plan there (shot, planned, built, why), or writes "none".`); process.exit(12); } } catch {}
+      if (CANDIDATE) start.candidateStart(ep);
+      const bf = CANDIDATE ? { ok: true, recovery: false } : budget.beginFull(ep); if (!bf.ok) { console.error(`REFUSED: ${bf.msg}`); process.exit(4); }
+      console.log(CANDIDATE ? 'candidate render (not delivered)' : bf.recovery ? 'budget: recovery of an interrupted render (not a new attempt)' : 'budget: full-length preview attempt recorded');
     }
   }
-  if (!process.argv.includes('--draft') && prior > 0 && !fb && !nd) {
+  if (DELIVER && prior > 0 && !fb && !nd) {
     console.error(`REFUSED: episode ${ep} already has ${prior} preview(s). One preview per round: deliver it and wait for the user's feedback. A new version needs --feedback "<the user's own words>" (or --new-direction "<reason>" for a direction the user ordered).`);
     process.exit(4);
   }
   // LEARNINGS ARE ENFORCED (user, 10 Dec 2026): a delivered preview needs the stage rules loaded in this round and evidence for each
   // (node tools/learnings/brief.mjs check --ep <ep> writes the file to fill). Working previews (--draft) are not gated.
-  if (!process.argv.includes('--draft')) {
+  if (DELIVER) {
     // a delivered preview pins the motion version, so the 4K moves exactly as what the user approved
     try { (await import('../motion/lock.mjs')).lockFromScene(await (await fetch(`${B}/api/episodes/${ep}/scene`)).json()); } catch (e) { console.warn(`motion lock skipped: ${e.message}`); }
     const g = learningsGate({ ep, round: `v${prior + 1}`, rework: prior > 0, since: deliveredPreviews(dir).last });
@@ -87,7 +105,7 @@ const indexFile = path.join(cache, 'index.json');
     if (!mq.ok) { console.error(`REFUSED: the motion QA gate did not pass for episode ${ep} (nothing was rendered).\n${mq.problems.map((x) => `  - ${x}`).join('\n')}`); process.exit(7); }
     if (mq.required) console.log(`motion QA gate: PASS (${mq.report.counts.medium} medium, ${mq.report.counts.low} low findings; visual review still required: logs/motion-qa/episode-${ep}/report.md)`);
   }
-  if (!process.argv.includes('--draft') && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
+  if (DELIVER && (fb || nd)) fs.appendFileSync(path.join(dir, 'feedback.jsonl'), JSON.stringify({ at: new Date().toISOString(), kind: fb ? 'feedback' : 'new-direction', words: String(fb || nd).slice(0, 2000), after_versions: prior }) + String.fromCharCode(10));
 }
 
 let index = {}; try { index = JSON.parse(fs.readFileSync(indexFile, 'utf8')); } catch {}
@@ -131,16 +149,21 @@ try {
     const d = budget.diagnostic(ep, diagSec); if (!d.ok) throw new Error(d.msg);
     console.log(`budget: diagnostic clip ${diagSec.toFixed(1)} s of ${d.left.toFixed(1)} s left`);
   }
+  if (SAMPLE) { const bad = only.filter((n) => !times[n - 1]); if (bad.length) throw new Error(`no shot ${bad.join(', ')} in the film`);
+    const g = start.sampleGate(ep, [...new Set(only)].reduce((a, n) => a + times[n - 1].end - times[n - 1].start, 0)); if (!g.ok) throw new Error(g.msg); }
   const duration = Math.max(times.at(-1).end, scene.audio.duration || 0); const total = Math.ceil(duration * fps);
   const first = times.map((x, k) => (k ? Math.ceil(x.start * fps - 1e-6) : 0));
   const global = sha(JSON.stringify([W, H, fps, scene.timing, scene.look, scene.audio.url, scene.assets]));
   const unchanged = index.build === build && index.direction === direction && index.global === global;
-  const shots = {}; const rendered = []; const reused = []; const segments = [];
+  const shots = {}; const rendered = []; const reused = []; const segments = []; const spans = [];
   for (let k = 0; k < times.length; k++) {
     const from = first[k]; const to = k + 1 < times.length ? first[k + 1] : total; if (to <= from) continue;
     const key = `${k}`; const old = index.shots?.[key]; const file = path.join(cache, `shot-${String(k + 1).padStart(3, '0')}.mp4`);
     const data = sha(JSON.stringify([global, from, to, scene.shots[k]?.setting, scene.shots[k]?.actors, scene.shots[k]?.camera, scene.shots[k]?.lighting]));
     const cached = old && fs.existsSync(file);
+    if (SAMPLE && !only.includes(k + 1)) continue; // the sample holds only its own shots
+    // budgeted diagnostic (--draft --shots): ONLY the listed shots are rendered; an uncached shot outside the list is skipped (21 Dec 2026, ep 67: an empty cache made the diagnostic render the whole film)
+    if (BUDGETED && process.argv.includes('--draft') && !process.argv.includes('--user-draft') && only && !only.includes(k + 1) && !cached) continue;
     let probe = old?.probe;
     let keep;
     if (only) keep = cached && !only.includes(k + 1);
@@ -163,11 +186,12 @@ try {
       fs.rmSync(tmp, { recursive: true, force: true }); rendered.push(k + 1);
       console.log(`shot ${k + 1}/${times.length} rendered (${to}/${total} frames)`);
     }
-    shots[key] = { data, probe }; segments.push(file);
+    // a shot reused WITHOUT checking keeps its old stamp, so the next full run compares it (ep 69 preview-v2: 53 stale shots were reused)
+    shots[key] = only && keep ? old : { data, probe }; segments.push(file); spans.push({ shot: k + 1, from, to });
     // saved after every shot, so an interrupted run continues where it stopped
     fs.writeFileSync(indexFile, JSON.stringify({ global, shots: { ...index.shots, ...shots } }));
   }
-  fs.writeFileSync(indexFile, JSON.stringify({ build, direction, global, shots }));
+  fs.writeFileSync(indexFile, JSON.stringify(only ? { global, shots: { ...index.shots, ...shots } } : { build, direction, global, shots })); // a partial run never stamps the whole film as current
 
   const stamp = (t) => { const ms = Math.round(t * 1000); const p = (n, l = 2) => String(n).padStart(l, '0'); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
   const srt = (list) => list.map((c, i) => `${i + 1}\n${stamp(c.start)} --> ${stamp(c.end)}\n${c.text}\n`).join('\n');
@@ -176,15 +200,26 @@ try {
   fs.writeFileSync(path.join(cache, 'concat.txt'), segments.map((f) => `file '${path.basename(f)}'`).join('\n'));
   // --draft: a working preview for the build and its internal review BEFORE v1 is delivered (draft-N.mp4, never counted, not for the user).
   const draft = process.argv.includes('--draft');
-  const pat = draft ? /^draft-([0-9]+)\.mp4$/ : /^preview-v([0-9]+)\.mp4$/;
+  const stem = SAMPLE ? 'sample-' : CANDIDATE ? 'candidate-' : draft ? 'draft-' : 'preview-v';
+  const pat = new RegExp(`^${stem}([0-9]+)\\.mp4$`);
   const n = fs.readdirSync(dir).reduce((a, f) => Math.max(a, Number(pat.exec(f)?.[1] || 0)), 0) + 1;
-  const out = path.join(dir, draft ? `draft-${n}.mp4` : `preview-v${n}.mp4`);
+  const out = path.join(dir, `${stem}${n}.mp4`);
   const audio = path.join(MEDIA_DIR, scene.audio.url.replace(/^\/media\//, ''));
+  // where every shot sits in THIS video, in frames (a sample is cut together, so its clock is not the song's)
+  let at = 0; const cut = spans.map((x) => { const y = { shot: x.shot, from: at, to: at + x.to - x.from, songFrom: x.from }; at = y.to; return y; });
+  if (SAMPLE) {
+    const clip = (list) => list.flatMap((l) => cut.map((c) => { const a = Math.max(l.start, c.songFrom / fps), b = Math.min(l.end, (c.songFrom + c.to - c.from) / fps); return b - a > 0.15 ? { start: a - c.songFrom / fps + c.from / fps, end: b - c.songFrom / fps + c.from / fps, text: l.text } : null; }).filter(Boolean)).sort((a, b) => a.start - b.start);
+    fs.writeFileSync(path.join(cache, 'lines-sample.srt'), srt(clip((scene.timing?.lines || []).filter((l) => l.start != null && l.end > l.start))) || srt([{ start: 0, end: 0.05, text: ' ' }]));
+    fs.writeFileSync(path.join(cache, 'shots-sample.srt'), srt(clip(times.map((x, k) => ({ start: x.start, end: x.end, text: `shot ${k + 1}: ${x.title || ''}` })))));
+    const au = cut.map((c, i) => `[1:a]atrim=${(c.songFrom / fps).toFixed(4)}:${((c.songFrom + c.to - c.from) / fps).toFixed(4)},asetpts=PTS-STARTPTS,afade=t=in:d=0.04[a${i}]`).join(';');
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, '-filter_complex', `[0:v]subtitles=lines-sample.srt:force_style='FontSize=16,Outline=1',subtitles=shots-sample.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'[v];${au};${cut.map((_, i) => `[a${i}]`).join('')}concat=n=${cut.length}:v=0:a=1[a]`, '-map', '[v]', '-map', '[a]',
+      '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-t', (at / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
+  }
   // opt-in (look.number_cues): the counting / colour badge of the final export is drawn on the preview too, so it can be reviewed
   let look = scene.look || {}; if (typeof look === 'string') look = JSON.parse(look);
   const badgeIn = []; let chain = "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'"; let last = 'v0';
   chain = `[0:v]${chain}[v0]`;
-  if (look.number_cues?.length) {
+  if (!SAMPLE && look.number_cues?.length) {
     const title = await js(`fetch('/api/episodes/${ep}').then((r) => r.json()).then((e) => e.title)`);
     for (const [i, c] of look.number_cues.entries()) {
       const a0 = Math.ceil(c[0] * fps); const a1 = Math.min(total, Math.floor(c[1] * fps));
@@ -196,11 +231,13 @@ try {
       chain += `;[${last}][${i + 2}:v]overlay=eof_action=pass:enable='between(t,${(a0 / fps).toFixed(4)},${((a1 - 0.5) / fps).toFixed(4)})'[v${i + 1}]`; last = `v${i + 1}`;
     }
   }
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, ...badgeIn, '-filter_complex', chain, '-map', `[${last}]`, '-map', '1:a:0',
+  if (!SAMPLE) execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'concat.txt', '-i', audio, ...badgeIn, '-filter_complex', chain, '-map', `[${last}]`, '-map', '1:a:0',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', out], { cwd: cache });
-  report = { preview: out, version: draft ? `draft-${n}` : n, size: `${W}x${H}`, fps, seconds: +(total / fps).toFixed(2), shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
+  report = { preview: out, version: DELIVER ? n : `${stem}${n}`, size: `${W}x${H}`, fps, seconds: +((SAMPLE ? at : total) / fps).toFixed(2), segments: cut, shots_rendered: rendered.length, shots_reused: reused.length, rendered: rendered.join(','), unchecked_reuse: !!only, took_s: Math.round((Date.now() - t0) / 1000), direction };
   fs.writeFileSync(out.replace(/mp4$/, 'json'), JSON.stringify(report, null, 1));
-  if (BUDGETED) { const secs = (Date.now() - T_START) / 1000; if (draft && !process.argv.includes('--user-draft')) budget.addDiagnostic(ep, diagSec, secs); else if (draft) budget.noteFullDraft(ep); else budget.endFull(ep, secs); }
+  if (BUDGETED) { const secs = (Date.now() - T_START) / 1000; if (draft && !process.argv.includes('--user-draft')) budget.addDiagnostic(ep, diagSec, secs); else if (draft) budget.noteFullDraft(ep); else if (DELIVER) budget.endFull(ep, secs); else budget.bump(ep, SAMPLE ? 'sampleRenderSeconds' : 'candidateRenderSeconds', Math.round(secs)); }
+  if (SAMPLE) start.sampleDone(ep, out, only); if (CANDIDATE) start.candidateDone(ep, out, times.length);
+  if (DELIVER) rounds.previewDelivered(ep, out); // the round stops here (hard stop), for every episode
 } finally { try { ws?.close(); } catch {} proc.kill(); await sleep(1500); try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }
 console.log(JSON.stringify(report));
 process.exit(0);

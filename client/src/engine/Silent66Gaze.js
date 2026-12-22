@@ -3,7 +3,7 @@
 // it by ~70 ms. The head is set absolutely from the target (the captured idle's head toss is replaced, not added to), the chest takes
 // 20 % of the yaw, the tilt (roll) comes from the expression and turns toward the subject. Pure in song time.
 import * as THREE from 'three';
-import { TIMELINE, TYPE, PEOPLE, mj } from './Silent66Face.js';
+import { TIMELINE, TYPE, PEOPLE, mj, onSungLine, LINES } from './Silent66Face.js';
 
 const { PI, sin, max, min, abs, atan2, hypot, floor } = Math; const D = PI / 180;
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z); const Q = () => new THREE.Quaternion();
@@ -12,18 +12,16 @@ const lerp = (a, b, k) => a + (b - a) * k;
 const win = (t, a, b, i = 0.4, o = 0.5) => mj((t - a) / i) * (1 - mj((t - b) / o));
 const hash = (s) => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 
-const hosts = (d) => [[0, null], [71.3 + d, 'glory'], [75.6 + d, { y: 0, p: 6 }], [78 + d, 'shelter'], [84 + d, null]];
+// v3: the hosts look at us in the Cloud Garden, at Glory as they land, at the lens on "hallelujah", and wave goodbye to the lens
+const hosts = (d) => [[0, 'camera'], [2.8, null], [67.3, 'camera'], [70.6 + d, 'glory'], [72.28 + d, 'camera'], [75.6 + d, { y: 0, p: 6 }], [78 + d, 'shelter'], [80.6 + d, 'camera']];
 /** per person [time, target, weight]. target: a person, 'baby', 'camera', 'sky', 'dawn', 'star', 'shelter', 'lantern', 'gift', 'lamb',
  *  'donkey', 'doves', a world point [x, y, z], {y, p} (deg, relative to the body: yaw left+, pitch down+) or null (ahead) */
 export const LOOK = {
   // Glory holds every named thing on its word (SCENE-08); listeners follow her with the ripple delays
-  glory: [[0, 'camera'], [2.6, 'doves'], [4.6, 'camera'], [8.2, 'baby'], [11.9, 'camera'], [13.72, 'sky'], [15.7, 'camera'], [16.4, 'baby'], [18.0, 'camera'], [20.6, { y: -8, p: 0 }], [22.88, 'lantern'],
-    [24.4, 'mary'], [27.2, 'mary'], [28.84, 'baby'], [31.8, 'baby'], [36.0, 'baby'], [37.88, 'sky'], [39.18, 'baby'], [45.6, 'baby'], [46.6, { y: 0, p: 8 }], [48.7, { y: 125, p: 2 }], [49.6, null],
-    [51.54, 'camera'], [52.94, 'sky'], [55.5, 'grandpa'], [57.58, 'ama'], [58.5, 'teo'], [59.3, 'camera'], [60.9, 'grandpa'], [62.3, 'camera'], [66.3, 'sky'], [67.98, 'ama'], [69.6, 'teo'],
-    [71.24, 'hostB'], [73.02, 'camera'], [75.18, 'shelter'], [77.9, 'camera'], [79.6, 'ama'], [81.4, 'ama'], [82.4, 'shelter'], [85.32, 'shelter'], [86.04, null], [89.5, 'camera'], [90.6, null],
-    [95.4, 'teo'], [97.6, null], [103.2, 'joseph'], [104.4, 'baby'], [106.74, 'teo'], [108.14, 'sky'], [109.2, 'camera'], [110.56, 'baby'], [113.2, 'camera'], [114.3, 'baby'], [117.26, 'baby'],
-    [119.6, 'teo'], [121.6, 'camera'], [123.0, 'baby'], [124.6, 'camera'], [126.32, 'dawn'], [128.2, 'baby'], [130.2, 'ama'], [131.14, 'camera'], [133.2, 'mary'], [134.4, 'baby'], [135.44, 'camera'],
-    [138.74, 'baby'], [142.8, 'baby'], [147.0, null]],
+  // the singer sings to the lens; she looks away only on the named word, briefly, mostly with her eyes (RCA plan S)
+  glory: [[0, 'camera'], [2.0, { y: 0, p: -14 }], [2.75, 'camera'], [11.0, 'joseph', 0.6], [12.2, 'camera'],
+    ...[[16.4, 'mary'], [27.2, 'mary'], [28.84, 'baby'], [31.8, 'baby'], [39.18, 'baby'], [52.94, 'grandpa'], [66.82, 'skyG'], [71.24, 'hostB'], [77.58, 'shelter'], [114.3, 'baby'], [117.26, 'baby'], [123.0, 'baby'], [126.32, 'dawn'], [132.56, 'ama']].flatMap(([t, who]) => [[t, who, 0.45], [t + 0.85, 'camera']]),
+    [142.8, 'baby'], [147.0, null]],
   // Mary: the baby, and everyone who comes to love him
   mary: [[0, 'baby'], [11.4, 'donkey'], [12.9, 'baby'], [23.13, 'sky', 0.3], [24.15, 'baby'], [27.2, 'glory'], [28.84, 'baby'], [38.13, 'sky', 0.35], [39.15, 'baby'], [99.0, 'baby'], [100.5, 'joseph'], [102.4, 'baby'],
     [103.6, 'glory'], [106.74, 'teo'], [108.4, 'sky', 0.4], [109.4, 'baby'], [113.0, 'baby'], [119.8, 'teo'], [121.6, 'baby'], [126.55, 'dawn', 0.4], [128.0, 'baby'], [130.6, 'ama'], [132.0, 'baby'],
@@ -63,9 +61,17 @@ function angles(A, origin, target, resolve) {
   return { y: yaw, p: atan2(-d.y, max(0.02, h)), w: 1 - mj((abs(yaw) - 100 * D) / (50 * D)) };
 }
 
-/** the sway of a listening singer: child only, on a 3 s cycle, on the lull lines */
-const sway = (n, t) => (n === 'glory' ? 3.2 * sin(2 * PI * t / 3) * (win(t, 12.3, 18, 1, 1) + win(t, 36.1, 45.4, 1, 1) + win(t, 106.7, 113, 1, 1) + 0.6 * win(t, 138.8, 142.6, 1, 1))
-  : n.startsWith('host') ? 3 * sin(2 * PI * (t - n.charCodeAt(4) * 0.2) / 2) * win(t, 72.4, 75.2, 0.6, 0.8) : 0);
+/** v3 lullaby sway (PLAN-V3 8, lullaby-sway): on every sung line Glory and the seated listeners roll +-3 deg on the 3-beat (one sway per
+ *  3 s, inside the 5 deg cap); the listeners follow her a beat later. Off the lines Glory keeps her small lull sway; the hosts sway on
+ *  their slope for the whole verse */
+const sungW = (t) => { let w = 0; for (const l of LINES) w = max(w, win(t, l.start - 0.4, l.end + 0.2, 0.8, 0.9)); return w; };
+const LISTEN = { mary: 0.35, joseph: 0.6, ama: 0.5, teo: 0.75, grandpa: 0.9 };
+const sway = (n, t, A) => {
+  if (n === 'glory') { const w = sungW(t); return 3 * sin(2 * PI * t / 3) * w + 1.2 * sin(2 * PI * t / 3) * (1 - w) * (win(t, 12.3, 18, 1, 1) + win(t, 36.1, 45.4, 1, 1) + win(t, 106.7, 113, 1, 1) + 0.6 * win(t, 138.8, 142.6, 1, 1)); }
+  if (n.startsWith('host')) return 2.5 * sin(2 * PI * (t - n.charCodeAt(4) * 0.2) / 3) * win(t, 72.0, 84.4, 0.8, 0.6);
+  if (LISTEN[n] != null && A?._seated) return 3 * sin(2 * PI * (t - LISTEN[n]) / 3) * sungW(t);
+  return 0;
+};
 
 /** turn head (and a little chest) to this person's target at t, with tilt and nods. resolve(name|point) -> Vector3. Returns the head
  *  angles and the eye angles for the face (deg) */
@@ -82,12 +88,15 @@ export function applyGaze(A, n, t, X, resolve) {
   yaw = clamp(yaw, -68 * D, 68 * D); pitch = clamp(pitch, -30 * D, 34 * D);
   // tilt: toward the subject (top of the head toward it); straight ahead = the person's own side
   const habit = hash(n) % 2 ? 1 : -1; const side = clamp(yaw / (12 * D), -1, 1); const sgn = -(side + habit * (1 - abs(side)));
-  let roll = sgn * min(X.roll, T.roll) * D + sway(n, t) * D;
+  let roll = sgn * min(X.roll, T.roll) * D + sway(n, t, A) * D;
   let extra = X.pitch * D;
   for (const [a, deg] of NODS[n] || []) { const u = (t - a) / (n === 'grandpa' ? 1.1 : 0.85); if (u > 0 && u < 1) extra += sin(PI * u) * deg * D * 1.15; }
   for (const [a, b, deg] of DOZE[n] || []) extra += deg * D * win(t, a, b, 1.5, 0.9);
   for (const [a, b, pp, rr] of LEAN[n] || []) { const w = win(t, a, b, 1.4, 1.2); extra += pp * D * w; roll = lerp(roll, -sgn * habit * rr * D || rr * D, w); }
-  const hp = clamp(pitch + extra, -32 * D, 38 * D);
+  // while she sings the chin never tips away from the lens and the head stays nearly level (the mouth must read)
+  const sung = n === 'glory' && onSungLine(t);
+  if (sung) roll = clamp(roll, -5 * D, 5 * D);
+  const hp = clamp(pitch + (sung ? clamp(extra, -6 * D, 6 * D) : extra), -32 * D, 38 * D);
   // chest share, then neck half way, then the head exactly
   A.turn('Spine2', 0, yaw * 0.2, 0); A.holder.updateMatrixWorld(true);
   const want = (a, b, c2) => A.hq.clone().multiply(Q().setFromEuler(new THREE.Euler(a, b, c2, 'YXZ')));

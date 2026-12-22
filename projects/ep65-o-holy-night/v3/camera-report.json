@@ -1,0 +1,5874 @@
+[
+ {
+  "n": "01",
+  "title": "Walk out of the farmhouse lane",
+  "family": "walk",
+  "start": 0,
+  "end": 4,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 16,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 1.2,
+    "to": 4,
+    "s": 2.5,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 60,
+  "staging": {
+   "mama": {
+    "head": [
+     -13.62,
+     1.39,
+     0.97
+    ],
+    "headAz": 36,
+    "pitch": -19
+   },
+   "mira": {
+    "head": [
+     -12.54,
+     0.81,
+     0.81
+    ],
+    "headAz": 72,
+    "pitch": -3
+   },
+   "kai": {
+    "head": [
+     -13.79,
+     0.72,
+     1.51
+    ],
+    "headAz": 92,
+    "pitch": 13
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    -10.649,
+    0.9,
+    2.539
+   ],
+   "look": [
+    -13.649,
+    0.999,
+    1.139
+   ],
+   "to": [
+    -9.733,
+    0.9,
+    2.528
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 62,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "02",
+  "title": "Mira lifts her straw star",
+  "family": "portrait",
+  "start": 4,
+  "end": 7,
+  "subjects": [
+   "mira"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 5,
+    "to": 7,
+    "s": 2,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "mira": {
+    "head": [
+     -11.62,
+     0.8,
+     0.75
+    ],
+    "headAz": 74,
+    "pitch": -13
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    -9.511,
+    0.8,
+    1.456
+   ],
+   "look": [
+    -12.014,
+    0.728,
+    0.758
+   ],
+   "to": [
+    -8.458,
+    0.8,
+    1.56
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 73,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "03",
+  "title": "Kai yawns, Mama smiles",
+  "family": "two",
+  "start": 7,
+  "end": 9.4,
+  "subjects": [
+   "kai",
+   "mama"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 7.8,
+    "to": 9,
+    "s": 1.25,
+    "bestTurn": 4
+   }
+  ],
+  "facingSpread": 25,
+  "staging": {
+   "kai": {
+    "head": [
+     -12.28,
+     0.73,
+     1.46
+    ],
+    "headAz": 82,
+    "pitch": 11
+   },
+   "mama": {
+    "head": [
+     -11.73,
+     1.41,
+     0.85
+    ],
+    "headAz": 70,
+    "pitch": -19
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    -9.47,
+    1.05,
+    2.893
+   ],
+   "look": [
+    -12.049,
+    1.003,
+    1.147
+   ],
+   "to": [
+    -8.583,
+    1.05,
+    2.894
+   ],
+   "fov": 52,
+   "az": null,
+   "planAz": 56,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C1",
+  "title": "Meanwhile: the family by the cradle",
+  "family": "group",
+  "start": 9.4,
+  "end": 12,
+  "subjects": [
+   "joseph",
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 110,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.29,
+     1.61,
+     -5.7
+    ],
+    "headAz": 42,
+    "pitch": -24
+   },
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -45,
+    "pitch": -13
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.02
+    ],
+    "headAz": 7,
+    "pitch": 40
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.95,
+    1.45,
+    -2.35
+   ],
+   "look": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "to": [
+    2.95,
+    1.4,
+    -2.75
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 4,
+   "fromPlanM": 0.292,
+   "moving": false
+  },
+  "tried": 9,
+  "candidates": 7500,
+  "babyClearMin": 8,
+  "adjusted": true,
+  "was": [
+   "C7 mary 40%"
+  ],
+  "planned": {
+   "from": [
+    2.95,
+    1.3,
+    -2.6
+   ],
+   "look": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "fov": 46,
+   "to": [
+    2.95,
+    1.25,
+    -3
+   ],
+   "look2": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "linear": true
+  },
+  "cutaway": true
+ },
+ {
+  "n": "04",
+  "title": "O holy night: Mama to the lens",
+  "family": "portrait",
+  "start": 12,
+  "end": 15.9,
+  "subjects": [
+   "mama"
+  ],
+  "pass": true,
+  "samples": 16,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mama",
+    "from": 12,
+    "to": 15.9,
+    "s": 4,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "mama": {
+    "head": [
+     -10.69,
+     1.4,
+     0.93
+    ],
+    "headAz": -1,
+    "pitch": -8
+   }
+  },
+  "sungSamples": 16,
+  "singerReadable": 16,
+  "lens": {
+   "from": [
+    -10.412,
+    0.85,
+    4.218
+   ],
+   "look": [
+    -10.712,
+    1.119,
+    0.917
+   ],
+   "fov": 40,
+   "az": null,
+   "planAz": 7,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "05",
+  "title": "The stars are shining",
+  "family": "group",
+  "start": 15.9,
+  "end": 18.1,
+  "subjects": [
+   "mama",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 28,
+  "staging": {
+   "mama": {
+    "head": [
+     -10.69,
+     1.4,
+     0.89
+    ],
+    "headAz": 16,
+    "pitch": 18
+   },
+   "kai": {
+    "head": [
+     -11.44,
+     0.73,
+     1.41
+    ],
+    "headAz": 42,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 9,
+  "singerReadable": 9,
+  "lens": {
+   "from": [
+    -9.497,
+    1.2,
+    4.118
+   ],
+   "look": [
+    -11.062,
+    2,
+    1.153
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": 68,
+   "fromPlanM": 2.867,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 192,
+  "babyClearMin": null,
+  "camera": "v2 lifted",
+  "changed": true,
+  "newFails": []
+ },
+ {
+  "n": "05i",
+  "title": "The firefly on Mama palm",
+  "family": "long",
+  "start": 18.1,
+  "end": 20.28,
+  "subjects": [
+   "mama"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "mama": {
+    "head": [
+     -10.69,
+     1.4,
+     0.92
+    ],
+    "headAz": 27,
+    "pitch": -1
+   }
+  },
+  "sungSamples": 9,
+  "singerReadable": 9,
+  "lens": {
+   "from": [
+    -10.698,
+    1.2,
+    4.104
+   ],
+   "look": [
+    -10.56,
+    1.156,
+    1.008
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": -3,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "06",
+  "title": "Mira points, Kai waves at the lamb",
+  "family": "group",
+  "start": 20.28,
+  "end": 24.06,
+  "subjects": [
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 15,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 22,
+    "to": 24.06,
+    "s": 2,
+    "bestTurn": 4
+   }
+  ],
+  "facingSpread": 65,
+  "staging": {
+   "mira": {
+    "head": [
+     -10.11,
+     0.8,
+     0.76
+    ],
+    "headAz": 6,
+    "pitch": 21
+   },
+   "kai": {
+    "head": [
+     -11.45,
+     0.74,
+     1.41
+    ],
+    "headAz": 42,
+    "pitch": 2
+   }
+  },
+  "sungSamples": 15,
+  "singerReadable": 7,
+  "lens": {
+   "from": [
+    -9.19,
+    0.8,
+    3.582
+   ],
+   "look": [
+    -10.777,
+    0.708,
+    1.085
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 32,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "07",
+  "title": "The dear birth: hand on heart",
+  "family": "portrait",
+  "start": 24.06,
+  "end": 28.18,
+  "subjects": [
+   "mama"
+  ],
+  "pass": true,
+  "samples": 16,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mama",
+    "from": 24.2,
+    "to": 28,
+    "s": 2.25,
+    "bestTurn": 0
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "mama": {
+    "head": [
+     -10.7,
+     1.4,
+     0.92
+    ],
+    "headAz": 3,
+    "pitch": -9
+   }
+  },
+  "sungSamples": 16,
+  "singerReadable": 16,
+  "lens": {
+   "from": [
+    -10.112,
+    1.3,
+    3.876
+   ],
+   "look": [
+    -10.712,
+    1.12,
+    0.926
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": 13,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C2",
+  "title": "The birth: the baby waves",
+  "family": "baby",
+  "start": 28.18,
+  "end": 30.7,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.01
+    ],
+    "headAz": 7,
+    "pitch": 40
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.9,
+    1.1,
+    -2.95
+   ],
+   "look": [
+    2.95,
+    0.42,
+    -4.98
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": -1,
+   "fromPlanM": 0.15,
+   "moving": false
+  },
+  "tried": 9,
+  "candidates": 7500,
+  "babyClearMin": 8,
+  "adjusted": true,
+  "was": [
+   "C1 baby by set 50%"
+  ],
+  "planned": {
+   "from": [
+    2.9,
+    0.95,
+    -2.95
+   ],
+   "look": [
+    2.95,
+    0.42,
+    -4.98
+   ],
+   "fov": 26
+  },
+  "cutaway": true
+ },
+ {
+  "n": "08",
+  "title": "Mira waves goodnight",
+  "family": "group",
+  "start": 30.7,
+  "end": 33.42,
+  "subjects": [
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 11,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 30.8,
+    "to": 32.9,
+    "s": 2,
+    "bestTurn": 5
+   }
+  ],
+  "facingSpread": 13,
+  "staging": {
+   "mira": {
+    "head": [
+     -9.4,
+     0.78,
+     0.58
+    ],
+    "headAz": 71,
+    "pitch": -6
+   },
+   "kai": {
+    "head": [
+     -10.29,
+     0.72,
+     1.34
+    ],
+    "headAz": 74,
+    "pitch": 12
+   }
+  },
+  "sungSamples": 8,
+  "singerReadable": 8,
+  "lens": {
+   "from": [
+    -7.363,
+    0.8,
+    2.085
+   ],
+   "look": [
+    -10.246,
+    0.707,
+    1.016
+   ],
+   "to": [
+    -6.568,
+    0.8,
+    1.977
+   ],
+   "fov": 48,
+   "az": 70,
+   "planAz": 61,
+   "fromPlanM": 0.643,
+   "moving": true
+  },
+  "tried": 8,
+  "candidates": 11088,
+  "babyClearMin": null,
+  "changed": true,
+  "camera": "re-solved",
+  "was": [
+   "C7 kai",
+   "C7 mama",
+   "SHARE mira"
+  ],
+  "newFails": []
+ },
+ {
+  "n": "09",
+  "title": "Long lay the world: three in a chain",
+  "family": "walk",
+  "start": 33.42,
+  "end": 37.04,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 33,
+  "staging": {
+   "mama": {
+    "head": [
+     -8.72,
+     1.41,
+     0.91
+    ],
+    "headAz": 61,
+    "pitch": -19
+   },
+   "mira": {
+    "head": [
+     -8.24,
+     0.8,
+     0.49
+    ],
+    "headAz": 52,
+    "pitch": -10
+   },
+   "kai": {
+    "head": [
+     -9.26,
+     0.73,
+     1.39
+    ],
+    "headAz": 72,
+    "pitch": 0
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 14,
+  "lens": {
+   "from": [
+    -5.295,
+    1.2,
+    4.339
+   ],
+   "look": [
+    -10.029,
+    0.995,
+    0.984
+   ],
+   "to": [
+    -3.861,
+    1.2,
+    4.294
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 45,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "10",
+  "title": "Pining: sleepy walk to the well",
+  "family": "walk",
+  "start": 37.04,
+  "end": 39.98,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 36.5,
+    "to": 40.5,
+    "s": 3,
+    "bestTurn": 5
+   }
+  ],
+  "facingSpread": 41,
+  "staging": {
+   "mama": {
+    "head": [
+     -7.52,
+     1.39,
+     0.95
+    ],
+    "headAz": 56,
+    "pitch": -8
+   },
+   "mira": {
+    "head": [
+     -7.08,
+     0.8,
+     0.61
+    ],
+    "headAz": 45,
+    "pitch": -4
+   },
+   "kai": {
+    "head": [
+     -8.26,
+     0.74,
+     1.42
+    ],
+    "headAz": 74,
+    "pitch": 20
+   }
+  },
+  "sungSamples": 12,
+  "singerReadable": 12,
+  "lens": {
+   "from": [
+    -5.846,
+    1.1,
+    2.801
+   ],
+   "look": [
+    -8.492,
+    0.998,
+    0.959
+   ],
+   "to": [
+    -4.459,
+    1.1,
+    2.866
+   ],
+   "fov": 48,
+   "az": null,
+   "planAz": 43,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "11",
+  "title": "He appeared: the star blazes",
+  "family": "group",
+  "start": 39.98,
+  "end": 43.46,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "mama": {
+    "head": [
+     -6.82,
+     1.4,
+     1.02
+    ],
+    "headAz": 33,
+    "pitch": -6
+   },
+   "mira": {
+    "head": [
+     -6.33,
+     0.8,
+     0.75
+    ],
+    "headAz": 17,
+    "pitch": 1
+   },
+   "kai": {
+    "head": [
+     -7.37,
+     0.73,
+     1.35
+    ],
+    "headAz": 59,
+    "pitch": 23
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 14,
+  "lens": {
+   "from": [
+    -5.413,
+    0.6,
+    3.393
+   ],
+   "look": [
+    -6.913,
+    1.373,
+    1.042
+   ],
+   "fov": 50,
+   "az": 33,
+   "planAz": 15,
+   "fromPlanM": 0.529,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 16380,
+  "babyClearMin": null,
+  "changed": true,
+  "camera": "re-solved",
+  "was": [
+   "SINGER turned"
+  ],
+  "newFails": []
+ },
+ {
+  "n": "12",
+  "title": "Mama crouches by Mira",
+  "family": "two",
+  "start": 43.46,
+  "end": 47.06,
+  "subjects": [
+   "mama",
+   "mira"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 45.6,
+    "to": 47.06,
+    "s": 1,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 58,
+  "staging": {
+   "mama": {
+    "head": [
+     -6.49,
+     1.09,
+     1.12
+    ],
+    "headAz": 38,
+    "pitch": -5
+   },
+   "mira": {
+    "head": [
+     -6.29,
+     0.8,
+     0.74
+    ],
+    "headAz": 7,
+    "pitch": 6
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 14,
+  "lens": {
+   "from": [
+    -5.138,
+    0.75,
+    3.537
+   ],
+   "look": [
+    -6.443,
+    0.944,
+    0.927
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 26,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C3",
+  "title": "A thrill of hope: the baby reaches up",
+  "family": "two",
+  "start": 47.06,
+  "end": 49.3,
+  "subjects": [
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -26,
+    "pitch": -24
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.97
+    ],
+    "headAz": 7,
+    "pitch": 39
+   }
+  },
+  "sungSamples": 9,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.75,
+    1.15,
+    -2.75
+   ],
+   "look": [
+    3.15,
+    0.8,
+    -5.25
+   ],
+   "fov": 40,
+   "az": null,
+   "planAz": 13,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 7500,
+  "babyClearMin": 8,
+  "adjusted": true,
+  "was": [
+   "FRAME mary 100%",
+   "FRAME joseph cut by the edge 100%"
+  ],
+  "planned": {
+   "from": [
+    3.75,
+    1.15,
+    -2.75
+   ],
+   "look": [
+    3.15,
+    0.7,
+    -5.25
+   ],
+   "fov": 34
+  },
+  "cutaway": true
+ },
+ {
+  "n": "13",
+  "title": "A thrill of hope",
+  "family": "group",
+  "start": 49.3,
+  "end": 53.14,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 15,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 49.5,
+    "to": 53,
+    "s": 3.25,
+    "bestTurn": 14
+   },
+   {
+    "who": "mira",
+    "from": 49.5,
+    "to": 53,
+    "s": 2.75,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 68,
+  "staging": {
+   "mama": {
+    "head": [
+     -6.77,
+     1.4,
+     1.02
+    ],
+    "headAz": 25,
+    "pitch": -20
+   },
+   "mira": {
+    "head": [
+     -6.31,
+     0.79,
+     0.75
+    ],
+    "headAz": -1,
+    "pitch": 5
+   },
+   "kai": {
+    "head": [
+     -7.38,
+     0.73,
+     1.35
+    ],
+    "headAz": 44,
+    "pitch": 8
+   }
+  },
+  "sungSamples": 15,
+  "singerReadable": 15,
+  "lens": {
+   "from": [
+    -5.965,
+    0.45,
+    4.177
+   ],
+   "look": [
+    -6.841,
+    0.785,
+    1.052
+   ],
+   "fov": 52,
+   "az": null,
+   "planAz": 16,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "14",
+  "title": "The weary world rejoices",
+  "family": "group",
+  "start": 53.14,
+  "end": 57,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 15,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 54,
+    "to": 57.6,
+    "s": 2.75,
+    "bestTurn": 7
+   }
+  ],
+  "facingSpread": 150,
+  "staging": {
+   "mama": {
+    "head": [
+     -6.84,
+     1.4,
+     1.02
+    ],
+    "headAz": -1,
+    "pitch": -18
+   },
+   "mira": {
+    "head": [
+     -6.33,
+     0.8,
+     0.74
+    ],
+    "headAz": 9,
+    "pitch": 4
+   },
+   "kai": {
+    "head": [
+     -7.35,
+     0.73,
+     1.33
+    ],
+    "headAz": 45,
+    "pitch": 11
+   }
+  },
+  "sungSamples": 15,
+  "singerReadable": 15,
+  "lens": {
+   "from": [
+    -5.539,
+    0.7,
+    3.648
+   ],
+   "look": [
+    -6.844,
+    1.007,
+    1.025
+   ],
+   "fov": 52,
+   "az": null,
+   "planAz": 26,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "15",
+  "title": "Yonder breaks: Mama points east",
+  "family": "group",
+  "start": 57,
+  "end": 61.42,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 52,
+  "staging": {
+   "mama": {
+    "head": [
+     -6.78,
+     1.4,
+     0.92
+    ],
+    "headAz": 23,
+    "pitch": -11
+   },
+   "mira": {
+    "head": [
+     -5.97,
+     0.79,
+     0.57
+    ],
+    "headAz": 42,
+    "pitch": 0
+   },
+   "kai": {
+    "head": [
+     -7.36,
+     0.73,
+     1.35
+    ],
+    "headAz": 40,
+    "pitch": 7
+   }
+  },
+  "sungSamples": 18,
+  "singerReadable": 18,
+  "lens": {
+   "from": [
+    -6.279,
+    0.9,
+    5.4
+   ],
+   "look": [
+    -6.819,
+    1.007,
+    1.023
+   ],
+   "to": [
+    -5.194,
+    0.9,
+    5.071
+   ],
+   "fov": 48,
+   "az": null,
+   "planAz": -12,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C4",
+  "title": "Joseph looks out to the morn",
+  "family": "two",
+  "start": 61.42,
+  "end": 64.88,
+  "subjects": [
+   "joseph",
+   "mary"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.3,
+     1.6,
+     -5.68
+    ],
+    "headAz": -8,
+    "pitch": -11
+   },
+   "mary": {
+    "head": [
+     3.32,
+     1.27,
+     -5.43
+    ],
+    "headAz": -25,
+    "pitch": -26
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    1.75,
+    1.3,
+    -2.65
+   ],
+   "look": [
+    2.15,
+    1.5,
+    -5.7
+   ],
+   "to": [
+    1.8,
+    1.3,
+    -2.95
+   ],
+   "fov": 37,
+   "az": null,
+   "planAz": -7,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 7500,
+  "babyClearMin": null,
+  "adjusted": true,
+  "was": [
+   "FRAME mary 36%"
+  ],
+  "planned": {
+   "from": [
+    1.75,
+    1.3,
+    -2.65
+   ],
+   "look": [
+    2.15,
+    1.5,
+    -5.7
+   ],
+   "fov": 34,
+   "to": [
+    1.8,
+    1.3,
+    -2.95
+   ],
+   "look2": [
+    2.15,
+    1.5,
+    -5.7
+   ],
+   "linear": true
+  },
+  "cutaway": true
+ },
+ {
+  "n": "17",
+  "title": "Fall on your knees",
+  "family": "group",
+  "start": 64.88,
+  "end": 69.42,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "mama": {
+    "head": [
+     -4.32,
+     1.24,
+     1.25
+    ],
+    "headAz": 3,
+    "pitch": -19
+   },
+   "mira": {
+    "head": [
+     -3.73,
+     0.8,
+     0.15
+    ],
+    "headAz": -13,
+    "pitch": -11
+   },
+   "kai": {
+    "head": [
+     -5.04,
+     0.73,
+     1.07
+    ],
+    "headAz": 36,
+    "pitch": 7
+   }
+  },
+  "sungSamples": 18,
+  "singerReadable": 18,
+  "lens": {
+   "from": [
+    -3.833,
+    0.8,
+    4.011
+   ],
+   "look": [
+    -4.382,
+    0.726,
+    0.859
+   ],
+   "fov": 48,
+   "az": null,
+   "planAz": 19,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "18",
+  "title": "Kai kneels, Mira giggles",
+  "family": "portrait",
+  "start": 69.42,
+  "end": 72.48,
+  "subjects": [
+   "kai",
+   "mira"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 70,
+    "to": 72.4,
+    "s": 2,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 68,
+  "staging": {
+   "kai": {
+    "head": [
+     -5.05,
+     0.73,
+     1.07
+    ],
+    "headAz": 34,
+    "pitch": 1
+   },
+   "mira": {
+    "head": [
+     -3.72,
+     0.71,
+     0.09
+    ],
+    "headAz": -23,
+    "pitch": -3
+   }
+  },
+  "sungSamples": 12,
+  "singerReadable": 12,
+  "lens": {
+   "from": [
+    -4.129,
+    0.6,
+    4.105
+   ],
+   "look": [
+    -4.402,
+    0.637,
+    0.546
+   ],
+   "fov": 40,
+   "az": null,
+   "planAz": 4,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "19",
+  "title": "Angel voices",
+  "family": "group",
+  "start": 72.48,
+  "end": 79.7,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 29,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 44,
+  "staging": {
+   "mama": {
+    "head": [
+     -4.31,
+     1.23,
+     1.23
+    ],
+    "headAz": 7,
+    "pitch": 14
+   },
+   "mira": {
+    "head": [
+     -3.72,
+     0.71,
+     0.08
+    ],
+    "headAz": -5,
+    "pitch": 17
+   },
+   "kai": {
+    "head": [
+     -5.09,
+     0.66,
+     1.02
+    ],
+    "headAz": 31,
+    "pitch": 16
+   }
+  },
+  "sungSamples": 29,
+  "singerReadable": 29,
+  "lens": {
+   "from": [
+    -3.768,
+    0.9,
+    4.679
+   ],
+   "look": [
+    -4.405,
+    1.066,
+    0.661
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": 14,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C5",
+  "title": "Joseph bows by the cradle",
+  "family": "group",
+  "start": 79.7,
+  "end": 82,
+  "subjects": [
+   "joseph",
+   "mary"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.36,
+     1.59,
+     -5.66
+    ],
+    "headAz": 41,
+    "pitch": -27
+   },
+   "mary": {
+    "head": [
+     3.32,
+     1.27,
+     -5.43
+    ],
+    "headAz": -26,
+    "pitch": -25
+   }
+  },
+  "sungSamples": 9,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.45,
+    1.2,
+    -2.75
+   ],
+   "look": [
+    2.6,
+    1.15,
+    -5.6
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": -3,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 7500,
+  "babyClearMin": 7,
+  "adjusted": true,
+  "was": [
+   "OBJ cradle out of frame 100%"
+  ],
+  "planned": {
+   "from": [
+    2.45,
+    1.2,
+    -2.75
+   ],
+   "look": [
+    2.6,
+    1.15,
+    -5.6
+   ],
+   "fov": 40
+  },
+  "cutaway": true
+ },
+ {
+  "n": "20",
+  "title": "O night divine: stroking the lamb",
+  "family": "two",
+  "start": 82,
+  "end": 87.2,
+  "subjects": [
+   "mama",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 21,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mama",
+    "from": 84.7,
+    "to": 87.2,
+    "s": 2.5,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 35,
+  "staging": {
+   "mama": {
+    "head": [
+     -4.34,
+     1.19,
+     1.46
+    ],
+    "headAz": 1,
+    "pitch": -21
+   },
+   "kai": {
+    "head": [
+     -5.08,
+     0.65,
+     1.06
+    ],
+    "headAz": 34,
+    "pitch": -18
+   }
+  },
+  "sungSamples": 21,
+  "singerReadable": 21,
+  "lens": {
+   "from": [
+    -4.189,
+    0.75,
+    4.147
+   ],
+   "look": [
+    -4.642,
+    0.721,
+    1.296
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 15,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "21",
+  "title": "Christ: the lamb yawns",
+  "family": "portrait",
+  "start": 87.2,
+  "end": 91.76,
+  "subjects": [
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 89,
+    "to": 91.76,
+    "s": 2.75,
+    "bestTurn": 0
+   }
+  ],
+  "facingSpread": 51,
+  "staging": {
+   "mira": {
+    "head": [
+     -3.72,
+     0.71,
+     0.09
+    ],
+    "headAz": -12,
+    "pitch": -9
+   },
+   "kai": {
+    "head": [
+     -5.09,
+     0.66,
+     1.03
+    ],
+    "headAz": 31,
+    "pitch": -11
+   }
+  },
+  "sungSamples": 18,
+  "singerReadable": 18,
+  "lens": {
+   "from": [
+    -3.899,
+    0.5,
+    3.951
+   ],
+   "look": [
+    -4.404,
+    0.843,
+    0.798
+   ],
+   "fov": 36,
+   "az": null,
+   "planAz": 9,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C6",
+  "title": "Christ is born: the baby smiles",
+  "family": "baby",
+  "start": 91.76,
+  "end": 94.4,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 11,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.97
+    ],
+    "headAz": 7,
+    "pitch": 40
+   }
+  },
+  "sungSamples": 11,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.2,
+    1.2,
+    -2.9
+   ],
+   "look": [
+    2.98,
+    0.5,
+    -4.98
+   ],
+   "to": [
+    3.15,
+    1.18,
+    -3.05
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": 6,
+   "fromPlanM": 0.15,
+   "moving": false
+  },
+  "tried": 3,
+  "candidates": 7500,
+  "babyClearMin": 8,
+  "adjusted": true,
+  "was": [
+   "FRAME mary cut by the edge 18%",
+   "C7 mary 18%",
+   "C1 baby by set 9%"
+  ],
+  "planned": {
+   "from": [
+    3.2,
+    1.05,
+    -2.9
+   ],
+   "look": [
+    2.98,
+    0.5,
+    -4.98
+   ],
+   "fov": 30,
+   "to": [
+    3.15,
+    1.03,
+    -3.05
+   ],
+   "look2": [
+    2.98,
+    0.5,
+    -4.98
+   ],
+   "linear": true
+  },
+  "cutaway": true
+ },
+ {
+  "n": "22",
+  "title": "Born: Kai shows the flower",
+  "family": "portrait",
+  "start": 94.4,
+  "end": 96.68,
+  "subjects": [
+   "kai"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 95.5,
+    "to": 96.68,
+    "s": 1.25,
+    "bestTurn": 27
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "kai": {
+    "head": [
+     -5.09,
+     0.66,
+     1.03
+    ],
+    "headAz": 27,
+    "pitch": -28
+   }
+  },
+  "sungSamples": 4,
+  "singerReadable": 4,
+  "lens": {
+   "from": [
+    -4.358,
+    0.6,
+    3.823
+   ],
+   "look": [
+    -5.075,
+    0.506,
+    1.085
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 12,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "23",
+  "title": "Divine: star and flower held high",
+  "family": "group",
+  "start": 96.68,
+  "end": 102.08,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 22,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "mama": {
+    "head": [
+     -4.18,
+     1.4,
+     1.29
+    ],
+    "headAz": -1,
+    "pitch": 10
+   },
+   "mira": {
+    "head": [
+     -3.71,
+     0.8,
+     0.22
+    ],
+    "headAz": -7,
+    "pitch": 20
+   },
+   "kai": {
+    "head": [
+     -5.03,
+     0.74,
+     1.04
+    ],
+    "headAz": 22,
+    "pitch": 5
+   }
+  },
+  "sungSamples": 22,
+  "singerReadable": 22,
+  "lens": {
+   "from": [
+    -4.045,
+    0.9,
+    5.152
+   ],
+   "look": [
+    -4.377,
+    1.798,
+    0.751
+   ],
+   "fov": 56,
+   "az": null,
+   "planAz": 10,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "24",
+  "title": "Hand in hand onto the path",
+  "family": "walk",
+  "start": 102.08,
+  "end": 104.34,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 9,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 68,
+  "staging": {
+   "mama": {
+    "head": [
+     -4.11,
+     1.41,
+     1.17
+    ],
+    "headAz": 58,
+    "pitch": -11
+   },
+   "mira": {
+    "head": [
+     -3.69,
+     0.8,
+     0.19
+    ],
+    "headAz": 29,
+    "pitch": 7
+   },
+   "kai": {
+    "head": [
+     -4.68,
+     0.71,
+     1.96
+    ],
+    "headAz": 67,
+    "pitch": 26
+   }
+  },
+  "sungSamples": 1,
+  "singerReadable": 1,
+  "lens": {
+   "from": [
+    -0.802,
+    0.95,
+    2.194
+   ],
+   "look": [
+    -4.353,
+    0.998,
+    0.989
+   ],
+   "to": [
+    0.04,
+    0.95,
+    1.879
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 64,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C7",
+  "title": "Mary smiles toward the cave mouth",
+  "family": "group",
+  "start": 104.34,
+  "end": 107.6,
+  "subjects": [
+   "joseph",
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 13,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 69,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.3,
+     1.61,
+     -5.7
+    ],
+    "headAz": 41,
+    "pitch": -24
+   },
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -28,
+    "pitch": -11
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.02
+    ],
+    "headAz": 7,
+    "pitch": 39
+   }
+  },
+  "sungSamples": 13,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.95,
+    1.3,
+    -2.35
+   ],
+   "look": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "to": [
+    2.95,
+    1.25,
+    -2.75
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 4,
+   "fromPlanM": 0.25,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 7500,
+  "babyClearMin": 8,
+  "adjusted": true,
+  "was": [
+   "C7 mary 39%"
+  ],
+  "planned": {
+   "from": [
+    2.95,
+    1.3,
+    -2.6
+   ],
+   "look": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "fov": 46,
+   "to": [
+    2.95,
+    1.25,
+    -3
+   ],
+   "look2": [
+    2.75,
+    0.95,
+    -5.45
+   ],
+   "linear": true
+  },
+  "cutaway": true
+ },
+ {
+  "n": "25",
+  "title": "The glowing path (v1 24 kept)",
+  "family": "walk",
+  "start": 107.6,
+  "end": 114.6,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 28,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 50,
+  "staging": {
+   "mama": {
+    "head": [
+     -2.29,
+     1.41,
+     0.82
+    ],
+    "headAz": 122,
+    "pitch": -11
+   },
+   "mira": {
+    "head": [
+     -3.24,
+     0.8,
+     0.25
+    ],
+    "headAz": 78,
+    "pitch": 4
+   },
+   "kai": {
+    "head": [
+     -2.38,
+     0.74,
+     1.41
+    ],
+    "headAz": 82,
+    "pitch": -10
+   }
+  },
+  "sungSamples": 20,
+  "singerReadable": 20,
+  "lens": {
+   "from": [
+    -1.137,
+    0.65,
+    -0.831
+   ],
+   "look": [
+    -3.849,
+    0.953,
+    0.672
+   ],
+   "to": [
+    1.194,
+    0.65,
+    -0.656
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": 119,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "26",
+  "title": "Led by the light (v1 25 kept)",
+  "family": "walk",
+  "start": 114.6,
+  "end": 120.86,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 25,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 41,
+  "staging": {
+   "mama": {
+    "head": [
+     -0.06,
+     1.38,
+     0.45
+    ],
+    "headAz": 68,
+    "pitch": -1
+   },
+   "mira": {
+    "head": [
+     0.56,
+     0.8,
+     0.04
+    ],
+    "headAz": 83,
+    "pitch": 2
+   },
+   "kai": {
+    "head": [
+     -0.02,
+     0.72,
+     0.91
+    ],
+    "headAz": 88,
+    "pitch": 3
+   }
+  },
+  "sungSamples": 25,
+  "singerReadable": 25,
+  "lens": {
+   "from": [
+    1.712,
+    0.8,
+    2.509
+   ],
+   "look": [
+    -1.406,
+    0.953,
+    0.78
+   ],
+   "to": [
+    3.983,
+    0.8,
+    1.964
+   ],
+   "fov": 50,
+   "az": null,
+   "planAz": 61,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "27",
+  "title": "Joseph welcomes them",
+  "family": "group",
+  "start": 120.86,
+  "end": 121.75,
+  "subjects": [
+   "joseph",
+   "mama",
+   "mira"
+  ],
+  "pass": true,
+  "samples": 4,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 63,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.53,
+     1.6,
+     -3.24
+    ],
+    "headAz": 55,
+    "pitch": -14
+   },
+   "mama": {
+    "head": [
+     1.21,
+     1.39,
+     0.27
+    ],
+    "headAz": 90,
+    "pitch": -3
+   },
+   "mira": {
+    "head": [
+     1.48,
+     0.8,
+     -0.18
+    ],
+    "headAz": 47,
+    "pitch": 8
+   }
+  },
+  "sungSamples": 4,
+  "singerReadable": 4,
+  "lens": {
+   "from": [
+    7,
+    1.2,
+    0.2
+   ],
+   "look": [
+    1.8,
+    1,
+    -0.6
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 81,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "27b",
+  "title": "Joseph welcomes them",
+  "family": "group",
+  "start": 121.75,
+  "end": 124.36,
+  "subjects": [
+   "joseph",
+   "mama",
+   "mira"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 70,
+  "staging": {
+   "joseph": {
+    "head": [
+     2.73,
+     1.61,
+     -3.16
+    ],
+    "headAz": 74,
+    "pitch": -9
+   },
+   "mama": {
+    "head": [
+     1.84,
+     1.36,
+     0.23
+    ],
+    "headAz": 119,
+    "pitch": -6
+   },
+   "mira": {
+    "head": [
+     1.07,
+     0.8,
+     -0.2
+    ],
+    "headAz": 131,
+    "pitch": 2
+   }
+  },
+  "sungSamples": 10,
+  "singerReadable": 10,
+  "lens": {
+   "from": [
+    6.016,
+    1,
+    -3.058
+   ],
+   "look": [
+    1.917,
+    1.145,
+    -1.459
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 111,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "28",
+  "title": "Cradle: the baby waves",
+  "family": "two",
+  "start": 124.36,
+  "end": 126.3,
+  "subjects": [
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 8,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.44
+    ],
+    "headAz": -20,
+    "pitch": -7
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.02
+    ],
+    "headAz": 6,
+    "pitch": 30
+   }
+  },
+  "sungSamples": 8,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.421,
+    1.35,
+    -2.742
+   ],
+   "look": [
+    3.144,
+    0.756,
+    -5.215
+   ],
+   "fov": 40,
+   "az": null,
+   "planAz": 6,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "29",
+  "title": "We stand: hands to hearts",
+  "family": "group",
+  "start": 126.3,
+  "end": 129.95,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 15,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mama",
+    "from": 126.5,
+    "to": 128.9,
+    "s": 1.5,
+    "bestTurn": 6
+   }
+  ],
+  "facingSpread": 97,
+  "staging": {
+   "mama": {
+    "head": [
+     2.03,
+     1.4,
+     0.24
+    ],
+    "headAz": 132,
+    "pitch": -6
+   },
+   "mira": {
+    "head": [
+     0.71,
+     0.79,
+     -1.54
+    ],
+    "headAz": 135,
+    "pitch": -4
+   },
+   "kai": {
+    "head": [
+     2.47,
+     0.73,
+     -0.06
+    ],
+    "headAz": 164,
+    "pitch": -3
+   }
+  },
+  "sungSamples": 10,
+  "singerReadable": 10,
+  "lens": {
+   "from": [
+    5.16,
+    1,
+    -1.298
+   ],
+   "look": [
+    1.396,
+    1.008,
+    -0.149
+   ],
+   "to": [
+    5.542,
+    1,
+    -2.223
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 79,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "30",
+  "title": "Kai tugs and points east",
+  "family": "two",
+  "start": 129.95,
+  "end": 134.9,
+  "subjects": [
+   "mama",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 20,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 31,
+  "staging": {
+   "mama": {
+    "head": [
+     1.79,
+     1.34,
+     -1.25
+    ],
+    "headAz": 109,
+    "pitch": -7
+   },
+   "kai": {
+    "head": [
+     2.36,
+     0.73,
+     -1.44
+    ],
+    "headAz": 114,
+    "pitch": 0
+   }
+  },
+  "sungSamples": 20,
+  "singerReadable": 20,
+  "lens": {
+   "from": [
+    5.2,
+    0.9,
+    -1.8
+   ],
+   "look": [
+    2.25,
+    1,
+    -0.1
+   ],
+   "fov": 52,
+   "az": null,
+   "planAz": 120,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "31",
+  "title": "Light of a star",
+  "family": "group",
+  "start": 134.9,
+  "end": 137.6,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 11,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 44,
+  "staging": {
+   "mama": {
+    "head": [
+     1.84,
+     1.4,
+     -1.23
+    ],
+    "headAz": -5,
+    "pitch": 6
+   },
+   "mira": {
+    "head": [
+     1.01,
+     0.8,
+     -2.29
+    ],
+    "headAz": 12,
+    "pitch": -2
+   },
+   "kai": {
+    "head": [
+     2.38,
+     0.73,
+     -1.36
+    ],
+    "headAz": 6,
+    "pitch": 6
+   }
+  },
+  "sungSamples": 11,
+  "singerReadable": 11,
+  "lens": {
+   "from": [
+    1.9,
+    2,
+    2.3
+   ],
+   "look": [
+    1.6,
+    2.4,
+    -2
+   ],
+   "fov": 62,
+   "az": null,
+   "planAz": 4,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "32",
+  "title": "Tobi comes along the path",
+  "family": "walk",
+  "start": 137.6,
+  "end": 142.4,
+  "subjects": [
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 19,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "tobi": {
+    "head": [
+     2.48,
+     0.8,
+     -0.06
+    ],
+    "headAz": -84,
+    "pitch": 3
+   }
+  },
+  "sungSamples": 19,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    -1.2,
+    1.05,
+    0.6
+   ],
+   "look": [
+    2.15,
+    0.65,
+    0.4
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": -87,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "32b",
+  "title": "Kings and camels arrive",
+  "family": "wide",
+  "start": 142.4,
+  "end": 147.28,
+  "subjects": [
+   "melchior",
+   "caspar",
+   "balthazar"
+  ],
+  "pass": true,
+  "samples": 20,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 25,
+  "staging": {
+   "melchior": {
+    "head": [
+     5.81,
+     1.36,
+     -1.19
+    ],
+    "headAz": -116,
+    "pitch": -4
+   },
+   "caspar": {
+    "head": [
+     6.71,
+     1.45,
+     -1.77
+    ],
+    "headAz": -104,
+    "pitch": -5
+   },
+   "balthazar": {
+    "head": [
+     7.09,
+     1.43,
+     -2.49
+    ],
+    "headAz": -95,
+    "pitch": -7
+   }
+  },
+  "sungSamples": 13,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.817,
+    1.3,
+    -1.51
+   ],
+   "look": [
+    7.552,
+    1.353,
+    -1.275
+   ],
+   "to": [
+    2.34,
+    1.3,
+    -2.363
+   ],
+   "fov": 48,
+   "az": -94,
+   "planAz": -66,
+   "fromPlanM": 1.131,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 8736,
+  "babyClearMin": null,
+  "changed": true,
+  "camera": "re-solved",
+  "was": [
+   "C7 melchior"
+  ],
+  "newFails": []
+ },
+ {
+  "n": "C8",
+  "title": "The baby smiles at the coming king",
+  "family": "baby",
+  "start": 147.28,
+  "end": 150.5,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 13,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.97
+    ],
+    "headAz": 5,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 13,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.6,
+    1.9,
+    -3.8
+   ],
+   "look": [
+    3.05,
+    0.48,
+    -5
+   ],
+   "fov": 12,
+   "az": null,
+   "planAz": 25,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "cutaway": true,
+  "adjusted": true
+ },
+ {
+  "n": "33",
+  "title": "Into the grotto",
+  "family": "group",
+  "start": 150.5,
+  "end": 152.4,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "joseph"
+  ],
+  "pass": true,
+  "samples": 8,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 105,
+  "staging": {
+   "mama": {
+    "head": [
+     1.29,
+     1.4,
+     -4.92
+    ],
+    "headAz": 29,
+    "pitch": -1
+   },
+   "mira": {
+    "head": [
+     3.85,
+     0.71,
+     -4.58
+    ],
+    "headAz": -22,
+    "pitch": 8
+   },
+   "kai": {
+    "head": [
+     2.01,
+     0.73,
+     -5.18
+    ],
+    "headAz": 25,
+    "pitch": 6
+   },
+   "joseph": {
+    "head": [
+     2.03,
+     1.6,
+     -5.7
+    ],
+    "headAz": 50,
+    "pitch": -24
+   }
+  },
+  "sungSamples": 8,
+  "singerReadable": 8,
+  "lens": {
+   "from": [
+    3.364,
+    1.55,
+    -1.412
+   ],
+   "look": [
+    2.548,
+    1.103,
+    -5.143
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 12,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 7,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "34",
+  "title": "The lowly manger",
+  "family": "wide",
+  "start": 152.4,
+  "end": 155.36,
+  "subjects": [
+   "mama",
+   "mira",
+   "mary",
+   "joseph",
+   "melchior",
+   "caspar",
+   "balthazar",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 151,
+  "staging": {
+   "mama": {
+    "head": [
+     1.21,
+     1.39,
+     -4.87
+    ],
+    "headAz": 14,
+    "pitch": 4
+   },
+   "mira": {
+    "head": [
+     3.85,
+     0.71,
+     -4.58
+    ],
+    "headAz": -44,
+    "pitch": 3
+   },
+   "mary": {
+    "head": [
+     3.32,
+     1.27,
+     -5.43
+    ],
+    "headAz": -25,
+    "pitch": -25
+   },
+   "joseph": {
+    "head": [
+     2.06,
+     1.61,
+     -5.71
+    ],
+    "headAz": 50,
+    "pitch": -24
+   },
+   "melchior": {
+    "head": [
+     5.03,
+     1.29,
+     -4.15
+    ],
+    "headAz": -44,
+    "pitch": -3
+   },
+   "caspar": {
+    "head": [
+     4.75,
+     1.32,
+     -5
+    ],
+    "headAz": -31,
+    "pitch": -3
+   },
+   "balthazar": {
+    "head": [
+     4.2,
+     1.31,
+     -5.69
+    ],
+    "headAz": -15,
+    "pitch": -4
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5
+    ],
+    "headAz": 6,
+    "pitch": 32
+   }
+  },
+  "sungSamples": 12,
+  "singerReadable": 12,
+  "lens": {
+   "from": [
+    2.032,
+    1.7,
+    -1.495
+   ],
+   "look": [
+    3.144,
+    1.308,
+    -4.918
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": -20,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 6,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "35",
+  "title": "Myrrh: Mary thanks",
+  "family": "two",
+  "start": 155.36,
+  "end": 157.8,
+  "subjects": [
+   "balthazar",
+   "mary"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 42,
+  "staging": {
+   "balthazar": {
+    "head": [
+     4.18,
+     1.21,
+     -5.37
+    ],
+    "headAz": -7,
+    "pitch": -23
+   },
+   "mary": {
+    "head": [
+     3.33,
+     1.27,
+     -5.43
+    ],
+    "headAz": -8,
+    "pitch": -22
+   }
+  },
+  "sungSamples": 10,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.6,
+    1.55,
+    -1.8
+   ],
+   "look": [
+    3.3,
+    1.2,
+    -5.4
+   ],
+   "fov": 34,
+   "az": null,
+   "planAz": 5,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "36",
+  "title": "Frankincense and gold",
+  "family": "group",
+  "start": 157.8,
+  "end": 161.2,
+  "subjects": [
+   "caspar",
+   "melchior"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 19,
+  "staging": {
+   "caspar": {
+    "head": [
+     4.47,
+     1.11,
+     -4.72
+    ],
+    "headAz": -46,
+    "pitch": -23
+   },
+   "melchior": {
+    "head": [
+     5.04,
+     1.27,
+     -4.15
+    ],
+    "headAz": -55,
+    "pitch": -17
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.4,
+    1.25,
+    -2
+   ],
+   "look": [
+    4.8,
+    0.95,
+    -4.6
+   ],
+   "fov": 38,
+   "az": null,
+   "planAz": -43,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "36b",
+  "title": "Gifts laid: Mary and the baby",
+  "family": "wide",
+  "start": 161.2,
+  "end": 163.2,
+  "subjects": [
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 8,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.44
+    ],
+    "headAz": 32,
+    "pitch": -5
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5
+    ],
+    "headAz": 6,
+    "pitch": 34
+   }
+  },
+  "sungSamples": 8,
+  "singerReadable": 6,
+  "lens": {
+   "from": [
+    2.6,
+    1.6,
+    -1.8
+   ],
+   "look": [
+    3.1,
+    1.35,
+    -5.2
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": -8,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 6,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "37",
+  "title": "Mira lays her straw star",
+  "family": "two",
+  "start": 163.2,
+  "end": 164.72,
+  "subjects": [
+   "mira",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 6,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 163.2,
+    "to": 164.7,
+    "s": 1.5,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "mira": {
+    "head": [
+     3.84,
+     0.8,
+     -4.5
+    ],
+    "headAz": -33,
+    "pitch": 17
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.02
+    ],
+    "headAz": 7,
+    "pitch": 40
+   }
+  },
+  "sungSamples": 6,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.2,
+    1.85,
+    -2
+   ],
+   "look": [
+    3.2,
+    0.85,
+    -4.9
+   ],
+   "fov": 36,
+   "az": null,
+   "planAz": -19,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "38",
+  "title": "Baby reaches to Kai",
+  "family": "long",
+  "start": 164.72,
+  "end": 168,
+  "subjects": [
+   "baby",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 13,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.98
+    ],
+    "headAz": 7,
+    "pitch": 40
+   },
+   "kai": {
+    "head": [
+     1.94,
+     0.73,
+     -5.09
+    ],
+    "headAz": 42,
+    "pitch": -10
+   }
+  },
+  "sungSamples": 13,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.586,
+    0.95,
+    -3.005
+   ],
+   "look": [
+    2.451,
+    0.507,
+    -5.053
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": 21,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "39",
+  "title": "The kings look on",
+  "family": "group",
+  "start": 168,
+  "end": 172.6,
+  "subjects": [
+   "melchior",
+   "caspar"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 20,
+  "staging": {
+   "melchior": {
+    "head": [
+     5.06,
+     1.27,
+     -4.14
+    ],
+    "headAz": -93,
+    "pitch": -17
+   },
+   "caspar": {
+    "head": [
+     4.77,
+     1.3,
+     -5
+    ],
+    "headAz": -76,
+    "pitch": -18
+   }
+  },
+  "sungSamples": 16,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.8,
+    1,
+    -1.8
+   ],
+   "look": [
+    5.5,
+    0.85,
+    -4.4
+   ],
+   "fov": 24,
+   "az": null,
+   "planAz": -46,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "40",
+  "title": "Mira brings Kai to the cradle",
+  "family": "two",
+  "start": 172.6,
+  "end": 177.72,
+  "subjects": [
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 20,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 174,
+    "to": 177.7,
+    "s": 3.5,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 88,
+  "staging": {
+   "mira": {
+    "head": [
+     2.27,
+     0.8,
+     -4.2
+    ],
+    "headAz": 34,
+    "pitch": 0
+   },
+   "kai": {
+    "head": [
+     2.72,
+     0.73,
+     -4.51
+    ],
+    "headAz": 57,
+    "pitch": -3
+   }
+  },
+  "sungSamples": 20,
+  "singerReadable": 20,
+  "lens": {
+   "from": [
+    5,
+    1.15,
+    -1
+   ],
+   "look": [
+    2.4,
+    0.75,
+    -4.36
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": 38,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 7,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "41",
+  "title": "Baby blinks and coos",
+  "family": "baby",
+  "start": 177.72,
+  "end": 180.66,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.99
+    ],
+    "headAz": 5,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    4,
+    1.75,
+    -3.8
+   ],
+   "look": [
+    3.15,
+    0.36,
+    -5.05
+   ],
+   "fov": 13,
+   "az": null,
+   "planAz": 34,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "42",
+  "title": "Behold your King: wave and wave back",
+  "family": "two",
+  "start": 180.66,
+  "end": 185.2,
+  "subjects": [
+   "kai",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 183.5,
+    "to": 185.2,
+    "s": 1,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "kai": {
+    "head": [
+     2.71,
+     0.74,
+     -4.53
+    ],
+    "headAz": 83,
+    "pitch": -10
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.98
+    ],
+    "headAz": 5,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 18,
+  "singerReadable": 18,
+  "lens": {
+   "from": [
+    4.879,
+    0.95,
+    -2.952
+   ],
+   "look": [
+    2.829,
+    0.887,
+    -4.761
+   ],
+   "fov": 36,
+   "az": null,
+   "planAz": 49,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "43",
+  "title": "Mary and Joseph smile at Kai",
+  "family": "two",
+  "start": 185.2,
+  "end": 187.58,
+  "subjects": [
+   "mary",
+   "joseph"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 86,
+  "staging": {
+   "mary": {
+    "head": [
+     3.32,
+     1.27,
+     -5.47
+    ],
+    "headAz": -13,
+    "pitch": 2
+   },
+   "joseph": {
+    "head": [
+     2.08,
+     1.61,
+     -5.72
+    ],
+    "headAz": 58,
+    "pitch": -15
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.656,
+    1.55,
+    -2.617
+   ],
+   "look": [
+    2.707,
+    1.761,
+    -5.594
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": -3,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "44",
+  "title": "Lowly bend: everyone bows",
+  "family": "wide",
+  "start": 187.58,
+  "end": 192.84,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "mary",
+   "joseph",
+   "melchior",
+   "caspar",
+   "balthazar"
+  ],
+  "pass": true,
+  "samples": 21,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 159,
+  "staging": {
+   "mama": {
+    "head": [
+     1.36,
+     1.39,
+     -5.08
+    ],
+    "headAz": 47,
+    "pitch": -11
+   },
+   "mira": {
+    "head": [
+     2.26,
+     0.79,
+     -4.11
+    ],
+    "headAz": 16,
+    "pitch": 1
+   },
+   "kai": {
+    "head": [
+     2.74,
+     0.73,
+     -4.5
+    ],
+    "headAz": 21,
+    "pitch": 7
+   },
+   "mary": {
+    "head": [
+     3.28,
+     1.13,
+     -5.17
+    ],
+    "headAz": -21,
+    "pitch": -28
+   },
+   "joseph": {
+    "head": [
+     2.1,
+     1.6,
+     -5.69
+    ],
+    "headAz": 54,
+    "pitch": -25
+   },
+   "melchior": {
+    "head": [
+     4.69,
+     1.03,
+     -3.82
+    ],
+    "headAz": -40,
+    "pitch": -12
+   },
+   "caspar": {
+    "head": [
+     4.44,
+     1.05,
+     -4.58
+    ],
+    "headAz": -28,
+    "pitch": -13
+   },
+   "balthazar": {
+    "head": [
+     4.05,
+     1.06,
+     -5.2
+    ],
+    "headAz": -15,
+    "pitch": -12
+   }
+  },
+  "sungSamples": 21,
+  "singerReadable": 18,
+  "lens": {
+   "from": [
+    3.513,
+    1.45,
+    -1.359
+   ],
+   "look": [
+    3.047,
+    1.105,
+    -4.778
+   ],
+   "fov": 56,
+   "az": null,
+   "planAz": 2,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 7,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "45",
+  "title": "Baby kicks and coos",
+  "family": "baby",
+  "start": 192.84,
+  "end": 196.46,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.01
+    ],
+    "headAz": 5,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.6,
+    1.75,
+    -3.8
+   ],
+   "look": [
+    3.05,
+    0.38,
+    -5
+   ],
+   "fov": 12,
+   "az": null,
+   "planAz": 25,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "46",
+  "title": "Behold: the flower shown",
+  "family": "long",
+  "start": 196.46,
+  "end": 201.48,
+  "subjects": [
+   "kai",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 20,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "kai": {
+    "head": [
+     2.71,
+     0.74,
+     -4.52
+    ],
+    "headAz": 85,
+    "pitch": -13
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -4.98
+    ],
+    "headAz": 5,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 18,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    4.525,
+    1.2,
+    -2.325
+   ],
+   "look": [
+    2.83,
+    0.281,
+    -4.698
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": 38,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "47",
+  "title": "Fingertips on the petals",
+  "family": "long",
+  "start": 201.48,
+  "end": 205.6,
+  "subjects": [
+   "kai",
+   "baby"
+  ],
+  "pass": false,
+  "samples": 16,
+  "badSamples": 3,
+  "failures": [
+   {
+    "rule": "C1 baby by starFlower+set",
+    "share": 0.188,
+    "first": 203.134,
+    "example": "baby by starFlower+set",
+    "noLensPasses": false
+   }
+  ],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 204.6,
+    "to": 205.6,
+    "s": 1,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "kai": {
+    "head": [
+     2.71,
+     0.73,
+     -4.53
+    ],
+    "headAz": 42,
+    "pitch": -9
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.4,
+     -5.03
+    ],
+    "headAz": 6,
+    "pitch": 32
+   }
+  },
+  "sungSamples": 16,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    4.418,
+    0.95,
+    -2.469
+   ],
+   "look": [
+    2.834,
+    0.286,
+    -4.757
+   ],
+   "fov": 28,
+   "az": null,
+   "planAz": 36,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 4,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "48",
+  "title": "Mama crouches beside Kai",
+  "family": "two",
+  "start": 205.6,
+  "end": 209,
+  "subjects": [
+   "mama",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 49,
+  "staging": {
+   "mama": {
+    "head": [
+     2.35,
+     1.11,
+     -4.56
+    ],
+    "headAz": 53,
+    "pitch": -11
+   },
+   "kai": {
+    "head": [
+     2.71,
+     0.73,
+     -4.52
+    ],
+    "headAz": 29,
+    "pitch": 8
+   }
+  },
+  "sungSamples": 6,
+  "singerReadable": 6,
+  "lens": {
+   "from": [
+    4.759,
+    1.2,
+    -2.574
+   ],
+   "look": [
+    2.515,
+    0.882,
+    -4.548
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 54,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "49",
+  "title": "Mira sees Tobi, alone outside",
+  "family": "portrait",
+  "start": 209,
+  "end": 211.4,
+  "subjects": [
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 10,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "tobi": {
+    "head": [
+     -0.19,
+     0.8,
+     -1.75
+    ],
+    "headAz": 35,
+    "pitch": -21
+   }
+  },
+  "sungSamples": 1,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.599,
+    1,
+    -0.399
+   ],
+   "look": [
+    -0.201,
+    0.742,
+    -1.749
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": 64,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "50",
+  "title": "Truly: the children walk out",
+  "family": "walk",
+  "start": 211.4,
+  "end": 215.7,
+  "subjects": [
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 17,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 35,
+  "staging": {
+   "mira": {
+    "head": [
+     1.85,
+     0.8,
+     -3.22
+    ],
+    "headAz": -13,
+    "pitch": 2
+   },
+   "kai": {
+    "head": [
+     2.45,
+     0.73,
+     -3.9
+    ],
+    "headAz": -29,
+    "pitch": 0
+   }
+  },
+  "sungSamples": 17,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.613,
+    1.55,
+    -1.073
+   ],
+   "look": [
+    2.019,
+    0.485,
+    -4.114
+   ],
+   "to": [
+    2.506,
+    1.55,
+    -0.044
+   ],
+   "fov": 24,
+   "az": null,
+   "planAz": 11,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "51",
+  "title": "Love one another",
+  "family": "group",
+  "start": 215.7,
+  "end": 219.8,
+  "subjects": [
+   "mama",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 16,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 9,
+  "staging": {
+   "mama": {
+    "head": [
+     1.62,
+     1.38,
+     -3.43
+    ],
+    "headAz": 10,
+    "pitch": -3
+   },
+   "kai": {
+    "head": [
+     1.98,
+     0.73,
+     -2.69
+    ],
+    "headAz": 5,
+    "pitch": 3
+   }
+  },
+  "sungSamples": 13,
+  "singerReadable": 13,
+  "lens": {
+   "from": [
+    2.923,
+    1.2,
+    0.032
+   ],
+   "look": [
+    2.058,
+    0.779,
+    -3.727
+   ],
+   "to": [
+    2.355,
+    1.2,
+    1.206
+   ],
+   "fov": 28,
+   "az": null,
+   "planAz": 19,
+   "fromPlanM": 0,
+   "moving": true
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "52",
+  "title": "Mira offers her hand",
+  "family": "two",
+  "start": 219.8,
+  "end": 224.98,
+  "subjects": [
+   "mira",
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 21,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "tobi",
+    "from": 221.5,
+    "to": 224.9,
+    "s": 3.25,
+    "bestTurn": 0
+   }
+  ],
+  "facingSpread": 75,
+  "staging": {
+   "mira": {
+    "head": [
+     0.35,
+     0.8,
+     -2.1
+    ],
+    "headAz": -25,
+    "pitch": -6
+   },
+   "tobi": {
+    "head": [
+     -0.23,
+     0.8,
+     -1.71
+    ],
+    "headAz": 28,
+    "pitch": -5
+   }
+  },
+  "sungSamples": 21,
+  "singerReadable": 21,
+  "lens": {
+   "from": [
+    0.917,
+    0.75,
+    1.492
+   ],
+   "look": [
+    0.07,
+    0.742,
+    -1.906
+   ],
+   "fov": 46,
+   "az": null,
+   "planAz": 12,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "53",
+  "title": "Peace: Pip nuzzles, Tobi smiles",
+  "family": "two",
+  "start": 224.98,
+  "end": 228.22,
+  "subjects": [
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 13,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "tobi",
+    "from": 226,
+    "to": 228.2,
+    "s": 2.25,
+    "bestTurn": 1
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "tobi": {
+    "head": [
+     -0.23,
+     0.8,
+     -1.71
+    ],
+    "headAz": 23,
+    "pitch": -5
+   }
+  },
+  "sungSamples": 6,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    0.605,
+    0.9,
+    1.031
+   ],
+   "look": [
+    -0.114,
+    0.313,
+    -1.589
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": 16,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "54",
+  "title": "Chains: the bundle onto Pita",
+  "family": "group",
+  "start": 228.22,
+  "end": 232.3,
+  "subjects": [
+   "mama",
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 16,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 61,
+  "staging": {
+   "mama": {
+    "head": [
+     -1.38,
+     1.24,
+     -1.59
+    ],
+    "headAz": 20,
+    "pitch": -5
+   },
+   "tobi": {
+    "head": [
+     -0.23,
+     0.8,
+     -1.71
+    ],
+    "headAz": -3,
+    "pitch": -1
+   }
+  },
+  "sungSamples": 16,
+  "singerReadable": 16,
+  "lens": {
+   "from": [
+    0.146,
+    0.9,
+    1.228
+   ],
+   "look": [
+    -0.844,
+    0.853,
+    -1.644
+   ],
+   "fov": 38,
+   "az": null,
+   "planAz": 20,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "55",
+  "title": "Brother: side by side",
+  "family": "group",
+  "start": 232.3,
+  "end": 236.6,
+  "subjects": [
+   "mira",
+   "tobi",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 17,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 111,
+  "staging": {
+   "mira": {
+    "head": [
+     0.43,
+     0.8,
+     -2.08
+    ],
+    "headAz": -38,
+    "pitch": -1
+   },
+   "tobi": {
+    "head": [
+     -0.21,
+     0.82,
+     -1.7
+    ],
+    "headAz": -15,
+    "pitch": -7
+   },
+   "kai": {
+    "head": [
+     1.27,
+     0.73,
+     -1.51
+    ],
+    "headAz": -73,
+    "pitch": -2
+   }
+  },
+  "sungSamples": 17,
+  "singerReadable": 17,
+  "lens": {
+   "from": [
+    -1.232,
+    1,
+    1.636
+   ],
+   "look": [
+    0.526,
+    0.718,
+    -1.803
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": -25,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "56",
+  "title": "Melchior beckons them in",
+  "family": "group",
+  "start": 236.6,
+  "end": 239.56,
+  "subjects": [
+   "melchior",
+   "caspar",
+   "balthazar"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 53,
+  "staging": {
+   "melchior": {
+    "head": [
+     5.06,
+     1.27,
+     -4.14
+    ],
+    "headAz": -110,
+    "pitch": -18
+   },
+   "caspar": {
+    "head": [
+     4.78,
+     1.3,
+     -4.99
+    ],
+    "headAz": -88,
+    "pitch": -22
+   },
+   "balthazar": {
+    "head": [
+     4.22,
+     1.31,
+     -5.68
+    ],
+    "headAz": -61,
+    "pitch": -27
+   }
+  },
+  "sungSamples": 12,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    1.803,
+    1.2,
+    -2.325
+   ],
+   "look": [
+    4.643,
+    1.231,
+    -4.912
+   ],
+   "fov": 36,
+   "az": null,
+   "planAz": -46,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "C9",
+  "title": "Cradle: the baby turns to the mouth",
+  "family": "long",
+  "start": 239.56,
+  "end": 242.64,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 12,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -4.97
+    ],
+    "headAz": 6,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 12,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.2,
+    1.1,
+    -2.85
+   ],
+   "look": [
+    3,
+    0.48,
+    -4.98
+   ],
+   "fov": 30,
+   "az": null,
+   "planAz": 5,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "cutaway": true
+ },
+ {
+  "n": "57",
+  "title": "Mary and Joseph welcome them",
+  "family": "two",
+  "start": 242.64,
+  "end": 248.7,
+  "subjects": [
+   "mary",
+   "joseph"
+  ],
+  "pass": true,
+  "samples": 24,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 83,
+  "staging": {
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -28,
+    "pitch": -25
+   },
+   "joseph": {
+    "head": [
+     2.1,
+     1.61,
+     -5.73
+    ],
+    "headAz": 49,
+    "pitch": -24
+   }
+  },
+  "sungSamples": 19,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.357,
+    1.4,
+    -2.591
+   ],
+   "look": [
+    2.709,
+    1.758,
+    -5.583
+   ],
+   "fov": 36,
+   "az": null,
+   "planAz": -8,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": true,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "58",
+  "title": "Joy: Tobi and the baby",
+  "family": "long",
+  "start": 248.7,
+  "end": 252.5,
+  "subjects": [
+   "tobi",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 15,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "tobi",
+    "from": 249.5,
+    "to": 252.5,
+    "s": 1.25,
+    "bestTurn": 2
+   }
+  ],
+  "facingSpread": 0,
+  "staging": {
+   "tobi": {
+    "head": [
+     4.09,
+     0.83,
+     -4.3
+    ],
+    "headAz": -16,
+    "pitch": 0
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -5
+    ],
+    "headAz": 6,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 15,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    3.26,
+    1.45,
+    -1.879
+   ],
+   "look": [
+    3.524,
+    0.357,
+    -4.651
+   ],
+   "fov": 26,
+   "az": null,
+   "planAz": -7,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "59",
+  "title": "Raise we: open palms",
+  "family": "group",
+  "start": 252.5,
+  "end": 256,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai"
+  ],
+  "pass": true,
+  "samples": 14,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 41,
+  "staging": {
+   "mama": {
+    "head": [
+     1.29,
+     1.4,
+     -4.97
+    ],
+    "headAz": 34,
+    "pitch": -5
+   },
+   "mira": {
+    "head": [
+     2.3,
+     0.8,
+     -3.9
+    ],
+    "headAz": 51,
+    "pitch": -4
+   },
+   "kai": {
+    "head": [
+     1.6,
+     0.74,
+     -3.86
+    ],
+    "headAz": 45,
+    "pitch": 3
+   }
+  },
+  "sungSamples": 14,
+  "singerReadable": 14,
+  "lens": {
+   "from": [
+    3.821,
+    0.95,
+    -1.484
+   ],
+   "look": [
+    1.784,
+    1.007,
+    -4.396
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": 35,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "60",
+  "title": "Praise His holy name",
+  "family": "wide",
+  "start": 256,
+  "end": 262.96,
+  "subjects": [
+   "mary",
+   "joseph",
+   "melchior",
+   "caspar",
+   "balthazar"
+  ],
+  "pass": true,
+  "samples": 28,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 75,
+  "staging": {
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -44,
+    "pitch": -14
+   },
+   "joseph": {
+    "head": [
+     2.07,
+     1.61,
+     -5.77
+    ],
+    "headAz": 6,
+    "pitch": -5
+   },
+   "melchior": {
+    "head": [
+     5.05,
+     1.36,
+     -4.07
+    ],
+    "headAz": -18,
+    "pitch": -5
+   },
+   "caspar": {
+    "head": [
+     4.7,
+     1.5,
+     -4.95
+    ],
+    "headAz": -21,
+    "pitch": -4
+   },
+   "balthazar": {
+    "head": [
+     4.2,
+     1.43,
+     -5.66
+    ],
+    "headAz": -14,
+    "pitch": -4
+   }
+  },
+  "sungSamples": 25,
+  "singerReadable": 21,
+  "lens": {
+   "from": [
+    2.619,
+    1.1,
+    1.343
+   ],
+   "look": [
+    3.609,
+    1.38,
+    -4.907
+   ],
+   "fov": 56,
+   "az": null,
+   "planAz": -6,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "61",
+  "title": "Christ is the Lord: glory",
+  "family": "wide",
+  "start": 262.96,
+  "end": 269.72,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "tobi",
+   "mary",
+   "joseph",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 27,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 93,
+  "staging": {
+   "mama": {
+    "head": [
+     1.25,
+     1.4,
+     -4.95
+    ],
+    "headAz": 36,
+    "pitch": -4
+   },
+   "mira": {
+    "head": [
+     2.32,
+     0.8,
+     -3.9
+    ],
+    "headAz": 29,
+    "pitch": 4
+   },
+   "kai": {
+    "head": [
+     1.61,
+     0.73,
+     -3.87
+    ],
+    "headAz": 41,
+    "pitch": 0
+   },
+   "tobi": {
+    "head": [
+     4.07,
+     0.83,
+     -4.29
+    ],
+    "headAz": -5,
+    "pitch": 5
+   },
+   "mary": {
+    "head": [
+     3.33,
+     1.27,
+     -5.43
+    ],
+    "headAz": -30,
+    "pitch": -24
+   },
+   "joseph": {
+    "head": [
+     2.01,
+     1.6,
+     -5.7
+    ],
+    "headAz": 23,
+    "pitch": -8
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -4.98
+    ],
+    "headAz": 6,
+    "pitch": 29
+   }
+  },
+  "sungSamples": 27,
+  "singerReadable": 27,
+  "lens": {
+   "from": [
+    4.169,
+    0.75,
+    -0.701
+   ],
+   "look": [
+    2.669,
+    0.969,
+    -4.801
+   ],
+   "fov": 58,
+   "az": null,
+   "planAz": 16,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "62",
+  "title": "The children giggle",
+  "family": "group",
+  "start": 269.72,
+  "end": 272.58,
+  "subjects": [
+   "mira",
+   "kai",
+   "tobi",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 11,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "mira",
+    "from": 270,
+    "to": 272.5,
+    "s": 2.25,
+    "bestTurn": 1
+   },
+   {
+    "who": "kai",
+    "from": 270,
+    "to": 272.5,
+    "s": 2.25,
+    "bestTurn": 3
+   }
+  ],
+  "facingSpread": 52,
+  "staging": {
+   "mira": {
+    "head": [
+     2.34,
+     0.8,
+     -3.91
+    ],
+    "headAz": 4,
+    "pitch": -1
+   },
+   "kai": {
+    "head": [
+     1.6,
+     0.74,
+     -3.86
+    ],
+    "headAz": 21,
+    "pitch": -1
+   },
+   "tobi": {
+    "head": [
+     4.07,
+     0.83,
+     -4.31
+    ],
+    "headAz": -27,
+    "pitch": -1
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -5.03
+    ],
+    "headAz": 6,
+    "pitch": 28
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.444,
+    0.8,
+    -1.244
+   ],
+   "look": [
+    2.84,
+    0.577,
+    -4.432
+   ],
+   "fov": 44,
+   "az": null,
+   "planAz": -7,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "63",
+  "title": "O praise His name: cheer",
+  "family": "wide",
+  "start": 272.58,
+  "end": 277.12,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 18,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 94,
+  "staging": {
+   "mama": {
+    "head": [
+     1.29,
+     1.4,
+     -4.94
+    ],
+    "headAz": 31,
+    "pitch": -6
+   },
+   "mira": {
+    "head": [
+     2.32,
+     0.8,
+     -3.89
+    ],
+    "headAz": 22,
+    "pitch": 1
+   },
+   "kai": {
+    "head": [
+     1.61,
+     0.73,
+     -3.87
+    ],
+    "headAz": 37,
+    "pitch": 3
+   },
+   "tobi": {
+    "head": [
+     4.08,
+     0.83,
+     -4.31
+    ],
+    "headAz": -24,
+    "pitch": -2
+   }
+  },
+  "sungSamples": 15,
+  "singerReadable": 15,
+  "lens": {
+   "from": [
+    3.3,
+    0.9,
+    -1.4
+   ],
+   "look": [
+    2.675,
+    1.007,
+    -4.391
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": 12,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "64",
+  "title": "Power and glory",
+  "family": "wide",
+  "start": 277.12,
+  "end": 284,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "tobi",
+   "mary",
+   "joseph"
+  ],
+  "pass": true,
+  "samples": 28,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 106,
+  "staging": {
+   "mama": {
+    "head": [
+     1.26,
+     1.4,
+     -4.92
+    ],
+    "headAz": 17,
+    "pitch": -4
+   },
+   "mira": {
+    "head": [
+     2.31,
+     0.8,
+     -3.91
+    ],
+    "headAz": 6,
+    "pitch": 4
+   },
+   "kai": {
+    "head": [
+     1.61,
+     0.73,
+     -3.87
+    ],
+    "headAz": 21,
+    "pitch": 4
+   },
+   "tobi": {
+    "head": [
+     4.08,
+     0.83,
+     -4.29
+    ],
+    "headAz": -31,
+    "pitch": -1
+   },
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -29,
+    "pitch": -24
+   },
+   "joseph": {
+    "head": [
+     2.64,
+     1.61,
+     -5.63
+    ],
+    "headAz": 33,
+    "pitch": -14
+   }
+  },
+  "sungSamples": 28,
+  "singerReadable": 28,
+  "lens": {
+   "from": [
+    2.549,
+    1.1,
+    -0.984
+   ],
+   "look": [
+    2.649,
+    1.108,
+    -4.784
+   ],
+   "fov": 48,
+   "az": null,
+   "planAz": -2,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "65",
+  "title": "Evermore: wind down",
+  "family": "group",
+  "start": 284,
+  "end": 291.04,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "tobi"
+  ],
+  "pass": true,
+  "samples": 28,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [
+   {
+    "who": "kai",
+    "from": 287,
+    "to": 291,
+    "s": 2.25,
+    "bestTurn": 17
+   }
+  ],
+  "facingSpread": 105,
+  "staging": {
+   "mama": {
+    "head": [
+     1.29,
+     1.37,
+     -4.02
+    ],
+    "headAz": 36,
+    "pitch": -9
+   },
+   "mira": {
+    "head": [
+     2.31,
+     0.74,
+     -4.02
+    ],
+    "headAz": 15,
+    "pitch": -11
+   },
+   "kai": {
+    "head": [
+     1.57,
+     0.67,
+     -3.91
+    ],
+    "headAz": 6,
+    "pitch": -9
+   },
+   "tobi": {
+    "head": [
+     4,
+     0.7,
+     -4.1
+    ],
+    "headAz": -35,
+    "pitch": -12
+   }
+  },
+  "sungSamples": 28,
+  "singerReadable": 28,
+  "lens": {
+   "from": [
+    2.968,
+    0.75,
+    -1.338
+   ],
+   "look": [
+    2.584,
+    0.951,
+    -4.026
+   ],
+   "fov": 54,
+   "az": null,
+   "planAz": 14,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "66a",
+  "title": "The lullaby tableau",
+  "family": "wide",
+  "start": 291.04,
+  "end": 297,
+  "subjects": [
+   "mama",
+   "mira",
+   "kai",
+   "tobi",
+   "mary",
+   "baby"
+  ],
+  "pass": true,
+  "samples": 24,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 123,
+  "staging": {
+   "mama": {
+    "head": [
+     1.13,
+     1.28,
+     -4.1
+    ],
+    "headAz": 47,
+    "pitch": -15
+   },
+   "mira": {
+    "head": [
+     2.31,
+     0.74,
+     -4.01
+    ],
+    "headAz": 32,
+    "pitch": -27
+   },
+   "kai": {
+    "head": [
+     1.56,
+     0.67,
+     -3.91
+    ],
+    "headAz": -1,
+    "pitch": -17
+   },
+   "tobi": {
+    "head": [
+     3.99,
+     0.7,
+     -4.1
+    ],
+    "headAz": -41,
+    "pitch": -20
+   },
+   "mary": {
+    "head": [
+     3.34,
+     1.27,
+     -5.43
+    ],
+    "headAz": -28,
+    "pitch": -25
+   },
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -4.99
+    ],
+    "headAz": 6,
+    "pitch": 30
+   }
+  },
+  "sungSamples": 17,
+  "singerReadable": 17,
+  "lens": {
+   "from": [
+    3.09,
+    0.6,
+    -1.319
+   ],
+   "look": [
+    2.56,
+    0.806,
+    -4.667
+   ],
+   "fov": 50,
+   "az": null,
+   "planAz": 3,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 8,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "66b",
+  "title": "The baby sleeps (push in)",
+  "family": "baby",
+  "start": 297,
+  "end": 302,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 20,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -5
+    ],
+    "headAz": 6,
+    "pitch": 30
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.903,
+    0.95,
+    -3.098
+   ],
+   "look": [
+    2.95,
+    0.389,
+    -4.998
+   ],
+   "to": [
+    2.906,
+    0.95,
+    -3.212
+   ],
+   "fov": 28,
+   "az": null,
+   "planAz": -1,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": 9,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ },
+ {
+  "n": "66c",
+  "title": "Out through the mouth to the star",
+  "family": "wide",
+  "start": 302,
+  "end": 310,
+  "subjects": [
+   "baby"
+  ],
+  "pass": true,
+  "samples": 32,
+  "badSamples": 0,
+  "failures": [],
+  "shares": [],
+  "facingSpread": 0,
+  "staging": {
+   "baby": {
+    "head": [
+     2.95,
+     0.45,
+     -5
+    ],
+    "headAz": 6,
+    "pitch": 30
+   }
+  },
+  "sungSamples": 0,
+  "singerReadable": 0,
+  "lens": {
+   "from": [
+    2.95,
+    1.15,
+    -0.199
+   ],
+   "look": [
+    2.95,
+    0.769,
+    -4.999
+   ],
+   "to": [
+    2.95,
+    1.4,
+    1.401
+   ],
+   "fov": 58,
+   "az": null,
+   "planAz": -4,
+   "fromPlanM": 0,
+   "moving": false
+  },
+  "tried": 1,
+  "candidates": 1,
+  "babyClearMin": null,
+  "changed": false,
+  "newFails": [],
+  "camera": "v2"
+ }
+]

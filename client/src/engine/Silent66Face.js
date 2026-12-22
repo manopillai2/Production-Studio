@@ -46,9 +46,10 @@ export const TYPE = {
 export const PEOPLE = { glory: 'angel', mary: 'adult', joseph: 'adult', ama: 'child', teo: 'toddler', grandpa: 'elderly', hostA: 'host', hostB: 'host', hostC: 'host', hostD: 'host' };
 
 // ------------------------------------------------------------------ timelines: [cue time, expression]; a cue lands ~70 % formed on its word
-const host = (d) => [[0, 'content'], [69.5 + d, 'quiet'], [72.28 + d, 'radiant'], [75.4 + d, 'quiet'], [84 + d, 'content']];
+// v3: a happy goodbye in the Cloud Garden; eager on the way in, welcome on landing, radiant on "hallelujah", lull while they sway
+const host = (d) => [[0, 'radiant'], [1.6, 'tender'], [2.8, 'content'], [67.2, 'eager'], [71.0 + d, 'welcome'], [72.28 + d, 'radiant'], [75.4 + d, 'lull'], [84.4 + d, 'welcome'], [85.6, 'eager']];
 export const TIMELINE = {
-  glory: [[0, 'content'], [8.2, 'tender'], [12.32, 'lull'], [13.72, 'wonder'], [15.92, 'lull'], [18.02, 'content'], [22.88, 'singJoy'], [24.4, 'wonder'], [25.6, 'tender'],
+  glory: [[0, 'radiant'], [1.7, 'eager'], [2.9, 'wonder'], [4.4, 'welcome'], [8.2, 'tender'], [12.32, 'lull'], [13.72, 'wonder'], [15.92, 'lull'], [18.02, 'content'], [22.88, 'singJoy'], [24.4, 'wonder'], [25.6, 'tender'],
     [27.2, 'lull'], [31.8, 'curious'], [33.34, 'tender'], [35.2, 'quiet'], [36.3, 'lull'], [37.88, 'wonder'], [39.18, 'lull'], [44.12, 'tender'], [46.5, 'quiet'], [48.4, 'tender'],
     [51.54, 'singJoy'], [52.94, 'wonder'], [55.5, 'singJoy'], [59.3, 'singJoy'], [63.3, 'singJoy'], [66.82, 'wonder'], [67.98, 'singJoy'], [72.28, 'radiant'], [75.18, 'eager'],
     [77.58, 'radiant'], [79.6, 'quiet'], [81.4, 'welcome'], [83.2, 'eager'], [86.0, 'eager'], [95.3, 'quiet'], [103.0, 'welcome'], [106.74, 'lull'], [108.14, 'wonder'],
@@ -135,8 +136,20 @@ const BREATH_IN = [11.87, 17.6, 23.6, 29.5, 35.65, 41.8, 51.1, 57.15, 62.85, 68.
 /** the singer's phrase inhale 0..1: starts ~0.45 s before each line, peaks just before the word */
 export function inhaleAt(t) { let b = 0; for (const a of BREATH_IN) b = max(b, win(t, a, a + 0.35, 0.4, 0.8)); return b; }
 
+// the mouth moves only inside a sung word and opens and closes once per syllable (it used to hang half open between words,
+// because the loudness envelope includes the accompaniment)
+const WORDS = DATA.lines.flatMap((l) => l.words || []).map((w) => ({ ...w, n: max(1, (w.w.toLowerCase().replace(/[^a-z]/g, '').replace(/e$/, '').match(/[aeiouy]+/g) || []).length) }));
 export function buildMouth() {
-  const track = mouthTrackVoice(DATA.lines, DATA.env60, { gain: 1.1 }); return singMouth(track, DATA.lines);
+  const track = mouthTrackVoice(DATA.lines, DATA.env60, { gain: 1.1 }); const sing = singMouth(track, DATA.lines);
+  return (t) => {
+    const w = WORDS.find((q) => t >= q.start - 0.06 && t <= q.end + 0.04); if (!w) return null;
+    const m = sing(t); if (!m) return null;
+    // long held notes stay open; short syllables pulse
+    const d = (w.end - w.start) / w.n; const u = clamp((t - w.start) / max(1e-3, w.end - w.start)) * w.n; const pulse = 0.45 + 0.55 * Math.sin(PI * (u % 1 || (u >= w.n ? 1 : 0)));
+    const k = 1.35 * (d > 1.1 ? 0.8 + 0.2 * pulse : pulse) * mj((t - (w.start - 0.06)) / 0.09) * (1 - mj((t - (w.end - 0.06)) / 0.1));
+    const o = {}; for (const [key, v] of Object.entries(m)) o[key] = key === 'viseme_PP' ? v : min(key === 'jawOpen' ? 0.42 : 0.75, v * k);
+    return o;
+  };
 }
 export const onSungLine = (t) => DATA.lines.some((l) => t >= l.start - 0.09 && t <= l.end + 0.12);
 
@@ -149,16 +162,18 @@ export function faceOf(n, t, mouth = null) {
   // the smile that follows a slow tender blink
   let bump = 0; if (X.bump) for (const [t0, d] of blinksOf(n)) { if (t0 > t) break; bump = max(bump, X.bump * win(t, t0 + d * 0.6, t0 + d * 0.6 + 0.35, 0.25, 0.4)); }
   let flash = 0; for (const f of FLASH[n] || []) flash = max(flash, 0.14 * win(t, f, f + 0.25, 0.18, 0.35));
-  const sm = min(0.88, clamp(X.SM + drift + bump) * (1 - 0.25 * talk));
+  // a wide smile flattens a singing mouth into a slit
+  const singing = n === 'glory' && onSungLine(t);
+  const sm = singing ? min(0.32, clamp(X.SM + drift)) : min(0.88, clamp(X.SM + drift + bump));
   const open = 1 - blink;
   const lids = max(blink, X.LD * (n === 'glory' && onSungLine(t) ? 0.3 : 1));
   const w = {
-    mouthSmileLeft: sm, mouthSmileRight: sm * 0.97, mouthGrin: min(T.GR, X.GR) * (1 - talk), mouthWow: min(T.WO, X.WO), mouthPress: X.PR * (1 - min(1, talk * 4)),
+    mouthSmileLeft: sm, mouthSmileRight: sm * 0.97, mouthGrin: singing ? 0 : min(T.GR, X.GR), mouthWow: min(onSungLine(t) && n !== 'glory' ? 0.15 : T.WO, X.WO), mouthPress: X.PR * (1 - min(1, talk * 4)),
     eyeSquintLeft: X.SQ * open, eyeSquintRight: X.SQ * open, eyeWideLeft: min(0.3, X.WI) * open, eyeWideRight: min(0.3, X.WI) * open,
     eyeDroopLeft: min(n === 'glory' && onSungLine(t) ? 0.1 : 0.4, X.DR) * open, eyeDroopRight: min(n === 'glory' && onSungLine(t) ? 0.1 : 0.4, X.DR) * open,
     eyeBlinkLeft: lids, eyeBlinkRight: lids,
     browInnerUp: clamp(X.BI + flash + 0.022 * sin(2 * PI * t / 4.7 + 3 * ph)), browOuterUpLeft: clamp(X.BO + flash), browOuterUpRight: clamp(X.BO + flash),
-    cheekSquintLeft: X.CS, cheekSquintRight: X.CS, cheekBlush: clamp(X.BL, 0.12, 0.6),
+    cheekSquintLeft: singing ? min(0.3, X.CS) : X.CS, cheekSquintRight: singing ? min(0.3, X.CS) : X.CS, cheekBlush: clamp(X.BL, 0.12, 0.6),
     pupilBig: X.PU * open, glintBig: X.GL, jawOpen: 0,
   };
   for (const [a, b] of YAWN[n] || []) { const y = win(t, a, b - 0.5, 0.6, 0.6); if (y > 0) { w.jawOpen = max(w.jawOpen, 0.25 * y); w.mouthWow = max(w.mouthWow, 0.30 * y); w.mouthSmileLeft *= 1 - 0.8 * y; w.mouthSmileRight *= 1 - 0.8 * y;

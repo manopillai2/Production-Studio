@@ -1,0 +1,209 @@
+{
+ "fail": [],
+ "bones": [
+  "Root",
+  "Chest",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "LeftIndex1",
+  "LeftIndex2",
+  "LeftMiddle1",
+  "LeftMiddle2",
+  "LeftPinky1",
+  "LeftPinky2",
+  "LeftRing1",
+  "LeftRing2",
+  "LeftThumb1",
+  "LeftThumb2",
+  "Neck",
+  "Head",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "RightIndex1",
+  "RightIndex2",
+  "RightMiddle1",
+  "RightMiddle2",
+  "RightPinky1",
+  "RightPinky2",
+  "RightRing1",
+  "RightRing2",
+  "RightThumb1",
+  "RightThumb2",
+  "Kick"
+ ],
+ "morph_max_mm": {
+  "breathe": 5.7,
+  "smile": 6,
+  "openSmile": 12.4,
+  "yawn": 14.4,
+  "happyArc": 17.3,
+  "browUp": 5.2,
+  "pout": 5.2,
+  "eyeBlinkL": 21.5,
+  "sleepyHalf": 14.5,
+  "eyeLookLeft": 2.2,
+  "eyeLookRight": 2.2,
+  "eyeLookUp": 1.9,
+  "eyeLookDown": 1.9,
+  "coo": 5.6,
+  "suck": 5.1,
+  "eyeBlinkR": 21.5
+ },
+ "triangles": 103428,
+ "bytes": 4941112,
+ "size": {
+  "length_m": 0.579,
+  "width_bind_m": 0.419,
+  "height_m": 0.156,
+  "lowest_y": -0.0035,
+  "head_width_m": 0.146,
+  "head_top_to_chin_m": 0.133,
+  "eye_w_mm": 28.6,
+  "eye_h_mm": 30.8
+ },
+ "eyes": {
+  "Left": {
+   "open_mm": 30.8,
+   "blink_share": 0.02,
+   "happy_share": 0.04,
+   "half_share": 0.55,
+   "iris_blink_mm": 3.3,
+   "glint_blink_mm": 1.1
+  },
+  "Right": {
+   "open_mm": 30.8,
+   "blink_share": 0.02,
+   "happy_share": 0.04,
+   "half_share": 0.55,
+   "iris_blink_mm": 3.3,
+   "glint_blink_mm": 1.1
+  }
+ },
+ "mouth_open_mm": {
+  "rest": 2.1,
+  "smile": 7.2,
+  "openSmile": 15.1,
+  "coo": 8.3,
+  "yawn": 19.4,
+  "pout": 2.8,
+  "suck": 1.4
+ },
+ "mouth_width_mm": {
+  "rest": 20,
+  "smile": 28.4,
+  "openSmile": 28,
+  "coo": 10,
+  "yawn": 18.4,
+  "pout": 16.4
+ },
+ "face_covered_share": 0,
+ "face_covered_by": {},
+ "layers": {
+  "Left": {
+   "white_over_iris": 0,
+   "iris_over_pupil": 0,
+   "pupil_over_glint": 0
+  },
+  "Right": {
+   "white_over_iris": 0,
+   "iris_over_pupil": 0,
+   "pupil_over_glint": 0
+  }
+ },
+ "skin_over_face": {
+  "rest": 0,
+  "smile": 0,
+  "openSmile": 0,
+  "happy": 0,
+  "yawn": 0,
+  "coo": 0,
+  "pout": 0,
+  "halfLid": 0,
+  "blink": 0
+ },
+ "poses": {
+  "rest": {
+   "closest_to_head_in_head_radii": 1.94,
+   "deepest_under_cloth_mm": 0,
+   "fingertip_bone": {
+    "Left": [
+     -0.092,
+     0.14,
+     -0.044
+    ],
+    "Right": [
+     -0.092,
+     0.14,
+     0.044
+    ]
+   }
+  },
+  "waveUp": {
+   "closest_to_head_in_head_radii": 2.17,
+   "deepest_under_cloth_mm": 0,
+   "fingertip_bone": {
+    "Left": [
+     -0.165,
+     0.172,
+     -0.123
+    ],
+    "Right": [
+     -0.165,
+     0.172,
+     0.123
+    ]
+   }
+  },
+  "reach": {
+   "closest_to_head_in_head_radii": 2.26,
+   "deepest_under_cloth_mm": 0,
+   "fingertip_bone": {
+    "Left": [
+     -0.148,
+     0.229,
+     -0.069
+    ],
+    "Right": [
+     -0.148,
+     0.229,
+     0.069
+    ]
+   }
+  },
+  "sleep": {
+   "closest_to_head_in_head_radii": 1.79,
+   "deepest_under_cloth_mm": 0,
+   "fingertip_bone": {
+    "Left": [
+     -0.155,
+     0.127,
+     -0.108
+    ],
+    "Right": [
+     -0.155,
+     0.127,
+     0.108
+    ]
+   }
+  },
+  "grasp": {
+   "closest_to_head_in_head_radii": 2.1,
+   "deepest_under_cloth_mm": 0,
+   "fingertip_bone": {
+    "Left": [
+     -0.108,
+     0.177,
+     -0.039
+    ],
+    "Right": [
+     -0.108,
+     0.177,
+     0.039
+    ]
+   }
+  }
+ },
+ "gown_through_blanket_share": 0
+}

@@ -40,12 +40,7 @@ export function propsAndWork(C, t) {
     if (k > 1e-3) { const base = held ? L.position : t < 3 ? SHELF : HOOK; place(J, [['Left', 1], ['Right', -1]].map(([side, m]) => ({ side, p: base.clone().add(V(0, 0.11, 0)).addScaledVector(left(J), m * 0.095), n: left(J).multiplyScalar(-m), f: fwd(J).add(V(0, 0.15, 0)).normalize(), curl: 0.35 })), k, 0.45); }
     out.lantern = held ? L.position.clone() : null;
   }
-  // ---------------- Joseph strokes Hazel's neck, 30.2-35.6
-  { const k = win(t, 30.0, 35.2, 0.8, 0.8); if (k > 1e-3) { const J = A.joseph; const n = C.animals.donkey.neckPoint(); const u = sin(2 * PI * (t - 30) / 2.4); const along = C.animals.donkey.headPoint().sub(n).setY(0).normalize();
-    place(J, [{ side: 'Right', p: n.clone().addScaledVector(along, 0.07 * u), n: V(0, -1, 0), f: along.clone().multiplyScalar(-1), curl: 0.15 }], k, 0.3); out.stroke = n; } }
-  // ---------------- the tie-loop: Joseph lifts it 103.5 and holds it while they come in
-  { const J = A.joseph; const loop = P.awningLoop; const T = tieLoop(J, LOOP, t); if (loop) loop.position.set(LOOP.x, LOOP.y + T.lift, LOOP.z);
-    if (T.k > 1e-3) place(J, [{ side: T.side, ...T.goal, curl: T.curl }], T.k, 0.3); }
+  // (the re-staging moved Joseph: no donkey stroke and no tie-loop lift; the loop rests where the set hangs it)
   // ---------------- Ama's basket and the folded fleece
   { const a = A.ama; const B = P.amaBasket; const F = P.fleece; B.userData.held = true; F.userData.held = true;
     const chest = () => a.pos('Spine1').addScaledVector(fwd(a), 0.19).add(V(0, -0.05, 0));
@@ -69,7 +64,9 @@ export function propsAndWork(C, t) {
     B.updateMatrixWorld(true); F.updateMatrixWorld(true);
   }
   // ---------------- Mary smooths the fleece once
-  { const m = A.mary; const S = smoothStroke(m, V(-2.19, 0.515, 0.53), V(-2.14, 0.515, 0.59), t); if (S.k > 1e-3) { place(m, [{ side: S.side, ...S.goal, curl: S.curl }], S.k, 0.2); out.smooth = S; } }
+  { const m = A.mary; // the stroke stays on the cloth surface; an end beyond her reach is pulled in level toward her shoulder
+    const s0 = m.pos('RightArm'), near = (p) => { const dx = p.x - s0.x, dz = p.z - s0.z, flat = Math.hypot(dx, dz), room = Math.sqrt(Math.max(0, (m.arm * 0.92) ** 2 - (p.y - s0.y) ** 2)); if (flat > room) p.set(s0.x + dx * room / flat, p.y, s0.z + dz * room / flat); return p; };
+    const S = smoothStroke(m, near(V(-2.19, 0.515, 0.53)), near(V(-2.14, 0.515, 0.59)), t); if (S.k > 1e-3) { place(m, [{ side: S.side, ...S.goal, curl: S.curl }], S.k, 0.2); out.smooth = S; } }
   return out;
 }
 

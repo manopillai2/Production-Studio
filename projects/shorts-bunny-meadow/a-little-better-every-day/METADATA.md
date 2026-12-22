@@ -1,0 +1,7 @@
+# Ep 69 Shorts metadata (not published)
+1. **Brush, Brush, Shiny White! 🪥 | Days of the Week Song #shorts** - Monday is brushing day! Teo, Ama and Nico brush their teeth from top to low, and the first flower opens. #kidssongs #brushyourteeth #daysoftheweek #toddlers #bunnymeadow. Tags: brush your teeth song, toothbrush song for kids, Monday song, good habits for kids.
+2. **Wash the Little Germs Away 🧼 | Handwashing Song #shorts** - Tuesday: soap and water, rub, rub, rub! #handwashing #kidssongs #goodhabits #toddlers #bunnymeadow. Tags: wash your hands song, handwashing for kids, Tuesday song, healthy habits.
+3. **Stretch Up High, Peek-a-Boo! 🙌 | Kids Exercise Song #shorts** - Wednesday: reach your fingers to the sky, touch your toes, follow the bunny and peek-a-boo! #kidsexercise #movementsong #daysoftheweek #toddlers #bunnymeadow. Tags: stretching song for kids, exercise for toddlers, Wednesday song.
+4. **Crunch an Apple, Big Ball, Little Ball 🍎⚽ | Kids Song #shorts** - Thursday's healthy snack and Friday's big and small! #healthyfood #bigandsmall #kidssongs #toddlers #bunnymeadow. Tags: healthy food song, big and small for kids, Thursday Friday song.
+5. **Toys Away, Hug Your Teddy, Goodnight 🧸🌙 | Bedtime Song #shorts** - Saturday we tidy up, Sunday we say goodnight to Teddy. #bedtime #tidyup #kidssongs #toddlers #bunnymeadow. Tags: clean up song, bedtime song for kids, goodnight song.
+Every description ends: "Full song: A Little Better Every Day on Bunny Meadow." Made for kids: yes.

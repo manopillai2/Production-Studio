@@ -5,10 +5,10 @@ Skills and agent roles are written once, under `.claude/`. Codex reads generated
 
 | Skill text says | In Codex |
 |---|---|
-| `bunny-meadow-creative-director`, `production-technical-architect` (Opus) | Spawn the custom agent of the same name (gpt-6.3-astra, high) |
+| `bunny-meadow-creative-director` (Fable in Claude Code; Codex has no Fable) and `production-technical-architect` (Opus) | Spawn the custom agent of the same name (gpt-6.3-astra, high) |
 | `log-searcher`, `production-assistant` (Haiku) | Search with `node tools/learnings/find.mjs` first; else spawn the same agent (gpt-6-luna, low) |
 | `bunny-meadow-artistic-reviewer`, `visual-review`, `qa-runner` | Off. Only when the user asks. Checks are `node tools/checks/check-all.mjs <ep>` |
-| Sonnet builds | The main Codex session (gpt-6.2-sol) |
+| Opus implements (main session; Sonnet only for light admin) | The main Codex session (gpt-6.2-sol); the Fable-only rule, `model: "fable"` and the Fable planning cap apply to Claude Code only |
 | `Agent` tool, parallel passes | Run `passes.mjs ... --ep <ep>` (ONE handoff = one subagent; `--multi` only for a complex production the user asked for) |
 | `ListAgents`, "message the other session" | `node tools/handoff/handoff.mjs resume` (tasks and running processes); ask the user if unsure |
 | `ledger.mjs report` (which model ran) | Not recorded for Codex; state the model shown by `/status` |

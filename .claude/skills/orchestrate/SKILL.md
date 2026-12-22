@@ -1,6 +1,6 @@
 ---
 name: orchestrate
-description: Decide who does a task (main session, Opus helper, Haiku helper or a script), build the handoff, delegate once, check the reply and record the real model. Use whenever the routing note suggests a helper, or before any Opus call.
+description: Decide who does a task (main session = Opus, Fable planning handoff, Haiku helper or a script), build the handoff, delegate once, check the reply and record the real model. Use whenever the routing note suggests a helper, or before any Fable call. Architecture: Fable = Creative Director (ONE planning handoff per production round, Agent model "fable"); Opus = lead implementation engineer in the MAIN session (no Opus subagents); Sonnet = optional light support only (admin docs, metadata, file organisation, routine reports); Haiku/scripts for tiny jobs. No Fable review of Opus work, no Opus critique of the Fable plan, no re-planning. Details: docs/standards/MODEL-ORCHESTRATION.md.
 ---
 1. Read the routing note added to the prompt. Judge the real complexity: a router keyword match is not proof. Rules: `docs/standards/MODEL-ORCHESTRATION.md`.
 2. Scripts first: if a local tool can measure or do it, run the tool (`tools/checks/*`, `tools/assets/*`, ffprobe).

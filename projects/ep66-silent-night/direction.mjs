@@ -2,65 +2,83 @@
 // 106-117 recomputed from the EAST after the lead ruling on the Act 4 marks (BUILD-CONTRACT.md).
 //   DRY=1 node direction.mjs    print the table and run the gates, store nothing
 //   node direction.mjs          replace EPISODE 66's shots through the studio API, write shots.json
+//   DRY=1 OUT=<file> RAW=<file> node direction.mjs   (v3, offline) also write the shot list (OUT) and the lens table before framing (RAW)
+// v3 (PLAN-V3 4 and 8): the angels' introduction (1a Cloud Garden, 1b arrival from the meadow portal), shot 2 = MCU of Mary rocking the
+// baby, 19 split on "heaven" (the ridge portal behind Glory), shot 21's new higher lens; every shot drifts or pushes 0.05-0.1 m/s;
+// 0.5 s dissolves only at the act changes (48.44, 86.04, 142.5), all other transitions are cuts.
 import fs from 'node:fs';
 const B = process.env.STUDIO_URL || 'http://localhost:5200'; const EP = 66; const DUR = 149.92;
 const r3 = (x) => Math.round(x * 1000) / 1000;
 const LINES = [12.32, 18.02, 24.02, 29.94, 36.08, 42.2, 51.54, 57.58, 63.3, 69.18, 75.18, 81.2, 106.74, 112.42, 118.28, 124.18, 131.14, 135.44];
 const g = (x, y) => +(x + y).toFixed(3); // ground + offset on the path
 // [n, start, end, title, from, look, fov, move {to, look2, fov2}, dof]
+// shot table of PLAN-STAGING-V2.md (rework on the user's feedback)
 const S = [
-  [1, 0, 2.9, 'Glory on the Star Stone', [-0.75, 0.62, 0.16], [3.2, 1.3, 1.6], 46, null, 0.6],
-  [2, 2.9, 8.2, 'Doves; Joseph lifts the lantern', [4.6, 1.25, -0.6], [-2.0, 1.45, -0.9], 44, null, 0.4],
-  [3, 8.2, 12.32, 'Lantern on the hook', [3.8, 1.45, -4.6], [1.0, 1.3, -1.8], 44, null, 0.4],
-  [4, 12.32, 18.02, 'Silent night: Glory sings', [1.08, 1.02, -0.52], [3.2, 1.02, 1.6], 44, { to: [1.165, 1.02, -0.435] }, 1.0],
-  [5, 18.02, 24.02, 'Glory walks into the light', [-2.02, 0.95, 1.93], [1.54, 1.05, 0.11], 48, null, 0.7],
-  [6, 24.02, 27.2, 'Glory sees them', [-1.0, 1.05, -1.6], [0.8, 1.04, 0.9], 44, null, 1.0],
-  [7, 27.2, 29.94, 'Mary welcomes', [-0.6, 1.1, 2.2], [-3.04, 1.02, 0.29], 40, null, 0.8],
-  [8, 29.94, 32.62, 'Baby eyes flutter', [0.13, 0.95, 1.23], [-2.56, 0.93, 0.14], 20, null, 1.3],
-  [9, 32.62, 36.08, 'Glory leans in, coo and smile', [-1.26, 1.0, 2.37], [-2.05, 0.98, -0.4], 44, null, 0.7],
-  [10, 36.08, 42.2, 'Yawn and sleep', [-0.7, 0.75, 2.4], [-1.9, 0.95, -0.57], 46, { to: [-0.732, 0.754, 2.322] }, 0.6],
-  [11, 42.2, 44.12, 'Sleep smile', [-0.33, 0.8, 1.83], [-2.65, 0.95, 0.08], 20, null, 1.3],
-  [12, 44.12, 48.44, 'All settle, Glory rises', [-1.2, 1.85, 2.4], [-2.05, 0.9, -0.55], 44, null, 0.5],
-  [13, 48.44, 51.54, 'Tiptoe out, look back', [3.2, 1.1, 0.4], [-1.5, 1.0, -0.9], 46, null, 0.5],
-  [14, 51.54, 57.58, 'Glory comes to the camp', [18.0, 4.2, -17.6], [14.27, 3.7, -22.3], 50, null, 0.4],
-  [15, 57.58, 59.3, 'Shepherds wake', [12.2, 3.8, -19.3], [13.6, 3.75, -22.6], 46, null, 0.8],
-  [16, 59.3, 63.3, 'Wings open: the sight', [14.2, 5.0, -25.4], [13.9, 4.4, -19.7], 44, null, 0.4],
-  [17, 63.3, 66.82, 'Glories stream', [16.6, 4.9, -25.6], [14.6, 4.56, -19.43], 30, null, 0.8],
-  [18, 66.82, 69.18, 'All look to heaven', [11.75, 3.3, -18.75], [12.99, 4.3, -22.55], 40, null, 0.6],
-  [19, 69.18, 75.18, 'The host on the ridge', [8.4, 4.8, -20.8], [22.3, 5.78, -22.51], 40, null, 0.3],
-  [20, 75.18, 77.58, 'Christ the Saviour: she points', [10.75, 3.6, -19.14], [14.8, 4.04, -22.08], 44, null, 0.6],
-  [21, 77.58, 80.1, 'The star over the shelter', [12.0, 3.9, -18.6], [4.69, 4.6, -11.78], 50, null, 0],
-  [22, 80.1, 86.04, 'Born: they make ready', [11.13, 4.1, -18.1], [13.85, 4.19, -22.29], 44, null, 0.5],
-  [101, 86.04, 91.0, 'They set off', [8.9, 3.55, -17.0], [14.0, 4.0, -21.0], 40, { to: [8.4, 3.35, -16.1] }, 0.4],
-  [102, 91.0, 94.1, 'Walking down', [3.85, g(1.4, 0.9), -10.8], [7.3, 2.6, -13.0], 30, { to: [3.95, 2.3, -11.1], look2: [6.9, 2.5, -12.3] }, 0.7],
-  [103, 94.1, 99.0, 'Teo yawns on the path', [4.2, 1.15, -3.6], [5.0, 1.6, -7.8], 30, { to: [4.1, 1.65, -3.5] }, 0.6],
-  [104, 99.0, 103.0, 'Joseph sees them coming', [3.6, 1.4, -1.1], [-0.6, 1.85, 0.5], 46, null, 0.3],
-  [105, 103.0, 106.74, 'Come in', [-2.4, 1.05, 2.3], [1.2, 1.15, 0.2], 38, null, 0.4],
-  [106, 106.74, 112.42, 'Teo tiptoes in', [1.5, 1.75, 0.7], [-2.7, 0.8, 0.35], 34, { to: [1.3, 1.73, 0.68] }, 0.4],
-  [107, 112.42, 118.28, 'Baby opens his eyes', [0.75, 1.7, 0.6], [-2.3, 0.75, 0.2], 28, { to: [0.6, 1.66, 0.58] }, 0.9],
-  [108, 118.28, 120.78, 'Shepherds see him', [0.6, 1.35, 1.4], [-2.7, 0.95, 0.9], 26, null, 0.9],
-  [109, 120.78, 124.18, 'First smile', [0.75, 1.65, 0.75], [-2.05, 0.52, 0.45], 17, { to: [0.63, 1.6, 0.73] }, 1.2],
-  [110, 124.18, 126.18, 'Teo points to the sky', [1.4, 1.1, 1.1], [-2.7, 0.95, 0.6], 34, null, 0.5],
-  [111, 126.18, 129.18, 'The dawn', [-1.2, 1.0, 1.9], [3.0, 1.5, 1.6], 34, null, 0],
-  [112, 129.18, 133.14, 'Ama gives the fleece', [0.85, 1.7, 1.0], [-2.5, 0.7, 0.65], 28, null, 0.8],
-  [113, 133.14, 135.44, 'Mary thanks her', [0.9, 1.6, 0.1], [-2.6, 0.85, 0.25], 28, null, 0.9],
-  [114, 135.44, 137.14, 'Glory opens her wings', [1.55, 1.55, 0.6], [-2.75, 0.95, 0.5], 36, null, 0.5],
-  [115, 137.14, 142.5, 'All together', [1.2, 1.7, 0.6], [-2.7, 0.85, 0.45], 36, { to: [1.55, 1.82, 0.7] }, 0.4],
-  [116, 142.5, 145.5, 'Teo leans on Grandpa', [0.7, 1.35, 1.7], [-2.8, 0.75, 1.4], 28, null, 0.9],
-  [117, 145.5, DUR, 'Sleep', [0.75, 1.65, 0.75], [-2.05, 0.52, 0.45], 18, { to: [1.5, 2.0, 1.0], look2: [-2.4, 0.8, 0.5], fov2: 30 }, 0.7],
+  ['1a', 0, 2.8, 'The Cloud Garden', [0,301.3,4.2], [0,301.0,0], 46, { to: [0,301.28,3.95] }, 0.6],
+  ['1b', 2.8, 5.4, 'Out of the star-flower door', [.2,.62,.4], [5.6,2.6,2.4], 50, { to: [.35,.64,.5], look2: [3.4,1.2,1.7] }, 0.6],
+  [2, 5.4, 8.2, 'Mary rocks the baby', [-.7,1.05,.75], [-2.18,.86,-.07], 32, { to: [-.88,1.04,.66] }, 0.6],
+  [3, 8.2, 12.32, 'Glory walks to the awning', [-1.6,1.05,-.6], [3,1,.2], 50, null, 0.6],
+  [4, 12.32, 18.02, 'Silent night, sung to us', [-1.85,.95,1.35], [1,.85,.9], 44, { to: [-1.6,.95,1.3] }, 0.6],
+  [5, 18.02, 24.02, 'Walks in from the bright mouth', [-1.2,1.15,-2.2], [.6,.95,1.2], 50, null, 0.6],
+  [6, 24.02, 27.2, 'Mary looks up', [.07,1,-1.57], [-2.45,.8,.45], 44, null, 0.6],
+  [7, 27.2, 29.94, 'Mother and child', [.85,.95,1.33], [-2.5,.8,.35], 44, null, 0.6],
+  [8, 29.94, 33.34, 'Glory sits, eyes open', [.8,.7,.05], [-2.45,.65,.35], 44, null, 0.6],
+  [9, 33.34, 36.08, 'Tender lean-in', [.1,1.45,-1.5], [-2.45,.65,.5], 44, null, 0.6],
+  [10, 36.08, 39.18, 'Pillow hands, yawn', [.32,.8,2.54], [-2.45,.7,.3], 46, null, 0.6],
+  [11, 39.18, 42.2, 'Calm shelter', [2.4,1.45,.3], [-2.4,.75,-.2], 50, null, 0.6],
+  [12, 42.2, 45.46, 'Pillow and rise', [.8,1.7,-.5], [-2.5,.6,.4], 46, null, 0.6],
+  [13, 45.46, 48.44, 'Tiptoe toward us', [2.6,.95,1.2], [-1.5,.8,1.2], 44, null, 0.6],
+  [14, 48.44, 51.54, 'Wave and leave', [1.9,1,.1], [-1.2,.85,1], 46, null, 0.6],
+  [15, 51.54, 55.6, 'Into the sleeping camp', [17.9,4.1,-19.6], [12.4,3.8,-20.1], 40, null, 0.6],
+  [16, 55.6, 57.58, 'Turns to the sleepers', [10.8,4.6,-18.6], [13.4,3.6,-21.2], 48, null, 0.6],
+  [17, 57.58, 61, 'Shepherds quake', [10.3,3.95,-19.3], [13.3,3.75,-21.2], 44, null, 0.6],
+  [18, 61, 63.3, 'The sight', [13.3,3.85,-22.7], [14.1,3.95,-19.3], 46, null, 0.6],
+  ['19a', 63.3, 66.0, 'Glories stream from heaven', [10.9,3.4,-20.2], [14.4,4.7,-20.9], 50, { to: [11.05,3.42,-20.25] }, 0.6],
+  ['19b', 66.0, 69.18, 'The door opens on heaven', [11.05,3.42,-20.25], [15.2,5.2,-20.95], 50, { to: [11.25,3.45,-20.3], look2: [16.0,5.6,-21.0] }, 0.6],
+  [20, 69.18, 72.28, 'The hosts glide down', [10,3.9,-18.6], [17,5,-20], 44, { to: [10.2,3.92,-18.65] }, 0.6],
+  [21, 72.28, 75.18, 'Hallelujah', [10.9,4.7,-17.9], [17.2,4.6,-20.6], 52, { to: [11.1,4.68,-18.0] }, 0.6],
+  [22, 75.18, 78.34, 'Christ the Saviour, she points', [11,4.3,-17.4], [13.6,3.7,-21.4], 50, null, 0.6],
+  [23, 78.34, 81.2, 'Is born', [12.3,3.45,-17.3], [13.6,3.8,-21], 44, null, 0.6],
+  [24, 81.2, 86.04, 'Come and see', [10.6,3.6,-17.2], [13,3.7,-20.6], 46, { to: [10.3,3.7,-16.8] }, 0.6],
+  [25, 86.04, 89, 'The star over the shelter', [10.4,4.6,-19.6], [0,3,0], 50, null, 0.6],
+  [26, 89, 94.1, 'Down the path', [5,1.6,-7], [7,2.4,-12.6], 46, null, 0.6],
+  [27, 94.1, 99, 'Teo yawns on the path', [2,1.3,-7.4], [6.5,1.4,-6.6], 46, null, 0.6],
+  [28, 99, 102, 'Joseph beckons', [4.2,1.35,-3.6], [.2,1.1,-.8], 46, null, 0.6],
+  [29, 102, 106.74, 'Glory comes in first', [-1.2,1.15,-2.2], [.2,1,1.4], 50, null, 0.6],
+  [30, 106.74, 110.22, 'Visitors tiptoe in', [-1.2,1.15,-2.2], [-1.4,.9,1.6], 50, null, 0.6],
+  [31, 110.22, 112.42, 'The tableau forms', [.8,1.7,-.5], [-2.5,.6,.6], 48, null, 0.6],
+  [32, 112.42, 115.38, 'The baby opens his eyes', [.95,1,.55], [-2.3,.7,.5], 44, null, 0.6],
+  [33, 115.38, 118.28, 'Pure light', [.55,1.3,-.95], [-2.4,.65,.55], 46, null, 0.6],
+  [34, 118.28, 121.02, 'Radiant beams', [.55,.7,2.05], [-2.3,.75,.5], 44, null, 0.6],
+  [35, 121.02, 124.18, 'First smile', [.95,1,.3], [-2.1,.6,.45], 44, { to: [.75,.98,.35] }, 0.6],
+  [36, 124.18, 126.32, 'Teo points to the dawn', [.41,1,2.27], [-2.5,.85,.75], 48, null, 0.6],
+  [37, 126.32, 129.98, 'The dawn through the mouth', [-1.2,1.15,-2.2], [-.2,1.1,1.9], 52, null, 0.6],
+  [38, 129.98, 133.06, 'Ama lays the fleece', [.85,.75,1.33], [-2.3,.65,.6], 44, null, 0.6],
+  [39, 133.06, 135.44, 'Mary thanks Ama', [.95,1,.55], [-2.4,.7,.4], 44, null, 0.6],
+  [40, 135.44, 138.74, 'Wings open, Teo waves', [1.35,1.05,1.78], [-2.5,.85,.9], 50, null, 0.6],
+  [41, 138.74, 142.5, 'Glory sits, Teo leans', [.41,.9,2.27], [-2.6,.6,1.2], 44, null, 0.6],
+  [42, 142.5, 146, 'The baby asleep', [.95,.85,.55], [-2.05,.55,.4], 44, { to: [.7,.83,.55] }, 0.6],
+  [43, 146, DUR, 'Everyone asleep at dawn', [.55,.75,2.05], [-2.6,.6,1.3], 44, { to: [2.4,1.4,1.4], look2: [-2.3,.8,.6], fov2: 50 }, 0.6],
 ];
 // base light per act (PLAN-C); the stage lays lightingAt(t) from Silent66Lights over it
 const P = (hi, si, bg, vig, bloom, th) => ({ preset: 'day', cine: { hemi: { sky: '#E6EBFF', ground: '#D2CEE0', i: hi }, sun: { color: '#F4F6FF', i: si, pos: [0.3, 0.45, 0.8] }, rim: { color: '#E4EAFF', i: 1.0 }, env: 0.3, bg }, grade: { exposure: 1.02, sat: 1.12, contrast: 1.04, temp: 0, shadows: '#000000', highlights: '#ffffff', vignette: vig, bloom, threshold: th } });
 const NIGHT = P(0.52, 1.35, '#4252B4', 0.2, 0.18, 0.9);
 const DAWN = P(0.68, 1.35, '#6A7AD4', 0.16, 0.14, 0.92);
+// framing.json (frame.mjs): lens aim and zoom measured from the subjects' heads; moves keep a slight push-in
+const FR = fs.existsSync(new URL('framing.json', import.meta.url)) ? JSON.parse(fs.readFileSync(new URL('framing.json', import.meta.url), 'utf8')) : {};
+if (process.env.RAW) fs.writeFileSync(process.env.RAW, JSON.stringify(S.map(([n, a, b, title, from, look, fov]) => ({ title: `${n} ${title}`, start_override: a, end_override: b, camera: { toy: { from, look, fov } } })), null, 1));
+for (const r of S) { const f = FR[r[0]]; if (!f) continue; [r[4], r[5], r[6]] = [f.from, f.look, f.fov]; r[7] = r[2] - r[1] > 3 ? { fov2: +(f.fov * 0.93).toFixed(1) } : null; }
+// lullaby pacing: a shot without its own lens move pushes in gently, 0.06 m/s, never closer than 1.1 m to the look point
+for (const r of S) { if (r[7]?.to) continue; const [from, look] = [r[4], r[5]]; const d = Math.hypot(...look.map((v, i) => v - from[i])); const go = Math.min(0.06 * (r[2] - r[1]), Math.max(0, d - 1.1)); r[7] = { ...(r[7] || {}), to: from.map((v, i) => +(v + (look[i] - v) * go / d).toFixed(3)) }; }
+const DISSOLVE = [48.44, 86.04, 142.5];
 const shots = S.map(([n, a, b, title, from, look, fov, mv, dof]) => {
   let li = LINES.findLastIndex((s) => s <= a + 0.05); if (li < 0) li = 0;
   let lj = LINES.findLastIndex((s) => s < b - 0.05); if (lj < li) lj = li;
   const toy = { from, look, fov, ...(mv && { to: mv.to || from, look2: mv.look2 || look, fov2: mv.fov2 || fov }) };
-  const close = fov <= 30 || a >= 106.74;
+  const close = Math.hypot(look[0] - from[0], look[2] - from[2]) < 4 || a >= 106.74;
   return { title: `${n} ${title}`, line_from: li, line_to: lj, start_override: r3(a), end_override: r3(b),
     setting: { silent66: true, motionVersion: 'v2', motionKey: 'ep66-silent-night' }, actors: [],
-    camera: { toy, ...(dof && { dof }), transition: 'cut' },
+    camera: { toy, ...(dof && { dof }), transition: DISSOLVE.some((x) => Math.abs(x - a) < 0.01) ? 'dissolve' : 'cut', ...(DISSOLVE.some((x) => Math.abs(x - a) < 0.01) && { transitionSeconds: 0.5 }) },
     lighting: { ...(a >= 124.18 ? DAWN : NIGHT), hq: close ? { ao: 0.35, aoR: 0.2, env: false } : { ao: 0.5, aoR: 0.45, env: false } } };
 });
 const bad = [];
@@ -71,6 +89,7 @@ shots.forEach((s, i) => {
 if (shots[0].start_override !== 0 || Math.abs(shots.at(-1).end_override - DUR) > 0.01) bad.push('song not covered');
 console.log(shots.map((s) => `${s.title.padEnd(40)} ${s.start_override.toFixed(2).padStart(7)}-${s.end_override.toFixed(2).padStart(7)} lines ${s.line_from}-${s.line_to}`).join('\n'));
 console.log(`${shots.length} shots`); if (bad.length) { console.error('GATE FAILED:\n  ' + bad.join('\n  ')); process.exit(1); }
+if (process.env.OUT) fs.writeFileSync(process.env.OUT, JSON.stringify(shots, null, 1));
 if (process.env.DRY) process.exit(0);
 const call = async (m, u, b) => { const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined }); const j = await r.json(); if (!r.ok) throw new Error(`${u}: ${j.error}`); return j; };
 const ep = await call('GET', `/api/episodes/${EP}`); if (ep.id !== EP) throw new Error(`refusing: got episode ${ep.id}`);

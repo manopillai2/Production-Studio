@@ -294,3 +294,6 @@ child run and skid stop (38), child seats at 0.10-0.30 m (39), bells and instrum
   as our own keyframing.
 - Hour estimates assume the Lab pipeline as it is today (retarget, bake, foot lock, `armClear`, `hold:'sides'`) and one session
   working alone; review rounds are extra.
+
+## Motion Lab backlog from ep 69 (user, 22 Dec 2026): record only, do not build yet
+EP69-L15. Reusable actions the ep 69 film had to fake or build per episode: eating and biting; drinking; tooth-brushing; hand-washing; picking up and placing; carrying a basket; sharing a toy; watering plants; sitting and reclining; sleeping; hugging; natural stretching (up high, touch toes); ball rolling and bouncing; age-appropriate toddler dance. Start any of them only when the user asks (MOTION-WORKFLOW.md).

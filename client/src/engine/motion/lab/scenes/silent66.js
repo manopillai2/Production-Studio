@@ -31,7 +31,7 @@ const wings = {
     const open = (t) => wingKeys(t, [[1.0, 1, 1.3], [5.0, 0, 1.6]]);
     let t0 = 0;
     return {
-      actors: [A], props: floorOf(), focus: () => V(0, 0.8, 0),
+      actors: [A], props: floorOf(), focus: () => ({ x: 0, z: 0, height: 1.5 }),
       pose(t) { t0 = t; A.place(V(), 0); wingPose(A, open(t), { breath: Math.sin(2 * Math.PI * t / 3.4), flutter: t > 3 && t < 3.6 ? Math.sin((t - 3) / 0.3 * 2 * Math.PI) * Math.sin(Math.PI * (t - 3) / 0.6) : 0 }); },
       checks() { return [{ name: 'open step per frame', value: Math.abs(open(t0 + 1 / 30) - open(t0)), limit: 0.08, unit: '' }]; },
     };
@@ -44,7 +44,7 @@ const peekScene = {
     const A = await labActor(load, 'toddler'), G = await labActor(load, 'elderly'); const S = posture.sizes(A), SG = posture.sizes(G);
     let t0 = 0;
     return {
-      actors: [A, G], props: floorOf(), focus: () => V(0, 0.45, 0),
+      actors: [A, G], props: floorOf(), focus: () => ({ x: 0.15, z: 0, height: 1.15 }),
       pose(t) {
         t0 = t; const P = peek(t, 1.0, { side: 1, deg: 15 });
         sitPose(G, { S: SG, lib, ground }, { at: [0.34, -0.06], h: 0, seat: 0, s: 1, t, clip: 'sit_floor_idle' });
@@ -62,7 +62,7 @@ const tieScene = {
     const A = await labActor(load, 'adult'); const S = posture.sizes(A); const grip = V(-0.26, A.restPos.LeftArm.y - 0.12, 0.3);
     const props = floorOf(); const loop = box(props, 0.08, 0.02, 0.02, grip.x, grip.y, grip.z, 0xefe6d2); let T = { k: 0 };
     return {
-      actors: [A], props, focus: () => V(0, 1, 0),
+      actors: [A], props, focus: () => ({ x: 0, z: 0.1, height: 1.85 }),
       pose(t) { stand(A, S, lib, 1 + t * 0.2); T = tieLoop(A, grip, t, { take: 1.6, drop: 5.4 }); loop.position.y = grip.y + T.lift; if (T.k > 1e-3) palm(A, { [T.side]: T.goal }, T.k, T.curl); },
       checks() { return T.k > 0.98 ? [{ name: 'palm to the loop', value: palmAt(A, T.side).distanceTo(T.goal.p) * 100, limit: 3, unit: 'cm' }] : []; },
     };
@@ -76,7 +76,7 @@ const fleeceScene = {
     box(props, 0.3, top, 0.2, 0, top / 2, 0.4, 0xc4bdaf); const cloth = box(props, 0.34, 0.024, 0.2, 0, top, 0.3, 0xf6f1e6);
     let F = null, t0 = 0;
     return {
-      actors: [A], props, focus: () => V(0, 0.7, 0),
+      actors: [A], props, focus: () => ({ x: 0, z: 0.15, height: 1.35 }),
       pose(t) {
         t0 = t; stand(A, S, lib, 1 + t * 0.2);
         const lean = 26 * contact.ease(t, 0.8, 2.0) * (1 - contact.ease(t, 4.2, 5.2)); A.turn('Spine', lean * D * 0.45); A.turn('Spine1', lean * D * 0.35); A.turn('Spine2', lean * D * 0.2); A.holder.updateMatrixWorld(true);
@@ -96,7 +96,7 @@ const smoothScene = {
     box(props, 0.4, seat, 0.3, 0, seat / 2, -0.04, 0xcbc4b6); box(props, 0.4, top, 0.24, -0.16, top / 2, 0.42, 0xc4bdaf);
     const p0 = V(-0.08, top + 0.015, 0.34), p1 = V(-0.22, top + 0.015, 0.36); let k = 0, goal = null, t0 = 0;
     return {
-      actors: [A], props, focus: () => V(0, 0.7, 0.2),
+      actors: [A], props, focus: () => ({ x: -0.1, z: 0.2, height: 1.4 }),
       pose(t) {
         t0 = t; sitPose(A, { S, lib, ground }, { at: [0, 0], h: 0, seat, s: 1, u: 1, clip: 'sit_chair_idle' });
         const b = 28 * contact.ease(t, 0.6, 1.4) * (1 - contact.ease(t, 3.0, 4.0)); A.turn('Spine', b * D * 0.45); A.turn('Spine1', b * D * 0.35); A.turn('Spine2', b * D * 0.2); A.holder.updateMatrixWorld(true);

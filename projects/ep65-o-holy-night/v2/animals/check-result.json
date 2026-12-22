@@ -1,0 +1,227 @@
+{
+ "lowestCm": {
+  "pita": "1:-0.0 15:-0.0 29.5:-0.0 35:-0.0 39:-0.0 48:-0.0 61:-0.0 70:-0.0 90:-0.0 103:-0.0 110:-0.0 140:-0.0 190:-0.0 230:-0.0 300:-0.0",
+  "pip": "1:0.4 6:-0.2 10:-0.3 15:0.0 22:0.0 35:0.7 45:0.6 49.7:-1.4 50.55:10.5 55:0.0 61:-0.1 70:-0.0 80:-0.4 97.5:-0.3 101:0.4 108:0.5 142:-0.2 160:0.6 190:-0.4 225:0.0 241:0.3 265:0.0 300:-0.4",
+  "sheep0": "1:-0.9 25:-0.9",
+  "sheep1": "1:-0.9 28:-0.9",
+  "sheep2": "1:-0.9 18:-0.9",
+  "lamb2": "1:-0.1 78:-0.1 89.5:-0.1",
+  "camel0": "135:-0.3 190:-0.3",
+  "camel1": "135:-0.3 190:-0.3",
+  "camel2": "179:-0.3 271:-0.3",
+  "cow": "1:-0.2 150:-0.2 190:-0.2 280:-0.2",
+  "lamb1_aboveStone": "1:-0.0 15:-0.0 23:2.4 29:2.4"
+ },
+ "routes": {
+  "pita": {
+   "maxSpeed": 0.55,
+   "speedAt": 63.1,
+   "maxTurnDegS": 87,
+   "turnAt": 110.2
+  },
+  "pip": {
+   "maxSpeed": 0.72,
+   "speedAt": 142.5,
+   "maxTurnDegS": 98,
+   "turnAt": 41.1
+  },
+  "camel0": {
+   "maxSpeed": 0.5,
+   "speedAt": 138.9,
+   "maxTurnDegS": 0,
+   "turnAt": 127.8
+  },
+  "camel1": {
+   "maxSpeed": 0.49,
+   "speedAt": 140.3,
+   "maxTurnDegS": 0,
+   "turnAt": 129
+  },
+  "camel2": {
+   "maxSpeed": 0.51,
+   "speedAt": 140.3,
+   "maxTurnDegS": 0,
+   "turnAt": 0
+  }
+ },
+ "slide": {
+  "pita": {
+   "meanMmPerFrame": 0.02,
+   "maxMm": 1.3,
+   "at": 110,
+   "samples": 3032
+  },
+  "pip": {
+   "meanMmPerFrame": 0.95,
+   "maxMm": 9.8,
+   "at": 62.2,
+   "samples": 1623
+  }
+ },
+ "headDegS": {
+  "pita": {
+   "max": 158,
+   "at": 41.9
+  },
+  "pip": {
+   "max": 183,
+   "at": 145.4
+  },
+  "sheep0": {
+   "max": 44,
+   "at": 23.6
+  },
+  "sheep1": {
+   "max": 44,
+   "at": 26.9
+  },
+  "sheep2": {
+   "max": 44,
+   "at": 28.8
+  },
+  "lamb1": {
+   "max": 77,
+   "at": 29.4
+  },
+  "lamb2": {
+   "max": 89,
+   "at": 76.9
+  },
+  "camel0": {
+   "max": 40,
+   "at": 188
+  },
+  "camel1": {
+   "max": 41,
+   "at": 187.9
+  },
+  "camel2": {
+   "max": 29,
+   "at": 136.2
+  },
+  "cow": {
+   "max": 36,
+   "at": 188.6
+  }
+ },
+ "v1Match": {
+  "pitaFrom112_6MaxM": 0,
+  "pipFeetFrom103_2MaxM": 0,
+  "pitaBefore112_6DiffM": 0.83
+ },
+ "lambNose": [
+  "78: pip nose to lamb surface 12.1 cm",
+  "89: pip nose to lamb surface 10.8 cm",
+  "93: pip nose to lamb surface 2.8 cm"
+ ],
+ "lambBack": [
+  {
+   "point": [
+    -4.33,
+    0.286,
+    1.6
+   ],
+   "normal": [
+    0.51,
+    0.86,
+    0
+   ]
+  },
+  {
+   "point": [
+    -4.41,
+    0.327,
+    1.6
+   ],
+   "normal": [
+    0.26,
+    0.97,
+    0
+   ]
+  },
+  {
+   "point": [
+    -4.49,
+    0.28,
+    1.6
+   ],
+   "normal": [
+    -0.87,
+    0.49,
+    0
+   ]
+  }
+ ],
+ "lamb1": {
+  "head": [
+   -9.35,
+   0.72,
+   -0.55
+  ],
+  "kneeMissCm": 2.1,
+  "bodyInWallCm": 0
+ },
+ "nuzzleGapCm": 1.9,
+ "bundleSlot": [
+  -1.33,
+  0.98,
+  -2.41
+ ],
+ "cow": {
+  "nose": [
+   4.88,
+   0.56,
+   -6.23
+  ],
+  "min": [
+   4.88,
+   0,
+   -6.71
+  ],
+  "max": [
+   6.91,
+   0.81,
+   -5.33
+  ],
+  "noseToCradleM": 2.01
+ },
+ "deterministic": true,
+ "animalGapCm": {
+  "lamb1_sheep2": 109.1,
+  "lamb1_sheep2_down": 97.8,
+  "sheep0_sheep1": 36.7,
+  "pip_lamb2": 11
+ },
+ "people": {
+  "pita-mama": "-0.13 m at 235.5",
+  "pip-mama": "-0.03 m at 147.5",
+  "pip-kai": "0 m at 148",
+  "pita-kai": "0.04 m at 112",
+  "pip-mira": "0.08 m at 12",
+  "pita-tobi": "0.1 m at 191.5",
+  "lamb2-kai": "0.14 m at 102.5",
+  "pip-tobi": "0.15 m at 226"
+ },
+ "lensRuleA_under20cm": {},
+ "lensRuleB_tooCloseM": {
+  "S03 pita": 2.63,
+  "S04 sheep0": 1.8,
+  "S04 sheep2": 1.11,
+  "S04 lamb1": 1.93,
+  "S06 sheep2": 1.13,
+  "S06 lamb1": 1.5,
+  "S13 lamb2": 1.8,
+  "S15 pita": 2.8,
+  "S18 lamb2": 1.31,
+  "S19 lamb2": 1.92,
+  "S20 lamb2": 1.71,
+  "S20 pita": 2.9,
+  "S21 pip": 1.41,
+  "S21 lamb2": 1.27,
+  "S22 lamb2": 1.62,
+  "S24 pita": 2.89,
+  "S25 pip": 0.83,
+  "S50 pip": 1.96,
+  "S50 pita": 2.96
+ }
+}

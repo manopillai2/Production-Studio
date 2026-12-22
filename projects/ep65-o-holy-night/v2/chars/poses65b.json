@@ -1,0 +1,8 @@
+{
+ "_doc": "baby65b poses as world directions in the STAND frame (x = baby's left, y = toward the crown, z = out of the face). m = +1 Left, -1 Right; every x is multiplied by m. verify-baby65b.mjs turns them into local bone quaternions (baby65b-poses.json); stills65b.py applies them in Blender. fingers = [curl1, curl2, thumb1, thumb2] in radians, positive bends to the palm.",
+ "rest":  {"Arm": [0.75, -0.55, 0.36], "ForeArm": [-0.70, 0.22, 0.68], "Hand": [-0.70, 0.50, -0.05], "palm": [0, 0, -1], "fingers": [0.30, 0.40, 0.20, 0.20]},
+ "waveUp": {"Arm": [0.86, -0.08, 0.50], "ForeArm": [0.08, 0.74, 0.66], "Hand": [0.05, 0.85, 0.52], "palm": [0, -0.35, 1], "fingers": [-0.05, 0.05, -0.10, 0.0]},
+ "reach": {"Arm": [0.32, 0.18, 0.93], "ForeArm": [-0.12, 0.36, 0.92], "Hand": [-0.05, 0.50, 0.86], "palm": [-0.6, -0.6, 0.1], "fingers": [0.10, 0.15, 0.0, 0.05]},
+ "sleep": {"Arm": [0.90, -0.36, 0.20], "ForeArm": [-0.08, 0.92, 0.36], "Hand": [-0.20, 0.96, 0.10], "palm": [0, 0, 1], "fingers": [0.75, 0.80, 0.45, 0.35]},
+ "grasp": {"Arm": [0.55, -0.45, 0.70], "ForeArm": [-0.55, 0.45, 0.70], "Hand": [-0.55, 0.70, 0.40], "palm": [-0.7, -0.5, -0.2], "fingers": [0.95, 1.05, 0.55, 0.45]}
+}

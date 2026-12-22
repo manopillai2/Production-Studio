@@ -75,3 +75,23 @@
 - **Analytics baseline** (Baa Baa 3.6% CTR, 26.6% still watching at 0:30; Twinkle 2.9%, 41.5%): cause unconfirmed; see `analytics.md`. Targets are hypotheses; compare the next five rhymes over equal days.
 - **Rule 0c kept:** no frame-judging unless the user asks. The motion package and Motion Lab (rule 14) are unchanged and still required by plan-check.
 - Open: the budget tool is untested on a real production; check `budget.mjs <ep> metrics` at the end of Ep 67.
+
+## Ep 67 Five Little Stars (21 Dec 2026): collisions and the Opus plan
+- Two sessions took episode 67 at once. The one that started later moves to the next number (here: A Little Better Every Day became 68) and its budget file moves with it (`logs/budget/episode-68.json`); message the other session first, never touch its files.
+- The low-memory hook can refuse the single Opus planning call (needs about 7.5 GB free: 6 GB render reserve + 1.5 GB per helper). Then the main session writes PLAN.md and the report says it was NOT an Opus call. The `passes.mjs` handoff still counts as the one planning round.
+- Private client for a render while another session owns the server: build with `--outDir dist-<name>`, serve it with `vite preview` on its own port, render with `STUDIO_URL=http://localhost:<port>`.
+
+## Ep 67 v2 (21 Dec 2026): user-supplied direction document, one implementation
+- A document that replaces the direction is implemented by parsing it once (frame ranges to shot times, titles, camera words, beats into direction-v2-shots.json) and writing the cameras as a per-shot framing table that frames points (children, stars, gate, blanket) from the pure scripts; this removes hand-placed camera numbers and survives every later change of the walk or the stars.
+- The delivered-preview cache hazard: after `preview.mjs --draft --shots`, shots outside the list are marked "reused" with the NEW data hash but their OLD v1 pictures; a later non-draft run with the same build and direction can keep them. Run the delivered v2 with `--force` (or empty the episode cache) so no v1 picture is reused.
+- Keep v1 files (`PLAN-v1.md`, `direction-v1.mjs`, `shots-v1.json`, `preview-v1.keep.mp4`) before replacing the shots in the database; the studio keeps only one shot list per episode.
+
+## Ep 69 (22 Dec 2026): Fable-versus-Opus direction trial, one build
+- The same song (A Little Better Every Day) was directed twice from scratch: ep 68 by an Opus plan ("Our Star Week"), ep 69 by ONE Fable 5.2 plan ("The Flower Week"), both built in the main session. The studio guard denied Fable (agent-guard.mjs line 35); the user approved a narrow change: Fable is allowed for the creative-director role only (backup agent-guard.mjs.bak-2026-12-22-fable). Report the model that really ran from the agent's own reply.
+- A rebuild from a new plan clones the engine modules (Fable69*.js), renames, and rewrites only: Layout (single source of constants), Props, Decor, Lab scenes, Hands jobs, Gaze script, Bunny itinerary and the Stage; the earlier film's files stay untouched. Walks are baked per walk with MotionCast and applied inside their time windows.
+- Numeric checks that caught real build faults before the render: check.mjs (lens to head, hips, feet) found a bunting pole in the sight line, a wheelbarrow in the play area, the child on the planter edge and a partition wall in the bed shots; fix the world or the lens, then re-run (26 shots with notes became 25 held-prop or furniture notes).
+
+## Fable/Opus round controls (22 Dec 2026, architecture hardening)
+- What went wrong: the first Fable cap found the episode with a path regex (`projects/epNN-`), so another path style or a prompt without a path skipped the cap; and two handoffs made in the same second got the same id (the second overwrote the first). Measured in `tools/budget/selftest3.mjs` (1 failure before the fix, 43/43 after).
+- Rule: identify a helper call by a REGISTERED handoff id (rounds.json, written by context.mjs with the episode and round), never by parsing paths; make ids unique within a second; spend round counters only after every refusal check, so a refused call never uses up the single Fable handoff.
+- Hard stop after the delivered preview is code (preview.mjs, context.mjs, agent-guard.mjs), opened again only by the user's words (rounds.mjs feedback). Isolated tests must also redirect ORCH_LOG_DIR, or they write into the real rounds.json (it happened once; cleaned).

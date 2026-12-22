@@ -6,7 +6,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import crypto from 'node:crypto';
 
+import * as rounds from '../orchestration/rounds.mjs';
+import * as start from '../start/start.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const FIELDS = [
   ['opening 30 s', /opening[^\n]{0,40}(30|first)|first[ -]30/i],
@@ -43,6 +46,8 @@ export function checkPlan(ep) {
   const cited = rows.slice(1).filter((l) => /\bNEW\b|[a-z0-9]+[-_][a-z0-9_-]+/i.test(l));
   if (rows.length < 2 || !cited.length) problems.push('no Movement table with catalogue ids or NEW (docs/animation/MOTION-WORKFLOW.md)');
   else if (ids.size && !cited.some((l) => /\bNEW\b/.test(l) || [...ids].some((i) => l.includes(i)))) warnings.push('no catalogue id from MOTION-CATALOGUE.md found in the Movement table');
+  // start-project flow (episode 70 on): the plan names the shots of the ~30 s sample clip
+  if (/^\d+$/.test(String(ep)) && start.required(ep) && (sectionOf(text, /sample shots/i).match(/\b\d{1,3}\b/g) || []).length < 3) problems.push('no "Sample shots" heading with the shot numbers of the 30 s sample clip (docs/standards/PRE-FLIGHT.md line 10)');
   // three thumbnail concepts
   const th = sectionOf(text, /thumbnail/i); const items = th.split('\n').filter((l) => /^\s*(?:[-*]|\d+[.)]|\|(?!\s*-))/.test(l)).length;
   const labelled = new Set([...text.matchAll(/thumbnail[^\n]{0,20}\b(?:concept|option)?\s*([ABC123])\b/gi)].map((m) => m[1].toUpperCase())).size;
@@ -59,6 +64,9 @@ export function checkPlan(ep) {
       } else if (R.length < shots.length * 0.5) problems.push(`shot list has ${R.length} timed rows for ${shots.length} shots`);
     } }
   const dj = path.join(dir, 'direction.mjs'); if (fs.existsSync(dj) && !/^\s*\/\/\s*PLAN:/m.test(fs.readFileSync(dj, 'utf8'))) warnings.push('direction.mjs does not declare "// PLAN: PLAN.md" (and "// SCAFFOLD: <epNN> technical only") on its first lines');
+  // CREATIVE PLAN LOCK (22 Dec 2026): the first passing check of a round locks PLAN.md (Fable's plan); later edits fail. Technical deviations go to DEVIATIONS.md.
+  const epNum = /^\d+$/.test(String(ep)) ? String(Number(ep)) : ((path.basename(dir).match(/^ep(\d+)-/i) || [])[1] || null);
+  if (!problems.length && epNum && !process.env.PLAN_CHECK_NO_LOCK) { const lk = rounds.lockPlan(epNum, crypto.createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex')); if (!lk.ok) problems.push(lk.msg); }
   return { ok: !problems.length, problems, warnings };
 }
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
