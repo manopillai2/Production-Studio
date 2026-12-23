@@ -1,0 +1,11 @@
+import { kit, engine } from '../../tools/motion/node-stage.mjs';
+const { THREE, load } = await kit(); const { Tam70 } = await import(engine('Auld70Tam.js')); const T = await Tam70.create(load); const V = () => new THREE.Vector3();
+const body = []; T.group.traverse((o) => { if (o.isMesh && /puppy_body/.test(o.name)) body.push(o); }); const m = body[0]; const mm = [].concat(m.material)[0];
+console.log(m.name, m.geometry.attributes.position.count, 'mat', mm.name, 'side', mm.side, 'transp', mm.transparent, 'alphaTest', mm.alphaTest, 'vcol', mm.vertexColors, 'col', m.geometry.attributes.color?.itemSize);
+const P = m.geometry.attributes.position, sk = m.geometry.attributes.skinIndex, w = m.geometry.attributes.skinWeight; const bn = m.skeleton.bones.map((b) => b.name);
+let mn = 9, mx = -9; const C = m.geometry.attributes.color; if (C && C.itemSize === 4) for (let i = 0; i < C.count; i++) { mn = Math.min(mn, C.getW(i)); mx = Math.max(mx, C.getW(i)); } console.log('alpha', mn, mx);
+for (const t of [1.0, 3.2, 5.0, 52, 81, 126]) { T.pose(t, () => 0, null); T.group.updateMatrixWorld(true); m.skeleton.update(); const box = {}; const I = m.geometry.index; const nr = {};
+  const g = []; for (let i = 0; i < P.count; i++) { const v = V(); m.getVertexPosition(i, v); m.localToWorld(v); g.push(v); let b = 0; for (let k = 1; k < 4; k++) if (w.getComponent(i, k) > w.getComponent(i, b)) b = k; const n = bn[sk.getComponent(i, b)]; (box[n] ||= new THREE.Box3()).expandByPoint(v); box[n]._ = 1; m.userData.dom ||= []; m.userData.dom[i] = n; }
+  // signed volume per bone region: negative = turned inside out
+  const vol = {}; const c = {}; for (const n in box) c[n] = box[n].getCenter(V()); for (let i = 0; i < I.count; i += 3) { const a = I.getX(i), b = I.getX(i + 1), d = I.getX(i + 2); const n = m.userData.dom[a]; const p = g[a].clone().sub(c[n]), q = g[b].clone().sub(c[n]), r = g[d].clone().sub(c[n]); vol[n] = (vol[n] || 0) + p.dot(q.cross(r)) / 6 * 1e6; }
+  console.log(t.toFixed(1), ['Spine', 'FrontLegL', 'FrontLwrL', 'FrontPawL', 'RearUprL', 'RearLwrL', 'RearPawL'].map((n) => { const s = box[n]?.getSize(V()); return `${n} ${s ? s.toArray().map((x) => (x * 100).toFixed(0)).join('x') : '-'} y${(box[n]?.min.y * 100).toFixed(0)} vol${(vol[n] || 0).toFixed(0)}`; }).join(' | ')); } process.exit(0);

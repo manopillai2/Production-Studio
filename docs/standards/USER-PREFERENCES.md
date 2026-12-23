@@ -19,6 +19,8 @@ Standing instructions from the user that are not rules in AGENTS.md. Add new one
 ## Motion and clipping
 - Start from the Motion Lab clips; do not damp the capture. New movement is tried in the Lab with the user first.
 - The user reviews Lab videos one by one and reports only what is wrong.
+- Every person moves in their own way (stance, hands, look, bending, timing); equal moves only in a dance. No repeated shots or actions through a film (ep 70).
+- One voice in the song means one singing mouth, in the choruses too (ep 70).
 - Clipping: first change the camera angle, then move the object or path, and only then change the pose.
 
 ## Delivery

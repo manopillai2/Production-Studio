@@ -1,0 +1,16 @@
+// Ep 70: does any body, hand or the puppy go through the gate leaf, a fence, the bench, a pole, a lamp or the table?   node clear.mjs [from to]
+import { kit, engine } from '../../tools/motion/node-stage.mjs';
+const { THREE, load, lib } = await kit(); const { Auld70Stage } = await import(engine('Auld70.js')); const s = await Auld70Stage.create({ load, lib }); const L = await import(engine('Auld70Layout.js')); const cam = new THREE.PerspectiveCamera(40, 16 / 9);
+const fs = await import('node:fs'); const shots = JSON.parse(fs.readFileSync(new URL('shots.json', import.meta.url))); const [lo, hi] = [+(process.argv[2] ?? 0), +(process.argv[3] ?? 187.5)];
+const seg = (p, a, b) => { const vx = b[0] - a[0], vz = b[1] - a[1]; const u = Math.max(0, Math.min(1, ((p.x - a[0]) * vx + (p.z - a[1]) * vz) / (vx * vx + vz * vz))); return Math.hypot(p.x - a[0] - vx * u, p.z - a[1] - vz * u); };
+const F = L.FENCE.z, G = L.GATE, C = L.COTTAGE; const fences = [[[C.x1, F], [G.x0, F]], [[G.x0, G.z], [G.x0, F]], [[G.x1, F], [5.5, F]], [[G.x1, G.z], [G.x1, F]], [[5.5, F], [5.5, -4.45]], [[-5, -6], [-5, 2]], [[-5, 2], [5.5, 2]], [[5.5, 2], [5.5, 0.35]]];
+const worst = {}; const hit = (k, d, t) => { const n = 1 + shots.findIndex((q) => t >= q.start_override && t < q.end_override); const id = `${String(n).padStart(2)} ${k}`; const w = worst[id] ||= { d: 9, a: t, z: t }; w.z = t; if (d < w.d) { w.d = d; w.at = t; } };
+for (let t = lo; t < hi; t += 0.125) { s.pose(t, cam); const ga = s.set.gateAngle; const leaf = [[G.x0, G.z], [G.x0 + (G.x1 - G.x0) * Math.cos(ga), G.z + (G.x1 - G.x0) * Math.sin(ga)]];
+  for (const [n, A] of Object.entries(s.actors)) { const H = A.pos('Hips'); if (H.x < -12) continue; const g = s.ground(H.x, H.z); const big = n === 'mae' || n === 'fern' ? 0.17 : 0.13; const kind = s.state.kind[n];
+    const pts = [['body', H, big], ['L hand', A.pos('LeftHand'), 0.03], ['R hand', A.pos('RightHand'), 0.03], ['L knee', A.pos('LeftLeg'), 0.05], ['R knee', A.pos('RightLeg'), 0.05]];
+    for (const [w, p, r] of pts) { const y = p.y - g; if (y < 0.70) { let d = seg(p, ...leaf); if (d < r + 0.02) hit(`${n} ${w} gate`, d - r, t); for (const q of fences) { d = seg(p, ...q); if (d < r + 0.02) hit(`${n} ${w} fence`, d - r, t); } }
+      if (w === 'body' && kind !== 'sit' || w.includes('knee') && kind !== 'sit') { const dx = Math.max(0, Math.abs(p.x - 5.8) - 0.71), dz = Math.max(0, Math.abs(p.z + 3.43) - 0.2); if (Math.hypot(dx, dz) < r - 0.03) hit(`${n} ${w} bench`, Math.hypot(dx, dz) - r, t); }
+      if (w === 'body') { const d = Math.hypot(p.x - L.TABLE.x, p.z - L.TABLE.z); if (d < L.TABLE.r + r - 0.05) hit(`${n} ${w} table`, d - L.TABLE.r - r, t); }
+      for (const [x, z] of [...L.POLES, ...L.LAMPS]) { const d = Math.hypot(p.x - x, p.z - z); if (d < r + 0.03) hit(`${n} ${w} pole/lamp`, d - r, t); }
+      if (w.includes('hand') || w === 'body') for (const [m, B] of Object.entries(s.actors)) if (m > n && w === 'body') { const q = B.pos('Hips'); const d = Math.hypot(p.x - q.x, p.z - q.z); if (d < 0.33) hit(`${n}-${m} bodies`, d - 0.33, t); } } } }
+const R = Object.entries(worst).sort(); for (const [k, w] of R) console.log(`${k}: ${(w.d * 100).toFixed(0)} cm at ${w.at.toFixed(1)} (${w.a.toFixed(1)}-${w.z.toFixed(1)})`); console.log(`clear: ${R.length} findings`); process.exit(0);

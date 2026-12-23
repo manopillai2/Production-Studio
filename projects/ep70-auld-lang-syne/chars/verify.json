@@ -1,0 +1,1590 @@
+{
+ "isla70": {
+  "fail": [],
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandIndex1",
+   "LeftHandCurl2",
+   "LeftHandPoint1",
+   "LeftHandPoint2",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftPalm",
+   "Neck",
+   "Head",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandIndex1",
+   "RightHandCurl2",
+   "RightHandPoint1",
+   "RightHandPoint2",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightPalm"
+  ],
+  "morphs": [
+   "browDownLeft",
+   "browDownRight",
+   "browInnerUp",
+   "browOuterUpLeft",
+   "browOuterUpRight",
+   "cheekBlush",
+   "cheekPuff",
+   "cheekSquintLeft",
+   "cheekSquintRight",
+   "eyeBlinkLeft",
+   "eyeBlinkRight",
+   "eyeDroopLeft",
+   "eyeDroopRight",
+   "eyeLookDown",
+   "eyeLookLeft",
+   "eyeLookRight",
+   "eyeLookUp",
+   "eyeSparkle",
+   "eyeSquintLeft",
+   "eyeSquintRight",
+   "eyeWideLeft",
+   "eyeWideRight",
+   "jawOpen",
+   "mouthFrownLeft",
+   "mouthFrownRight",
+   "mouthGrin",
+   "mouthLaugh",
+   "mouthPress",
+   "mouthPucker",
+   "mouthSmileLeft",
+   "mouthSmileRight",
+   "mouthWow",
+   "tongueOut",
+   "viseme_CH",
+   "viseme_DD",
+   "viseme_E",
+   "viseme_FF",
+   "viseme_I",
+   "viseme_O",
+   "viseme_PP",
+   "viseme_RR",
+   "viseme_SS",
+   "viseme_TH",
+   "viseme_U",
+   "viseme_aa",
+   "viseme_kk",
+   "viseme_nn",
+   "viseme_sil"
+  ],
+  "morph_max_mm": {
+   "browDownLeft": 15.8,
+   "browDownRight": 15.8,
+   "browInnerUp": 39,
+   "browOuterUpLeft": 27,
+   "browOuterUpRight": 27,
+   "cheekBlush": 34.3,
+   "cheekPuff": 3.7,
+   "cheekSquintLeft": 14.3,
+   "cheekSquintRight": 14.3,
+   "eyeBlinkLeft": 53.7,
+   "eyeBlinkRight": 53.7,
+   "eyeDroopLeft": 10.5,
+   "eyeDroopRight": 10.5,
+   "eyeLookDown": 1.9,
+   "eyeLookLeft": 3,
+   "eyeLookRight": 3,
+   "eyeLookUp": 1.8,
+   "eyeSparkle": 5.8,
+   "eyeSquintLeft": 64.3,
+   "eyeSquintRight": 64.3,
+   "eyeWideLeft": 12.8,
+   "eyeWideRight": 12.8,
+   "jawOpen": 47.8,
+   "mouthFrownLeft": 41,
+   "mouthFrownRight": 41,
+   "mouthGrin": 35.4,
+   "mouthLaugh": 51.1,
+   "mouthPress": 15.5,
+   "mouthPucker": 23.7,
+   "mouthSmileLeft": 16.1,
+   "mouthSmileRight": 16.1,
+   "mouthWow": 35.4,
+   "tongueOut": 26.7,
+   "viseme_CH": 19.6,
+   "viseme_DD": 13.4,
+   "viseme_E": 18.3,
+   "viseme_FF": 6.3,
+   "viseme_I": 11.6,
+   "viseme_O": 32.4,
+   "viseme_PP": 11.9,
+   "viseme_RR": 17.7,
+   "viseme_SS": 7.6,
+   "viseme_TH": 14.2,
+   "viseme_U": 29.3,
+   "viseme_aa": 38.4,
+   "viseme_kk": 16.9,
+   "viseme_nn": 10.2,
+   "viseme_sil": 0.1
+  },
+  "triangles": 54154,
+  "spring_bones": {},
+  "face_covered": {},
+  "face_covered_share": 0,
+  "mouth": {
+   "corner_rise_smile_cap": 0.131,
+   "inside_gap_mm": {
+    "rest": 4.9,
+    "pucker": 4.9,
+    "jawOpen": 33.1,
+    "aa": 32.8
+   }
+  },
+  "poses": {
+   "relaxed": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 0,
+    "others_toward_palm_mm": 0
+   },
+   "prayer": {
+    "index_mm": 7.7,
+    "others_mm": 6.5,
+    "thumb_mm": 5.9,
+    "others_toward_palm_mm": 6.3
+   },
+   "cup": {
+    "index_mm": 28.5,
+    "others_mm": 24.1,
+    "thumb_mm": 20.6,
+    "others_toward_palm_mm": 20.8
+   },
+   "point": {
+    "index_mm": 0,
+    "others_mm": 56.6,
+    "thumb_mm": 40.9,
+    "others_toward_palm_mm": 21.6
+   },
+   "openPalm": {
+    "index_mm": 6.4,
+    "others_mm": 5.3,
+    "thumb_mm": 6.4,
+    "others_toward_palm_mm": -5.3
+   },
+   "clap": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 4.1,
+    "others_toward_palm_mm": 0
+   },
+   "ribbonPinch": {
+    "index_mm": 33.5,
+    "others_mm": 36.5,
+    "thumb_mm": 33.5,
+    "others_toward_palm_mm": 27.5
+   },
+   "stroke": {
+    "index_mm": 11.6,
+    "others_mm": 9.9,
+    "thumb_mm": 4.7,
+    "others_toward_palm_mm": 9.4
+   },
+   "handHold": {
+    "index_mm": 41,
+    "others_mm": 34.9,
+    "thumb_mm": 25,
+    "others_toward_palm_mm": 26.8
+   },
+   "highFive": {
+    "index_mm": 3.4,
+    "others_mm": 2.9,
+    "thumb_mm": 4.2,
+    "others_toward_palm_mm": -2.8
+   },
+   "stemGrasp": {
+    "index_mm": 47.1,
+    "others_mm": 45.4,
+    "thumb_mm": 36.9,
+    "others_toward_palm_mm": 28.3
+   }
+  },
+  "hand_len_m": 0.102,
+  "curl_axis_local": {
+   "HandIndex1": {
+    "Left": [
+     -0.616,
+     0,
+     0.788
+    ],
+    "Right": [
+     -0.616,
+     0,
+     -0.788
+    ]
+   },
+   "HandCurl2": {
+    "Left": [
+     -0.307,
+     0.036,
+     0.951
+    ],
+    "Right": [
+     -0.307,
+     -0.036,
+     -0.951
+    ]
+   },
+   "HandPoint1": {
+    "Left": [
+     -0.538,
+     -0.124,
+     0.834
+    ],
+    "Right": [
+     -0.538,
+     0.124,
+     -0.834
+    ]
+   },
+   "HandPoint2": {
+    "Left": [
+     -0.306,
+     -0.11,
+     0.946
+    ],
+    "Right": [
+     -0.306,
+     0.11,
+     -0.946
+    ]
+   },
+   "HandThumb1": {
+    "Left": [
+     -0.456,
+     -0.673,
+     0.583
+    ],
+    "Right": [
+     -0.456,
+     0.673,
+     -0.583
+    ]
+   },
+   "HandThumb2": {
+    "Left": [
+     -0.309,
+     -0.662,
+     0.683
+    ],
+    "Right": [
+     -0.309,
+     0.662,
+     -0.683
+    ]
+   }
+  },
+  "size": {
+   "height_to_crown": 1.12,
+   "height_with_hair_or_hat": 1.158,
+   "lowest_y": 0,
+   "head_chin_to_crown": 0.386,
+   "head_width": 0.406,
+   "head_ratio": 0.345,
+   "eye_height": 0.904,
+   "shoulder_height": 0.678,
+   "shoulder_width": 0.185,
+   "hip_height": 0.263,
+   "knee_height": 0.142,
+   "seat_height": 0.142,
+   "upper_arm": 0.187,
+   "forearm": 0.171,
+   "arm_to_wrist": 0.357,
+   "hand_wrist_to_fingertip": 0.102,
+   "thigh": 0.121,
+   "shin": 0.092
+  },
+  "bytes": 2915008
+ },
+ "rafi70": {
+  "fail": [],
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandIndex1",
+   "LeftHandCurl2",
+   "LeftHandPoint1",
+   "LeftHandPoint2",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftPalm",
+   "Neck",
+   "Head",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandIndex1",
+   "RightHandCurl2",
+   "RightHandPoint1",
+   "RightHandPoint2",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightPalm"
+  ],
+  "morphs": [
+   "browDownLeft",
+   "browDownRight",
+   "browInnerUp",
+   "browOuterUpLeft",
+   "browOuterUpRight",
+   "cheekBlush",
+   "cheekPuff",
+   "cheekSquintLeft",
+   "cheekSquintRight",
+   "eyeBlinkLeft",
+   "eyeBlinkRight",
+   "eyeDroopLeft",
+   "eyeDroopRight",
+   "eyeLookDown",
+   "eyeLookLeft",
+   "eyeLookRight",
+   "eyeLookUp",
+   "eyeSparkle",
+   "eyeSquintLeft",
+   "eyeSquintRight",
+   "eyeWideLeft",
+   "eyeWideRight",
+   "jawOpen",
+   "mouthFrownLeft",
+   "mouthFrownRight",
+   "mouthGrin",
+   "mouthLaugh",
+   "mouthPress",
+   "mouthPucker",
+   "mouthSmileLeft",
+   "mouthSmileRight",
+   "mouthWow",
+   "tongueOut",
+   "viseme_CH",
+   "viseme_DD",
+   "viseme_E",
+   "viseme_FF",
+   "viseme_I",
+   "viseme_O",
+   "viseme_PP",
+   "viseme_RR",
+   "viseme_SS",
+   "viseme_TH",
+   "viseme_U",
+   "viseme_aa",
+   "viseme_kk",
+   "viseme_nn",
+   "viseme_sil"
+  ],
+  "morph_max_mm": {
+   "browDownLeft": 15.1,
+   "browDownRight": 15.1,
+   "browInnerUp": 37.3,
+   "browOuterUpLeft": 25.8,
+   "browOuterUpRight": 25.8,
+   "cheekBlush": 31,
+   "cheekPuff": 3.7,
+   "cheekSquintLeft": 13.8,
+   "cheekSquintRight": 13.8,
+   "eyeBlinkLeft": 50.6,
+   "eyeBlinkRight": 50.6,
+   "eyeDroopLeft": 9.9,
+   "eyeDroopRight": 9.9,
+   "eyeLookDown": 3.4,
+   "eyeLookLeft": 4.2,
+   "eyeLookRight": 4.2,
+   "eyeLookUp": 3.4,
+   "eyeSparkle": 5.4,
+   "eyeSquintLeft": 60.6,
+   "eyeSquintRight": 60.6,
+   "eyeWideLeft": 12,
+   "eyeWideRight": 12,
+   "jawOpen": 45.9,
+   "mouthFrownLeft": 39.4,
+   "mouthFrownRight": 39.4,
+   "mouthGrin": 33.9,
+   "mouthLaugh": 49,
+   "mouthPress": 15.6,
+   "mouthPucker": 23.9,
+   "mouthSmileLeft": 15.5,
+   "mouthSmileRight": 15.5,
+   "mouthWow": 33.9,
+   "tongueOut": 25.6,
+   "viseme_CH": 18.8,
+   "viseme_DD": 12.9,
+   "viseme_E": 17.5,
+   "viseme_FF": 6.2,
+   "viseme_I": 11.1,
+   "viseme_O": 31.1,
+   "viseme_PP": 11.7,
+   "viseme_RR": 17.8,
+   "viseme_SS": 7.3,
+   "viseme_TH": 13.6,
+   "viseme_U": 29.6,
+   "viseme_aa": 36.8,
+   "viseme_kk": 16.2,
+   "viseme_nn": 9.8,
+   "viseme_sil": 0.1
+  },
+  "triangles": 58590,
+  "spring_bones": {},
+  "face_covered": {},
+  "face_covered_share": 0,
+  "mouth": {
+   "corner_rise_smile_cap": 0.131,
+   "inside_gap_mm": {
+    "rest": 4.7,
+    "pucker": 4.7,
+    "jawOpen": 31.7,
+    "aa": 31.4
+   }
+  },
+  "poses": {
+   "relaxed": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 0,
+    "others_toward_palm_mm": 0
+   },
+   "prayer": {
+    "index_mm": 7,
+    "others_mm": 6,
+    "thumb_mm": 5.9,
+    "others_toward_palm_mm": 5.7
+   },
+   "cup": {
+    "index_mm": 26.2,
+    "others_mm": 22.2,
+    "thumb_mm": 20.6,
+    "others_toward_palm_mm": 18.6
+   },
+   "point": {
+    "index_mm": 0,
+    "others_mm": 51.8,
+    "thumb_mm": 41,
+    "others_toward_palm_mm": 16.8
+   },
+   "openPalm": {
+    "index_mm": 5.8,
+    "others_mm": 5,
+    "thumb_mm": 6.3,
+    "others_toward_palm_mm": -4.9
+   },
+   "clap": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 3.9,
+    "others_toward_palm_mm": 0
+   },
+   "ribbonPinch": {
+    "index_mm": 30.8,
+    "others_mm": 33.6,
+    "thumb_mm": 33.5,
+    "others_toward_palm_mm": 24
+   },
+   "stroke": {
+    "index_mm": 10.6,
+    "others_mm": 9.1,
+    "thumb_mm": 4.7,
+    "others_toward_palm_mm": 8.5
+   },
+   "handHold": {
+    "index_mm": 37.8,
+    "others_mm": 32.1,
+    "thumb_mm": 25.2,
+    "others_toward_palm_mm": 23.5
+   },
+   "highFive": {
+    "index_mm": 3.1,
+    "others_mm": 2.7,
+    "thumb_mm": 4.2,
+    "others_toward_palm_mm": -2.6
+   },
+   "stemGrasp": {
+    "index_mm": 43.5,
+    "others_mm": 41.7,
+    "thumb_mm": 37,
+    "others_toward_palm_mm": 24
+   }
+  },
+  "hand_len_m": 0.096,
+  "curl_axis_local": {
+   "HandIndex1": {
+    "Left": [
+     -0.616,
+     0,
+     0.788
+    ],
+    "Right": [
+     -0.616,
+     0,
+     -0.788
+    ]
+   },
+   "HandCurl2": {
+    "Left": [
+     -0.307,
+     0.044,
+     0.951
+    ],
+    "Right": [
+     -0.307,
+     -0.044,
+     -0.951
+    ]
+   },
+   "HandPoint1": {
+    "Left": [
+     -0.536,
+     -0.152,
+     0.831
+    ],
+    "Right": [
+     -0.536,
+     0.152,
+     -0.831
+    ]
+   },
+   "HandPoint2": {
+    "Left": [
+     -0.305,
+     -0.134,
+     0.943
+    ],
+    "Right": [
+     -0.305,
+     0.134,
+     -0.943
+    ]
+   },
+   "HandThumb1": {
+    "Left": [
+     -0.456,
+     -0.673,
+     0.583
+    ],
+    "Right": [
+     -0.456,
+     0.673,
+     -0.583
+    ]
+   },
+   "HandThumb2": {
+    "Left": [
+     -0.312,
+     -0.662,
+     0.681
+    ],
+    "Right": [
+     -0.312,
+     0.662,
+     -0.681
+    ]
+   }
+  },
+  "size": {
+   "height_to_crown": 1.03,
+   "height_with_hair_or_hat": 1.147,
+   "lowest_y": 0,
+   "head_chin_to_crown": 0.371,
+   "head_width": 0.415,
+   "head_ratio": 0.36,
+   "eye_height": 0.822,
+   "shoulder_height": 0.608,
+   "shoulder_width": 0.201,
+   "hip_height": 0.242,
+   "knee_height": 0.131,
+   "seat_height": 0.131,
+   "upper_arm": 0.165,
+   "forearm": 0.151,
+   "arm_to_wrist": 0.315,
+   "hand_wrist_to_fingertip": 0.096,
+   "thigh": 0.111,
+   "shin": 0.084
+  },
+  "bytes": 3242532
+ },
+ "pip70": {
+  "fail": [],
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandIndex1",
+   "LeftHandCurl2",
+   "LeftHandPoint1",
+   "LeftHandPoint2",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftPalm",
+   "Neck",
+   "Head",
+   "Sprout1",
+   "Sprout2",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandIndex1",
+   "RightHandCurl2",
+   "RightHandPoint1",
+   "RightHandPoint2",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightPalm"
+  ],
+  "morphs": [
+   "browDownLeft",
+   "browDownRight",
+   "browInnerUp",
+   "browOuterUpLeft",
+   "browOuterUpRight",
+   "cheekBlush",
+   "cheekPuff",
+   "cheekSquintLeft",
+   "cheekSquintRight",
+   "eyeBlinkLeft",
+   "eyeBlinkRight",
+   "eyeDroopLeft",
+   "eyeDroopRight",
+   "eyeLookDown",
+   "eyeLookLeft",
+   "eyeLookRight",
+   "eyeLookUp",
+   "eyeSparkle",
+   "eyeSquintLeft",
+   "eyeSquintRight",
+   "eyeWideLeft",
+   "eyeWideRight",
+   "jawOpen",
+   "mouthFrownLeft",
+   "mouthFrownRight",
+   "mouthGrin",
+   "mouthLaugh",
+   "mouthPress",
+   "mouthPucker",
+   "mouthSmileLeft",
+   "mouthSmileRight",
+   "mouthWow",
+   "tongueOut",
+   "viseme_CH",
+   "viseme_DD",
+   "viseme_E",
+   "viseme_FF",
+   "viseme_I",
+   "viseme_O",
+   "viseme_PP",
+   "viseme_RR",
+   "viseme_SS",
+   "viseme_TH",
+   "viseme_U",
+   "viseme_aa",
+   "viseme_kk",
+   "viseme_nn",
+   "viseme_sil"
+  ],
+  "morph_max_mm": {
+   "browDownLeft": 14.4,
+   "browDownRight": 14.4,
+   "browInnerUp": 35.7,
+   "browOuterUpLeft": 24.8,
+   "browOuterUpRight": 24.8,
+   "cheekBlush": 31.8,
+   "cheekPuff": 3.7,
+   "cheekSquintLeft": 13.2,
+   "cheekSquintRight": 13.2,
+   "eyeBlinkLeft": 51.3,
+   "eyeBlinkRight": 51.3,
+   "eyeDroopLeft": 10.1,
+   "eyeDroopRight": 10.1,
+   "eyeLookDown": 0.5,
+   "eyeLookLeft": 1.7,
+   "eyeLookRight": 1.7,
+   "eyeLookUp": 0.5,
+   "eyeSparkle": 5.4,
+   "eyeSquintLeft": 61.7,
+   "eyeSquintRight": 61.7,
+   "eyeWideLeft": 11.6,
+   "eyeWideRight": 11.6,
+   "jawOpen": 43.4,
+   "mouthFrownLeft": 37.2,
+   "mouthFrownRight": 37.2,
+   "mouthGrin": 32.1,
+   "mouthLaugh": 46.4,
+   "mouthPress": 12.4,
+   "mouthPucker": 19.7,
+   "mouthSmileLeft": 14.6,
+   "mouthSmileRight": 14.6,
+   "mouthWow": 32.1,
+   "tongueOut": 24.3,
+   "viseme_CH": 17.8,
+   "viseme_DD": 12.2,
+   "viseme_E": 16.6,
+   "viseme_FF": 5.8,
+   "viseme_I": 10.5,
+   "viseme_O": 29.4,
+   "viseme_PP": 10.4,
+   "viseme_RR": 15.4,
+   "viseme_SS": 6.9,
+   "viseme_TH": 12.9,
+   "viseme_U": 24,
+   "viseme_aa": 34.9,
+   "viseme_kk": 15.4,
+   "viseme_nn": 9.3,
+   "viseme_sil": 0.1
+  },
+  "triangles": 52096,
+  "spring_bones": {},
+  "face_covered": {},
+  "face_covered_share": 0,
+  "mouth": {
+   "corner_rise_smile_cap": 0.127,
+   "inside_gap_mm": {
+    "rest": 4.5,
+    "pucker": 4.5,
+    "jawOpen": 30,
+    "aa": 29.8
+   }
+  },
+  "poses": {
+   "relaxed": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 0,
+    "others_toward_palm_mm": 0
+   },
+   "prayer": {
+    "index_mm": 6,
+    "others_mm": 5.3,
+    "thumb_mm": 5.3,
+    "others_toward_palm_mm": 5
+   },
+   "cup": {
+    "index_mm": 22.4,
+    "others_mm": 19.6,
+    "thumb_mm": 18.5,
+    "others_toward_palm_mm": 16.3
+   },
+   "point": {
+    "index_mm": 0,
+    "others_mm": 45.5,
+    "thumb_mm": 36.7,
+    "others_toward_palm_mm": 13.8
+   },
+   "openPalm": {
+    "index_mm": 5,
+    "others_mm": 4.4,
+    "thumb_mm": 5.6,
+    "others_toward_palm_mm": -4.3
+   },
+   "clap": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 3.4,
+    "others_toward_palm_mm": 0
+   },
+   "ribbonPinch": {
+    "index_mm": 26.2,
+    "others_mm": 29.5,
+    "thumb_mm": 29.9,
+    "others_toward_palm_mm": 20.9
+   },
+   "stroke": {
+    "index_mm": 9.1,
+    "others_mm": 8,
+    "thumb_mm": 4.3,
+    "others_toward_palm_mm": 7.5
+   },
+   "handHold": {
+    "index_mm": 32.1,
+    "others_mm": 28.3,
+    "thumb_mm": 22.6,
+    "others_toward_palm_mm": 20.4
+   },
+   "highFive": {
+    "index_mm": 2.7,
+    "others_mm": 2.4,
+    "thumb_mm": 3.7,
+    "others_toward_palm_mm": -2.3
+   },
+   "stemGrasp": {
+    "index_mm": 36.9,
+    "others_mm": 36.8,
+    "thumb_mm": 33.1,
+    "others_toward_palm_mm": 20.6
+   }
+  },
+  "hand_len_m": 0.082,
+  "curl_axis_local": {
+   "HandIndex1": {
+    "Left": [
+     -0.616,
+     0,
+     0.788
+    ],
+    "Right": [
+     -0.616,
+     0,
+     -0.788
+    ]
+   },
+   "HandCurl2": {
+    "Left": [
+     -0.307,
+     0.051,
+     0.95
+    ],
+    "Right": [
+     -0.307,
+     -0.051,
+     -0.95
+    ]
+   },
+   "HandPoint1": {
+    "Left": [
+     -0.533,
+     -0.177,
+     0.827
+    ],
+    "Right": [
+     -0.533,
+     0.177,
+     -0.827
+    ]
+   },
+   "HandPoint2": {
+    "Left": [
+     -0.304,
+     -0.157,
+     0.94
+    ],
+    "Right": [
+     -0.304,
+     0.157,
+     -0.94
+    ]
+   },
+   "HandThumb1": {
+    "Left": [
+     -0.456,
+     -0.673,
+     0.583
+    ],
+    "Right": [
+     -0.456,
+     0.673,
+     -0.583
+    ]
+   },
+   "HandThumb2": {
+    "Left": [
+     -0.318,
+     -0.663,
+     0.678
+    ],
+    "Right": [
+     -0.318,
+     0.663,
+     -0.678
+    ]
+   }
+  },
+  "size": {
+   "height_to_crown": 0.9,
+   "height_with_hair_or_hat": 0.989,
+   "lowest_y": 0,
+   "head_chin_to_crown": 0.351,
+   "head_width": 0.404,
+   "head_ratio": 0.39,
+   "eye_height": 0.703,
+   "shoulder_height": 0.504,
+   "shoulder_width": 0.189,
+   "hip_height": 0.212,
+   "knee_height": 0.114,
+   "seat_height": 0.114,
+   "upper_arm": 0.132,
+   "forearm": 0.12,
+   "arm_to_wrist": 0.252,
+   "hand_wrist_to_fingertip": 0.082,
+   "thigh": 0.097,
+   "shin": 0.074
+  },
+  "bytes": 2793864
+ },
+ "mae70": {
+  "fail": [],
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandIndex1",
+   "LeftHandCurl2",
+   "LeftHandPoint1",
+   "LeftHandPoint2",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftPalm",
+   "Neck",
+   "Head",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandIndex1",
+   "RightHandCurl2",
+   "RightHandPoint1",
+   "RightHandPoint2",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightPalm"
+  ],
+  "morphs": [
+   "browDownLeft",
+   "browDownRight",
+   "browInnerUp",
+   "browOuterUpLeft",
+   "browOuterUpRight",
+   "cheekBlush",
+   "cheekSquintLeft",
+   "cheekSquintRight",
+   "eyeBlinkLeft",
+   "eyeBlinkRight",
+   "eyeDroopLeft",
+   "eyeDroopRight",
+   "eyeLookDown",
+   "eyeLookLeft",
+   "eyeLookRight",
+   "eyeLookUp",
+   "eyeSparkle",
+   "eyeSquintLeft",
+   "eyeSquintRight",
+   "eyeWideLeft",
+   "eyeWideRight",
+   "jawOpen",
+   "mouthFrownLeft",
+   "mouthFrownRight",
+   "mouthGrin",
+   "mouthLaugh",
+   "mouthPress",
+   "mouthPucker",
+   "mouthSmileLeft",
+   "mouthSmileRight",
+   "mouthWow",
+   "tongueOut",
+   "viseme_CH",
+   "viseme_DD",
+   "viseme_E",
+   "viseme_FF",
+   "viseme_I",
+   "viseme_O",
+   "viseme_PP",
+   "viseme_RR",
+   "viseme_SS",
+   "viseme_TH",
+   "viseme_U",
+   "viseme_aa",
+   "viseme_kk",
+   "viseme_nn",
+   "viseme_sil"
+  ],
+  "morph_max_mm": {
+   "browDownLeft": 16.8,
+   "browDownRight": 16.8,
+   "browInnerUp": 41.5,
+   "browOuterUpLeft": 28.6,
+   "browOuterUpRight": 28.6,
+   "cheekBlush": 37.8,
+   "cheekSquintLeft": 15.4,
+   "cheekSquintRight": 15.4,
+   "eyeBlinkLeft": 51.7,
+   "eyeBlinkRight": 51.7,
+   "eyeDroopLeft": 10.1,
+   "eyeDroopRight": 10.1,
+   "eyeLookDown": 4.2,
+   "eyeLookLeft": 5,
+   "eyeLookRight": 5,
+   "eyeLookUp": 4.2,
+   "eyeSparkle": 5.4,
+   "eyeSquintLeft": 61.8,
+   "eyeSquintRight": 61.8,
+   "eyeWideLeft": 13.5,
+   "eyeWideRight": 13.5,
+   "jawOpen": 50.8,
+   "mouthFrownLeft": 55.8,
+   "mouthFrownRight": 55.8,
+   "mouthGrin": 37.6,
+   "mouthLaugh": 54.3,
+   "mouthPress": 16.9,
+   "mouthPucker": 33.7,
+   "mouthSmileLeft": 9,
+   "mouthSmileRight": 9,
+   "mouthWow": 37.6,
+   "tongueOut": 28.4,
+   "viseme_CH": 27.7,
+   "viseme_DD": 16.7,
+   "viseme_E": 19.4,
+   "viseme_FF": 17.5,
+   "viseme_I": 12.7,
+   "viseme_O": 34.4,
+   "viseme_PP": 23.3,
+   "viseme_RR": 27.6,
+   "viseme_SS": 12,
+   "viseme_TH": 17.9,
+   "viseme_U": 38.7,
+   "viseme_aa": 40.8,
+   "viseme_kk": 17.9,
+   "viseme_nn": 16.1,
+   "viseme_sil": 0.1
+  },
+  "triangles": 69068,
+  "spring_bones": {},
+  "face_covered": {},
+  "face_covered_share": 0,
+  "mouth": {
+   "corner_rise_smile_cap": 0.145,
+   "inside_gap_mm": {
+    "rest": 5.3,
+    "pucker": 5.3,
+    "jawOpen": 35.1,
+    "aa": 34.8
+   }
+  },
+  "poses": {
+   "relaxed": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 0,
+    "others_toward_palm_mm": 0
+   },
+   "prayer": {
+    "index_mm": 10.2,
+    "others_mm": 9,
+    "thumb_mm": 8.7,
+    "others_toward_palm_mm": 8.6
+   },
+   "cup": {
+    "index_mm": 37.9,
+    "others_mm": 33.4,
+    "thumb_mm": 30.3,
+    "others_toward_palm_mm": 28
+   },
+   "point": {
+    "index_mm": 0,
+    "others_mm": 78.1,
+    "thumb_mm": 60.1,
+    "others_toward_palm_mm": 25.8
+   },
+   "openPalm": {
+    "index_mm": 8.5,
+    "others_mm": 7.5,
+    "thumb_mm": 9.6,
+    "others_toward_palm_mm": -7.4
+   },
+   "clap": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 6.3,
+    "others_toward_palm_mm": 0
+   },
+   "ribbonPinch": {
+    "index_mm": 44.6,
+    "others_mm": 50.6,
+    "thumb_mm": 49.4,
+    "others_toward_palm_mm": 36.4
+   },
+   "stroke": {
+    "index_mm": 15.4,
+    "others_mm": 13.7,
+    "thumb_mm": 6.5,
+    "others_toward_palm_mm": 12.9
+   },
+   "handHold": {
+    "index_mm": 54.7,
+    "others_mm": 48.4,
+    "thumb_mm": 36.5,
+    "others_toward_palm_mm": 35.5
+   },
+   "highFive": {
+    "index_mm": 4.6,
+    "others_mm": 4,
+    "thumb_mm": 6.4,
+    "others_toward_palm_mm": -3.9
+   },
+   "stemGrasp": {
+    "index_mm": 62.7,
+    "others_mm": 62.8,
+    "thumb_mm": 54.4,
+    "others_toward_palm_mm": 36.4
+   }
+  },
+  "hand_len_m": 0.138,
+  "curl_axis_local": {
+   "HandIndex1": {
+    "Left": [
+     -0.616,
+     0,
+     0.788
+    ],
+    "Right": [
+     -0.616,
+     0,
+     -0.788
+    ]
+   },
+   "HandCurl2": {
+    "Left": [
+     -0.307,
+     0.035,
+     0.951
+    ],
+    "Right": [
+     -0.307,
+     -0.035,
+     -0.951
+    ]
+   },
+   "HandPoint1": {
+    "Left": [
+     -0.538,
+     -0.121,
+     0.834
+    ],
+    "Right": [
+     -0.538,
+     0.121,
+     -0.834
+    ]
+   },
+   "HandPoint2": {
+    "Left": [
+     -0.306,
+     -0.107,
+     0.946
+    ],
+    "Right": [
+     -0.306,
+     0.107,
+     -0.946
+    ]
+   },
+   "HandThumb1": {
+    "Left": [
+     -0.456,
+     -0.673,
+     0.583
+    ],
+    "Right": [
+     -0.456,
+     0.673,
+     -0.583
+    ]
+   },
+   "HandThumb2": {
+    "Left": [
+     -0.309,
+     -0.662,
+     0.683
+    ],
+    "Right": [
+     -0.309,
+     0.662,
+     -0.683
+    ]
+   }
+  },
+  "size": {
+   "height_to_crown": 1.52,
+   "height_with_hair_or_hat": 1.542,
+   "lowest_y": 0,
+   "head_chin_to_crown": 0.41,
+   "head_width": 0.468,
+   "head_ratio": 0.27,
+   "eye_height": 1.292,
+   "shoulder_height": 1.034,
+   "shoulder_width": 0.332,
+   "hip_height": 0.471,
+   "knee_height": 0.254,
+   "seat_height": 0.254,
+   "upper_arm": 0.254,
+   "forearm": 0.231,
+   "arm_to_wrist": 0.485,
+   "hand_wrist_to_fingertip": 0.138,
+   "thigh": 0.217,
+   "shin": 0.186
+  },
+  "bytes": 4090180
+ },
+ "fern70": {
+  "fail": [],
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandIndex1",
+   "LeftHandCurl2",
+   "LeftHandPoint1",
+   "LeftHandPoint2",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftPalm",
+   "Neck",
+   "Head",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandIndex1",
+   "RightHandCurl2",
+   "RightHandPoint1",
+   "RightHandPoint2",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightPalm"
+  ],
+  "morphs": [
+   "browDownLeft",
+   "browDownRight",
+   "browInnerUp",
+   "browOuterUpLeft",
+   "browOuterUpRight",
+   "cheekBlush",
+   "cheekSquintLeft",
+   "cheekSquintRight",
+   "eyeBlinkLeft",
+   "eyeBlinkRight",
+   "eyeDroopLeft",
+   "eyeDroopRight",
+   "eyeLookDown",
+   "eyeLookLeft",
+   "eyeLookRight",
+   "eyeLookUp",
+   "eyeSparkle",
+   "eyeSquintLeft",
+   "eyeSquintRight",
+   "eyeWideLeft",
+   "eyeWideRight",
+   "jawOpen",
+   "mouthFrownLeft",
+   "mouthFrownRight",
+   "mouthGrin",
+   "mouthLaugh",
+   "mouthPress",
+   "mouthPucker",
+   "mouthSmileLeft",
+   "mouthSmileRight",
+   "mouthWow",
+   "tongueOut",
+   "viseme_CH",
+   "viseme_DD",
+   "viseme_E",
+   "viseme_FF",
+   "viseme_I",
+   "viseme_O",
+   "viseme_PP",
+   "viseme_RR",
+   "viseme_SS",
+   "viseme_TH",
+   "viseme_U",
+   "viseme_aa",
+   "viseme_kk",
+   "viseme_nn",
+   "viseme_sil"
+  ],
+  "morph_max_mm": {
+   "browDownLeft": 16.5,
+   "browDownRight": 16.5,
+   "browInnerUp": 40.8,
+   "browOuterUpLeft": 28.1,
+   "browOuterUpRight": 28.1,
+   "cheekBlush": 36.6,
+   "cheekSquintLeft": 15,
+   "cheekSquintRight": 15,
+   "eyeBlinkLeft": 50.5,
+   "eyeBlinkRight": 50.5,
+   "eyeDroopLeft": 9.9,
+   "eyeDroopRight": 9.9,
+   "eyeLookDown": 4.5,
+   "eyeLookLeft": 5.3,
+   "eyeLookRight": 5.3,
+   "eyeLookUp": 4.5,
+   "eyeSparkle": 5.4,
+   "eyeSquintLeft": 60.3,
+   "eyeSquintRight": 60.3,
+   "eyeWideLeft": 13.4,
+   "eyeWideRight": 13.4,
+   "jawOpen": 50.1,
+   "mouthFrownLeft": 52.1,
+   "mouthFrownRight": 52.1,
+   "mouthGrin": 37.1,
+   "mouthLaugh": 53.5,
+   "mouthPress": 16.3,
+   "mouthPucker": 31.4,
+   "mouthSmileLeft": 11.6,
+   "mouthSmileRight": 11.6,
+   "mouthWow": 37.1,
+   "tongueOut": 28,
+   "viseme_CH": 25.1,
+   "viseme_DD": 14.1,
+   "viseme_E": 19.1,
+   "viseme_FF": 14.4,
+   "viseme_I": 12.1,
+   "viseme_O": 34,
+   "viseme_PP": 20.2,
+   "viseme_RR": 25,
+   "viseme_SS": 9.6,
+   "viseme_TH": 14.9,
+   "viseme_U": 36.8,
+   "viseme_aa": 40.2,
+   "viseme_kk": 17.7,
+   "viseme_nn": 13.4,
+   "viseme_sil": 0.1
+  },
+  "triangles": 79400,
+  "spring_bones": {},
+  "face_covered": {},
+  "face_covered_share": 0,
+  "mouth": {
+   "corner_rise_smile_cap": 0.145,
+   "inside_gap_mm": {
+    "rest": 5.2,
+    "pucker": 5.2,
+    "jawOpen": 34.7,
+    "aa": 34.3
+   }
+  },
+  "poses": {
+   "relaxed": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 0,
+    "others_toward_palm_mm": 0
+   },
+   "prayer": {
+    "index_mm": 10.8,
+    "others_mm": 12,
+    "thumb_mm": 8.8,
+    "others_toward_palm_mm": 11.2
+   },
+   "cup": {
+    "index_mm": 40.2,
+    "others_mm": 44.4,
+    "thumb_mm": 30.6,
+    "others_toward_palm_mm": 35.5
+   },
+   "point": {
+    "index_mm": 0,
+    "others_mm": 102.4,
+    "thumb_mm": 60.9,
+    "others_toward_palm_mm": 25.2
+   },
+   "openPalm": {
+    "index_mm": 8.9,
+    "others_mm": 9.9,
+    "thumb_mm": 9.7,
+    "others_toward_palm_mm": -9.7
+   },
+   "clap": {
+    "index_mm": 0,
+    "others_mm": 0,
+    "thumb_mm": 6.4,
+    "others_toward_palm_mm": 0
+   },
+   "ribbonPinch": {
+    "index_mm": 47.3,
+    "others_mm": 66.7,
+    "thumb_mm": 50.1,
+    "others_toward_palm_mm": 44.6
+   },
+   "stroke": {
+    "index_mm": 16.4,
+    "others_mm": 18.1,
+    "thumb_mm": 6.6,
+    "others_toward_palm_mm": 16.6
+   },
+   "handHold": {
+    "index_mm": 58,
+    "others_mm": 63.9,
+    "thumb_mm": 37,
+    "others_toward_palm_mm": 43.8
+   },
+   "highFive": {
+    "index_mm": 4.8,
+    "others_mm": 5.4,
+    "thumb_mm": 6.5,
+    "others_toward_palm_mm": -5.2
+   },
+   "stemGrasp": {
+    "index_mm": 66.6,
+    "others_mm": 83,
+    "thumb_mm": 55.1,
+    "others_toward_palm_mm": 42.7
+   }
+  },
+  "hand_len_m": 0.142,
+  "curl_axis_local": {
+   "HandIndex1": {
+    "Left": [
+     -0.616,
+     0,
+     0.788
+    ],
+    "Right": [
+     -0.616,
+     0,
+     -0.788
+    ]
+   },
+   "HandCurl2": {
+    "Left": [
+     -0.307,
+     0.026,
+     0.951
+    ],
+    "Right": [
+     -0.307,
+     -0.026,
+     -0.951
+    ]
+   },
+   "HandPoint1": {
+    "Left": [
+     -0.54,
+     -0.091,
+     0.837
+    ],
+    "Right": [
+     -0.54,
+     0.091,
+     -0.837
+    ]
+   },
+   "HandPoint2": {
+    "Left": [
+     -0.306,
+     -0.081,
+     0.948
+    ],
+    "Right": [
+     -0.306,
+     0.081,
+     -0.948
+    ]
+   },
+   "HandThumb1": {
+    "Left": [
+     -0.456,
+     -0.673,
+     0.583
+    ],
+    "Right": [
+     -0.456,
+     0.673,
+     -0.583
+    ]
+   },
+   "HandThumb2": {
+    "Left": [
+     -0.307,
+     -0.662,
+     0.684
+    ],
+    "Right": [
+     -0.307,
+     0.662,
+     -0.684
+    ]
+   }
+  },
+  "size": {
+   "height_to_crown": 1.62,
+   "height_with_hair_or_hat": 1.664,
+   "lowest_y": 0,
+   "head_chin_to_crown": 0.405,
+   "head_width": 0.421,
+   "head_ratio": 0.25,
+   "eye_height": 1.395,
+   "shoulder_height": 1.134,
+   "shoulder_width": 0.273,
+   "hip_height": 0.518,
+   "knee_height": 0.28,
+   "seat_height": 0.28,
+   "upper_arm": 0.278,
+   "forearm": 0.253,
+   "arm_to_wrist": 0.531,
+   "hand_wrist_to_fingertip": 0.142,
+   "thigh": 0.239,
+   "shin": 0.207
+  },
+  "bytes": 4071220
+ }
+}

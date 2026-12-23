@@ -107,3 +107,11 @@ The user asked for new father, mother and baby for the cave scenes (seen many ti
 ## Ep 66 v3: a recast shows new seated faults (20 Dec 2026)
 
 The new mother's gown hangs on hem bones that nothing drove: seated knees and shin covers showed through. Swing the front and side hem bones with the thigh pitch and hide the shin covers while seated. Check every new garment seated, not only standing.
+
+## Ep 70 sample feedback (user, 22 Dec 2026)
+Tags: assets, build.
+- A pet whose legs are pale, thin fur strands reads as "no legs, puppy or mouse?" once grass covers the feet (ep 62 Biscuit, 0.22 m legs). Any pet that stands in grass needs its legs drawn (check for NaN bones, see movement.md "Ep 70: legless animal"), short grass (under 6 cm) where it stands and a smooth coat. Do NOT enlarge the legs to make them visible: +28% length and +30% thickness was rejected at once ("the pet leg is very big. That's very awkward"). A puppy keeps short, slim legs and small paws. Look at a front, side and back still before the first sample, also for reused pets.
+- Red tartan on an adult reads as Christmas; keep it out of films set in spring. A shawl over a cardigan looks like a badly fitting sweater: one well fitted outer garment is better.
+
+## Ep 70: moustache on a smiling mouth (22 Dec 2026)
+- A cocoa or milk moustache drawn as an arc over the upper lip hides the smile and reads as a sad mouth, on four faces. Use two small dabs beside the mouth corners, or leave it out; always look at one close still first.

@@ -1,0 +1,13 @@
+// Which hands of the people can the shot camera see? usage: node handview.mjs from-to [step] ; prints per shot, person, side: share of samples in frame where the hand is hidden, and by what
+import fs from 'node:fs'; import { kit, engine } from '../../tools/motion/node-stage.mjs';
+const { THREE, load, lib } = await kit(); const { Deck71Stage } = await import(engine('Deck71.js')); const s = await Deck71Stage.create({ load, lib }); const V = THREE.Vector3;
+const shots = JSON.parse(fs.readFileSync(new URL(process.env.SHOTS || 'shots.json', import.meta.url), 'utf8')); const [a0, b0] = (process.argv[2] || '1-54').split('-').map(Number); const step = +(process.argv[3] || 0.35);
+const cam = new THREE.PerspectiveCamera(40, 16 / 9), R = new THREE.Raycaster(); R.camera = cam; const own = {}; for (const [n, A] of Object.entries(s.actors)) { own[n] = []; A.holder.traverse((o) => { if (o.isMesh) own[n].push(o); }); }
+for (const sh of shots) { const id = parseInt(sh.title); if (id < a0 || id > (b0 || a0)) continue; const a = sh.start_override, b = sh.end_override, T = {}; let N = 0;
+  for (let t = a + 0.04; t < b - 0.02; t += step) { N++; s.camera(cam, sh, t - a, b - a); s.pose(t, cam); s.group.updateMatrixWorld(true); s.group.traverse((o) => { if (o.isSkinnedMesh) { o.boundingSphere = null; o.boundingBox = null; } });
+    for (const [n, A] of Object.entries(s.actors)) for (const side of ['Left', 'Right']) { const h = A.pos(`${side}Hand`), f = A.b[`${side}HandMiddle1`] ? A.pos(`${side}HandMiddle1`) : h; const m = h.clone().lerp(f, 0.8), p = m.clone().project(cam); const q = (T[`${n} ${side}`] ||= { in: 0, hid: 0, by: {}, t: [] }); if (Math.abs(p.x) > 1 || Math.abs(p.y) > 1 || p.z > 1) continue; q.in++;
+      const r = A.height * 0.035; let seen = 0; const by = {}; const cr = new V(1, 0, 0).applyQuaternion(cam.quaternion), cu = new V(0, 1, 0).applyQuaternion(cam.quaternion);
+      for (const [u, v] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) { const w = m.clone().addScaledVector(cr, u * r).addScaledVector(cu, v * r), d = w.distanceTo(cam.position); R.set(cam.position, w.clone().sub(cam.position).normalize()); R.near = 0.05; R.far = d - r * 1.5; const hit = R.intersectObjects(own[n].filter((o) => o.visible), false)[0]; if (hit) by[hit.object.name] = 1; else seen++; }
+      if (seen <= 1) { q.hid++; q.t.push(t.toFixed(1)); Object.assign(q.by, by); } } }
+  for (const [k, q] of Object.entries(T)) if (q.hid / Math.max(1, N) > 0.2) console.log(`${String(id).padStart(2)} ${k.padEnd(11)} hidden ${q.hid}/${q.in}  at ${q.t[0]}-${q.t.at(-1)}  by ${Object.keys(q.by).slice(0, 4).join(',')}`); }
+process.exit(0);

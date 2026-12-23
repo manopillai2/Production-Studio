@@ -3,6 +3,7 @@
 Learned on "Salary vs Worth" (10-14 December 2026). `RULES.md` is the authority; this is the order of work and the traps. Not yet tried on a second story.
 
 ## What you want (author's verdicts)
+- **Updated 22 Dec 2026: rules 27, 28 and 29 win over the older lines below** (feeling follows the moment, natural pace 1.00, English words in English spelling, no stray stops). References: self-respect Scene 1 v3, friendship-envy Scene 1 v6.
 - One narrator (Arun) for every line. Someone else speaking is shown by a pause, not a new voice.
 - Same voice, pitch and pace from start to end. Sad moments are told casually: never slowed, never acted.
 - Everyday spoken Tamil, one continuous telling. Not bookish, not quotable lines.

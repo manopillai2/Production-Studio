@@ -217,7 +217,8 @@ try {
   }
   // opt-in (look.number_cues): the counting / colour badge of the final export is drawn on the preview too, so it can be reviewed
   let look = scene.look || {}; if (typeof look === 'string') look = JSON.parse(look);
-  const badgeIn = []; let chain = "subtitles=lines.srt:force_style='FontSize=16,Outline=1',subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'"; let last = 'v0';
+  const badgeIn = []; // --no-labels (user, 22 Dec 2026, ep 70 v3): opt-in, the lyrics stay, the small "shot N" text goes
+  let chain = "subtitles=lines.srt:force_style='FontSize=16,Outline=1'" + (args.includes('--no-labels') ? '' : ",subtitles=shots.srt:force_style='FontSize=10,Outline=1,Alignment=5,MarginL=4'"); let last = 'v0';
   chain = `[0:v]${chain}[v0]`;
   if (!SAMPLE && look.number_cues?.length) {
     const title = await js(`fetch('/api/episodes/${ep}').then((r) => r.json()).then((e) => e.title)`);

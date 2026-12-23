@@ -40,6 +40,29 @@ Stable version: **v1**. Every action below except walking timing lives in **v2 (
 | Toy and pet | toy-toddler | Playing with a toy: toddler | mixed | emotions.js |
 | Toy and pet | pet-child | Petting an animal: child | mixed | emotions.js |
 | Toy and pet | pet-adult | Petting an animal: adult | mixed | emotions.js |
+| Ep 66 | fly-glide-child | Winged child: glide down, wingbeat bob, landing with a knee dip | hand-built | fly66.js |
+| Ep 66 | wings-open-fold-66 | Little wings: open, breathe, flutter, fold | hand-built | silent66.js |
+| Ep 66 | seated-peek-toddler-66 | Seated toddler peeks from behind a grown-up’s arm | mixed | silent66.js |
+| Ep 66 | tie-loop-hold-adult-66 | Adult lifts a cloth tie-loop and holds it | hand-built | silent66.js |
+| Ep 66 | fleece-two-palms-child-66 | Child lays a folded fleece with two palms | hand-built | silent66.js |
+| Ep 66 | smoothing-stroke-seated-adult-66 | Seated adult smooths a cloth once | hand-built | silent66.js |
+| Ep 70 friends | f70-ring-arc-5 | Open arc of five, hands joined, slow swings | mixed | friends70.js |
+| Ep 70 friends | f70-paddle-child | Paddling: lifted knees in shallow water: child | mixed | friends70.js |
+| Ep 70 friends | f70-offer-cup | Offering a cup in two hands; the friend takes it: children | mixed | friends70.js |
+| Ep 71 new year | h71-bell-hands-child | Bell hands on the beat: child | procedural | holly71.js |
+| Ep 71 new year | h71-bell-hands-elderly | Bell hands on the beat, smaller: grandparent | procedural | holly71.js |
+| Ep 71 new year | h71-open-arms | Open arms of welcome: child | procedural | holly71.js |
+| Ep 71 new year | h71-cup-mouth | Calling out with a hand beside the mouth: child | procedural | holly71.js |
+| Ep 71 new year | h71-point | Pointing at a thing: child | procedural | holly71.js |
+| Ep 71 new year | h71-belly-laugh | Belly laugh, both hands on the tummy: child | procedural | holly71.js |
+| Ep 71 new year | h71-warm-palms | Warming the palms at a fire: toddler | procedural | holly71.js |
+| Ep 71 new year | h71-rub-palms | Rubbing cold hands: child | procedural | holly71.js |
+| Ep 71 new year | h71-beckon | Beckoning: come along: child | procedural | holly71.js |
+| Ep 71 new year | h71-wave | Wave from the elbow: child | procedural | holly71.js |
+| Ep 71 new year | h71-hold-hat | Holding a hat on in the wind, hands outside the hair: child | procedural | holly71.js |
+| Ep 71 new year | h71-wave-wide | Wide wave in clear air beside the head: child | procedural | holly71.js |
+| Ep 71 new year | h71-rest-hands | Idle hands in view beside the body: child | procedural | holly71.js |
+| Ep 71 new year | h71-catch-flake | Catching a snowflake: child | procedural | holly71.js |
 | Ep 65 gestures | h65-point-mama | Mama points at the star | hand-built | holy65-gesture.js |
 | Ep 65 gestures | h65-point-kai | Toddler points east | hand-built | holy65-gesture.js |
 | Ep 65 gestures | h65-raise-two-mira | Child holds something up with both hands | hand-built | holy65-gesture.js |
@@ -94,6 +117,47 @@ Stable version: **v1**. Every action below except walking timing lives in **v2 (
 | Ep 65 together | h65-embrace-shoulders | Fallback: palms on the children's shoulders | mixed | holy65-together.js |
 | Ep 65 together | h65-lean-contact | Toddler leans against a seated parent's knee side | hand-built | holy65-together.js |
 | Ep 65 together | h65-high-five | High five: toddler and child (hug fallback) | hand-built | holy65-together.js |
+| Ep 65 v2 | h65b-show-star-walking-mira | Mira shows the straw star while walking (S02) | mixed | holy65b-actions.js |
+| Ep 65 v2 | h65b-point-up-mira | Child points up (S06) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-wave-kai | Wave with the wrist held in limits: kai (S06, S42) | captured | holy65b-actions.js |
+| Ep 65 v2 | h65b-wave-mira | Wave with the wrist held in limits: mira (S06, S42) | captured | holy65b-actions.js |
+| Ep 65 v2 | h65b-wave-hand-kai | Toddler waves beside the head, hand-built (fallback) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-chain-walk-three | Three in a chain: Mira, Kai, Mama walking hand in hand (S09) | mixed | holy65b-actions.js |
+| Ep 65 v2 | h65b-walk-mira-kai | Mira and Kai hand in hand (S40) | mixed | holy65b-actions.js |
+| Ep 65 v2 | h65b-stroke-lamb-mama | Mama kneels and strokes the sleeping lamb (S20) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-pinch-tall-flower-kai | Toddler pinches a 0.42 m flower (S22) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-flower-to-rim-kai | Toddler holds the flower at the 0.48 rim (S46) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-welcome-joseph | Joseph: open-palm welcome (S27) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-rock-plan-mark | Mary rocks: PLAN mark (rim 0.57 m ahead) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-rock-near | Mary rocks: rim 0.24 m ahead | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-beckon-mary | Mary seated beckons with an open palm (S39) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-heart-tobi | Tobi hand on heart (S58) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-stroke-curls-mama | Seated Mama strokes Kai’s curls, Kai on the floor beside her (S66a) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-show-two-mama | Mama shows a folded cloth in both hands (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-handover-cloth | Mama hands a blanket to seated Mary (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-hang-high-mira | Child hangs a star at shoulder + 0.10 m (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-lantern-mira | Child raises a lantern by its handle (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-peek-kai | Toddler peeks sideways past a knee (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-side-cuddle | Seated side cuddle: Mama and Kai standing beside her (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-shh-mama | Mama: finger to the lips (PLAN-B) | hand-built | holy65b-actions.js |
+| Ep 65 v2 | h65b-upright-stand-mama | Upright standing idle: mama | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-stand-mira | Upright standing idle: mira | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-stand-kai | Upright standing idle: kai | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-stand-tobi | Upright standing idle: tobi | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-stand-joseph | Upright standing idle: joseph | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-stand-melchior | Upright standing idle: melchior | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-walk-mama | Upright walk: mama | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-walk-mira | Upright walk: mira | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-walk-kai | Upright walk: kai | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-sit-mama | Upright seat at knee height: mama | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-sit-mary | Upright seat at knee height: mary | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-sit-tobi | Upright seat at knee height: tobi | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-kneel1-mama | Upright kneel1: mama | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-kneel1-melchior | Upright kneel1: melchior | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-kneel2-mira | Upright kneel2: mira | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-kneel2-kai | Upright kneel2: kai | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-floor-mira | Upright floor: mira | mixed | holy65b-posture.js |
+| Ep 65 v2 | h65b-upright-floor-kai | Upright floor: kai | mixed | holy65b-posture.js |
 | Objects | drink-elderly | Drinking from a cup: elderly | mixed | objects.js |
 | Objects | eat-child | Eating a biscuit: child | mixed | objects.js |
 | Objects | box-adult | Lift a box, carry it, put it down: adult | mixed | objects.js |
@@ -124,11 +188,6 @@ Stable version: **v1**. Every action below except walking timing lives in **v2 (
 | Rides | swing-child | Swing: child pumping | hand-built | rides.js |
 | Rides | slide-child | Slide: sit, slide down, stop | hand-built | rides.js |
 | Rides | seesaw-children | Seesaw: two children | hand-built | rides.js |
-| Ep 66 | wings-open-fold-66 | Little wings: open, breathe, flutter, fold | hand-built | silent66.js |
-| Ep 66 | seated-peek-toddler-66 | Seated toddler peeks from behind a grown-up’s arm | mixed | silent66.js |
-| Ep 66 | tie-loop-hold-adult-66 | Adult lifts a cloth tie-loop and holds it | hand-built | silent66.js |
-| Ep 66 | fleece-two-palms-child-66 | Child lays a folded fleece with two palms | hand-built | silent66.js |
-| Ep 66 | smoothing-stroke-seated-adult-66 | Seated adult smooths a cloth once | hand-built | silent66.js |
 | Walking | walk-toddler | Walking: toddler | captured | walk.js |
 | Walking | walk-child | Walking: child | captured | walk.js |
 | Walking | walk-adult | Walking: adult | captured | walk.js |

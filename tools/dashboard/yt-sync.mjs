@@ -36,7 +36,9 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
   // upload packages: shorts/final/<Rhyme>, shorts/preview/<Rhyme> (16 Dec 2026), old flat place last; a final wins over a preview
   for (const st of ['', 'preview', 'final']) { try { for (const e of fs.readdirSync(path.join(SHM, st), { withFileTypes: true })) if ((e.isDirectory() || e.isSymbolicLink()) && /[ A-Z]/.test(e.name)) rhymeDir.set(norm(e.name), st ? st + '/' + e.name : e.name); } catch {} }
   for (const s of shorts) {
-    const dir = rhymeDir.get(s.key.split('|')[0]);
+    const rk = s.key.split('|')[0];
+    // the folder may carry a shorter name than the register ("Twinkle Twinkle" for "Twinkle Twinkle Little Star")
+    const dir = rhymeDir.get(rk) || [...rhymeDir].find(([k]) => k.length >= 8 && rk.startsWith(k))?.[1];
     if (!dir) continue;
     const sub = fs.readdirSync(path.join(SHM, dir)).find((e) => e.startsWith(`Short ${s.n} - `));
     if (!sub) continue;
@@ -100,9 +102,9 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
     }
     const mine = shorts.filter((s) => s.from === +c[1]);
     const up = mine.filter((s) => DONE.test(s.status)).length;
-    const said = +(c[7].match(/(\d+)\s*uploaded/i)?.[1] || 0);
-    if (mine.length && up !== said) {
-      const text = up === mine.length ? `${up} uploaded` : up ? `${up} uploaded, ${mine.length - up} created, not published yet` : `${mine.length} created, not published yet`;
+    const said = (re) => +(c[7].match(re)?.[1] || 0), going = mine.filter((s) => /in progress/i.test(s.status)).length, made = mine.length - up - going;
+    if (mine.length && (up !== said(/(\d+)\s*uploaded/i) || made !== said(/(\d+)\s*created/i) || going !== said(/(\d+)\s*in progress/i))) {
+      const text = [up && `${up} uploaded`, made && `${made} created, not published yet`, going && `${going} in progress`].filter(Boolean).join(', ');
       changes.push(`Register: ${c[2]} Shorts column "${c[7]}" -> "${text}"`);
       const p = lines[i].split('|');
       p[7] = ` ${text} `;
@@ -112,7 +114,10 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
 
   // Full films: which rhyme is on the channel, and which still has to be uploaded.
   const words = (t) => String(t).toLowerCase().replace(/['’]/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-  const bigger = videos.filter((v) => v.seconds > 90 && !/collection/i.test(v.title));
+  // Compilations = the register's C rows, linked by the youtu.be address in the row; never matched to a single rhyme (22 Dec 2026).
+  const comps = lines.map(cells).filter((c) => /^C\d+$/.test(c[1] || '')).map((c) => ({ name: c[2], version: c[3], status: c[5], video: byId.get(c[3].match(/youtu\.be\/([\w-]{11})/)?.[1]) }));
+  const compIds = new Set(comps.map((c) => c.video?.id).filter(Boolean));
+  const bigger = videos.filter((v) => v.seconds > 90 && !/collection/i.test(v.title) && !compIds.has(v.id));
   const films = [];
   const uploads = JSON.parse(read(path.join(root, 'logs/shorts-bunny-meadow/youtube-uploads.json'), '{}'));
   for (const [i, line] of lines.entries()) {
@@ -173,6 +178,10 @@ export function reconcile(root, videos, readNotes, apply, packs = {}) {
     const f = films.find((x) => x.title === c[2]);
     if (f?.videoId) taken.add(f.videoId);
     compare.videos.push({ studio: { name: c[2], episode: c[3], version: c[4], status: c[6] }, youtube: yt(byId.get(f?.videoId)) || null });
+  }
+  for (const c of comps) {
+    if (c.video) taken.add(c.video.id);
+    compare.videos.push({ studio: { name: c.name, version: c.version, status: c.status }, youtube: yt(c.video) || null });
   }
   for (const s of shorts) {
     const c = studio(s.i);

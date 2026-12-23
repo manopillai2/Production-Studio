@@ -215,3 +215,6 @@ A bigger iris on layered eyes can swallow the pupil; check the layer order with 
 ## Ep 65 v2 layered eye decals, 20 Dec 2026
 
 Layered eye decals on a curved head need a per-layer order check (a ray from each upper-layer vertex must miss the layers below). The domes let the white cover 37% of the iris while the face-coverage check passed, because it excluded the eye parts.
+
+## Ep 70 v2: one voice, one mouth (user, 22 Dec 2026)
+- A song sung by one voice has one singing mouth, in the choruses too. The others listen, nod, clap late, tap a foot.

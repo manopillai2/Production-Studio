@@ -1,0 +1,5 @@
+// compares joints in the approved sample windows: old.json (sample-3 engine) against new.json
+import fs from 'node:fs'; import { kit, engine } from '../../tools/motion/node-stage.mjs'; const { load, lib } = await kit(); const { Deck71Stage } = await import(engine('Deck71.js')); const s = await Deck71Stage.create({ load, lib }); const nm = []; for (const n of Object.keys(s.actors)) for (const [o] of s.actors[n].rest) nm.push(`${n}.${o.name}`); nm.push('bell', 'pup');
+const a = JSON.parse(fs.readFileSync('old.json')), b = JSON.parse(fs.readFileSync('new.json')); const out = {};
+for (const t in a) { const W = {}; for (let i = 0; i < nm.length; i++) { const d = Math.hypot(...[0, 1, 2].map((k) => a[t][i * 3 + k] - b[t][i * 3 + k])); const w = nm[i].split('.')[0]; if (d > 0.005 && (!W[w] || W[w][0] < d)) W[w] = [d, nm[i]]; } for (const w in W) { const k = `${w} ${Math.floor(+t)}`; if (!out[k] || out[k][0] < W[w][0]) out[k] = [+W[w][0].toFixed(3), W[w][1], t]; } }
+for (const k in out) console.log(k, out[k].join(' ')); process.exit(0);

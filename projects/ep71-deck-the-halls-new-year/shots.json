@@ -1,0 +1,2648 @@
+[
+ {
+  "title": "1 H/D: hall, holly, New Year at once",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 0,
+  "end_override": 2.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     0.85,
+     -2.6
+    ],
+    "look": [
+     0.1,
+     0.85,
+     -6.6
+    ],
+    "fov": 40,
+    "to": [
+     1.2,
+     0.85,
+     -2.6
+    ],
+    "look2": [
+     0.1,
+     0.85,
+     -6.6
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "2 H: the bare hall and the clock",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 2.6,
+  "end_override": 5.4,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.5,
+     1.15,
+     -0.9
+    ],
+    "look": [
+     -1.55,
+     0.9,
+     -5.8
+    ],
+    "fov": 46,
+    "to": [
+     -1.6,
+     1.12,
+     -1.2
+    ],
+    "look2": [
+     -1.55,
+     0.9,
+     -5.8
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "3 Anticipation of the first deck",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 5.4,
+  "end_override": 8.28,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.2,
+     1,
+     -2.3
+    ],
+    "look": [
+     -2.2,
+     0.85,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     -2.2,
+     1,
+     -2.3
+    ],
+    "look2": [
+     -2.2,
+     0.85,
+     -6
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "4 Deck the hall",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 8.28,
+  "end_override": 10.9,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.2,
+     1.05,
+     -2.6
+    ],
+    "look": [
+     -2.2,
+     0.95,
+     -6
+    ],
+    "fov": 42,
+    "to": [
+     -2.2,
+     1.05,
+     -2.6
+    ],
+    "look2": [
+     -2.2,
+     0.95,
+     -6
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "5 The holly, large",
+  "line_from": 0,
+  "line_to": 0,
+  "start_override": 10.9,
+  "end_override": 13.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.4,
+     0.85,
+     -3.4
+    ],
+    "look": [
+     -3.4,
+     0.76,
+     -6
+    ],
+    "fov": 28,
+    "to": [
+     -1.5,
+     0.85,
+     -3.5
+    ],
+    "look2": [
+     -3.4,
+     0.76,
+     -6
+    ],
+    "fov2": 28
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "6 Teach the Fa-la bell hands; reward",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 13.5,
+  "end_override": 15.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     1,
+     -2.3
+    ],
+    "look": [
+     -1.9,
+     0.8,
+     -5.4
+    ],
+    "fov": 42,
+    "to": [
+     -1.9,
+     1,
+     -2.3
+    ],
+    "look2": [
+     -1.9,
+     0.8,
+     -5.4
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "7 Thread: the littlest and the pup copy",
+  "line_from": 1,
+  "line_to": 1,
+  "start_override": 15.5,
+  "end_override": 17.44,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.45,
+     0.75,
+     -2.3
+    ],
+    "look": [
+     -2.25,
+     0.5,
+     -4.9
+    ],
+    "fov": 30,
+    "to": [
+     -3.45,
+     0.75,
+     -2.3
+    ],
+    "look2": [
+     -2.25,
+     0.5,
+     -4.9
+    ],
+    "fov2": 30
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "8 Jolly begins",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 17.44,
+  "end_override": 19.8,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.4,
+     0.9,
+     -1.7
+    ],
+    "look": [
+     -1.6,
+     0.68,
+     -5.2
+    ],
+    "fov": 40,
+    "to": [
+     -1.4,
+     0.9,
+     -1.7
+    ],
+    "look2": [
+     -1.45,
+     0.68,
+     -5.2
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "9 Thread: Grandpa's surprise",
+  "line_from": 2,
+  "line_to": 2,
+  "start_override": 19.8,
+  "end_override": 21.96,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.3,
+     1,
+     -1.7
+    ],
+    "look": [
+     -4.45,
+     0.84,
+     -4.15
+    ],
+    "fov": 35,
+    "to": [
+     -2.3,
+     1,
+     -1.7
+    ],
+    "look2": [
+     -4.45,
+     0.84,
+     -4.15
+    ],
+    "fov2": 35
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 Discovery: the hat rail",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 21.96,
+  "end_override": 24.2,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1,
+     1,
+     -0.9
+    ],
+    "look": [
+     0.8,
+     0.65,
+     -4.9
+    ],
+    "fov": 44,
+    "to": [
+     1,
+     1,
+     -0.9
+    ],
+    "look2": [
+     0.8,
+     0.65,
+     -4.9
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 Bell hands in the new place",
+  "line_from": 3,
+  "line_to": 3,
+  "start_override": 24.2,
+  "end_override": 26.3,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     0.95,
+     -1.4
+    ],
+    "look": [
+     1.2,
+     0.72,
+     -4.9
+    ],
+    "fov": 38,
+    "to": [
+     1.2,
+     0.95,
+     -1.4
+    ],
+    "look2": [
+     1.2,
+     0.72,
+     -4.9
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 Don: demonstrate, imitate",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 26.3,
+  "end_override": 28.7,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.35,
+     0.95,
+     -1.7
+    ],
+    "look": [
+     1.35,
+     0.8,
+     -4.9
+    ],
+    "fov": 38,
+    "to": [
+     1.35,
+     0.95,
+     -1.85
+    ],
+    "look2": [
+     1.35,
+     0.8,
+     -4.9
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "13 The littlest dons",
+  "line_from": 4,
+  "line_to": 4,
+  "start_override": 28.7,
+  "end_override": 30.7,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.5,
+     0.85,
+     -1.75
+    ],
+    "look": [
+     0.85,
+     0.7,
+     -4.9
+    ],
+    "fov": 37,
+    "to": [
+     0.5,
+     0.85,
+     -1.75
+    ],
+    "look2": [
+     0.85,
+     0.7,
+     -4.9
+    ],
+    "fov2": 37
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 Bell hands with hats",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 30.7,
+  "end_override": 32.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     1,
+     -0.9
+    ],
+    "look": [
+     1.2,
+     0.7,
+     -4.9
+    ],
+    "fov": 40,
+    "to": [
+     1.2,
+     1,
+     -0.9
+    ],
+    "look2": [
+     1.2,
+     0.7,
+     -4.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 Hat parade to the carol book",
+  "line_from": 5,
+  "line_to": 5,
+  "start_override": 32.6,
+  "end_override": 35.12,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.3,
+     1,
+     -2.5
+    ],
+    "look": [
+     1.15,
+     0.7,
+     -5.75
+    ],
+    "fov": 42,
+    "to": [
+     -1.3,
+     1,
+     -2.5
+    ],
+    "look2": [
+     1.15,
+     0.7,
+     -5.75
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 Sing out",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 35.12,
+  "end_override": 37.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.95,
+     1.05,
+     -2.1
+    ],
+    "look": [
+     0.95,
+     0.8,
+     -6.1
+    ],
+    "fov": 37,
+    "to": [
+     0.95,
+     1.05,
+     -2.1
+    ],
+    "look2": [
+     0.95,
+     0.8,
+     -6.1
+    ],
+    "fov2": 37
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 The carol, large",
+  "line_from": 6,
+  "line_to": 6,
+  "start_override": 37.5,
+  "end_override": 39.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.3,
+     0.9,
+     -2.8
+    ],
+    "look": [
+     1.05,
+     0.76,
+     -6.2
+    ],
+    "fov": 32,
+    "to": [
+     2.3,
+     0.9,
+     -2.8
+    ],
+    "look2": [
+     1.05,
+     0.76,
+     -6.2
+    ],
+    "fov2": 32
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 Carolers",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 39.5,
+  "end_override": 41.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.7,
+     1,
+     -2.2
+    ],
+    "look": [
+     0.85,
+     0.7,
+     -6.1
+    ],
+    "fov": 40,
+    "to": [
+     0.7,
+     1,
+     -2.2
+    ],
+    "look2": [
+     0.85,
+     0.7,
+     -6.1
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "19 PAYOFF 1: the hall is decked",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 41.6,
+  "end_override": 44.22,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0,
+     1.5,
+     0.6
+    ],
+    "look": [
+     -0.5,
+     1.35,
+     -6.5
+    ],
+    "fov": 48,
+    "to": [
+     0.35,
+     1.25,
+     -1.7
+    ],
+    "look2": [
+     0.45,
+     1.28,
+     -6.5
+    ],
+    "fov2": 48
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 Evening falls",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 44.22,
+  "end_override": 46.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.55,
+     0.9,
+     -3.3
+    ],
+    "look": [
+     2.55,
+     0.92,
+     -7
+    ],
+    "fov": 34,
+    "to": [
+     2.55,
+     0.9,
+     -3.3
+    ],
+    "look2": [
+     2.55,
+     0.92,
+     -7
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 Shown move to the hearth",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 46.6,
+  "end_override": 50.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.2,
+     1.05,
+     -0.8
+    ],
+    "look": [
+     -1.3,
+     0.75,
+     -5.4
+    ],
+    "fov": 46,
+    "to": [
+     -1.2,
+     1.05,
+     -0.8
+    ],
+    "look2": [
+     -1.3,
+     0.75,
+     -5.4
+    ],
+    "fov2": 46
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 One, two, three puffs",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 50.6,
+  "end_override": 54.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.8,
+     1,
+     -1.9
+    ],
+    "look": [
+     -1.95,
+     0.7,
+     -5.6
+    ],
+    "fov": 40,
+    "to": [
+     -1.8,
+     1,
+     -1.9
+    ],
+    "look2": [
+     -1.95,
+     0.7,
+     -5.6
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 Hush, then the flames rise",
+  "line_from": 7,
+  "line_to": 7,
+  "start_override": 54.5,
+  "end_override": 56.6,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.3,
+     0.9,
+     -4.15
+    ],
+    "look": [
+     -1.2,
+     0.72,
+     -5.38
+    ],
+    "fov": 34,
+    "to": [
+     -3.3,
+     0.9,
+     -4.15
+    ],
+    "look2": [
+     -1.2,
+     0.72,
+     -5.38
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 See",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 56.6,
+  "end_override": 58.4,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     1,
+     -1.9
+    ],
+    "look": [
+     -1.9,
+     0.72,
+     -5.7
+    ],
+    "fov": 42,
+    "to": [
+     -1.9,
+     1,
+     -1.9
+    ],
+    "look2": [
+     -1.9,
+     0.72,
+     -5.7
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 The blazing Yule, large",
+  "line_from": 8,
+  "line_to": 8,
+  "start_override": 58.4,
+  "end_override": 61.7,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.65,
+     0.85,
+     -2.9
+    ],
+    "look": [
+     -1.65,
+     0.58,
+     -5.9
+    ],
+    "fov": 36,
+    "to": [
+     -2.65,
+     0.85,
+     -2.9
+    ],
+    "look2": [
+     -1.65,
+     0.58,
+     -5.9
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 Bell hands by the fire",
+  "line_from": 9,
+  "line_to": 9,
+  "start_override": 61.7,
+  "end_override": 65.62,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.85,
+     1,
+     -1.9
+    ],
+    "look": [
+     -1.85,
+     0.72,
+     -5.2
+    ],
+    "fov": 40,
+    "to": [
+     -1.85,
+     1,
+     -1.9
+    ],
+    "look2": [
+     -1.85,
+     0.72,
+     -5.2
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 Strike the harp",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 65.62,
+  "end_override": 68,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2,
+     1,
+     -2.6
+    ],
+    "look": [
+     -4.1,
+     0.85,
+     -4.7
+    ],
+    "fov": 34,
+    "to": [
+     -2,
+     1,
+     -2.6
+    ],
+    "look2": [
+     -4.1,
+     0.85,
+     -4.7
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 Join the chorus",
+  "line_from": 10,
+  "line_to": 10,
+  "start_override": 68,
+  "end_override": 70.16,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     1,
+     -1.7
+    ],
+    "look": [
+     -2.75,
+     0.75,
+     -5
+    ],
+    "fov": 38,
+    "to": [
+     -1.6,
+     1,
+     -1.7
+    ],
+    "look2": [
+     -2.75,
+     0.75,
+     -5
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "29 The chorus sings",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 70.16,
+  "end_override": 72.4,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.2,
+     1.05,
+     -1.3
+    ],
+    "look": [
+     -3.15,
+     0.75,
+     -4.9
+    ],
+    "fov": 42,
+    "to": [
+     -2.2,
+     1.05,
+     -1.3
+    ],
+    "look2": [
+     -3.15,
+     0.75,
+     -4.9
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 Thread: the pup sings",
+  "line_from": 11,
+  "line_to": 11,
+  "start_override": 72.4,
+  "end_override": 74.46,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.5,
+     0.65,
+     -1.6
+    ],
+    "look": [
+     -4.05,
+     0.62,
+     -4.1
+    ],
+    "fov": 34,
+    "to": [
+     -2.5,
+     0.65,
+     -1.6
+    ],
+    "look2": [
+     -4.05,
+     0.62,
+     -4.1
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 Follow me",
+  "line_from": 12,
+  "line_to": 12,
+  "start_override": 74.46,
+  "end_override": 78.84,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     1.05,
+     0.7
+    ],
+    "look": [
+     -2.4,
+     0.7,
+     -3.9
+    ],
+    "fov": 42,
+    "to": [
+     -1.6,
+     1.05,
+     0.7
+    ],
+    "look2": [
+     -2.4,
+     0.7,
+     -3.9
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "32 The merry measure",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 78.84,
+  "end_override": 81.2,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.2,
+     1,
+     0.7
+    ],
+    "look": [
+     -2.2,
+     0.68,
+     -3
+    ],
+    "fov": 38,
+    "to": [
+     -2.2,
+     1,
+     0.7
+    ],
+    "look2": [
+     -2.2,
+     0.68,
+     -3
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "33 Thread: Grandpa keeps the beat",
+  "line_from": 13,
+  "line_to": 13,
+  "start_override": 81.2,
+  "end_override": 83.44,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.3,
+     1,
+     -1.7
+    ],
+    "look": [
+     -4.45,
+     0.78,
+     -4.1
+    ],
+    "fov": 34,
+    "to": [
+     -2.3,
+     1,
+     -1.7
+    ],
+    "look2": [
+     -4.45,
+     0.78,
+     -4.1
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 The tale begins",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 83.44,
+  "end_override": 85.9,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.15,
+     1,
+     -0.7
+    ],
+    "look": [
+     -1.25,
+     0.55,
+     -4.1
+    ],
+    "fov": 38,
+    "to": [
+     -1.15,
+     1,
+     -0.7
+    ],
+    "look2": [
+     -1.25,
+     0.55,
+     -4.1
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 The treasure, large",
+  "line_from": 14,
+  "line_to": 14,
+  "start_override": 85.9,
+  "end_override": 87.66,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.5,
+     1.05,
+     -1.25
+    ],
+    "look": [
+     -1.12,
+     0.5,
+     -4.1
+    ],
+    "fov": 33,
+    "to": [
+     -0.5,
+     1.05,
+     -1.25
+    ],
+    "look2": [
+     -1.12,
+     0.5,
+     -4.1
+    ],
+    "fov2": 33
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "36 The bell hands explained",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 87.66,
+  "end_override": 90,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.45,
+     1,
+     -0.8
+    ],
+    "look": [
+     -1.12,
+     0.62,
+     -4.1
+    ],
+    "fov": 38,
+    "to": [
+     -0.45,
+     1,
+     -0.8
+    ],
+    "look2": [
+     -1.12,
+     0.62,
+     -4.1
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "37 The treasure goes to the littlest",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 90,
+  "end_override": 92.52,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.4,
+     0.8,
+     -1.1
+    ],
+    "look": [
+     -1.1,
+     0.5,
+     -4
+    ],
+    "fov": 30,
+    "to": [
+     -0.4,
+     0.8,
+     -1.1
+    ],
+    "look2": [
+     -1.1,
+     0.5,
+     -4
+    ],
+    "fov2": 30
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "38 Gather under the clock",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 92.52,
+  "end_override": 94,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -3.1,
+     1.25,
+     -0.9
+    ],
+    "look": [
+     -1.65,
+     1.05,
+     -5.6
+    ],
+    "fov": 44,
+    "to": [
+     -3.1,
+     1.25,
+     -0.9
+    ],
+    "look2": [
+     -1.65,
+     1.05,
+     -5.6
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "39 LEARNING EXTRA and PAYOFF 2: 5-4-3-2-1, midnight",
+  "line_from": 15,
+  "line_to": 15,
+  "start_override": 94,
+  "end_override": 100.44,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     1.25,
+     -0.9
+    ],
+    "look": [
+     -1.8,
+     1.25,
+     -5.5
+    ],
+    "fov": 40,
+    "to": [
+     -1.6,
+     1.25,
+     -0.9
+    ],
+    "look2": [
+     -1.8,
+     1.25,
+     -5.5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "40 Midnight outside: the moon goes",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 100.44,
+  "end_override": 103,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     1.35,
+     -7.95
+    ],
+    "look": [
+     0.45,
+     1.79,
+     -9.7
+    ],
+    "fov": 48,
+    "to": [
+     0.45,
+     1.35,
+     -7.95
+    ],
+    "look2": [
+     0.45,
+     1.79,
+     -9.7
+    ],
+    "fov2": 48
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "41 The Happy New Year card",
+  "line_from": 16,
+  "line_to": 16,
+  "start_override": 103,
+  "end_override": 105.04,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.5,
+     0.95,
+     -2.3
+    ],
+    "look": [
+     1.05,
+     0.8,
+     -6.26
+    ],
+    "fov": 30.5,
+    "to": [
+     2.5,
+     0.95,
+     -2.3
+    ],
+    "look2": [
+     1.05,
+     0.8,
+     -6.26
+    ],
+    "fov2": 30.5
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 To the door: first light",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 105.04,
+  "end_override": 107,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     0.98,
+     -9.7
+    ],
+    "look": [
+     0.45,
+     0.85,
+     -6.3
+    ],
+    "fov": 34,
+    "to": [
+     0.45,
+     0.98,
+     -9.7
+    ],
+    "look2": [
+     0.45,
+     0.85,
+     -6.3
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 Bell hands in the dawn light",
+  "line_from": 17,
+  "line_to": 17,
+  "start_override": 107,
+  "end_override": 109.26,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     0.95,
+     -9.6
+    ],
+    "look": [
+     0.45,
+     0.82,
+     -6.3
+    ],
+    "fov": 31,
+    "to": [
+     0.45,
+     0.95,
+     -9.6
+    ],
+    "look2": [
+     0.45,
+     0.82,
+     -6.3
+    ],
+    "fov2": 31
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "44 Hail",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 109.26,
+  "end_override": 110.5,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.15,
+     1,
+     -11.3
+    ],
+    "look": [
+     0.45,
+     0.85,
+     -7.3
+    ],
+    "fov": 36,
+    "to": [
+     1.15,
+     1,
+     -11.3
+    ],
+    "look2": [
+     0.45,
+     0.85,
+     -7.3
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 The new, large",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 110.5,
+  "end_override": 112,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     1.35,
+     -7.95
+    ],
+    "look": [
+     0.45,
+     1.79,
+     -9.7
+    ],
+    "fov": 48,
+    "to": [
+     0.45,
+     1.35,
+     -7.95
+    ],
+    "look2": [
+     0.45,
+     1.79,
+     -9.7
+    ],
+    "fov2": 48
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "46 Lads and lasses",
+  "line_from": 18,
+  "line_to": 18,
+  "start_override": 112,
+  "end_override": 113.82,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     0.95,
+     -11.4
+    ],
+    "look": [
+     0.45,
+     0.6,
+     -7.8
+    ],
+    "fov": 36,
+    "to": [
+     0.45,
+     0.95,
+     -11.4
+    ],
+    "look2": [
+     0.45,
+     0.6,
+     -7.8
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "47 Bell hands on the porch; first prints",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 113.82,
+  "end_override": 115.9,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.15,
+     0.95,
+     -11.9
+    ],
+    "look": [
+     0.4,
+     0.6,
+     -8
+    ],
+    "fov": 40,
+    "to": [
+     -0.15,
+     0.95,
+     -11.9
+    ],
+    "look2": [
+     0.4,
+     0.6,
+     -8
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "48 Footprints",
+  "line_from": 19,
+  "line_to": 19,
+  "start_override": 115.9,
+  "end_override": 117.84,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.3,
+     0.8,
+     -12.6
+    ],
+    "look": [
+     0.08,
+     0.74,
+     -8.5
+    ],
+    "fov": 34,
+    "to": [
+     0.3,
+     0.8,
+     -13
+    ],
+    "look2": [
+     0.08,
+     0.74,
+     -8.5
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "49 All together, through the arch",
+  "line_from": 20,
+  "line_to": 20,
+  "start_override": 117.84,
+  "end_override": 122.38,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2,
+     1.1,
+     -13.4
+    ],
+    "look": [
+     0.95,
+     1,
+     -9.8
+    ],
+    "fov": 40,
+    "to": [
+     -2.2,
+     1.1,
+     -14.2
+    ],
+    "look2": [
+     0.95,
+     1,
+     -10.4
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "50 Bell hands on the Green",
+  "line_from": 21,
+  "line_to": 21,
+  "start_override": 122.38,
+  "end_override": 126.78,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.9,
+     1,
+     -14.9
+    ],
+    "look": [
+     0.35,
+     0.8,
+     -10.9
+    ],
+    "fov": 38,
+    "to": [
+     -1.9,
+     1,
+     -14.9
+    ],
+    "look2": [
+     0.35,
+     0.8,
+     -10.9
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "51 Heedless",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 126.78,
+  "end_override": 129,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2,
+     0.95,
+     -14
+    ],
+    "look": [
+     0.8,
+     0.85,
+     -10.85
+    ],
+    "fov": 31,
+    "to": [
+     2,
+     0.95,
+     -14
+    ],
+    "look2": [
+     0.8,
+     0.85,
+     -10.85
+    ],
+    "fov2": 31
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "52 Wind and weather, large",
+  "line_from": 22,
+  "line_to": 22,
+  "start_override": 129,
+  "end_override": 130.9,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -4.3,
+     1.15,
+     -14.2
+    ],
+    "look": [
+     0.6,
+     0.95,
+     -10.85
+    ],
+    "fov": 42,
+    "to": [
+     -4.3,
+     1.15,
+     -14.2
+    ],
+    "look2": [
+     0.6,
+     0.95,
+     -10.85
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "53 The biggest Fa-la",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 130.9,
+  "end_override": 135.56,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.6,
+     1,
+     -14.9
+    ],
+    "look": [
+     0.3,
+     0.85,
+     -10.8
+    ],
+    "fov": 36,
+    "to": [
+     2.45,
+     1,
+     -14.6
+    ],
+    "look2": [
+     0.3,
+     0.85,
+     -10.8
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "54 PAYOFF 3 and farewell",
+  "line_from": 23,
+  "line_to": 23,
+  "start_override": 135.56,
+  "end_override": 140.76,
+  "setting": {
+   "deck71": true,
+   "motionVersion": "v2",
+   "motionKey": "ep71-deck-the-halls-new-year"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.45,
+     1,
+     -14.6
+    ],
+    "look": [
+     0.3,
+     0.85,
+     -10.8
+    ],
+    "fov": 36,
+    "to": [
+     2.9,
+     1.2,
+     -15.9
+    ],
+    "look2": [
+     -0.3,
+     1,
+     -10.8
+    ],
+    "fov2": 41
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ }
+]

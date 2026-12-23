@@ -38,7 +38,7 @@
   // Compare page: the register on the left, the YouTube channel on the right, one row per video.
   let kind = 'videos';
   const done = /^(completed|uploaded|published)$/i;
-  const flag = (row) => !row.studio ? (/collection/i.test(row.youtube.title) ? ['wait', 'COMPILATION'] : ['warn', 'NOT IN REGISTER'])
+  const flag = (row) => !row.studio ? ['warn', 'NOT IN REGISTER']
     : !row.youtube ? (done.test(row.studio.status) ? ['bad', 'REGISTER SAYS DONE, NOT ON YOUTUBE'] : ['wait', 'NOT ON YOUTUBE YET'])
     : row.youtube.privacy !== 'public' ? ['warn', 'NOT PUBLIC'] : !row.youtube.kids ? ['bad', 'NOT MADE FOR KIDS']
     : !done.test(row.studio.status) ? ['warn', 'REGISTER NOT UPDATED'] : ['ok', 'MATCH'];

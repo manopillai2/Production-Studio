@@ -8,6 +8,8 @@ import { execFile, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { makeTracker } from './tracker.mjs';
 import { makeYoutube } from './youtube.mjs';
+import { shortFilms, filmResolver, registerRows, registerShorts } from './catalog.mjs';
+import { audit } from './audit.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const REG = path.join(ROOT, 'registry', 'RHYME-STATUS.md');
@@ -238,7 +240,7 @@ function parse() {
     if (row._stage != null && row._stage < 5 && d.evid[row['#']]) row._stage = Math.max(row._stage, d.evid[row['#']]);   // files of the running production; "Completed" still comes only from the user
   }
   // a production that matches no register row is still shown, as its own live card (the register itself is never written)
-  for (const f of d.fresh) rows0.push({ '#': 'NEW-' + f.folder, 'Rhyme title': f.title || f.folder, 'Episode': f.eps.join(', '), 'Latest version': 'Not in the register yet', 'Location': '`projects/' + f.folder + '/`', 'Status': '', 'My remarks': '', _virtual: true, _exists: true, _stage: Math.max(f.stage || 0, hasFile(path.join(ROOT, 'projects', f.folder), /direction|plan/i) ? 2 : 1), _thumb: null, _last: f.last ? new Date(f.last).toISOString() : null, _active: !!f.last && Date.now() - f.last < 12 * 3600e3, _delivered: null, _prod: f.folder, _log: f.log });
+  for (const f of d.fresh) rows0.push({ '#': 'NEW-' + f.folder, 'Rhyme title': f.folder.replace(/^ep[\d-]+-/i, '').split('-').map((w) => w[0]?.toUpperCase() + w.slice(1)).join(' '), 'Episode': f.eps.join(', '), 'Latest version': 'Not in the register yet', 'Location': '`projects/' + f.folder + '/`', 'Status': '', 'My remarks': '', _virtual: true, _exists: true, _stage: Math.max(f.stage || 0, hasFile(path.join(ROOT, 'projects', f.folder), /direction|plan/i) ? 2 : 1), _thumb: null, _last: f.last ? new Date(f.last).toISOString() : null, _active: !!f.last && Date.now() - f.last < 12 * 3600e3, _delivered: null, _prod: f.folder, _log: f.log });
   return { updated: fs.statSync(REG).mtime.toISOString(), sections, wip: wip(), untracked: d.untracked.map((u) => ({ ...u, last: u.last ? new Date(u.last).toISOString() : null })) };
 }
 
@@ -300,7 +302,7 @@ function locData(dir) {
 function storiesData() {
   const root = path.join(STO, 'stories');
   if (!ex(root)) return { present: false, groups: [], rules: [], last: null };
-  const vers = [];
+  const vers = [], tRows = registerRows(ROOT).filter((r) => r.kind === 'T').map((r) => ({ id: r.id, version: r.cells[2], loc: r.cells[3].replace(/`/g, ''), status: r.cells[4] }));
   for (const d of dirs(root)) {
     if (!d.isDirectory()) continue;
     const dir = path.join(root, d.name), W = path.join(dir, 'work'), O = path.join(dir, 'out'), I = path.join(dir, 'input');
@@ -317,13 +319,14 @@ function storiesData() {
       return { id, place: b.place, shot: b.shot, emotion: b.emotion, camera: b.camera, expression: b.expression, text: text.slice(0, 200), img: f && ex(path.join(W, 'images', f)) ? relp(path.join(W, 'images', f)) : null, variants: imgs.filter((n) => n.startsWith('beat-' + String(id).padStart(2, '0') + '-v') && n.endsWith('.png')).length };
     });
     const picsDone = beats.filter((b) => b.img).length;
-    const videos = dirs(O).filter((e) => e.isFile() && /\.mp4$/i.test(e.name)).map((e) => fileInfo(path.join(O, e.name))).sort((a, b) => (b.mtime > a.mtime ? 1 : -1));
+    const reg = tRows.find((r) => r.loc.startsWith('stories-ta/stories/' + d.name + '/')) || null;
+    const videos = [O, path.join(dir, 'final'), path.join(dir, 'shorts')].flatMap((b) => dirs(b).filter((e) => e.isFile() && /\.mp4$/i.test(e.name) && (!b.endsWith('shorts') || /1080x1920/.test(e.name))).map((e) => fileInfo(path.join(b, e.name)))).sort((a, b) => (b.mtime > a.mtime ? 1 : -1));
     const subs = dirs(O).filter((e) => /\.srt$/i.test(e.name)).map((e) => e.name);
     const tl = rj(path.join(W, 'timeline.json'));
     const narrDur = tl?.beats?.length ? +tl.beats[tl.beats.length - 1].end.toFixed(1) : (segs.length ? +segs[segs.length - 1].end.toFixed(1) : null);
     const stages = [inputKind !== 'none' || ex(I), !!seg, !!plan, !!plan && picsDone === beats.length && beats.length > 0, videos.length > 0];
     vers.push({
-      name: d.name, title: sj.title || d.name, notes: sj.notes || '', captions: sj.captions || null, voice: sj.voiceBackend ? sj.voiceBackend + (sj.voice ? ' · ' + sj.voice : '') : (sj.voice || null), inputKind, hasStoryJson: ex(path.join(dir, 'story.json')),
+      name: d.name, reg, title: sj.title || d.name, notes: sj.notes || '', captions: sj.captions || null, voice: sj.voiceBackend ? sj.voiceBackend + (sj.voice ? ' · ' + sj.voice : '') : (sj.voice || null), inputKind, hasStoryJson: ex(path.join(dir, 'story.json')),
       lines: segs.length, narrDur, beatCount: beats.length, picsDone, cast: (plan?.characters || []).map((c) => c.name || c.id), places: (plan?.places || []).map((c) => c.id), voiceBy: plan?.voice_by || null,
       beats, videos, subs, stages, stage: stages.filter(Boolean).length, last: iso(newest(dir)), loc: locData(dir),
       thumb: beats.find((b) => b.img)?.img || null,
@@ -340,19 +343,10 @@ function storiesData() {
   const last = Math.max(0, ...groups.map((x) => Date.parse(x.last)), ex(path.join(STO, 'LEARNINGS.md')) ? fs.statSync(path.join(STO, 'LEARNINGS.md')).mtimeMs : 0);
   return { present: true, groups, rules, rulesFile: ex(path.join(STO, 'RULES.md')), last: iso(last), totalVersions: vers.length, totalVideos: vers.reduce((a, v) => a + v.videos.length, 0), totalPics: vers.reduce((a, v) => a + v.picsDone, 0) };
 }
-// register rows of the "YouTube Shorts" section: | S1 | <rhyme>: Short 1, ... | from | version | location | Status | remarks |
-function shortsRegister() {
-  const out = [];
-  for (const line of rt(REG).split(/\r?\n/)) {
-    const m = line.match(/^\|\s*S(\d+)\s*\|/); if (!m) continue;
-    const c = cells(line); const sn = (c[1] || '').match(/:\s*Short\s+(\d+)/i); out.push({ id: +m[1], short: sn ? +sn[1] : null, rhyme: (c[1] || '').split(':')[0].trim().toLowerCase().replace(/[^a-z0-9]/g, ''), version: c[3] || '', status: c[5] || '', remarks: c[6] || '' });
-  }
-  return out;
-}
 // upload package folder: storage/media/shorts/<Rhyme name>/Short N - <name>/ (video + thumbnail + upload details notepad)
 function uploadPack(film, id) {
-  const pretty = film.replace(/-/g, ' ').toLowerCase();
-  let base = null, rd = null; for (const st of ['final', 'preview', '']) { rd = dirs(path.join(SHM, st)).find((e) => (e.isDirectory() || e.isSymbolicLink()) && e.name !== film && e.name.toLowerCase() === pretty); if (rd) { base = path.join(SHM, st); break; } } if (!rd) return null;
+  const key = filmResolver(ROOT), want = key(film);
+  let base = null, rd = null; for (const st of ['final', 'preview', '']) { rd = dirs(path.join(SHM, st)).find((e) => (e.isDirectory() || e.isSymbolicLink()) && e.name !== film && (st || /[ A-Z]/.test(e.name)) && key(e.name) === want); if (rd) { base = path.join(SHM, st); break; } } if (!rd) return null;
   const sd = dirs(path.join(base, rd.name)).find((e) => (e.isDirectory() || e.isSymbolicLink()) && new RegExp('^Short ' + id + ' - ').test(e.name)); if (!sd) return null;
   const dir = path.join(base, rd.name, sd.name), fl = dirs(dir).filter((e) => e.isFile());
   const pick = (re) => fl.find((e) => re.test(e.name)); const vid = pick(/\.mp4$/i), th = pick(/thumbnail\.jpe?g$/i), tx = pick(/upload details\.txt$/i);
@@ -363,11 +357,9 @@ function uploadPack(film, id) {
 }
 function shortsData() {
   if (!ex(SHP)) return { present: false, films: [] };
-  const specs = dirs(SHP).filter((e) => e.isFile() && /^shorts(-v\d+|-ep\d+)?\.json$/.test(e.name)).map((e) => ({ v: +(e.name.match(/-v(\d+)/)?.[1] || 1), spec: rj(path.join(SHP, e.name)), file: e.name })).filter((x) => x.spec).sort((a, b) => a.v - b.v);
-  const filmsSet = [...new Set(specs.map((x) => x.spec.film))];
-  const films = filmsSet.map((film) => {
-    const sp = specs.filter((x) => x.spec.film === film), latest = sp[sp.length - 1].spec;
-    const fdir = path.join(SHM, film), wd = path.join(SHP, film);
+  const films = shortFilms(ROOT).map((F) => {
+    const film = F.film, latest = { episode: F.episode, shorts: F.shorts };
+    const fdir = path.join(SHM, F.media), wd = path.join(SHP, F.work);
     const versions = [];
     const vdirs = [{ key: 'v1', label: 'v1 (crop, legacy)', dir: fdir, root: true }].concat(dirs(fdir).filter((e) => e.isDirectory()).map((e) => ({ key: e.name, label: e.name, dir: path.join(fdir, e.name) })));
     for (const vd of vdirs) {
@@ -376,7 +368,7 @@ function shortsData() {
       const ok = files.find((f) => f.w); const w = ok?.w, h = ok?.h;
       versions.push({ key: vd.key, label: vd.label, size: w ? w + 'x' + h : null, files, mb: +files.reduce((a, f) => a + f.mb, 0).toFixed(1), last: files.map((f) => f.mtime).sort().pop() });
     }
-    const vnum = (k) => +(k.match(/\d+/)?.[0] || 0) + (/final/i.test(k) ? 0.5 : 0); // "ep45-final" outranks "ep45-preview"; "v3-final" outranks "v3"
+    const vnum = (k) => k === 'final' ? 1e6 : +(k.match(/\d+/)?.[0] || 0) + (/final/i.test(k) ? 0.5 : 0); // "ep45-final" outranks "ep45-preview"; "v3-final" outranks "v3"
     versions.sort((a, b) => vnum(a.key) - vnum(b.key));
     const ver = (k) => versions.find((v) => v.key === k);
     const shorts = latest.shorts.map((s) => {
@@ -386,8 +378,8 @@ function shortsData() {
       const cover = [...keys].reverse().map((k) => per[k].cover).find(Boolean) || null;
       const k2 = keys.filter((k) => k !== 'v1'), lk = k2[k2.length - 1] || null;
       const stage = lk ? (((per[lk].w || 0) >= 1080 && !per[lk].partial) ? 3 : 2) : 1;
-      const pack = uploadPack(film, s.id), rg = shortsRegister().find((r) => r.short === s.id && (r.rhyme === film.toLowerCase().replace(/[^a-z0-9]/g, '') || r.rhyme.startsWith(film.toLowerCase().replace(/[^a-z0-9]/g, '')))); // 21 Dec 2026: match by the 'Short k' in the register title (the S number is global, not 1-5)
-      return { id: s.id, slug: s.slug, title: s.title, from: s.film_start, to: s.film_end, len: +(s.film_end - s.film_start).toFixed(1), per, cover: pack?.thumb || cover, stage, latestKey: lk || keys[keys.length - 1] || null, pack, status: rg?.status || '', regVersion: rg?.version || '', remarks: rg?.remarks || '' };
+      const pack = uploadPack(film, s.id), rg = s.reg;
+      return { id: s.id, sid: rg?.sid || null, slug: s.slug, title: s.title, from: s.film_start ?? null, to: s.film_end ?? null, songs: s.clips?.length || 0, len: s.film_start == null ? (per[lk]?.dur ?? pack?.video?.dur ?? 0) : +(s.film_end - s.film_start).toFixed(1), per, cover: pack?.thumb || cover, stage, latestKey: lk || keys[keys.length - 1] || null, pack, status: rg?.status || '', regVersion: rg?.version || '', remarks: rg?.remarks || '' };
     });
     const meta = rt(path.join(wd, 'METADATA.md')), seo = {};
     for (const blk of meta.split(/^## /m).slice(1)) {
@@ -401,7 +393,7 @@ function shortsData() {
     const logTxt = rt(path.join(ROOT, 'logs/shorts-bunny-meadow/EXECUTION-LOG.md'));
     const appr = rt(path.join(ROOT, 'logs/shorts-bunny-meadow/approvals.jsonl')).split(/\r?\n/).filter(Boolean).map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean);
     return {
-      film, episode: latest.episode, specs: sp.map((x) => x.file), versions, shorts,
+      film, key: F.key, name: F.name, episode: latest.episode, specs: F.specs, versions, shorts,
       seo, qa: qaName ? { file: qaName, title: (qaText.match(/^# (.+)/) || [])[1] || qaName, tables: mdTables(qaText), body: qaText.split(/\r?\n/).filter((l) => /^\d+\.\s/.test(l)).slice(0, 8) } : null,
       plan: { title: (plan.match(/^# (.+)/) || [])[1] || '', tables: mdTables(plan) },
       published: /nothing is (scheduled|published)/i.test(plan) ? 0 : null,
@@ -413,7 +405,17 @@ function shortsData() {
   const readme = rt(path.join(SHP, 'README.md')).split(/\r?\n/).filter((l) => /^- \*\*v\d/.test(l)).map((l) => l.replace(/\*\*/g, '').replace(/`/g, '').slice(0, 300));
   return { present: true, films, readme, last: iso(Math.max(0, ...films.map((f) => Date.parse(f.last)))) };
 }
-const FILE_ROOTS = [path.join(STO, 'stories'), SHM];
+// Compilation films = the register's C rows, with their video, thumbnail and Shorts.
+function compilationsData() {
+  const shorts = registerShorts(ROOT);
+  return registerRows(ROOT).filter((r) => r.kind === 'C').map(({ id, cells: c }) => {
+    const loc = c[3].replace(/`/g, ''), p = path.join(ROOT, loc), dir = path.dirname(p), names = dirs(dir).filter((e) => e.isFile()).map((e) => e.name);
+    const th = names.find((n) => /recommended.*\.(jpe?g|png)$/i.test(n)) || names.find((n) => /^thumb.*\.(jpe?g|png)$/i.test(n));
+    return { id, title: c[1], version: c[2], loc, status: c[4], remarks: c[5] || '', video: loc && ex(p) ? fileInfo(p) : null, thumb: th ? relp(path.join(dir, th)) : null, notes: names.includes('PUBLISHING.txt'), youtube: c[2].match(/youtu\.be\/([\w-]{11})/)?.[1] || null,
+      shorts: shorts.filter((s) => s.from.split(' ')[0] === id).map((s) => ({ sid: s.sid, n: s.n, name: s.name, status: s.status })), last: loc && ex(p) ? iso(fs.statSync(p).mtimeMs) : null };
+  });
+}
+const FILE_ROOTS = [path.join(STO, 'stories'), SHM, EXP];
 function serveFile(req, res, rel) {
   const p = path.resolve(ROOT, rel);
   if (!FILE_ROOTS.some((r) => p.startsWith(r + path.sep)) || !/\.(mp4|jpe?g|png|srt)$/i.test(p) || !ex(p)) { res.writeHead(404); return res.end('not found'); }
@@ -434,20 +436,29 @@ function serveFile(req, res, rel) {
 let wsCache = null, wsAt = 0;
 function workspaces() {
   if (wsCache && Date.now() - wsAt < 8000) return wsCache;
-  wsCache = { at: Date.now(), stories: storiesData(), shorts: shortsData() }; wsAt = Date.now();
+  wsCache = { at: Date.now(), stories: storiesData(), shorts: shortsData(), compilations: compilationsData() }; wsAt = Date.now();
   return wsCache;
 }
 
 const tracker = makeTracker(ROOT);
 const youtube = makeYoutube(ROOT, PORT);
 const clients = new Set();
+// Self-check: which code files changed after this server started, and what every tab is missing.
+const STARTED = Date.now(), HERE = path.dirname(fileURLToPath(import.meta.url)), CODE = ['server.mjs', 'catalog.mjs', 'audit.mjs', 'tracker.mjs', 'youtube.mjs', 'yt-sync.mjs', 'films.mjs'];
+const codeText = (f) => { try { return fs.readFileSync(path.join(HERE, f), 'utf8'); } catch { return ''; } }, codeAtStart = Object.fromEntries(CODE.map((f) => [f, codeText(f)]));
+let chk = null;
+function check() {
+  if (chk && Date.now() - chk.at < 5000) return chk;
+  return (chk = audit(ROOT, { register: parse(), ws: workspaces(), tracker: tracker.items(), youtubeState: { ...youtube.state(), upMs: Date.now() - STARTED }, codeChanged: CODE.filter((f) => codeText(f) !== codeAtStart[f]) }));
+}
 let timer;
 let liveT;
 for (const d of ['logs', 'projects', 'storage/media/previews', 'storage/media/exports', 'storage/media/shorts']) {
-  try { fs.watch(path.join(ROOT, d), { recursive: true }, () => { clearTimeout(liveT); liveT = setTimeout(() => { discCache = null; clients.forEach((r) => r.write('data: change\n\n')); }, 1500); }); } catch {}
+  try { fs.watch(path.join(ROOT, d), { recursive: true }, () => { clearTimeout(liveT); liveT = setTimeout(() => { discCache = null; wsCache = null; clients.forEach((r) => r.write('data: change\n\n')); }, 1500); }); } catch {}
 }
 fs.watch(path.dirname(REG), (_e, f) => {
   if (f !== path.basename(REG)) return;
+  wsCache = null;
   clearTimeout(timer);
   timer = setTimeout(() => clients.forEach((r) => r.write('data: change\n\n')), 150);
 });
@@ -455,8 +466,8 @@ setInterval(() => clients.forEach((r) => r.write(': ping\n\n')), 20000);
 
 http.createServer((req, res) => {
   if (youtube(req, res)) return;
-  if (req.url === '/youtube.js') {
-    res.writeHead(200, { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' }); res.end(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'youtube.js')));
+  if (req.url === '/youtube.js' || req.url === '/check.js') {
+    res.writeHead(200, { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' }); res.end(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), req.url.slice(1))));
   } else if (req.url === '/api/tracker' || req.url.startsWith('/api/notepad?')) {
     tracker(req, res);
   } else if (req.url === '/tracker.js') {
@@ -477,6 +488,9 @@ http.createServer((req, res) => {
       out = { state: 'ok', at: j.at, fiveHour: pick(j.rate_limits?.five_hour), sevenDay: pick(j.rate_limits?.seven_day), raw: j.rate_limits ? undefined : 'no rate_limits in last status line (API-key login has none)' };
     } catch {}
     res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(out));
+  } else if (req.url === '/api/check') {
+    try { const c = check(); res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(c)); }
+    catch (e) { res.writeHead(500); res.end(String(e.stack || e)); }
   } else if (req.url === '/api/workspaces') {
     try { res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(workspaces())); }
     catch (e) { res.writeHead(500); res.end(String(e)); }

@@ -307,3 +307,50 @@ The first delivery of all 15 scenes went out with faults the author should not h
 - refedit can finish a picture and never save it (stuck once with low free memory): the result is in ComfyUI's `output/` folder. Stop only our own editor process.
 - Chat file upload limit is 30 MB: send the full-story audio as a 96k copy.
 - The author found two faults the contact-sheet check missed (scene 9: Mama in a turban and teal shirt; Nandhini in jeans under her saree). Looking for broken drawing is not enough: compare every person's clothes, head and accessories with `characters/cast.json`, one character at a time, with their pictures side by side and large.
+
+## 22 Dec 2026: friendship-envy, Scene 1 voice (waiting for the author's ear)
+- **Joined quote endings change the word.** “வா”ங்கிறாரு loses its quote marks for the voice and is said "வாங்கிறாரு" ("he buys"). The gate does not catch it, because the script text has the same letters. Before voicing, search for a quote ending in a vowel sign, or in ங்க, that is joined to ங்கிற...; say "...ன்னு சொல்றாரு" instead.
+- **Author's written silences:** `"exactPauses": true` in voice-cast.json plus `exact: true` on a line keeps them (measured within about 0.2 s of what was asked). Without it, neighbouring lines merge and lose the pause, and any pause after a quote is cut to 0.9 s.
+- **A time jump shown only on screen is also spoken** (from same-salary: the opening must be clear by ear).
+- **Length can be estimated from Scene 1:** letters x measured pace + exact pauses. A script planned at 98 words a minute (28:32) comes out at about 23:16 with Arun at 1.10.
+
+## 22 Dec 2026: friendship-envy Scene 1, author's review 1 (6.5/10) -> v6 (waiting for the author's ear)
+- **Verdict on v4:** clear, but read, not told: same tone on jokes and sad lines, even pauses, written word forms. The author asked for 8-10% slower, feeling, uneven pauses, and 25-30 minutes for the story.
+- **What was changed:** spoken word forms throughout (எடுக்குறேன், கேமராவ, ஆசைய வாயத் திறந்து), pauses 0.25-2 s by meaning, tempo 1.00 (no stretching), one feeling label per line (`lineStyles`), four takes, temperature 0.6. 2:24 -> 2:55.
+- **Labels with Arun (all takes):** none 121 Hz, 0/58 failed; SAD 124 Hz, a little slower, 0/16; HAPPY 155 Hz, 11/29; SURPRISE 168 Hz, 4/8; FEAR 147 Hz, 2/8 and the hook question garbled. Write hesitation as a question plus a pause ("சொல்லணுமா? அப்படின்னு..."), not with FEAR. If a HAPPY line sits more than 4 semitones up, voice it without the label.
+- **The model cannot make laughter, sighs or breaths** (its own model card). Tell the author; do not promise them.
+- Read every transcript: the garbled hook question carried no gate flag. Keep dropped endings only where the noun stays clear (பர்ஸத் was unclear, பர்ஸைத் a little better).
+
+## 22 Dec 2026: self-respect, Scene 1 rework after the author's review (v3, waiting for the author's ear)
+- The locked flat recipe (no labels, +10% pace) was reviewed as "slightly like reading a written script": RULES 27 now asks for directed delivery in every story.
+- **Free-text directions change Arun's delivery without changing the voice** (measured, not heard): "sleepy and tired, speaking softly" 107-124 Hz, often slower; "worried, speaking softly" 114-128 Hz; "casual, speaking in a relaxed way to a close friend" 114-130 Hz. Single takes jumped to 148-158 Hz: reject those by pitch.
+- **Read every transcript; the gate misses added words.** A SAD take repeated its last sentence and another ended in a stray syllable, both unflagged. Comparing speech seconds between takes shows it (13.6 s against 7.7 s).
+- **Pronunciation:** write English words in Tamil letters (கேப் ரேட்); "cab rate" in Latin letters was blurred. A name at a sentence end is swallowed (அருண் heard as அரும்): repeat it at once ("இவன் பேரு அருண். அருணுக்கு...") and choose the take where both are heard. For a hard word (ஏமாற்றம்) make extra takes, not a new spelling.
+- **Hand-picked takes** are joined with `work/join-s01.py` and a picks file, so one bad line does not remake a scene.
+- **GPU:** two voice runs together nearly fill the card. Agree turns with the other session, and use small runs: finished takes are reused.
+
+## 22 Dec 2026: friendship-envy Scene 1 v7, the author's final refinement (v6 = approved baseline)
+- **English spelling works as voice input** (Arun, 0.6): camera, studio, light, photographer, phone, photo, advance, confirm, business, apartment, loan recognised in every take. Join the ending without the hyphen; "camera-வ" with a hyphen blurred in 1 of 2 takes. Exception: "purseஐத்" was heard as "பரிசை": reword so the noun stands alone ("purse எடுத்துத் திறக்குறான்").
+- **Stray pauses:** the voice stops 0.3-0.7 s where the script has no mark. `engine/tts/connect.py` keeps as many silences as the line has marks and shortens the others to 0.10 s. Commas placed "for feeling" cause stops too: use fewer. Scene 1 went 175 -> 169 s with no speed change.
+- **Voice identity:** plain-English directions ("casual, speaking in a relaxed way to a close friend", "smiling, speaking playfully and casually to a close friend") kept Scene 1 lines at 115-127 Hz; the HAPPY and SURPRISE labels had reached 146-168.
+- **Locking:** `pin` in voice-cast.json keeps approved recordings by file name; only changed lines are made.
+
+## 22 Dec 2026, friendship-envy Scene 1 v9 (author: "very very robotic", "quoted people sound like another voice")
+- **Measured against a real recording (first 60 s): speed is not the fault.** Person 14.1 letters/s, Arun v8 12.7, Maya Satvik 14.9. The person pauses 1.1 s (median) and is silent 40% of the time; our voices 0.4-0.5 s and 18-24%. The person's pitch spreads over about 4 semitones, our voices 10-12.
+- **Line-by-line recording and feeling tags make another voice.** Identity against the narrator fell to 0.50-0.59 on some Satvik dialogue lines; in 12-30 s stretches with the dialogue inside, no tags (Maya "Anirban"), the mean is 0.92.
+- Method: `work/voicetest/stretch.py` (long stretches, 9 seeds) -> `ident.py` -> `pick.py` (set closest in pitch, pace, spread) -> `longjoin.py` (cut only in real silences at line ends, written pauses x1.4, at least 0.45 s) -> `engine/tts/assemble.py`.
+- The word check gives false "missing sentence" fails on 20 s stretches. Check the cut pieces.
+- Look at which word each pause falls after: two pauses fell one word late (after "டேய்" and "நானா").
+- **Do not correct pitch afterwards.** Formant-kept shifts of 2-6 semitones lowered voice identity (narration 0.79 -> 0.70-0.73). A line that jumps is replaced by a calmer take of the same line cut from another seed (line "cameraman": 182 -> 132 Hz).
+- Final v9: identity of quoted lines 0.79 = narration 0.79. Caution: lines of 1-1.5 s score low by themselves, so part of the 0.50-0.59 above may be the measure.
+- **Pictures:** the reference-editing model (Qwen) was stopped for low memory; FLUX alone (4 GB RAM, 9 s a picture) works. Say "clean-shaven": "thin moustache" gives a huge caricature one. Two people: short prompt, 5 seeds.
+- NOT YET confirmed by the author's ear.
+- **Pauses, final step (v10):** x1.4 at line ends alone reached only 25% silence. `work/voicetest/breathe.py` lengthens every real silence of 0.28 s or more by 1.7 (max 2.0 s), speech untouched, word times moved: median 0.77 s, 35% silence (person: 1.1 s, 40%), 150 -> 174 s.
+
+## 22 Dec 2026 (evening): self-respect, Scene 1 v4 (new wording, Maya 2 Native; waiting for the author's ear)
+- The author rejected v3 (Arun, line by line, feeling labels): "robot reading", and quoted people "sound like another voice". Measured cause: quoted lines jumped up to 4.8 semitones from the narrator. Voice identity was NOT different: ECAPA scores fall for any clip under 2 s, also the narrator's own. Always compare with equally short narrator pieces.
+- Real storyteller against our AI (measured by the friendship-envy session): speed the same; the person pauses about 1.1 s and is silent 40 % of the time (ours 18-24 %), with calmer pitch. So: longer pauses, also at sentence ends inside a line; calm takes; no speeding up.
+- Method: record 25-40 s stretches with the dialogue inside, one voice, no labels or tags, several seeds; choose each line by words + pitch near the narrator + pace, few switches between takes; set pauses afterwards; at most 5-6 % slower on heavy lines; no pitch correction (it lowers voice identity). Scripts: stories/self-respect/work/{long,measure,rowident,joinlong,finalcheck}.py.
+- Maya voices on dialogue: Vasant calmest (best stretch 1.4 semitones line to line), Anirban up to 7 semitones, Satvik turned into another voice. A reference clip (spk/icl_spk) helps only a little.
+- Wording (Fable): no written endings, no commas that force stops, replies open with a reaction, act the reply instead of reporting it.
+- Realistic pictures: the word "moonlight" paints a moon on bedroom walls; write "dim soft blue light, no moon". "He" plus a reference face can add a second man: say "exactly one man, alone".

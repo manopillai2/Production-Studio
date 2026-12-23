@@ -55,3 +55,9 @@ Before any audio, read the complete script from start to end and ask of every se
 
 Not enough on its own: shortening sentences, swapping formal words for colloquial ones, or adding ellipses. Do not use ellipses to fake natural speech.
 Avoid: fragments, forced pauses, the same sentence shape repeated, artificial philosophical statements, excessive drama.
+
+## English words and spoken word forms (author, 22 Dec 2026; permanent)
+- English words keep English spelling in the script: Camera-வை, Studio-ல, Photographer-கிட்ட, Phone-ஐ, Light-ஓட. How the voice handles them: RULES 29.
+- Spoken forms, corrected by the author on friendship-envy: வேண்டியதில்ல, எடுக்குறேன், திறக்குறான், ஆசைய வாயத் திறந்து, கேமராவ என் கையில, கொடுத்துட்டாங்கடா, குத்திவிட்டுடுடா.
+- A comma is a stop for the voice. Use one only where a speaker would really stop.
+- Approved delivery references: self-respect Scene 1 v3 (RULES 28) and friendship-envy Scene 1 v6, above all the hesitation and vulnerability at 1:45-1:59 and 2:27-2:34.

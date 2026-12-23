@@ -20,6 +20,10 @@ The dashboard (`node tools/dashboard/server.mjs`, http://localhost:5180) reads `
 
 **Verification:** `untracked` is `[]`; every `_active` rhyme is in the register.
 
+**SELF-CHECK (22 Dec 2026, required):** run `node tools/dashboard/check.mjs` before saying the dashboard or register is up to date, and after every register, Shorts, story or dashboard change. It must print PASS (exit 0); otherwise fix or report each PROBLEM line. It compares every tab with the register and the disk; the same result shows at the top of every dashboard page. `/api/register` alone is NOT proof that a tab shows something.
+
+**One list:** Shorts on every tab come from `tools/dashboard/catalog.mjs` (register rows first; plan files and folders only add details). Never build a separate list in a tab. A Shorts set in its own folder (`projects/shorts-bunny-meadow/<folder>/shorts.json`) needs `film`, `episode`, `media` and a `title` per Short. Compilations come from the C rows, Tamil stories need a T row.
+
 **Workspaces (dashboard home page):** the dashboard also reads `stories-ta/stories/*` (Tamil stories) and `projects/shorts-bunny-meadow/` + `storage/media/shorts/<film>/` (Shorts) straight from disk; no registration is needed. A new Shorts film appears when its `shorts*.json` exists; a new story when it has a folder in `stories-ta/stories/`. Server: `tools/dashboard/server.mjs` (`/api/workspaces`), restart it after changing the dashboard code.
 
 **Publish Tracker (12 Dec 2026):** http://localhost:5180/#tracker lists every Short from the register S rows, the `shorts*.json` specs and the upload folders. Dates and published marks set by the user live in `registry/publish-tracker.json`; like the register, do not edit that file unless the user asks.

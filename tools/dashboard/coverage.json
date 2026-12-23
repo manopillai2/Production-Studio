@@ -3,7 +3,7 @@
   "folders": {
     "ep64-twinkle-twinkle": 21,
     "ep65-o-holy-night": 23,
-    "ep66-silent-night": 24, "ep67-five-little-stars": 25, "ep68-a-little-better-every-day": 26, "ep69-a-little-better-every-day-fable": 26,
+    "ep66-silent-night": 24, "ep66-4k-backup": 24, "ep67-five-little-stars": 25, "ep68-a-little-better-every-day": 26, "ep69-a-little-better-every-day-fable": 26, "ep70-auld-lang-syne": 27, "ep71-deck-the-halls-new-year": 28,
     "ep55-we-three-kings": 14,
     "ep56-joy-to-the-world": 15,
     "ep57-we-wish-you-a-merry-christmas": 16,
@@ -35,7 +35,7 @@
     "human-motion-lab": 19
   },
   "episodes": {
-    "66": 24, "67": 25, "68": 26, "69": 26,
+    "66": 24, "67": 25, "68": 26, "69": 26, "70": 27, "71": 28,
     "1": 4,
     "2": 4,
     "3": 3,
@@ -74,6 +74,13 @@
     "brand-endcard-test",
     "shorts-bunny-meadow",
     "welcome-poster",
-    "brand-christmas-banner"
+    "brand-christmas-banner",
+    "compilation-thumbnail-ideas",
+    "compilation-ultimate-christmas",
+    "classic-nursery-rhymes-compilation",
+    "compilation-bedtime-lullabies",
+    "compilation-christian-christmas",
+    "compilation-christmas-lullabies",
+    "compilation-planning"
   ]
 }

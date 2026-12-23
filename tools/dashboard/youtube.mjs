@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 import https from 'node:https';
 import { filmPacks } from './films.mjs';
 import { reconcile } from './yt-sync.mjs';
+import { filmResolver } from './catalog.mjs';
 
 const HOME = path.join(os.homedir(), '.bunny-meadow');
 const CLIENT = path.join(HOME, 'youtube-client.json');
@@ -76,7 +77,7 @@ export function makeYoutube(root, port) {
       .filter((c) => /^S\d+$/.test(c[1] || '') && /^(uploaded|completed)$/i.test(c[6] || ''))
       .map((c) => { const m = c[2].match(/^(.*?):\s*Short\s+(\d+)/i); return m && key(m[1], m[2]); }).filter(Boolean);
   }
-  const isPublished = (folder) => { const m = String(folder).match(/([^/]+)\/Short (\d+) - [^/]*$/); return !!m && published().includes(key(m[1], m[2])); };
+  const isPublished = (folder) => { const m = String(folder).match(/([^/]+)\/Short (\d+) - [^/]*$/); return !!m && published().includes(filmResolver(root)(m[1]) + '|' + Number(m[2])); };
 
   function readNotes(file) {
     const blocks = {}; let key = null;
@@ -89,7 +90,7 @@ export function makeYoutube(root, port) {
   }
 
   // Compare the channel with the register and tracker (and bring those up to date). Cached for 5 minutes.
-  let report = null, running = null;
+  let report = null, running = null, lastError = '';
   async function channelVideos() {
     const get = async (q) => (await api('https://www.googleapis.com/youtube/v3/' + q)).json();
     const playlist = (await get('channels?part=contentDetails&mine=true')).items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
@@ -114,7 +115,8 @@ export function makeYoutube(root, port) {
   function sync(fresh) {
     if (!fresh && report && Date.now() - report.at < 300000) return Promise.resolve(report);
     return (running ||= channelVideos()
-      .then((list) => (report = { at: Date.now(), ...reconcile(root, list, readNotes, true, filmPacks(root)) }))
+      .then((list) => { report = { at: Date.now(), ...reconcile(root, list, readNotes, true, filmPacks(root)) }; lastError = ''; return report; })
+      .catch((e) => { lastError = e.message; throw e; })
       .finally(() => { running = null; }));
   }
   // Keep the register current even when no dashboard page is open.
@@ -184,7 +186,7 @@ export function makeYoutube(root, port) {
   const page = (res, text) => { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }); res.end(`<meta charset="utf-8"><body style="font:18px system-ui;padding:40px"><p>${String(text).replace(/[<&]/g, ' ')}</p><p><a href="/#shorts">Back to the dashboard</a></p>`); };
 
   // Returns true when the request was a YouTube one.
-  return function youtube(req, res) {
+  return Object.assign(function youtube(req, res) {
     const url = new URL(req.url, 'http://x');
     if (!url.pathname.startsWith('/api/youtube/') && url.pathname !== '/oauth/callback') return false;
     if (!hosts.includes(req.headers.host)) { send(res, 403, { error: 'Local use only.' }); return true; }
@@ -231,5 +233,5 @@ export function makeYoutube(root, port) {
       send(res, 404, { error: 'Not found.' });
     })().catch((e) => send(res, 500, { error: e.message }));
     return true;
-  };
+  }, { state: () => ({ connected: !!readJson(TOKEN), at: report?.at || null, error: lastError }) });
 }

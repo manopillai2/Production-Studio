@@ -392,3 +392,9 @@ Still true on any machine: the preview-first approval gate, frame determinism (p
 ## Old build behind a working server, and stale shots (22 Dec 2026, start-project tests)
 - The shared server on :5175 ran a build of 13 Dec: ep 69 rendered as an empty field, exit 0, no error, no blank frame. `tools/start/look-sheet.mjs` now reports SAME PICTURE when different shots look alike. Use `STUDIO_URL=http://localhost:5173` or a fresh build.
 - `preview.mjs --shots` stamped the whole cache as current, so unchecked old shots were reused in the next full preview (ep 69 preview-v2, 53 shots). A partial run now keeps the old stamps and the next full run compares every shot.
+
+## Ep 70 4K (22 Dec 2026): the title and the greeting are NOT in the preview
+Tags: final, export.
+- The preview shows only lyrics. The final also draws the title card (0 s to `title_seconds`), the end greeting (last `end_seconds`) and the watermark. On ep 70 the standard centred card would have covered Granny Mae's face in the opening and every face in the farewell the user had just approved.
+- Rule: before `export-segments`, draw `window.__drawOverlay` at 3 title times and 4 greeting times on frames of the approved preview (script `overlay-check.mjs` in the ep 70 folder, about 20 s) and look only for covered faces. If one is covered, add the film to `CARD_CORNER` in `client/src/engine/captions.js` (centre x, top y, scale), opt-in by title; the other films stay identical (hash compare of 12 frames).
+- Better: plan it. The first and last shots leave a free top corner of about 32% x 28% of the frame for the lettering.

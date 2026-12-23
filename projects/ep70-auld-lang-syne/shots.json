@@ -1,0 +1,4069 @@
+[
+ {
+  "title": "1 Hero cup and lead singer in frame 0; the bell calls",
+  "sort_order": 0,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 0,
+  "end_override": 3,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -2.2,
+     1.12,
+     -0.7
+    ],
+    "look": [
+     -0.85,
+     0.92,
+     -3.15
+    ],
+    "fov": 40,
+    "to": [
+     -2.2,
+     1.12,
+     -0.7
+    ],
+    "look2": [
+     -0.85,
+     0.92,
+     -3.15
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "2 The friends arrive with the twin cup",
+  "sort_order": 1,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 3,
+  "end_override": 7,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.25,
+     0.95,
+     -1.55
+    ],
+    "look": [
+     1.55,
+     0.8,
+     -5
+    ],
+    "fov": 40,
+    "to": [
+     1.25,
+     0.95,
+     -1.55
+    ],
+    "look2": [
+     1.55,
+     0.8,
+     -5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "3 The children meet; the same cup",
+  "sort_order": 2,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 7,
+  "end_override": 11,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.55,
+     0.88,
+     -0.95
+    ],
+    "look": [
+     0.6,
+     0.8,
+     -3.65
+    ],
+    "fov": 37,
+    "to": [
+     0.55,
+     0.88,
+     -0.95
+    ],
+    "look2": [
+     0.6,
+     0.8,
+     -3.65
+    ],
+    "fov2": 37
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "4 The old friends meet",
+  "sort_order": 3,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 11,
+  "end_override": 13.58,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.95,
+     1.05,
+     -1.95
+    ],
+    "look": [
+     1.98,
+     0.92,
+     -4.5
+    ],
+    "fov": 40,
+    "to": [
+     1.95,
+     1.05,
+     -1.95
+    ],
+    "look2": [
+     1.98,
+     0.92,
+     -4.5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "5 Singing starts; the lyric shows the old friends",
+  "sort_order": 4,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 13.58,
+  "end_override": 18.44,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.5,
+     0.85,
+     -1.7
+    ],
+    "look": [
+     0.6,
+     0.85,
+     -3.7
+    ],
+    "fov": 36,
+    "to": [
+     -0.5,
+     0.85,
+     -1.7
+    ],
+    "look2": [
+     0.6,
+     0.85,
+     -3.7
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "6 \"Never\": two friends say no",
+  "sort_order": 5,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 18.44,
+  "end_override": 21.76,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.68,
+     0.8,
+     -1.5
+    ],
+    "look": [
+     0.68,
+     0.78,
+     -3.64
+    ],
+    "fov": 26,
+    "to": [
+     0.68,
+     0.8,
+     -1.5
+    ],
+    "look2": [
+     0.68,
+     0.78,
+     -3.64
+    ],
+    "fov2": 26
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "7 Walk to the table, each at their own pace",
+  "sort_order": 6,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 21.76,
+  "end_override": 25.84,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.75,
+     0.98,
+     -0.35
+    ],
+    "look": [
+     0.5,
+     0.8,
+     -3.5
+    ],
+    "fov": 40,
+    "to": [
+     -1.75,
+     0.98,
+     -0.35
+    ],
+    "look2": [
+     0.5,
+     0.8,
+     -3.5
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "8 The two daisy cups together again",
+  "sort_order": 7,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 25.84,
+  "end_override": 29.56,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.74,
+     -0.35
+    ],
+    "look": [
+     -1,
+     0.72,
+     -2.7
+    ],
+    "fov": 36,
+    "to": [
+     -1,
+     0.74,
+     -0.35
+    ],
+    "look2": [
+     -1,
+     0.72,
+     -2.7
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "9 Chorus 1: everyone sings; \"my dear\"",
+  "sort_order": 8,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 29.56,
+  "end_override": 32.8,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.95,
+     0.9
+    ],
+    "look": [
+     -1,
+     0.8,
+     -2.9
+    ],
+    "fov": 40,
+    "to": [
+     -1,
+     0.95,
+     0.9
+    ],
+    "look2": [
+     -1,
+     0.8,
+     -2.9
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "10 The Swing is taught",
+  "sort_order": 9,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 32.8,
+  "end_override": 36.78,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.8,
+     0.2
+    ],
+    "look": [
+     -1,
+     0.65,
+     -2
+    ],
+    "fov": 36,
+    "to": [
+     -1,
+     0.8,
+     0.2
+    ],
+    "look2": [
+     -1,
+     0.65,
+     -2
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "11 The Offer is taught: Isla gives Rafi a cup",
+  "sort_order": 10,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 36.78,
+  "end_override": 40.64,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.78,
+     -0.1
+    ],
+    "look": [
+     -1,
+     0.68,
+     -1.95
+    ],
+    "fov": 30,
+    "to": [
+     -1,
+     0.78,
+     -0.1
+    ],
+    "look2": [
+     -1,
+     0.68,
+     -1.95
+    ],
+    "fov2": 30
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "12 The grannies copy the Offer",
+  "sort_order": 11,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 40.64,
+  "end_override": 44.12,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.8,
+     1.15,
+     -0.2
+    ],
+    "look": [
+     -0.75,
+     0.88,
+     -2.75
+    ],
+    "fov": 40,
+    "to": [
+     0.8,
+     1.15,
+     -0.2
+    ],
+    "look2": [
+     -0.75,
+     0.88,
+     -2.75
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "13 \"Your cup\"",
+  "sort_order": 12,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 44.12,
+  "end_override": 47.94,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.75,
+     0.98,
+     0.35
+    ],
+    "look": [
+     -0.85,
+     0.84,
+     -2.1
+    ],
+    "fov": 36,
+    "to": [
+     -0.75,
+     0.98,
+     0.35
+    ],
+    "look2": [
+     -0.85,
+     0.84,
+     -2.1
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "14 \"Mine\": the lead singer close",
+  "sort_order": 13,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 47.94,
+  "end_override": 51.12,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.46,
+     0.8,
+     -0.62
+    ],
+    "look": [
+     -1.52,
+     0.79,
+     -2.18
+    ],
+    "fov": 31,
+    "to": [
+     -1.47,
+     0.8,
+     -0.72
+    ],
+    "look2": [
+     -1.52,
+     0.79,
+     -2.18
+    ],
+    "fov2": 31
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "15 Other thread: the little one is given her cup",
+  "sort_order": 14,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 51.12,
+  "end_override": 55.46,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.1,
+     0.95,
+     -0.38
+    ],
+    "look": [
+     -0.1,
+     0.84,
+     -2.95
+    ],
+    "fov": 40,
+    "to": [
+     -0.1,
+     0.95,
+     -0.38
+    ],
+    "look2": [
+     -0.1,
+     0.84,
+     -2.95
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "16 First taste; the cocoa moustache",
+  "sort_order": 15,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 55.46,
+  "end_override": 58.64,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.5,
+     1,
+     -0.9
+    ],
+    "look": [
+     -0.15,
+     0.84,
+     -2.75
+    ],
+    "fov": 38,
+    "to": [
+     1.5,
+     1,
+     -0.9
+    ],
+    "look2": [
+     -0.15,
+     0.84,
+     -2.75
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "17 Chorus 2: the clink",
+  "sort_order": 16,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 58.64,
+  "end_override": 62.4,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.9,
+     -0.4
+    ],
+    "look": [
+     -1,
+     0.85,
+     -2.5
+    ],
+    "fov": 32,
+    "to": [
+     -1,
+     0.9,
+     -0.4
+    ],
+    "look2": [
+     -1,
+     0.85,
+     -2.5
+    ],
+    "fov2": 32
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "18 Other thread: Pip's clink is the puppy",
+  "sort_order": 17,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 62.4,
+  "end_override": 66.48,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.3,
+     0.5,
+     -0.9
+    ],
+    "look": [
+     0.6,
+     0.45,
+     -2.45
+    ],
+    "fov": 30,
+    "to": [
+     1.3,
+     0.5,
+     -0.9
+    ],
+    "look2": [
+     0.6,
+     0.45,
+     -2.45
+    ],
+    "fov2": 30
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "19 The toast: five cups up",
+  "sort_order": 18,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 66.48,
+  "end_override": 70.22,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     1.1,
+     1.1
+    ],
+    "look": [
+     -1,
+     0.95,
+     -2.7
+    ],
+    "fov": 40,
+    "to": [
+     -1,
+     1.1,
+     1.1
+    ],
+    "look2": [
+     -1,
+     0.95,
+     -2.7
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "20 Set off for the hill, each at their own pace",
+  "sort_order": 19,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 70.22,
+  "end_override": 75.6,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.6,
+     0.9,
+     -2
+    ],
+    "look": [
+     1.5,
+     0.8,
+     -2.4
+    ],
+    "fov": 42,
+    "to": [
+     5.6,
+     0.9,
+     -2
+    ],
+    "look2": [
+     1.5,
+     0.8,
+     -2.4
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "21 \"We two\" and the run on the hills",
+  "sort_order": 20,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 75.6,
+  "end_override": 79.48,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.95,
+     1.2,
+     -1.95
+    ],
+    "look": [
+     7.8,
+     1,
+     -5
+    ],
+    "fov": 44,
+    "to": [
+     7.95,
+     1.2,
+     -1.95
+    ],
+    "look2": [
+     7.8,
+     1,
+     -5
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "22 Pick the daisies, in full",
+  "sort_order": 21,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 79.48,
+  "end_override": 82.36,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.4,
+     0.98,
+     -2.75
+    ],
+    "look": [
+     7.42,
+     0.98,
+     -5.25
+    ],
+    "fov": 40,
+    "to": [
+     7.4,
+     0.98,
+     -2.75
+    ],
+    "look2": [
+     7.42,
+     0.98,
+     -5.25
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "23 Other thread: weary feet arrive",
+  "sort_order": 22,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 82.36,
+  "end_override": 87.12,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.1,
+     1.02,
+     -0.1
+    ],
+    "look": [
+     5.95,
+     0.74,
+     -3.4
+    ],
+    "fov": 42,
+    "to": [
+     6.1,
+     1.02,
+     -0.1
+    ],
+    "look2": [
+     5.95,
+     0.74,
+     -3.4
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "24 Daisies for the grannies",
+  "sort_order": 23,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 87.12,
+  "end_override": 90.32,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     5.8,
+     0.95,
+     -0.7
+    ],
+    "look": [
+     5.8,
+     0.76,
+     -3.4
+    ],
+    "fov": 40,
+    "to": [
+     5.8,
+     0.95,
+     -0.7
+    ],
+    "look2": [
+     5.8,
+     0.76,
+     -3.4
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "25 Chorus 3: the grannies remember",
+  "sort_order": 24,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 90.32,
+  "end_override": 94.06,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.9,
+     0.92,
+     -1.5
+    ],
+    "look": [
+     6,
+     0.88,
+     -3.4
+    ],
+    "fov": 34,
+    "to": [
+     6.9,
+     0.92,
+     -1.5
+    ],
+    "look2": [
+     6,
+     0.88,
+     -3.4
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "26 The Swing, seated: the grannies' turn",
+  "sort_order": 25,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 94.06,
+  "end_override": 97.82,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     4.2,
+     0.72,
+     -1.3
+    ],
+    "look": [
+     6,
+     0.72,
+     -3.3
+    ],
+    "fov": 40,
+    "to": [
+     4.2,
+     0.72,
+     -1.3
+    ],
+    "look2": [
+     6,
+     0.72,
+     -3.3
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "27 The Offer: Pip gives her cup to the tired granny",
+  "sort_order": 26,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 97.82,
+  "end_override": 102.5,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     6.95,
+     0.88,
+     -0.95
+    ],
+    "look": [
+     6.45,
+     0.74,
+     -3.3
+    ],
+    "fov": 38,
+    "to": [
+     6.95,
+     0.88,
+     -0.95
+    ],
+    "look2": [
+     6.45,
+     0.74,
+     -3.3
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "28 The stream is seen; the move is shown",
+  "sort_order": 27,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 102.5,
+  "end_override": 105.46,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     8.4,
+     0.95,
+     -1.3
+    ],
+    "look": [
+     6.4,
+     0.7,
+     -3.3
+    ],
+    "fov": 44,
+    "to": [
+     8.4,
+     0.95,
+     -1.3
+    ],
+    "look2": [
+     6.4,
+     0.7,
+     -3.3
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "29 Paddle in the stream",
+  "sort_order": 28,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 105.46,
+  "end_override": 109.24,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10,
+     0.8,
+     2.3
+    ],
+    "look": [
+     10,
+     0.55,
+     -0.5
+    ],
+    "fov": 44,
+    "to": [
+     10,
+     0.8,
+     2.3
+    ],
+    "look2": [
+     10,
+     0.55,
+     -0.5
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "30 The sun, and supper time",
+  "sort_order": 29,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 109.24,
+  "end_override": 112.82,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.9,
+     0.8,
+     1.6
+    ],
+    "look": [
+     8.65,
+     1.12,
+     -0.84
+    ],
+    "fov": 52,
+    "to": [
+     10.9,
+     0.8,
+     1.6
+    ],
+    "look2": [
+     8.65,
+     1.12,
+     -0.84
+    ],
+    "fov2": 52
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "31 \"Seas between us\": far apart across the water",
+  "sort_order": 30,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 112.82,
+  "end_override": 116.8,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     10.5,
+     0.6,
+     2.6
+    ],
+    "look": [
+     10.5,
+     0.6,
+     -0.4
+    ],
+    "fov": 50,
+    "to": [
+     10.5,
+     0.6,
+     2.6
+    ],
+    "look2": [
+     10.5,
+     0.6,
+     -0.4
+    ],
+    "fov2": 50
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "32 Other thread: Pip fills her cup; the friends close the gap",
+  "sort_order": 31,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 116.8,
+  "end_override": 120.34,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7.6,
+     0.5,
+     0.6
+    ],
+    "look": [
+     9,
+     0.45,
+     -1.1
+    ],
+    "fov": 40,
+    "to": [
+     7.6,
+     0.5,
+     0.6
+    ],
+    "look2": [
+     9,
+     0.45,
+     -1.1
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "33 Chorus 4: out of the water; big hand, little hand",
+  "sort_order": 32,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 120.34,
+  "end_override": 123.84,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     7,
+     0.85,
+     0.2
+    ],
+    "look": [
+     8.9,
+     0.6,
+     -1.2
+    ],
+    "fov": 42,
+    "to": [
+     7,
+     0.85,
+     0.2
+    ],
+    "look2": [
+     8.9,
+     0.6,
+     -1.2
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "34 Walk home; the lanterns wake one by one",
+  "sort_order": 33,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 123.84,
+  "end_override": 127.46,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.75,
+     0.98,
+     -1.75
+    ],
+    "look": [
+     5.3,
+     0.84,
+     -2.12
+    ],
+    "fov": 44,
+    "to": [
+     1.75,
+     0.98,
+     -1.75
+    ],
+    "look2": [
+     5.3,
+     0.84,
+     -2.12
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "35 The Offer: a cup of water for the puppy",
+  "sort_order": 34,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 127.46,
+  "end_override": 131.98,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     3.3,
+     0.55,
+     -0.3
+    ],
+    "look": [
+     3.8,
+     0.5,
+     -2.35
+    ],
+    "fov": 32,
+    "to": [
+     3.3,
+     0.55,
+     -0.3
+    ],
+    "look2": [
+     3.8,
+     0.5,
+     -2.35
+    ],
+    "fov2": 32
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "36 Lantern terrace revealed",
+  "sort_order": 35,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 131.98,
+  "end_override": 134.48,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.6,
+     1.05,
+     -0.5
+    ],
+    "look": [
+     -1,
+     0.95,
+     -2.9
+    ],
+    "fov": 42,
+    "to": [
+     1.6,
+     1.05,
+     -0.5
+    ],
+    "look2": [
+     -1,
+     0.95,
+     -2.9
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "37 The last two arrive; fireflies",
+  "sort_order": 36,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 134.48,
+  "end_override": 136.5,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -0.5,
+     0.8,
+     -0.6
+    ],
+    "look": [
+     1.6,
+     0.7,
+     -2.4
+    ],
+    "fov": 40,
+    "to": [
+     -0.5,
+     0.8,
+     -0.6
+    ],
+    "look2": [
+     1.6,
+     0.7,
+     -2.4
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "38 \"There's a hand\": the open hand",
+  "sort_order": 37,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 136.5,
+  "end_override": 140.6,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.92,
+     0.35
+    ],
+    "look": [
+     -1,
+     0.82,
+     -1.95
+    ],
+    "fov": 34,
+    "to": [
+     -1,
+     0.92,
+     0.35
+    ],
+    "look2": [
+     -1,
+     0.82,
+     -1.95
+    ],
+    "fov2": 34
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "39 \"Give me a hand\": the hands meet",
+  "sort_order": 38,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 140.6,
+  "end_override": 144.06,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.86,
+     -0.05
+    ],
+    "look": [
+     -1,
+     0.78,
+     -1.95
+    ],
+    "fov": 28,
+    "to": [
+     -1,
+     0.86,
+     -0.05
+    ],
+    "look2": [
+     -1,
+     0.78,
+     -1.95
+    ],
+    "fov2": 28
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "40 The good-will draught: everyone drinks together",
+  "sort_order": 39,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 144.06,
+  "end_override": 148.14,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     0.92,
+     -0.7
+    ],
+    "look": [
+     0.55,
+     0.76,
+     -3.3
+    ],
+    "fov": 42,
+    "to": [
+     2.2,
+     0.92,
+     -0.7
+    ],
+    "look2": [
+     0.55,
+     0.76,
+     -3.3
+    ],
+    "fov2": 42
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "41 Four moustaches",
+  "sort_order": 40,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 148.14,
+  "end_override": 151.56,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2,
+     0.95,
+     -0.95
+    ],
+    "look": [
+     0.5,
+     0.82,
+     -3.15
+    ],
+    "fov": 40,
+    "to": [
+     2,
+     0.95,
+     -0.95
+    ],
+    "look2": [
+     0.5,
+     0.82,
+     -3.15
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "42 Chorus 5: the line forms",
+  "sort_order": 41,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 151.56,
+  "end_override": 155.5,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1.6,
+     0.95,
+     -0.2
+    ],
+    "look": [
+     0.9,
+     0.82,
+     -2.95
+    ],
+    "fov": 44,
+    "to": [
+     -1.6,
+     0.95,
+     -0.2
+    ],
+    "look2": [
+     0.9,
+     0.82,
+     -2.95
+    ],
+    "fov2": 44
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "43 Payoff: five hands joined, the Swing",
+  "sort_order": 42,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 155.5,
+  "end_override": 160.8,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.2,
+     1.05,
+     1.1
+    ],
+    "look": [
+     1.2,
+     0.85,
+     -3
+    ],
+    "fov": 40,
+    "to": [
+     1.2,
+     1.05,
+     1.1
+    ],
+    "look2": [
+     1.2,
+     0.85,
+     -3
+    ],
+    "fov2": 40
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "44 Payoff: the five daisy cups together",
+  "sort_order": 43,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 160.8,
+  "end_override": 165.8,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     -1,
+     0.98,
+     -1.2
+    ],
+    "look": [
+     -0.99,
+     0.5,
+     -2.62
+    ],
+    "fov": 32,
+    "to": [
+     -1,
+     0.98,
+     -1.2
+    ],
+    "look2": [
+     -0.99,
+     0.5,
+     -2.62
+    ],
+    "fov2": 32
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "45 The big finish: hands high",
+  "sort_order": 44,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 165.8,
+  "end_override": 171,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     0.8,
+     0.2
+    ],
+    "look": [
+     1.28,
+     1,
+     -3
+    ],
+    "fov": 43,
+    "to": [
+     2.02,
+     0.8,
+     -0.31
+    ],
+    "look2": [
+     1.28,
+     1,
+     -3
+    ],
+    "fov2": 43
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "46 Walk to the gate together",
+  "sort_order": 45,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 171,
+  "end_override": 176,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.85,
+     1.22,
+     -7.3
+    ],
+    "look": [
+     1.8,
+     0.84,
+     -3.6
+    ],
+    "fov": 38,
+    "to": [
+     1.85,
+     1.22,
+     -7.3
+    ],
+    "look2": [
+     1.8,
+     0.84,
+     -3.6
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "47 The children's goodbye",
+  "sort_order": 46,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 176,
+  "end_override": 179.5,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     2.2,
+     0.8,
+     -1.9
+    ],
+    "look": [
+     2.2,
+     0.66,
+     -4.45
+    ],
+    "fov": 36,
+    "to": [
+     2.2,
+     0.8,
+     -1.9
+    ],
+    "look2": [
+     2.2,
+     0.66,
+     -4.45
+    ],
+    "fov2": 36
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "48 The leavers wave from the gate",
+  "sort_order": 47,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 179.5,
+  "end_override": 183.5,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     1.5,
+     0.95,
+     -3.2
+    ],
+    "look": [
+     1.6,
+     0.85,
+     -6.3
+    ],
+    "fov": 38,
+    "to": [
+     1.5,
+     0.95,
+     -3.2
+    ],
+    "look2": [
+     1.6,
+     0.85,
+     -6.3
+    ],
+    "fov2": 38
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ },
+ {
+  "title": "49 Final hold: home, and the cups stay together",
+  "sort_order": 48,
+  "start_line": null,
+  "end_line": null,
+  "start_override": 183.5,
+  "end_override": 187.52,
+  "setting": {
+   "auld70": true,
+   "motionVersion": "v2",
+   "motionKey": "ep70-auld-lang-syne"
+  },
+  "actors": [],
+  "camera": {
+   "toy": {
+    "from": [
+     0.45,
+     1.3,
+     -8
+    ],
+    "look": [
+     1.55,
+     0.92,
+     -5.5
+    ],
+    "fov": 37,
+    "to": [
+     0.45,
+     1.3,
+     -8
+    ],
+    "look2": [
+     1.55,
+     0.92,
+     -5.5
+    ],
+    "fov2": 37
+   },
+   "dof": 0.6,
+   "transition": "cut"
+  },
+  "lighting": {
+   "preset": "day",
+   "cine": {
+    "hemi": {
+     "sky": "#DCE8FF",
+     "ground": "#A8B090",
+     "i": 0.95
+    },
+    "sun": {
+     "color": "#FFFFFF",
+     "i": 2.1,
+     "pos": [
+      -5,
+      9,
+      7
+     ]
+    },
+    "rim": {
+     "color": "#F4F8FF",
+     "i": 0.7
+    },
+    "env": 0.35,
+    "bg": "#BFD8F4"
+   },
+   "grade": {
+    "exposure": 1.02,
+    "sat": 1.1,
+    "contrast": 1.04,
+    "temp": 0,
+    "shadows": "#000000",
+    "highlights": "#ffffff",
+    "vignette": 0.16,
+    "bloom": 0.34,
+    "threshold": 0.84
+   },
+   "hq": {
+    "ao": 0.45,
+    "aoR": 0.3,
+    "env": false
+   }
+  }
+ }
+]

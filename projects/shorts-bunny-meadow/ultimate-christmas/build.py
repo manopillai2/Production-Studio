@@ -22,9 +22,9 @@ for i,x in enumerate(segs):
     inp+=['-ss',x['ss'],'-t',x['L'],'-i',SRC]
     fo=(TAIL-.1) if i==2 else .3
     f.append(f"[{i}:a]afade=t=in:d={.02 if i==0 else .12},afade=t=out:st={x['L']-fo:.3f}:d={fo:.3f}:curve={'qsin' if i==2 else 'tri'},adelay={int(x['at']*1000)}:all=1[a{i}]")
-f.append(f"[a0][a1][a2]amix=3:normalize=0:duration=longest,apad,atrim=0:{D:.4f}[m]"); wav=f'{WORK}/a{sid}.wav'
+f.append(f"[a0][a1][a2]amix=3:normalize=0:duration=longest,apad=whole_dur={D:.4f}[m]"); wav=f'{WORK}/a{sid}.wav'
 if not STILL:
-    ff(*inp,'-filter_complex',';'.join(f),'-map','[m]','-ar',48000,'-ac',2,wav)
+    ff(*inp,'-filter_complex',';'.join(f),'-map','[m]','-ar',48000,'-ac',2,'-t',f'{D:.4f}',wav)
     r=sp.run(['ffmpeg','-nostdin','-hide_banner','-i',wav,'-af','loudnorm=I=-14:TP=-2:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
     m=json.loads(r[r.rindex('{'):r.rindex('}')+1])
     LN=f"loudnorm=I=-14:TP=-2:LRA=20:linear=true:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}"

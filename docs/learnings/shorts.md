@@ -175,3 +175,9 @@ Rules: `docs/standards/SHORTS-STANDARDS.md`. Workflow: `.claude/skills/make-shor
 - **Length follows the interesting part (user, 22 Dec 2026):** no fixed 15-30 s; Shorts differ in length and keep the whole interesting portion (a verse, a build, a countdown). Ep 67 Short 4 was extended at the front by 2.2 s (129.7-149.96, 20.3 s) so the toy-house walk and build is in; the old cut is in `ep67-preview/superseded/`. SHORTS-STANDARDS section 1 changed.
 
 - **Ep 69 Short 4 v2 (user: "Thursday shorts need rework as the board not visible").** Cause: autoframe aimed every shot at the children; in the THURSDAY sign close-up a child's head at the film's left edge (x 0.16) became the aim, so the 9:16 window (0.316 of the width at zoom 1) missed the sign. Rule: a shot whose subject is an object (day sign, bloom, payoff) frames that object, projected from its real position (sign: edges ±0.6 width, bottom and top; bloom: ±0.12 m), never the people in it. autoframe-ep69.mjs now does this; the Thursday sign is centred at zoom 0.81.
+
+## Playlist Shorts from a compilation (22 Dec 2026, Ultimate Christmas; user's format, awaiting feedback)
+- User's brief: one best picture per Short, all songs listed with numbers, 2-3 songs at about 5-6 s each (length free), mild ending, fresh start, "full playlist on our YouTube channel" at the end. Tool: `projects/shorts-bunny-meadow/ultimate-christmas/build.py` + `shorts.json` (picture time and crop, clip times); no engine render, about 20 s per preview.
+- Clips use whole sung phrases (5-11 s). Put the song whose phrase is followed by a rest last: the 3.6 s fade under the end message then covers mostly music. A rest under 3 s lets the next line start under the fade (Shorts 2 and 4).
+- Crop the 4K frame above y 0.85-0.90 to leave out the burned captions and logo.
+- ffmpeg `apad` without a length, followed by `atrim`, hung one of five runs: use `apad=whole_dur=` and `-t`.

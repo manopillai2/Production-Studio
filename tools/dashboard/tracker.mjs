@@ -3,8 +3,8 @@
 // Never writes RHYME-STATUS.md, and never uploads or schedules anything on YouTube.
 import fs from 'node:fs';
 import path from 'node:path';
+import { filmResolver, shortFilms } from './catalog.mjs';
 
-const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, '');
 const dirs = (p) => { try { return fs.readdirSync(p, { withFileTypes: true }); } catch { return []; } };
 const isDirAt = (base, e) => e.isDirectory() || (e.isSymbolicLink() && !!fs.statSync(path.join(base, e.name), { throwIfNoEntry: false })?.isDirectory()); // OneDrive shows moved folders as reparse points
 const read = (p) => { try { return fs.readFileSync(p, 'utf8'); } catch { return ''; } };
@@ -26,32 +26,20 @@ export function makeTracker(ROOT) {
     const film = (key, name) => { if (!films.has(key)) films.set(key, { key, name, shorts: new Map() }); return films.get(key); };
     const short = (f, id) => { if (!f.shorts.has(id)) f.shorts.set(id, { id }); return f.shorts.get(id); };
 
-    // 1. register S rows (your words)
-    for (const line of read(path.join(ROOT, 'registry', 'RHYME-STATUS.md')).split(/\r?\n/)) {
-      if (!/^\|\s*S\d+\s*\|/.test(line)) continue;
-      const c = line.trim().replace(/^\||\|$/g, '').split('|').map((x) => x.trim());
-      const m = (c[1] || '').match(/^(.*?):\s*Short\s+(\d+),?\s*(.*)$/i); if (!m) continue;
-      const f = film(norm(m[1]), m[1]); const s = short(f, +m[2]);
-      s.name = m[3]; s.regStatus = c[5] || ''; s.remarks = c[6] || '';
-    }
-    // 2. Shorts specs (planned or rendered), latest version of each film
-    const specs = dirs(SHP).filter((e) => /^shorts(-v\d+|-ep\d+)?\.json$/.test(e.name))
-      .map((e) => { try { return { v: +(e.name.match(/-v(\d+)/)?.[1] || 1), j: JSON.parse(read(path.join(SHP, e.name))) }; } catch { return null; } })
-      .filter(Boolean).sort((a, b) => a.v - b.v);
-    const slugOf = new Map();
-    for (const { j } of specs) {
-      const key = norm(j.film); slugOf.set(key, j.film);
-      const f = film(key, j.film.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()));
-      for (const x of j.shorts || []) { const s = short(f, x.id); s.name ||= x.title; }
+    // 1. register S rows, 2. plans and folders: the shared list used by every tab
+    const rk = filmResolver(ROOT), slugOf = new Map();
+    for (const F of shortFilms(ROOT)) {
+      const f = film(F.key, F.name); slugOf.set(F.key, F);
+      for (const x of F.shorts) { const s = short(f, x.id); s.sid = x.reg?.sid || null; s.name = x.reg?.name || x.title; s.regStatus = x.reg?.status || ''; s.remarks = x.reg?.remarks || ''; }
     }
     // 3. files on disk: upload folders first, then final / preview renders
     // upload packages live in storage/media/shorts/final/<Rhyme>/ and storage/media/shorts/preview/<Rhyme>/ (split 16 Dec 2026); the old flat place is still read
-    const PACKS = ['final', 'preview', ''].flatMap((stage) => dirs(path.join(SHM, stage)).filter((e) => isDirAt(path.join(SHM, stage), e) && /[ A-Z]/.test(e.name)).map((e) => ({ d: e, base: path.join(SHM, stage), stage })));
+    const PACKS = ['final', 'preview', ''].flatMap((stage) => dirs(path.join(SHM, stage)).filter((e) => isDirAt(path.join(SHM, stage), e) && /[ A-Z]/.test(e.name) && !/superseded/i.test(e.name)).map((e) => ({ d: e, base: path.join(SHM, stage), stage })));
     for (const { d, base, stage } of PACKS) {
-      const f = film(norm(d.name), d.name);
+      const f = film(rk(d.name), d.name);
       for (const sd of dirs(path.join(base, d.name))) {
         const m = sd.name.match(/^Short (\d+) - (.+)$/); if (!m || !isDirAt(path.join(base, d.name), sd)) continue;
-        const s = short(f, +m[1]), dir = path.join(base, d.name, sd.name), fl = dirs(dir).map((e) => e.name);
+        const s = short(f, +m[1]); if (s.folder) continue; const dir = path.join(base, d.name, sd.name), fl = dirs(dir).map((e) => e.name);
         s.name ||= m[2]; s.folder = rel(dir);
         const vid = fl.find((n) => /\.mp4$/i.test(n) && !/share copy/i.test(n)); if (vid) { s.video = rel(path.join(dir, vid)); s.file = stage === 'preview' ? 'PREVIEW ONLY' : 'READY TO UPLOAD'; }
         const th = fl.find((n) => /thumbnail\.jpe?g$/i.test(n)); if (th) s.thumb = rel(path.join(dir, th));
@@ -63,7 +51,7 @@ export function makeTracker(ROOT) {
         }
       }
     }
-    for (const [key, slug] of slugOf) {
+    for (const [key, { media: slug }] of slugOf) {
       const f = films.get(key);
       const subs = dirs(path.join(SHM, slug)).filter((e) => e.isDirectory() && /(final|preview)/i.test(e.name) && !/share|superseded/i.test(e.name))
         .map((e) => e.name).sort((a, b) => (/final/i.test(b) ? 1 : 0) - (/final/i.test(a) ? 1 : 0));
@@ -77,7 +65,7 @@ export function makeTracker(ROOT) {
     }
 
     const draftOf = new Map(); // no notepad yet: the film's METADATA.md holds the draft titles and tags
-    for (const [key, slug] of slugOf) { const p = path.join(SHP, slug, 'METADATA.md'); if (fs.existsSync(p)) draftOf.set(key, rel(p)); }
+    for (const [key, { work: slug }] of slugOf) { const p = path.join(SHP, slug, 'METADATA.md'); if (fs.existsSync(p)) draftOf.set(key, rel(p)); }
 
     const mine = saved().items, out = [];
     for (const f of films.values()) {
@@ -85,7 +73,7 @@ export function makeTracker(ROOT) {
         const key = f.key + '|' + s.id, t = mine[key] || {};
         const rs = s.regStatus || '';
         const regState = /(uploaded|published|completed)/i.test(rs) && !/not (yet )?(published|uploaded)/i.test(rs) ? 'published' : 'unpublished';
-        out.push({ key, film: f.name, id: s.id, name: s.name || 'Short ' + s.id, title: s.title || '', order: s.order || null,
+        out.push({ key, sid: s.sid || null, film: f.name, id: s.id, name: s.name || 'Short ' + s.id, title: s.title || '', order: s.order || null,
           file: s.file || 'NOT RENDERED', video: s.video || null, thumb: s.thumb || null, folder: s.folder || null, notepad: s.notepad || null, draft: !s.notepad && draftOf.has(f.key) ? draftOf.get(f.key) : null,
           state: t.state || regState, from: t.state ? 'tracker' : rs ? 'register' : 'default',
           date: t.date || '', time: t.time || '', url: t.url || '', note: t.note || '', register: rs, remarks: s.remarks || '' });
@@ -113,7 +101,7 @@ export function makeTracker(ROOT) {
     fs.renameSync(tmp, FILE);
   }
 
-  return function handle(req, res) {
+  return Object.assign(function handle(req, res) {
     if (req.url.startsWith('/api/notepad?')) { // the text file of one Short, chosen by key, never by path
       try {
         const key = new URL(req.url, 'http://x').searchParams.get('k'), x = items().find((i) => i.key === key), file = x && (x.notepad || x.draft);
@@ -131,5 +119,5 @@ export function makeTracker(ROOT) {
       req.on('data', (c) => { body += c; if (body.length > 200000) req.destroy(); });
       req.on('end', () => { try { save(JSON.parse(body).items || []); send(200, { items: items() }); } catch (e) { send(400, { error: e.message }); } });
     } catch (e) { send(500, { error: e.message }); }
-  };
+  }, { items });
 }

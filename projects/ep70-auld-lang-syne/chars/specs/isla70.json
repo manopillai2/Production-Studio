@@ -1,0 +1,101 @@
+{
+ "name": "isla70",
+ "label": "isla70",
+ "height": 1.12,
+ "headRatio": 0.345,
+ "build": 0.9,
+ "hair": "none",
+ "sleeves": "long",
+ "headWide": 1.05,
+ "headDeep": 1.0,
+ "eyeLow": 0.12,
+ "eyeGap": 0.385,
+ "irisK": 1.12,
+ "glintK": 1.5,
+ "lashK": 0.8,
+ "cheekK": 1.15,
+ "cheekY": -0.46,
+ "cheekX": 0.6,
+ "blush": 1.3,
+ "noseY": -0.4,
+ "noseK": 0.72,
+ "mouthY": -0.62,
+ "mouthK": 1.0,
+ "restSmile": 0.12,
+ "limbK": 1.08,
+ "earK": 1.12,
+ "colors": {
+  "skin": "#f6cdae",
+  "noseSkin": "#efb99a",
+  "hair": "#b8512a",
+  "brow": "#a5502c",
+  "eyes": "#4f9a5a",
+  "top": "#4f7fd0",
+  "bottom": "#4f7fd0",
+  "shoes": "#d32f35",
+  "accent": "#ffd23f",
+  "lips": "#d8736c",
+  "cheek": "#f2857c",
+  "lash": "#5a2e1c",
+  "hairL": "#d06a3a",
+  "hairD": "#98401f"
+ },
+ "v2": {
+  "kind": "isla70",
+  "freckles": [
+   [
+    0.28,
+    -0.3,
+    0.022
+   ],
+   [
+    0.37,
+    -0.27,
+    0.02
+   ],
+   [
+    0.34,
+    -0.36,
+    0.018
+   ],
+   [
+    -0.28,
+    -0.3,
+    0.022
+   ],
+   [
+    -0.37,
+    -0.27,
+    0.02
+   ],
+   [
+    -0.34,
+    -0.36,
+    0.018
+   ]
+  ],
+  "handChub": 1.5
+ },
+ "eyeSize": 1.1,
+ "eyeW": 1.0,
+ "eyeH": 1.0,
+ "eyeTop": 1.0,
+ "eyeBot": 1.0,
+ "eyeTilt": 0.0,
+ "lashWing": 0.0,
+ "wideK": 1.0,
+ "squintK": 1.0,
+ "teeth": "none",
+ "restOpen": [
+  0.0,
+  0.0
+ ],
+ "restSmileL": 0.08,
+ "restSmileR": 0.08,
+ "smileK": 0.74,
+ "smileOpen": 0.0,
+ "browK": 1.0,
+ "browThick": 0.022,
+ "browArch": 0.1,
+ "cheekPuff": true
+}

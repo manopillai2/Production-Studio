@@ -268,6 +268,14 @@ export function drawNumberBadge(ctx, w, h, t, cues, o = {}) { // o: { cx, cy, r 
   ctx.restore();
 }
 
+// Opt-in per film (ep 70): the title and the greeting stand smaller in a free corner, because faces fill the middle of those shots.
+// [centre x, top y, scale] as shares of the frame; films not listed keep the standard centred card.
+const CARD_CORNER = [[/^auld lang syne$/i, { title: [0.825, 0.03, 0.62], end: [0.825, 0.03, 0.54] }]];
+function cornerCard(ctx, w, h, name, kind, draw) {
+  const c = CARD_CORNER.find(([re]) => re.test(name))?.[1]?.[kind]; if (!c) return draw();
+  const [cx, top, k] = c; ctx.save(); ctx.translate(w * (cx - 0.5 * k), h * (top - 0.05 * k)); ctx.scale(k, k); draw(); ctx.restore();
+}
+
 /**
  * Draw everything that sits on top of the 3D picture at song time t.
  * opts: { lines (timed lyric lines), look (project look), title, channel: {name, colors, caption_style}, duration }
@@ -283,12 +291,12 @@ export function drawOverlay(ctx, w, h, t, { lines = [], look = {}, title = '', c
   // Title card over the instrumental intro (or a short banner if the singing starts right away).
   if (look.title_card !== false && (look.title_text || title)) {
     const T = Math.min(Number(look.title_seconds) || 5, first); // a concise title when the project asks for it
-    if (T >= 1.2 && t < T) (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors });
+    if (T >= 1.2 && t < T) cornerCard(ctx, w, h, look.title_text || title, 'title', () => (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { text: look.title_text || title, sub: channel.name, k: t, out: (t - (T - 0.45)) / 0.45, colors }));
   }
   // End card over the instrumental outro.
   const endAt = Number(look.end_seconds) > 0 ? Math.max(last + 0.15, duration - Number(look.end_seconds)) : last + 0.15;
   if (look.end_card !== false && duration && duration - last >= 1.2 && t > endAt) {
-    (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { greeting: true, text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - endAt, out: (t - (duration - 0.6)) / 0.6, colors });
+    cornerCard(ctx, w, h, look.title_text || title, 'end', () => (look.lettering === 'brand' ? brandCard : card)(ctx, w, h, { greeting: true, text: look.end_text || 'Bye-bye! Sing again soon!', sub: channel.name, k: t - endAt, out: (t - (duration - 0.6)) / 0.6, colors }));
   }
   const line = captionAt(timed, t);
   if (line) drawCaption(ctx, line.text, w, h, { style: channel.caption_style, karaoke: look.karaoke !== false, progress: (t - line.start) / Math.max(0.1, line.end - line.start), highlight: colors.accent || '#FFD23F' });

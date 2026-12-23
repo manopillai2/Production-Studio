@@ -1069,3 +1069,61 @@ Tags: plan, assets, build, check.
 - **EP69-L05 Camera first, then scenery.** Fix the performance positions and camera paths before placing decor. Check visibility over the WHOLE shot (not the first frame) against other characters, flowers, bushes, trees, furniture, railings, doors, foreground decor and held objects. Faces, hands and the teaching action come first. No large empty sky or ground, no backs to the lens, no accidental extreme close-ups. Tool: the sightline check and CAM-04.
 - **EP69-L06 Natural world, Bunny Meadow colours.** About 40-50% naturalistic environment styling where it fits, with the bright palette kept: flowers grow out of soil, plants have stems, leaves, petals that are attached; no spheres for trees or bushes, no repeated primitive shapes; decor density controlled, the performance area clear. The ep 69 flower bloom (bud to layered bloom, timed to the habit) is the reusable reference for growth moments.
 - **EP69-L07 Hero assets get hero quality.** Rank assets by story role. Hero assets (teddy, toys, balls, flowers, toothbrushes, watering cans, food, cups, learning boards) need a recognisable silhouette, detail, right proportions, believable material and stable interaction; distant decor can stay simple. Plan: list the hero assets; assets: build and check them before animating (CAST-05).
+
+## Ep 71 sample (22 Dec 2026)
+- **EP71-L01 A lens square to a building shows only wall.** An 11.7 m facade 6.9 m behind the group filled the whole frame (no sky, trees or snow). Rule: for an outdoor group shot compute the angle from the lens to the building's corner; keep it inside the frame's edge by turning the lens 20-40 deg.
+- **EP71-L02 A turned head with a bob hides the face.** Gaze targets at a neighbour turned heads 57-103 deg from the lens. Rule: give glances as body-relative angles so the face stays within 45 deg of the lens (about 70 only for a short hand-over); measure with a probe before rendering.
+- **EP71-L03 Hanging ropes near a ceiling throw stray shadows on the wall.** Turn castShadow off for decor above the frame.
+- **EP71-L04 A puppy with missing legs was a NaN, not a bad model.** `Farm62Animal.js` pose62 asks `ground(x, z)` for each lifted foot without a z; on a real ground function that is NaN, all lower leg and paw bones become NaN and vanish (a flat test ground `() => 0` hides it). Rule: wrap `ground` before `poseDog` (Deck71.js Pup, Auld70Tam.js), and before any sample check that every bone of every animal is finite on the film's own ground, over the whole song, plus paw-to-floor gap (`projects/ep71-deck-the-halls-new-year/pawgap.mjs`). Sitting also needed the body 3.3 cm lower (front legs out of reach).
+- **EP71-L05 Rich house look (user asked for it for this film).** Built in code: striped damask, ivory panels with gold beading, parquet, marble hearth, large carpet, chandeliers, dressed tree, velvet and gold clothes; outside pale stone mansion, columns, lit windows, red carpet, fountain, sleigh. One shared gold material (metalness 0.62, roughness 0.27, small warm emissive) keeps gold bright under white light. Pattern scale: one wallpaper tile about 0.95 m; at 2 m it read as single big leaves.
+
+## Ep 70 sample feedback (user, 22 Dec 2026)
+Tags: assets, build.
+- A hedge beside a gate reads as an unfinished fence: a home gets one unbroken picket fence, wall to gate to corner, with a finished end. A daisy is separate petals with a raised button, never a disc; no round clover balls on a lawn. A path carries the whole walking group (1.5 m or more). Distant life (one kiosk, two shops, a small park, 17 m away) is welcome at about 5% more, not a fuller frame.
+- Same round: "a great work" for petalled daisies; the user wants that level for EVERY plant and surface in frame. If one flower kind has real petals, all kinds need them (also window boxes), with leafed stems; grass is thin bent blades with light tips, not cones; paving is irregular worn stones with earth joints, not a ring pattern of polygons.
+- Fix shared faults across sessions at once: when two running films use the same asset, send the cause and the fix to the other session (user, 22 Dec 2026).
+
+## Ep 71 (Deck the Halls, New Year Edition), 22 Dec 2026
+- **People watching a fire at the back wall turn their backs to the lens** (measured 100-129 degrees). Fan them out, put the lens beside the fire, and let them look at a point in front of it: 20-60 degrees.
+- **A chest that opens needs a clear side**: nobody sits between it and the lens; one kneels at the side, one sits opposite, one stands behind.
+- **A ray test also hits walls that are only hidden for the camera**: check `visible` before moving a camera.
+- **Midnight must be seen outside (user, v1 feedback)**: an indoor clock at 12 is not enough. One clear night picture (moon, stars, lit windows) right after the count, the moon sets, then the SAME frame at sunrise; start the sun hidden behind the hills.
+- **The greeting of the day also belongs on a framed card** that somebody shows (user, v1 feedback).
+- **A star field from golden-ratio steps in both directions makes visible lines**: use hashed positions.
+
+## Ep 70 v2: clearance over the whole film (22 Dec 2026)
+- The gate leaf (shot 7) and a bench added after the sample (shot 34) stood in walking paths that had been fine before. After ANY new set piece run a scan of bodies, knees and hands against every fence, leaf, bench, pole and table over the whole song (projects/ep70-auld-lang-syne/clear.mjs, 4 parts in parallel, under 2 minutes).
+- A fence seen from one side only "disappears" when the lens turns: build a garden fence on all sides that any lens can see.
+- Look behind the heads for far props in a strong colour (an orange slide behind the puppy's head read as a fault of the dog).
+- Run the lens-near scan before the preview render: a lamp 10 cm in front of the lens covered a corner of shot 23; the body, hand and face checks did not see it (projects/ep70-auld-lang-syne/block.mjs, under a minute in 4 parts).
+
+## Ep 70 director lessons (22 Dec 2026, from the feedback on v1; the film is not approved yet)
+Tags: plan. Write each into the plan as a checkable line.
+1. **One acting table for the whole film:** person by shot, with action, hands, look, start time. No two equal cells in a column, except a dance, toast or joined line. (User: "a general movement should be unique to each other, because that's how the human nature is".)
+2. **Views list:** place, lens side, people, action per shot. A view that returns needs a new angle or a new event. Shots 9, 16, 19, 40 and 41 all showed the group behind the table; the user named 41 as repetitive.
+3. **Use a prop in a new way when its scene returns:** not the cup handed over again, but the pot carried to someone and tea poured.
+4. **Opening with guests:** the hosts notice them from far down the lane, wave, and the guests wave back.
+5. **One heard voice, one singing mouth,** choruses too; every listener gets an own reaction.
+6. **Nobody half hidden** behind a gate, fence or another person: give each person in the group a free column of the picture, also while walking.
+7. **Set list before routes:** benches, lamps and gate leaves are placed in the plan with the routes and lenses drawn around them. A bench added later stood in a path; a lamp stood at a lens.
+
+## Ep 71 v3: a lively, colourful, realistic winter world (user on v2, 22 Dec 2026: "the outer world is very calm and silent ... make the tree more colorful ... more realistic")
+- v2 had one cone-tier fir, flat snow, box houses and nobody outside. v3 (`Deck71World.js`): alpha-cut fir boughs with snow painted in the texture (channel G) and a colour per tree, golden / red / pink / lilac crowns, lights and baubles, photo snow normal map, cottages with smoke, two ponds with skaters, horse sleigh, sledge, balloons, birds, mountains without fog, noise clouds.
+- Too much snow on the boughs reads as grey-white: about 30 % of the snow patches is enough for a clear green.
+- Mountains in scene fog take the horizon colour and look like pale spikes: fog off, own blue haze, broad ridges.
+- Keep the path of sun and moon free of tall trees and towers. Cameras that look at the house see little of the village: give the free shots a side angle.
+- `Animal62` calls `ground(x)` without z for lifted feet: always guard (NaN = missing legs; puppy in sample 2, horse here).
+- Verdict of the user: open.
+- `still.mjs` switches depth of field off, the film does not (`camera.dof` 0.6): the new village came out soft in the wide shots of preview v3. Rule: set dof 0 on shots whose subject is the landscape, and take the last stills with the film's own dof.
+
+## Ep 70 director playbook (user, 22 Dec 2026: "great job", v3 approved for 4K)
+Tags: plan. 4 samples, then 3 previews. What the rounds corrected, as plan items; the detail is in "Ep 70 director lessons" above.
+1. Acting table: one row per person, one cell per section, no equal cells in a column except in a dance or a toast.
+2. The singer map follows the voices of the song: one voice, one singing mouth, in the choruses too.
+3. Views list sorted by place: no view returns without a new angle or a new event (the teapot carried and poured replaced a repeated table shot).
+4. Arrival: the hosts see the guests from afar, wave and welcome them.
+5. Object ledger: for every cup, flower or pot, who holds it in every shot, in WHICH hand, where it is put down. The hand that holds a friend never holds a prop.
+6. Farewell: a wave, a lean, a hand on the heart, then a fade of the picture while the song ends.
+7. First and last shot leave a free top corner for the title and the greeting.
+8. Pets: complete body, short legs in proportion, shown close in the sample.
+9. Liked, keep as the default: natural daisies with real petals, thin bent grass, worn stones, closed white fence, small far shops, day turning to lantern evening.

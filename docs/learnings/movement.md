@@ -636,3 +636,60 @@ Tags: build, check, rework (plan for spacing and furniture sizes).
 - **EP69-L08 Objects always have an owner.** Approach, contact, grip, lift, carry, place, release, withdraw. No teleporting, unsupported floating, wrong parent, sudden rotation or passing through a body; the world pose is kept when the owner changes. Check: hand-to-object gap at grab and release, object height over its support.
 - **EP69-L09 Furniture is sized from the measured cast.** Measure the children first (hips, knees, elbows, reach), then build seats, tables, basins, beds, pillows and blankets: seat height, knee room, table top under the elbows, reach distance, basin rim under the elbow, mattress and pillow contact, blanket clearance. Never let a body pass into furniture to hide a wrong size.
 - **EP69-L10 Sleeping is a supported pose.** Head on the pillow, shoulders and torso reclined, the comforter following the body (no triangle or tent shapes), teddy resting on something, hands relaxed. Never sleep upright or inside the bedding.
+
+## Ep 70 sample round (22 Dec 2026)
+Tags: build, check.
+- Cups on authored world paths with the hands solved onto them (skills/friends70.js `cupGoal`) never jump between owners; hand-to-cup 0-4 cm. The children's reach is only 0.40 m: put the thing within 3-12 cm of the table rim and add 25-30 deg of lean before touching the cup path.
+- A look at a friend with a full head turn (over about 45 deg off the lens) shows only a bob haircut. In singing or group shots give glances as a fixed yaw of 18-26 deg, or aim at a point between the friend and the lens.
+- Joined hands of a tall adult and a toddler: with the grip shared by arm length it sits in front of the toddler's face. Use `share` 0.42 and 0.62 m between them.
+- Two people walking behind two adults disappear: give each pair its own bearing from the lens (7 deg or more apart at the walking distance), not just its own lane.
+- Raised arms and flowers held "up" cover the face: hand at least 0.68 arm length out to the side.
+- `facecheck.mjs` (ep 70 folder) measures hands, cups, flowers and other heads over each face on screen; run it before the first sample render, it would have caught 4 of the 7 faults seen on the sheet.
+- White pictures on a cream word card cannot be read: a light blue panel behind them.
+- After a text edit of a CRLF file from Python the whole file shows as changed: write bytes back with the original line ends (SceneEngine.js).
+
+## Ep 70: legless animal (22 Dec 2026)
+Tags: build, check.
+- `Farm62Animal.js` pose62 calls `foot(leg, dz)` without its z, so `ground(x, z)` gets NaN; a real terrain function returns NaN, all 12 leg bones become NaN and the graphics card silently drops the legs (the user saw "no legs"). A flat test ground hides it. The shared file is used by delivered films and stays as it is: a new film wraps `ground` (see Auld70Tam.js). Check EVERY rig in the film (animals too) for non-finite bones on the REAL ground, and every mesh for an empty geometry (`mergeGeometries` returns null when indexed and non-indexed parts are mixed: all daisies vanished without an error). Both are in ep 70 `smoke.mjs`.
+
+## Ep 71 (Deck the Halls, New Year Edition), 22 Dec 2026
+- **Putting on a hat with short arms and a big head**: no palm reaches the crown. Hold the hat before the chest, raise it above the brow, then a short toss (0.28 s) while the body leans and the head nods (`hatPath`, `twoSides` in `skills/holly71.js`). Measured: palms within 4.6 cm of the brim while lifting.
+- **Full film around approved sample shots**: keep the approved windows on their own scenes, walks and jobs and play a separate score between them (`Deck71Score.js`). Dump all joints in the approved windows with the old and the new engine and compare; this found unwanted overlaps (an extra clap by Grandpa, a puppy cue, a gaze target); what remains is the first 0.3 s of a head turn after some cuts.
+- **Walks after a cut** start 0.45 s before the cut, so nobody starts from a stand.
+
+## Ep 71 v1 feedback (22 Dec 2026): "the hands of that red dressed character is missing"
+- **The standing idle capture (`stand2`, idle_stand_a) folds the hands behind the back**, so a person with no hand job seems to have no hands. Give idle hands a place: `restHands` (beside and in front of the body) and `lapHands` (seated, kneeling) in `skills/holly71.js`, switched in by `body.standing(n, t)`. Check every shot with `projects/ep71-deck-the-halls-new-year/handview.mjs` (rays from the shot lens to both hands of everyone).
+- **A raised hand near big hair disappears in it.** Measure the hair half width (`hair.mjs`), hold on its outside (`holdHead`) or wave in clear air (`waveWide`). Neighbours wave with hands that do not meet.
+- **A prop inside a box**: test its vertices against walls, floor and lid over the whole lift (`bellclear.mjs`); stand it upright, lift straight up until it is clear, only then move sideways.
+
+## Ep 70 full build (22 Dec 2026)
+- A baked walk whose start heading differs from its route spends its time on a turn clip, then the person slides to the end (Mae: 1.24 m in 0.4 s). Start every on-screen walk facing its route, and measure the END: the distance between hips and the route's last point (projects/ep70-auld-lang-syne/arrive.mjs), not only the speed.
+- Walk to stand: blend the hips in the WORLD, the other bones locally. The baked walk and the standing pose keep the hips in different spaces.
+- After an approved sample, prove that new shots do not move it: dump all bone, cup and prop positions with and without the new shots and compare (frozen.mjs). It caught two approved shots that had changed (15, 43) and one more (22).
+- Two pieces of code that both place a prop: the later one wins without an error (the daisies went back to the soil). One owner per time window.
+
+## Ep 70 v2 (user, 22 Dec 2026): "a general movement should be unique to each other, because that's how the human nature is"
+- Cause: all five people stood in the same captured idle; only the numbers for lean and sway differed. The user saw copies in shots 22-25 and 29, and a missing hand in shot 3 (the captured arms hang behind the back).
+- Fix: Auld70Person.js: per person an own clip, weight shift and period, foot turn-out, trunk lean, resting hands and reaction delay; then one table with a different act, side and time per person per shot. Shared moves only where the song asks for them (swing, toast, clink, joined line).
+- Fade resting hands in and out over 0.4 s around a walk, or the hands jump (12 m/s measured).
+
+## Ep 70 v2: what was still not solved (22 Dec 2026)
+Tags: plan, build, check.
+- **Everyone still walks with one clip.** Stance, hands and actions are now personal, the walk is not. Next film: give each person an own cadence, arm swing, trunk and foot turn-out within the measured limits of MOVE-02, planned in the movement table and tried in the Motion Lab first.
+- **The per-person stance lives in the film (`Auld70Person.js`), not in the motion package.** The same fault (idle hands behind the back) was fixed separately in ep 71 (`restHands`, `lapHands` in holly71.js). Next film: make ONE package skill from both, through the Lab, instead of a third copy.
+- **A head shake for "no" or "never" looked wrong (user).** Say it with an action: a hand on the friend's arm, a finger to the temple.
+- **Short arms:** a hand on a shoulder or a fingertip on a cheek was out of reach for this cast. Measure the reach before planning a touch; plan a clap or a hand to the chest as the fallback.
+- **Cup and pot hands were up to 11 cm (once 15 cm) off** while reaching over a table. Put the person's mark nearer to the table before adding lean.
+
+## Ep 70 v3 (user, 22 Dec 2026): floating cup, twisted ankles, a sway that is not together
+Tags: build, check.
+- **A cup hung in the air for 2 s** because its grip named the hand that already held a friend's hand; the later action wins without an error. When two actions want one hand, give the prop to the free hand (`'free'` in the HOLD list of Auld70Film.js). Contact checks that only list named grips miss it: `audit.mjs` (ep 70 folder) measures every prop off its support against every palm over the whole song.
+- **Ankles twisted 100-155 degrees** where a walk ended facing another way than the next pose: the body swung round in 0.4 s and the feet followed late. `turnAt` in Auld70Person.js turns the body at about 98 deg/s while the feet step round one after the other, each step under 45 degrees. Candidate for the motion package.
+- **A group sway needs one phase.** Lags of 0.2-0.5 rad plus a personal weight shift for each person read as five separate wobbles. For a joined line: one phase for all (lag at most 0.2), side to side over two beats, feet planted, personal shift off.
+- A lifted foot points its toes down (paddle, stomp); kept flat it folds against the shin.
+- A slide measure must know a step from a slide: for walkers take the slower foot, for standing people only feet that are down.
+
+## Ep 71 v3: walking out of a doorway (user on v2, 22 Dec 2026: "when all the three of them are coming out of the house, there is some clipping issue")
+- Cause: three people side by side in a 1.2 m door, arms open near the jambs, an adult overtaking a child. Body against set had never been measured, only hands and props. Up to 16 cm inside.
+- Fix: the smallest leads through the middle, the others start clear of the frame and spread out only outside, the adult crosses with folded hands (a swinging adult arm needs 0.6 m each side), 0.6 m between people at an arch.
+- Rule: every doorway, arch or gate passage is measured with `projects/ep71-.../clip.mjs` (skin vertices against frame, leaf, posts and other bodies; 5 s for the whole passage).
